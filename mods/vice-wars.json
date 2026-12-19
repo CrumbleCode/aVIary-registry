@@ -14,12 +14,12 @@
     "nl": "Begin een kleine bende, verover blok voor blok de stad en groei uit tot de macht in de buurt."
   },
   "description": {
-    "en": "Five rival gangs hold 187 turfs in 33 districts, each on a real place in the city, and show on the game's own map. Win wars to take turfs, talk to shopkeepers, lookouts and your crew, rob rival shops, build grow houses, labs or a clinic, and train specialists. Gangs, turfs and the economy are plain text files in mods/TurfWar that you can edit. From 1.0.0 it needs VISE as well as ViceHook.",
-    "nl": "Vijf rivaliserende bendes hebben 187 wijken in 33 districten, elk op een echte plek in de stad, en staan op de eigen kaart van het spel. Win oorlogen om wijken in te pikken, praat met winkeliers, uitkijkers en je crew, overval winkels van rivalen, bouw kweekhuizen, labs of een kliniek en leid specialisten op. Bendes, wijken en de economie staan in tekstbestanden in mods/TurfWar die je kan aanpassen. Vanaf 1.0.0 is naast ViceHook ook VISE nodig."
+    "en": "Five rival gangs hold 187 turfs in 33 districts, each on a real corner of the city, and every gang has its own colour and badge on the game's map. Win wars to take turfs, talk to shopkeepers and rival lookouts through the game's own prompts, rob a rival's shops, and watch out for the hits they send after you. Hold a turf long enough and it grows roots. Needs VISE turned on (it comes with LarpMoreBetter). Gangs, turfs and the economy are plain text files in mods/TurfWar that you can edit.",
+    "nl": "Vijf rivaliserende bendes hebben 187 turfs in 33 districten, elk op een echte plek in de stad, en elke bende heeft een eigen kleur en badge op de kaart van het spel. Win oorlogen om turfs in te nemen, praat met winkeliers en wachten van rivalen via de prompts van het spel zelf, overval de winkels van een rivaal, en kijk uit voor de hits die ze achter je aan sturen. Hou een turf lang genoeg en hij schiet wortel. Heeft VISE nodig, aangezet (zit bij LarpMoreBetter). Bendes, turfs en de economie staan in tekstbestanden in mods/TurfWar die je kan aanpassen."
   },
   "how_to_use": {
-    "en": "In the game, press Delete for the Vice Wars menu (F11 before 1.0.0; an older TurfWar.ini keeps its key).",
-    "nl": "Druk in het spel op Delete voor het menu van Vice Wars (F11 voor 1.0.0; een oudere TurfWar.ini houdt zijn toets)."
+    "en": "In the game, press Delete for the Vice Wars menu. Pick another key in the menu: SETTINGS, Menu key.",
+    "nl": "Druk in het spel op Delete voor het menu van Vice Wars. Een andere toets kies je in het menu: SETTINGS, Menu key."
   },
   "images": [
     "https://raw.githubusercontent.com/CrumbleCode/vice-wars/main/assets/cover.jpg",
@@ -37,10 +37,6 @@
     {
       "id": "vicehook",
       "min": "0.14.0"
-    },
-    {
-      "id": "vise",
-      "min": "0.9.0"
     }
   ],
   "conflicts": [],
@@ -201,7 +197,7 @@
         "size": 1005796
       },
       "builds": {
-        "larpcity": "untested",
+        "larpcity": "works",
         "vodka": "untested"
       },
       "install": [
@@ -218,7 +214,8 @@
         "{mods}/TurfWar.ini"
       ],
       "changelog": {
-        "en": "**Vice Wars 1.0.0** is the big one. The gangs now live on the game's own map, you talk to people through the game's own prompts, and every turf sits on a real corner of the city.\n\n### What's new\n- **The gangs on the big map and the minimap**: every gang has its own colour and badge, and you can see at a glance who holds what.\n- **187 turfs in 33 districts**, each on a real place: a strip of shops, a bar, a marina, a yard. What stands there decides what a turf is worth and which rackets fit.\n- **Talk to people**: walk up to someone and the game's prompt shows what you can say. Ask a shopkeeper how business is, offer a rival's shop your protection, tell a rival's lookout to get off your street, or give your crew their orders. Whoever you talk to stops and turns to you.\n- **Roots**: hold a turf long enough and it grows on you. It earns more, and in time a runner brings its money to you.\n- **Hold-ups**: rob a shop on a rival's turf to weaken their hold on it. They'll do the same to yours.\n- **Hits**: make a gang hate you enough and they send a car after you. Shake them off, or finish them for cash and street cred.\n- **Key Lento to start**: the island where you begin is where you learn the game. The two strongest gangs hold nothing there.\n- **The menu key is Delete now**, and you can pick any key in the menu (SETTINGS, Menu key). An older `TurfWar.ini` keeps its key.\n\n### Needs\n- [ViceHook](https://github.com/0x000NULL/vicehook) 0.14 or newer and [VISE](https://github.com/letilav0/VISE) 0.9.0 or newer, turned on. Played on LarpMoreBetter 0.7.0, which comes with both.\n\n### Install\nWith [aVIary](https://aviary.at/open/?mod=vice-wars), or by hand: unzip into the folder with `ViceHook.dll` (`bin\\mods` in LarpMoreBetter). The [README](https://github.com/CrumbleCode/vice-wars#install) has the steps. Your save carries over.\n\nEverything that changed is in the [CHANGELOG](https://github.com/CrumbleCode/vice-wars/blob/main/CHANGELOG.md)."
+        "en": "The big one. The gangs on the game's own map, big and small, each with its colour and badge. 187 turfs on real places of the city. Talk to shopkeepers, rival lookouts and your crew through the game's prompts. Roots for turfs you hold, hold-ups of the game's shops, hits from gangs that hate you, and Key Lento as the place to learn. The menu key is Delete now, and you can pick any key in the menu. Needs VISE 0.9.0 or newer, turned on. Played on LarpMoreBetter 0.7.0. Saves carry over.",
+        "nl": "De grote. De bendes op de kaart van het spel zelf, groot en klein, elk met een kleur en badge. 187 turfs op echte plekken in de stad. Praat met winkeliers, wachten van rivalen en je crew via de prompts van het spel. Wortels voor turfs die je houdt, overvallen op de winkels van het spel, hits van bendes die je haten, en Key Lento als plek om te leren. De menutoets is nu Delete, en je kan elke toets kiezen in het menu. Heeft VISE 0.9.0 of nieuwer nodig, aangezet. Gespeeld op LarpMoreBetter 0.7.0. Saves blijven werken."
       }
     }
   ]
