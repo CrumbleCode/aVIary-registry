@@ -280,6 +280,59 @@
       "changelog": {
         "en": "# Leonida Patrol 1.1.6\n\nDownload **LeonidaPatrolLauncher.exe** and run it. It sets up everything, including VISE. The launcher downloads the mod files of this version from the repository on first install (internet needed). Restart the game once after installing: this version adds a second plugin.\n\nSHA256: f7f17f272bd42a305d5dc7fd1f36eb272c5fac424818e38a7a56a0df6a59057b\n\n\n## Changed\n- **The mod now needs a second plugin, `leonida_rs.asi`.** The launcher installs it; restart the game once. Teleport, partner handling, traffic making room, car parts, backup driving, locker room and radio voice run in it.\n- **Backup** starts behind you on your own road, based on the way you just drove, and pulls "
       }
+    },
+    {
+      "version": "1.1.7",
+      "released": "2026-12-19",
+      "asset": {
+        "url": "https://github.com/Zockernext/leonida-patrol/archive/refs/tags/v1.1.7.zip",
+        "sha256": "43e3bbc4a9c08a1a1e348bc26fbf970f82683e59dde51b723d5a4bab728ea326",
+        "size": 5947402
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "leonida-patrol-1.1.7/scripts/leonida_patrol.luau",
+          "to": "{exe}/scripts/"
+        },
+        {
+          "from": "leonida-patrol-1.1.7/scripts/leonida_patrol/**",
+          "to": "{exe}/scripts/leonida_patrol/"
+        },
+        {
+          "from": "leonida-patrol-1.1.7/scripts/lib/leonida_patrol_*.luau",
+          "to": "{exe}/scripts/lib/"
+        },
+        {
+          "from": "leonida-patrol-1.1.7/plugins/leonida_native.asi",
+          "to": "{exe}/plugins/"
+        },
+        {
+          "from": "leonida-patrol-1.1.7/plugins/leonida_rs.asi",
+          "to": "{exe}/plugins/"
+        }
+      ],
+      "keep_on_update": [],
+      "ini": [
+        {
+          "file": "{exe}/vise.ini",
+          "section": "vise",
+          "key": "enable_overlay",
+          "value": "true"
+        },
+        {
+          "file": "{exe}/vise.ini",
+          "section": "vise",
+          "key": "max_source_bytes",
+          "value": "262144"
+        }
+      ],
+      "changelog": {
+        "en": "# Leonida Patrol 1.1.7\r\n\r\nDownload **LeonidaPatrolLauncher.exe** and run it. It sets up everything, including VISE. The launcher downloads the mod files of this version from the repository on first install (internet needed).\r\n\r\nSHA256: 8bbe630df53b410ec77899fd3f8cee89d5d9b9ef5b125348e8dd67b80c4bb52e\r\n\r\nRestart the game once after installing: both plugins changed.\r\n\r\n### Added\r\n- **9 ranks** instead of 6: Cadet (0 XP), Officer I (250), Officer II (500), Officer III (750), Senior Officer (1250), Corporal (2500), Sergeant (3750), Lieutenant (5000), Captain (8000). Your XP is kept, so your rank may read differently than before. *(not tested yet)*\r\n- **4 more built-in stations**, each with its ow"
+      }
     }
   ]
 }
