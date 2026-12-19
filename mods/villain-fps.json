@@ -220,6 +220,32 @@
       "changelog": {
         "en": "## What's New in v1.2.12\n- **Speedometer hides when it should:** no longer drawn in the pause menu and map, during cutscenes, or in Photo Studio. `speedometer_demo = true` still shows it everywhere for positioning. Each hide/show is logged in `villain-fps.log`.\n\n## Install\n\n**Windows (VODKA / Tequila / Jaxe / LARP / GIMZZY):**\n1. Download `Villain-FPS-v1.2.12-VODKA-LARP-plugin-windows-x64.zip` (or the bare `villain_fps.dll`).\n2. Copy `villain_fps.dll` into your launcher's `mods\\` folder (beside `vodka.exe` / `larp.exe`, or **Mods -> Open folder** in the VODKA launcher). Do **not** replace your launcher `.exe`.\n3. Turn **OFF** your launcher's own First-Person setting (e.g. VODKA `Settings -> "
       }
+    },
+    {
+      "version": "1.2.15",
+      "released": "2026-12-19",
+      "asset": {
+        "url": "https://github.com/Villain-GH/Villain-FPS/releases/download/v1.2.15/villain_fps.dll",
+        "sha256": "0eb9c9a149b23ba2a2a0c13036b6f06c94e8eb3c7a67c18d601a251bd5c8314a",
+        "size": 653824
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "villain_fps.dll",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [
+        "{mods}/villain_fps.ini",
+        "{mods}/fp-drivecam.ini"
+      ],
+      "changelog": {
+        "en": "## What's New in v1.2.15\n- **Manual 6 off in shop menus:** in mod shops and Pay 'n' Spray, Manual 6 steps aside: B, X and LB go straight to the shop menu (fixes a held B starting the hold-to-exit circle, thanks Drake) and the game's own gearbox runs. Manual mode comes back by itself when you leave the shop. B/X/LB also pass straight through while paused.\n\n## Install\n\n**Windows (VODKA / Tequila / Jaxe / LARP / GIMZZY):**\n1. Download `Villain-FPS-v1.2.15-VODKA-LARP-plugin-windows-x64.zip` (or the bare `villain_fps.dll`).\n2. Copy `villain_fps.dll` into your launcher's `mods\\` folder (beside `vodka.exe` / `larp.exe`, or **Mods -> Open folder** in the VODKA launcher). Do **not** replace your laun"
+      }
     }
   ]
 }

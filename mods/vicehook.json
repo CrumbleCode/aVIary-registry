@@ -296,6 +296,39 @@
       "changelog": {
         "en": "For the Xbox Series build v1.0.2.1 (PE timestamp 1794606036).\r\n\r\n**Install / upgrade:** unzip and double-click **install.bat** (close the game first). Enter keeps Kerosene as the menu. On Linux, run `sh install.sh` in the unzipped folder. By hand: copy bin/ViceHook.dll, bin/ViceLua.asi, bin/ViceLuau.asi, bin/ViceJS.asi, bin/ViceModSdk.asi and, if you want it, bin/ViceMenu.asi into your layer's mods folder.\r\n\r\n**JavaScript and TypeScript:** `ViceJS.asi` runs `.js` files from `mods\\js\\`, and runs one again when you save it. `vh.native` takes every native by name, and `SDK\\js\\vh.d.ts` types all of them for TypeScript, so a wrong argument shows up in your editor, not in the game (docs/javascript"
       }
+    },
+    {
+      "version": "0.20.0",
+      "released": "2026-12-19",
+      "asset": {
+        "url": "https://github.com/0x000NULL/vicehook/releases/download/v0.20.0/ViceHook-0.20.0-windows-x64.zip",
+        "sha256": "15543eee3d85d44afa7cf36e9667d2993a6c279aeed73bd4b306bd1877757bdd",
+        "size": 12378334
+      },
+      "builds": {
+        "darner": "untested",
+        "larpcity": "untested",
+        "victory": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "bin/ViceHook.dll",
+          "to": "{mods}/"
+        },
+        {
+          "from": "bin/ViceMenu.asi",
+          "to": "{mods}/"
+        },
+        {
+          "from": "bin/ViceLua.asi",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "For the Xbox Series build v1.0.2.1 (PE timestamp 1794606036).\r\n\r\n**Install / upgrade:** unzip and double-click **install.bat** (close the game first). Enter keeps Kerosene as the menu. On Linux, run `sh install.sh` in the unzipped folder. By hand: copy bin/ViceHook.dll, bin/ViceLua.asi, bin/ViceLuau.asi, bin/ViceJS.asi, bin/ViceModSdk.asi and, if you want it, bin/ViceMenu.asi into your layer's mods folder.\r\n\r\n**Rust, C and Zig plugins:** `sdk/rust/vicehook` in ViceHook's repository is a Rust crate for plugins, and cargo gets it from there. `vicehook::sys` has every export and `vicehook::natives` every native, typed. Start from [vicehook-rust-template](https://github.com/0x000NULL/vicehook-ru"
+      }
     }
   ]
 }

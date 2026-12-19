@@ -326,6 +326,47 @@
       "changelog": {
         "en": "## What's new since v1.7.0\n\n- **Wallet audit:** search `vise.log` for `[taxi] TX`. Each fare logs an ID, expected payout (tip included), balances before and after, the balance returned by VISE, the observed change and the difference (`gap = delta - expected`). IDs restart when the script reloads. Balance data stays in your local log; redact it before sharing.\n- **Payment safeguards:** `OK` means the balances agree. `MISMATCH` means they disagree; `FAILED` means the credit call did not confirm success. Both stop service without recording a successful fare or retrying the payment. `UNVERIFIED` means VISE accepted the credit but a balance read was unavailable; the fare still counts. The audit does not check the native cash animation or recover earlier transactions.\n- **Dispatch:** searches nearby eligible civilians while retrying rejected spawn requests. A search area points to a previous pickup, not a guaranteed passenger.\n- **Navigation:** keeps the marker during curb adjustments when possible and requests a missing route again without replacing your personal waypoint. VIP trips can target distant locations before road data loads instead of defaulting to a short local hop.\n- **Live HUD:** Ctrl + Up/Down adjusts the panel and supported fonts from 75% to 200%; Ctrl + 0 resets the scale. Settings persist through VISE storage.\n- **Vehicles:** adds Allander, Vivanite and Granger alongside Stanier G2 and Sojourn.\n\n## Install\n\nDownload **Taxi-Leonida-v1.7.2.zip**, not the source archive. Back up your save. With the game closed, extract the contents into `vodka-win64/scripts/`. Keep your existing `.data/taxi-leonida-service.json` on upgrade. Press **T** in a supported vehicle. Includes 124 US voice clips, 13 interface languages and Noto Sans.\n\nStory mode, GTA VI 1.0.2.1 with VISE 0.8.0 and Luau. Offline tests cover wallet outcomes, VIP routing, passenger handling and HUD controls. The new audit still needs live verification. Route availability depends on game data.\n\n[Project website](https://www.v3ry3d.com)"
       }
+    },
+    {
+      "version": "1.8.0",
+      "released": "2026-12-19",
+      "asset": {
+        "url": "https://github.com/v3ry/taxi-leonida/releases/download/v1.8.0/Taxi-Leonida-v1.8.0.zip",
+        "sha256": "2fcb6b636903038784513d5b8572a6b299dcc2b228bec6b10fcaff30ebd934ee",
+        "size": 3692863
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "taxi-leonida-service.luau",
+          "to": "{exe}/scripts/"
+        },
+        {
+          "from": "taxi_us/**",
+          "to": "{exe}/scripts/taxi_us/"
+        },
+        {
+          "from": "taxi_living/**",
+          "to": "{exe}/scripts/taxi_living/"
+        },
+        {
+          "from": "taxi_fonts/**",
+          "to": "{exe}/scripts/taxi_fonts/"
+        },
+        {
+          "from": ".data/taxi-leonida-service.json",
+          "to": "{exe}/scripts/.data/"
+        }
+      ],
+      "keep_on_update": [
+        "{exe}/scripts/.data/taxi-leonida-service.json"
+      ],
+      "changelog": {
+        "en": "## Living Passengers\n\n- Meet talkative and quiet passengers. Returning voices recognize you during a shift and can add a $15 or $30 loyalty tip.\n- Hear 120 new US English voice clips across 10 voices, including reactions to hard braking, crashes, detours and detected pedestrian impacts.\n- Speed reminders are limited to **one per fare**, only after more than 144 km/h for six continuous seconds. Quiet passengers and rush fares skip them entirely.\n- Change the radio or drive smoothly for 20 seconds to earn a $25 bonus. Listen for rush fares and mid-trip changes of destination.\n- Some passengers try to leave without paying. The log distinguishes a fare evasion from a failed wallet credit. Easy m"
+      }
     }
   ]
 }

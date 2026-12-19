@@ -138,6 +138,31 @@
       "changelog": {
         "en": "**0.11.0-beta — a DEXTER app in the phone, a GPS route, and blips that stay put.**\n\n**DEXTER app in the phone (with VISE)** — a red-and-black DEXTER tile on the game phone's home screen. Pick it and the phone's own display shows the case files tab: the Code rows (rule, suspicion, detective, blood), every open case with its sin, pay and distance, and the one you are tracking in red. Enter tracks the next open case (after the last one, tracking stops); the arrow keys stay the phone's. Moving off the tile or closing the phone gives the display back. `[rules] phone_app=0` takes it out.\n\n**GPS route** — while a case is tracked, the satnav draws a route to it, follows the person when they move, an"
       }
+    },
+    {
+      "version": "0.12.0-beta",
+      "released": "2026-12-19",
+      "asset": {
+        "url": "https://github.com/VertexDev190/dexter/releases/download/v0.12.0-beta/dexter-0.12.0-beta-win64.zip",
+        "sha256": "c9cd22438ef1ef6012ac5435fcd096c31fa6705e23e5753584fb99ea7a218e73",
+        "size": 11147119
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "dexter/mods/**",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [
+        "{mods}/dexter.ini"
+      ],
+      "changelog": {
+        "en": "**0.12.0-beta — the M99 needle, a room on plastic, and a box for the blood slides.**\n\n**M99 needle** — walk up to an identified person from behind and press J: they sleep for 5 minutes, without a sound. J next to a car puts them in the back, J near your room carries them in, J in the room finishes it. $400 in the market, 5 at most, the first one is free. If they face you, they see the needle (+5 suspicion) and it is not used. If they wake up, +10.\n\n**The room on plastic** — J at the room's point lays plastic (5 s). The next SHRED there leaves no blood and pays +$400.\n\n**Blood slides** — after the SHRED of someone from a case file, the next J takes a slide, before the bags. The box keeps the "
+      }
     }
   ]
 }

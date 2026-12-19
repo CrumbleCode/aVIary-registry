@@ -403,6 +403,29 @@
       "changelog": {
         "en": "**Leonida-Map-Tracker 1.27** — édition française de Leonida Interactive Map, par Dimouch-Mod. Version dérivée non officielle de [LeonidaInteractiveMap 1.0.0](https://github.com/dimouch-design/Leonida-Map-Tracker/blob/main/docs/README-upstream.md) (MIT).\n\n> Build du jeu `1794606036` (Xbox Series 1.0.2.1) uniquement, VODKA avec ViceHook 0.10.0 (version officielle) ou 0.3.3 (copie fournie avec Kerosene 0.11). Testé sur une seule machine. À utiliser à vos risques.\n\n## Nouveau dans la 1.27\n\n- **Les icônes du mod sur la mini-carte** : réglage « Mini-carte » (Réglages > Sur la carte) sur « Icônes du mod ». Les repères du jeu disparaissent et le mod dessine ses propres icônes, dans le thème choisi, "
       }
+    },
+    {
+      "version": "1.29",
+      "released": "2026-12-19",
+      "asset": {
+        "url": "https://github.com/dimouch-design/Leonida-Map-Tracker/releases/download/v1.29/Leonida-Map-Tracker-1.29.zip",
+        "sha256": "a6bcbcbe444cdced1011cd31b285d2a1474aca08adad6f3281d9ec019180eb4b",
+        "size": 3731318
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "Leonida-Map-Tracker-1.29/mods/**",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "**Leonida-Map-Tracker 1.29** — édition française de Leonida Interactive Map, par Dimouch-Mod. Version dérivée non officielle de [LeonidaInteractiveMap 1.0.0](https://github.com/dimouch-design/Leonida-Map-Tracker/blob/main/docs/README-upstream.md) (MIT).\n\n> Build du jeu `1794606036` (Xbox Series 1.0.2.1) uniquement, VODKA avec ViceHook 0.10.0 (version officielle) ou 0.3.3 (copie fournie avec Kerosene 0.11). Testé sur une seule machine. À utiliser à vos risques.\n\n## Nouveau dans la 1.29\n\n- **Mini-carte, les icônes restent sur la carte quand on tourne la caméra** : le jeu déplace sa mini-carte sur le côté quand on tourne ; le mod suit maintenant ce mouvement (souris ou manette).\n- **Mini-carte,"
+      }
     }
   ]
 }

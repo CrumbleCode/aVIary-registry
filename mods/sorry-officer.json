@@ -102,6 +102,52 @@
       "changelog": {
         "en": "Sorry Officer! 1.2.2: traffic stops that work again.\n\n## Fixes\n\n- **Time to brake before it counts as driving off.** Braking hard from high speed could leave the police car 220 m behind, and that alone made you wanted. Now you're only wanted for driving off if you're still going fast 12 seconds after the lights come on. You have 45 seconds to stop instead of 35.\n- **Backing up to the police car isn't driving off.** Moving toward the police car after you've stopped no longer starts a chase. Where you end up becomes your new stop, and the police car parks behind you there.\n- **No more parking far away.** The police car used to give up after 25 seconds and park wherever it was, sometimes 30 car"
       }
+    },
+    {
+      "version": "1.3.0",
+      "released": "2026-12-19",
+      "asset": {
+        "url": "https://github.com/keiranross/SorryOfficer/releases/download/v1.3.0/sorryofficer.luau",
+        "sha256": "0c239acb2dd5171e6324a1dbb435c76a2995d119f991f9bb465905e079236901",
+        "size": 179510
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "sorryofficer.luau",
+          "to": "{exe}/scripts/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "Sorry Officer! 1.3.0: warnings, more offences, stolen cars and a speed limit sign.\n\n## What's new\n\n- **Warnings.** One stop in four, the officer lets you off with a warning instead of a fine (`warning_chance`).\n- **More offences**, each with its own fine:\n  - Hitting someone on foot: $500.\n  - Driving on the wrong side of the road for 6 seconds: $250. A quick overtake, a turn or a junction doesn't count.\n  - Driving at night with your headlights off: $100.\n  - Crashing into another car at 25 mph or more: $300.\n- **Stolen cars.** If the car you're stopped in is stolen, it's a **high-risk stop**: the officer gets out with a gun drawn and orders you out. Get out and wait by the car: the car is "
+      }
+    },
+    {
+      "version": "1.2.1",
+      "released": "2026-12-18",
+      "asset": {
+        "url": "https://github.com/keiranross/SorryOfficer/releases/download/v1.2.1/sorryofficer.luau",
+        "sha256": "8936cddda51e2ce55aab52e9ce7ff4cb34750abd13e0d5ea504ed4ef05bd023f",
+        "size": 121066
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "sorryofficer.luau",
+          "to": "{exe}/scripts/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "Sorry Officer! 1.2.1: fixes for empty and black patrol cars.\n\n## Fixes\n\n- **No more empty police cars in the street.** When a patrol's officer never appeared, its car was left standing in the road with the engine running. Now that car is sent away once you can't see it, and if three patrols in a row get no officer, no more are made.\n- **Patrol cars have their area's paint again.** Some patrol cars came out plain black instead of in their agency's livery. They now get the full look, lights and siren included.\n\nNo new settings. Use **[VISE](https://github.com/letilav0/VISE) v0.9.0** or newer: it fixes people not spawning on some setups, which is what left the cars empty.\n\n## Update\n\nDownload *"
+      }
     }
   ]
 }
