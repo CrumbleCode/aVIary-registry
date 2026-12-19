@@ -150,6 +150,28 @@
       "changelog": {
         "en": "- **Spanish and Romanian:** pick the language on the Settings page. The names the game gives things stay in English.\r\n- **Since last time:** when you open the menu, it says what went up since you last opened it, like \"+3 Animals, +2 Stunt Jumps. 74.1% → 75.3%\".\r\n- **Ticks between PC and PS5:** copy the other device's file and the ticks are added to yours. See the README.\r\n- **PS5 autoload:** started before the game, the PS5 version waits for GTA VI and loads each time the game starts.\r\n- **More places:** all 39 gang operations (10 more), 24 more stick-up shops including fast food, and two new lists on the More page: Book Swaps (7) and Towable ATMs (123).\r\n- **Where you got it:** when the gam"
       }
+    },
+    {
+      "version": "1.4.0",
+      "released": "2026-12-19",
+      "asset": {
+        "url": "https://github.com/bigFloofster/completionistVI/releases/download/v1.4.0/CompletionistVI-v1.4.0.zip",
+        "sha256": "dd395b4b6e5a2f5cc8f16c0871ce04ef1e64419eb42da2d54209b738c5b8cfc8",
+        "size": 287770
+      },
+      "builds": {
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "scripts/**",
+          "to": "{exe}/scripts/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "- **German:** the menu, the lists and the names of places, with the names the German game uses. Pick it on the Settings page, then restart the game: the names of places change at the next start.\r\n- **New theme, Ember:** near black with one orange accent.\r\n- **Spanish and Romanian:** the names of book swaps and towable ATMs are translated too.\r\n\r\nGerman and Ember are by [corgan2222](https://github.com/corgan2222). Thank you!\r\n\r\n**Download:** the `.zip` for PC, the `.elf` for a jailbroken PS5. How to install: [README](https://github.com/bigFloofster/completionistVI#readme).\r\nThe `.elf` as a whole is under the GPL, version 3 or later. Its source is in this repository.\r\n"
+      }
     }
   ]
 }

@@ -184,6 +184,35 @@
       "changelog": {
         "en": "**The world really stands still.** While the screen is open, your controller works only the screen: the sticks, triggers and buttons no longer move your character or the camera. The clock stops too.\n\n**Jason and Lucia, one press apart.** They now sit at the top right of the screen with their names. Press **C**, click one, or press **View** on a controller.\n\n**Loadouts are clearer.** Every Loadout shows what's in it. Press **X** (or click a place in it) to change what's in it. \"Save what I have on into it\" is under More.\n\n**Quick row.** Hold **N** (or **RB + up**) anywhere in the game to put on a Loadout without opening the screen. The screen now tells you so, and the row shows its keys.\n\n**S"
       }
+    },
+    {
+      "version": "1.7.0",
+      "released": "2026-12-19",
+      "asset": {
+        "url": "https://github.com/tv7/DeepPockets/releases/download/v1.7.0/DeepPockets-1.7.0.zip",
+        "sha256": "460c016ebe12fabecf48a7c78a9be5f6d6ca3bf19a82640a614877d530569201",
+        "size": 1748356
+      },
+      "builds": {
+        "larpcity": "untested"
+      },
+      "install": [
+        {
+          "from": "DeepPockets-1.7.0/mods/DeepPockets.asi",
+          "to": "{mods}/"
+        },
+        {
+          "from": "DeepPockets-1.7.0/mods/DeepPockets/DeepPocketsPictures.exe",
+          "to": "{mods}/DeepPockets/",
+          "program": true
+        }
+      ],
+      "keep_on_update": [
+        "{mods}/DeepPockets.ini"
+      ],
+      "changelog": {
+        "en": "**Choose your own keys.** Every keyboard key and every controller button Deep Pockets uses can be changed, so it no longer clashes with other mods. Already using N for something else? This is for you.\n\n- **In the game:** the cog at the top right → **Keys** or **Controller buttons**. Pick an action and press the new key or button. If another action already has it, the two swap. **Back to the usual ones** resets a page.\n- **Before starting the game:** add a line to `DeepPockets.ini` next to the mod, for example `key open F7` (open with F7 instead of N) or `pad hold LB` (open with LB + down instead of RB + down).\n- The hints on screen show your own keys, with PlayStation names on a PlayStation "
+      }
     }
   ]
 }

@@ -116,6 +116,28 @@
       "changelog": {
         "en": "You can now choose what your Discord status shows, and your card has a button.\n\n- **Settings file:** on first run VI-Presence creates `VI-Presence.ini` in your `mods` folder. Open it in Notepad to choose what lines 2 and 3 show, from *activity*, *character*, *stars*, *time* or your own text, joined with `+`. For example `Line3=time+stars` shows *14:05 · ★★*.\n- **Changes apply right away:** save the file and your status updates within a few seconds. No restart needed.\n- **In-game clock:** the new *time* part shows the time in Leonida, as 14:05 or 2:05 PM (`TimeFormat=12h`).\n- **Wanted stars on or off:** remove `+stars` to hide them.\n- **Reword anything:** every message, like *Exploring Leonid"
       }
+    },
+    {
+      "version": "1.4.0",
+      "released": "2026-12-19",
+      "asset": {
+        "url": "https://github.com/IkBrian/VI-Presence/releases/download/v1.4.0/VI-Presence.dll",
+        "sha256": "7200ef9dff12c42e01783ba5e49c2b35304e6d2974bd2b129251631eb7cea48b",
+        "size": 244224
+      },
+      "builds": {
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "VI-Presence.dll",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "Your status now says where you are, what you're driving and how fast, and there are ready-made looks to pick from.\n\n- **Area names:** *Exploring Vice City*, *Driving through Vice Keys*, *Flying over Port Gellhorn*. Known areas are Vice City, Vice Keys, South Coast, Port Gellhorn and the Northern Mountains; anywhere else shows *Leonida*.\n- **Vehicle and speed:** new `vehicle` and `speed` parts, e.g. *Bravado Bison · 72 mph*. 329 vehicles are known by name. Use `SpeedUnit=kmh` for km/h.\n- **Presets:** set `Preset=` to `default`, `minimal`, `clock`, `driver`, `full` or `streamer` instead of writing your own lines. `streamer` never shows where you are.\n- **Easier settings file:** `VI-Presence.in"
+      }
     }
   ]
 }

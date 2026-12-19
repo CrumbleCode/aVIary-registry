@@ -180,6 +180,30 @@
       "changelog": {
         "en": "## Meteors in the game world\n\nOpen **F11 → FUN → Meteor Shower** outdoors and look toward the skyline. Each rock starts 110–145 m above the target, tumbles as it falls and lights up its path. A full descent lasts 6.2–7.5 seconds.\n\n- **Meteor Gun** and **Ember's flare** use the same in-game objects. Buildings can hide a falling rock and a rooftop can catch it before it reaches the street.\n- **Stop All** cancels queued strikes, extinguishes fires attached to the rocks and removes active rocks. Missing models cancel a strike before it can explode.\n- The six overlay images and the menu drawing pass have been removed. The models come from your local game files.\n\n### Install\nUse **MangoMenu-1.1.0-"
       }
+    },
+    {
+      "version": "1.1.0-beta.17",
+      "released": "2026-12-19",
+      "asset": {
+        "url": "https://github.com/Lorkydey/MangoMenu/releases/download/v1.1.0-beta.17/MangoMenu-1.1.0-beta.17-win64.zip",
+        "sha256": "0110717bb413b6a032410d5a19dea8b851b00d5d3518d254e003ad405efaa756",
+        "size": 12061542
+      },
+      "builds": {
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "mods/**",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [
+        "{mods}/MangoMenu/settings.ini"
+      ],
+      "changelog": {
+        "en": "## Mango Menu 1.1.0-beta.17\r\n\r\nFor offline story mode on Windows x64 with VODKA, native mods and GTA VI Xbox Series build 1.0.2.1.\r\n\r\n## What to try\r\n\r\n- **Vehicles → Modify**. Browse parts by category, preview changes with the arrow keys and save your build in Personal Garage. Try **Driving → Time Trial** to race your ghost.\r\n- **Weapons → Modify in Store**. Rotate, pan and zoom the 3D preview, compare attachments and apply a setup. **Loadouts** brings cars, guns, accessory presets and Outfit Studio together.\r\n- **World → Mango Creator**. Place props, vehicles and characters, save a scene and play back camera tracks.\r\n- **World → Squad & Convoy**. Hire bodyguards, request a driver or send e"
+      }
     }
   ]
 }
