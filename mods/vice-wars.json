@@ -14,12 +14,12 @@
     "nl": "Begin een kleine bende, verover blok voor blok de stad en groei uit tot de macht in de buurt."
   },
   "description": {
-    "en": "Five rival gangs hold 142 turfs in 28 districts on the map. Win wars to take turfs, hold a whole district for a perk, build grow houses, labs or a clinic, and train specialists for your crew. Gangs, turfs and the economy are plain text files in mods/TurfWar that you can edit. Early development.",
-    "nl": "Vijf rivaliserende bendes hebben 142 wijken in 28 districten op de kaart. Win oorlogen om wijken in te pikken, hou een heel district voor een voordeel, bouw kweekhuizen, labs of een kliniek en leid specialisten op voor je crew. Bendes, wijken en de economie staan in tekstbestanden in mods/TurfWar die je kan aanpassen. Nog volop in ontwikkeling."
+    "en": "Five rival gangs hold 187 turfs in 33 districts, each on a real corner of the city, and every gang has its own colour and badge on the game's map. Win wars to take turfs, talk to shopkeepers and rival lookouts through the game's own prompts, rob a rival's shops, and watch out for the hits they send after you. Hold a turf long enough and it grows roots. Needs VISE turned on (it comes with LarpMoreBetter). Gangs, turfs and the economy are plain text files in mods/TurfWar that you can edit.",
+    "nl": "Vijf rivaliserende bendes hebben 187 turfs in 33 districten, elk op een echte plek in de stad, en elke bende heeft een eigen kleur en badge op de kaart van het spel. Win oorlogen om turfs in te nemen, praat met winkeliers en wachten van rivalen via de prompts van het spel zelf, overval de winkels van een rivaal, en kijk uit voor de hits die ze achter je aan sturen. Hou een turf lang genoeg en hij schiet wortel. Heeft VISE nodig, aangezet (zit bij LarpMoreBetter). Bendes, turfs en de economie staan in tekstbestanden in mods/TurfWar die je kan aanpassen."
   },
   "how_to_use": {
-    "en": "In the game, press F11 for the Vice Wars menu.",
-    "nl": "Druk in het spel op F11 voor het menu van Vice Wars."
+    "en": "In the game, press Delete for the Vice Wars menu. Pick another key in the menu: SETTINGS, Menu key.",
+    "nl": "Druk in het spel op Delete voor het menu van Vice Wars. Een andere toets kies je in het menu: SETTINGS, Menu key."
   },
   "images": [
     "https://raw.githubusercontent.com/CrumbleCode/vice-wars/main/assets/cover.jpg",
@@ -30,13 +30,13 @@
   "claims": {
     "files": [],
     "hotkeys": [
-      "F11"
+      "Delete"
     ]
   },
   "requires": [
     {
       "id": "vicehook",
-      "min": "0.9.0"
+      "min": "0.14.0"
     }
   ],
   "conflicts": [],
@@ -186,6 +186,36 @@
       "changelog": {
         "en": "Pick your own car from twenty-one to have brought round, and buy a car that stays on your turf. Two new steps on the unlock board: Parking spots and Work trucks. Fixed: the medic hands you a real Zombix, and the check that keeps your crew off the roof of a car. Saves from 0.6.0 carry over. Not seen in the game yet: the car of a turf, the cars you still have to unlock and the rebuilt roof check.",
         "nl": "Kies zelf welke auto je laat brengen, uit eenentwintig, en koop een auto die op je wijk blijft staan. Twee nieuwe stappen op het ontgrendelbord: parkeerplaatsen en werktrucks. Opgelost: de medic geeft je een echte Zombix, en de controle die je crew van het dak van een auto houdt. Saves van 0.6.0 blijven werken. Nog niet in het spel gezien: de auto van een wijk, de auto's die je nog moet ontgrendelen en de nieuwe dakcontrole."
+      }
+    },
+    {
+      "version": "1.0.0",
+      "released": "2026-12-19",
+      "asset": {
+        "url": "https://github.com/CrumbleCode/vice-wars/releases/download/v1.0.0/ViceWars-1.0.0.zip",
+        "sha256": "fe49b489fe18630fae6405f0b82c3cdb7d25454d33bc382e44f861017ae0a0c0",
+        "size": 1005796
+      },
+      "builds": {
+        "larpcity": "works",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "mods/TurfWar.asi",
+          "to": "{mods}/"
+        },
+        {
+          "from": "mods/TurfWar/**",
+          "to": "{mods}/TurfWar/"
+        }
+      ],
+      "keep_on_update": [
+        "{mods}/TurfWar.ini"
+      ],
+      "changelog": {
+        "en": "The big one. The gangs on the game's own map, big and small, each with its colour and badge. 187 turfs on real places of the city. Talk to shopkeepers, rival lookouts and your crew through the game's prompts. Roots for turfs you hold, hold-ups of the game's shops, hits from gangs that hate you, and Key Lento as the place to learn. The menu key is Delete now, and you can pick any key in the menu. Needs VISE 0.9.0 or newer, turned on. Played on LarpMoreBetter 0.7.0. Saves carry over.",
+        "nl": "De grote. De bendes op de kaart van het spel zelf, groot en klein, elk met een kleur en badge. 187 turfs op echte plekken in de stad. Praat met winkeliers, wachten van rivalen en je crew via de prompts van het spel. Wortels voor turfs die je houdt, overvallen op de winkels van het spel, hits van bendes die je haten, en Key Lento als plek om te leren. De menutoets is nu Delete, en je kan elke toets kiezen in het menu. Heeft VISE 0.9.0 of nieuwer nodig, aangezet. Gespeeld op LarpMoreBetter 0.7.0. Saves blijven werken."
       }
     }
   ]
