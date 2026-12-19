@@ -100,6 +100,38 @@
       "changelog": {
         "en": "Wheel Bridge 0.6.1-beta adds multi-device shifter and handbrake support and makes the speedometer hide when it would otherwise remain frozen or distract from the game.\n\n## New\n\n- Read up to three shifter or handbrake devices at once. This allows a wheel, separate pedals, shifter, and separate handbrake to be connected together.\n- Detect a separate handbrake automatically, with menu options to select its device and axis when needed.\n- Preserve stable button-number ranges for each shifter or handbrake device.\n- Detect shifters and handbrakes plugged in after the game starts, and rediscover them after disconnects.\n- Fade the speedometer during loading screens and when the phone is out; optional"
       }
+    },
+    {
+      "version": "0.8.0-beta",
+      "released": "2026-12-19",
+      "asset": {
+        "url": "https://github.com/maruyamajin/wheel-bridge/releases/download/0.8.0-beta/WheelBridge-0.8.0-beta.zip",
+        "sha256": "03c283c977c267240fef282348e8348399389237677075db93c5ce74edfd20bc",
+        "size": 5712626
+      },
+      "builds": {
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "WheelBridge-0.8.0-beta/WheelBridge.asi",
+          "to": "{mods}/"
+        },
+        {
+          "from": "WheelBridge-0.8.0-beta/WheelBridge.ini",
+          "to": "{mods}/"
+        },
+        {
+          "from": "WheelBridge-0.8.0-beta/WheelBridge/**",
+          "to": "{mods}/WheelBridge/"
+        }
+      ],
+      "keep_on_update": [
+        "{mods}/WheelBridge.ini"
+      ],
+      "changelog": {
+        "en": "### Tyre force feedback: the game's own tyre data (new, on by default) biggest update.\r\nWheel Bridge now reads each tyre's real forces from the game: sideways and braking force, the weight on it, and its wheel speed. The wheel gets heavier as the front tyres work, goes light at their grip limit (understeer) or when they lock, and gets heavier under braking. Lock-up judders the rim; wheelspin gives a short rumble. Each car's grip is learned as you drive. Prefer the old feel? Force feedback > Tyre force feedback off. Telemetry > Tyres shows each tyre's grip live. It's new, so tell us how it feel"
+      }
     }
   ]
 }
