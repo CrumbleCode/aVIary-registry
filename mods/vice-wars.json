@@ -217,6 +217,36 @@
         "en": "The big one. The gangs on the game's own map, big and small, each with its colour and badge. 187 turfs on real places of the city. Talk to shopkeepers, rival lookouts and your crew through the game's prompts. Roots for turfs you hold, hold-ups of the game's shops, hits from gangs that hate you, and Key Lento as the place to learn. The menu key is Delete now, and you can pick any key in the menu. Needs VISE 0.9.0 or newer, turned on. Played on LarpMoreBetter 0.7.0. Saves carry over.",
         "nl": "De grote. De bendes op de kaart van het spel zelf, groot en klein, elk met een kleur en badge. 187 turfs op echte plekken in de stad. Praat met winkeliers, wachten van rivalen en je crew via de prompts van het spel. Wortels voor turfs die je houdt, overvallen op de winkels van het spel, hits van bendes die je haten, en Key Lento als plek om te leren. De menutoets is nu Delete, en je kan elke toets kiezen in het menu. Heeft VISE 0.9.0 of nieuwer nodig, aangezet. Gespeeld op LarpMoreBetter 0.7.0. Saves blijven werken."
       }
+    },
+    {
+      "version": "1.0.1",
+      "released": "2026-12-19",
+      "asset": {
+        "url": "https://github.com/CrumbleCode/vice-wars/releases/download/v1.0.1/ViceWars-1.0.1.zip",
+        "sha256": "a3c9b7ab6c98430e422ee66d2aaa3e1c5d9a6997109a60b0b1fb266ca6b163ae",
+        "size": 1009872
+      },
+      "builds": {
+        "larpcity": "works",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "mods/TurfWar.asi",
+          "to": "{mods}/"
+        },
+        {
+          "from": "mods/TurfWar/**",
+          "to": "{mods}/TurfWar/"
+        }
+      ],
+      "keep_on_update": [
+        "{mods}/TurfWar.ini"
+      ],
+      "changelog": {
+        "en": "A fix for saves from 0.7 and before. Turfs of yours that the new map no longer has become the nearest new turf, stash and all, so you keep as many as you had. An older TurfWar.ini without a menu key keeps F11.",
+        "nl": "Een fix voor saves van 0.7 en ouder. Turfs van jou die niet meer op de nieuwe kaart staan, worden de dichtstbijzijnde nieuwe turf, met hun geld, zodat je er evenveel houdt. Een oudere TurfWar.ini zonder menutoets houdt F11."
+      }
     }
   ]
 }
