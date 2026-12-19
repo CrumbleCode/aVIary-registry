@@ -123,6 +123,34 @@
       "changelog": {
         "en": "For GTA VI build 1.0.2.1 (Xbox Series) with ViceHook. Developed on vodka.\n\n**New**\n- **Radio on or off from the controller:** B on the open wheel (`PadPower`), as the middle mouse button does.\n- **PlayStation button icons:** the controls show Cross, Circle, Square, Triangle, L1 and so on with a DualSense or DualShock. `PadStyle` (Controller Buttons in the menus) sets it by hand: `auto`, `xbox` or `playstation`.\n- **The Sniper of La Perle** on the On Demand page: the album plays like a podcast, with the song it's at and a bar for the whole album.\n- **A bar for each song on mix stations:** Worldwide FM and The Vault Radio play one long mix; the seek bar now follows the song in it.\n- **A color "
       }
+    },
+    {
+      "version": "0.11.0",
+      "released": "2026-12-18",
+      "asset": {
+        "url": "https://github.com/qub3d2/gta6-radio-wheel/releases/download/v0.11.0/RadioWheel-v0.11.0.zip",
+        "sha256": "ebf1c9814bd1ef91196612efb5a3f92af025f3ddee03ea5defb2d649fc2c0975",
+        "size": 379146
+      },
+      "builds": {
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "mods/RadioWheel.asi",
+          "to": "{mods}/"
+        },
+        {
+          "from": "mods/RadioWheel/**",
+          "to": "{mods}/RadioWheel/"
+        }
+      ],
+      "keep_on_update": [
+        "{mods}/RadioWheel.ini"
+      ],
+      "changelog": {
+        "en": "For GTA VI build 1.0.2.1 (Xbox Series) with ViceHook. Developed on vodka.\n\n**New**\n- **Works with [Kerosene](https://github.com/ACDevkit/Kerosene):** the wheel runs on Kerosene's ViceHook as it is, and all its settings, looks and stations are in Kerosene's menu under **Addons > Radio Wheel**. Show the Wheel there keeps the wheel on screen while you change things.\n- **Favorites and your own order:** star stations to get a page of just those, drag stations around the ring, and hide the ones you never play.\n- **Radio on with the engine off:** a middle click on the open wheel turns the radio on or off, also in a car that isn't running.\n- **Controls on screen, as icons:** keys, mouse buttons and "
+      }
     }
   ]
 }

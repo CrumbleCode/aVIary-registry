@@ -1806,6 +1806,227 @@
       "changelog": {
         "en": "![Leonida Voices](https://raw.githubusercontent.com/ssyst3mfr/leonida-voices/v1.3.1/docs/images/cover.png)\n\n**Fixed the French controller freeze reported in [#3](https://github.com/ssyst3mfr/leonida-voices/issues/3).** Thanks to @bruno32600 for finding the cause. The plugin now selects each button label directly. Y / Triangle works on its own and in combinations without repeatedly translating the same word.\n\n**Upgrading from v1.3.0** — Close the game, download **LeonidaVoices-v1.3.1.zip** below and replace only `mods/LeonidaVoices.asi`. Keep your settings, memories, ViceHook and voice service. No model downloads are needed.\n\n**En français** — La version 1.3.1 corrige le blocage quand un racc"
       }
+    },
+    {
+      "version": "1.4.0",
+      "released": "2026-12-19",
+      "asset": {
+        "url": "https://github.com/ssyst3mfr/leonida-voices/releases/download/v1.4.0/LeonidaVoices-v1.4.0.zip",
+        "sha256": "654871feba25f276337a2e0efdf21374c889aa3d9966aef4f6271e984751d826",
+        "size": 1343854
+      },
+      "builds": {
+        "darner": "untested",
+        "larpcity": "untested",
+        "victory": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "mods/**",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [],
+      "extras": [
+        {
+          "id": "local-voices",
+          "label": {
+            "en": "Local voices",
+            "nl": "Lokale stemmen"
+          },
+          "about": {
+            "en": "Whisper turns your voice into text and Qwen3-TTS speaks each NPC with an accent, on your own graphics card: faster, no daily voice limit, and needed for Groq. Needs an NVIDIA card (RTX 20 series or newer, about 5 GB of free video memory while you play) and a recent driver. aVIary installs Python 3.12, PyTorch and the voice packages (each one pinned and checked) and four backup Piper voices. The first time the game starts, the service downloads Whisper and Qwen3-TTS (about 4 GB) into the same folder. Then pick F3 → Voice engine → Local (PC) if it is not chosen already.",
+            "nl": "Whisper zet je stem om in tekst en Qwen3-TTS laat elke NPC met een accent praten, op je eigen grafische kaart: sneller, zonder daglimiet voor stemmen, en nodig voor Groq. Vraagt een NVIDIA-kaart (RTX 20-reeks of nieuwer, ongeveer 5 GB vrij videogeheugen tijdens het spelen) en een recente driver. aVIary installeert Python 3.12, PyTorch en de stempakketten (elk vastgezet en gecontroleerd) en vier reservestemmen van Piper. De eerste keer dat het spel start, downloadt de service Whisper en Qwen3-TTS (ongeveer 4 GB) in dezelfde map. Kies daarna F3 → Voice engine → Local (PC) als dat nog niet zo staat."
+          },
+          "disk_mb": 10240,
+          "copy": [
+            {
+              "from": "{mods}/LeonidaVoices/service/server.py",
+              "to": "server.py"
+            },
+            {
+              "from": "{mods}/LeonidaVoices/service/fastloop.py",
+              "to": "fastloop.py"
+            }
+          ],
+          "python": {
+            "version": "3.12",
+            "venv": "venv",
+            "groups": [
+              {
+                "index": "https://download.pytorch.org/whl/cu128",
+                "packages": [
+                  "torch==2.11.0+cu128 --hash=sha256:7c78215c3af4f62e63f2b2e360f1722fc719b0853c7ac22666483d9810613a4c",
+                  "torchaudio==2.11.0+cu128 --hash=sha256:e0203d44b6dcf4c59f2ce38f997616e663b2a23a9e0b20ebb90ea0c787b5e86a"
+                ]
+              },
+              {
+                "index": "https://pypi.org/simple",
+                "packages": [
+                  "accelerate==1.12.0 --hash=sha256:3e2091cd341423207e2f084a6654b1efcd250dc326f2a37d6dde446e07cabb11",
+                  "annotated-doc==0.0.7 --hash=sha256:6bc31bbbec6dfaaedc1676dbc11dbda96fe22a2b5c400e9ebad113fec44a9dc6",
+                  "annotated-types==0.8.0 --hash=sha256:f072f4d804ea359e4eaf198b1af7a8b0943881a87f31bb764f8bf219bb9419e0",
+                  "anyio==4.16.0 --hash=sha256:c66ae634e0b8228396b801741beb3294326d4b6102f7bba4041c0dfb58c29026",
+                  "brotli==1.2.1 --hash=sha256:f5342b8256476554b4045db8b7bf4dc4044d0405485f220f0cd80764bc0d7faf",
+                  "certifi==2026.11.20 --hash=sha256:7422df25243767b9877031a2248cb14d09ddac9beee846f4cef3d5c9191d488f",
+                  "cffi==2.1.1 --hash=sha256:f53e442b08449d42821fa4a4fba000095af9f62742a500f978a9f557ec44339a",
+                  "charset-normalizer==3.5.3 --hash=sha256:40b2ba91f0851aa864994b3c7022e4d96d09026717e6a72e44410d6fb3a74a13 --hash=sha256:a5a7e0326566759f9a7bc44f4b9a179cc40a297e09e759b0bc7c848c06347527 --hash=sha256:96e268b0cbda016ac519513294fcd17032264085b600abaac58b93049477e132",
+                  "click==8.5.1 --hash=sha256:8bb5376d2006950386f8c6427613334a2acadc5f559cb80e638d00b4df957e37",
+                  "cloudpickle==3.1.3 --hash=sha256:1654f4f18e416447210a63c5c25a135d65a292156aa5fa519dfa4baf7726dddb",
+                  "colorama==0.4.6 --hash=sha256:4f1d9991f5acc0ca119f9d443620b77f9d6b33703e51011c16baf57afb285fc6",
+                  "decorator==5.3.2 --hash=sha256:d3fb2a434ac31e231d14175ecbda823d83f26b7e45270cd7cd4d0350264b79e2",
+                  "einops==0.8.2 --hash=sha256:54058201ac7087911181bfec4af6091bb59380360f069276601256a76af08193",
+                  "fastapi==0.168.0 --hash=sha256:9f16e57ab409c564c4e344bc40630150a37777f68166e83cac170ec23617bc98",
+                  "faster-qwen3-tts==0.5.4 --hash=sha256:714bfb6d0a70fac177eac48b0a750e04bd597ab9aa86d35c4271aa15d0d1b716",
+                  "filelock==4.5.3 --hash=sha256:06886998a31a109eba424856c325ba935bc3a3d4c78e902b64a0179780f33ea9",
+                  "flatbuffers==26.12.11 --hash=sha256:d66fbef33012bcb895eed8254f91ced8c3d5ef4ed6019ae3fe96195edd53e6b3",
+                  "fsspec==2026.9.0 --hash=sha256:8dd6e646e99ea382bd85f97a45e6b526a442d79423a7dc673f1e2756d05fcb5f",
+                  "gradio==6.33.0 --hash=sha256:134f4a25013b61561073601007dfebcf8c2a9c9ada1c5051d496c81cae591208",
+                  "gradio-client==2.7.2 --hash=sha256:12c9d2d940df28eb8dce58eef61f5e808265ad87bbbca53704d1330aa701e5e2",
+                  "groovy==0.1.2 --hash=sha256:7f7975bab18c729a257a8b1ae9dcd70b7cafb1720481beae47719af57c35fa64",
+                  "h11==0.16.0 --hash=sha256:63cf8bbe7522de3bf65932fda1d9c2772064ffb3dae62d55932da54b31cb6c86",
+                  "hf-gradio==0.4.1 --hash=sha256:76b8cb8be6abe62d74c1ad2d35b42f0629db89aa9e1a8d033cecfe7c856eeab3",
+                  "hf-xet==1.8.2 --hash=sha256:314b8ad7f03acfa754cbe42f4e3776da9b5f5e53ee833a5de529ed098cceaaa2",
+                  "httpcore==1.0.9 --hash=sha256:2d400746a40668fc9dec9810239072b40b4484b640a8c38fd654a024c7a1bf55",
+                  "httpx==0.29.0 --hash=sha256:6734dcf742ced6e8018e45d3f9f7728975b6b3e1085a24f3e2c056069d858bd1",
+                  "huggingface-hub==1.33.0 --hash=sha256:04e434b06e100eddbce9a6e817d72693a7884b10a79bd67ab48080d5c07eb899",
+                  "idna==3.22 --hash=sha256:31a31af1332d71003834bba75d6ace36b5c68932a27e803d745d3fb0e78988e4",
+                  "jinja2==3.1.6 --hash=sha256:85ece4451f492d0c13c5dd7c13a64681a86afae63a5f347908daf103ce6d2f67",
+                  "joblib==1.6.0 --hash=sha256:3dbbf9f6e4b592a2357b854608e980fe6390d131d7a82f011a377ef2ebef7aba",
+                  "lazy-loader==0.6 --hash=sha256:77253be3391b06124a0e16105bd663b6c54470af1a9ca8e1cf026f38d58ed056",
+                  "librosa==1.0.1 --hash=sha256:bc26f947ca08307c5ff116b219560372aa340213d7f3cc2cf1f3f02b4e251147",
+                  "llvmlite==0.50.0 --hash=sha256:c20595cc3a76e3c85140fdafbf9246c732ddf8e0e646ba2f4e4881f87567300d",
+                  "markdown-it-py==4.3.0 --hash=sha256:7aa1511a46c39138de78d9eba92ce47e63124d8003fc98b3a351909e04239efa",
+                  "markupsafe==3.0.4 --hash=sha256:11935df9bf455ed0c04eb87bcd720f02b1fe5e02128a9430f23aed6f93336fc7",
+                  "mdurl==0.1.2 --hash=sha256:84008a41e51615a49fc9966191ff91509e3c40b939176e643fd50a5c2196b8f8",
+                  "mpmath==1.3.0 --hash=sha256:a0b2b9fe80bbcd81a6647ff13108738cfb482d481d826cc0e02f5b35e5c88d2c",
+                  "msgpack==1.2.4 --hash=sha256:6e38b123681df22373d545520f54bbeddc4706d9235a1161061f12bd6648497d",
+                  "narwhals==2.31.0 --hash=sha256:0c24d825592f8dee23e9fc869d7a129456481f6e7708def3091d04f68efafde6",
+                  "networkx==3.7 --hash=sha256:e3fd2c13a7814cee3746340d8d7f8598a67f16a58bf47fb7f8793fab6efca1b0",
+                  "numba==0.68.1 --hash=sha256:6d115039768cc2eb3cc99b32355ca507e1bbc653eca5492c83ab6399f218df27",
+                  "numpy==2.5.5 --hash=sha256:919eb420662b0b4ba34889df503f3d5329775b0c1d5f7e5f5af4fba8315b1e30",
+                  "onnxruntime==1.32.0 --hash=sha256:efe7456952c243a05a53d5b8732953625144642c2f3989094277f6217f0c0c40",
+                  "opentelemetry-api==1.46.1 --hash=sha256:d1250d198381c8e55dc42239e073a9c413cd4149281419971ab766f9e8e2e4b5",
+                  "orjson==3.13.0 --hash=sha256:b571236d8393edcd3236e07423f762bfcf571f852aad667a3bce9e7b755e0790",
+                  "packaging==26.4 --hash=sha256:81383611a09c1bc0b08b76e0fd5829d7c6824c65b27a6aee339da133f4233ea2",
+                  "pandas==3.1.2 --hash=sha256:32a1b598e148b8c1ea028f3dc1324dd0d8f4d2850e968151638edf6efd31c276",
+                  "pathvalidate==3.3.1 --hash=sha256:5263baab691f8e1af96092fa5137ee17df5bdfbd6cff1fcac4d6ef4bc2e1735f",
+                  "pillow==13.0.0 --hash=sha256:ff3fe9eb621fbb9db4c4be33ab946f6bac5f98ab50ca8d3260503653656c961b",
+                  "piper-tts==1.9.1 --hash=sha256:0bd30481bbdddb5f1f4744986fed02951e73b994c03685070dd0f379f8525e54",
+                  "platformdirs==4.14.10 --hash=sha256:07e98f10d92bf06a67da3ed7c0ddaf972b44d2325294e42e63bf7ac56eb98207",
+                  "pooch==1.9.0 --hash=sha256:f265597baa9f760d25ceb29d0beb8186c243d6607b0f60b83ecf14078dbc703b",
+                  "protobuf==7.37.0 --hash=sha256:ede61b5c93df06bbb412067ea5b07cd150e1eddafe368a4434186947a4ae4522 --hash=sha256:34913c332e903b77d163aa93648243d050ad93687dae8fdd4ea88a0a88911e6f",
+                  "psutil==7.2.2 --hash=sha256:eb7e81434c8d223ec4a219b5fc1c47d0417b12be7ea866e24fb5ad6e84b3d988",
+                  "pycparser==3.12 --hash=sha256:a076f3f489b39b43ed13563a1dafe42447445bec2e294154ec5c57fcdda4c85e",
+                  "pydantic==2.14.4 --hash=sha256:653a2ad9f6d8858529c77c72717d0ea991d6c6837fe683246b2f4b2bbfc3fadc",
+                  "pydantic-core==2.50.5 --hash=sha256:baa107902f8e38011a5f79836d905eb6bfaac1d4b0bd09fc86509b711d0b09c8",
+                  "pydub==0.25.1 --hash=sha256:65617e33033874b59d87db603aa1ed450633288aefead953b30bded59cb599a6",
+                  "pygments==2.21.0 --hash=sha256:2363c69b61c4a97c838da3b130dcd6468f4848992b21a82f2a63ec34377137d9",
+                  "python-dateutil==4.0.0 --hash=sha256:a5e246f79eb80475e691bf93862cead98decd8a498cf53ba0516fcdc0f50dc1c",
+                  "python-multipart==0.0.34 --hash=sha256:ebacd224bd686eee2f9aa1066a657affe07435a185834e05e5235e2e59173e91",
+                  "pytz==2026.6 --hash=sha256:7fed3fee8fd6bd4a2b7b75a8d56021d0624127bf69bd5691f115db929ac570b3",
+                  "pyyaml==6.0.4 --hash=sha256:131d11bd9b60d705a6388366d77ed67850995a4d2be85fe149785a257c17e531",
+                  "qwen-tts-hf==0.1.1.post1 --hash=sha256:ed5b7aae64cf795243369fb5226173f459a45689ea86db1c6d3eb14fc0c2c01d",
+                  "regex==2026.12.10 --hash=sha256:9c62b0cedc9fbb00e25db50576b3ed85e867eaad02c2f1ffad87e1f889b9aa85",
+                  "requests==2.34.2 --hash=sha256:2a0d60c172f83ac6ab31e4554906c0f3b3588d37b5cb939b1c061f4907e278e0",
+                  "rich==15.0.0 --hash=sha256:33bd4ef74232fb73fe9279a257718407f169c09b78a87ad3d296f548e27de0bb",
+                  "safehttpx==0.1.7 --hash=sha256:c4f4a162db6993464d7ca3d7cc4af0ffc6515a606dfd220b9f82c6945d869cde",
+                  "safetensors==0.8.0 --hash=sha256:096ec1a98435df7beb08853bb5aa9081a84f23d0adc67ed1a0a10550f608373f",
+                  "scikit-learn==1.10.0 --hash=sha256:3b5d917bf6bb63e5734b090b9a6b24ff686d04a220888c8de9e0dcf4c9af956e",
+                  "scipy==1.18.1 --hash=sha256:5e4d44984abc0020154ea81b247adeddcc3ac5527b975ff798bd1ba0adc513c2",
+                  "semantic-version==2.10.0 --hash=sha256:de78a3b8e0feda74cabc54aab2da702113e33ac9d9eb9d2389bcf1f58b7d9177",
+                  "setuptools==81.0.0 --hash=sha256:fdd925d5c5d9f62e4b74b30d6dd7828ce236fd6ed998a08d81de62ce5a6310d6",
+                  "shellingham==1.5.4 --hash=sha256:7ecfff8f2fd72616f7481040475a65b2bf8af90a56c89140852d1120324e8686",
+                  "soundfile==0.14.0 --hash=sha256:8ba81ae3a89fd5ab3bef8a8eb481fbbe794e806309675a89b4df48b8d31908a8 --hash=sha256:299491d3499460fb1b74bb4bd78b57ffc2d243a5fafa7b6ec1b264875c78453e",
+                  "sox==1.4.1 --hash=sha256:2458c8e71e229e7fb1a088874ad07906e0aedfb2874a6c4f0430efd6e7587129",
+                  "soxr==1.2.0 --hash=sha256:a1e43e0fef9b87e58eddf4b760b0b3d5c23a58e29bf2a16b72f6b0b8880ec02c",
+                  "starlette==1.10.0 --hash=sha256:478c0ab3b4ced6e82719849c118fa406f0278a3499c1a898cd15cd31bdc38ce4",
+                  "sympy==1.14.0 --hash=sha256:e091cc3e99d2141a0ba2847328f5479b05d94a6635cb96148ccb3f34671bd8f5",
+                  "threadpoolctl==3.8.0 --hash=sha256:f1b49c82704d50f13ffae019c727b0fa4f6791a58f48f06a09c45face1be66da",
+                  "tokenizers==0.22.2 --hash=sha256:c9ea31edff2968b44a88f97d784c2f16dc0729b8b143ed004699ebca91f05c48",
+                  "tomlkit==0.14.0 --hash=sha256:592064ed85b40fa213469f81ac584f67a4f2992509a7c3ea2d632208623a3680",
+                  "tqdm==4.70.1 --hash=sha256:c293e525e6fef9c20e8728fd4612df02a0aa31bb5fe91ecd93e123b1b7bffa73",
+                  "transformers==5.15.1 --hash=sha256:b7cdf238ff583e3a58dbc7fa34da1aaf091ce063141f65a30538160bd5afe93f",
+                  "typer==0.29.3 --hash=sha256:1fd37275046faecc86caa2e0e313978c10db71533fc0fe1a48f4e03a60efc23c",
+                  "typing-extensions==4.16.0 --hash=sha256:481caa481374e813c1b176ada14e97f1f67a4539ce9cfeb3f350d78d6370c2e8",
+                  "typing-inspection==0.4.5 --hash=sha256:bc210535442b39e1bf2805e0c7a17dfd6a4ace760c84c7f7d16245d23a6b1c39",
+                  "tzdata==2026.6 --hash=sha256:0a10eec6e13ef16b627fabed9a5f2ba61a62b1c67f327305f4e7e412a70b4aec",
+                  "urllib3==2.8.0 --hash=sha256:0cf3cae568d36aa9576b28dfb35f11328f1cb974ca7647d9475ebb86c75ac6e3",
+                  "uvicorn==0.56.0 --hash=sha256:978b4f27e7959078085df9213cc290aa1e3eb03de47dbee9dc3522dbd861827d"
+                ]
+              }
+            ]
+          },
+          "files": [
+            {
+              "url": "https://huggingface.co/rhasspy/piper-voices/resolve/8906ee338f2b6ae9049217f711d93875525f4eb6/fr/fr_FR/tom/medium/fr_FR-tom-medium.onnx",
+              "sha256": "bf65074ccdeeeeaa832e75edb1c0a513c01c9a972bdf085ff8a6e71ea234fd41",
+              "size": 63511038,
+              "to": "piper/fr_FR-tom-medium.onnx"
+            },
+            {
+              "url": "https://huggingface.co/rhasspy/piper-voices/resolve/8906ee338f2b6ae9049217f711d93875525f4eb6/fr/fr_FR/tom/medium/fr_FR-tom-medium.onnx.json",
+              "sha256": "2f7f885ad5a0aad802e3cc24e4f57239febdcb142b4876de5d238094674361cc",
+              "size": 4959,
+              "to": "piper/fr_FR-tom-medium.onnx.json"
+            },
+            {
+              "url": "https://huggingface.co/rhasspy/piper-voices/resolve/8906ee338f2b6ae9049217f711d93875525f4eb6/fr/fr_FR/siwis/medium/fr_FR-siwis-medium.onnx",
+              "sha256": "b1d946fd68d0347155fa59bce0a018924abbef3c1561181db45ca463d83963ef",
+              "size": 63221984,
+              "to": "piper/fr_FR-siwis-medium.onnx"
+            },
+            {
+              "url": "https://huggingface.co/rhasspy/piper-voices/resolve/8906ee338f2b6ae9049217f711d93875525f4eb6/fr/fr_FR/siwis/medium/fr_FR-siwis-medium.onnx.json",
+              "sha256": "3b3efdbcdcae930c40d8255527170ec5c87bf05e510b67f53d75fd028df40f43",
+              "size": 6369,
+              "to": "piper/fr_FR-siwis-medium.onnx.json"
+            },
+            {
+              "url": "https://huggingface.co/rhasspy/piper-voices/resolve/8906ee338f2b6ae9049217f711d93875525f4eb6/en/en_US/ryan/medium/en_US-ryan-medium.onnx",
+              "sha256": "33b53106e049f68a51f014e4fa10bf5a04e0f7d6668692dc05228cc4554c1d71",
+              "size": 63221984,
+              "to": "piper/en_US-ryan-medium.onnx"
+            },
+            {
+              "url": "https://huggingface.co/rhasspy/piper-voices/resolve/8906ee338f2b6ae9049217f711d93875525f4eb6/en/en_US/ryan/medium/en_US-ryan-medium.onnx.json",
+              "sha256": "d29061675e660113d51f81650e922134d94cab750271f9ce2bcb05121f925a60",
+              "size": 6382,
+              "to": "piper/en_US-ryan-medium.onnx.json"
+            },
+            {
+              "url": "https://huggingface.co/rhasspy/piper-voices/resolve/8906ee338f2b6ae9049217f711d93875525f4eb6/en/en_US/amy/medium/en_US-amy-medium.onnx",
+              "sha256": "cf9ccdec59f05adee47173f6fb4d89e8b0c5f30c178748d2572fe4efd1d2724c",
+              "size": 63221984,
+              "to": "piper/en_US-amy-medium.onnx"
+            },
+            {
+              "url": "https://huggingface.co/rhasspy/piper-voices/resolve/8906ee338f2b6ae9049217f711d93875525f4eb6/en/en_US/amy/medium/en_US-amy-medium.onnx.json",
+              "sha256": "27490c2197e3e7b566b051fc0b1dae21200e72b44c209731419effdbbe0789e5",
+              "size": 6289,
+              "to": "piper/en_US-amy-medium.onnx.json"
+            }
+          ],
+          "ini": [
+            {
+              "file": "{mods}/LeonidaVoices.ini",
+              "section": "voice",
+              "key": "engine",
+              "value": "local"
+            },
+            {
+              "file": "{mods}/LeonidaVoices.ini",
+              "section": "local",
+              "key": "home",
+              "value": "{extra}"
+            }
+          ]
+        }
+      ],
+      "changelog": {
+        "en": "![Leonida Voices](https://raw.githubusercontent.com/ssyst3mfr/leonida-voices/v1.4.0/docs/images/cover.png)\n\n**New: Turkish.** NPCs can now talk to you in Turkish. Thanks to @tarikkemalyanik for the full translation in [#5](https://github.com/ssyst3mfr/leonida-voices/pull/5).\n\n- Press **F3** → **NPC language** → **← →** (English → French → Turkish), or set `language=tr` under `[general]` in `LeonidaVoices.ini`.\n- The menu, help, notifications and contacts are in Turkish, and NPCs answer in spoken street-style Turkish.\n- Turkish accent voices are made with Gemini (`tr-TR`) and kept in a new `[voices_tr]` section.\n- The local voice engine (Qwen3-TTS) has no Turkish, so with **Local (PC)** selected Turkish uses Gemini voices and says so.\n- English and French are unchanged.\n\n**Upgrading from v1.3.x** — Close the game, download **LeonidaVoices-v1.4.0.zip** below and replace `mods/LeonidaVoices.asi`. If you use the local voice service, also replace `mods/LeonidaVoices/service/server.py`. Your settings, memories and voices are kept.\n\n**En français** — La version 1.4.0 ajoute le turc (F3 → NPC language). Ferme le jeu et remplace `mods/LeonidaVoices.asi` (et `service/server.py` si tu utilises les voix locales). Le français et l'anglais ne changent pas.\n\nThe plugin compiles. In-game confirmation of the Turkish mode is still pending.\n\nSHA-256: `654871feba25f276337a2e0efdf21374c889aa3d9966aef4f6271e984751d826`\n\n[First installation](https://github.com/ssyst3mfr/leonida-voices/blob/v1.4.0/README.md#installation) · [Guide français](https://github.com/ssyst3mfr/leonida-voices/blob/v1.4.0/README.fr.md)"
+      }
     }
   ]
 }

@@ -125,6 +125,29 @@
       "changelog": {
         "en": "# Beyond Signatures\r\n\r\n*Built to adapt. Designed to last.*\r\n\r\nIntroducing **MAR 2.0 — Adaptive Runtime Compatibility**, a new evolution of Meritline's runtime architecture designed to reduce reliance on rigid binary signatures.\r\n\r\n### What's new\r\n\r\n- Dynamic graphics function discovery.\r\n- Semantic function validation.\r\n- Automatic authorization of verified function bodies.\r\n- Improved resilience to port updates.\r\n- Restored native trophy icons on the latest Clancy build.\r\n- Automatic rejection of unverified graphics functions.\r\n- No additional configuration required.\r\n\r\n### Verified compatibility\r\n\r\nLARP · VODKA · Clancy · Goldkuste\r\n\r\n### Validation\r\n\r\n- 113/113 automated tests passed.\r\n- "
       }
+    },
+    {
+      "version": "1.6.1",
+      "released": "2026-12-18",
+      "asset": {
+        "url": "https://github.com/iamdopamine/Meritline/releases/download/v1.6.1/Achievements.dll",
+        "sha256": "9266216319207aa76782ecf179b7e5fb8429e861f577cbe8525c77b445b3779e",
+        "size": 22113792
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "Achievements.dll",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "**One runtime. Multiple ports.**\r\n\r\nMeritline 1.6.1 introduces the **Meritline Adaptive Runtime (MAR)**, a new architecture designed to make Meritline more adaptable across different PC runtimes.\r\n\r\n### What's New\r\n\r\n- Dynamic runtime discovery and adaptive compatibility validation.\r\n- Reduced dependency on port-specific executable layouts.\r\n- Improved native pause menu integration.\r\n- Adaptive native trophy rendering.\r\n- Independent capability validation.\r\n- Improved runtime diagnostics.\r\n\r\n### Verified Compatibility\r\n\r\nThe same Meritline build has been successfully tested on:\r\n\r\n- LARP\r\n- VODKA\r\n- Clancy\r\n- Goldkuste\r\n\r\nThe native Achievement Hub, trophy icons, controller navigation and vi"
+      }
     }
   ]
 }

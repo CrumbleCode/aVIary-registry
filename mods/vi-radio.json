@@ -110,6 +110,29 @@
       "changelog": {
         "en": "Bug fixes; the station icon is now built into the plugin."
       }
+    },
+    {
+      "version": "0.3.3",
+      "released": "2026-12-19",
+      "asset": {
+        "url": "https://github.com/c4k3ss/GTA-VI-Spotify-Radio/releases/download/v0.3.3/vi_radio.zip",
+        "sha256": "5c2dad7fb0f85a396c52df0cb9ade1db6d9668092d4ff58827868a24e534faaf",
+        "size": 513171
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "vi_radio.asi",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "Everything from the three v0.3.3 release candidates, now as the stable release. **If the station played quieter than the game's own stations, this is the release to get.**\r\n\r\n## What's new since v0.3.2\r\n\r\n**Fixes**\r\n- **Quieter station with the game below 100% in Windows' volume mixer** (#11, #19): the station was turned down twice, so it played quieter than the game's own stations. Now it's turned down once, by the same amount as the game.\r\n- **Quiet station on surround devices** (#11, #19): on 7.1 headsets and speakers (Logitech G733 and G560 among them), Windows turned Spotify down while folding its 8 channels into 2. The mod now takes Spotify's front left and right channels as they are. "
+      }
     }
   ]
 }

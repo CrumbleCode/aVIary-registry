@@ -146,6 +146,29 @@
       "changelog": {
         "en": "Lightbar 1.3.0: the light bar stays on in a crash.\n\n## What's new\n\n- **The light bar stays on the car.** In GTA VI a hard crash can knock the light bar off an emergency vehicle. Now the vehicle you drive can't have pieces broken off it, so the light bar stays where it is. Bumpers and other loose pieces stay on too, and the car still dents.\n- **One new setting** at the top of `lightbar.luau`:\n\n  | Setting | Default | What it does |\n  |---|---|---|\n  | `keep_lightbar` | `true` | `false` gives you the game's own breaking again. |\n\n## Install\n\nYou need GTA VI **1.0.2.1** on PC and **[VISE](https://github.com/letilav0/VISE) v0.9.0** or newer for `keep_lightbar` (with an older VISE everything else"
       }
+    },
+    {
+      "version": "1.4.0",
+      "released": "2026-12-19",
+      "asset": {
+        "url": "https://github.com/keiranross/lightbar/releases/download/v1.4.0/lightbar.luau",
+        "sha256": "50b0e0f1689d2a7fdbde46bdb531f1655cd76009f1bbc2254790ea522fecd267",
+        "size": 34482
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "lightbar.luau",
+          "to": "{exe}/scripts/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "Lightbar 1.4.0: park mode, an airhorn and an auto siren.\n\n## What's new\n\n- **Park mode.** Stop with your lights on and switch the engine off, or get out and leave the car standing: the lights stay on and the siren goes quiet. Drive off and the siren comes back.\n- **Airhorn.** With your lights on, **hold** the horn button (on the keyboard, your horn key) and you get the game's own emergency-vehicle horn for as long as you hold it. A quick tap still moves the siren stage on.\n- **Auto siren** (off by default). With the siren on, it goes quiet by itself when you slow down and sounds again when you speed up. The lights stay on.\n\n## Fixes\n\n- **No more siren out of nowhere.** When the game switched"
+      }
     }
   ]
 }

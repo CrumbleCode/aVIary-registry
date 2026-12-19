@@ -357,6 +357,33 @@
       "changelog": {
         "en": "# FasterMP 195\r\n\r\nOur biggest update yet: custom maps and models, server sounds, gestures, voice effects, new admin commands, a pile of scripting tools and about +7 fps online. 85+ pull requests from 13 people built it. **Servers should move to 195 too:** a server with `same_build` (the default) lets in only its own build, and games on an older build update themselves.\r\n\r\n## 🗺️ Maps and custom models\r\n- **Map files:** a server places objects and hides stock parts, the same in every player's game.\r\n- **Whole maps:** up to 32,768 objects per resource (131,072 in a game). Only the ones near you are placed, so a big map stays fast. We tested 60,000 objects over 8.5 km.\r\n- **Your own models (expe"
       }
+    },
+    {
+      "version": "p11.201",
+      "released": "2026-12-19",
+      "asset": {
+        "url": "https://github.com/traidy2222/FasterMP/releases/download/p11.201/sixm-mod-p11.zip",
+        "sha256": "10090a539220ce4fe82d163e5b7599e10845274868eec575f301d0141d3964c8",
+        "size": 13920522
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "sixm.dll",
+          "to": "{mods}/"
+        },
+        {
+          "from": "sixm_host.dll",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "## ⬇️ Which file do I download?\n\n**Playing (Windows):** download **`SixM-Windows-Launcher.zip`**, unzip it and run the launcher. It installs FasterMP into your game folder and keeps it updated. Then in game, press **F8** to find a server. That's all most people need.\n\n**Hosting a server:**\n- Windows: **`sixm-server-p11.zip`**, unzip and run `start.bat`\n- Linux: **`sixm-server-linux-x64.tar.gz`**, or the Docker image `ghcr.io/traidy2222/fastermp-server`\n- Guide: [HOSTING.md](https://github.com/traidy2222/FasterMP/blob/main/apps/sixm-server/HOSTING.md)\n\n**Installing by hand instead of the launcher:** `sixm-mod-p11.zip` has both DLLs (`sixm.dll` and `sixm_host.dll`) and where they go.\n\n**PS5 (j"
+      }
     }
   ]
 }

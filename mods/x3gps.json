@@ -82,6 +82,30 @@
       "changelog": {
         "en": "New setting to keep routes off highways: off, on a bicycle or scooter (the default), or always. The mod now makes x3gps.ini itself when you first change a setting."
       }
+    },
+    {
+      "version": "0.3.1",
+      "released": "2026-12-19",
+      "asset": {
+        "url": "https://github.com/Alexr03/x3GPS/releases/download/v0.3.1/x3GPS-v0.3.1.zip",
+        "sha256": "81a004c90ef140ba0114c356b982e47fbc9b932c37178c330da8ddc55f280363",
+        "size": 146605
+      },
+      "builds": {
+        "larpcity": "untested"
+      },
+      "install": [
+        {
+          "from": "x3GPS.dll",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [
+        "{mods}/x3gps.ini"
+      ],
+      "changelog": {
+        "en": "### Changed\r\n\r\n- **Ticks from ViceHook when it is loaded.** With `ViceHook.dll` in the game (ViceHook's own, or\r\n  the one VISE brings) x3GPS runs on its script thread and no longer detours natives for its\r\n  tick, which is where it got in the way of other mods. Without one it ticks as before.\r\n  `x3gps.log` says which. x3GPS still needs no script extender. Thanks to @Solilord (#2).\r\n- `x3gps.log` says so when x3GPS's own tick has not come within five minutes, and where the\r\n  game's natives were being called from instead.\r\n\r\n### Fixed\r\n\r\n- **No better side, minimap zoom or arrows beside VISE or ViceHook.** With a script extender in\r\n  the game x3GPS's own tick never came, so only the routin"
+      }
     }
   ]
 }
