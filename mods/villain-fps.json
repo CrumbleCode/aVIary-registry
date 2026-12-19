@@ -246,6 +246,32 @@
       "changelog": {
         "en": "## What's New in v1.2.15\n- **Manual 6 off in shop menus:** in mod shops and Pay 'n' Spray, Manual 6 steps aside: B, X and LB go straight to the shop menu (fixes a held B starting the hold-to-exit circle, thanks Drake) and the game's own gearbox runs. Manual mode comes back by itself when you leave the shop. B/X/LB also pass straight through while paused.\n\n## Install\n\n**Windows (VODKA / Tequila / Jaxe / LARP / GIMZZY):**\n1. Download `Villain-FPS-v1.2.15-VODKA-LARP-plugin-windows-x64.zip` (or the bare `villain_fps.dll`).\n2. Copy `villain_fps.dll` into your launcher's `mods\\` folder (beside `vodka.exe` / `larp.exe`, or **Mods -> Open folder** in the VODKA launcher). Do **not** replace your laun"
       }
+    },
+    {
+      "version": "1.2.16",
+      "released": "2026-12-19",
+      "asset": {
+        "url": "https://github.com/Villain-GH/Villain-FPS/releases/download/v1.2.16/villain_fps.dll",
+        "sha256": "9e242cc528c1113050d39e3d861cd8c0f51a9bd5a9672b98bcbabf704745ec27",
+        "size": 653312
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "villain_fps.dll",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [
+        "{mods}/villain_fps.ini",
+        "{mods}/fp-drivecam.ini"
+      ],
+      "changelog": {
+        "en": "## What's New in v1.2.16\n- **Clutch works again:** in v1.2.15, holding `LB` / `L1` for the clutch could open the weapon wheel instead (and `B` / `X` shifting could stop) while driving in some camera views. Manual 6 now only steps aside when the game is actually paused or a shop menu is open, and a clutch press that starts while driving stays the clutch until you let go. Thanks to Drake for the report.\n- **Want the weapon wheel in a car?** Switch to auto (`B + X`), or set `manual_clutch = off` (or another button such as `RB`) in `villain_fps.ini`.\n\n## Install\n\n**Windows (VODKA / Tequila / Jaxe / LARP / GIMZZY):**\n1. Download `Villain-FPS-v1.2.16-VODKA-LARP-plugin-windows-x64.zip` (or the bare"
+      }
     }
   ]
 }

@@ -180,6 +180,30 @@
       "changelog": {
         "en": "## Meteors in the game world\n\nOpen **F11 → FUN → Meteor Shower** outdoors and look toward the skyline. Each rock starts 110–145 m above the target, tumbles as it falls and lights up its path. A full descent lasts 6.2–7.5 seconds.\n\n- **Meteor Gun** and **Ember's flare** use the same in-game objects. Buildings can hide a falling rock and a rooftop can catch it before it reaches the street.\n- **Stop All** cancels queued strikes, extinguishes fires attached to the rocks and removes active rocks. Missing models cancel a strike before it can explode.\n- The six overlay images and the menu drawing pass have been removed. The models come from your local game files.\n\n### Install\nUse **MangoMenu-1.1.0-"
       }
+    },
+    {
+      "version": "1.1.0-beta.18",
+      "released": "2026-12-19",
+      "asset": {
+        "url": "https://github.com/Lorkydey/MangoMenu/releases/download/v1.1.0-beta.18/MangoMenu-1.1.0-beta.18-win64.zip",
+        "sha256": "fa3cb38132ff1875a36709ff9e556e905d6c076621974c27894e94e5a0fb1b9f",
+        "size": 12066243
+      },
+      "builds": {
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "mods/**",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [
+        "{mods}/MangoMenu/settings.ini"
+      ],
+      "changelog": {
+        "en": "For offline story mode on Windows x64 with VODKA, native mods and GTA VI Xbox Series build 1.0.2.1.\n\n## Equip the weapon you preview\n\n1. Open **F11 → Weapons → Modify in Store**. Choose a weapon and preview an attachment with **← / →**.\n2. Press **Enter** to keep a choice and move on to the next slot.\n3. Click **Apply** in the top right to equip the whole build, including the attachment currently highlighted. With a keyboard or controller, confirm the last part and select **Apply** in the list.\n\nMango requests the weapon if you don’t have it and waits until it’s in your hands. If the game replaces the weapon during pickup, Mango retries on the new one. The confirmation shows the weapon and p"
+      }
     }
   ]
 }
