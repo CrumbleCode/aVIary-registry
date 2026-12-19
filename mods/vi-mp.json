@@ -789,6 +789,10 @@
           "to": "{mods}/"
         },
         {
+          "from": "VI-MP-v0.3.5-windows-x64/vimp_stream.dll",
+          "to": "{mods}/"
+        },
+        {
           "from": "VI-MP-v0.3.5-windows-x64/vimp.exe",
           "to": "{mods}/",
           "program": true

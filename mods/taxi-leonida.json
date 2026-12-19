@@ -349,6 +349,10 @@
           "to": "{exe}/scripts/taxi_us/"
         },
         {
+          "from": "taxi_living/**",
+          "to": "{exe}/scripts/taxi_living/"
+        },
+        {
           "from": "taxi_fonts/**",
           "to": "{exe}/scripts/taxi_fonts/"
         },
