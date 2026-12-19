@@ -13,6 +13,10 @@
     "en": "Arrows on the road along your GPS route, for waypoints, missions and races.",
     "nl": "Pijlen op de weg langs je gps-route, voor routepunten, missies en races."
   },
+  "description": {
+    "en": "From 0.9.0 it runs on ViceHook alone; 0.8.0 still needs Kerosene.",
+    "nl": "Vanaf 0.9.0 werkt hij met alleen ViceHook; 0.8.0 heeft nog Kerosene nodig."
+  },
   "how_to_use": {
     "en": "Set a waypoint and drive. F11 opens its menu (0.9.0 and newer; before that it was in Kerosene's menu > Addons).",
     "nl": "Zet een routepunt en ga rijden. F11 opent het menu (vanaf 0.9.0; daarvoor zat het in het Kerosene-menu > Addons)."
@@ -74,10 +78,29 @@
       "changelog": {
         "en": "# Route Arrows 0.9.0 (test release)\n\nRoute Arrows is now a standalone mod. It no longer needs Kerosene or any other mod menu: it runs on\n[ViceHook](https://github.com/0x000NULL/vicehook) alone, starts with the game and brings its own menu.\n\n## What it is\n\nRoute Arrows lays the game's own race arrows on the road along your GPS route in GTA VI, so you can follow the route\nwithout watching the minimap.\n\n## What you need\n\n- GTA VI, Xbox Series title build 1794606036. It works with this one build only: on any other build it does not\n  start, and says why in its log.\n- ViceHook 0.2.0 or newer. One of the two downloads brings it.\n\n## Install\n\nThere are two downloads. Take the one that fits you.\n\n- "
       }
+    },
+    {
+      "version": "0.9.1",
+      "released": "2026-12-18",
+      "asset": {
+        "url": "https://github.com/SpysyWeeb/route-arrows/releases/download/v0.9.1/RouteArrows-0.9.1.zip",
+        "sha256": "49b323bb31b33f9e42b7848400823aa1892a9d26fcf01b6d66941d759e35996b",
+        "size": 176060
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "RouteArrows.asi",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "# Route Arrows 0.9.1 (test release)\n\nRoute Arrows lays the game's own race arrows on the road along your GPS route in GTA VI, so you can follow the route\nwithout watching the minimap. It runs on [ViceHook](https://github.com/0x000NULL/vicehook) alone and needs no other\nmod.\n\n## The frame rate on Windows\n\nA user on Windows reported a large loss of frame rate with 0.9.0, even with no route set. The likely cause: the\nplugin asked Windows about the game's memory several times on every frame. 0.9.1 checks each part of that memory\nonce and keeps the answer.\n\nThis change was driven in the game with no fault, but not yet on Windows, so whether it ends the loss is not known.\nIf you had the loss, plea"
+      }
     }
-  ],
-  "description": {
-    "en": "From 0.9.0 it runs on ViceHook alone; 0.8.0 still needs Kerosene.",
-    "nl": "Vanaf 0.9.0 werkt hij met alleen ViceHook; 0.8.0 heeft nog Kerosene nodig."
-  }
+  ]
 }

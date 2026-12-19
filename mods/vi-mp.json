@@ -766,6 +766,67 @@
       "changelog": {
         "en": "A fix release for **0.3.3**: its check of the game's program files put out players whose game was clean. Both the **Stable** and **Beta** update channels get this version; it brings everything from `0.3.4-beta.1` through `0.3.4-beta.3`.\r\n\r\n**Server owners on 0.3.3: update.** A server of 0.3.3 puts players out with \"Game files not allowed\" a moment after they join.\r\n\r\nA server of this version lets in `0.3.4` or newer by default (`vimp_min_client_version`), so players are asked to update; `set vimp_min_client_version 0.3.3` in `server.cfg` lets the previous version in.\r\n\r\nSee `README-RELEASE.txt` in the zip to install and play.\r\n\r\n## Nobody is put out for their game files for now (#222, #223)\r"
       }
+    },
+    {
+      "version": "0.3.5",
+      "released": "2026-12-19",
+      "asset": {
+        "url": "https://github.com/VI-MP/VI-MP/releases/download/v0.3.5/VI-MP-v0.3.5-windows-x64.zip",
+        "sha256": "03010b389d45a881de012819ddb82f932d3a13da7120004511e1e2aceca8f1e4",
+        "size": 8891268
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "VI-MP-v0.3.5-windows-x64/ViceHook.dll",
+          "to": "{mods}/"
+        },
+        {
+          "from": "VI-MP-v0.3.5-windows-x64/vimp.asi",
+          "to": "{mods}/"
+        },
+        {
+          "from": "VI-MP-v0.3.5-windows-x64/vimp.exe",
+          "to": "{mods}/",
+          "program": true
+        },
+        {
+          "from": "VI-MP-v0.3.5-windows-x64/vimp-server.exe",
+          "to": "{mods}/VI-MP/",
+          "program": true
+        },
+        {
+          "from": "VI-MP-v0.3.5-windows-x64/server/**",
+          "to": "{mods}/VI-MP/server/"
+        },
+        {
+          "from": "VI-MP-v0.3.5-windows-x64/vimp.ini.example",
+          "to": "{mods}/VI-MP/"
+        }
+      ],
+      "keep_on_update": [],
+      "launch": [
+        {
+          "from": "VI-MP-v0.3.5-windows-x64/vimp.exe",
+          "label": {
+            "en": "Open VI:MP",
+            "nl": "Open VI:MP"
+          }
+        },
+        {
+          "from": "VI-MP-v0.3.5-windows-x64/vimp-server.exe",
+          "label": {
+            "en": "Start VI:MP server",
+            "nl": "Start VI:MP-server"
+          }
+        }
+      ],
+      "changelog": {
+        "en": "The biggest update since 0.3.0: almost every part of the sync plan is now always on, people and traffic are shared\nagain, cars are drawn where their driver really is, servers can add custom maps and streamed files, and players can\npick a server from inside the game. Both the **Stable** and **Beta** update channels get this version; it brings\neverything from `0.3.5-beta.1` through `0.3.5-beta.9` (`0.3.5-beta.5` was never published).\n\nA server of this version lets in `0.3.5` or newer by default (`vimp_min_client_version`), so players on 0.3.4 are\nasked to update; `set vimp_min_client_version 0.3.4` in `server.cfg` lets them in.\n\nSee `README-RELEASE.txt` in the zip to install and play.\n\n## Pick"
+      }
     }
   ]
 }

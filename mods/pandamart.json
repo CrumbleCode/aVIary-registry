@@ -220,6 +220,30 @@
       "changelog": {
         "en": "## A memo from the CEO\n\nOur customers pay extra for privacy. Including a complimentary tracker with the vehicle was a lapse in judgment.\n\n- **Vehicles** — PandaMart checks your purchases for six known tracker types on delivery or retrieval, including boats and hangar pickups. It checks again if a factory preset puts one back. Already own it? Request it again after updating.\n- **Private Panda Island** — Vault collection can now credit BuckMe when its cash entry is missing. If BuckMe isn’t present, PandaMart can use a verified bank account from the phone. Interrupted payments are checked against the bank before the vault clears. If the payment can’t be verified, the cash stays in the vault.\n- "
       }
+    },
+    {
+      "version": "7",
+      "released": "2026-12-19",
+      "asset": {
+        "url": "https://github.com/Leering/PandaMart/releases/download/v7/PandaMart-v7.zip",
+        "sha256": "ebece03e31904485d524ae5d978cad95c4f8ef0bfaa577a9b03cece9c2a8f4f5",
+        "size": 291294041
+      },
+      "builds": {
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "mods/**",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [
+        "{mods}/pandamart.ini"
+      ],
+      "changelog": {
+        "en": "## A memo from the CEO\n\nThe captain is in charge of the ship. Your legs report to you.\n\n- **Walking on board.** The game handles walking, turning and sprinting on supported decks. The floor moves with the hull while you steer your character.\n- **Lift rides.** The lift waits for your footing to settle before moving. This reduces the dip when you step in from the lower decks.\n- **Pool deck.** The captain can keep the ship moving between waves after checking the water below and the route ahead. This addresses a brief pause that showed up near the pool.\n- **Backup controls.** If the moving floors are unavailable, the previous walking controls stay on. Reaching a wall or the edge of a mapped walk"
+      }
     }
   ]
 }

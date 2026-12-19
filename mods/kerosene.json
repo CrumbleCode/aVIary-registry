@@ -363,6 +363,53 @@
       "changelog": {
         "en": "The Workshop is in the menu, themes can now style every part of it, and you can make your own theme right in the game. Main Menu > Workshop is [kerosene.gg/workshop](https://kerosene.gg/workshop/) in Kerosene: try a theme on, then install, update or remove any theme or addon with one press. Settings > Appearance > Theme Studio makes your own theme without a text editor, every change shown at once, and exports it to share or put on the Workshop. Themes can now set rounded corners, gradients, glows, pictures and GIFs on any part, their own fonts, sounds and particles; every theme from before looks as it did.\r\n\r\nAddons can draw on the screen and have their own hotkeys. Speedometers, minimaps an"
       }
+    },
+    {
+      "version": "0.14.0-alpha",
+      "released": "2026-12-19",
+      "asset": {
+        "url": "https://github.com/ACDevkit/Kerosene/releases/download/v0.14.0-alpha/Kerosene-0.14.0-alpha-larp.zip",
+        "sha256": "96670568da388bc843266c3d0da31a5c756065734b75f6f12d9f8e829375ec5a",
+        "size": 10235929
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "mods/Kerosene.asi",
+          "to": "{mods}/"
+        },
+        {
+          "from": "mods/Kerosene/*.txt",
+          "to": "{mods}/Kerosene/"
+        },
+        {
+          "from": "mods/Kerosene/banner.png",
+          "to": "{mods}/Kerosene/"
+        },
+        {
+          "from": "mods/Kerosene/locales/**",
+          "to": "{mods}/Kerosene/locales/"
+        },
+        {
+          "from": "mods/Kerosene/pricedown/**",
+          "to": "{mods}/Kerosene/pricedown/"
+        },
+        {
+          "from": "mods/Kerosene/themes/**",
+          "to": "{mods}/Kerosene/themes/"
+        },
+        {
+          "from": "mods/Kerosene/xmas/**",
+          "to": "{mods}/Kerosene/xmas/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "A real gearbox for your car, no more holstered guns around story houses, bodyguards that actually fight for you, and **Wear Their Look finally holds after the prison chapter**.\r\n\r\n## Highlights\r\n\r\n### 🚗 Drivetrain & Sound\r\n*Vehicle > Drivetrain & Sound* · by [Daniel210191](https://github.com/Daniel210191) ([#211](https://github.com/ACDevkit/Kerosene/pull/211))\r\n\r\n- Drive a **manual gearbox** with an automatic or manual clutch, or a **quicker automatic** with your own shift points\r\n- **Launch control**, **traction control** and **stability control**\r\n- **Exhaust pops, burble and flames**, made from the car's own sounds and effects\r\n- A **tachometer** with boost, fuel and temperature gauges, 0"
+      }
     }
   ]
 }

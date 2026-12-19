@@ -110,6 +110,43 @@
       "changelog": {
         "en": "## Garage Lens 0.5.1 beta\n\n**Updated for [VISE 0.6.2](https://github.com/letilav0/VISE/releases/tag/v0.6.2).** If Garage Lens setup rejected your VISE 0.6.0 or 0.6.2 installation, this update fixes that. The default VISE configuration works as it is.\n\n[**Download Windows setup**](https://github.com/GreyTheImp/Garage-Lens/releases/download/v0.5.1/Garage-Lens-Setup.exe) · [Full manual ZIP](https://github.com/GreyTheImp/Garage-Lens/releases/download/v0.5.1/Garage-Lens-0.5.1-manual.zip)\n\n### How to update\n\n1. Close the game and runner. Run **Garage-Lens-Setup.exe** and select your runner folder.\n2. Choose **Update / repair**. Setup keeps your settings and backs up replaced files.\n3. Launch the g"
       }
+    },
+    {
+      "version": "0.5.0",
+      "released": "2026-12-14",
+      "asset": {
+        "url": "https://github.com/GreyTheImp/Garage-Lens/releases/download/v0.5.0/Garage-Lens-0.5.0-manual.zip",
+        "sha256": "aaacfa8ba71f7be1994eaafd51fa16ec4e3550f28b0fcad76e48280ca7387c3d",
+        "size": 95805517
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "plugins/**",
+          "to": "{exe}/plugins/"
+        },
+        {
+          "from": "scripts/**",
+          "to": "{exe}/scripts/"
+        }
+      ],
+      "keep_on_update": [
+        "{exe}/plugins/GarageLens/GarageLens.ini"
+      ],
+      "ini": [
+        {
+          "file": "{exe}/vise.ini",
+          "section": "vise",
+          "key": "enable_overlay",
+          "value": "true"
+        }
+      ],
+      "changelog": {
+        "en": "## Garage Lens 0.5.0 beta\n\nScroll through Scooter Bros and the preview follows the highlighted car or bike. Garage Lens now reads each row directly through VISE. You can park a regular Elegy and a Venturas BLVD in the same list and see a different card for each.\n\n[**Download Windows setup**](https://github.com/GreyTheImp/Garage-Lens/releases/download/v0.5.0/Garage-Lens-Setup.exe) · [Manual installation ZIP](https://github.com/GreyTheImp/Garage-Lens/releases/download/v0.5.0/Garage-Lens-0.5.0-manual.zip)\n\n![Elegy Venturas BLVD in Scooter Bros on VODKA](https://raw.githubusercontent.com/GreyTheImp/Garage-Lens/v0.5.0/docs/elegy-venturas-in-game.jpg)\n\n*In-game preview from an earlier build. The p"
+      }
     }
   ]
 }

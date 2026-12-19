@@ -84,6 +84,72 @@
       "changelog": {
         "en": "- **A new look:** the pages are icons at the top, every line and list has its own icon, and longer pages scroll.\r\n- **Themes:** Vice, Tide, Dusk, Paper (light) and Night, on the Settings page.\r\n- **Nearby on the minimap:** collectibles you have not found show on the minimap when you come close, from 10 to 300 m. This replaces Nearby Alerts: Nearby Messages turns the messages about them on or off. With lists on the map, it only shows those lists.\r\n- **Several lists on the map:** press left on any line of a page. A small map next to its name says that it is on.\r\n- **Everything for 100%:** one line on the Map page puts the 200 closest spots that still count on the map. Another line clears the m"
       }
+    },
+    {
+      "version": "1.3.1",
+      "released": "2026-12-19",
+      "asset": {
+        "url": "https://github.com/bigFloofster/completionistVI/releases/download/v1.3.1/CompletionistVI-v1.3.1.zip",
+        "sha256": "155b37206a4fb61df8d4a3da543f988f5a3418d9951becfaf0ac308e06d3f43b",
+        "size": 253882
+      },
+      "builds": {
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "scripts/**",
+          "to": "{exe}/scripts/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "- **Fixed (PC):** with a controller in a vehicle, L1 / LB and R1 / RB were swapped in the menu.\r\n- **PS5:** nothing changes for you in this version.\r\n\r\n**Download:** the `.zip` for PC, the `.elf` for a jailbroken PS5. How to install: [README](https://github.com/bigFloofster/completionistVI#readme).\r\nThe `.elf` as a whole is under the GPL, version 3 or later. Its source is in this repository.\r\n"
+      }
+    },
+    {
+      "version": "1.2.0",
+      "released": "2026-12-18",
+      "asset": {
+        "url": "https://github.com/bigFloofster/completionistVI/releases/download/v1.2.0/CompletionistVI-v1.2.0.zip",
+        "sha256": "2c0b1138ad604477f5cf8d3ab5468be6265e12ea3d0469d25fb741c46c9ddfc9",
+        "size": 187705
+      },
+      "builds": {
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "scripts/**",
+          "to": "{exe}/scripts/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "- **Your progress on the map:** in a list, press L1 / R1 (Q / E) until it says All, then press left. Every spot of it shows on the game's map: the ones still to find have a circle, the found ones do not. On PS5 the found ones are also small and faded.\r\n- **Names on the map:** every pin says what it is, with \"(Found)\" after what you have found.\r\n- **Icons on the map (PC):** every list has its own icon, grey for what you have found.\r\n- The menu says when a list is on the map, and one press puts it on or off, however long you hold it.\r\n- **PS5:** the menu works in vehicles without the game acting on the same buttons, and weapons stay away while it is open. Use the D-pad: the stick only moves yo"
+      }
+    },
+    {
+      "version": "1.1.0",
+      "released": "2026-12-18",
+      "asset": {
+        "url": "https://github.com/bigFloofster/completionistVI/releases/download/v1.1.0/CompletionistVI-v1.1.0.zip",
+        "sha256": "b6bfa0e650e1cf588c5522f1dd1fd1123e1036b9a68f9e5cb25a46bece8496d4",
+        "size": 175812
+      },
+      "builds": {
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "scripts/**",
+          "to": "{exe}/scripts/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "- **Spanish and Romanian:** pick the language on the Settings page. The names the game gives things stay in English.\r\n- **Since last time:** when you open the menu, it says what went up since you last opened it, like \"+3 Animals, +2 Stunt Jumps. 74.1% → 75.3%\".\r\n- **Ticks between PC and PS5:** copy the other device's file and the ticks are added to yours. See the README.\r\n- **PS5 autoload:** started before the game, the PS5 version waits for GTA VI and loads each time the game starts.\r\n- **More places:** all 39 gang operations (10 more), 24 more stick-up shops including fast food, and two new lists on the More page: Book Swaps (7) and Towable ATMs (123).\r\n- **Where you got it:** when the gam"
+      }
     }
   ]
 }

@@ -212,6 +212,33 @@
       "changelog": {
         "en": "### Changes\n- Added first-person camera offsets for each vehicle class to move the view up or down and forward or back (bikes, quads and watercraft sit slightly higher by default).\n- Added an opt-in native first-person view (`first_person_enabled`).\n- Added an opt-in first-person FOV, set separately on foot and in vehicles (`fov_enabled`).\n\n### New fp-drivecam.ini keys (added automatically on launch)\n```ini\n# First-person camera offsets in metres (up/down and forward/back)\ncar_eye_up_m = 0.000\ncar_eye_fwd_m = 0.000\nbike_eye_up_m = 0.075\nbike_eye_fwd_m = 0.025\nquad_eye_up_m = 0.075\nquad_eye_fwd_m = 0.000\nboat_eye_up_m = 0.050\nboat_eye_fwd_m = 0.020\naircraft_eye_up_m = 0.000\naircraft_eye_fwd_m"
       }
+    },
+    {
+      "version": "0.6.1",
+      "released": "2026-12-19",
+      "asset": {
+        "url": "https://github.com/reqlay/fp-drivecam/releases/download/v0.6.1/fp_drivecam.dll",
+        "sha256": "050e70a7a7fa8ab6bc477bcd5820a232bb3c8bb859cf2a96c6dd100dd0153c55",
+        "size": 327680
+      },
+      "builds": {
+        "darner": "untested",
+        "larpcity": "untested",
+        "victory": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "fp_drivecam.dll",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [
+        "{mods}/fp-drivecam.ini"
+      ],
+      "changelog": {
+        "en": "### Changes\n- Fixed an intermittent crash on launch caused by a race while installing hooks.\r\n"
+      }
     }
   ]
 }
