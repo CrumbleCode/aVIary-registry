@@ -281,6 +281,36 @@
         "en": "VISE now comes along with Vice Wars. With VISE on, Vice Wars lives in the plugins folder, and your save follows it on the first start. A turf's page explains itself on a card beside the menu, the crew comes first in the main menu and stands with you against the police, and on a rival's street you can empty the till.",
         "nl": "VISE komt nu mee met Vice Wars. Met VISE aan staat Vice Wars in de map plugins, en je save verhuist mee bij de eerste start. De turfpagina legt alles uit op een kaart naast het menu, je crew staat bovenaan in het hoofdmenu en vecht mee tegen de politie, en op de straat van een rivaal kun je de kassa laten leegmaken."
       }
+    },
+    {
+      "version": "1.0.3",
+      "released": "2026-12-20",
+      "asset": {
+        "url": "https://github.com/CrumbleCode/vice-wars/releases/download/v1.0.3/ViceWars-1.0.3.zip",
+        "sha256": "406d1047b1c0ce0ef5f94d6dd786b9aab151bcdf7b0159d60877d8aaa5404521",
+        "size": 1011099
+      },
+      "builds": {
+        "larpcity": "works",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "mods/TurfWar.asi",
+          "to": "{mods}/"
+        },
+        {
+          "from": "mods/TurfWar/**",
+          "to": "{mods}/TurfWar/"
+        }
+      ],
+      "keep_on_update": [
+        "{mods}/TurfWar.ini"
+      ],
+      "changelog": {
+        "en": "Weapons work again with VISE. In 1.0.2 dealers sold nothing, and your crew and the rivals didn't get their weapons.",
+        "nl": "Wapens werken weer met VISE. In 1.0.2 verkochten dealers niets, en je crew en de rivalen kregen hun wapens niet."
+      }
     }
   ]
 }
