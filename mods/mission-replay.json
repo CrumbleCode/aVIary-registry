@@ -145,6 +145,41 @@
       "changelog": {
         "en": "**New: the save backup works with any game runner.** The mod does not look at the name of the runner any more. It takes the saves folder that got a save since you started the game, and it never copies old saves of another runner.\n\n> [!IMPORTANT]\n> **After each start of the game, save by hand (or wait for an autosave) before your first replay.** If the mod is not certain which saves folder is yours, it starts no replay and tells you what to do.\n\n- New setting `saves` for the path of your saves folder, if the mod cannot find it.\n- Each backup has a file `from.txt` with the path of the folder that it came from. Old backups stay as they are, and you can still put them back.\n- `Get lists.cmd` fin"
       }
+    },
+    {
+      "version": "1.7.1",
+      "released": "2026-12-19",
+      "asset": {
+        "url": "https://github.com/bwcon/vice-mission-replay/releases/download/v1.7.1/MissionReplay-1.7.1.zip",
+        "sha256": "9c2a43a8705404f084308fdf4e5757eb484e7985c5ff4b8f9d9530cea293b994",
+        "size": 597724
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "MissionReplay.asi",
+          "to": "{mods}/"
+        },
+        {
+          "from": "MissionReplay/*.txt",
+          "to": "{mods}/MissionReplay/"
+        },
+        {
+          "from": "MissionReplay/*.md",
+          "to": "{mods}/MissionReplay/"
+        },
+        {
+          "from": "MissionReplay/LICENSE",
+          "to": "{mods}/MissionReplay/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "**New: a menu in the style of my FPV mod, in pink and cyan.** The lists are on the left. The picture, the recap or the rules for your saves are on the right. The menu design is by DeraFPV (Chidera Okonkwo), the creator of [LeonidaFPV](https://github.com/0x-denzel/LeonidaFPV). Thank you!\n\n![The new menu](https://raw.githubusercontent.com/bwcon/vice-mission-replay/v1.7.1/docs/media/mission-list.jpg)\n\n- **New tabs:** Settings has the corner of the replay text and the names for parts. About has the three rules that protect your saves, and the credits.\n- **The recap is always there** for a mission that you finished. A mission that you did not finish shows no recap.\n- **Messages are cards at the t"
+      }
     }
   ]
 }

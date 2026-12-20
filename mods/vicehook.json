@@ -362,6 +362,39 @@
       "changelog": {
         "en": "For the Xbox Series build v1.0.2.1 (PE timestamp 1794606036).\r\n\r\n**Install / upgrade:** unzip and double-click **install.bat** (close the game first). Enter keeps Kerosene as the menu. On Linux, run `sh install.sh` in the unzipped folder. By hand: copy bin/ViceHook.dll, bin/ViceLua.asi, bin/ViceLuau.asi, bin/ViceJS.asi, bin/ViceModSdk.asi and, if you want it, bin/ViceMenu.asi into your layer's mods folder.\r\n\r\n**What a script owns against the game's limit:** the game stops a script's spawns at 98 vehicles and 120 peds that it owns, however empty the pools are. `scriptSpawnCount` says how many the calling script owns and its limit, and `scriptSpawnCounts` lists every script's counts. `spawnVeh"
       }
+    },
+    {
+      "version": "0.26.0",
+      "released": "2026-12-20",
+      "asset": {
+        "url": "https://github.com/0x000NULL/vicehook/releases/download/v0.26.0/ViceHook-0.26.0-windows-x64.zip",
+        "sha256": "3cb4ab758b494c12e9eb09c6002edb555dbf83e3779ef2229239fcb7bcc0cd18",
+        "size": 15042404
+      },
+      "builds": {
+        "darner": "untested",
+        "larpcity": "untested",
+        "victory": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "bin/ViceHook.dll",
+          "to": "{mods}/"
+        },
+        {
+          "from": "bin/ViceMenu.asi",
+          "to": "{mods}/"
+        },
+        {
+          "from": "bin/ViceLua.asi",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "For the Xbox Series build v1.0.2.1 (PE timestamp 1794606036).\r\n\r\n**Install / upgrade:** unzip and double-click **install.bat** (close the game first). Enter keeps Kerosene as the menu. On Linux or a Mac, run `sh install.sh` in the unzipped folder. By hand: copy bin/ViceHook.dll, bin/ViceLua.asi, bin/ViceLuau.asi, bin/ViceJS.asi, bin/ViceModSdk.asi and, if you want it, bin/ViceMenu.asi into your layer's mods folder.\r\n\r\n**Fixed: `worldGetAll` under VODKA 0.8.1 (#83).** The peds and objects pools failed there with \"the pool's entities can't be read\", because the pool isn't readable in one piece. ViceHook now reads it region by region when that happens and leaves out only slots it can't read.\r\n\r"
+      }
     }
   ]
 }

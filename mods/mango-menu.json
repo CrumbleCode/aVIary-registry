@@ -204,6 +204,30 @@
       "changelog": {
         "en": "For offline story mode on Windows x64 with VODKA, native mods and GTA VI Xbox Series build 1.0.2.1.\n\n## Equip the weapon you preview\n\n1. Open **F11 → Weapons → Modify in Store**. Choose a weapon and preview an attachment with **← / →**.\n2. Press **Enter** to keep a choice and move on to the next slot.\n3. Click **Apply** in the top right to equip the whole build, including the attachment currently highlighted. With a keyboard or controller, confirm the last part and select **Apply** in the list.\n\nMango requests the weapon if you don’t have it and waits until it’s in your hands. If the game replaces the weapon during pickup, Mango retries on the new one. The confirmation shows the weapon and p"
       }
+    },
+    {
+      "version": "1.1.0-beta.19",
+      "released": "2026-12-19",
+      "asset": {
+        "url": "https://github.com/Lorkydey/MangoMenu/releases/download/v1.1.0-beta.19/MangoMenu-1.1.0-beta.19-win64.zip",
+        "sha256": "d78ba22cc663f143aa31ff6b342ebb5e5af8634f140df791f95a82fa2490dd40",
+        "size": 12079725
+      },
+      "builds": {
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "mods/**",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [
+        "{mods}/MangoMenu/settings.ini"
+      ],
+      "changelog": {
+        "en": "For **offline story mode** on Windows x64 with VODKA, native mods and GTA VI Xbox Series build 1.0.2.1.\n\n## Weapon attachments\n\nThis update fixes a cause of **“Weapon equipped. Parts unavailable.”** The workbench now uses separate IDs for a part’s 3D preview and its inventory modification. It maps 1,422 inventory entries across 52 weapon variants.\n\n- **Apply** checks the weapon in your hands when the game returns an incomplete parts list. It confirms the fitted parts across several frames before reporting success.\n- Drawing a weapon from the workbench keeps the parts in slots you didn't change. **Mod All → Add Only** and **Undo** use the same inventory snapshot.\n- Mango recognizes older prev"
+      }
     }
   ]
 }

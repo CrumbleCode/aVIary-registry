@@ -333,6 +333,59 @@
       "changelog": {
         "en": "# Leonida Patrol 1.1.7\r\n\r\nDownload **LeonidaPatrolLauncher.exe** and run it. It sets up everything, including VISE. The launcher downloads the mod files of this version from the repository on first install (internet needed).\r\n\r\nSHA256: 8bbe630df53b410ec77899fd3f8cee89d5d9b9ef5b125348e8dd67b80c4bb52e\r\n\r\nRestart the game once after installing: both plugins changed.\r\n\r\n### Added\r\n- **9 ranks** instead of 6: Cadet (0 XP), Officer I (250), Officer II (500), Officer III (750), Senior Officer (1250), Corporal (2500), Sergeant (3750), Lieutenant (5000), Captain (8000). Your XP is kept, so your rank may read differently than before. *(not tested yet)*\r\n- **4 more built-in stations**, each with its ow"
       }
+    },
+    {
+      "version": "1.1.8",
+      "released": "2026-12-19",
+      "asset": {
+        "url": "https://github.com/Zockernext/leonida-patrol/archive/refs/tags/v1.1.8.zip",
+        "sha256": "d1b4914ce5d3bea8493ae966185f9c4f55066397c2793216ec8b9d7c4d2beb85",
+        "size": 5947511
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "leonida-patrol-1.1.8/scripts/leonida_patrol.luau",
+          "to": "{exe}/scripts/"
+        },
+        {
+          "from": "leonida-patrol-1.1.8/scripts/leonida_patrol/**",
+          "to": "{exe}/scripts/leonida_patrol/"
+        },
+        {
+          "from": "leonida-patrol-1.1.8/scripts/lib/leonida_patrol_*.luau",
+          "to": "{exe}/scripts/lib/"
+        },
+        {
+          "from": "leonida-patrol-1.1.8/plugins/leonida_native.asi",
+          "to": "{exe}/plugins/"
+        },
+        {
+          "from": "leonida-patrol-1.1.8/plugins/leonida_rs.asi",
+          "to": "{exe}/plugins/"
+        }
+      ],
+      "keep_on_update": [],
+      "ini": [
+        {
+          "file": "{exe}/vise.ini",
+          "section": "vise",
+          "key": "enable_overlay",
+          "value": "true"
+        },
+        {
+          "file": "{exe}/vise.ini",
+          "section": "vise",
+          "key": "max_source_bytes",
+          "value": "262144"
+        }
+      ],
+      "changelog": {
+        "en": "# Leonida Patrol 1.1.8\n\nDownload **LeonidaPatrolLauncher.exe** and run it. It sets up everything, including VISE. The launcher downloads the mod files of this version from the repository on first install (internet needed).\n\nSHA256: 7161ab88f4af7a49170e15d781afaac9119965f0fac5dd32fed3df3947c7e6c8\n\n## Changed\n- **Patrol car prices and ranks:** Stanier $275 (Cadet), Lowline $500 (Officer I), Montagne $750 (Officer II), Buffalo $1250 and Landstalker $1250 (Senior Officer), Bison $1500 (Corporal), Gauntlet $3000 (Lieutenant), Coquette $5000 (Captain). *(not tested yet)*\n- **SMG** needs the rank Senior Officer. *(not tested yet)*\n\nFull list: [CHANGELOG](https://github.com/Zockernext/leonida-patrol"
+      }
     }
   ]
 }

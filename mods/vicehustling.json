@@ -399,6 +399,33 @@
       "changelog": {
         "en": "# 🌴 VICEHUSTLING 1.6.0: Real money\n\nReal prices, product on the front, stepped-on product, a new look for the app, and no more stutter near the gangs' blocks. Your save is kept. Close the game, install over the old version and start the game anew: the helper plugin is new (0.58.1).\n\n## 💵 Real prices\n- 🏷️ **The plugs' lists follow real street prices** and add up by the ounce: Weed $150, Cocaine $1,100, Crack $1,000, Crystal $250, Ecstasy $800.\n- 🧮 **So does the street**: Weed $10 a gram, Cocaine $80, Crack $90, a deuce of lean $200.\n- ⚖️ **Grams pay best.** Weight pays when you cook, grow or import it.\n- 📦 **Items by worth**: one of the game's drug items holds its game price's worth, not an o"
       }
+    },
+    {
+      "version": "1.6.1",
+      "released": "2026-12-19",
+      "asset": {
+        "url": "https://github.com/Sylvester404/VICEHUSTLING/releases/download/1.6.1/VICEHUSTLING-1.6.1.zip",
+        "sha256": "a13e063c3262d70912e64645f107df1a208753d88d7df60a975b2db09ac6136a",
+        "size": 1277002
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "VICEHUSTLING-1.6.1/bin/plugins/**",
+          "to": "{exe}/plugins/"
+        },
+        {
+          "from": "VICEHUSTLING-1.6.1/bin/scripts/**",
+          "to": "{exe}/scripts/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "## 🔧 Bug fixes in 1.6.1\r\n\r\n**Gangs**\r\n- 🕊️ Gangs attacking you when you had done nothing: a gang no longer comes at you when one of its men is hit by a car or put down by someone else.\r\n- 🎯 Gangs turning on you over a shot fired far away: a shot of yours only counts within 20 m of them, and aiming only counts with a weapon in your hand.\r\n- 🛣️ Gang men standing in the middle of the road and blocking traffic: their spots are off the road now.\r\n- ⚡ Stutter when coming into a gang's block: its men are made in less than half the time, and the men of the block you left are taken away once they are far from you.\r\n\r\n**Dealing**\r\n- 💬 \"No sample to offer\" coming up every time you talked to a passer-by"
+      }
     }
   ]
 }

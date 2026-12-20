@@ -80,6 +80,30 @@
       "changelog": {
         "en": "GTA V-style 2D third-person smartphone HUD and native third-person camera keeper for **GTA VI (1.0.2.1)** on VODKA via **VISE v0.6.2+**.\n\n### What's New in v0.4.0\n- **Native VISE Plugin (ABI 1.2–1.7):** Exports \u000bise_plugin_init / \u000bise_plugin_shutdown directly (no ViceHook.dll, USER32, or GDI32 dependency), runs on VISE's game_tick = frame loop, resolves .vise-hot shadow-copy paths cleanly, and uses event-driven \register_key hotkeys.\n- **GPU-Accelerated DX12 Overlay:** Replaced the separate Win32 layered window + GDI DIB + CPU scaler with VISE's native DX12 live streaming RGBA8 canvas (ViseUiDrawBridge). Renders inside the game's DX12 swapchain with hardware bilinear filtering and anti-aliase"
       }
+    },
+    {
+      "version": "0.5.0",
+      "released": "2026-12-19",
+      "asset": {
+        "url": "https://github.com/lanadelslayo/2DPhone/releases/download/v0.5.0/Phone2D.asi",
+        "sha256": "dd5d6570811fe5988f8a4c303a7988cedef76c718e96a8ab9b6bae84381e650b",
+        "size": 331264
+      },
+      "builds": {
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "Phone2D.asi",
+          "to": "{exe}/plugins/"
+        }
+      ],
+      "keep_on_update": [
+        "{exe}/plugins/Phone2D.ini"
+      ],
+      "changelog": {
+        "en": "Updated for **VISE v0.9.0 (ABI 1.10)** (still compatible with VISE v0.6.2+) with major stability and stutter fixes.\n\n### What's New\n- **VISE v0.9.0 Support:** Uses VISE's new public ABI 1.10 DX12 canvas API to draw the 2D phone screen directly, with automatic fallback for older VISE versions.\n- **No More Phone Open/Close Stutters:** Moved log writing and Phone2D.ini hot-reload checks off the game thread and disabled heavy camera diagnostics unless debug_log = true, eliminating the 45–55 ms hitches when opening or closing the phone.\n- **Safer Startup & Hot-Reload:** Waits for VISE's DX12 overlay to finish initializing before touching D3D12 (prevents NVIDIA boot shader-compile deadlocks) and c"
+      }
     }
   ]
 }

@@ -90,6 +90,33 @@
       "changelog": {
         "en": "Rob the 8 bank vaults of Leonida as Lucia: get a vault kit from Yasmani, cut the alarm, wipe the cloud CCTV, drill the vault and get away clean. 1.0 makes every part of the heist look and feel like the game's own.\r\n\r\n**Requires GTA VI 1.0.2.1 and VISE 0.7.1.** VISE 0.8 is not supported yet (it can't place the drill), so stay on 0.7.1 for now. Offline single player only. No game files included.\r\n\r\n### New in 1.0\r\n- **Yasmani after the story:** he gets in touch once you have finished *VCIA Takedown*.\r\n- **Pick up the kit:** the drill lies on Yasmani's counter. Take it with the game's own prompt and Lucia picks it up, looks it over and puts it away.\r\n\r\n- **Game prompts everywhere:** take the ki"
       }
+    },
+    {
+      "version": "1.0.1",
+      "released": "2026-12-20",
+      "asset": {
+        "url": "https://github.com/SIEMIPIER/Bank-Heist-Mod/releases/download/v1.0.1/BankHeistMod-1.0.1.zip",
+        "sha256": "fd06d7434812ea2b5f414a20525c8da6a6ecf510153e9328dca35577a88c6078",
+        "size": 805106
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "BankHeistMod-1.0.1/bin/plugins/bhm-alarm-guard.asi",
+          "to": "{exe}/plugins/"
+        },
+        {
+          "from": "BankHeistMod-1.0.1/bin/scripts/**",
+          "to": "{exe}/scripts/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "### New\r\n- **Change the drill keys.** The keyboard keys for the drill can now be set in the settings:\r\n  `key_ring_left`, `key_ring_right`, `key_stop` and `key_drill` (a letter, or a name like\r\n  `\"SPACE\"`, `\"SHIFT\"` or `\"NUMPAD4\"`). The on-screen hints show the keys you picked. You can change\r\n  them while the game runs: save `scripts\\bhm.luau` and the mod reloads with your keys.\r\n  Controller buttons stay the same. (Asked for by a player - thanks!)\r\n- **Works with VISE 0.9** as well as 0.7.1. VISE 0.8 is still not supported (it cannot place the drill).\r\n- **VODKA support.** The installer finds VODKA's runner by itself and asks you to confirm, including\r\n  a VODKA built from source (`target"
+      }
     }
   ]
 }

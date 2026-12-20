@@ -142,6 +142,43 @@
       "changelog": {
         "en": "See **and control** your relationship and criminal profile in Vice City.\n\n**New: the save backup works with any game runner.** The mod does not look at the name of the runner any more. It takes the saves folder that got a save since you started the game, and it never copies old saves of another runner.\n\n> [!IMPORTANT]\n> **After each start of the game, save by hand (or wait for an autosave) before you change or lock a score.** If the mod is not certain which saves folder is yours, it changes no score and tells you what to do.\n\nEach backup now has a file `from.txt` with the path of the folder that it came from. Old backups stay as they are, and you can still put them back.\n\n**Install or update"
       }
+    },
+    {
+      "version": "1.1.3",
+      "released": "2026-12-19",
+      "asset": {
+        "url": "https://github.com/bwcon/vice-hud-meters/releases/download/v1.1.3/HudMeters-1.1.3.zip",
+        "sha256": "acee86c92ee0ba912ca7353dca3a316ea634f47d74149308dd014dfc6b41ef68",
+        "size": 1618790
+      },
+      "builds": {
+        "darner": "untested",
+        "larpcity": "untested",
+        "victory": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "HudMeters.asi",
+          "to": "{mods}/"
+        },
+        {
+          "from": "HudMeters/icons-default/**",
+          "to": "{mods}/HudMeters/icons-default/"
+        },
+        {
+          "from": "HudMeters/README.md",
+          "to": "{mods}/HudMeters/"
+        },
+        {
+          "from": "HudMeters/LICENSE",
+          "to": "{mods}/HudMeters/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "See **and control** your relationship and criminal profile in Vice City.\n\n![The new menu](https://raw.githubusercontent.com/bwcon/vice-hud-meters/v1.1.3/docs/media/menu.jpg)\n\n**New: a menu with four pages.** Criminal, Relationship, Options and About.\n\n- Go through the pages with **LB and RB**, or **Q and E**. Esc or B closes the menu. All other keys stay the same.\n- You see the live meter, the score from the moment you loaded your save, and all four levels with their limits.\n- Options shows a small screen with the meters at their place and size.\n- The messages of the mod are now small cards at the top right, in the same look.\n\n**Install or update:** close the game, open the zip, and copy `Hu"
+      }
     }
   ]
 }
