@@ -1,0 +1,48 @@
+{
+  "schema": 1,
+  "id": "villain-wear",
+  "name": "Villain-Wear",
+  "author": "Villain-GH",
+  "homepage": "https://github.com/Villain-GH/Villain-Wear",
+  "license": "GPL-3.0",
+  "kind": "mod",
+  "category": [],
+  "summary": {
+    "en": "Self-contained drop-in release of Villain Wear + optional NSFWear + assets downloader for the Vodka launcher (Windows)",
+    "nl": "TODO: één eenvoudige zin over wat de mod doet."
+  },
+  "description": {},
+  "how_to_use": {
+    "en": "TODO: e.g. In the game, press F4.",
+    "nl": "TODO: bv. Druk in het spel op F4."
+  },
+  "images": [],
+  "claims": {
+    "files": [],
+    "hotkeys": []
+  },
+  "requires": [],
+  "conflicts": [],
+  "versions": [
+    {
+      "version": "0.2.1",
+      "released": "2026-12-17",
+      "asset": {
+        "url": "https://github.com/Villain-GH/Villain-Wear/releases/download/v0.2.1/Villain-Wear-v0.2.1.zip",
+        "sha256": "49fe191b418f88c2d78cd62ba502a7bef1c942c3a148c297932e0ac8fc6deb4c",
+        "size": 6640230
+      },
+      "builds": {},
+      "install": [
+        {
+          "from": "villain-wear.dll",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "## Villain Wear v0.2.1 (Windows)\n\n### Fixes from live testing\n- HD fursuit fit on both bodies. The fur remesh folder (`villain-wear-meshpatch-fur`) now ships in the zip and `install.bat` copies it next to the DLL.\n- Random keeps the modesty guard: Random no longer rolls a nude or partly nude look.\n- Garment Dye and card fixes.\n\n### Install\n1. Close the game.\n2. Extract the zip anywhere and run `install.bat`.\n3. Optional: run `download-assets.bat` for the card images.\n\nUpgrading from v0.2.0: run the new `install.bat`; it replaces the DLL and adds the fur folder.\n\nCheck downloads against `SHA256SUMS.txt`.\n\n\n### Linux (PengVIn) drop-in update\n`Villain-Wear-v0.2.1-PengVIn.tar.gz` replaces the Villain Wear that PengVIn builds from its own source with v0.2.1. Saved looks and settings are kept, and PengVIn updates leave it alone.\n\nNeeds PengVIn with native mod support, an x86-64-v2 CPU and glibc 2.35 or newer (Ubuntu 22.04, Fedora 36, Arch and newer).\n\n1. Close the title.\n2. `tar xzf Villain-Wear-v0.2.1-PengVIn.tar.gz && cd Villain-Wear-v0.2.1-PengVIn && ./install.sh`\n   (it uses `title.mods` from `~/.config/PengVIn/config.toml`, or `~/.local/share/PengVIn/mods`; pass a folder to pick another: `./install.sh /path/to/mods`)\n3. In the PengVIn Launcher's **Mods** tab, switch Villain Wear on if it is not on yet.\n\nManual install and uninstall steps are in `INSTALL.txt` inside the archive.\n\n\n\n### Optional NSFWear add-on\nGet it from **[NSFWear](https://github.com/Villain-GH/NSFWear)**.\n\n\n\n### Source code\nTwo source archives are attached, one per system. Check them against `SHA256SUMS-source.txt`.\n\n- **`villain-wear-0.2.1-linux-source.tar.gz`**: source of `libvillain_wear.so` in the PengVIn tarball, taken from the commit the binary was built from. Rebuilt in the original build directory, that commit gives a byte-identical `.so`.\n- **`villain-wear-0.2.1-windows-source-build-verified-snapshot.tar.gz`**: source of `villain-wear.dll`. This is a build-verified source snapshot, not an a"
+      }
+    }
+  ]
+}
