@@ -1,0 +1,61 @@
+{
+  "schema": 1,
+  "id": "vicenativeels",
+  "name": "ViceNativeELS",
+  "author": "paulohenriquekavasouza",
+  "homepage": "https://github.com/paulohenriquekavasouza/vicenativeels",
+  "license": "MIT",
+  "kind": "mod",
+  "category": [
+    "vehicles"
+  ],
+  "summary": {
+    "en": "Control the lights and sirens of police and emergency vehicles yourself.",
+    "nl": "Bedien zelf de lichten en sirenes van politie- en hulpvoertuigen."
+  },
+  "description": {},
+  "how_to_use": {
+    "en": "Get in an emergency vehicle and use the keys shown on its panel.",
+    "nl": "Stap in een hulpvoertuig en gebruik de toetsen die het paneel toont."
+  },
+  "images": [
+    "https://raw.githubusercontent.com/paulohenriquekavasouza/vicenativeels/main/docs/panel.png"
+  ],
+  "claims": {
+    "files": [],
+    "hotkeys": []
+  },
+  "requires": [
+    {
+      "id": "vicehook"
+    }
+  ],
+  "conflicts": [
+    "vibrant"
+  ],
+  "versions": [
+    {
+      "version": "1.1.0",
+      "released": "2026-12-14",
+      "asset": {
+        "url": "https://github.com/paulohenriquekavasouza/vicenativeels/releases/download/v1.1.0/ViceNativeELS.asi",
+        "sha256": "4688bf45ef9406c7aefa19a35d11ba13cd8d2290cdf6bd1787b8ada268f677fe",
+        "size": 157184
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "ViceNativeELS.asi",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "## What's new\n\n- **O now works with the siren muted or off.** Hold it and the siren winds up, even without the siren switched on (with it off, the lights flash too). Let go and it winds down the way it does with the left stick, then goes back to muted or off.\n- The panel no longer dims O.\n- `ViceHook.log` now shows the mod version.\n\n## Updating\n\nClose the game and replace the old `ViceNativeELS.asi` in your port's `mods` folder with this one.\n\nRequires a PC port of GTA VI 1.0.2.1 (larp-amd or another), with ViceHook installed.\n\nSHA-256: `4688bf45ef9406c7aefa19a35d11ba13cd8d2290cdf6bd1787b8ada2"
+      }
+    }
+  ]
+}

@@ -1,0 +1,62 @@
+{
+  "schema": 1,
+  "id": "vice-phone",
+  "name": "Vice Phone",
+  "author": "ethanfel",
+  "homepage": "https://github.com/ethanfel/Vice-Phone",
+  "license": "GPL-3.0",
+  "kind": "mod",
+  "category": [
+    "tools"
+  ],
+  "summary": {
+    "en": "Control the in-game phone from your Android phone or a browser.",
+    "nl": "Bedien de telefoon in het spel vanaf je Android-telefoon of een browser."
+  },
+  "description": {
+    "en": "The Android app is the APK in the release; install it on your phone yourself.",
+    "nl": "De Android-app is de APK in de release; die installeer je zelf op je telefoon."
+  },
+  "how_to_use": {
+    "en": "In the game press Alt + Home and scan the QR code with the Vice Phone app.",
+    "nl": "Druk in het spel op Alt + Home en scan de QR-code met de app Vice Phone."
+  },
+  "images": [
+    "https://raw.githubusercontent.com/ethanfel/Vice-Phone/main/docs/cover.png"
+  ],
+  "claims": {
+    "files": [],
+    "hotkeys": []
+  },
+  "requires": [
+    {
+      "id": "vise"
+    }
+  ],
+  "conflicts": [],
+  "versions": [
+    {
+      "version": "0.4.6-dev.8",
+      "released": "2026-12-18",
+      "asset": {
+        "url": "https://github.com/ethanfel/Vice-Phone/releases/download/v0.4.6-dev.8/VicePhone-0.4.6-dev.8.zip",
+        "sha256": "fe468f9ab7bbadbd99ea34e8c1b77f2a0e96974aa195c017ab078de90ef5112e",
+        "size": 5326375
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "VISE/plugins/**",
+          "to": "{exe}/plugins/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "**Android development preview** · [PC + APK](https://github.com/ethanfel/Vice-Phone/releases/download/v0.4.6-dev.8/VicePhone-0.4.6-dev.8.zip) · [APK only](https://github.com/ethanfel/Vice-Phone/releases/download/v0.4.6-dev.8/VicePhone-0.4.6-dev.8.apk)\n\n**The PC plugin now requires VISE Core.** This release bundles a minimal [VISE 0.8.0](https://github.com/letilav0/VISE/releases/tag/v0.8.0) runtime for Windows x64 and Proton. Vice Phone uses the Game UI API directly and uses VISE’s own ViceHook compatibility DLL for scripts, input and drawing. The separate Universal build is unchanged.\n\n- **Exi"
+      }
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "schema": 1,
+  "id": "ouroboros",
+  "name": "Ouroboros",
+  "author": "itdoesntmatterwhoiam",
+  "homepage": "https://github.com/itdoesntmatterwhoiam/vise-ouroboros",
+  "license": "GPL-3.0",
+  "kind": "mod",
+  "category": [
+    "gameplay"
+  ],
+  "summary": {
+    "en": "Removes the gun restrictions in story mode: draw and fire anywhere, at anyone.",
+    "nl": "Haalt de wapenbeperkingen in de verhaalmodus weg: trek en vuur overal, op iedereen."
+  },
+  "description": {
+    "en": "Alpha build: some restrictions may still be there.",
+    "nl": "Alfaversie: sommige beperkingen kunnen er nog zijn."
+  },
+  "how_to_use": {
+    "en": "Settings are in the VISE menu under Extensions & Custom Menus > Ouroboros.",
+    "nl": "De instellingen staan in het VISE-menu onder Extensions & Custom Menus > Ouroboros."
+  },
+  "images": [],
+  "claims": {
+    "files": [],
+    "hotkeys": []
+  },
+  "requires": [
+    {
+      "id": "vise",
+      "min": "0.6.0"
+    }
+  ],
+  "conflicts": [],
+  "versions": [
+    {
+      "version": "Ouroboros",
+      "released": "2026-12-19",
+      "asset": {
+        "url": "https://github.com/itdoesntmatterwhoiam/vise-ouroboros/releases/download/Ouroboros/vise-ouroboros.asi",
+        "sha256": "9fae95c6b9cfd9c03e7d6dbf9c225833a73dbf0c25a634c30ec3badcb0d4a51c",
+        "size": 174080
+      },
+      "builds": {
+        "vodka": "untested",
+        "larpcity": "untested"
+      },
+      "install": [
+        {
+          "from": "vise-ouroboros.asi",
+          "to": "{exe}/plugins/"
+        }
+      ],
+      "keep_on_update": []
+    }
+  ]
+}

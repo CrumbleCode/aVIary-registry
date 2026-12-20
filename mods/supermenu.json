@@ -1,0 +1,58 @@
+{
+  "schema": 1,
+  "id": "supermenu",
+  "name": "SuperMenu",
+  "author": "kwazii31",
+  "homepage": "https://github.com/kwazii31/supermenu-gta-vi",
+  "license": "MIT",
+  "kind": "mod",
+  "category": [
+    "menus"
+  ],
+  "summary": {
+    "en": "An experimental trainer menu.",
+    "nl": "Een experimenteel trainermenu."
+  },
+  "description": {},
+  "how_to_use": {
+    "en": "Press F4, or View + Y on a pad.",
+    "nl": "Druk op F4, of View + Y op een controller."
+  },
+  "images": [],
+  "claims": {
+    "files": [],
+    "hotkeys": [
+      "F4"
+    ]
+  },
+  "requires": [
+    {
+      "id": "vicehook"
+    }
+  ],
+  "conflicts": [],
+  "versions": [
+    {
+      "version": "5.1.2",
+      "released": "2026-12-19",
+      "asset": {
+        "url": "https://github.com/kwazii31/supermenu-gta-vi/releases/download/v5.1.2/SuperMenu-v1.5.zip",
+        "sha256": "f71980f678aff7b5930c57103a30431b357accd9ebb462a119e1ad70e9929465",
+        "size": 640666
+      },
+      "builds": {
+        "larpcity": "untested"
+      },
+      "install": [
+        {
+          "from": "SuperMenu.asi",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "Fixed some bugs and added hard coded footer, and message when opening the menu first.\r\n\r\nSimply download the .zip file and extract it. Inside, you'll find the install.bat file. Run it, and it will automatically install all the mod components into your Mods folder.\r\n\r\nOnce the installation is complete, launch the game and press F4 to open the mod menu!\r\n\r\nhere is the virus total scan for the install.ps1 (.bat runs this)[install.ps1](https://www.virustotal.com/gui/file/64cfc0252dff4046a5eeddb2e122645bf27049b45630e34aae46496678bd0ef6?nocache=1)\r\n\r\nand heres the scan for the super-menu.asi [menu.a"
+      }
+    }
+  ]
+}

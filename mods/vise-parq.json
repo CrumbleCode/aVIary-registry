@@ -1,0 +1,71 @@
+{
+  "schema": 1,
+  "id": "vise-parq",
+  "name": "Parq",
+  "author": "bagelshootingvertigo",
+  "homepage": "https://github.com/bagelshootingvertigo/vise-parq",
+  "license": "GPL-3.0",
+  "kind": "mod",
+  "category": [
+    "vehicles"
+  ],
+  "summary": {
+    "en": "Buy your own parking bays in car parks from the phone, with a sign carrying your plate.",
+    "nl": "Koop via de telefoon je eigen parkeerplaatsen in parkeergarages, met een bord met je kenteken."
+  },
+  "description": {},
+  "how_to_use": {
+    "en": "Open the phone and start the Parq app.",
+    "nl": "Open de telefoon en start de app Parq."
+  },
+  "images": [
+    "https://raw.githubusercontent.com/bagelshootingvertigo/vise-parq/main/assets/screenshots/phone-apps.webp",
+    "https://raw.githubusercontent.com/bagelshootingvertigo/vise-parq/main/assets/screenshots/splash.webp",
+    "https://raw.githubusercontent.com/bagelshootingvertigo/vise-parq/main/assets/screenshots/floor-plan.webp",
+    "https://raw.githubusercontent.com/bagelshootingvertigo/vise-parq/main/assets/screenshots/buy.webp"
+  ],
+  "claims": {
+    "files": [],
+    "hotkeys": []
+  },
+  "requires": [
+    {
+      "id": "vise",
+      "min": "0.8.0"
+    }
+  ],
+  "conflicts": [],
+  "versions": [
+    {
+      "version": "0.3.8-alpha",
+      "released": "2026-12-19",
+      "asset": {
+        "url": "https://github.com/bagelshootingvertigo/vise-parq/releases/download/v0.3.8-alpha/vise-parq-0.3.8-alpha.zip",
+        "sha256": "f7d8d04a332d454e5553e856b72635a72fc2ef8e7bc1a1bc3152de821a770b4e",
+        "size": 11665172
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "bin/plugins/**",
+          "to": "{exe}/plugins/"
+        },
+        {
+          "from": "bin/scripts/**",
+          "to": "{exe}/scripts/"
+        },
+        {
+          "from": "bin/mods/stream/**",
+          "to": "{exe}/mods/stream/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "**Parq 0.3.8-alpha: signs the right way round, the right car per save, no stray sign parts.**\n\n> [!CAUTION]\n> **Back up your saves before you install this alpha.** Parq changes game behaviour that ends up in your story save: `vise-parq-garage` adds **16 garages of its own** with **20 car slots each**, and the game saves your cars in them.\n\n## What's new\n\n- **Signs the right way round.** A row standing in one line with another row no longer decides which side is the back. Before, the sign of such rows could face the wall: 340 rows in all car parks, among them a bay at Saltmarsh Parking Deck.\n- "
+      }
+    }
+  ]
+}

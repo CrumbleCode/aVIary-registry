@@ -1,0 +1,57 @@
+{
+  "schema": 1,
+  "id": "viceunbound",
+  "name": "ViceUnbound",
+  "author": "paulohenriquekavasouza",
+  "homepage": "https://github.com/paulohenriquekavasouza/viceunbound",
+  "license": "MIT",
+  "kind": "mod",
+  "category": [
+    "gameplay"
+  ],
+  "summary": {
+    "en": "Removes the altitude limit and the map edge.",
+    "nl": "Haalt de hoogtegrens en de rand van de kaart weg."
+  },
+  "description": {},
+  "how_to_use": {
+    "en": "Nothing to do: the limits are gone when the game starts.",
+    "nl": "Niets te doen: de grenzen zijn weg zodra het spel start."
+  },
+  "images": [],
+  "claims": {
+    "files": [],
+    "hotkeys": []
+  },
+  "requires": [
+    {
+      "id": "vicehook"
+    }
+  ],
+  "conflicts": [],
+  "versions": [
+    {
+      "version": "1.0.0",
+      "released": "2026-12-15",
+      "asset": {
+        "url": "https://github.com/paulohenriquekavasouza/viceunbound/releases/download/v1.0.0/ViceUnbound.asi",
+        "sha256": "6dc493cf7f81673ba57d808b482b7b21e84e5d62df01b54059636d10561c1e18",
+        "size": 138240
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "ViceUnbound.asi",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "Removes the altitude ceiling for aircraft and the map limit in GTA VI 1.0.2.1 (ViceHook / ScriptHook VI).\n\n- Aircraft keep their lift and engine power above 2,000 m.\n- The altimeter's red line and ceiling warning no longer appear.\n- Aircraft no longer disappear above 5,400 m.\n- No map limit: far from the map, the game no longer applies its out-of-bounds penalties.\n\n**Warning:** the game can crash far from the map with a GPU error. ViceUnbound only lifts the game's own limits; it\ndoes not make those areas safe. Save before flying far.\n\n**Install:** copy `ViceUnbound.asi` into your port's `mods`"
+      }
+    }
+  ]
+}

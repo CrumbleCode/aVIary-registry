@@ -314,5 +314,101 @@
   {
     "repo": "GhuttaGlo/Ragdoll",
     "reason": "no source code in the repository, only the built mod"
+  },
+  {
+    "repo": "Leksa667/Mod-Menu-GTA6",
+    "reason": "external trainer exe with aimbot/ESP; same owner publishes a \"SixM\" repo without source"
+  },
+  {
+    "repo": "Leksa667/SixM-GTA6-Multiplayer",
+    "reason": "uses the SixM name of another project; repository holds no source"
+  },
+  {
+    "repo": "APOTHEKKER/GrandTheftMenu",
+    "reason": "advertised as a cheat, PS5 payloads and an installer script, no licence"
+  },
+  {
+    "repo": "UpitoYT/ethan0l-menu",
+    "reason": "repack without source that bundles its own ViceHook and xinput1_4.dll"
+  },
+  {
+    "repo": "VGLALALA/vodka-rdna",
+    "reason": "runner (VODKA fork)"
+  },
+  {
+    "repo": "ka1qux/clancy-larp",
+    "reason": "runner"
+  },
+  {
+    "repo": "m3ll0wSm0ke/m3ll0ws-Better-Larp",
+    "reason": "runner (Larp More Better fork) with its own launcher"
+  },
+  {
+    "repo": "muerteniss/VODKA-0.9.7-MOD-1080Ti-ryzen-55600g",
+    "reason": "runner (VODKA fork)"
+  },
+  {
+    "repo": "edwardteach247/ButterCream",
+    "reason": "runner (larp fork)"
+  },
+  {
+    "repo": "Seve11en/ChineseCanFly",
+    "reason": "launcher"
+  },
+  {
+    "repo": "cipriansimion2584-cmyk/gta6-vodka-ro",
+    "reason": "bundles a runner (VODKA)"
+  },
+  {
+    "repo": "saka-at/vicity",
+    "reason": "runner with its own exe and scripts"
+  },
+  {
+    "repo": "lucasmulte/FAVELA",
+    "reason": "runner and launcher (Setup.exe)"
+  },
+  {
+    "repo": "elaaabozak/VI-Engine",
+    "reason": "runner (Setup.exe)"
+  },
+  {
+    "repo": "MaxarrH/Nuance",
+    "reason": "launcher"
+  },
+  {
+    "repo": "ahmadaliabas/AHMAD",
+    "reason": "launcher built on a runner"
+  },
+  {
+    "repo": "signup098ezxs/Palm",
+    "reason": "mod manager (Setup.exe)"
+  },
+  {
+    "repo": "femurfracture/Ignition",
+    "reason": "launcher"
+  },
+  {
+    "repo": "xXxTheSaviorAngelxXx/vicetunes",
+    "reason": "ships a modified VODKA"
+  },
+  {
+    "repo": "Sweet-Victory/vicki-mod",
+    "reason": "source-level modification of a runner (Darner)"
+  },
+  {
+    "repo": "d8ahazard/ProjectMandy",
+    "reason": "launcher and framework (MSI installer)"
+  },
+  {
+    "repo": "triksterismm/VISE-Mod-Studio",
+    "reason": "mod manager"
+  },
+  {
+    "repo": "nobodyttk/VIse-Manager",
+    "reason": "mod manager"
+  },
+  {
+    "repo": "Medusa-Bench/medusa-bench",
+    "reason": "benchmark tool, not a mod"
   }
 ]

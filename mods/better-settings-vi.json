@@ -1,0 +1,55 @@
+{
+  "schema": 1,
+  "id": "better-settings-vi",
+  "name": "BetterSettings VI",
+  "author": "Nagatito",
+  "homepage": "https://github.com/Nagatito/bsvi",
+  "license": "GPL-3.0",
+  "kind": "mod",
+  "category": [
+    "tools"
+  ],
+  "summary": {
+    "en": "A phone app for your own wallpapers and ringtones.",
+    "nl": "Een telefoon-app voor je eigen achtergronden en beltonen."
+  },
+  "description": {},
+  "how_to_use": {
+    "en": "Open the phone and start the BetterSettings app.",
+    "nl": "Open de telefoon en start de app BetterSettings."
+  },
+  "images": [
+    "https://raw.githubusercontent.com/Nagatito/bsvi/main/assets/readme/features.png"
+  ],
+  "claims": {
+    "files": [],
+    "hotkeys": []
+  },
+  "requires": [],
+  "conflicts": [],
+  "versions": [
+    {
+      "version": "0.4.0",
+      "released": "2026-12-18",
+      "asset": {
+        "url": "https://github.com/Nagatito/bsvi/releases/download/v0.4.0/BetterSettings.dll",
+        "sha256": "72e2c6667482ffce428eead38aa7867349d01386d0848827be2a23c0ff82916d",
+        "size": 27952128
+      },
+      "builds": {
+        "clancy": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "BetterSettings.dll",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "- Added support for static and animated WebP wallpapers, including HTTPS imports.\r\n- Renamed Live Wallpapers\r\n- Fixed animation cache freezing and increased limit to 64 MiB.\r\n- Redesigned the home screen.\r\n- Press A to apply a wallpaper or ringtone directly. Press X on a controller or B on a keyboard to open its context menu. Custom ringtones can now be deleted from the app.\r\n- Added a restart reminder after an update downloads and a confirmation when the new version loads."
+      }
+    }
+  ]
+}

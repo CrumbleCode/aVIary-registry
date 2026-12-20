@@ -1,0 +1,55 @@
+{
+  "schema": 1,
+  "id": "leonida-joyride",
+  "name": "Leonida Joyride",
+  "author": "GitHelix",
+  "homepage": "https://github.com/GitHelix/leonida-joyride",
+  "license": "GPL-3.0",
+  "kind": "mod",
+  "category": [
+    "tools"
+  ],
+  "summary": {
+    "en": "Discord status with your area, activity, wanted level and character.",
+    "nl": "Discord-status met je gebied, activiteit, wanted level en personage."
+  },
+  "description": {},
+  "how_to_use": {
+    "en": "Start Discord with activity sharing on, then start the game.",
+    "nl": "Start Discord met activiteit delen aan en start dan het spel."
+  },
+  "images": [
+    "https://raw.githubusercontent.com/GitHelix/leonida-joyride/master/assets/leonida-joyride.png"
+  ],
+  "claims": {
+    "files": [],
+    "hotkeys": []
+  },
+  "requires": [],
+  "conflicts": [],
+  "versions": [
+    {
+      "version": "0.3.0",
+      "released": "2026-12-19",
+      "asset": {
+        "url": "https://github.com/GitHelix/leonida-joyride/releases/download/v0.3.0/leonida_joyride.dll",
+        "sha256": "d0296b5352650a3d4485f429710cd73e3d27d5a006694b0497bef0a1a95208d6",
+        "size": 360960
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "leonida_joyride.dll",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "**Renamed:** Leonida Presence is now **Leonida Joyride**. What it shows is the same as in 0.2.0.\n\n**Install**\nCopy `leonida_joyride.dll` into the `mods` folder beside `vodka.exe` and press Play.\n\n**Updating from 0.2.0 or older:** remove `leonida_presence.dll` first, so you don't run both. If you have your own `leonida_presence.cars.txt` or `leonida_presence.areas.txt`, rename them to `leonida_joyride.cars.txt` and `leonida_joyride.areas.txt`.\n\nGame build 1.0.2.1 only. Tested with VODKA 0.8.1; LarpCity should work but is untested. The place lines are not yet fully tested in the game.\n\nSHA-256: "
+      }
+    }
+  ]
+}

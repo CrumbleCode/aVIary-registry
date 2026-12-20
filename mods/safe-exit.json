@@ -1,0 +1,54 @@
+{
+  "schema": 1,
+  "id": "safe-exit",
+  "name": "SafeExit",
+  "author": "hamzahadu",
+  "homepage": "https://github.com/hamzahadu/SafeExit",
+  "license": "MIT",
+  "kind": "mod",
+  "category": [
+    "tools"
+  ],
+  "summary": {
+    "en": "Stops an accidental Alt+F4 or window close from losing your progress.",
+    "nl": "Voorkomt dat een per ongeluk gedrukte Alt+F4 of gesloten venster je voortgang kost."
+  },
+  "description": {},
+  "how_to_use": {
+    "en": "Nothing to do. Once you are in the world, Alt+F4 shows an exit menu instead of closing the game.",
+    "nl": "Niets te doen. Zodra je in de wereld bent, toont Alt+F4 een afsluitmenu in plaats van het spel te sluiten."
+  },
+  "images": [
+    "https://raw.githubusercontent.com/hamzahadu/SafeExit/main/assets/banner.jpg"
+  ],
+  "claims": {
+    "files": [],
+    "hotkeys": []
+  },
+  "requires": [],
+  "conflicts": [],
+  "versions": [
+    {
+      "version": "1.0.1",
+      "released": "2026-12-16",
+      "asset": {
+        "url": "https://github.com/hamzahadu/SafeExit/releases/download/v1.0.1/SafeExit.dll",
+        "sha256": "0af4e57530efc3c1d81fe7ede9195ec9e04de77cf966f4088191eae614e8e34f",
+        "size": 361472
+      },
+      "builds": {
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "SafeExit.dll",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "## SafeExit v1.0.1 - Ultrawide Fix\n\n### Fixed\n- **Ultrawide aspect-ratio support (21:9, 32:9, 16:10, 16:9)**: Menu textures now render at your game window's exact native aspect ratio once loaded in-world, keeping the sunset backdrop full-bleed edge-to-edge while centering all menu elements with zero stretching and pixel-accurate mouse hover/click hitboxes.\n\n### How to Update\n1. Download **`SafeExit.dll`** below.\n2. Replace `<your-vodka-folder>\\mods\\SafeExit.dll`.\n\n### Verification\n- **SHA-256** (`SafeExit.dll`): `0AF4E57530EFC3C1D81FE7EDE9195EC9E04DE77CF966F4088191EAE614E8E34F`"
+      }
+    }
+  ]
+}

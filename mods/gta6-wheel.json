@@ -1,0 +1,58 @@
+{
+  "schema": 1,
+  "id": "gta6-wheel",
+  "name": "GTA6 Wheel",
+  "author": "kipavy",
+  "homepage": "https://github.com/kipavy/gta6-wheel",
+  "license": "GPL-3.0",
+  "kind": "mod",
+  "category": [
+    "vehicles"
+  ],
+  "summary": {
+    "en": "Steering wheel support with force feedback, three pedals and an H-shifter with clutch.",
+    "nl": "Stuurwielondersteuning met force feedback, drie pedalen en een H-schakelaar met koppeling."
+  },
+  "description": {},
+  "how_to_use": {
+    "en": "Connect the wheel, start the game and press Home for the settings.",
+    "nl": "Sluit het stuur aan, start het spel en druk op Home voor de instellingen."
+  },
+  "images": [
+    "https://raw.githubusercontent.com/kipavy/gta6-wheel/main/docs/menu.png"
+  ],
+  "claims": {
+    "files": [],
+    "hotkeys": [
+      "Home"
+    ]
+  },
+  "requires": [],
+  "conflicts": [
+    "wheel-bridge"
+  ],
+  "versions": [
+    {
+      "version": "0.8.4",
+      "released": "2026-12-17",
+      "asset": {
+        "url": "https://github.com/kipavy/gta6-wheel/releases/download/v0.8.4/gta6_wheel.dll",
+        "sha256": "db828b79a2609e1245458b0bb73771ebffdd471b509fe60ddd47cf051a8df11f",
+        "size": 1452032
+      },
+      "builds": {
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "gta6_wheel.dll",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "- **Roue libre** : au point mort ou embrayage enfoncé, la voiture roule librement, en pente aussi (avant, le jeu la freinait tout seul). Réglage `freewheel`.\n- **Ralenti en 1re** : embrayage relâché doucement en 1re ou en marche arrière, la voiture avance seule ; lâché d’un coup, ça cale. Les rapports suivants tirent aussi au ralenti, avec du frein moteur pied levé. Réglage `creep`.\n\n---\n\n- **Freewheel**: in neutral or with the clutch pressed, the car rolls freely, down a slope too (the game used to brake it on its own). Setting `freewheel`.\n- **Idle creep**: let the clutch out slowly in 1st o"
+      }
+    }
+  ]
+}
