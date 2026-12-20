@@ -1,0 +1,66 @@
+{
+  "schema": 1,
+  "id": "nocat-menu",
+  "name": "nocat.menu",
+  "author": "VisaHolder",
+  "homepage": "https://github.com/VisaHolder/nocat.menu",
+  "license": "Custom: free to use and share with credit",
+  "kind": "mod",
+  "category": [
+    "menus"
+  ],
+  "summary": {
+    "en": "A story-mode mod menu based on Kerosene.",
+    "nl": "Een modmenu voor de verhaalmodus, gebaseerd op Kerosene."
+  },
+  "description": {},
+  "how_to_use": {
+    "en": "Press F4 or P, or RB + D-pad up on a pad.",
+    "nl": "Druk op F4 of P, of RB + D-pad omhoog op een controller."
+  },
+  "images": [
+    "https://raw.githubusercontent.com/VisaHolder/nocat.menu/main/docs/pics/menu.png",
+    "https://raw.githubusercontent.com/VisaHolder/nocat.menu/main/docs/pics/unlock.png",
+    "https://raw.githubusercontent.com/VisaHolder/nocat.menu/main/docs/pics/ufo.png",
+    "https://raw.githubusercontent.com/VisaHolder/nocat.menu/main/docs/pics/portal-gun.png"
+  ],
+  "claims": {
+    "files": [],
+    "hotkeys": [
+      "F4",
+      "P"
+    ]
+  },
+  "requires": [
+    {
+      "id": "vicehook"
+    }
+  ],
+  "conflicts": [
+    "kerosene"
+  ],
+  "versions": [
+    {
+      "version": "0.3",
+      "released": "2026-12-20",
+      "asset": {
+        "url": "https://github.com/VisaHolder/nocat.menu/releases/download/v0.3/nocat.menu-0.3.zip",
+        "sha256": "a980e047238a96bb39d4cf480a316041ac941de97ee67d134a27868a1d63784a",
+        "size": 9252708
+      },
+      "builds": {
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "mods/**",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "**New**\n- **Unlock Everything:** all 513 STAKS cards, all treasures, most other items, guns, clothes (the game keeps 50 of a kind), skills, the map and the collection, all at once or a kind at a time. Nothing to pick up. Shop Unlocks opens 14,394 car parts, 1,680 guns and attachments and 5,887 clothes.\n- **Car Prompts:** walk up to a car and unlock it, flip it back over or remove its tracker with one key (U, or LB + D-pad right).\n- **Collectables:** over 1,800 spots to teleport to, and the nearest one you still need.\n- Turn signals that follow the GPS, siren, radio volume, Skeleton ESP.\n- Manu"
+      }
+    }
+  ]
+}

@@ -1,0 +1,62 @@
+{
+  "schema": 1,
+  "id": "lpdfr",
+  "name": "LPDFR",
+  "author": "LPDFRMOD",
+  "homepage": "https://github.com/LPDFRMOD/LPDFR",
+  "license": "GPL-3.0",
+  "kind": "mod",
+  "category": [
+    "gameplay"
+  ],
+  "summary": {
+    "en": "Play as a police officer: answer calls, chase suspects and make arrests.",
+    "nl": "Speel als politieagent: beantwoord meldingen, achtervolg verdachten en arresteer ze."
+  },
+  "description": {
+    "en": "An early test build, forked from VCPDFR.",
+    "nl": "Een vroege testversie, afgeleid van VCPDFR."
+  },
+  "how_to_use": {
+    "en": "Wait for dispatch and press T (LT + D-pad down) to answer a call.",
+    "nl": "Wacht op een melding en druk op T (LT + D-pad omlaag) om hem aan te nemen."
+  },
+  "images": [],
+  "claims": {
+    "files": [],
+    "hotkeys": [
+      "T"
+    ]
+  },
+  "requires": [
+    {
+      "id": "vicehook"
+    }
+  ],
+  "conflicts": [],
+  "versions": [
+    {
+      "version": "0.9.0",
+      "released": "2026-12-20",
+      "asset": {
+        "url": "https://github.com/LPDFRMOD/LPDFR/releases/download/v0.9.0/LPDFR-0.9.0.zip",
+        "sha256": "f515b852c35e5d6b0eab441c52c9a69e1bde6301bf37fb7154c2da5a5ccaf56c",
+        "size": 1249162
+      },
+      "builds": {
+        "vodka": "untested",
+        "larpcity": "untested"
+      },
+      "install": [
+        {
+          "from": "LPDFR.asi",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "## LPDFR 0.9.0\n\nThe big one before 1.0.\n\n### Every agency\n- Go on duty for **any of Leonida's 16 agencies**: the Vice City, Vice Beach, Vice-Dale, Hamlet, Capri, Belville, Waning Sands, Ambrosia, Watson Bay, Key Lento and Port Gellhorn police, the Leonard, Lummox, Mariana and Kelly County sheriffs, and the **Leonida Highway Patrol** (state troopers, black cars, blue lights).\n- Their uniform, their station, and their cars **built the way the game builds them**: each agency's livery, light bar, light pattern and siren. Pick your patrol car on the go-on-duty page.\n\n### On patrol\n- **Crimes on pat"
+      }
+    }
+  ]
+}

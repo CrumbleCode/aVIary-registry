@@ -1,0 +1,78 @@
+{
+  "schema": 1,
+  "id": "larp-bot",
+  "name": "Larp Bot",
+  "author": "YeokiNoewChi",
+  "homepage": "https://github.com/YeokiNoewChi/larp-bot",
+  "license": "MIT",
+  "kind": "mod",
+  "category": [
+    "gameplay"
+  ],
+  "summary": {
+    "en": "A pretend hacker app on the in-game phone: grow a shell bot and hack cars, cameras and lights.",
+    "nl": "Een nep-hackersapp op de telefoon in het spel: laat een shell-bot groeien en hack auto's, camera's en lichten."
+  },
+  "description": {},
+  "how_to_use": {
+    "en": "Open the phone and start the Larp Bot app.",
+    "nl": "Open de telefoon en start de app Larp Bot."
+  },
+  "images": [
+    "https://raw.githubusercontent.com/YeokiNoewChi/larp-bot/main/media/bots7.png",
+    "https://raw.githubusercontent.com/YeokiNoewChi/larp-bot/main/media/menu.jpg",
+    "https://raw.githubusercontent.com/YeokiNoewChi/larp-bot/main/media/loading.jpg",
+    "https://raw.githubusercontent.com/YeokiNoewChi/larp-bot/main/media/settings.jpg"
+  ],
+  "claims": {
+    "files": [],
+    "hotkeys": []
+  },
+  "requires": [
+    {
+      "id": "vise"
+    }
+  ],
+  "conflicts": [],
+  "versions": [
+    {
+      "version": "1.6.3-beta",
+      "released": "2026-12-20",
+      "asset": {
+        "url": "https://github.com/YeokiNoewChi/larp-bot/releases/download/v1.6.3-beta/larp-bot-v1.6.3-beta.zip",
+        "sha256": "f836e9ef3ca2c3e617f84bc89442a0074fb5386e5ebbe1db23d9dbcf83f61577",
+        "size": 274610
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "tracker_hack.luau",
+          "to": "{exe}/scripts/"
+        },
+        {
+          "from": "larp_ram_addon.luau",
+          "to": "{exe}/scripts/"
+        },
+        {
+          "from": "living_weather.luau",
+          "to": "{exe}/scripts/"
+        },
+        {
+          "from": "tracker_hack/**",
+          "to": "{exe}/scripts/tracker_hack/"
+        },
+        {
+          "from": "lib/**",
+          "to": "{exe}/scripts/lib/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "**Beta.** This is the main release now and the one to install; it replaces 1.6.2 beta. It is a beta because parts of it have not been played by hand (see below); the older, most-played version is [1.2.0](https://github.com/YeokiNoewChi/larp-bot/releases/tag/v1.2.0).\n\nUnzip into VISE's `scripts` folder: `tracker_hack.luau` (Larp Bot 1.6.3 beta), the optional `larp_ram_addon.luau` (Larp RAM Addon 0.51), the optional `living_weather.luau`, the `tracker_hack` folder with its pictures, and the `lib` folder, which is needed (its files go into `scripts/lib`). Game build 1.0.2.1, single-player, VISE 0"
+      }
+    }
+  ]
+}

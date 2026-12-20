@@ -1,0 +1,69 @@
+{
+  "schema": 1,
+  "id": "vi-dualsense-audio",
+  "name": "VI DualSense Audio",
+  "author": "Gooreek",
+  "homepage": "https://github.com/Gooreek/VI-DualSense-Audio",
+  "license": "GPL-3.0",
+  "kind": "mod",
+  "category": [
+    "tools"
+  ],
+  "summary": {
+    "en": "Plays phone calls and other game sounds through the DualSense controller's speaker.",
+    "nl": "Speelt telefoongesprekken en andere spelgeluiden af via de luidspreker van de DualSense-controller."
+  },
+  "description": {
+    "en": "Over Bluetooth it needs a separate audio bridge; USB works as is.",
+    "nl": "Via Bluetooth is een aparte audiobrug nodig; USB werkt zo."
+  },
+  "how_to_use": {
+    "en": "Connect the DualSense by USB and start the game. F11 opens the settings.",
+    "nl": "Sluit de DualSense aan met USB en start het spel. F11 opent de instellingen."
+  },
+  "images": [
+    "https://raw.githubusercontent.com/Gooreek/VI-DualSense-Audio/main/assets/menu-preview.png"
+  ],
+  "claims": {
+    "files": [],
+    "hotkeys": [
+      "F11"
+    ]
+  },
+  "requires": [
+    {
+      "id": "vise"
+    }
+  ],
+  "conflicts": [],
+  "versions": [
+    {
+      "version": "Release",
+      "released": "2026-12-16",
+      "asset": {
+        "url": "https://github.com/Gooreek/VI-DualSense-Audio/releases/download/Release/VI-DualSenseAudio-v0.6.4.zip",
+        "sha256": "53212e21a768d1aa26010254af6502ab8dcbb1aea7deef756d605ecc901ca292",
+        "size": 44782
+      },
+      "builds": {
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "mods/**",
+          "to": "{mods}/"
+        },
+        {
+          "from": "plugins/**",
+          "to": "{exe}/plugins/"
+        }
+      ],
+      "keep_on_update": [
+        "{mods}/VI-DualSenseAudio.ini"
+      ],
+      "changelog": {
+        "en": "## VI DualSense Audio v0.6.4\r\n\r\nAn experimental mod that brings DualSense speaker support to GTA VI running on VODKA, aiming to recreate the original PS5 audio experience.\r\n\r\n### Features\r\n- Phone UI and police scanner audio through the DualSense speaker.\r\n- Three audio output modes: DualSense, Both and Speakers.\r\n- Adjustable volume, Voice Clarity and Dynamic Compression.\r\n- Audio device selection and automatic reconnection.\r\n- English in-game settings menu (F11).\r\n\r\n### Compatibility\r\n- VODKA 0.7.1–0.7.6\r\n- Game build 1.0.2.1\r\n- VISE required\r\n- USB connection recommended\r\n\r\n### Installation"
+      }
+    }
+  ]
+}

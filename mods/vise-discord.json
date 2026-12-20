@@ -1,0 +1,61 @@
+{
+  "schema": 1,
+  "id": "vise-discord",
+  "name": "vise-discord",
+  "author": "bagelshootingvertigo",
+  "homepage": "https://github.com/bagelshootingvertigo/vise-discord",
+  "license": "GPL-3.0",
+  "kind": "mod",
+  "category": [
+    "tools"
+  ],
+  "summary": {
+    "en": "Shows what you do in the game on your Discord profile.",
+    "nl": "Toont op je Discord-profiel wat je in het spel doet."
+  },
+  "description": {},
+  "how_to_use": {
+    "en": "Start Discord with activity sharing on, then start the game.",
+    "nl": "Start Discord met activiteit delen aan en start dan het spel."
+  },
+  "images": [],
+  "claims": {
+    "files": [],
+    "hotkeys": []
+  },
+  "requires": [
+    {
+      "id": "vise"
+    }
+  ],
+  "conflicts": [],
+  "versions": [
+    {
+      "version": "0.5.0",
+      "released": "2026-12-12",
+      "asset": {
+        "url": "https://github.com/bagelshootingvertigo/vise-discord/releases/download/v0.5.0/vise-discord-0.5.0.zip",
+        "sha256": "cbfed6c3ab96ba6d3e5b3fd425dc33e2f6dff3784b3c628ac94b04c2514b38a0",
+        "size": 205539
+      },
+      "builds": {
+        "vodka": "untested",
+        "larpcity": "untested"
+      },
+      "install": [
+        {
+          "from": "plugins/**",
+          "to": "{exe}/plugins/"
+        }
+      ],
+      "keep_on_update": [
+        "{exe}/plugins/vise-discord.ini",
+        "{exe}/plugins/vise-discord-places.ini",
+        "{exe}/plugins/vise-discord-missions.ini"
+      ],
+      "changelog": {
+        "en": "Discord Rich Presence for the title (1.0.2.1) as a VISE plugin: your character, region, vehicle, wanted level, mission and place in your Discord status. No extra launcher, nothing sent to the internet.\r\n\r\n## What's in 0.5.0\r\n\r\n- Story control scripts that start right after loading no longer show as a mission\r\n- Places: the strip clubs NINE1NINE, Jack of Hearts and Delights Cabaret, plus homes and garages\r\n- New license: GPL-3.0-or-later with an attribution term (see below)\r\n\r\n## Install\r\n\r\nYou need the title **1.0.2.1**, [VISE](https://github.com/letilav0/VISE) (a `plugins\\` folder next to the"
+      }
+    }
+  ]
+}

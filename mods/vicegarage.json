@@ -1,0 +1,63 @@
+{
+  "schema": 1,
+  "id": "vicegarage",
+  "name": "ViceGarage",
+  "author": "vicegarage",
+  "homepage": "https://github.com/vicegarage/vicegarage",
+  "license": "None given",
+  "kind": "mod",
+  "category": [
+    "vehicles"
+  ],
+  "summary": {
+    "en": "Turns the Pegassi Tower car park into your own garage.",
+    "nl": "Maakt van de parkeergarage van Pegassi Tower je eigen garage."
+  },
+  "description": {},
+  "how_to_use": {
+    "en": "Drive to the Pegassi Tower car park.",
+    "nl": "Rijd naar de parkeergarage van Pegassi Tower."
+  },
+  "images": [
+    "https://raw.githubusercontent.com/vicegarage/vicegarage/main/images/lots.jpg",
+    "https://raw.githubusercontent.com/vicegarage/vicegarage/main/images/realty-app.jpg",
+    "https://raw.githubusercontent.com/vicegarage/vicegarage/main/images/lots-on-the-map.jpg",
+    "https://raw.githubusercontent.com/vicegarage/vicegarage/main/images/menu.jpg"
+  ],
+  "claims": {
+    "files": [],
+    "hotkeys": []
+  },
+  "requires": [
+    {
+      "id": "vise",
+      "min": "0.8.0"
+    }
+  ],
+  "conflicts": [],
+  "versions": [
+    {
+      "version": "0.3.0",
+      "released": "2026-12-20",
+      "asset": {
+        "url": "https://github.com/vicegarage/vicegarage/releases/download/v0.3.0/ViceGarage-0.3.0.zip",
+        "sha256": "ac78dec4472a45b89d07b14a4cd80a2189cfb767211ab8f0a2de705057d3eb94",
+        "size": 649375
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "ViceGarage.asi",
+          "to": "{exe}/plugins/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "![ViceGarage: 4 lots to buy, 172 spaces for your cars](https://raw.githubusercontent.com/vicegarage/vicegarage/v0.3.0/images/banner.jpg)\n\nThere are now four parking lots for your cars, and you buy them in the realty app on your phone, just like the game's own garages.\n\n| Lot | Where | Spaces | Price | On sale from |\n|---|---|---|---|---|\n| Taco Bomb Lot | Port Gellhorn | 9 | $7,500 | your 2nd home |\n| Crescent Apartment Lot | Bayside | 11 | $85,000 | your 3rd home |\n| The Y Parking Lot | Ocean Beach | 34 | $350,000 | your 4th home |\n| Pegassi Tower | Tequesta Retreat | 118 | $1,000,000 | your "
+      }
+    }
+  ]
+}

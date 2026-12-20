@@ -1,0 +1,62 @@
+{
+  "schema": 1,
+  "id": "backseat-cam",
+  "name": "Backseat Cam",
+  "author": "extralifemike",
+  "homepage": "https://github.com/extralifemike/gta6-backseat-cam",
+  "license": "MIT",
+  "kind": "mod",
+  "category": [
+    "camera"
+  ],
+  "summary": {
+    "en": "Drive from the middle of the back seat.",
+    "nl": "Rijd vanuit het midden van de achterbank."
+  },
+  "description": {},
+  "how_to_use": {
+    "en": "Get in a car: the camera is on. F3 turns it off and on.",
+    "nl": "Stap in een auto: de camera staat aan. F3 zet hem uit en aan."
+  },
+  "images": [
+    "https://raw.githubusercontent.com/extralifemike/gta6-backseat-cam/main/Images/shot1.jpeg",
+    "https://raw.githubusercontent.com/extralifemike/gta6-backseat-cam/main/Images/shot2.jpeg"
+  ],
+  "claims": {
+    "files": [],
+    "hotkeys": [
+      "F3"
+    ]
+  },
+  "requires": [
+    {
+      "id": "vise",
+      "min": "0.7.1"
+    }
+  ],
+  "conflicts": [],
+  "versions": [
+    {
+      "version": "0.2.0",
+      "released": "2026-12-18",
+      "asset": {
+        "url": "https://github.com/extralifemike/gta6-backseat-cam/releases/download/v0.2.0/backseat-cam-v0.2.0.zip",
+        "sha256": "1ee641ce22b5c562440d0482e1514cc67cd733ae11471637b713aff0aa171570",
+        "size": 16835
+      },
+      "builds": {
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "scripts/backseat_cam.luau",
+          "to": "{exe}/scripts/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "The back seat is now part of the game's own camera button.\r\n\r\n- Press the camera button to go through the views. The back seat comes after the last one, then it starts again at close\r\n- F3 still jumps straight in or out\r\n- New switch in Settings > Display to take it off the camera button\r\n- Fixed: the back seat view could be missing after loading a save while sitting in a car\r\n\r\nUpdating: unzip into your Vodka folder and replace the old file. Your settings are kept.\r\n\r\nNeeds GTA VI build 1.0.2.1 and VISE 0.7.1. Single-player only."
+      }
+    }
+  ]
+}

@@ -1,0 +1,55 @@
+{
+  "schema": 1,
+  "id": "dualsense-ps5",
+  "name": "DualSense PS5",
+  "author": "StuartVoid",
+  "homepage": "https://github.com/StuartVoid/dualsense-ps5-compatibility",
+  "license": "GPL-3.0",
+  "kind": "mod",
+  "category": [
+    "tools"
+  ],
+  "summary": {
+    "en": "The PS5 version's DualSense haptics, rumble, speaker and speed limiter on PC.",
+    "nl": "De DualSense-haptiek, trillingen, luidspreker en snelheidsbegrenzer van de PS5-versie op pc."
+  },
+  "description": {},
+  "how_to_use": {
+    "en": "Connect the DualSense and start the game.",
+    "nl": "Sluit de DualSense aan en start het spel."
+  },
+  "images": [],
+  "claims": {
+    "files": [],
+    "hotkeys": []
+  },
+  "requires": [],
+  "conflicts": [],
+  "versions": [
+    {
+      "version": "1.0.4",
+      "released": "2026-12-18",
+      "asset": {
+        "url": "https://github.com/StuartVoid/dualsense-ps5-compatibility/releases/download/v1.0.4/dualsense-ps5.dll",
+        "sha256": "aeec51d8ffbefde8e18ec4335d63a4359317e71379b0070d98945eac77935bdf",
+        "size": 740352
+      },
+      "builds": {
+        "vodka": "untested",
+        "larpcity": "untested",
+        "victory": "untested",
+        "darner": "untested"
+      },
+      "install": [
+        {
+          "from": "dualsense-ps5.dll",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "## Fixes\n- **Pause menu and settings haptics on every other item over Bluetooth.** The mod stopped sending haptics to the pad between sounds and started again for the next one, and the pad lost every other short tick doing that. It now keeps sending silence between sounds, so every item ticks, as on a PS5. USB already worked this way.\n\n## Logging\n- `log_haptics=1` now also logs dropped haptic frames and the reports the layer sends to the pad, which helps with bug reports. It is off by default.\n\n## Install\nReplace `dualsense-ps5.dll` in your `mods` folder. Your `dualsense-ps5.ini` can stay. You"
+      }
+    }
+  ]
+}

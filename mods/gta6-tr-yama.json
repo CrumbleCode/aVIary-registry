@@ -1,0 +1,60 @@
+{
+  "schema": 1,
+  "id": "gta6-tr-yama",
+  "name": "GTA VI Türkçe Yama (emretascii)",
+  "author": "emretascii",
+  "homepage": "https://github.com/emretascii/gta6-tr-yama",
+  "license": "MIT",
+  "kind": "mod",
+  "category": [
+    "tools"
+  ],
+  "summary": {
+    "en": "Turkish translation of the game's text and subtitles.",
+    "nl": "Turkse vertaling van de teksten en ondertitels van het spel."
+  },
+  "description": {},
+  "how_to_use": {
+    "en": "Start the game: the text is in Turkish.",
+    "nl": "Start het spel: de tekst is in het Turks."
+  },
+  "images": [],
+  "claims": {
+    "files": [],
+    "hotkeys": []
+  },
+  "requires": [],
+  "conflicts": [
+    "turkce-yama"
+  ],
+  "versions": [
+    {
+      "version": "1.0.1",
+      "released": "2026-11-29",
+      "asset": {
+        "url": "https://github.com/emretascii/gta6-tr-yama/releases/download/v1.0.1/GTA6-TR-Yama.zip",
+        "sha256": "9b645c2f6634a0e7833ec6e8c6b43323d2d343c06bb5be8e6ec65a5de3394fbe",
+        "size": 12597967
+      },
+      "builds": {
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "winmm.dll",
+          "to": "{mods}/"
+        },
+        {
+          "from": "tr_yama/**",
+          "to": "{mods}/tr_yama/"
+        }
+      ],
+      "keep_on_update": [
+        "{mods}/tr_yama/tr_yama.ini"
+      ],
+      "changelog": {
+        "en": "## GTA VI Türkçe Yama — v1.0.1 (Hata Düzeltmeleri)\n\nv1.0.0'daki çeviri hataları düzeltildi. Toplam **334 satır** güncellendi; satır sayısı (572.462) ve tüm oyun etiketleri (`~INPUT_...~`, `~BLIP_...~`, `~sl:...~`) aynen korundu.\n\n### Düzeltilenler\n- **Yanlış çeviriler:** silah parçası *stock* artık \"dipçik\", *Till* \"Yazar Kasa\", diyalog seçeneği *Mock* \"Alay Et\", *Lockup* \"Depo\", *Defuse* \"Etkisiz Hale Getir\"; *Pick-Up*, poligon zorluk seviyeleri (Usta / Pazar) ve benzerleri.\n- **\"fire\" argosu:** \"That car is fire\" gibi cümleler \"ateş ediyor\" yerine \"yakıyor / bomba\" olarak çevrildi (67 satır)"
+      }
+    }
+  ]
+}

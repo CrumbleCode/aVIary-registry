@@ -1,0 +1,58 @@
+{
+  "schema": 1,
+  "id": "saved-spot",
+  "name": "Saved Spot",
+  "author": "xRunePT",
+  "homepage": "https://github.com/xRunePT/saved-spot",
+  "license": "MIT",
+  "kind": "mod",
+  "category": [
+    "gameplay"
+  ],
+  "summary": {
+    "en": "Loads you where you last saved instead of at a safehouse.",
+    "nl": "Laadt je op de plek waar je het laatst opsloeg in plaats van bij een safehouse."
+  },
+  "description": {},
+  "how_to_use": {
+    "en": "Save anywhere and load that save.",
+    "nl": "Sla ergens op en laad die save."
+  },
+  "images": [],
+  "claims": {
+    "files": [],
+    "hotkeys": []
+  },
+  "requires": [
+    {
+      "id": "vise",
+      "min": "0.6.0"
+    }
+  ],
+  "conflicts": [],
+  "versions": [
+    {
+      "version": "1.0",
+      "released": "2026-12-19",
+      "asset": {
+        "url": "https://github.com/xRunePT/saved-spot/releases/download/1.0/saved_spot.luau",
+        "sha256": "371da48df020cf62f861fa58ec9255011a58ff4c8d5469f3f972c17279da2b11",
+        "size": 46000
+      },
+      "builds": {
+        "vodka": "untested",
+        "larpcity": "untested"
+      },
+      "install": [
+        {
+          "from": "saved_spot.luau",
+          "to": "{exe}/scripts/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "Initial release.\r\n\r\n## Requirements\r\n\r\n- GTA VI **1.0.2.1**: the natives it uses are checked against that build.\r\n- **VISE 0.6.0 or later**, with any runner VISE supports. It was tested with VISE 0.9.0 and the VODKA runner.\r\n\r\n## Install\r\n\r\n1. Install VISE first, and check it works: `vise.log` is written in the game folder when you launch.\r\n2. Copy `saved_spot.luau` from this download into the game's VISE `scripts\\` folder, next to\r\n   your other `.luau` scripts.\r\n3. Start the game and load a save. Play for a few seconds and save, so the save gets a spot. From then on,\r\n   loading that save br"
+      }
+    }
+  ]
+}

@@ -1,0 +1,73 @@
+{
+  "schema": 1,
+  "id": "advance-control",
+  "name": "Advance Control",
+  "author": "Shaun-Fong",
+  "homepage": "https://github.com/Shaun-Fong/vise-advance-control",
+  "license": "GPL-3.0",
+  "kind": "mod",
+  "category": [
+    "tools"
+  ],
+  "summary": {
+    "en": "Better keyboard and mouse controls that you set yourself in plain INI files.",
+    "nl": "Betere toetsenbord- en muisbediening die je zelf instelt in gewone INI-bestanden."
+  },
+  "description": {},
+  "how_to_use": {
+    "en": "Edit plugins/advance_control/keymap.ini, then reload it from the VISE menu.",
+    "nl": "Pas plugins/advance_control/keymap.ini aan en laad het opnieuw via het VISE-menu."
+  },
+  "images": [
+    "https://raw.githubusercontent.com/Shaun-Fong/vise-advance-control/main/docs/1.png",
+    "https://raw.githubusercontent.com/Shaun-Fong/vise-advance-control/main/docs/2.png",
+    "https://raw.githubusercontent.com/Shaun-Fong/vise-advance-control/main/docs/3.png"
+  ],
+  "claims": {
+    "files": [],
+    "hotkeys": []
+  },
+  "requires": [
+    {
+      "id": "vise",
+      "min": "0.5.0"
+    }
+  ],
+  "conflicts": [],
+  "versions": [
+    {
+      "version": "1.0.7",
+      "released": "2026-12-19",
+      "asset": {
+        "url": "https://github.com/Shaun-Fong/vise-advance-control/releases/download/v1.0.7/advance_control-1.0.7-windows-x64.zip",
+        "sha256": "6980cbe68dd709a18456a2569f196be210d46e823f90a379e887d20675f336b6",
+        "size": 330894
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "plugins/advance_control.asi",
+          "to": "{exe}/plugins/"
+        },
+        {
+          "from": "plugins/advance_control.ini",
+          "to": "{exe}/plugins/"
+        },
+        {
+          "from": "plugins/advance_control/**",
+          "to": "{exe}/plugins/advance_control/"
+        }
+      ],
+      "keep_on_update": [
+        "{exe}/plugins/advance_control.ini",
+        "{exe}/plugins/advance_control/keymap.ini"
+      ],
+      "changelog": {
+        "en": "**Full Changelog**: https://github.com/Shaun-Fong/vise-advance-control/compare/v1.0.5...v1.0.7"
+      }
+    }
+  ]
+}

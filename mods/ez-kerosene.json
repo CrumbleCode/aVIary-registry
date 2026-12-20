@@ -1,0 +1,66 @@
+{
+  "schema": 1,
+  "id": "ez-kerosene",
+  "name": "EZ Kerosene",
+  "author": "HexAbyss",
+  "homepage": "https://github.com/HexAbyss/ez-kerosene",
+  "license": "MIT",
+  "kind": "mod",
+  "category": [
+    "menus"
+  ],
+  "summary": {
+    "en": "A simplified Kerosene menu that is easy to install.",
+    "nl": "Een vereenvoudigd Kerosene-menu dat makkelijk te installeren is."
+  },
+  "description": {},
+  "how_to_use": {
+    "en": "Press F4. Insert reloads the menu without restarting the game.",
+    "nl": "Druk op F4. Insert laadt het menu opnieuw zonder het spel te herstarten."
+  },
+  "images": [
+    "https://raw.githubusercontent.com/HexAbyss/ez-kerosene/main/art/ez-kerosene-banner.png",
+    "https://raw.githubusercontent.com/HexAbyss/ez-kerosene/main/art/ez-kerosene-social-preview.png",
+    "https://raw.githubusercontent.com/HexAbyss/ez-kerosene/main/art/gallery/01-main-menu.jpg",
+    "https://raw.githubusercontent.com/HexAbyss/ez-kerosene/main/art/kerosene-menu-showcase.png"
+  ],
+  "claims": {
+    "files": [],
+    "hotkeys": [
+      "F4",
+      "Insert"
+    ]
+  },
+  "requires": [
+    {
+      "id": "vicehook"
+    }
+  ],
+  "conflicts": [
+    "kerosene"
+  ],
+  "versions": [
+    {
+      "version": "0.13.1-alpha",
+      "released": "2026-12-17",
+      "asset": {
+        "url": "https://github.com/HexAbyss/ez-kerosene/releases/download/v0.13.1-alpha/EZKerosene.zip",
+        "sha256": "2e7eb8712ec127b70abf68609db38f05d3222066a4be4224c604a67eb140a0d8",
+        "size": 7499145
+      },
+      "builds": {
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "EZKerosene.asi",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "Built on Kerosene 0.13.1-alpha. The menu is Kerosene's; this fork only changes how you install it.\n\n**Install:** extract `EZKerosene.zip` into Vodka's `mods` folder (Vodka launcher: Mods > Open folder), start the game and press F4. No installer, no command prompt. Press Insert in game to reload the menu.\n\n**New in Kerosene 0.13.1:** Jason and Lucia no longer load faceless or invisible after a restart, Wear Their Look can be changed and kept, RB and d-pad Left work again in the pause menu, map and photo mode, a key Windows reads as held no longer runs the menu away, and Fix Game Weather no long"
+      }
+    }
+  ]
+}

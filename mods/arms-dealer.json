@@ -1,0 +1,57 @@
+{
+  "schema": 1,
+  "id": "arms-dealer",
+  "name": "Underground Arms Dealer",
+  "author": "TUE-HOT",
+  "homepage": "https://github.com/TUE-HOT/gta6-arms-dealer-mod",
+  "license": "None given",
+  "kind": "mod",
+  "category": [
+    "gameplay"
+  ],
+  "summary": {
+    "en": "Deal guns on the black market from a burner phone and build up your reputation.",
+    "nl": "Handel in wapens op de zwarte markt via een prepaidtelefoon en bouw je reputatie op."
+  },
+  "description": {},
+  "how_to_use": {
+    "en": "Open the burner phone to take orders.",
+    "nl": "Open de prepaidtelefoon om bestellingen aan te nemen."
+  },
+  "images": [],
+  "claims": {
+    "files": [],
+    "hotkeys": []
+  },
+  "requires": [
+    {
+      "id": "vise",
+      "min": "0.5.0"
+    }
+  ],
+  "conflicts": [],
+  "versions": [
+    {
+      "version": "2.32",
+      "released": "2026-12-19",
+      "asset": {
+        "url": "https://github.com/TUE-HOT/gta6-arms-dealer-mod/releases/download/2.32/vente_armes_2.32.zip",
+        "sha256": "c120dfeafc5606c09f67070e2caf6bcee5e59c1ed34fd213a6f0b710a3b5b178",
+        "size": 4654424
+      },
+      "builds": {
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "scripts/**",
+          "to": "{exe}/scripts/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "the default is now R3 (right stick click) + D-pad, so no more conflict with Vice Mod. You can also pick RB, LB, View or none in the phone: Settings → Controller."
+      }
+    }
+  ]
+}

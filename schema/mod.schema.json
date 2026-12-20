@@ -62,6 +62,14 @@
         "keep_on_update": { "type": "array", "items": { "type": "string" } },
         "reviewed": { "type": "object", "required": ["by", "on"], "properties": { "by": { "type": "string" }, "on": { "type": "string" }, "notes": { "type": "string" } } },
         "changelog": { "$ref": "#/$defs/text" },
+        "provides": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": ["id", "version", "plugins"],
+            "properties": { "id": { "type": "string" }, "version": { "type": "string" }, "plugins": { "type": "string", "pattern": "^\\{exe\\}/.*/$" } }
+          }
+        },
         "available": { "type": "boolean" }
       }
     }

@@ -1,0 +1,68 @@
+{
+  "schema": 1,
+  "id": "vi-ultimate-radio",
+  "name": "VI Ultimate Radio",
+  "author": "jecknaguib-pixel",
+  "homepage": "https://github.com/jecknaguib-pixel/VI_Ultimate_Radio",
+  "license": "MIT",
+  "kind": "mod",
+  "category": [
+    "music"
+  ],
+  "summary": {
+    "en": "One radio station that plays from Spotify, Yandex Music, browsers or local players.",
+    "nl": "Eén radiozender die speelt vanuit Spotify, Yandex Music, browsers of lokale spelers."
+  },
+  "description": {},
+  "how_to_use": {
+    "en": "Tune the radio to the station. F8 opens its menu.",
+    "nl": "Stem de radio af op de zender. F8 opent het menu."
+  },
+  "images": [
+    "https://raw.githubusercontent.com/jecknaguib-pixel/VI_Ultimate_Radio/main/assets/banner.png"
+  ],
+  "claims": {
+    "files": [],
+    "hotkeys": [
+      "F8"
+    ]
+  },
+  "requires": [
+    {
+      "id": "vise",
+      "min": "0.7.1"
+    }
+  ],
+  "conflicts": [],
+  "versions": [
+    {
+      "version": "0.3.0",
+      "released": "2026-12-20",
+      "asset": {
+        "url": "https://github.com/jecknaguib-pixel/VI_Ultimate_Radio/releases/download/v0.3.0/VI_Ultimate_Radio-0.3.0.zip",
+        "sha256": "f114a5ba43b4df5184b90b3a314e195ce181e8246a2ecd5baa4d7b45ca628a46",
+        "size": 4915520
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "VI_Ultimate_Radio-0.3.0/plugins/**",
+          "to": "{exe}/plugins/"
+        },
+        {
+          "from": "VI_Ultimate_Radio-0.3.0/scripts/**",
+          "to": "{exe}/scripts/"
+        }
+      ],
+      "keep_on_update": [
+        "{exe}/plugins/vi_ultimate_radio.toml"
+      ],
+      "changelog": {
+        "en": "# VI Ultimate Radio 0.3.0\n\n**by vzlslvt**\n\nOne station on the radio wheel in **6/VI** — **VZLSLVT RADIO** — for Yandex Music, Spotify, Apple Music, Deezer, Tidal, VK Music, Twitch, browsers and local players.\n\nThis is the big volume update: your car volume now regulates **every radio station** heard in your own car, and the HUD volume bar follows the radio wheel. It replaces **0.2.3** and includes everything from 0.2.2 / 0.2.3.\n\n## New in 0.3.0\n\n### Radio volume for every station in your car\n- **All stations, your car only.** The 0–100% car level now scales the game's own per-emitter radio str"
+      }
+    }
+  ]
+}

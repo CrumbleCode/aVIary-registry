@@ -173,6 +173,10 @@
         {
           "from": "HudMeters/LICENSE",
           "to": "{mods}/HudMeters/"
+        },
+        {
+          "from": "HudMeters/fonts/**",
+          "to": "{mods}/HudMeters/fonts/"
         }
       ],
       "keep_on_update": [],

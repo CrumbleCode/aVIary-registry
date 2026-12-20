@@ -1,0 +1,68 @@
+{
+  "schema": 1,
+  "id": "vice-living",
+  "name": "Vice Living",
+  "author": "pictoe",
+  "homepage": "https://github.com/pictoe/vice-living",
+  "license": "None given",
+  "kind": "mod",
+  "category": [
+    "gameplay"
+  ],
+  "summary": {
+    "en": "Buy homes, furniture, cars and businesses from the phone.",
+    "nl": "Koop huizen, meubels, auto's en zaken via de telefoon."
+  },
+  "description": {
+    "en": "aVIary places the mod. Its phone apps are installed with the author's Python script and need VISE and phone-kit.",
+    "nl": "aVIary plaatst de mod. De telefoon-apps installeer je met het Python-script van de maker; die hebben VISE en phone-kit nodig."
+  },
+  "how_to_use": {
+    "en": "Open the iFruit phone to buy. At a garage door press E or D-pad right to park.",
+    "nl": "Open de iFruit-telefoon om te kopen. Druk bij een garagedeur op E of D-pad rechts om te parkeren."
+  },
+  "images": [
+    "https://raw.githubusercontent.com/pictoe/vice-living/main/docs/img/realestate.jpg",
+    "https://raw.githubusercontent.com/pictoe/vice-living/main/docs/img/garages.jpg",
+    "https://raw.githubusercontent.com/pictoe/vice-living/main/docs/img/cars.jpg",
+    "https://raw.githubusercontent.com/pictoe/vice-living/main/docs/img/furniture.jpg"
+  ],
+  "claims": {
+    "files": [],
+    "hotkeys": []
+  },
+  "requires": [
+    {
+      "id": "vicehook"
+    }
+  ],
+  "conflicts": [],
+  "versions": [
+    {
+      "version": "1.13",
+      "released": "2026-12-19",
+      "asset": {
+        "url": "https://github.com/pictoe/vice-living/releases/download/v1.13/ViceLiving.zip",
+        "sha256": "cd39c47ab15bef9596e82e2a471f906e0da1585442aeedf3a342c9db727311b6",
+        "size": 93582246
+      },
+      "builds": {
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "mods/ViceLiving.asi",
+          "to": "{mods}/"
+        },
+        {
+          "from": "mods/ViceLiving/**",
+          "to": "{mods}/ViceLiving/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "- **New: restock runs.** On one of your businesses in the Businesses app, press **Restock run**. A pink van on the map marks a supplier 0.4 to 2 km away. Pick the supplies up there, then bring them back within 20 minutes. The business then makes 50% more for the next three paydays.\r\n- **New: business upgrades.** Up to three levels, each adding 20% to the business's income. A level costs a quarter of the price, times the level. Selling gives back 70% of what you paid, upgrades included.\r\n- **New: renting out a home.** In Real Estate, **Rent it out** finds tenants for one of your homes. They pay"
+      }
+    }
+  ]
+}

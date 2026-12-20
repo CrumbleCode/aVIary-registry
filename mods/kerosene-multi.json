@@ -1,0 +1,64 @@
+{
+  "schema": 1,
+  "id": "kerosene-multi",
+  "name": "Kerosene Multi",
+  "author": "Satanas1275",
+  "homepage": "https://github.com/Satanas1275/Kerosene-multiplayer",
+  "license": "CC-BY-NC-SA-4.0",
+  "kind": "mod",
+  "category": [
+    "coop"
+  ],
+  "summary": {
+    "en": "Co-op in free roam: players in the same lobby see each other.",
+    "nl": "Co-op in free roam: spelers in dezelfde lobby zien elkaar."
+  },
+  "description": {},
+  "how_to_use": {
+    "en": "Open Kerosene and use the Multi page to create or join a lobby.",
+    "nl": "Open Kerosene en maak of open een lobby op de pagina Multi."
+  },
+  "images": [],
+  "claims": {
+    "files": [],
+    "hotkeys": []
+  },
+  "requires": [
+    {
+      "id": "kerosene",
+      "min": "0.10.0"
+    }
+  ],
+  "conflicts": [],
+  "versions": [
+    {
+      "version": "1.3.0",
+      "released": "2026-12-19",
+      "asset": {
+        "url": "https://github.com/Satanas1275/Kerosene-multiplayer/releases/download/1.3.0/kerosene-multiplayer-1.3.0.zip",
+        "sha256": "0fbf01e4b11ecf876ca3202a826c2c34d474560c28d380d4a3311ac2e61d2954",
+        "size": 482194
+      },
+      "builds": {
+        "victory": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "Multi.asi",
+          "to": "{mods}/"
+        },
+        {
+          "from": "Multi/**",
+          "to": "{mods}/Multi/"
+        }
+      ],
+      "keep_on_update": [
+        "{mods}/Multi/settings.ini"
+      ],
+      "changelog": {
+        "en": "# Kerosene Multiplayer 1.3.0 — Shared streets and PvP\r\n\r\n**Update everyone in the lobby to 1.3.0.** Existing players can keep their settings.\r\n\r\n## Shared streets\r\n\r\n- The host controls the movement of nearby pedestrians and traffic. Clients animate pedestrians using the same walking and running system as remote players. Drivers remain visible while their cars follow the host's route.\r\n- With `entities=1` and `local_population=0`, local traffic suppression stays active throughout the client session, including gaps between updates. Cleanup follows the client and protects player vehicles, replic"
+      }
+    }
+  ]
+}

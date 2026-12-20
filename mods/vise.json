@@ -13,7 +13,10 @@
     "en": "Script extender: loads plugins and Luau scripts, with its own menu (F4).",
     "nl": "Script-uitbreiding: laadt plugins en Luau-scripts, met een eigen menu (F4)."
   },
-  "description": {},
+  "description": {
+    "en": "VISE loads plugins and Luau scripts, with its own menu. It brings its own ViceHook too, so ViceHook mods run on VISE: while VISE is on, aVIary puts them in VISE's plugins folder and switches the separate ViceHook off. Only one ViceHook can run in the game. When VISE goes, they move back.",
+    "nl": "VISE laadt plugins en Luau-scripts, met een eigen menu. Het heeft ook een eigen ViceHook, dus ViceHook-mods draaien op VISE: zolang VISE aan staat, zet aVIary ze in de plugins-map van VISE en zet het de losse ViceHook uit. Er kan maar één ViceHook in het spel draaien. Als VISE weggaat, gaan ze terug."
+  },
   "how_to_use": {
     "en": "Start the game, wait until shaders are done, then press F4 or Insert.",
     "nl": "Start het spel, wacht tot de shaders klaar zijn en druk dan op F4 of Insert."
@@ -25,7 +28,8 @@
   "claims": {
     "files": [
       "{exe}/xinput1_4.dll",
-      "{exe}/vise_core.dll"
+      "{exe}/vise_core.dll",
+      "{exe}/ViceHook.dll"
     ],
     "hotkeys": [
       "F4"
@@ -505,6 +509,10 @@
           "to": "{exe}/"
         },
         {
+          "from": "VISE-Runner-Bundle-0.8.0-windows-x64/ViceHook.dll",
+          "to": "{exe}/"
+        },
+        {
           "from": "VISE-Runner-Bundle-0.8.0-windows-x64/vise.ini",
           "to": "{exe}/"
         },
@@ -534,7 +542,14 @@
       ],
       "changelog": {
         "en": "# VISE v0.8.0 Release Notes\n\n| Download | File | Who It's For |\n| :--- | :--- | :--- |\n| **VISE v0.8.0 for Windows** | `VISE-Runner-Bundle-0.8.0-windows-x64.zip` | **Windows players** (and Wine/Proton / PengVIn) — includes `Install-VISE.cmd`, `Install-VISE.sh`, VISE Core, `ViceHook.dll` (0.14.2 compat, 82 exports), offline bundled optional Kerosene, VISE Menu (with 7 locale packs), M&K, VFS, Luau, and optional `vise-console.asi` |\n| **VISE v0.8.0 for Linux / SteamOS** | `VISE-Linux-Runner-Bundle-0.8.0-linux-x64.tar.gz` | **Native Linux / SteamOS players** — `Install-VISE.sh`, `libvise_core.so`, `libvise-luau.so`, and `vise-manage.sh` |\n| **VISE v0.8.0 Developer SDK** | `VISE-Developer-SDK-0."
-      }
+      },
+      "provides": [
+        {
+          "id": "vicehook",
+          "version": "0.14.2",
+          "plugins": "{exe}/plugins/"
+        }
+      ]
     },
     {
       "version": "0.9.0",
@@ -555,6 +570,10 @@
         },
         {
           "from": "VISE-Runner-Bundle-0.9.0-windows-x64/vise_core.dll",
+          "to": "{exe}/"
+        },
+        {
+          "from": "VISE-Runner-Bundle-0.9.0-windows-x64/ViceHook.dll",
           "to": "{exe}/"
         },
         {
@@ -587,7 +606,14 @@
       ],
       "changelog": {
         "en": "# VISE v0.9.0 Release Notes\n\n| Download | File | Who It's For |\n| :--- | :--- | :--- |\n| **VISE v0.9.0 for Windows** | `VISE-Runner-Bundle-0.9.0-windows-x64.zip` | **Windows players** (and Wine/Proton / PengVIn) — includes `Install-VISE.cmd`, `Install-VISE.sh`, VISE Core, `ViceHook.dll` (0.17.0 compat, 152 exports), offline bundled optional Kerosene `v0.13.5-alpha` (with extra hotkeys & update nag disabled by default), VISE Menu (with 7 locale packs), M&K, VFS, `vise-textures.asi`, Luau, and optional `vise-console.asi` |\n| **VISE v0.9.0 for Kelvaroq** | `VISE-Kelvaroq-0.9.0-windows-x64.zip` | **Kelvaroq launcher players** — `vise_kelvaroq_hook.dll` script-hook bundle with explicit mapped-ima"
-      }
+      },
+      "provides": [
+        {
+          "id": "vicehook",
+          "version": "0.17.0",
+          "plugins": "{exe}/plugins/"
+        }
+      ]
     },
     {
       "version": "0.9.1",
@@ -608,6 +634,10 @@
         },
         {
           "from": "VISE-Runner-Bundle-0.9.1-windows-x64/vise_core.dll",
+          "to": "{exe}/"
+        },
+        {
+          "from": "VISE-Runner-Bundle-0.9.1-windows-x64/ViceHook.dll",
           "to": "{exe}/"
         },
         {
@@ -640,7 +670,14 @@
       ],
       "changelog": {
         "en": "# VISE v0.9.1 Release Notes\n\n| Download | File | Who It's For |\n| :--- | :--- | :--- |\n| **VISE v0.9.1 for Windows** | `VISE-Runner-Bundle-0.9.1-windows-x64.zip` | **Windows players** (and Wine/Proton / PengVIn) — includes `Install-VISE.cmd`, `Install-VISE.sh`, VISE Core, `ViceHook.dll` (0.20.0 compat, 201 exports), offline bundled optional Kerosene `v0.14.0-alpha` (with extra hotkeys & update nag disabled by default), VISE Menu (with full zh-CN & 7 locale packs), M&K, VFS, `vise-textures.asi`, Luau, and optional `vise-console.asi` |\n| **VISE v0.9.1 for Kelvaroq** | `VISE-Kelvaroq-0.9.1-windows-x64.zip` | **Kelvaroq launcher players** — `vise_kelvaroq_hook.dll` script-hook bundle with explic"
-      }
+      },
+      "provides": [
+        {
+          "id": "vicehook",
+          "version": "0.20.0",
+          "plugins": "{exe}/plugins/"
+        }
+      ]
     }
   ]
 }

@@ -1,0 +1,64 @@
+{
+  "schema": 1,
+  "id": "x3vice",
+  "name": "x3Vice",
+  "author": "Alexr03",
+  "homepage": "https://github.com/Alexr03/x3Vice",
+  "license": "MIT",
+  "kind": "mod",
+  "category": [
+    "menus"
+  ],
+  "summary": {
+    "en": "An in-game mod menu and trainer in one DLL and one folder.",
+    "nl": "Een modmenu en trainer in het spel, in één DLL en één map."
+  },
+  "description": {},
+  "how_to_use": {
+    "en": "Press Page Down to open the menu. Page Up turns no-clip on and off.",
+    "nl": "Druk op Page Down om het menu te openen. Page Up zet no-clip aan en uit."
+  },
+  "images": [
+    "https://raw.githubusercontent.com/Alexr03/x3Vice/main/docs/x3vice-menu.png"
+  ],
+  "claims": {
+    "files": [],
+    "hotkeys": [
+      "PageDown",
+      "PageUp"
+    ]
+  },
+  "requires": [],
+  "conflicts": [],
+  "versions": [
+    {
+      "version": "0.5.0",
+      "released": "2026-12-12",
+      "asset": {
+        "url": "https://github.com/Alexr03/x3Vice/releases/download/v0.5.0/x3Vice-v0.5.0.zip",
+        "sha256": "73a64dbf8ae5adbab9faab419a19db9d36c8d8e012ba3996eb15473eb355b0b9",
+        "size": 4943826
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "x3Vice.dll",
+          "to": "{mods}/"
+        },
+        {
+          "from": "x3viceStuff/**",
+          "to": "{mods}/x3viceStuff/"
+        }
+      ],
+      "keep_on_update": [
+        "{mods}/x3viceStuff/x3viceConfig.ini"
+      ],
+      "changelog": {
+        "en": "**Full Changelog**: https://github.com/Alexr03/x3Vice/compare/v0.4.1...v0.5.0"
+      }
+    }
+  ]
+}

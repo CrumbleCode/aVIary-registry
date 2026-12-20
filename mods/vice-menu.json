@@ -1,0 +1,71 @@
+{
+  "schema": 1,
+  "id": "vice-menu",
+  "name": "VICE Menu",
+  "author": "Exanety",
+  "homepage": "https://github.com/Exanety/vice-menu",
+  "license": "MIT",
+  "kind": "mod",
+  "category": [
+    "menus"
+  ],
+  "summary": {
+    "en": "A modified Kerosene menu with its own look and extra options.",
+    "nl": "Een aangepast Kerosene-menu met een eigen uiterlijk en extra opties."
+  },
+  "description": {
+    "en": "VICE Menu takes Kerosene's place (its file is also called Kerosene.asi), so only one of the two can be on.",
+    "nl": "VICE Menu neemt de plaats van Kerosene in (het bestand heet ook Kerosene.asi), dus er kan er maar één van de twee aan staan."
+  },
+  "how_to_use": {
+    "en": "Press F4 in the game, as with Kerosene.",
+    "nl": "Druk in het spel op F4, net als bij Kerosene."
+  },
+  "images": [
+    "https://raw.githubusercontent.com/Exanety/vice-menu/main/screenshots/player.png",
+    "https://raw.githubusercontent.com/Exanety/vice-menu/main/screenshots/esp.png",
+    "https://raw.githubusercontent.com/Exanety/vice-menu/main/screenshots/world.png",
+    "https://raw.githubusercontent.com/Exanety/vice-menu/main/screenshots/vehicle.png"
+  ],
+  "claims": {
+    "files": [
+      "{mods}/Kerosene.asi"
+    ],
+    "hotkeys": [
+      "F4"
+    ]
+  },
+  "requires": [
+    {
+      "id": "vicehook"
+    }
+  ],
+  "conflicts": [
+    "kerosene"
+  ],
+  "versions": [
+    {
+      "version": "1.1.0",
+      "released": "2026-12-17",
+      "asset": {
+        "url": "https://github.com/Exanety/vice-menu/releases/download/v1.1.0/VICE-Menu-v1.1.0.zip",
+        "sha256": "fa98753ede993085e4b977d27abe24127126594d10eeacf2d3655f50d0a051a8",
+        "size": 6532076
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "mods/**",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "Based on [Kerosene](https://github.com/ACDevkit/Kerosene) 0.12.1-alpha by ACDevkit (was 0.10.2-alpha).\r\n\r\n**New from Kerosene**\r\n- Sandbox: 24 toys such as Tornado, Black Hole, Zombie Mode, Vehicle Gun and Telekinesis\r\n- Spooner: place objects, vehicles and peds from a free camera\r\n- Mod Shop, Wheels, Saved Vehicles, Auto Drive, Police Siren\r\n- Key Bindings, Remember Options, Training Levels, Heat, Spawn by Hash, Wear Their Look\r\n\r\n**New in VICE Menu**\r\n- Jetpack, Rewind Time, Flying Car, slow motion while aiming or on a kill\r\n- Waves, Flood, day length, Reckless Drivers, Auto-Skip for cutscen"
+      }
+    }
+  ]
+}

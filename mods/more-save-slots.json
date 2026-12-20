@@ -1,0 +1,60 @@
+{
+  "schema": 1,
+  "id": "more-save-slots",
+  "name": "More Save Slots",
+  "author": "PorlocK-BR",
+  "homepage": "https://github.com/PorlocK-BR/More-Save-Slots",
+  "license": "MIT",
+  "kind": "mod",
+  "category": [
+    "tools"
+  ],
+  "summary": {
+    "en": "Adds extra pages of save slots to the game's own save and load menus.",
+    "nl": "Voegt extra pagina's met opslagplekken toe aan de eigen opslaan- en laadmenu's van het spel."
+  },
+  "description": {},
+  "how_to_use": {
+    "en": "Open the save or load menu and switch pages. The number of pages is set in MoreSaveSlots.ini in the game's data folder.",
+    "nl": "Open het opslaan- of laadmenu en wissel van pagina. Het aantal pagina's staat in MoreSaveSlots.ini in de datamap van het spel."
+  },
+  "images": [],
+  "claims": {
+    "files": [],
+    "hotkeys": []
+  },
+  "requires": [
+    {
+      "id": "vise"
+    }
+  ],
+  "conflicts": [],
+  "versions": [
+    {
+      "version": "1.0.0",
+      "released": "2026-12-19",
+      "asset": {
+        "url": "https://github.com/PorlocK-BR/More-Save-Slots/releases/download/v1.0.0/MoreSaveSlots-v1.0.0-Windows.zip",
+        "sha256": "6dffe03f1eb2552523776dceae978c8dfe38ccedc1e7f04f4df7479c6c20ee29",
+        "size": 215819
+      },
+      "builds": {
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "mods/**",
+          "to": "{mods}/"
+        },
+        {
+          "from": "plugins/**",
+          "to": "{exe}/plugins/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "## More Save Slots 1.0.0\r\n\r\n* 120 manual save slots by default (8 pages of 15), adjustable from 1 to 32 pages.\r\n* Existing manual saves remain on page 1; the autosave stays shared.\r\n* Switch pages directly in the game’s Save/Load menus with Q/E, LB/RB or L1/R1.\r\n* Automatic language and input prompt selection, including 13 locale variants.\r\n* Windows x64; tested with Vodka 0.7.7 and 0.8.1, title build 1.0.2.1, official VISE 0.6.2 (ABI 1.4+ required).\r\n\r\nDownload `MoreSaveSlots-v1.0.0-Windows.zip`, extract both folders beside the Vodka executable, and start normally with VISE enabled. Existing "
+      }
+    }
+  ]
+}

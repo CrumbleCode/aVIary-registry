@@ -1,0 +1,66 @@
+{
+  "schema": 1,
+  "id": "yandaxi",
+  "name": "Yandaxi Taxi",
+  "author": "benzobak83",
+  "homepage": "https://github.com/benzobak83/Yandaxi",
+  "license": "MIT",
+  "kind": "mod",
+  "category": [
+    "gameplay"
+  ],
+  "summary": {
+    "en": "Work as a taxi driver with an app on the in-game phone: orders, passengers, GPS and a rating.",
+    "nl": "Werk als taxichauffeur met een app op de telefoon in het spel: ritten, passagiers, gps en een beoordeling."
+  },
+  "description": {},
+  "how_to_use": {
+    "en": "Get behind the wheel, open Yandaxi Taxi on the phone and choose Go online.",
+    "nl": "Ga achter het stuur zitten, open Yandaxi Taxi op de telefoon en kies Go online."
+  },
+  "images": [
+    "https://raw.githubusercontent.com/benzobak83/Yandaxi/main/docs/img/en/home.png",
+    "https://raw.githubusercontent.com/benzobak83/Yandaxi/main/docs/img/en/offer.png",
+    "https://raw.githubusercontent.com/benzobak83/Yandaxi/main/docs/img/en/drive.png",
+    "https://raw.githubusercontent.com/benzobak83/Yandaxi/main/docs/img/en/receipt.png"
+  ],
+  "claims": {
+    "files": [],
+    "hotkeys": []
+  },
+  "requires": [
+    {
+      "id": "vise",
+      "min": "0.9.0"
+    }
+  ],
+  "conflicts": [],
+  "versions": [
+    {
+      "version": "0.4.6-beta.1",
+      "released": "2026-12-19",
+      "asset": {
+        "url": "https://github.com/benzobak83/Yandaxi/releases/download/v0.4.6-beta.1/Yandaxi-0.4.6-beta.1.zip",
+        "sha256": "4d7f0c428b30a69a8f0eb27abcf8a8968241328880bc4c9cf231f395db74d779",
+        "size": 11528125
+      },
+      "builds": {
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "plugins/**",
+          "to": "{exe}/plugins/"
+        },
+        {
+          "from": "scripts/**",
+          "to": "{exe}/scripts/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "**Русский** · [English](#english)\n\nТеперь перед выездом видно, сколько ехать за пассажиром, сколько везти его до цели и сколько вы получите за поездку. Можно дождаться высокого спроса, взять срочный заказ или выйти на линию на мотоцикле.\n\n## Что изменилось с 0.4.5-beta.2\n\n### Заказы и заработок\n\n| Что видит водитель | Как это работает |\n|---|---|\n| Два расстояния | В телефоне и на карточке справа внизу подача отделена от пути с клиентом. В цену за километры входит только путь с пассажиром. Появились дальние заказы. |\n| Спрос ×1,5, ×2 или ×3 | На спрос влияют район подачи, утренний и вечерний ч"
+      }
+    }
+  ]
+}

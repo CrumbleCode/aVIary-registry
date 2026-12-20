@@ -1,3 +1,4 @@
 # Mods that stay without pictures: the ones in their repository show the official game logo or artwork.
 # One id per line; the hourly Watch run skips them.
 vi-presence
+gta6-tr-yama

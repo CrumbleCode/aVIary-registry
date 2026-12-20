@@ -1,0 +1,67 @@
+{
+  "schema": 1,
+  "id": "octane",
+  "name": "Octane",
+  "author": "Nihtmaere",
+  "homepage": "https://github.com/Nihtmaere/Octane",
+  "license": "MIT",
+  "kind": "mod",
+  "category": [
+    "menus"
+  ],
+  "summary": {
+    "en": "A story-mode trainer with a mod shop, garage, wardrobes for Jason and Lucia and street races.",
+    "nl": "Een trainer voor de verhaalmodus met een modshop, garage, kledingkasten voor Jason en Lucia en straatraces."
+  },
+  "description": {
+    "en": "Octane brings its own copy of ViceHook in its folder. Don't use it together with Kerosene: both change the same things.",
+    "nl": "Octane heeft een eigen kopie van ViceHook in zijn map. Gebruik het niet samen met Kerosene: ze veranderen dezelfde dingen."
+  },
+  "how_to_use": {
+    "en": "Press F12, or R1 (RB) + D-pad left on a pad.",
+    "nl": "Druk op F12, of R1 (RB) + D-pad links op een controller."
+  },
+  "images": [
+    "https://raw.githubusercontent.com/Nihtmaere/Octane/main/art/showcase/banner.png",
+    "https://raw.githubusercontent.com/Nihtmaere/Octane/main/art/showcase/menu-1.png",
+    "https://raw.githubusercontent.com/Nihtmaere/Octane/main/art/showcase/menu-2.png"
+  ],
+  "claims": {
+    "files": [],
+    "hotkeys": [
+      "F12"
+    ]
+  },
+  "requires": [],
+  "conflicts": [],
+  "versions": [
+    {
+      "version": "2.0.0",
+      "released": "2026-12-17",
+      "asset": {
+        "url": "https://github.com/Nihtmaere/Octane/releases/download/v2.0.0/Octane-2.0.0.zip",
+        "sha256": "edbc8f8ee148cab17016224f25f043ebe0124046dc9b71cad849f6727a24982b",
+        "size": 1982520
+      },
+      "builds": {
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "mods/Octane.dll",
+          "to": "{mods}/"
+        },
+        {
+          "from": "mods/Octane/**",
+          "to": "{mods}/Octane/"
+        }
+      ],
+      "keep_on_update": [
+        "{mods}/Octane/settings.ini"
+      ],
+      "changelog": {
+        "en": "Octane 2 is a new trainer for GTA VI story mode, written from scratch. It is made for game build **1.0.2.1** and runs on [ViceHook](https://github.com/0x000NULL/vicehook) 0.9.0, which is included.\r\n\r\n**It has only been tried on jaxe.** It may work on other layers that load mods from a `mods` folder, but nobody has checked yet. If you try one, please [open an issue](https://github.com/Nihtmaere/Octane/issues) and say how it went.\r\n\r\n## What's in it\r\n\r\n- **Player:** god mode, heal, clean up, never wanted, noclip, money, training levels, shop unlocks\r\n- **Weapons:** every weapon, infinite ammo, r"
+      }
+    }
+  ]
+}
