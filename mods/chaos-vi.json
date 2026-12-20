@@ -188,6 +188,37 @@
       "changelog": {
         "en": "**Chaos VI now needs [ViceHook](https://github.com/0x000NULL/vicehook) 0.14.0 or newer.** If you don't want its ViceMenu, copying `bin\\ViceHook.dll` into your mods folder is enough. The ViceHook that ships with Kerosene is an older fork: Chaos VI still runs on it but shows a notice asking you to update.\r\n\r\nInstall: download ChaosVI-0.14.8.zip below and copy everything in its `mods` folder into your game's `mods` folder. Updating? Replace your old `mods\\ChaosVI\\effects\\Chaos VI` folder with the new one.\r\n\r\n### Fixes and changes\r\n- **Who Am I?** puts the look on straight away, and when it ends you go back exactly as you were, hair and face included.\r\n- **Suspect Is a Furry** and **Who Am I?** "
       }
+    },
+    {
+      "version": "0.14.9",
+      "released": "2026-12-19",
+      "asset": {
+        "url": "https://github.com/Ghostdudes/Chaos-VI/releases/download/v0.14.9/ChaosVI-0.14.9.zip",
+        "sha256": "1d6dd9bb599c4bd5889c56702e6261372213117e6c63905dd6416d51cdb7226b",
+        "size": 1278808
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "Chaos VI/mods/ChaosVI.asi",
+          "to": "{mods}/"
+        },
+        {
+          "from": "Chaos VI/mods/ChaosVI/effects/Example Lua/**",
+          "to": "{mods}/ChaosVI/effects/Example Lua/"
+        },
+        {
+          "from": "Chaos VI/mods/ChaosVI/effects/Chaos VI/**",
+          "to": "{mods}/ChaosVI/effects/Chaos VI/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "**New**\r\n\r\n- **Effect Hotkeys:** give any effect a key of its own. Chaos VI Settings > Hotkeys > Effect Hotkeys\r\n- **Fake Crash** has four new versions, and the low-fps one ends with a longer freeze.\r\n- **Reload Effects** is now on the main menu page, right above Chaos VI Settings.\r\n\r\n**For pack makers**\r\n\r\n- New `chaos.remove(e)` deletes a ped, vehicle or object your effect made. Packs that use it need Chaos VI 0.14.9 or later.\r\n\r\n**Updating**\r\n\r\nCopy `ChaosVI.asi` and the `ChaosVI` folder from the zip into your mods folder, over the old ones. Settings and Workshop packs are kept.\r\n"
+      }
     }
   ]
 }

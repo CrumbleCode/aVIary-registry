@@ -104,6 +104,29 @@
       "changelog": {
         "en": "## Local Achievements 3.1.0\r\n\r\n**A much smaller download, and screenshots with the list open.**\r\n\r\n### What's new\r\n- **The photos are their own file.** The mod (`local_achievements.dll`) is now about **30 MB**, with the whole map inside. The photos of places are in **`local_achievements.pak`** (about 650 MB), a separate download that only changes when the photos do.\r\n- **Works without the pack.** Achievements, the checklist and the map with its pins, guiding to a place and descriptions all work; only the place photos are missing, and the page's header tells you where to put the pack.\r\n- **Screenshots:** Win+Shift+S, the Snipping Tool, ShareX, Lightshot and Greenshot now work with the list op"
       }
+    },
+    {
+      "version": "4.0.0",
+      "released": "2026-12-19",
+      "asset": {
+        "url": "https://github.com/Kindeeer/local-achievements/releases/download/v4.0.0/local-achievements-4.0.0.zip",
+        "sha256": "309f6c2914ab3ea6821c7f784a4ce05ba6faae59267a2a9a442a886a1585f52e",
+        "size": 22966269
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "mods/**",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "## Local Achievements 4.0.0\n\n**Robbery timers, a Nearby card over the game, a Statistics tab, Ukrainian, and much more on the map.**\n\n### What's new\n- **Ukrainian**: 14 languages now, with the achievements, the checklist and the map.\n- **Statistics**, a new tab: what the game counts of your save (time played, money, fights, the police, travel...), for the whole save and for Jason and Lucia, with their criminal profiles.\n- **The last session**: as the game starts, a card says what you got done last time (things done, achievements, percent of the game). It goes once you play.\n- **Nearby**, a card over the game: the nearest things you still need, of the kinds switched on in the map, with an arr"
+      }
     }
   ]
 }

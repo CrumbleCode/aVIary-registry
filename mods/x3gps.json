@@ -106,6 +106,30 @@
       "changelog": {
         "en": "### Changed\r\n\r\n- **Ticks from ViceHook when it is loaded.** With `ViceHook.dll` in the game (ViceHook's own, or\r\n  the one VISE brings) x3GPS runs on its script thread and no longer detours natives for its\r\n  tick, which is where it got in the way of other mods. Without one it ticks as before.\r\n  `x3gps.log` says which. x3GPS still needs no script extender. Thanks to @Solilord (#2).\r\n- `x3gps.log` says so when x3GPS's own tick has not come within five minutes, and where the\r\n  game's natives were being called from instead.\r\n\r\n### Fixed\r\n\r\n- **No better side, minimap zoom or arrows beside VISE or ViceHook.** With a script extender in\r\n  the game x3GPS's own tick never came, so only the routin"
       }
+    },
+    {
+      "version": "0.3.0",
+      "released": "2026-12-19",
+      "asset": {
+        "url": "https://github.com/Alexr03/x3GPS/releases/download/v0.3.0/x3GPS-v0.3.0.zip",
+        "sha256": "dd98bac39928e8b1be8c122b37e351b7db43760a40397d20c1fe7159001be462",
+        "size": 145261
+      },
+      "builds": {
+        "larpcity": "untested"
+      },
+      "install": [
+        {
+          "from": "x3GPS.dll",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [
+        "{mods}/x3gps.ini"
+      ],
+      "changelog": {
+        "en": "### New\r\n\r\n- **Route arrows on the road.** While you drive, the game's own race chevrons lie along the route\r\n  to your waypoint, on the road and following its slope, so you can follow the route without\r\n  watching the minimap. They fade as you reach them and after ten seconds standing still.\r\n- Five new menu rows for them: on or off, colour (ten, Blue to start with), spacing (3 to 10 m),\r\n  distance (50 to 600 m) and pulse. With the pulse off the arrows lie still.\r\n\r\n### Fixed\r\n\r\n- **Clashes with other mods that hook `PLAYER_PED_ID`.** x3GPS no longer detours that native.\r\n  With PandaMart loaded, one mod blocked the other or the game crashed with a stack overflow;\r\n  the same detour is wha"
+      }
     }
   ]
 }

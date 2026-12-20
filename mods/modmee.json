@@ -437,6 +437,34 @@
       "changelog": {
         "en": "## Saved characters now keep their wardrobe when F5 closes\n\nLoading a full saved character could show the right clothes in the preview and leave the player in their previous outfit after closing F5. This update fixes how the editor applies the saved choices to Lucia and Jason. Selecting the same slot again also reapplies its choices. A saved style with only hair or tattoos leaves the current clothing under game control.\n\nOpen **F5 → Saved characters**, select the matching story lead, set **Load from saved character** to **All** and load your existing slot. No conversion or resave is required. The separate **Outfits** menu still loads clothing and accessories.\n\n### Install or upgrade\n\nClose t"
       }
+    },
+    {
+      "version": "0.41.0",
+      "released": "2026-12-19",
+      "asset": {
+        "url": "https://github.com/Modmee/modmee-character-editor/releases/download/v0.41.0/ModmeeCharacterEditor-0.41.0-Universal.zip",
+        "sha256": "3b238132408bb596c0162d881a1f751920f1bfada2c8009ff54f5aa102952fcc",
+        "size": 17328429
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "payload/editor/plugins/**",
+          "to": "{exe}/plugins/"
+        },
+        {
+          "from": "payload/editor/plugins/modmee_core/modmee_garment.exe",
+          "to": "{exe}/plugins/modmee_core/",
+          "program": true
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "## Story outfits stay whole, Vodka 0.8.1 faces and a new F5\n\nA story or mission outfit could leave Jason or Lucia hollow, without a face, head or body ([#54](https://github.com/Modmee/modmee-character-editor/issues/54)). Modmee now adds only the missing parts after the game's garments, so the mission clothes stay on. It should also help [#40](https://github.com/Modmee/modmee-character-editor/issues/40) and [#35](https://github.com/Modmee/modmee-character-editor/issues/35); please retest. `hollow_fix=0` in `modmee.ini` restores the previous behaviour.\n\n- **Vodka 0.8.1.** The face sliders recognise the Vodka 0.8.1 renderer again, so face edits can refresh live.\n- **New F5 layout.** Pages are g"
+      }
     }
   ]
 }
