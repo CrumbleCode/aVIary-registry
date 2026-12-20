@@ -311,6 +311,36 @@
         "en": "Weapons work again with VISE. In 1.0.2 dealers sold nothing, and your crew and the rivals didn't get their weapons.",
         "nl": "Wapens werken weer met VISE. In 1.0.2 verkochten dealers niets, en je crew en de rivalen kregen hun wapens niet."
       }
+    },
+    {
+      "version": "1.1.0",
+      "released": "2026-12-20",
+      "asset": {
+        "url": "https://github.com/CrumbleCode/vice-wars/releases/download/v1.1.0/ViceWars-1.1.0.zip",
+        "sha256": "6546404e87a52ae7468db73a8ae5a957b2e4f3b5c83a0ea7c676dd28cd2894f2",
+        "size": 1013504
+      },
+      "builds": {
+        "larpcity": "works",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "mods/TurfWar.asi",
+          "to": "{mods}/"
+        },
+        {
+          "from": "mods/TurfWar/**",
+          "to": "{mods}/TurfWar/"
+        }
+      ],
+      "keep_on_update": [
+        "{mods}/TurfWar.ini"
+      ],
+      "changelog": {
+        "en": "Your crew takes on somebody in the street who opens fire on you, and only them. Talk to a dealer in your crew and ask what they're selling. The Vice Wars row on the map lists each gang's turfs, and our panel no longer sits on top of it. Your crew against somebody in the street hasn't been seen in game yet.",
+        "nl": "Je crew pakt iemand op straat aan die het vuur op je opent, en alleen die persoon. Praat met een dealer in je crew en vraag wat die verkoopt. De rij Vice Wars op de kaart toont de turfs van elke bende, en ons vak staat er niet meer overheen. Je crew tegen iemand op straat is nog niet in het spel gezien."
+      }
     }
   ]
 }
