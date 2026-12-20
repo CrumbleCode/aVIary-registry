@@ -1,0 +1,67 @@
+{
+  "schema": 1,
+  "id": "homestead",
+  "name": "Homestead",
+  "author": "seven",
+  "homepage": "https://git.gtahub.st/seven/homestead",
+  "license": "Proprietary: free to use, no redistribution",
+  "kind": "mod",
+  "category": [
+    "gameplay"
+  ],
+  "summary": {
+    "en": "Buy and furnish 13 homes and 20 garages in free roam, with pets and parking.",
+    "nl": "Koop en richt 13 huizen en 20 garages in free roam in, met huisdieren en parkeerplaatsen."
+  },
+  "description": {
+    "en": "A release candidate: back up your save folder first and save by hand after buying a home or garage. Your homes and settings are kept in the save folder, not in the mod. Update it in aVIary rather than with the Homestead app, so aVIary keeps track of the files. The project page has no source code.",
+    "nl": "Een release candidate: maak eerst een back-up van je savemap en sla zelf op nadat je een huis of garage koopt. Je huizen en instellingen staan in de savemap, niet in de mod. Werk het bij in aVIary in plaats van met de Homestead-app, zodat aVIary de bestanden blijft volgen. De projectpagina heeft geen broncode."
+  },
+  "how_to_use": {
+    "en": "In free roam, pause and choose Homestead, or press H. On the phone, open the purple and orange H app.",
+    "nl": "Pauzeer in free roam en kies Homestead, of druk op H. Open op de telefoon de paars-oranje H-app."
+  },
+  "images": [
+    "https://git.gtahub.st/seven/homestead/raw/branch/main/assets/settings.png",
+    "https://git.gtahub.st/seven/homestead/raw/branch/main/assets/homes.jpg",
+    "https://git.gtahub.st/seven/homestead/raw/branch/main/assets/furniture.jpg"
+  ],
+  "claims": {
+    "files": [],
+    "hotkeys": [
+      "H"
+    ]
+  },
+  "requires": [],
+  "conflicts": [],
+  "versions": [
+    {
+      "version": "0.2.0-rc.21",
+      "released": "2026-12-19",
+      "asset": {
+        "url": "https://git.gtahub.st/seven/homestead/releases/download/v0.2.0-rc.21/Homestead-0.2.0-rc.21.zip",
+        "sha256": "33cffd52d58beb5457748fb526a6860f7653d62c6f416f9e342a896e6140ccdf",
+        "size": 78851533
+      },
+      "builds": {
+        "larpcity": "untested",
+        "victory": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "homestead.dll",
+          "to": "{mods}/"
+        },
+        {
+          "from": "Homestead/**",
+          "to": "{mods}/Homestead/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "## Homestead RC21\n\nThis update focuses on cars that disappeared when you switched vehicles and garages that stayed off the map after purchase.\n\n### Parking at home\n\n* Each marked space can keep one car. Driving away keeps the record, and parking the same car in another free space moves it there.\n* If the game removes an unregistered car, Homestead can recreate it and checks that its saved parts are fitted.\n* When you call another car for the same character, the game can send the first one to storage. If Homestead confirms it is in a regular garage, a driveable stand-in can appear in its reserv"
+      }
+    }
+  ]
+}

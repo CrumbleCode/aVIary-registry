@@ -10,7 +10,7 @@
     "id": { "type": "string", "pattern": "^[a-z0-9][a-z0-9-]{1,48}[a-z0-9]$" },
     "name": { "type": "string", "minLength": 2, "maxLength": 60 },
     "author": { "type": "string" },
-    "homepage": { "type": "string", "pattern": "^https://github\\.com/[^/]+/[^/]+$" },
+    "homepage": { "type": "string", "pattern": "^https://(github\\.com|git\\.gtahub\\.st)/[^/]+/[^/]+$" },
     "license": { "type": "string" },
     "kind": { "enum": ["mod", "framework"] },
     "category": { "type": "array", "items": { "enum": ["gameplay", "vehicles", "music", "camera", "coop", "menus", "tools"] } },
@@ -44,7 +44,7 @@
           "type": "object",
           "required": ["url", "sha256", "size"],
           "properties": {
-            "url": { "type": "string", "pattern": "^https://github\\.com/[^/]+/[^/]+/releases/download/" },
+            "url": { "type": "string", "pattern": "^https://(github\\.com|git\\.gtahub\\.st)/[^/]+/[^/]+/(releases/download|archive)/" },
             "sha256": { "type": "string", "pattern": "^[0-9a-f]{64}$" },
             "size": { "type": "integer", "minimum": 1 }
           }

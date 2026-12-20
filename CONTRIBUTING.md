@@ -12,10 +12,12 @@ the bot; curators may ask questions in the pull request.
 
 A mod is listed only if all of these hold:
 
-1. **Open source.** The code is in a public GitHub repository and the release is built from it.
+1. **Open source.** The code is in a public repository on GitHub or git.gtahub.st and the release is
+   built from it. A curator can make an exception for a well-known mod without public source; its
+   description then says so.
 2. **Licence.** An OSI licence (MIT, GPL, Apache, ...) or written permission to link the download.
-3. **A download from the mod's own GitHub repo**: a release `.zip`, a single release file (a `.dll`,
-   `.asi` or installer `.exe`), or the source zip of a release tag. No external hosts, no passwords,
+3. **A download from the mod's own repo** on GitHub or git.gtahub.st: a release `.zip`, a single
+   release file (a `.dll`, `.asi` or installer `.exe`), or (GitHub only) the source zip of a release tag. No external hosts, no passwords,
    no `.rar`/`.7z`. aVIary downloads exactly that file and checks its SHA-256.
 4. **No game files**, nothing extracted from the game, no cracks or DRM work-arounds, and no
    runners, emulators or builds (also not bundled inside a mod or its launcher).
@@ -25,7 +27,7 @@ A mod is listed only if all of these hold:
    only when aVIary cannot place the files itself (for example because they go into the game folder);
    the installer must be able to take the mod out again.
 6. **No malware signs.** New accounts with sudden stars, obfuscated loaders, telemetry without
-   consent or code that downloads more code from anywhere but its own GitHub releases are refused.
+   consent or code that downloads more code from anywhere but its own releases are refused.
 
 ## Submitting your own mod
 
@@ -53,7 +55,7 @@ pull request and downloads the archives the pull request changes.
 | `summary`, `how_to_use` | short, plain language, `en` required, `nl` welcome |
 | `requires` | ids of helpers it needs, with an optional `min` version |
 | `claims.files` | files only one enabled mod may own, e.g. `{exe}/xinput1_4.dll` |
-| `versions[].asset` | GitHub release download URL, `sha256`, `size` |
+| `versions[].asset` | release download URL (GitHub or git.gtahub.st), `sha256`, `size` |
 | `versions[].install` | `from` glob in the zip -> `to` under `{mods}/` or `{exe}/`; `"program": true` lets a rule place `.exe` files |
 | `versions[].launch` | programs the player can start from aVIary: `from` (placed by a program rule) and a `label` |
 | `versions[].provides` | curators only: a helper this version brings its own copy of, as `id`, the helper `version` it matches and the `plugins` folder it loads that helper's plugins from. VISE gives `{"id": "vicehook", "version": "0.17.0", "plugins": "{exe}/plugins/"}`: while VISE is on, aVIary puts the ViceHook mods' `{mods}` files in that folder and switches ViceHook itself off. A mod that needs a newer ViceHook than `version` cannot be installed beside it |
@@ -78,6 +80,6 @@ the `published` branch. The app trusts nothing that is not signed with that key.
 
 ## Popularity
 
-The app shows how popular a mod is. For GitHub mods CI fills in downloads, stars and forks when it
+The app shows how popular a mod is. For mods on GitHub or git.gtahub.st CI fills in downloads, stars and forks when it
 builds the index. For a mod that lives elsewhere a curator copies the site's numbers into
 `external_stats` with the date they were read.
