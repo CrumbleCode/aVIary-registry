@@ -14,8 +14,8 @@
     "nl": "Begin een kleine bende, verover blok voor blok de stad en groei uit tot de macht in de buurt."
   },
   "description": {
-    "en": "Five rival gangs hold 187 turfs in 33 districts, each on a real corner of the city, and every gang has its own colour and badge on the game's map. Win wars to take turfs, talk to shopkeepers and rival lookouts through the game's own prompts, rob a rival's shops, and watch out for the hits they send after you. Hold a turf long enough and it grows roots. Needs VISE turned on (it comes with LarpMoreBetter). Gangs, turfs and the economy are plain text files in mods/TurfWar that you can edit.",
-    "nl": "Vijf rivaliserende bendes hebben 187 turfs in 33 districten, elk op een echte plek in de stad, en elke bende heeft een eigen kleur en badge op de kaart van het spel. Win oorlogen om turfs in te nemen, praat met winkeliers en wachten van rivalen via de prompts van het spel zelf, overval de winkels van een rivaal, en kijk uit voor de hits die ze achter je aan sturen. Hou een turf lang genoeg en hij schiet wortel. Heeft VISE nodig, aangezet (zit bij LarpMoreBetter). Bendes, turfs en de economie staan in tekstbestanden in mods/TurfWar die je kan aanpassen."
+    "en": "Five rival gangs hold 187 turfs in 32 districts, each on a real corner of the city, and every gang has its own colour and badge on the game's map. Win wars to take turfs, talk to shopkeepers and rival lookouts through the game's own prompts, rob a rival's shops, and watch out for the hits they send after you. Hold a turf long enough and it grows roots. Needs VISE turned on (it comes with LarpMoreBetter). Gangs, turfs and the economy are plain text files in mods/TurfWar that you can edit.",
+    "nl": "Vijf rivaliserende bendes hebben 187 turfs in 32 districten, elk op een echte plek in de stad, en elke bende heeft een eigen kleur en badge op de kaart van het spel. Win oorlogen om turfs in te nemen, praat met winkeliers en wachten van rivalen via de prompts van het spel zelf, overval de winkels van een rivaal, en kijk uit voor de hits die ze achter je aan sturen. Hou een turf lang genoeg en hij schiet wortel. Heeft VISE nodig, aangezet (zit bij LarpMoreBetter). Bendes, turfs en de economie staan in tekstbestanden in mods/TurfWar die je kan aanpassen."
   },
   "how_to_use": {
     "en": "In the game, press Delete for the Vice Wars menu. Pick another key in the menu: SETTINGS, Menu key.",
@@ -37,6 +37,10 @@
     {
       "id": "vicehook",
       "min": "0.14.0"
+    },
+    {
+      "id": "vise",
+      "min": "0.9.0"
     }
   ],
   "conflicts": [],
@@ -246,6 +250,36 @@
       "changelog": {
         "en": "A fix for saves from 0.7 and before. Turfs of yours that the new map no longer has become the nearest new turf, stash and all, so you keep as many as you had. An older TurfWar.ini without a menu key keeps F11.",
         "nl": "Een fix voor saves van 0.7 en ouder. Turfs van jou die niet meer op de nieuwe kaart staan, worden de dichtstbijzijnde nieuwe turf, met hun geld, zodat je er evenveel houdt. Een oudere TurfWar.ini zonder menutoets houdt F11."
+      }
+    },
+    {
+      "version": "1.0.2",
+      "released": "2026-12-20",
+      "asset": {
+        "url": "https://github.com/CrumbleCode/vice-wars/releases/download/v1.0.2/ViceWars-1.0.2.zip",
+        "sha256": "f90ad59e3c96473d93ba4ed63a38cd56e98e5ce783d87f1a71dba1a021efbf35",
+        "size": 1010155
+      },
+      "builds": {
+        "larpcity": "works",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "mods/TurfWar.asi",
+          "to": "{mods}/"
+        },
+        {
+          "from": "mods/TurfWar/**",
+          "to": "{mods}/TurfWar/"
+        }
+      ],
+      "keep_on_update": [
+        "{mods}/TurfWar.ini"
+      ],
+      "changelog": {
+        "en": "VISE now comes along with Vice Wars. With VISE on, Vice Wars lives in the plugins folder, and your save follows it on the first start. A turf's page explains itself on a card beside the menu, the crew comes first in the main menu and stands with you against the police, and on a rival's street you can empty the till.",
+        "nl": "VISE komt nu mee met Vice Wars. Met VISE aan staat Vice Wars in de map plugins, en je save verhuist mee bij de eerste start. De turfpagina legt alles uit op een kaart naast het menu, je crew staat bovenaan in het hoofdmenu en vecht mee tegen de politie, en op de straat van een rivaal kun je de kassa laten leegmaken."
       }
     }
   ]
