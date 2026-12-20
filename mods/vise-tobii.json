@@ -1,0 +1,59 @@
+{
+  "schema": 1,
+  "id": "vise-tobii",
+  "name": "VISE Tobii",
+  "author": "dedmuus",
+  "homepage": "https://github.com/dedmuus/VISE-Tobii",
+  "license": "GPL-3.0",
+  "kind": "mod",
+  "category": [
+    "camera"
+  ],
+  "summary": {
+    "en": "Look around in first person with a Tobii head and eye tracker.",
+    "nl": "Kijk rond in first person met een Tobii hoofd- en oogtracker."
+  },
+  "description": {},
+  "how_to_use": {
+    "en": "Start the Tobii software, then the game, and switch to first person.",
+    "nl": "Start de Tobii-software, dan het spel, en schakel naar first person."
+  },
+  "images": [
+    "https://raw.githubusercontent.com/dedmuus/VISE-Tobii/main/docs/images/cover.png"
+  ],
+  "claims": {
+    "files": [],
+    "hotkeys": []
+  },
+  "requires": [
+    {
+      "id": "vise"
+    }
+  ],
+  "conflicts": [],
+  "versions": [
+    {
+      "version": "0.4.0",
+      "released": "2026-12-16",
+      "asset": {
+        "url": "https://github.com/dedmuus/VISE-Tobii/releases/download/v0.4.0/tobii-first-person.asi",
+        "sha256": "8fd054fc29dd9111b493c52314fa3227b5cd7963e35a5d4042ba765355d2568f",
+        "size": 397312
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "tobii-first-person.asi",
+          "to": "{exe}/plugins/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "## VISE Tobii 0.4.0\r\n\r\n**Smooth look-around in cars.**\r\n\r\n### Fixed\r\n\r\n- Getting in a car no longer **snaps the view to the back seat**.\r\n- The mod no longer **stops working** after you use the stick in a car.\r\n- Looking into a **corner** while driving is now smooth, with no stop-start.\r\n\r\n### How cars work now\r\n\r\n- The game's car camera does not take a camera angle from mods.\r\n- So in a car, the mod turns the view with **tiny mouse moves**, like you would.\r\n- It learns the right mouse speed by itself in the first few seconds.\r\n- Your head movement goes to the view **every frame**, so it follo"
+      }
+    }
+  ]
+}

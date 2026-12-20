@@ -1,0 +1,59 @@
+{
+  "schema": 1,
+  "id": "fight-club",
+  "name": "Fight Club",
+  "author": "KingofKFCJamal",
+  "homepage": "https://github.com/KingofKFCJamal/Fight-Club-GTA6",
+  "license": "None given",
+  "kind": "mod",
+  "category": [
+    "gameplay"
+  ],
+  "summary": {
+    "en": "Underground fist fights you can join for money.",
+    "nl": "Ondergrondse vuistgevechten waar je voor geld aan kunt meedoen."
+  },
+  "description": {},
+  "how_to_use": {
+    "en": "Look for the fight club marker on the map.",
+    "nl": "Zoek de fight-club-markering op de kaart."
+  },
+  "images": [],
+  "claims": {
+    "files": [],
+    "hotkeys": []
+  },
+  "requires": [
+    {
+      "id": "vicehook"
+    },
+    {
+      "id": "vise"
+    }
+  ],
+  "conflicts": [],
+  "versions": [
+    {
+      "version": "1",
+      "released": "2026-12-14",
+      "asset": {
+        "url": "https://github.com/KingofKFCJamal/Fight-Club-GTA6/releases/download/v1/FightClub.zip",
+        "sha256": "4fb86ab0acc12c6b99fb3fa876d611e8474b6acc555ec1e304b3df341d57c636",
+        "size": 199078
+      },
+      "builds": {
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "FightClub.asi",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "Drop the .asi file in GTA 6 Mods folder, must have a ViceHook and VISE-compatible launcher."
+      }
+    }
+  ]
+}

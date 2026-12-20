@@ -1,0 +1,53 @@
+{
+  "schema": 1,
+  "id": "radio-volume-wheel",
+  "name": "GTA VI Radio Volume",
+  "author": "nvianin",
+  "homepage": "https://github.com/nvianin/GTA-VI-Radio-Volume",
+  "license": "MIT",
+  "kind": "mod",
+  "category": [
+    "music"
+  ],
+  "summary": {
+    "en": "Change the radio volume from the radio wheel, in cars and on earbuds.",
+    "nl": "Verander het radiovolume vanuit het radiowiel, in auto's en op oordopjes."
+  },
+  "description": {},
+  "how_to_use": {
+    "en": "Hold D-pad left for the radio wheel and press Y to step through mute, 25, 50, 75 and 100%.",
+    "nl": "Houd D-pad links ingedrukt voor het radiowiel en druk op Y om te wisselen tussen stil, 25, 50, 75 en 100%."
+  },
+  "images": [],
+  "claims": {
+    "files": [],
+    "hotkeys": []
+  },
+  "requires": [],
+  "conflicts": [],
+  "versions": [
+    {
+      "version": "1.0.2",
+      "released": "2026-12-19",
+      "asset": {
+        "url": "https://github.com/nvianin/GTA-VI-Radio-Volume/releases/download/v1.0.2/GTA-VI-Radio-Volume-v1.0.2.zip",
+        "sha256": "831edcce63099824e6d6784cb81213db9992b7f9d31456024aa24b605d17f734",
+        "size": 144467
+      },
+      "builds": {
+        "vodka": "untested",
+        "larpcity": "untested"
+      },
+      "install": [
+        {
+          "from": "gta_vi_radio_volume.asi",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "- Anchors the native `MV_ButtonPrompts/SP_SpacerStack` prompt strip cleanly to bottom-left (`HALIGN_LEFT`, `leftMargin = 64`) via `fwuiSystemManager` + `InvalidateMeasureAndArrange` while the Radio Wheel is open in a vehicle (where the minimap hides automatically), eliminating any overlap with the bottom-right Vehicle Stats card.\n- Cleanly restores vanilla bottom-right prompt placement when the wheel closes, coordinated with `GTA-VI-YouTube-Music-Radio` via the shared prompt mutex."
+      }
+    }
+  ]
+}

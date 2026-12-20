@@ -1,0 +1,59 @@
+{
+  "schema": 1,
+  "id": "turkce-yama",
+  "name": "GTA 6 Türkçe Yama (vicdum)",
+  "author": "vicdum",
+  "homepage": "https://github.com/vicdum/gta-6-turkce-yama",
+  "license": "MIT",
+  "kind": "mod",
+  "category": [
+    "tools"
+  ],
+  "summary": {
+    "en": "Turkish subtitles and menus for the game.",
+    "nl": "Turkse ondertitels en menu's voor het spel."
+  },
+  "description": {},
+  "how_to_use": {
+    "en": "Start the game: the text is in Turkish.",
+    "nl": "Start het spel: de tekst is in het Turks."
+  },
+  "images": [
+    "https://raw.githubusercontent.com/vicdum/gta-6-turkce-yama/main/assets/screenshots/3-harita-buckme.jpg",
+    "https://raw.githubusercontent.com/vicdum/gta-6-turkce-yama/main/assets/screenshots/2-silah-carki.jpg",
+    "https://raw.githubusercontent.com/vicdum/gta-6-turkce-yama/main/assets/screenshots/1-telefon-haberler.jpg"
+  ],
+  "claims": {
+    "files": [],
+    "hotkeys": []
+  },
+  "requires": [],
+  "conflicts": [
+    "gta6-tr-yama"
+  ],
+  "versions": [
+    {
+      "version": "1.0.9",
+      "released": "2026-12-18",
+      "asset": {
+        "url": "https://github.com/vicdum/gta-6-turkce-yama/releases/download/v1.0.9/GTA6-Turkce-Yama.zip",
+        "sha256": "0a471def4ab11fffcbcd9c48aa8492e26b312bbe284bbc92f956109beee35417",
+        "size": 13562795
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "gta6_tr.dll",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "## GTA VI Türkçe Yama — v1.0.9 (`gta6_tr.dll v3.6.2`)\n\n### Çeviri & Arayüz Düzeltmeleri\n- **Büyük Harfli Arayüz / Silah Çarkı (`ı` → `I` / `İ` Düzeltmesi):**\n  - Scaleform arayüzünün İngilizce `toUpperCase()` dönüşümü nedeniyle silah çarkı ve alt tuş ipuçlarında küçük `ı` olarak kalan etiketler doğrudan Türkçe büyük harf biçimine alındı:\n    - `Unarmed` → **SİLAHSIZ** *(eskiden `SILAHSıZ`)*\n    - `Stow Longarms` → **UZUN NAMLULU SİLAHLARI SAKLA**\n    - `Replace Longarms` → **UZUN NAMLULU SİLAHLARI DEĞİŞTİR**\n    - `Take Explosives Pack` → **PATLAYICI PAKETİ AL**, `Take Ammo Pack` → **MERMİ PAK"
+      }
+    }
+  ]
+}

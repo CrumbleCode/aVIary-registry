@@ -1,0 +1,61 @@
+{
+  "schema": 1,
+  "id": "dynamic-weather-seasons",
+  "name": "Dynamic Weather & Seasons",
+  "author": "kGierek",
+  "homepage": "https://github.com/kGierek/dynamic-weather-seasons",
+  "license": "GPL-3.0",
+  "kind": "mod",
+  "category": [
+    "gameplay"
+  ],
+  "summary": {
+    "en": "Weather that changes on its own and seasons that change through the year.",
+    "nl": "Weer dat vanzelf verandert en seizoenen die door het jaar wisselen."
+  },
+  "description": {},
+  "how_to_use": {
+    "en": "Load your save and press F12, or hold R1 and press D-pad left.",
+    "nl": "Laad je save en druk op F12, of houd R1 ingedrukt en druk op D-pad links."
+  },
+  "images": [],
+  "claims": {
+    "files": [],
+    "hotkeys": [
+      "F12"
+    ]
+  },
+  "requires": [
+    {
+      "id": "vicehook"
+    }
+  ],
+  "conflicts": [],
+  "versions": [
+    {
+      "version": "0.7.0",
+      "released": "2026-12-19",
+      "asset": {
+        "url": "https://github.com/kGierek/dynamic-weather-seasons/releases/download/v0.7.0/DynamicWeatherSeasons-0.7.0.zip",
+        "sha256": "cc47674d5a2530197e4408aa1331a863fd4b1a3becb8f6ba82d11da2ad3554ce",
+        "size": 703782
+      },
+      "builds": {
+        "vodka": "untested",
+        "larpcity": "untested",
+        "victory": "untested",
+        "darner": "untested"
+      },
+      "install": [
+        {
+          "from": "DynamicWeatherSeasons.asi",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "**New**\r\n- **Falling snow** (Snow in the menu, off by default): the game's own white flakes, in winter only or in every season. Set how often it snows in dry weather and how often a rain is snow instead, 0% to 100% each (then no rain falls or sounds, only drops stay on the ground), and in which dry weathers, rains and mission weathers it can snow. Also a White Christmas (snow all day from 24 to 26 December in the game) and snow in missions on or off. It is falling snow only: the ground is not covered.\r\n- **Weather types:** the weathers of every season can now come at any time (the default), or"
+      }
+    }
+  ]
+}

@@ -1,0 +1,66 @@
+{
+  "schema": 1,
+  "id": "vault-breach",
+  "name": "Vault Breach",
+  "author": "YeokiNoewChi",
+  "homepage": "https://github.com/YeokiNoewChi/vault-sticky-bombs",
+  "license": "MIT",
+  "kind": "mod",
+  "category": [
+    "gameplay"
+  ],
+  "summary": {
+    "en": "Blow a bank vault door open with two shaped charges from a duffel bag.",
+    "nl": "Blaas een bankkluisdeur open met twee springladingen uit een plunjezak."
+  },
+  "description": {},
+  "how_to_use": {
+    "en": "Stand at a bank vault door and press the prompt once, then detonate.",
+    "nl": "Ga bij een bankkluisdeur staan, druk één keer op de prompt en laat dan ontploffen."
+  },
+  "images": [
+    "https://raw.githubusercontent.com/YeokiNoewChi/vault-sticky-bombs/main/docs/plant.jpg",
+    "https://raw.githubusercontent.com/YeokiNoewChi/vault-sticky-bombs/main/docs/charge.jpg",
+    "https://raw.githubusercontent.com/YeokiNoewChi/vault-sticky-bombs/main/docs/blast.jpg"
+  ],
+  "claims": {
+    "files": [],
+    "hotkeys": []
+  },
+  "requires": [
+    {
+      "id": "vise",
+      "min": "0.6.2"
+    }
+  ],
+  "conflicts": [],
+  "versions": [
+    {
+      "version": "2.5.0-beta",
+      "released": "2026-12-20",
+      "asset": {
+        "url": "https://github.com/YeokiNoewChi/vault-sticky-bombs/releases/download/v2.5.0-beta/vault-sticky-bombs-v2.5.0-beta.zip",
+        "sha256": "a18bc81dafcb56cfcc449949675978d5bd67653a05514511661b98285de28e1a",
+        "size": 74054
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "vault_sticky.luau",
+          "to": "{exe}/scripts/"
+        },
+        {
+          "from": "vault_sticky/**",
+          "to": "{exe}/scripts/vault_sticky/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "**Beta.** This build has passed the script checks but has not been played yet. The main release is still [v2.4.2](https://github.com/YeokiNoewChi/vault-sticky-bombs/releases/tag/v2.4.2); take this one if you want to help try it.\n\nNothing about how planting looks or plays is meant to change. This is a clean-up after a code review:\n\n- **Lighter while you play.** Near a vault door the script asked the game about 69 things per door every frame to spot a blast; it now asks 2. Away from any vault it looks for doors every 2 seconds, not twice a second, and skips its ammo and clock reads.\n- **A reload"
+      }
+    }
+  ]
+}

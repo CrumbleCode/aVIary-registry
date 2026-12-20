@@ -1,0 +1,65 @@
+{
+  "schema": 1,
+  "id": "native-first-person",
+  "name": "Native First Person",
+  "author": "0xAuro",
+  "homepage": "https://github.com/0xAuro/NativeFirstPerson",
+  "license": "GPL-3.0",
+  "kind": "mod",
+  "category": [
+    "camera"
+  ],
+  "summary": {
+    "en": "Turns on the game's own first-person camera and lets you set the field of view (70 to 120).",
+    "nl": "Zet de eigen first-person-camera van het spel aan en laat je het gezichtsveld instellen (70 tot 120)."
+  },
+  "description": {
+    "en": "Not needed on plain larp, which already has this; the plugin switches itself off there.",
+    "nl": "Niet nodig op gewone larp, dat dit al heeft; de plugin zet zichzelf daar uit."
+  },
+  "how_to_use": {
+    "en": "Open the pause menu and choose Native First Person. On a pad, press Y on the first-person prompt in the camera menu.",
+    "nl": "Open het pauzemenu en kies Native First Person. Met een controller druk je op Y bij de first-person-optie in het cameramenu."
+  },
+  "images": [],
+  "claims": {
+    "files": [],
+    "hotkeys": []
+  },
+  "requires": [
+    {
+      "id": "vise"
+    }
+  ],
+  "conflicts": [],
+  "versions": [
+    {
+      "version": "0.2.2",
+      "released": "2026-12-18",
+      "asset": {
+        "url": "https://github.com/0xAuro/NativeFirstPerson/releases/download/v0.2.2/NativeFirstPerson-v0.2.2.zip",
+        "sha256": "0728e37baf81302f2da120449eb57f67e3ee5f18a71826e15ca9f1696d1d36c2",
+        "size": 174867
+      },
+      "builds": {
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "NativeFirstPerson.asi",
+          "to": "{exe}/plugins/"
+        },
+        {
+          "from": "NativeFirstPerson.ini",
+          "to": "{exe}/plugins/"
+        }
+      ],
+      "keep_on_update": [
+        "{exe}/plugins/NativeFirstPerson.ini"
+      ],
+      "changelog": {
+        "en": "This release is a **convenient packaged build** of what is in the repo, not the only way to use NativeFirstPerson.\n\n> Prefer not to trust a binary? [Clone the source](https://github.com/0xAuro/NativeFirstPerson), run `cargo fetch --locked`, `./.github/scripts/patch-vodka-larp-loader-cpuid.ps1`, and `cargo build --release --locked`, rename `NativeFirstPerson.dll` → `NativeFirstPerson.asi`, and copy `NativeFirstPerson.ini.example` beside it.\n\n## Install\n\n* Download `NativeFirstPerson-v0.2.2.zip` from the assets below and extract `NativeFirstPerson.asi` and `NativeFirstPerson.ini` into the host *"
+      }
+    }
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "schema": 1,
+  "id": "leonida-interactive-map",
+  "name": "Leonida Interactive Map",
+  "author": "SuperReshui",
+  "homepage": "https://github.com/SuperReshui/LeonidaInteractiveMap",
+  "license": "MIT",
+  "kind": "mod",
+  "category": [
+    "tools"
+  ],
+  "summary": {
+    "en": "Shows collectibles and points of interest on the game's own world map.",
+    "nl": "Toont verzamelobjecten en bezienswaardigheden op de eigen wereldkaart van het spel."
+  },
+  "description": {
+    "en": "The author does not plan further updates.",
+    "nl": "De maker is niet van plan het verder bij te werken."
+  },
+  "how_to_use": {
+    "en": "Open the map. The overlay is controlled with keyboard and mouse only.",
+    "nl": "Open de kaart. De overlay werkt alleen met toetsenbord en muis."
+  },
+  "images": [
+    "https://raw.githubusercontent.com/SuperReshui/LeonidaInteractiveMap/main/docs/screenshots/native_overlay.png"
+  ],
+  "claims": {
+    "files": [],
+    "hotkeys": []
+  },
+  "requires": [
+    {
+      "id": "vicehook"
+    }
+  ],
+  "conflicts": [],
+  "versions": [
+    {
+      "version": "1.0.0",
+      "released": "2026-12-12",
+      "asset": {
+        "url": "https://github.com/SuperReshui/LeonidaInteractiveMap/releases/download/v1.0.0/LeonidaInteractiveMap-v1.0.0-NativeOverlay.zip",
+        "sha256": "6245d97a78a45e1443319159987bfe6466c6ea07271b3bb8eb219e20f92d1d2e",
+        "size": 1551354
+      },
+      "builds": {
+        "larpcity": "untested"
+      },
+      "install": [
+        {
+          "from": "mods/**",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "### ⚠️ Disclaimer / 说明\n- **100% AI-Generated / 全 AI 生成** · **MIT License** · **No future updates planned — free to fork & modify.**\n- **Install only ONE \\.asi\\ edition at a time** (both share \\mods\\LeonidaMap\\\\\\ & \\progress.json\\ and include live **English / 简体中文** UI switching).\n\n### Choose Your Edition / 选择版本\n1. **\\LeonidaInteractiveMap-v1.0.0-NativeOverlay.zip\\ (Recommended / 推荐)**\n   - Projects 8,900+ MapGenie (EN) + Gamersky (ZH) markers 1:1 directly onto GTA VI's native world map (\\M\\), with left-side Control Menu (\\N\\), hover walkthrough cards, quick collect (\\C\\), teleport (\\G\\), and l"
+      }
+    }
+  ]
+}

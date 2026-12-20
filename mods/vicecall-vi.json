@@ -1,0 +1,55 @@
+{
+  "schema": 1,
+  "id": "vicecall-vi",
+  "name": "ViceCallVI",
+  "author": "rxrevrxrev-maker",
+  "homepage": "https://github.com/rxrevrxrev-maker/ViceCallVI",
+  "license": "MIT",
+  "kind": "mod",
+  "category": [
+    "gameplay"
+  ],
+  "summary": {
+    "en": "A neon phone overlay to call club and bar dancers to you.",
+    "nl": "Een neon telefoonscherm om club- en bardansers naar je toe te roepen."
+  },
+  "description": {},
+  "how_to_use": {
+    "en": "Press F11 to open the phone, F12 for a quick call.",
+    "nl": "Druk op F11 om de telefoon te openen, F12 voor een snelle oproep."
+  },
+  "images": [],
+  "claims": {
+    "files": [],
+    "hotkeys": [
+      "F11",
+      "F12"
+    ]
+  },
+  "requires": [],
+  "conflicts": [],
+  "versions": [
+    {
+      "version": "1.0.4",
+      "released": "2026-12-19",
+      "asset": {
+        "url": "https://github.com/rxrevrxrev-maker/ViceCallVI/releases/download/v1.0.4/ViceCallVI.dll",
+        "sha256": "878d41be4b44b8e296d462ceb3da2f2505ac7e84eeff42d0e1075d269eb70f4d",
+        "size": 829952
+      },
+      "builds": {
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "ViceCallVI.dll",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "### ViceCallVI v1.0.4 (Fix Release — replaces v1.0.2)\n\n- **Critical crash fix ("
+      }
+    }
+  ]
+}

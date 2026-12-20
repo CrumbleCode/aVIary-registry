@@ -1,0 +1,66 @@
+{
+  "schema": 1,
+  "id": "rampages",
+  "name": "Rampages",
+  "author": "KingofKFCJamal",
+  "homepage": "https://github.com/KingofKFCJamal/Rampages-GTA6",
+  "license": "None given",
+  "kind": "mod",
+  "category": [
+    "gameplay"
+  ],
+  "summary": {
+    "en": "Rampage challenges around the map: take out a set number of targets against the clock.",
+    "nl": "Rampage-uitdagingen over de kaart: schakel een aantal doelwitten uit tegen de klok."
+  },
+  "description": {},
+  "how_to_use": {
+    "en": "Find a rampage pickup on the map and walk into it.",
+    "nl": "Zoek een rampage-pickup op de kaart en loop erin."
+  },
+  "images": [],
+  "claims": {
+    "files": [],
+    "hotkeys": []
+  },
+  "requires": [
+    {
+      "id": "vicehook"
+    }
+  ],
+  "conflicts": [],
+  "versions": [
+    {
+      "version": "1.2.0",
+      "released": "2026-12-15",
+      "asset": {
+        "url": "https://github.com/KingofKFCJamal/Rampages-GTA6/releases/download/1.2.0/Rampages-GTA6-1.2.0-V65-win64.zip",
+        "sha256": "559b0a2316ecc19145595070de2d438bdd4526442c6b79e4cad59d9a45ac56de",
+        "size": 542491
+      },
+      "builds": {
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "Rampages.asi",
+          "to": "{mods}/"
+        },
+        {
+          "from": "Rampages.ini",
+          "to": "{mods}/"
+        },
+        {
+          "from": "Rampages-Gold.wav",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [
+        "{mods}/Rampages.ini"
+      ],
+      "changelog": {
+        "en": "## Rampages 1.2.0 (V65)\r\n\r\nEarn gold by finishing with at least 60 seconds left. Each site pays a one-time $40,000 gold bonus, bringing total default rewards to $2 million. Collect all 25 bonuses for a new fanfare.\r\n\r\n- Press T on foot within 5 meters of an idle pickup to see local kills or vehicles destroyed, overall earnings and medals.\r\n- Replays can improve your personal best and earn an outstanding gold bonus.\r\n- Customize timers, objectives, payouts and pickup effects in Rampages.ini.\r\n- Successful runs now check for existing police heat before cleanup.\r\n\r\n## Installation and upgrades\r\n\r"
+      }
+    }
+  ]
+}

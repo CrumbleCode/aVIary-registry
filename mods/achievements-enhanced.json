@@ -1,0 +1,66 @@
+{
+  "schema": 1,
+  "id": "achievements-enhanced",
+  "name": "Achievements Enhanced",
+  "author": "AliAkczaa",
+  "homepage": "https://github.com/AliAkczaa/gta-vi-achievements-enhanced",
+  "license": "MIT",
+  "kind": "mod",
+  "category": [
+    "gameplay"
+  ],
+  "summary": {
+    "en": "55 achievements, detailed statistics and 100% completion tracking.",
+    "nl": "55 prestaties, uitgebreide statistieken en bijhouden van 100% voltooiing."
+  },
+  "description": {
+    "en": "Built on SumoNoir Achievements; use one of the two.",
+    "nl": "Gebouwd op SumoNoir Achievements; gebruik er één van de twee."
+  },
+  "how_to_use": {
+    "en": "Press F4, or LB + RB + D-pad down on a pad.",
+    "nl": "Druk op F4, of LB + RB + D-pad omlaag op een controller."
+  },
+  "images": [
+    "https://raw.githubusercontent.com/AliAkczaa/gta-vi-achievements-enhanced/main/docs/assets/previews/list.png",
+    "https://raw.githubusercontent.com/AliAkczaa/gta-vi-achievements-enhanced/main/docs/assets/previews/detail.png",
+    "https://raw.githubusercontent.com/AliAkczaa/gta-vi-achievements-enhanced/main/docs/assets/previews/overview.png",
+    "https://raw.githubusercontent.com/AliAkczaa/gta-vi-achievements-enhanced/main/docs/assets/previews/development.png"
+  ],
+  "claims": {
+    "files": [],
+    "hotkeys": [
+      "F4"
+    ]
+  },
+  "requires": [],
+  "conflicts": [
+    "sumonoir-achievements"
+  ],
+  "versions": [
+    {
+      "version": "3.1.0",
+      "released": "2026-12-15",
+      "asset": {
+        "url": "https://github.com/AliAkczaa/gta-vi-achievements-enhanced/releases/download/v3.1.0/achievements.dll",
+        "sha256": "63505745bb6a1a7ab25c4416d52b59553a443f27ff2dd7ebd9420dbb655c1797",
+        "size": 14766592
+      },
+      "builds": {
+        "darner": "untested",
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "achievements.dll",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "## GTA VI Achievements Enhanced v3.1.0\n\nV3.1 expands the statistics catalog and gives the statistics screens a complete UI/UX polish while preserving the project's dark-and-gold identity.\n\n### What's new\n\n- Expanded the catalog to **249 statistics** and **18 dynamic wanted-level counters**.\n- Improved accuracy and presentation of confirmed save-backed data, character ownership, totals, units, and progress.\n- Polished all eight statistics categories: Overview, Character Development, Finances, Combat & Police, Travel & Vehicles, Activities, Collections, and Records & Favorites.\n- Added clearer c"
+      }
+    }
+  ]
+}

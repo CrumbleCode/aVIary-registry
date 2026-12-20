@@ -1,0 +1,61 @@
+{
+  "schema": 1,
+  "id": "lards-speedometer",
+  "name": "Lard's Speedometer",
+  "author": "larbob1",
+  "homepage": "https://github.com/larbob1/Lards-Speedometer",
+  "license": "GPL-3.0",
+  "kind": "mod",
+  "category": [
+    "vehicles"
+  ],
+  "summary": {
+    "en": "A speedometer with themes you can move and pick yourself.",
+    "nl": "Een snelheidsmeter met thema's die je zelf kunt verplaatsen en kiezen."
+  },
+  "description": {
+    "en": "Experimental. Needs a ModSDK 1.6 loader (larp or darner).",
+    "nl": "Experimenteel. Heeft een ModSDK 1.6-loader nodig (larp of darner)."
+  },
+  "how_to_use": {
+    "en": "F11 opens the speedometer picker. F4 moves it; press F4 again to save.",
+    "nl": "F11 opent de keuze van snelheidsmeters. F4 verplaatst hem; druk nog eens op F4 om op te slaan."
+  },
+  "images": [
+    "https://raw.githubusercontent.com/larbob1/Lards-Speedometer/main/assets/banner.png"
+  ],
+  "claims": {
+    "files": [],
+    "hotkeys": [
+      "F4",
+      "F11"
+    ]
+  },
+  "requires": [],
+  "conflicts": [],
+  "versions": [
+    {
+      "version": "0.1.0-experimental.1",
+      "released": "2026-12-12",
+      "asset": {
+        "url": "https://github.com/larbob1/Lards-Speedometer/releases/download/v0.1.0-experimental.1/LardsSpeedo-beta.zip",
+        "sha256": "b0ee4872a277c3c7b36f7e7a2babdca2bc1099e0f003c48b85214921391d94e1",
+        "size": 171034
+      },
+      "builds": {
+        "darner": "untested",
+        "larpcity": "untested"
+      },
+      "install": [
+        {
+          "from": "lards-speedo/**",
+          "to": "{mods}/lards-speedo/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "Experimental Windows x64 speedometer mod for GTA VI offline story mode.\r\nSource: 54eea7d4738af0968299269bfb0c364e6db00df5\r\nBuild: https://github.com/larbob1/Lards-Speedometer/actions/runs/48916701361\r\nCore and synthetic SDK tests passed; package integrity checked.\r\nGameplay compatibility, native input behavior and FPS impact are not verified.\r\nRequires compatible ModSDK 1.6, larp or darner, game build 1794606036 and host ImGui.\r\nDisabled by default. Do not bypass compatibility checks.\r\nThe standalone designer is optional and distributed separately."
+      }
+    }
+  ]
+}

@@ -1,0 +1,57 @@
+{
+  "schema": 1,
+  "id": "car-copy",
+  "name": "Car Copy",
+  "author": "shapowed",
+  "homepage": "https://github.com/shapowed/GTA-6-Car-Copy",
+  "license": "MIT",
+  "kind": "mod",
+  "category": [
+    "vehicles"
+  ],
+  "summary": {
+    "en": "Look at any car and get an exact copy of it, paint and parts included.",
+    "nl": "Kijk naar een auto en krijg er een exacte kopie van, inclusief lak en onderdelen."
+  },
+  "description": {},
+  "how_to_use": {
+    "en": "Open Kerosene and go to Addons > Car Copy. Set the button under Settings > Hotkeys.",
+    "nl": "Open Kerosene en ga naar Addons > Car Copy. Stel de knop in onder Settings > Hotkeys."
+  },
+  "images": [],
+  "claims": {
+    "files": [],
+    "hotkeys": []
+  },
+  "requires": [
+    {
+      "id": "kerosene",
+      "min": "0.13.5"
+    }
+  ],
+  "conflicts": [],
+  "versions": [
+    {
+      "version": "1.3.0",
+      "released": "2026-12-19",
+      "asset": {
+        "url": "https://github.com/shapowed/GTA-6-Car-Copy/releases/download/1.3.0/CarCopy-1.3.0.zip",
+        "sha256": "a143e462a47dbef952858118789d18472bd45eb1434ed40bfd9318eb85f63980",
+        "size": 249310
+      },
+      "builds": {
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "CarCopy.asi",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "Copies the car's exact paint (primary, secondary, pearl, wheels, interior, livery). Police cars keep their parts. Car names fixed."
+      }
+    }
+  ]
+}

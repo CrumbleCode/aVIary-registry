@@ -1,0 +1,60 @@
+{
+  "schema": 1,
+  "id": "police-response-time",
+  "name": "Configurable Police Dispatch",
+  "author": "kardashev-source",
+  "homepage": "https://github.com/kardashev-source/VI-Configurable-Police-Dispatch",
+  "license": "GPL-3.0",
+  "kind": "mod",
+  "category": [
+    "gameplay"
+  ],
+  "summary": {
+    "en": "Delays the first police response by a time you choose.",
+    "nl": "Vertraagt de eerste reactie van de politie met een tijd die je zelf kiest."
+  },
+  "description": {},
+  "how_to_use": {
+    "en": "Press F7 to set the delay (1 to 500 seconds).",
+    "nl": "Druk op F7 om de vertraging in te stellen (1 tot 500 seconden)."
+  },
+  "images": [],
+  "claims": {
+    "files": [],
+    "hotkeys": [
+      "F7"
+    ]
+  },
+  "requires": [
+    {
+      "id": "vise",
+      "min": "0.9.0"
+    }
+  ],
+  "conflicts": [],
+  "versions": [
+    {
+      "version": "0.2",
+      "released": "2026-12-19",
+      "asset": {
+        "url": "https://github.com/kardashev-source/VI-Configurable-Police-Dispatch/releases/download/0.2/police_response_time.asi",
+        "sha256": "90b46b68593ff2e05a133b9987832e5d03206bd7877df5dc7149c07bcaf6be89",
+        "size": 56320
+      },
+      "builds": {
+        "vodka": "untested",
+        "larpcity": "untested"
+      },
+      "install": [
+        {
+          "from": "police_response_time.asi",
+          "to": "{exe}/plugins/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "Fixed the timer bug.\r\n\r\nBack to no known issues :)"
+      }
+    }
+  ]
+}

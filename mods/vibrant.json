@@ -1,0 +1,67 @@
+{
+  "schema": 1,
+  "id": "vibrant",
+  "name": "VIbrant",
+  "author": "properrrr",
+  "homepage": "https://github.com/properrrr/VIbrant",
+  "license": "GPL-3.0",
+  "kind": "mod",
+  "category": [
+    "vehicles"
+  ],
+  "summary": {
+    "en": "Emergency lights with flash patterns that light up the street, plus siren sounds.",
+    "nl": "Zwaailichten met flitspatronen die de straat verlichten, plus sirenegeluiden."
+  },
+  "description": {
+    "en": "Turn off Lightbar and ViceNativeELS while VIbrant is on: they control the same lights.",
+    "nl": "Zet Lightbar en ViceNativeELS uit zolang VIbrant aan staat: ze sturen dezelfde lichten aan."
+  },
+  "how_to_use": {
+    "en": "Get in a police car or other emergency vehicle and turn on its lights.",
+    "nl": "Stap in een politieauto of ander hulpvoertuig en zet de lichten aan."
+  },
+  "images": [
+    "https://raw.githubusercontent.com/properrrr/VIbrant/main/assets/vibrant-siren-controller.webp"
+  ],
+  "claims": {
+    "files": [],
+    "hotkeys": []
+  },
+  "requires": [
+    {
+      "id": "vise"
+    }
+  ],
+  "conflicts": [
+    "lightbar",
+    "vicenativeels"
+  ],
+  "versions": [
+    {
+      "version": "0.15.7",
+      "released": "2026-12-19",
+      "asset": {
+        "url": "https://github.com/properrrr/VIbrant/releases/download/0.15.7/VIbrant-v0.15.7.zip",
+        "sha256": "b13fde471a3f82e137bd1bb2b295203d50323c879acc0cc41993712ecd6429b0",
+        "size": 1510798
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "plugins/**",
+          "to": "{exe}/plugins/"
+        }
+      ],
+      "keep_on_update": [
+        "{exe}/plugins/VIbrant.ini"
+      ],
+      "changelog": {
+        "en": "This update focuses on bringing more realistic emergency lighting, improved siren audio and better performance to VIbrant.\r\n\r\n### 🚔 Emergency Lighting\r\n- Realistic, engine-native rapid flash bursts on select patterns.\r\n- Corrected Whelen and Federal Signal-inspired flash sequences.\r\n- Improved Buffalo and Lowline lighting behavior.\r\n- Slower, more deliberate DVI lighting patterns.\r\n- Retained rear deck synchronization and Sheriff Bison support.\r\n\r\n### 🔊 Siren & Airhorn\r\n- Four selectable tones: Wail, Sweep, Alt Sweep and Police Warning.\r\n- Improved sustained police airhorn.\r\n- Immediate siren "
+      }
+    }
+  ]
+}

@@ -1,0 +1,57 @@
+{
+  "schema": 1,
+  "id": "vice-patch",
+  "name": "Vice Patch",
+  "author": "HexAbyss",
+  "homepage": "https://github.com/HexAbyss/vice-patch",
+  "license": "MIT",
+  "kind": "mod",
+  "category": [
+    "gameplay"
+  ],
+  "summary": {
+    "en": "Fixes and small additions for the game on VODKA, in one DLL.",
+    "nl": "Reparaties en kleine toevoegingen voor het spel op VODKA, in één DLL."
+  },
+  "description": {
+    "en": "Vice Patch can offer to update itself in the game. Update it in aVIary instead, so aVIary keeps track of the file.",
+    "nl": "Vice Patch kan in het spel aanbieden om zichzelf bij te werken. Werk het liever bij in aVIary, zodat aVIary het bestand blijft volgen."
+  },
+  "how_to_use": {
+    "en": "Nothing to do: the fixes are active when the game starts.",
+    "nl": "Niets te doen: de reparaties zijn actief zodra het spel start."
+  },
+  "images": [
+    "https://raw.githubusercontent.com/HexAbyss/vice-patch/main/art/gallery/04-no-pointer-map.jpg"
+  ],
+  "claims": {
+    "files": [],
+    "hotkeys": []
+  },
+  "requires": [],
+  "conflicts": [],
+  "versions": [
+    {
+      "version": "0.3.0",
+      "released": "2026-12-19",
+      "asset": {
+        "url": "https://github.com/HexAbyss/vice-patch/releases/download/v0.3.0/VicePatch.zip",
+        "sha256": "882016ec53f22a936780d238032a86ffe0d5758fb984f11cdc583df4d014dd4e",
+        "size": 428643
+      },
+      "builds": {
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "VicePatch.dll",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "Vice Patch 0.3.0 adds support for the Americas Launcher and makes the pause menu rows work with a DualSense on USB.\n\n## What is new\n\n- The Americas Launcher is supported. It runs the game through Vodka, and the Mods and Exit game rows now work there with an Xbox pad, a DualSense and the keyboard and mouse.\n- DualSense on USB: Vodka reads this pad straight from the HID device, a path that neither XInput nor SDL see, so the rows could not be reached with it. Vice Patch now takes the buttons from what the game itself reads.\n- The mouse pointer follows the last input Vodka reports, and is cleared "
+      }
+    }
+  ]
+}

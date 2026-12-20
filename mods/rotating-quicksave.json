@@ -1,0 +1,67 @@
+{
+  "schema": 1,
+  "id": "rotating-quicksave",
+  "name": "Rotating Quicksave",
+  "author": "JiggsNephron",
+  "homepage": "https://github.com/JiggsNephron/rotating-quicksave",
+  "license": "GPL-3.0",
+  "kind": "mod",
+  "category": [
+    "gameplay"
+  ],
+  "summary": {
+    "en": "Quicksave with F6 and an optional autosave, keeping a history of older saves.",
+    "nl": "Snel opslaan met F6 en een optionele autosave, met een geschiedenis van oudere saves."
+  },
+  "description": {},
+  "how_to_use": {
+    "en": "Load your story and press F6 in free roam. Autosave is off until you turn it on in quicksave_ring.ini.",
+    "nl": "Laad je verhaal en druk op F6 in free roam. Autosave staat uit tot je het aanzet in quicksave_ring.ini."
+  },
+  "images": [
+    "https://raw.githubusercontent.com/JiggsNephron/rotating-quicksave/main/assets/banner.png"
+  ],
+  "claims": {
+    "files": [],
+    "hotkeys": [
+      "F6"
+    ]
+  },
+  "requires": [],
+  "conflicts": [],
+  "versions": [
+    {
+      "version": "0.1.9",
+      "released": "2026-12-15",
+      "asset": {
+        "url": "https://github.com/JiggsNephron/rotating-quicksave/releases/download/v0.1.9/rotating-quicksave-v0.1.9-win64.zip",
+        "sha256": "d7f963a92993c1d2567d517c78e39c29f511b57d3f784fcba76eaee5d36739ca",
+        "size": 377383
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "quicksave_ring.dll",
+          "to": "{mods}/"
+        },
+        {
+          "from": "quicksave_ring.ini",
+          "to": "{mods}/"
+        },
+        {
+          "from": "quicksave_ring.wav",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [
+        "{mods}/quicksave_ring.ini"
+      ],
+      "changelog": {
+        "en": "### Changes in v0.1.9\n\n- `save_directory = auto` now selects the active runtime's saves for VODKA and LarpCity.\n- LarpCity uses `LARP_DATA_DIR` when set, otherwise `%LOCALAPPDATA%\\larp\\data`.\n- Explicit save-directory overrides remain supported. Existing pools and labels are retained for the same provider.\n\n**LarpCity setup:** put the DLL, INI and WAV in `Larp\\mods` beside `larp.exe` and use `save_directory = auto`. If you previously set a manual path, it continues to work; switch it to `auto` to use the new detection. Renamed runtime executables require an explicit path. LarpCity compatibilit"
+      }
+    }
+  ]
+}
