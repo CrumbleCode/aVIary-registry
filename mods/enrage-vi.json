@@ -1,0 +1,60 @@
+{
+  "schema": 1,
+  "id": "enrage-vi",
+  "name": "enRAGE VI",
+  "author": "peva3",
+  "homepage": "https://github.com/peva3/enrage-vi",
+  "license": "MIT",
+  "kind": "mod",
+  "category": [
+    "gameplay"
+  ],
+  "summary": {
+    "en": "Story-mode Nemesis system: crews, grudges, gang hideouts and the optional GRUDGE phone app."
+  },
+  "description": {
+    "en": "Alpha / work in progress. Named NPCs remember deeds, hold grudges across four tiers, and their crews promote, go to war, lose hideouts to raids and publish daily district newspapers and street memorials. No game files are included. The GRUDGE phone app needs phone-kit 0.3.0 installed separately; without it the F4 menu, F8 panel, prompts and HUD still work. The mod and GRUDGE app load in game on VODKA 0.8.1 + VISE 0.9.1; PS5 controller navigation and the full in-game checklist are still pending."
+  },
+  "how_to_use": {
+    "en": "Start the game with VISE, wait until shaders are done, then use the F4 menu (enRAGE VI) or F8 for the debug panel. With phone-kit 0.3.0 installed, D-pad Up opens the phone; focus GRUDGE and press Cross / A."
+  },
+  "images": [],
+  "claims": {
+    "files": [],
+    "hotkeys": [
+      "F8"
+    ]
+  },
+  "requires": [
+    {
+      "id": "vise",
+      "min": "0.9.1"
+    }
+  ],
+  "conflicts": [],
+  "versions": [
+    {
+      "version": "0.1.0-alpha.3",
+      "released": "2026-12-20",
+      "asset": {
+        "url": "https://github.com/peva3/enrage-vi/releases/download/v0.1.0-alpha.3/enrage-vi-v0.1.0-alpha.3.zip",
+        "sha256": "c30c880a07662034b0b898fea2a87e7323db8dae21bb9aa1dfb6e9580ec19960",
+        "size": 224864
+      },
+      "builds": {
+        "vodka": "works",
+        "larpcity": "untested"
+      },
+      "install": [
+        {
+          "from": "scripts/**",
+          "to": "{exe}/scripts/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "First aVIary entry. Alpha 0.1.0-alpha.3 includes the living-world core, F4/F8 fallback UI, optional GRUDGE phone app and offline test suite."
+      }
+    }
+  ]
+}
