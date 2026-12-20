@@ -172,6 +172,46 @@
       "changelog": {
         "en": "## 更新日志\n\n- 警用无线电（实验）新增背景调度。其他警情在追捕通报上方单独显示一条，可关闭或调节黑色底板的不透明度，默认 50%。\n- 补充调度中心、现场警员和空警的中文译文，部分回复包含警号。无法匹配完整译文时显示事件摘要。\n- 自电台默认使用游戏原生混音。修复同车切换角色后播出原电台声音，以及上下车时歌曲进度异常的问题。\n- 插件加载成功时显示版本和设置快捷键，设置面板为每个选项增加了操作说明。\n- 安装包仅含模组及配套资源，不再附带 ViceHook 或额外加载器。\n\n## 安装方式\n\n1. 完整退出游戏。确认启动器已启用原生模组加载，并安装 [ViceHook 0.10.1 或更高版本](https://github.com/0x000NULL/vicehook/releases)。已有符合要求的 ViceHook 可直接共用。需要帮助时请参阅 [ViceHook 安装说明](https://github.com/0x000NULL/vicehook/blob/main/docs/INSTALL.md)。\n2. 下载 `radio-subtitles-v0.3.0.zip`，解压到**启动器根目录**并合并 `mods` 文件夹。升级时覆盖同名文件即可，原有配置、歌曲索引和自定义图标会保留。\n3. 重新启动游戏，看到加载提示后按 **Ctrl+Alt+7** 打开设置。原版电台和警用字幕默认开启。首次使用自电台时，选择「音乐目录」并点击「扫描」，完成后从电台轮盘选择 **Self Radio**。"
       }
+    },
+    {
+      "version": "0.3.1",
+      "released": "2026-12-20",
+      "asset": {
+        "url": "https://github.com/Rxdey/radio-subtitles-mod/releases/download/v0.3.1/radio-subtitles-v0.3.1.zip",
+        "sha256": "6941af0b17260fd941664164a437812ca9345d92b013c922c6d9a731183b5353",
+        "size": 12235617
+      },
+      "builds": {
+        "larpcity": "untested"
+      },
+      "install": [
+        {
+          "from": "mods/radio-subtitles.asi",
+          "to": "{mods}/"
+        },
+        {
+          "from": "mods/radio-subtitles.tsv",
+          "to": "{mods}/"
+        },
+        {
+          "from": "mods/police-replies.tsv",
+          "to": "{mods}/"
+        },
+        {
+          "from": "mods/radio-subtitles-licenses.txt",
+          "to": "{mods}/"
+        },
+        {
+          "from": "mods/self-radio/**",
+          "to": "{mods}/self-radio/"
+        }
+      ],
+      "keep_on_update": [
+        "{mods}/self-radio/config.ini"
+      ],
+      "changelog": {
+        "en": "修复了在车内关闭自电台或切换到其他电台后，原歌曲信息和歌词仍可能留在屏幕上的问题。"
+      }
     }
   ]
 }

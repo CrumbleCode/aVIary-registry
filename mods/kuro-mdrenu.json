@@ -131,6 +131,39 @@
       "changelog": {
         "en": "## Kuro MDRenu v0.2.2\n\nMaintenance release for **Americas / Sun VIulcan 1.0.2.1** (VISE v0.3.2 / v0.4.0 / v0.5.x / v0.6.x, C ABI 1.1–1.7).\n\n### What Changed\n- Disabled `KuroVehicleReg_GamePns_*.txt` (and `KuroVehicleReg_NativeDev_*.txt`) diagnostic report file dumps unless `DevMode = true`, preventing regular users' `plugins\\` folder from filling with `.txt` files on vehicle registration refusals, failures, or config reloads (normal `vise.log` diagnostics remain intact).\n\n### Verification & Checksums\n- Cold Release x64 (`/W4 /WX`, static CRT): 0 warnings, 0 errors\n- Offline unit & integration tests: 3,194 checks across 4 test suites (CTest 4/4 PASS), strict `KuroMDRenu.ini` PASS\n- Native/anc"
       }
+    },
+    {
+      "version": "0.2.3",
+      "released": "2026-12-20",
+      "asset": {
+        "url": "https://github.com/ChuuniGuild/Kuro-MDRenu/releases/download/v0.2.3/KuroMDRenu-v0.2.3.zip",
+        "sha256": "d8963be5d8a65080b6741b90745668b7bb41c4db5fbcd75af96c20acc6fd79f8",
+        "size": 1402675
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "KuroMDRenu.asi",
+          "to": "{exe}/plugins/"
+        },
+        {
+          "from": "KuroMDRenu.ini",
+          "to": "{exe}/plugins/"
+        },
+        {
+          "from": "assets/**",
+          "to": "{exe}/plugins/assets/"
+        }
+      ],
+      "keep_on_update": [
+        "{exe}/plugins/KuroMDRenu.ini"
+      ],
+      "changelog": {
+        "en": "## Kuro MDRenu v0.2.3\n\n### Highlights\n- **Do Not Disturb (Live, Tools & Unlocks)**: Promoted out of DevMode into standard **Tools & Unlocks** with automatic [General] phoneDnd INI persistence (default \false). Uses the game's official incoming-call goal context (\u0000x61C1B6BF) with **zero binary hooks** and live ON/OFF toggling without restarting—suppressing incoming calls in free roam while keeping phone apps, camera, texts, and outgoing calls working, and automatically disengaging under Story Lock. *(Regular incoming calls live-verified; forced-call edge cases remain unverified.)*\n- **Register High-End Car & Stale Slot 0 Protection**: Promoted **Register High-End Car** (locked-tracker strip + "
+      }
     }
   ]
 }

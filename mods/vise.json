@@ -614,6 +614,70 @@
           "plugins": "{exe}/plugins/"
         }
       ]
+    },
+    {
+      "version": "0.9.1",
+      "released": "2026-12-19",
+      "asset": {
+        "url": "https://github.com/letilav0/VISE/releases/download/v0.9.1/VISE-Runner-Bundle-0.9.1-windows-x64.zip",
+        "sha256": "22237d6acde43eb4e04fc2fcad8d23ce2191569620d764fead37f52ffe84a0b9",
+        "size": 15568918
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "VISE-Runner-Bundle-0.9.1-windows-x64/xinput1_4.dll",
+          "to": "{exe}/"
+        },
+        {
+          "from": "VISE-Runner-Bundle-0.9.1-windows-x64/vise_core.dll",
+          "to": "{exe}/"
+        },
+        {
+          "from": "VISE-Runner-Bundle-0.9.1-windows-x64/ViceHook.dll",
+          "to": "{exe}/"
+        },
+        {
+          "from": "VISE-Runner-Bundle-0.9.1-windows-x64/vise.ini",
+          "to": "{exe}/"
+        },
+        {
+          "from": "VISE-Runner-Bundle-0.9.1-windows-x64/vise-bundle.json",
+          "to": "{exe}/"
+        },
+        {
+          "from": "VISE-Runner-Bundle-0.9.1-windows-x64/plugins/*.asi",
+          "to": "{exe}/plugins/"
+        },
+        {
+          "from": "VISE-Runner-Bundle-0.9.1-windows-x64/profiles/**",
+          "to": "{exe}/profiles/"
+        },
+        {
+          "from": "VISE-Runner-Bundle-0.9.1-windows-x64/scripts/lib/**",
+          "to": "{exe}/scripts/lib/"
+        },
+        {
+          "from": "VISE-Runner-Bundle-0.9.1-windows-x64/plugins/locales/*.json",
+          "to": "{exe}/plugins/locales/"
+        }
+      ],
+      "keep_on_update": [
+        "{exe}/vise.ini"
+      ],
+      "changelog": {
+        "en": "# VISE v0.9.1 Release Notes\n\n| Download | File | Who It's For |\n| :--- | :--- | :--- |\n| **VISE v0.9.1 for Windows** | `VISE-Runner-Bundle-0.9.1-windows-x64.zip` | **Windows players** (and Wine/Proton / PengVIn) — includes `Install-VISE.cmd`, `Install-VISE.sh`, VISE Core, `ViceHook.dll` (0.20.0 compat, 201 exports), offline bundled optional Kerosene `v0.14.0-alpha` (with extra hotkeys & update nag disabled by default), VISE Menu (with full zh-CN & 7 locale packs), M&K, VFS, `vise-textures.asi`, Luau, and optional `vise-console.asi` |\n| **VISE v0.9.1 for Kelvaroq** | `VISE-Kelvaroq-0.9.1-windows-x64.zip` | **Kelvaroq launcher players** — `vise_kelvaroq_hook.dll` script-hook bundle with explic"
+      },
+      "provides": [
+        {
+          "id": "vicehook",
+          "version": "0.20.0",
+          "plugins": "{exe}/plugins/"
+        }
+      ]
     }
   ]
 }

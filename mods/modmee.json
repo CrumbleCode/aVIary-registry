@@ -465,6 +465,34 @@
       "changelog": {
         "en": "## Story outfits stay whole, Vodka 0.8.1 faces and a new F5\n\nA story or mission outfit could leave Jason or Lucia hollow, without a face, head or body ([#54](https://github.com/Modmee/modmee-character-editor/issues/54)). Modmee now adds only the missing parts after the game's garments, so the mission clothes stay on. It should also help [#40](https://github.com/Modmee/modmee-character-editor/issues/40) and [#35](https://github.com/Modmee/modmee-character-editor/issues/35); please retest. `hollow_fix=0` in `modmee.ini` restores the previous behaviour.\n\n- **Vodka 0.8.1.** The face sliders recognise the Vodka 0.8.1 renderer again, so face edits can refresh live.\n- **New F5 layout.** Pages are g"
       }
+    },
+    {
+      "version": "0.41.1",
+      "released": "2026-12-19",
+      "asset": {
+        "url": "https://github.com/Modmee/modmee-character-editor/releases/download/v0.41.1/ModmeeCharacterEditor-0.41.1-Universal.zip",
+        "sha256": "7c5591e4db1944a0abc8bb258c2c9a3338875b0871a13f49e29e1cf0a5a76e2a",
+        "size": 17368570
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "payload/editor/plugins/**",
+          "to": "{exe}/plugins/"
+        },
+        {
+          "from": "payload/editor/plugins/modmee_core/modmee_garment.exe",
+          "to": "{exe}/plugins/modmee_core/",
+          "program": true
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "## Custom clothing: game files with Vodka and clearer vicerpf errors\n\n0.41.1 fixes the one-time **Custom clothing → Game files** step that wearing an imported garment needs, and makes its messages say what went wrong ([#102](https://github.com/Modmee/modmee-character-editor/issues/102)).\n\n- **Game folder with Vodka.** Modmee looked for the game's `packs.rpf` only beside the program that runs the game. With Vodka that is Vodka's own folder, so **Read them with my vicerpf.exe** could not find the game folder and **Import a file** could not tell its converter where the game is. Modmee now also looks in the folders the game and Vodka use. **Game files → Choose the game folder** lets you pick the"
+      }
     }
   ]
 }
