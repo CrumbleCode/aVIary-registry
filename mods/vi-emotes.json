@@ -1,0 +1,74 @@
+{
+  "schema": 1,
+  "id": "vi-emotes",
+  "name": "VI Emotes",
+  "author": "skicarver522",
+  "homepage": "https://github.com/skicarver522/VI-Emotes",
+  "license": "MIT",
+  "kind": "mod",
+  "category": [
+    "gameplay"
+  ],
+  "summary": {
+    "en": "An emote wheel with 157 dances and poses, music, NPCs that join in, and a conga line.",
+    "nl": "Een emote-wiel met 157 dansjes en poses, muziek, NPC's die meedoen, en een polonaise."
+  },
+  "description": {
+    "en": "The dances are converted from Fortnite emotes and come with their songs and fonts. aVIary only links to the author's own release.",
+    "nl": "De dansjes zijn omgezet van Fortnite-emotes en komen met hun liedjes en lettertypes. aVIary linkt alleen naar de eigen release van de maker."
+  },
+  "how_to_use": {
+    "en": "Hold B to open the wheel, move the mouse to a slot and let go (controller: D-pad Left + R3). In a moving emote press C for a conga line; R resets. Settings are in the VISE menu (Insert).",
+    "nl": "Houd B ingedrukt voor het wiel, beweeg de muis naar een vak en laat los (controller: D-pad links + R3). Druk in een bewegende emote op C voor een polonaise; R zet alles terug. Instellingen staan in het VISE-menu (Insert)."
+  },
+  "images": [],
+  "claims": {
+    "files": [],
+    "hotkeys": [
+      "B",
+      "C"
+    ]
+  },
+  "requires": [
+    {
+      "id": "vise",
+      "min": "0.9.1"
+    }
+  ],
+  "conflicts": [],
+  "versions": [
+    {
+      "version": "2.0.1",
+      "released": "2026-12-20",
+      "asset": {
+        "url": "https://github.com/skicarver522/VI-Emotes/releases/download/v2.0.1/VI-Emotes-v2.0.1.zip",
+        "sha256": "7812e1754d6a95b3b2e4d2173a0cd0e122dea43dd109e8db102c2d680005c652",
+        "size": 594091764
+      },
+      "builds": {
+        "vodka": "untested",
+        "larp-more-better": "untested"
+      },
+      "install": [
+        {
+          "from": "plugins/**",
+          "to": "{exe}/plugins/"
+        },
+        {
+          "from": "scripts/**",
+          "to": "{exe}/scripts/"
+        },
+        {
+          "from": "vi_emotes/**",
+          "to": "{exe}/vi_emotes/"
+        }
+      ],
+      "keep_on_update": [
+        "{exe}/plugins/vi-emotes-pose.ini"
+      ],
+      "changelog": {
+        "en": "## VI Emotes v2.0.1 (Hotfix)\n\n> [!IMPORTANT]\n> # IF YOU HAVE ANY ISSUES, UPDATE [VISE](https://github.com/letilav0/VISE/releases/latest) TO THE LATEST VERSION!\n\nHotfix for **v2.0** fixing the Left Click menu lockup ([#21](https://github.com/skicarver522/VI-Emotes/issues/21)), adding a full input-gate watchdog, fixing weapon-on-back / heavy-weapon jitter and disappearing weapons, and adding two new weapon visibility toggles.\n\nPose plugin: **`vi-emotes-pose.asi` 1.0.64** (was 1.0.59 in v2.0).\n\n---\n\n### Fixes\n\n- **Fixed Left Mouse Button locking up all mod menus ([#21](https://github.com/skicarver522/VI-Emotes/issues/21)):**\n  - `wheel_input()` assigned `walk_asked = false` before its `local` declaration, crashing `on_tick` with `attempt to modify a readonly table` right after `open_wheel(false)` had set `wheel_hold = true`.\n  - Closing the wheel with KB/Mouse now releases the hold immediately (`hold = \"0\"`), and `wheel_release_wait` on pad has a `1.0 s` safety timeout.\n  - `WH_MOUSE_LL` no longer swallows `WM_LBUTTONUP` / `WM_RBUTTONUP`, preventing stuck mouse button states.\n- **Input-gate safety watchdogs (`1.0.60` / `1.0.64`):**\n  - Added timeouts on both `wheel_hold` (`1.5–2.0 s`) and `wheel_open` (`2.0 s`, refreshed by `wheel_ka` every `0.5 s` while the wheel is open), plus per-tick `sync_gate_active_byte()` so other mod menus (Kerosene, vise-menu, Menyoo) always unlock automatically even if a script ever stops.\n- **Fixed long guns on back & dual heavy weapons jittering / disappearing (`1.0.61–1.0.64`):**\n  - Dynamic 2-bone weapon/prop group toggles (`902 <-> 904`) no longer cause `slot 0` re-arm storms or `bail=3` frame drops: the plugin now validates the immutable master skeleton prefix groups (`grp[0]`) with bounds-safe mask clamping.\n  - Restricted `arm_helpers` to master group `0` and muscle/roll helper prefixes (`MH_`, `BM_`, `RB_`), preventing weapon/holster/prop attachment bones from being clamped to bind pose.\n  - Added a `2.0 s` dormant grace and preserv"
+      }
+    }
+  ]
+}
