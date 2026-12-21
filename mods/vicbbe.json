@@ -1,0 +1,54 @@
+{
+  "schema": 1,
+  "id": "vicbbe",
+  "name": "VI CBBE Body Studio",
+  "author": "fxceless",
+  "homepage": "https://github.com/fxceless/VICBBE",
+  "license": "GPL-3.0",
+  "kind": "mod",
+  "category": [
+    "characters"
+  ],
+  "summary": {
+    "en": "18+: a Body Studio tab in the wardrobe with CBBE body presets and nude bodies for the women of the story.",
+    "nl": "18+: een tabblad Body Studio in de kledingkast met CBBE-lichaamspresets en naakte lichamen voor de vrouwen uit het verhaal."
+  },
+  "description": {},
+  "how_to_use": {
+    "en": "Adults only. Open the wardrobe and choose the Body Studio tab. Look at a woman and press O (controller: LB + D-pad Down) to pick a preset for her. BBC Mods already contains this mod, so use one of the two.",
+    "nl": "Alleen voor volwassenen. Open de kledingkast en kies het tabblad Body Studio. Kijk naar een vrouw en druk op O (controller: LB + D-pad omlaag) om een preset voor haar te kiezen. BBC Mods bevat deze mod al, gebruik dus een van de twee."
+  },
+  "images": [],
+  "claims": {
+    "files": [],
+    "hotkeys": [
+      "O"
+    ]
+  },
+  "requires": [],
+  "conflicts": [],
+  "versions": [
+    {
+      "version": "1.5.1",
+      "released": "2026-12-21",
+      "asset": {
+        "url": "https://github.com/fxceless/VICBBE/releases/download/v1.5.1/VICBBE-v1.5.1.zip",
+        "sha256": "0efa41350ff1a4ee2d09e6040487521de02b72c2e578fe01528354b2e7feae36",
+        "size": 7215837
+      },
+      "builds": {
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "mods/**",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "## VICBBE v1.5.1 — Jason body controls, clothing stores and stability\n\n- **Keep Jason's in-game muscle level.** In Pause → Mod Settings → Body Studio, turn off **Jason Body Presets** to keep his physique while Lucia uses her own preset. Turning the switch back on restores the selected preset. Face edits stay active independently.\n- **Vanilla Stock (Off)** now uses the game's current physique when you switch away from a custom body. Face-only edits leave muscle controls and automatic skin normals alone.\n- **Clothing stores** now keep the active character's preset while you browse, preview or buy clothes. Body Studio checks the visible wardrobe rows before using preset controls.\n- **Uncapped Slider Limits** follows the selected preset. Loading settings no longer saves a new Custom preset for that option.\n- **Crash mitigation.** Body Studio now lets the game process accessory removals during outfit changes. Some scripted scenes may temporarily remove accessories. This addresses a suspected trigger for [issue #79](https://github.com/fxceless/bbc-mods/issues/79). The reported crash still needs confirmation from affected players.\n\n*Full history: [PATCH-NOTES.md](https://github.com/fxceless/VICBBE/blob/main/PATCH-NOTES.md)*\n"
+      }
+    }
+  ]
+}
