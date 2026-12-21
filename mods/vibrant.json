@@ -62,6 +62,106 @@
       "changelog": {
         "en": "This update focuses on bringing more realistic emergency lighting, improved siren audio and better performance to VIbrant.\r\n\r\n### 🚔 Emergency Lighting\r\n- Realistic, engine-native rapid flash bursts on select patterns.\r\n- Corrected Whelen and Federal Signal-inspired flash sequences.\r\n- Improved Buffalo and Lowline lighting behavior.\r\n- Slower, more deliberate DVI lighting patterns.\r\n- Retained rear deck synchronization and Sheriff Bison support.\r\n\r\n### 🔊 Siren & Airhorn\r\n- Four selectable tones: Wail, Sweep, Alt Sweep and Police Warning.\r\n- Improved sustained police airhorn.\r\n- Immediate siren "
       }
+    },
+    {
+      "version": "0.15.6",
+      "released": "2026-12-19",
+      "asset": {
+        "url": "https://github.com/properrrr/VIbrant/releases/download/0.15.6/VIbrant-v0.15.6.zip",
+        "sha256": "8d39c90785cbd6e608471dc68937dd7961894b5d173f62efd35984c7f624f2b1",
+        "size": 673944
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "plugins/**",
+          "to": "{exe}/plugins/"
+        }
+      ],
+      "keep_on_update": [
+        "{exe}/plugins/VIbrant.ini"
+      ],
+      "changelog": {
+        "en": "## 🚔 Sheriff Bison Update\r\n\r\n### What's New\r\n- Added Sheriff Bravado Bison 1800 support for Sheriff Department preset 2.\r\n- Fixed front and rear center lightbar synchronization.\r\n- Added equipment-based detection for eligible personally registered Sheriff vehicles.\r\n- Retained existing flash patterns, custom sirens, illuminated HUD and performance optimizations.\r\n\r\n### Installation\r\n- Download VIbrant-v0.15.6.zip.\r\n- Extract into your game directory.\r\n- Overwrite existing files.\r\n- VISE is required.\r\n\r\n### Compatibility\r\n- VODKA\r\n- VISE 0.8.0\r\n- Game build 1.0.2.1\r\n\r\nSheriff preset 2 lighting has been verified in-game. Personal vehicle registration support requires further testing.\r\n\r\nThank "
+      }
+    },
+    {
+      "version": "0.15.5",
+      "released": "2026-12-17",
+      "asset": {
+        "url": "https://github.com/properrrr/VIbrant/releases/download/0.15.5/VIbrant-v0.15.5.zip",
+        "sha256": "696922bbd0c75f500f6a2cdbcdec3c87f3ac54ee1b6ebd9ab523fd7bd7fbee9c",
+        "size": 824415
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "plugins/**",
+          "to": "{exe}/plugins/"
+        }
+      ],
+      "keep_on_update": [
+        "{exe}/plugins/VIbrant.ini"
+      ],
+      "changelog": {
+        "en": "## 🚨 VIbrant v0.15.5 — Custom Sirens & Illuminated HUD\r\n\r\nVIbrant's biggest update yet introduces custom sirens, a redesigned siren controller, enhanced audio realism and further performance optimizations.\r\n\r\n### 🔊 Custom Sirens\r\n- Three selectable tones: Wail, Sweep and Alt Sweep.\r\n- Custom FS SSP OLT sustained airhorn.\r\n- Stereo reverb for enhanced audio depth.\r\n- Independently adjustable siren and airhorn volumes.\r\n- Configurable reverb intensity.\r\n- Improved Alt-Tab siren muting.\r\n\r\n### 🎛️ Redesigned HUD\r\n- Larger, equipment-inspired siren controller.\r\n- Illuminated siren and airhorn buttons.\r\n- Retained three-position emergency lighting slider.\r\n- Live flash pattern display.\r\n\r\n### ⚡ Pe"
+      }
+    },
+    {
+      "version": "0.14.3",
+      "released": "2026-12-16",
+      "asset": {
+        "url": "https://github.com/properrrr/VIbrant/releases/download/0.14.3/VIbrant-v0.14.3.zip",
+        "sha256": "8a99b3cadc784e47fc9292ca63a54a621481adea2369c598a6c1a8706dcaebc6",
+        "size": 268325
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "plugins/**",
+          "to": "{exe}/plugins/"
+        }
+      ],
+      "keep_on_update": [
+        "{exe}/plugins/VIbrant.ini"
+      ],
+      "changelog": {
+        "en": "# VIbrant v0.14.3 – Emergency Lighting Enhancement\r\n\r\nThis update introduces synchronized auxiliary emergency lighting, bringing the rear deck lights into sync with VIbrant's custom lightbar patterns for a more realistic emergency lighting experience.\r\n\r\n## What's New\r\n- Added synchronized rear deck emergency lighting.\r\n- Improved auxiliary lighting integration.\r\n- Retained custom Whelen-inspired, Federal Signal-inspired and DVI flash patterns.\r\n- Full siren controller HUD integration.\r\n- Keyboard and Xbox controller support.\r\n- Support for stolen police vehicles.\r\n- Includes an updated `VIbrant.ini` configuration file.\r\n\r\n## Installation\r\n1. Download `VIbrant-v0.14.3-Full.zip`.\r\n2. Extract "
+      }
+    },
+    {
+      "version": "0.14.2",
+      "released": "2026-12-16",
+      "asset": {
+        "url": "https://github.com/properrrr/VIbrant/releases/download/v0.14.2/VIbrant-v0.14.2.zip",
+        "sha256": "f01e01182592916453d56f5bc1dbe9ad24aaaa9603a6a0f4475e75ffe1eec9b1",
+        "size": 256057
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "plugins/**",
+          "to": "{exe}/plugins/"
+        }
+      ],
+      "keep_on_update": [
+        "{exe}/plugins/VIbrant.ini"
+      ],
+      "changelog": {
+        "en": "This update focuses on reliability, vehicle compatibility and maintaining custom emergency lighting during normal gameplay.\r\n\r\n### What's New\r\n- Fixed Lowline livery and Kerosene preset compatibility issues for the tested configurations.\r\n- Improved automatic lighting group selection.\r\n- Fixed custom patterns resetting when Alt-Tabbing.\r\n- Improved pattern recovery following vehicle customization.\r\n- Improved transitions between lights-only and pursuit modes.\r\n- Retained pattern preferences when switching compatible vehicles.\r\n- Improved diagnostics and stability.\r\n\r\n### Supported Vehicles\r\n- Bravado Buffalo Police\r\n- Invetero Coquette Police\r\n- Vapid Stanier Police\r\n- Vapid Lowline Police\r\n"
+      }
     }
   ]
 }

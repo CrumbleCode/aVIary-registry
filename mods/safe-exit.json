@@ -49,6 +49,28 @@
       "changelog": {
         "en": "## SafeExit v1.0.1 - Ultrawide Fix\n\n### Fixed\n- **Ultrawide aspect-ratio support (21:9, 32:9, 16:10, 16:9)**: Menu textures now render at your game window's exact native aspect ratio once loaded in-world, keeping the sunset backdrop full-bleed edge-to-edge while centering all menu elements with zero stretching and pixel-accurate mouse hover/click hitboxes.\n\n### How to Update\n1. Download **`SafeExit.dll`** below.\n2. Replace `<your-vodka-folder>\\mods\\SafeExit.dll`.\n\n### Verification\n- **SHA-256** (`SafeExit.dll`): `0AF4E57530EFC3C1D81FE7EDE9195EC9E04DE77CF966F4088191EAE614E8E34F`"
       }
+    },
+    {
+      "version": "1.0.0",
+      "released": "2026-12-16",
+      "asset": {
+        "url": "https://github.com/hamzahadu/SafeExit/releases/download/v1.0.0/SafeExit.dll",
+        "sha256": "9cb4161aa6fceee5645b31ef0ab9a1c8668abe9df44bd693d3eb27cb0f7802dd",
+        "size": 358400
+      },
+      "builds": {
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "SafeExit.dll",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "## SafeExit v1.0.0 - Alt+F4 Save Protection for VODKA\n\nPrevents accidental progress loss when pressing `Alt+F4` or clicking the window close button.\n\n### How to Install (1 File)\n1. Download **`SafeExit.dll`** below.\n2. Put it in your VODKA `mods` folder:\n   ```text\n   <your-vodka-folder>\\mods\\SafeExit.dll\n   ```\n3. Open **VODKA Launcher ? Mods** ? click **Refresh** ? toggle **`SafeExit.dll`** **ON**.\n\n### Highlights\n- Clean sunset exit menu with **Save & Exit**, **Exit Without Saving**, and **Return to Game**\n- Auto-saves cleanly and waits for disk write before closing gently\n- Full Mouse, Keyboard & Controller support with automatic button prompt switching + crisp menu audio\n- Silent normal"
+      }
     }
   ]
 }

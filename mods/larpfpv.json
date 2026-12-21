@@ -261,6 +261,29 @@
       "changelog": {
         "en": "## TBS Mojito GT\n\nChoose **TBS Mojito GT (INAV)** in **F4 → Fly → Aircraft**. This 1.3 m wing has its own rates, a two-blade pusher and four moving control surfaces. Press **Ctrl+F1** in flight for a chase view wide enough to see the whole wing, including the elevons and their linkages.\n\nFor a first flight, face open space, press **F2**, arm at idle and advance through **30% throttle** to launch. Start around **55–60%** on the Mojito GT and leave more room to turn than you would with the Chupito. [Read the wing guide](https://github.com/Printathan/LarpFPV/blob/v0.15.0/fpvhost/wing/README.md) for radio setup, flight modes and navigation.\n\n## Skids and recoveries\n\nBoth wings can brush the grou"
       }
+    },
+    {
+      "version": "0.16.0",
+      "released": "2026-12-21",
+      "asset": {
+        "url": "https://github.com/Printathan/LarpFPV/releases/download/v0.16.0/LarpFPV-v0.16.0-Windows-Larp-Vodka-x64.zip",
+        "sha256": "3543166b8322855a70bdeb876484e968673e5a08473da3d54d541fb1a20b436e",
+        "size": 18997050
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "Larp/mods/**",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "## Choose your download\r\n\r\n| Platform | Player ZIP | Menu | Fly or park |\r\n| --- | --- | --- | --- |\r\n| Windows x64 Â· Larp or Vodka | **LarpFPV-v0.16.0-Windows-Larp-Vodka-x64.zip** | F4 | F2 |\r\n| Linux x86-64 Â· PengVIn ABI 1.4 (experimental) | **LarpFPV-v0.16.0-Linux-PengVIn-x86_64.zip** | Ctrl+4 | Ctrl+2 |\r\n\r\n## Whatâ€™s new\r\n\r\n- **Santaâ€™s Sleigh.** Fly from Santaâ€™s eyes, look down at the reins or press **Ctrl+F1** to watch eight reindeer bend into turns. Switch the Christmas lights with the wing LED control. Motor sound volume also controls the bells and Santaâ€™s four voice lines.\r\n- **Two itsFPV ERA 5-inch quads.** The blue cage marks the 600 g version. The red cage and mount carry an Osmo Nano for a total of 680 g. Both use olive ITS 2306.5 1750 KV motors and have separate editable tuning profiles.\r\n- **Full-size RadioMaster Boxer.** Both pilots have an updated two-handed grip.\r\n- **Native PengVIn support.** Linux gets the same aircraft, radio controls, recordings and analog video. This build includes the Fedora fixes for camera flashes, mouse orbit, menu pointer capture and transmitter input reaching the game.\r\n\r\nFor your first sleigh flight, choose **Fly â†’ Aircraft â†’ Santaâ€™s Sleigh** while disarmed. Leave at least 15 m clear ahead, start the aircraft, arm at idle and raise the throttle past 30%.\r\n\r\n## Install or update\r\n\r\nClose the game first. Use the complete package for your platform. Keep your profile and recordings. Back up any custom configuration before replacing files.\r\n\r\n- **Vodka** â€” Copy `LarpFPV.dll` and the `LarpFPV` folder from the ZIPâ€™s `Larp/mods` into the `mods` folder beside `vodka.exe`.\r\n- **Larp** â€” Merge the ZIPâ€™s `Larp` folder with your existing one.\r\n- **PengVIn** â€” Extract to writable Linux storage, choose the extracted `mods` folder in **Launcher â†’ Mods** and enable **LarpFPV**. For an existing setup, replace the mod folder and preserve `.pengvin`. Use the top-row numbers for Ctrl+1 through Ctrl+4. See the [Linux guide](https://github.com/Printathan/LarpFPV/blob/v0.16.0/linux/README.md) for setup and video options.\r\n\r\nModel resources are generated locally from your own installation. Game archives and translators stay untouched.\r\n\r\n## Known issues\r\n\r\n- **Santaâ€™s body and arms can intermittently disappear in FPV on Windows and Linux.** They can remain visible throughout the first flight and disappear on a later flight.\r\n- **PengVIn support is experimental.** Testing on a Fedora K8 Plus with Radeon 780M showed low frame rates while streaming. Stock gameplay also ran slowly. More GPU and mixed radio/gamepad testing is welcome.\r\n- The extended Windows simulator tests still report Meteor75 Pro recovery and takeoff failures and Freestyler drift on moving cars. These also occurred in v0.15.0.\r\n\r\n## For developers\r\n\r\n**LarpFPV-source-v0.16.0.zip** includes both build paths, the PengVIn mod SDK, pinned dependencies and `REBUILD.md`. Use `SHA256SUMS.txt` to check the three ZIPs.\r\n\r\n[PR #46](https://github.com/Printathan/LarpFPV/pull/46) Â· [All changes since v0.15.0](https://github.com/Printathan/LarpFPV/compare/v0.15.0...v0.16.0)"
+      }
     }
   ]
 }

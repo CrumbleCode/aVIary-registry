@@ -127,6 +127,29 @@
       "changelog": {
         "en": "## Local Achievements 4.0.0\n\n**Robbery timers, a Nearby card over the game, a Statistics tab, Ukrainian, and much more on the map.**\n\n### What's new\n- **Ukrainian**: 14 languages now, with the achievements, the checklist and the map.\n- **Statistics**, a new tab: what the game counts of your save (time played, money, fights, the police, travel...), for the whole save and for Jason and Lucia, with their criminal profiles.\n- **The last session**: as the game starts, a card says what you got done last time (things done, achievements, percent of the game). It goes once you play.\n- **Nearby**, a card over the game: the nearest things you still need, of the kinds switched on in the map, with an arr"
       }
+    },
+    {
+      "version": "4.1.0",
+      "released": "2026-12-20",
+      "asset": {
+        "url": "https://github.com/Kindeeer/local-achievements/releases/download/v4.1.0/local-achievements-4.1.0.zip",
+        "sha256": "6890756bb70a3f0efd373ba92d0d094cfe96edb1f7ce4e3412b9bf65e63e1240",
+        "size": 22967962
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "mods/**",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "## Local Achievements 4.1.0\n\n**Sharp on 4K screens, and over 400 more photos on the map.**\n\n### What's new\n- **Sharp on 4K screens**: the list, the notices, Nearby and the arrow follow Windows' display scale (150 %, 200 %), so they are no longer blurred.\n- **Over 400 more photos**: loot boxes, encounters, landmarks, Scoop containers, helipads and more. Over 5,900 places have a photo now.\n- **All unlocked**: the tab of locked achievements says so when it is empty, instead of an empty search.\n\n### Install\n1. Unzip `local-achievements-4.1.0.zip` into your emulator's folder, so you have `mods\\local_achievements.dll`.\n2. For the photos, download `local_achievements.pak` and put it beside the DLL "
+      }
     }
   ]
 }

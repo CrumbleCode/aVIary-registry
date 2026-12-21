@@ -138,6 +138,28 @@
       "changelog": {
         "en": "Your status now says where you are, what you're driving and how fast, and there are ready-made looks to pick from.\n\n- **Area names:** *Exploring Vice City*, *Driving through Vice Keys*, *Flying over Port Gellhorn*. Known areas are Vice City, Vice Keys, South Coast, Port Gellhorn and the Northern Mountains; anywhere else shows *Leonida*.\n- **Vehicle and speed:** new `vehicle` and `speed` parts, e.g. *Bravado Bison · 72 mph*. 329 vehicles are known by name. Use `SpeedUnit=kmh` for km/h.\n- **Presets:** set `Preset=` to `default`, `minimal`, `clock`, `driver`, `full` or `streamer` instead of writing your own lines. `streamer` never shows where you are.\n- **Easier settings file:** `VI-Presence.in"
       }
+    },
+    {
+      "version": "1.5.2",
+      "released": "2026-12-21",
+      "asset": {
+        "url": "https://github.com/IkBrian/VI-Presence/releases/download/v1.5.2/VI-Presence.dll",
+        "sha256": "b496ab60fe04a9f3179caad2d5c906c5691c74fd301432173d04345183c196ca",
+        "size": 1961984
+      },
+      "builds": {
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "VI-Presence.dll",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "Money and story progress on your card, an update checker, and verifiable downloads.\n\n- **Money on your card:** add **Cash** (`$1,009`), **Bank** (`Bank $99,097`, both accounts like BuckMe) and **Bag money** (`Bag $480`, only while you carry a bag) to either line. They update live, follow whoever you're playing (Jason and Lucia have their own money) and match the in-game money HUD.\n- **Story progress:** add **Story %** (`45.5% complete`) to show how far you are in the story, from your last save.\n- **Update checker:** the F12 window tells you when a new VI-Presence is out, with a download button. Turn it off under *Options → Update check* (or `CheckUpdates=no`).\n- **Verifiable downloads:** rel"
+      }
     }
   ]
 }

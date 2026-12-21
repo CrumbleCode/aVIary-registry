@@ -61,6 +61,50 @@
       "changelog": {
         "en": "**New**\n- **Unlock Everything:** all 513 STAKS cards, all treasures, most other items, guns, clothes (the game keeps 50 of a kind), skills, the map and the collection, all at once or a kind at a time. Nothing to pick up. Shop Unlocks opens 14,394 car parts, 1,680 guns and attachments and 5,887 clothes.\n- **Car Prompts:** walk up to a car and unlock it, flip it back over or remove its tracker with one key (U, or LB + D-pad right).\n- **Collectables:** over 1,800 spots to teleport to, and the nearest one you still need.\n- Turn signals that follow the GPS, siren, radio volume, Skeleton ESP.\n- Manu"
       }
+    },
+    {
+      "version": "0.2",
+      "released": "2026-12-19",
+      "asset": {
+        "url": "https://github.com/VisaHolder/nocat.menu/releases/download/v0.2/nocat.menu-0.2.zip",
+        "sha256": "406c4b34544cbe95d9092a499a60b48c80fb0000bdd6e096db25fe8826d1955b",
+        "size": 9171663
+      },
+      "builds": {
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "mods/**",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "**New**\n- **Fly a UFO** (Sandbox > More Fun): the alien ship from the game's own mission. It flies like a helicopter, its lights flash, and its beam lifts cars and people (E, or L3 on a controller).\n- **Field of View** (Creator & Freecam): on foot, in vehicles and in first person.\n\n**Fixed**\n- The gear buttons no longer show in helicopters, planes and boats.\n\n**Install:** copy the `mods` folder over yours, start the game, press **F4**. Back up your saves first. Needs [ViceHook](https://github.com/0x000NULL/vicehook/releases) and game build 1.0.2.1.\n\nSHA-256: `406c4b34544cbe95d9092a499a60b48c80fb0000bdd6e096db25fe8826d1955b`\n"
+      }
+    },
+    {
+      "version": "0.1",
+      "released": "2026-12-19",
+      "asset": {
+        "url": "https://github.com/VisaHolder/nocat.menu/releases/download/v0.1/nocat.menu-0.1.zip",
+        "sha256": "655ac75f691fc2dadbb3bcf5995e585372cf25ada1eeffe1ca3bc2258a1d187b",
+        "size": 9171743
+      },
+      "builds": {
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "mods/**",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "The first release.\n\n1. Install [ViceHook](https://github.com/0x000NULL/vicehook/releases).\n2. Download `nocat.menu-0.1.zip` below and copy its `mods` folder over the one with `ViceHook.dll` in it.\n3. Take `Kerosene.asi` out if it's there, back up your saves, start the game and press **F4**.\n\nGame build 1.0.2.1. Story mode only. What's in it: [features](https://github.com/VisaHolder/nocat.menu#features).\n\nSHA-256 of the zip: `655ac75f691fc2dadbb3bcf5995e585372cf25ada1eeffe1ca3bc2258a1d187b`\n"
+      }
     }
   ]
 }

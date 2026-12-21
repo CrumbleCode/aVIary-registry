@@ -219,6 +219,37 @@
       "changelog": {
         "en": "**New**\r\n\r\n- **Effect Hotkeys:** give any effect a key of its own. Chaos VI Settings > Hotkeys > Effect Hotkeys\r\n- **Fake Crash** has four new versions, and the low-fps one ends with a longer freeze.\r\n- **Reload Effects** is now on the main menu page, right above Chaos VI Settings.\r\n\r\n**For pack makers**\r\n\r\n- New `chaos.remove(e)` deletes a ped, vehicle or object your effect made. Packs that use it need Chaos VI 0.14.9 or later.\r\n\r\n**Updating**\r\n\r\nCopy `ChaosVI.asi` and the `ChaosVI` folder from the zip into your mods folder, over the old ones. Settings and Workshop packs are kept.\r\n"
       }
+    },
+    {
+      "version": "0.14.10",
+      "released": "2026-12-21",
+      "asset": {
+        "url": "https://github.com/Ghostdudes/Chaos-VI/releases/download/v0.14.10/ChaosVI-0.14.10.zip",
+        "sha256": "a006ece16b664d41a3f386090063b3e7752d134c617b633de3a47350a9b519e1",
+        "size": 1280893
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "Chaos VI/mods/ChaosVI.asi",
+          "to": "{mods}/"
+        },
+        {
+          "from": "Chaos VI/mods/ChaosVI/effects/Example Lua/**",
+          "to": "{mods}/ChaosVI/effects/Example Lua/"
+        },
+        {
+          "from": "Chaos VI/mods/ChaosVI/effects/Chaos VI/**",
+          "to": "{mods}/ChaosVI/effects/Chaos VI/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "**Fixed**\r\n\r\n- **Crash on plugin reload:** the game could crash when plugins were reloaded (Insert) after a sound played. Chaos VI now closes its sound device before it's unloaded.\r\n- **Getting up after a \"yeet\" effect:** after Yeet, Sideways Yeet or Ragdoll you now get up as soon as you've landed.\r\n\r\n**Updating**\r\n\r\nCopy `ChaosVI.asi` from the zip into your mods folder, over the old one. Your settings and Workshop packs are kept.\r\n"
+      }
     }
   ]
 }

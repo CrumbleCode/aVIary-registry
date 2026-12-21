@@ -57,6 +57,28 @@
       "changelog": {
         "en": "The back seat is now part of the game's own camera button.\r\n\r\n- Press the camera button to go through the views. The back seat comes after the last one, then it starts again at close\r\n- F3 still jumps straight in or out\r\n- New switch in Settings > Display to take it off the camera button\r\n- Fixed: the back seat view could be missing after loading a save while sitting in a car\r\n\r\nUpdating: unzip into your Vodka folder and replace the old file. Your settings are kept.\r\n\r\nNeeds GTA VI build 1.0.2.1 and VISE 0.7.1. Single-player only."
       }
+    },
+    {
+      "version": "0.1.0",
+      "released": "2026-12-18",
+      "asset": {
+        "url": "https://github.com/extralifemike/gta6-backseat-cam/releases/download/v0.1.0/backseat-cam-v0.1.0.zip",
+        "sha256": "0c1fe53453b99c76fe8db99090e1e5f74695b49aa29bff1708d227feaa726d8a",
+        "size": 15468
+      },
+      "builds": {
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "scripts/backseat_cam.luau",
+          "to": "{exe}/scripts/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "Drive from the middle of the back seat in GTA VI.\r\n\r\n- Glides into the car when you get in, and back to third person when you get out\r\n- Finds a clear spot in each car, so it keeps off the roof, rear window and seats\r\n- Look around with the right stick, and press it in to look behind\r\n- Cuts to the game's stunt camera for stunt jumps, then flies back inside\r\n- Adjust the view in the VISE menu, or save a separate view for one car\r\n\r\nInstall: unzip into your Vodka folder and start the game with VISE. The camera is on by default. Press F3 to turn it off or on.\r\n\r\nNeeds GTA VI build 1.0.2.1 and VISE 0.7.1. Single-player only."
+      }
     }
   ]
 }

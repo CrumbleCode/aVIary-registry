@@ -184,6 +184,45 @@
       "changelog": {
         "en": "**New: a menu in the style of my FPV mod, in pink and cyan.** The lists are on the left. The picture, the recap or the rules for your saves are on the right. The menu design is by DeraFPV (Chidera Okonkwo), the creator of [LeonidaFPV](https://github.com/0x-denzel/LeonidaFPV). Thank you!\n\n![The new menu](https://raw.githubusercontent.com/bwcon/vice-mission-replay/v1.7.1/docs/media/mission-list.jpg)\n\n- **New tabs:** Settings has the corner of the replay text and the names for parts. About has the three rules that protect your saves, and the credits.\n- **The recap is always there** for a mission that you finished. A mission that you did not finish shows no recap.\n- **Messages are cards at the t"
       }
+    },
+    {
+      "version": "1.8.0",
+      "released": "2026-12-20",
+      "asset": {
+        "url": "https://github.com/bwcon/vice-mission-replay/releases/download/v1.8.0/MissionReplay-1.8.0.zip",
+        "sha256": "d576673b92f0296947d5a637731f911ace58f301cb025ae77754c3d7add7cff0",
+        "size": 680191
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "MissionReplay.asi",
+          "to": "{mods}/"
+        },
+        {
+          "from": "MissionReplay/*.txt",
+          "to": "{mods}/MissionReplay/"
+        },
+        {
+          "from": "MissionReplay/*.md",
+          "to": "{mods}/MissionReplay/"
+        },
+        {
+          "from": "MissionReplay/LICENSE",
+          "to": "{mods}/MissionReplay/"
+        },
+        {
+          "from": "MissionReplay/ui/**",
+          "to": "{mods}/MissionReplay/ui/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "**New: a new look for the menu, and a small REPLAY MODE frame.** All my mods now share this shape, and each mod keeps its own colors. The keys and the pages are the same as before.\n\n![The new menu](https://raw.githubusercontent.com/bwcon/vice-mission-replay/v1.8.0/docs/media/mission-list.jpg)\n\n- **The REPLAY MODE frame** is now small, at the top right. On a loading screen, it is in the black bar above the picture. When you hold a gun, it moves a little to the left, so that it does not cover the ammo.\n- **Messages stand below the frame.** The cards of my other mods do too.\n- **New setting Transparency:** 0, 25, 50, 75 or 100%, and 75% at the start. At 100% only the text stays. The text never "
+      }
     }
   ]
 }

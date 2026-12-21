@@ -426,6 +426,33 @@
       "changelog": {
         "en": "## 🔧 Bug fixes in 1.6.1\r\n\r\n**Gangs**\r\n- 🕊️ Gangs attacking you when you had done nothing: a gang no longer comes at you when one of its men is hit by a car or put down by someone else.\r\n- 🎯 Gangs turning on you over a shot fired far away: a shot of yours only counts within 20 m of them, and aiming only counts with a weapon in your hand.\r\n- 🛣️ Gang men standing in the middle of the road and blocking traffic: their spots are off the road now.\r\n- ⚡ Stutter when coming into a gang's block: its men are made in less than half the time, and the men of the block you left are taken away once they are far from you.\r\n\r\n**Dealing**\r\n- 💬 \"No sample to offer\" coming up every time you talked to a passer-by"
       }
+    },
+    {
+      "version": "1.7.1",
+      "released": "2026-12-21",
+      "asset": {
+        "url": "https://github.com/Sylvester404/VICEHUSTLING/releases/download/1.7.1/VICEHUSTLING-1.7.1.zip",
+        "sha256": "9edf23c8de5bcdf195f3daa0f4d4438d416889b17a3dad953749b5e62a300fac",
+        "size": 1402654
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "VICEHUSTLING-1.7.1/bin/plugins/**",
+          "to": "{exe}/plugins/"
+        },
+        {
+          "from": "VICEHUSTLING-1.7.1/bin/scripts/**",
+          "to": "{exe}/scripts/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "# 🌴 VICEHUSTLING 1.7.1: A street that feels real\r\n\r\n## 🆕 New in 1.7.1\r\n- 🚗 **Into your car.** In a car deal the customer walks round the car to the passenger side and gets in through his own door, with the game's own get-in.\r\n- 🧱 **The brick.** Cocaine from 2 oz (56 g) is handed over as a brick (it was from 4 oz).\r\n- 🗺️ **Names on the map.** Your trap houses, the Plug and the Cook have their names on the map again on VISE 0.9.1.\r\n\r\n## 🌴 Everything 1.7.0 brought\r\n\r\nThe biggest update yet. The game no longer counts levels at you: people talk, the police watch, workers get tired, product needs time, and a bad night is a setback you come back from. Your save is kept.\r\n\r\n## 🗣️ Your name on the st"
+      }
     }
   ]
 }

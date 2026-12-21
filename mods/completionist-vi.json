@@ -172,6 +172,28 @@
       "changelog": {
         "en": "- **German:** the menu, the lists and the names of places, with the names the German game uses. Pick it on the Settings page, then restart the game: the names of places change at the next start.\r\n- **New theme, Ember:** near black with one orange accent.\r\n- **Spanish and Romanian:** the names of book swaps and towable ATMs are translated too.\r\n\r\nGerman and Ember are by [corgan2222](https://github.com/corgan2222). Thank you!\r\n\r\n**Download:** the `.zip` for PC, the `.elf` for a jailbroken PS5. How to install: [README](https://github.com/bigFloofster/completionistVI#readme).\r\nThe `.elf` as a whole is under the GPL, version 3 or later. Its source is in this repository.\r\n"
       }
+    },
+    {
+      "version": "1.6.0",
+      "released": "2026-12-20",
+      "asset": {
+        "url": "https://github.com/bigFloofster/completionistVI/releases/download/v1.6.0/CompletionistVI-v1.6.0.zip",
+        "sha256": "91df14749d6fc90509387cf65788bed1bde0ea1b7e1dbfabe6e3fc2c5af892c8",
+        "size": 363003
+      },
+      "builds": {
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "scripts/**",
+          "to": "{exe}/scripts/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "- **Lists open in place:** a list now folds out under its line, with the rest of the page still around it. Press the line again, or back, to close it. Its Show row picks the ones to find, the found ones or all; L1 / R1 (Q / E) always change the page.\r\n- **Sorting:** open lists have a Sort row: the closest first, by name, or cards by set. Lists with no places, like Vehicles, are always by name. Sort Pages on the Settings page does the same for the lines of a page: standard, closest to done, or by name.\r\n- **Trophies:** a page with all 55 and what to do for each. The ones the game counts fill in by themselves, the rest you tick yourself.\r\n- **Nearest without the menu:** hold R3 and press D-pad"
+      }
     }
   ]
 }

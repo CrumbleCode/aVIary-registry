@@ -61,6 +61,110 @@
       "changelog": {
         "en": "**Русский** · [English](#english)\n\nТеперь перед выездом видно, сколько ехать за пассажиром, сколько везти его до цели и сколько вы получите за поездку. Можно дождаться высокого спроса, взять срочный заказ или выйти на линию на мотоцикле.\n\n## Что изменилось с 0.4.5-beta.2\n\n### Заказы и заработок\n\n| Что видит водитель | Как это работает |\n|---|---|\n| Два расстояния | В телефоне и на карточке справа внизу подача отделена от пути с клиентом. В цену за километры входит только путь с пассажиром. Появились дальние заказы. |\n| Спрос ×1,5, ×2 или ×3 | На спрос влияют район подачи, утренний и вечерний ч"
       }
+    },
+    {
+      "version": "0.4.6-beta.2",
+      "released": "2026-12-20",
+      "asset": {
+        "url": "https://github.com/benzobak83/Yandaxi/releases/download/v0.4.6-beta.2/Yandaxi-0.4.6-beta.2.zip",
+        "sha256": "cdf2005d45dbdcd818ad3b4cd7e8a263b095d18122d09558a0f9c809d260de67",
+        "size": 11568660
+      },
+      "builds": {
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "plugins/**",
+          "to": "{exe}/plugins/"
+        },
+        {
+          "from": "scripts/**",
+          "to": "{exe}/scripts/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "# 🚕 Yandaxi Taxi 0.4.6-beta.2 — Passengers Come to Life\n\n**English** · [Русский](#русский)\n\n## 📍 Your passenger can be waiting before you pull up\n\nTurn onto the pickup street and you might already spot your passenger checking their phone. As you pull up, they turn toward your cab.\n\nYandaxi creates a passenger for each trip and leaves nearby pedestrians to go about their day. That way, you won’t be sent to pick up a random passerby stuck behind a fence or inside a building.\n\n**Passengers can now appear up to 280 metres before you reach the pickup.** On longer approaches, Yandaxi looks for a spot outside your view as soon as the area has loaded and a walking route is available.\n\n## 👥 More face"
+      }
+    },
+    {
+      "version": "0.4.5-beta.2",
+      "released": "2026-12-19",
+      "asset": {
+        "url": "https://github.com/benzobak83/Yandaxi/releases/download/v0.4.5-beta.2/Yandaxi-0.4.5-beta.2.zip",
+        "sha256": "5a342ac7190f31fde197b31d5d577d7366a97cb127b30690d7f78baf22bbd9db",
+        "size": 10907596
+      },
+      "builds": {
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "plugins/**",
+          "to": "{exe}/plugins/"
+        },
+        {
+          "from": "scripts/**",
+          "to": "{exe}/scripts/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "## Заказы при убранном телефоне\n\n- В правом нижнем углу появилась белая карточка с ценой, тарифом, расстоянием до пассажира и двумя адресами. На зелёной кнопке «Принять» идёт обратный отсчёт. На решение есть 15 секунд.\n- **Enter / A / ×** принимает заказ, **Delete / X / □** пропускает его. Подсказки меняются вместе с устройством управления.\n- Убрали переключатель «Последний заказ». После оплаты поиск продолжается автоматически. Чтобы уйти с линии, откройте Yandaxi Taxi и нажмите **Enter / A / ×** на чеке или **Delete / X / □** во время поиска.\n\nYandaxi Taxi открывается по жёлтой иконке с шашечками на телефоне персонажа. «Эконом» приносит $24, «Комфорт» — $32. Возможны $2 чаевых.\n\n**Установка"
+      }
+    },
+    {
+      "version": "0.4.4-beta.8",
+      "released": "2026-12-15",
+      "asset": {
+        "url": "https://github.com/benzobak83/Yandaxi/releases/download/v0.4.4-beta.8/Yandaxi-0.4.4-beta.8.zip",
+        "sha256": "a35ed6c225fa8e403655747e9952fddb0df52195a11d355412dc4f324ce3ac3a",
+        "size": 8037627
+      },
+      "builds": {
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "plugins/**",
+          "to": "{exe}/plugins/"
+        },
+        {
+          "from": "scripts/**",
+          "to": "{exe}/scripts/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "## Исправления посадки\n\n- Пассажир у двери сразу садится в машину. Мод больше не отправляет его к другой двери посреди посадки.\n- Если игра с задержкой сообщает, где сидит пассажир, поездка продолжается. Мод проверяет, кто занял пассажирское место.\n- На заказ по-прежнему приходится один пассажир. В двухместной машине он садится рядом с водителем.\n\nДля обновления закройте игру, распакуйте ZIP и запустите `Install.cmd`. Установщик сохранит ваш звук заказа и настройки.\n\n## Passenger boarding fixes\n\n- Passengers at the door start boarding directly. A retry no longer sends them to another door mid-entry.\n- A delayed seat update no longer interrupts the trip while the passenger is in the car. Yand"
+      }
+    },
+    {
+      "version": "0.4.4-beta.7",
+      "released": "2026-12-15",
+      "asset": {
+        "url": "https://github.com/benzobak83/Yandaxi/releases/download/v0.4.4-beta.7/Yandaxi-0.4.4-beta.7.zip",
+        "sha256": "5f8eaeb12f943686d8665911d0ae4f2fe447679cdfd7a3d006f9cd2833e96418",
+        "size": 8037419
+      },
+      "builds": {
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "plugins/**",
+          "to": "{exe}/plugins/"
+        },
+        {
+          "from": "scripts/**",
+          "to": "{exe}/scripts/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "## Windows installer\n\nClose the game, extract **Yandaxi-0.4.4-beta.7.zip**, run `Install.cmd` and select `vodka.exe`. Install VISE with Luau first.\n\nThe installer checks for VISE and Luau, backs up `vise.ini` before enabling the overlay and keeps your custom order sound during updates.\n\n## Установка в Windows\n\nСначала установите VISE с Luau. Закройте игру, распакуйте **Yandaxi-0.4.4-beta.7.zip**, запустите `Install.cmd` и выберите `vodka.exe`.\n\nУстановщик проверит наличие VISE и Luau, создаст резервную копию `vise.ini` перед включением оверлея и сохранит ваш звук заказа при обновлении.\n\n[English guide](https://github.com/benzobak83/Yandaxi/blob/v0.4.4-beta.7/README.md) · [Инструкция на русск"
+      }
     }
   ]
 }

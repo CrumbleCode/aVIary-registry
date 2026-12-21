@@ -35,8 +35,8 @@
         "size": 144467
       },
       "builds": {
-        "vodka": "untested",
-        "larpcity": "untested"
+        "larpcity": "untested",
+        "vodka": "untested"
       },
       "install": [
         {
@@ -47,6 +47,52 @@
       "keep_on_update": [],
       "changelog": {
         "en": "- Anchors the native `MV_ButtonPrompts/SP_SpacerStack` prompt strip cleanly to bottom-left (`HALIGN_LEFT`, `leftMargin = 64`) via `fwuiSystemManager` + `InvalidateMeasureAndArrange` while the Radio Wheel is open in a vehicle (where the minimap hides automatically), eliminating any overlap with the bottom-right Vehicle Stats card.\n- Cleanly restores vanilla bottom-right prompt placement when the wheel closes, coordinated with `GTA-VI-YouTube-Music-Radio` via the shared prompt mutex."
+      }
+    },
+    {
+      "version": "1.0.1",
+      "released": "2026-12-19",
+      "asset": {
+        "url": "https://github.com/nvianin/GTA-VI-Radio-Volume/releases/download/v1.0.1/GTA-VI-Radio-Volume-v1.0.1.zip",
+        "sha256": "670063636d2cc4a8a0fb959f946b0375d5be89a3306879f026843b9c3acab88c",
+        "size": 143043
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "gta_vi_radio_volume.asi",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "### Fixes & Hardening (Full Pre-Release Audit)\n- **Seamless coexistence with `GTA-VI-YouTube-Music-Radio`**: Changed explicit prompt sort order to `14` (avoiding slot `13` collision) and synchronized `CPromptSystem::Register` + horizontal orientation refcount calls via shared `Local\\GTAVI_UiPrompt_Sync` mutex.\n- **Zero interference at default 100%**: Added `VOL_DIRTY` tracking so the emitter gain is left completely untouched until the player actually adjusts radio volume.\n- **Clean shutdown**: Pinned DLL safely and cleanly hides the prompt + unregisters horizontal orientation on exit.\n\n### SHA-256\n```\n$(cat /tmp/release_stage/radiovol_sha256.txt)\n```"
+      }
+    },
+    {
+      "version": "1.0.0",
+      "released": "2026-12-18",
+      "asset": {
+        "url": "https://github.com/nvianin/GTA-VI-Radio-Volume/releases/download/v1.0.0/GTA-VI-Radio-Volume-v1.0.0.zip",
+        "sha256": "eb54f5d9f39a22c69b55ac411823e3482b55300eee7dcc5c819f028e56210466",
+        "size": 141722
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "gta_vi_radio_volume.asi",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "## GTA VI Radio Wheel Volume Control v1.0.0\n\nZero-detour standalone `.asi` plugin for GTA VI 1.0.2.1 (VODKA / Larp / ViceHook).\n\n### Highlights\n- Adjusts **Vehicle** & **Earbuds** radio volume on the fly without touching game master/dialogue/SFX volume\n- **Native Horizontal `CUiPrompt`** on the Radio Wheel (`Hold D-Pad Left + Y` cycles `Mute → 25% → 50% → 75% → 100%`), gated on `hud_quick_select` (`0x2C790E9C`)\n- **Keyboard shortcuts**: `Ctrl + PageUp` / `Ctrl + PageDown` / `Ctrl + M`\n- **Zero `.text` detours** — compatible with all other radio & HUD mods\n\n### Quick Install\nDrop `gta_vi_radio_volume.asi` into your runtime's `mods/` folder.\n\n### SHA-256 Checksums\n```\neb54f5d9f39a22c69b55ac411"
       }
     }
   ]

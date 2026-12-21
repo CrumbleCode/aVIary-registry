@@ -410,6 +410,53 @@
       "changelog": {
         "en": "A real gearbox for your car, no more holstered guns around story houses, bodyguards that actually fight for you, and **Wear Their Look finally holds after the prison chapter**.\r\n\r\n## Highlights\r\n\r\n### 🚗 Drivetrain & Sound\r\n*Vehicle > Drivetrain & Sound* · by [Daniel210191](https://github.com/Daniel210191) ([#211](https://github.com/ACDevkit/Kerosene/pull/211))\r\n\r\n- Drive a **manual gearbox** with an automatic or manual clutch, or a **quicker automatic** with your own shift points\r\n- **Launch control**, **traction control** and **stability control**\r\n- **Exhaust pops, burble and flames**, made from the car's own sounds and effects\r\n- A **tachometer** with boost, fuel and temperature gauges, 0"
       }
+    },
+    {
+      "version": "0.14.2-alpha",
+      "released": "2026-12-21",
+      "asset": {
+        "url": "https://github.com/ACDevkit/Kerosene/releases/download/v0.14.2-alpha/Kerosene-0.14.2-alpha-larp.zip",
+        "sha256": "66e75693733d5f0900007d3d38be8c2af951f5146ad56c8ba6ebf31615f22456",
+        "size": 11814815
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "mods/Kerosene.asi",
+          "to": "{mods}/"
+        },
+        {
+          "from": "mods/Kerosene/*.txt",
+          "to": "{mods}/Kerosene/"
+        },
+        {
+          "from": "mods/Kerosene/banner.png",
+          "to": "{mods}/Kerosene/"
+        },
+        {
+          "from": "mods/Kerosene/locales/**",
+          "to": "{mods}/Kerosene/locales/"
+        },
+        {
+          "from": "mods/Kerosene/pricedown/**",
+          "to": "{mods}/Kerosene/pricedown/"
+        },
+        {
+          "from": "mods/Kerosene/themes/**",
+          "to": "{mods}/Kerosene/themes/"
+        },
+        {
+          "from": "mods/Kerosene/xmas/**",
+          "to": "{mods}/Kerosene/xmas/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "**Korean and the whole menu in every language, pictures beside the menu, clothes that stay after a load, and a menu that catches every press.** Fourteen pull requests from twelve contributors are in this one.\n\n## ✨ Highlights\n\n### 🌐 Korean, and the whole menu in all eleven languages\n*Settings > Language*\n\n- **Korean** (*한국어*): every menu text and category, and the game's own Korean names for items, weapons and wardrobe pieces. By [bscyn](https://github.com/bscyn) ([#360](https://github.com/ACDevkit/Kerosene/pull/360))\n- **French**: the 1,755 texts that had none. By [fraustiz](https://github.com/fraustiz) ([#370](https://github.com/ACDevkit/Kerosene/pull/370))\n- **Turkish**: the 5,588 texts a"
+      }
     }
   ]
 }

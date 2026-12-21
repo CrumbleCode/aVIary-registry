@@ -61,6 +61,75 @@
       "changelog": {
         "en": "## GTA VI Achievements Enhanced v3.1.0\n\nV3.1 expands the statistics catalog and gives the statistics screens a complete UI/UX polish while preserving the project's dark-and-gold identity.\n\n### What's new\n\n- Expanded the catalog to **249 statistics** and **18 dynamic wanted-level counters**.\n- Improved accuracy and presentation of confirmed save-backed data, character ownership, totals, units, and progress.\n- Polished all eight statistics categories: Overview, Character Development, Finances, Combat & Police, Travel & Vehicles, Activities, Collections, and Records & Favorites.\n- Added clearer c"
       }
+    },
+    {
+      "version": "3.0.0",
+      "released": "2026-12-15",
+      "asset": {
+        "url": "https://github.com/AliAkczaa/gta-vi-achievements-enhanced/releases/download/v3.0.0/achievements.dll",
+        "sha256": "8169c52f3a1e911077f08df61ed1c4fa711678f99329d9810eb9a0165d73dbd8",
+        "size": 14684672
+      },
+      "builds": {
+        "darner": "untested",
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "achievements.dll",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "# GTA VI Achievements Enhanced v3.0.0\n\n**More than just achievements.**\n\nTrack 55 achievements and 1000G, compare Jason and Lucia across eight statistics categories, and follow the 35-entry completion checklist. Includes Criminal Profile, controller navigation, and 12 languages with automatic selection.\n\n## Installation\n\nClose the game and place `achievements.dll` in your compatible loader’s `mods` folder, replacing any previous version. Open the overlay with F4 or LB + RB + D-pad Down.\n\nThe Windows x64 DLL includes all 55 achievement images. Statistics are read locally from save data. Full loader compatibility has not been verified in game for this build.\n\n## Source\n\n[Browse the source code"
+      }
+    },
+    {
+      "version": "2.0.0",
+      "released": "2026-12-12",
+      "asset": {
+        "url": "https://github.com/AliAkczaa/gta-vi-achievements-enhanced/releases/download/2.0.0/achievements.dll",
+        "sha256": "20220500b21db1a23b6761e16cc3b6ba371b4eedede148aa04d1ba5f9aebf81b",
+        "size": 975872
+      },
+      "builds": {
+        "darner": "untested",
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "achievements.dll",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "# GTA VI Achievements Enhanced v2.0.0 — Stable V2\r\n\r\nV2 is the stable continuation of the existing Sumo1433-based project, maintained by MowMiAli.\r\n\r\n## Highlights\r\n\r\n- Runtime-neutral local storage with one-time migration from an unambiguous legacy data folder.\r\n- Configurable keyboard and XInput overlay toggles.\r\n- Prepared image discovery by shared content ID with executable, PE, hash, export, and hook rollback checks.\r\n- Silent initial progress recovery and local persistent progress.\r\n- Retained/cached UI rendering and a single self-contained Windows x64 DLL.\r\n\r\n## Install\r\n\r\nDownload `achievements.dll` or `achievements-with-graphics.dll`and copy it to the existing `mods` folder used by "
+      }
+    },
+    {
+      "version": "1.0.0-beta.1",
+      "released": "2026-12-11",
+      "asset": {
+        "url": "https://github.com/AliAkczaa/gta-vi-achievements-enhanced/releases/download/1.0.0-beta.1/achievements.dll",
+        "sha256": "9de0c732b87f49b98d936f3696315ff2b7fdda47fed60fdc53eb7cebc8f1b62c",
+        "size": 14339584
+      },
+      "builds": {
+        "darner": "untested",
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "achievements.dll",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": []
     }
   ]
 }

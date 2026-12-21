@@ -54,6 +54,98 @@
       "changelog": {
         "en": "## VISE Tobii 0.4.0\r\n\r\n**Smooth look-around in cars.**\r\n\r\n### Fixed\r\n\r\n- Getting in a car no longer **snaps the view to the back seat**.\r\n- The mod no longer **stops working** after you use the stick in a car.\r\n- Looking into a **corner** while driving is now smooth, with no stop-start.\r\n\r\n### How cars work now\r\n\r\n- The game's car camera does not take a camera angle from mods.\r\n- So in a car, the mod turns the view with **tiny mouse moves**, like you would.\r\n- It learns the right mouse speed by itself in the first few seconds.\r\n- Your head movement goes to the view **every frame**, so it follo"
       }
+    },
+    {
+      "version": "0.3.2",
+      "released": "2026-12-16",
+      "asset": {
+        "url": "https://github.com/dedmuus/VISE-Tobii/releases/download/v0.3.2/tobii-first-person.asi",
+        "sha256": "da6eac7bbdad2f76730600ed980430da6dfe19df1a6ea621e9236a3ca56689f3",
+        "size": 379392
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "tobii-first-person.asi",
+          "to": "{exe}/plugins/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "## VISE Tobii 0.3.2\r\n\r\n**Smoother driving.**\r\n\r\n### Fixed\r\n\r\n- The camera no longer **glitches** while you drive.\r\n- The camera no longer swings round to the **back seat**.\r\n- You no longer need to **catch** the camera with the stick.\r\n\r\n### What changed\r\n\r\n- The \"self-correcting\" camera check from 0.3.1 is **gone**. It mistook the car's own camera movement for an error, which caused the jumps.\r\n- If the camera is already looking far behind, the mod **leaves it alone**.\r\n\r\n### Driving feels calmer\r\n\r\n- While driving, look-around is **mostly head**, with a little eyes.\r\n- Movement is **twice as smooth** in vehicles.\r\n- The stick still works: turn it any time and the mod steps back.\r\n\r\n### Ins"
+      }
+    },
+    {
+      "version": "0.3.1",
+      "released": "2026-12-16",
+      "asset": {
+        "url": "https://github.com/dedmuus/VISE-Tobii/releases/download/v0.3.1/tobii-first-person.asi",
+        "sha256": "206107b5ac95323076092dbcd80796b36ff4c98aec3fd7311aa2008c17034595",
+        "size": 379392
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "tobii-first-person.asi",
+          "to": "{exe}/plugins/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "## VISE Tobii 0.3.1\r\n\r\n**Fix: no more looking at the back seat in cars.**\r\n\r\n### Fixed\r\n\r\n- In some vehicles, turning the mod on made the camera **face backwards**.\r\n- Now the mod **checks** where the camera really ended up.\r\n- If it is wrong, the mod **corrects itself** within a frame.\r\n\r\n### Safety net\r\n\r\n- If a vehicle's camera still can't be steered, the mod **pauses itself** in that vehicle.\r\n- You will see a short **\"Paused in this vehicle\"** message.\r\n- It works again when you get out.\r\n\r\n### Install\r\n\r\n1. Download **`tobii-first-person.asi`** below.\r\n2. Replace the old one in your **`plugins`** folder.\r\n"
+      }
+    },
+    {
+      "version": "0.3.0",
+      "released": "2026-12-16",
+      "asset": {
+        "url": "https://github.com/dedmuus/VISE-Tobii/releases/download/v0.3.0/tobii-first-person.asi",
+        "sha256": "3bc15b02ff484204721c76b10df8422d4fe9c2b2280fbf3f26ff408e73e1ebfd",
+        "size": 376832
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "tobii-first-person.asi",
+          "to": "{exe}/plugins/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "## VISE Tobii 0.3.0\r\n\r\n**Smoother, and closer to Star Citizen.**\r\n\r\n### Smoother after turning\r\n\r\n- When you stop using the stick or mouse, the look-around **fades back in gently**.\r\n- No more snap.\r\n- Head and eye movement made **while** you turn is no longer saved up for later.\r\n\r\n### Head look\r\n\r\n- Head movement now **starts and stops smoothly**, like a soft spring.\r\n- No overshoot and no jerks.\r\n\r\n### Eye look\r\n\r\n- Quick glances are **ignored**.\r\n- The view only follows where your eyes **settle**, like Star Citizen.\r\n- Eye movement is calmer and easier on the eyes.\r\n\r\n### Install\r\n\r\n1. Download **`tobii-first-person.asi`** below.\r\n2. Replace the old one in your **`plugins`** folder.\r\n\r\n#"
+      }
+    },
+    {
+      "version": "0.2.1",
+      "released": "2026-12-16",
+      "asset": {
+        "url": "https://github.com/dedmuus/VISE-Tobii/releases/download/v0.2.1/tobii-first-person.asi",
+        "sha256": "22d9ec5aa9db6312d5f484d95b1e730ccc14247af81e36a5faa8a53567af991e",
+        "size": 374784
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "tobii-first-person.asi",
+          "to": "{exe}/plugins/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "## VISE Tobii 0.2.1\r\n\r\n**Fix: you can turn your character again.**\r\n\r\n### Fixed\r\n\r\n- Turning with the **controller stick** or **mouse** works again while the mod is on.\r\n- Before, you could only walk forward, back and sideways.\r\n\r\n### What changed\r\n\r\n- While you turn with the stick or mouse, the mod **steps back** and lets your turn happen.\r\n- A quarter of a second after you stop, head and eye look **comes back smoothly**.\r\n- Tiny eye jitter no longer moves the camera every frame.\r\n\r\n### Install\r\n\r\n1. Download **`tobii-first-person.asi`** below.\r\n2. Replace the old one in your **`plugins`** folder.\r\n\r\n### New settings (optional)\r\n\r\n| Setting | Start value | What it does |\r\n| :-- | :-: | :-- "
+      }
     }
   ]
 }

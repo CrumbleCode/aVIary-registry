@@ -183,6 +183,30 @@
       "changelog": {
         "en": "**游戏内设置与安装维护。** 退出游戏，运行新版 [Windows 安装器](https://github.com/Rakanrkk/LeonidaSub/releases/download/v0.2.0/LeonidaSub-Setup-windows-x64.exe)，选择「安装或升级」。已有的配置与字幕库会保留。改过插件程序文件时，请使用新版安装器，旧版批处理可能覆盖本地修改。\n\n- 按 `\\` 打开游戏内设置。**End** 换页，**PgUp / PgDn** 选行，减号或等号调整并保存。可选中英文界面、各频道显示模式、字号、描边、透明度、路人距离、同屏人数及快捷键。\n- 关闭面板后，按英文分号切换字幕语言，**PgUp** 显隐，**PgDn** 切换译文和双语。路人和警频缺少繁体字幕时使用简体。无星时开始的警频仍默认隐藏。\n- 多人同时开口时，优先给正在说话的人留位置，再安排淡出的字幕。双语长句按画面宽度换行。\n- 安装器读取同目录的原版字幕 ZIP，并行下载缺少的部分。中断后重试可复用已校验数据。离线修复和卸载均保留配置、字幕库与其他模组。\n\n**In-game settings and installer maintenance.** Close the game and run the new [Windows installer](https://github.com/Rakanrkk/LeonidaSub/releases/download/v0.2.0/LeonidaSub-Setup-windows-x64.exe). Choose **Insta"
       }
+    },
+    {
+      "version": "0.2.2",
+      "released": "2026-12-20",
+      "asset": {
+        "url": "https://github.com/Rakanrkk/LeonidaSub/releases/download/v0.2.2/LeonidaSub-windows-x64.zip",
+        "sha256": "5ae0e75f994604e930da0d20d66f8c3e7a853c34ec72eb573bd5d8abdae3fe11",
+        "size": 3809142
+      },
+      "builds": {
+        "larpcity": "untested"
+      },
+      "install": [
+        {
+          "from": "LeonidaSub.asi",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [
+        "{mods}/LeonidaSub.toml"
+      ],
+      "changelog": {
+        "en": "**路人字幕与覆盖层稳定性修复。** 修正 VODKA 0.8.x 路人托管数组解析，恢复路人头顶字幕。游戏窗口被兼容层或分辨率切换重建后，覆盖层会自动重新创建。后台设置面板和预览状态同步也已修正。\n\n**Pedestrian captions and overlay stability fixes.** VODKA 0.8.x managed nearby-ped arrays are decoded correctly, restoring pedestrian captions. The overlay recreates itself after the game window is replaced by a compatibility layer or resolution switch. Background settings and preview state synchronization is also corrected.\n\n[GTAVI-Radio-ZH](https://github.com/liusihang/GTAVI-Radio-ZH) · [GameSub / LocalizationPlus](https://github.com/liusihang/Veyra-LocalizationPlus) · [GameSub Overlay](https://github.com/jimokulou2-ops/gamesub-overlay) · [Credits](https://github.com/Rakanrkk/LeonidaSub/bl"
+      }
     }
   ]
 }

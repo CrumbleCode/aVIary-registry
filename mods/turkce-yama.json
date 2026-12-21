@@ -54,6 +54,98 @@
       "changelog": {
         "en": "## GTA VI Türkçe Yama — v1.0.9 (`gta6_tr.dll v3.6.2`)\n\n### Çeviri & Arayüz Düzeltmeleri\n- **Büyük Harfli Arayüz / Silah Çarkı (`ı` → `I` / `İ` Düzeltmesi):**\n  - Scaleform arayüzünün İngilizce `toUpperCase()` dönüşümü nedeniyle silah çarkı ve alt tuş ipuçlarında küçük `ı` olarak kalan etiketler doğrudan Türkçe büyük harf biçimine alındı:\n    - `Unarmed` → **SİLAHSIZ** *(eskiden `SILAHSıZ`)*\n    - `Stow Longarms` → **UZUN NAMLULU SİLAHLARI SAKLA**\n    - `Replace Longarms` → **UZUN NAMLULU SİLAHLARI DEĞİŞTİR**\n    - `Take Explosives Pack` → **PATLAYICI PAKETİ AL**, `Take Ammo Pack` → **MERMİ PAK"
       }
+    },
+    {
+      "version": "1.1.2",
+      "released": "2026-12-21",
+      "asset": {
+        "url": "https://github.com/vicdum/gta-6-turkce-yama/releases/download/v1.1.2/GTA6-Turkce-Yama.zip",
+        "sha256": "ebdf44db2002ea0a1fa0711b32e45fbc15efd20a3a06a2509b5e13d7e69732de",
+        "size": 13566325
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "gta6_tr.dll",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "## GTA VI %100 Türkçe Yama — `v1.1.2` (Yükleyici `v3.7.2`)\n\nPengVIn (Linux) kullanıcılarından gelen gerçek çalışma günlükleriyle tespit edilen **Vulkan birleşik bellek (`/dev/dri/renderD*`) tarama sorunu** ve Windows'ta VODKA günlüğüne düşen **zararsız `first-chance exception 0xc0000005` ile `VCRUNTIME140.dll` bağımlılığı** giderildi.\n\n### Yenilikler ve Düzeltmeler\n- **PengVIn (Linux — `libgta6_tr.so v3.7.2`) Kritik Düzeltme:**\n  - PengVIn'in AMD RADV / Intel ANV / NVIDIA Vulkan birleşik bellek (`SPACE`: `4 MiB .. 128 GiB`) içinde `/dev/dri/renderD128` (ve `/dev/nvidia*`) olarak eşlediği Xbox başlık belleği artık taranıyor — önceki sürüm `/dev/*` filtresi nedeniyle bu bölgeleri atlıyordu.\n  "
+      }
+    },
+    {
+      "version": "1.0.8",
+      "released": "2026-12-18",
+      "asset": {
+        "url": "https://github.com/vicdum/gta-6-turkce-yama/releases/download/v1.0.8/GTA6-Turkce-Yama.zip",
+        "sha256": "ece7f8027b12493c4d4f228d6b8e1c4d642e94db9d603f281b3c3b71451f4521",
+        "size": 13562731
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "gta6_tr.dll",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "## GTA VI Türkçe Yama — v1.0.8 (`gta6_tr.dll v3.6.2`)\n\n### Önemli Performans ve Açılış Düzeltmesi (`v3.6.2`)\n- **Açılışta Geç Çeviri / İngilizce Başlama Sorunu Giderildi:**\n  - `v3.6.1`'de ilk tarama NVIDIA'nın 4 GB'lık `MEM_MAPPED` shader önbelleği ile büyük `dstorage` eşlemelerini taradığı ve tek bir E-çekirdekte (`BELOW_NORMAL`) VODKA'nın yükleme iş parçacıklarıyla çakıştığı için oyunun açılışındaki ilk yamalamayı geciktirebiliyordu.\n  - **`v3.6.2` düzeltmeleri:**\n    - `256 MiB` üzerindeki büyük `MEM_MAPPED` (GPU/shader/disk) eşlemeleri tamamen atlanır; Xbox `XMem` başlık belleği (`0x10_0000_0000..0x40_0000_0000` `MEM_PRIVATE`) **en önce** `2048B` adımla taranır.\n    - **Toplu Bellek Yam"
+      }
+    },
+    {
+      "version": "1.0.7",
+      "released": "2026-12-17",
+      "asset": {
+        "url": "https://github.com/vicdum/gta-6-turkce-yama/releases/download/v1.0.7/GTA6-Turkce-Yama.zip",
+        "sha256": "28d2ea11bd7ff489729f1b3c3665c93d13853f18091327736e8208249d5f4796",
+        "size": 13512433
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "gta6_tr.dll",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "## GTA VI Türkçe Yama — v1.0.7 (`gta6_tr.dll v3.6.1`)\n\n### Önemli Düzeltmeler\n- **Sıfır First-Chance Exception (`v3.6.1`):**\n  - `v3.6.0`'da decommit edilmiş (reserved) XMem sayfalarında VODKA konsoluna düşebilen `first-chance exception 0xc0000005` log uyarısı tamamen giderildi.\n  - Her 4 MiB tarama diliminden hemen önce anlık `VirtualQuery` doğrulaması yapılır ve olası bir yarış durumunda SEH tarayıcı ilk istisnada döngüyü anında keser (`0` first-chance AV, `~30 ms` anlık çeviri hızı korundu).\n- **499 Kaymış Satır Düzeltildi (Tüm Aşamalar):**\n  - Toplu çeviri sırasında 1 satır yukarı kayan **72 blok (499 satır)** `stage1_ui`, `stage2_story` ve `stage3_world` genelinde tespit edilip yeniden "
+      }
+    },
+    {
+      "version": "1.0.6",
+      "released": "2026-12-17",
+      "asset": {
+        "url": "https://github.com/vicdum/gta-6-turkce-yama/releases/download/v1.0.6/GTA6-Turkce-Yama.zip",
+        "sha256": "a3f0323db858a4a6f5c7d718ef74d96ac5dde6d330307d736cf22be2794b8805",
+        "size": 13513612
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "gta6_tr.dll",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "## GTA VI Türkçe Yama — v1.0.6 (`gta6_tr.dll v3.6.0`)\n\n### Öne Çıkan Yenilikler\n- **Anlık Çeviri Tarayıcısı (SEH Instant Scanner — `v3.6.0`):**\n  - Eski `ReadProcessMemory` tabanlı 3 GB kopyalama (~1.6 sn gecikme) yerine sıfır kopyalamalı, MSVC x64 **SEH korumalı** doğrudan `0x800`-hizalı tarayıcıya geçildi.\n  - Tüm sıcak XMem bellek alanı tek bir verimlilik çekirdeğinde (E-core) **~5 ms** içinde taranır ve her **60 ms**'de bir yenilenir → yeni yüklenen NPC diyalogları, telefon konuşmaları ve görev metinleri artık **~30 ms (<1 kare)** içinde anında Türkçeleşir; P-core oyun FPS'ine sıfır yük bindirir.\n- **Kapsamlı Çeviri Denetimi (+217 Eksik Satır Eklendi):**\n  - 459.842 satırın tamamı yenide"
+      }
     }
   ]
 }

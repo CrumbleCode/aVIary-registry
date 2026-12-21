@@ -13,6 +13,7 @@
     "en": "All five story safehouses stay open to you at the same time.",
     "nl": "Alle vijf de schuilplaatsen uit het verhaal blijven tegelijk beschikbaar."
   },
+  "description": {},
   "how_to_use": {
     "en": "Load a save; the houses are there. Ctrl+Shift+F11 turns the mod off for the session.",
     "nl": "Laad een save; de huizen zijn er. Ctrl+Shift+F11 zet de mod uit voor deze sessie."
@@ -60,6 +61,35 @@
       ],
       "changelog": {
         "en": "[AllSafeHouses.zip](https://github.com/user-attachments/files/36289827/AllSafeHouses.zip)\r\nAll Safe Houses keeps all five story safehouses usable at runtime and leaves your save alone.\r\n\r\nThis is a modified version of Home Sweet Home by sjackp. The original mod restores Jason's house after Chapter 1. This release adds the other four safehouses and keeps that restoration.\r\n\r\nWhat changed\r\n\r\n- Added the other four story safehouses.\r\n- One ASI now handles all five safehouses and Jason's house.\r\n- The extra houses are applied when a save loads. They are not written into the save file.\r\n- Reduced hitches from the background house checks.\r\n\r\nInstall\r\n\r\n1. Close the game.\r\n2. Open the mods folder for your larp based fork.\r\n3. Copy AllSafeHouses.asi and AllSafeHouses.early.ini into it.\r\n4. You need ViceHook. Most forks ship ViceHook.dll in mods. If yours does not, get it from https://github.com/0x000NULL/vicehook and put it beside the ASI. It has to go in mods, not plugins.\r\n5. Load a save.\r\n\r\nUse\r\n\r\nCtrl+Shift+F8 toggles the house fix near Jason's house.\r\nCtrl+Shift+F11 turns the mod off for the session.\r\n\r\nTested\r\n\r\nBuild 1.0.2.1 on a save exported from an Xbox after beating the main story.\r\nMost larp based forks should work.\r\nTested with ViceHook: https://github.com/0x000NULL/vicehook\r\n\r\nUntested\r\n\r\nSaves before Chapter 5\r\nMissions and cutscenes\r\nOther house or safehouse mods\r\nThe Ctrl hotkeys\r\nSaving while inside the restored house\r\nLoading again after removing the mod\r\nTurning the mod on after a save is already loaded\r\nControllers\r\nOther game versions\r\nLong sessions and many saves\r\n\r\nKnown issue\r\n\r\nLucia cannot use the bed or stash at Jason's house. Jason can.\r\n\r\nCredits\r\n\r\nAll credit for restoring Jason's house goes to sjackp:\r\nhttps://github.com/sjackp/Home-Sweet-Home\r\n\r\nThe original project is MIT licensed. The full license is in LICENSE.txt. The four extra safehouses are my work.\r\n\r\nViceHook is its own project. Credit for ViceHook goes to its authors:\r\nhttps://gith"
+      }
+    },
+    {
+      "version": "0.2.2",
+      "released": "2026-12-21",
+      "asset": {
+        "url": "https://github.com/Ho-Lee-Shit/AllSafeHouses/releases/download/0.2.2/AllSafeHouses.zip",
+        "sha256": "5a43681e6a2ff8f1a59764b4a9b8fc91b97b516465808af902e682bf8751f231",
+        "size": 279089
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "AllSafeHouses.asi",
+          "to": "{mods}/"
+        },
+        {
+          "from": "AllSafeHouses.early.ini",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [
+        "{mods}/AllSafeHouses.early.ini"
+      ],
+      "changelog": {
+        "en": "All Safe Houses keeps all five story safehouses usable at runtime and leaves your save alone.\n\nThis is a modified version of Home Sweet Home by sjackp. The original mod restores Jason's house after Chapter 1. This release adds the other four safehouses and keeps that restoration.\n\nWhat changed\n\n- Fixed the loading scene being skipped. Safehouse ownership and Key Lento restoration now wait for gameplay.\n- Added the other four story safehouses.\n- One ASI now handles all five safehouses and Jason's house.\n- The extra houses are applied when a save loads. They are not written into the save file.\n- Reduced hitches from the background house checks.\n\nInstall\n\n1. Close the game.\n2. Open the mods fol"
       }
     }
   ]

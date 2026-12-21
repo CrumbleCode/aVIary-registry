@@ -21,7 +21,12 @@
     "en": "Open the pause menu and choose Native First Person. On a pad, press Y on the first-person prompt in the camera menu.",
     "nl": "Open het pauzemenu en kies Native First Person. Met een controller druk je op Y bij de first-person-optie in het cameramenu."
   },
-  "images": [],
+  "images": [
+    "https://raw.githubusercontent.com/0xAuro/NativeFirstPerson/main/assets/banner.png",
+    "https://raw.githubusercontent.com/0xAuro/NativeFirstPerson/main/assets/camera-menu-prompt.jpg",
+    "https://raw.githubusercontent.com/0xAuro/NativeFirstPerson/main/assets/pause-menu-entry.png",
+    "https://raw.githubusercontent.com/0xAuro/NativeFirstPerson/main/assets/settings-menu.png"
+  ],
   "claims": {
     "files": [],
     "hotkeys": []
@@ -59,6 +64,118 @@
       ],
       "changelog": {
         "en": "This release is a **convenient packaged build** of what is in the repo, not the only way to use NativeFirstPerson.\n\n> Prefer not to trust a binary? [Clone the source](https://github.com/0xAuro/NativeFirstPerson), run `cargo fetch --locked`, `./.github/scripts/patch-vodka-larp-loader-cpuid.ps1`, and `cargo build --release --locked`, rename `NativeFirstPerson.dll` → `NativeFirstPerson.asi`, and copy `NativeFirstPerson.ini.example` beside it.\n\n## Install\n\n* Download `NativeFirstPerson-v0.2.2.zip` from the assets below and extract `NativeFirstPerson.asi` and `NativeFirstPerson.ini` into the host *"
+      }
+    },
+    {
+      "version": "0.3.2",
+      "released": "2026-12-20",
+      "asset": {
+        "url": "https://github.com/0xAuro/NativeFirstPerson/releases/download/v0.3.2/NativeFirstPerson-v0.3.2.zip",
+        "sha256": "4a143ea2ccc801501da0c3cbaae3649b67e26ff274ad5ee31585f5b3e6aa6b7c",
+        "size": 213151
+      },
+      "builds": {
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "NativeFirstPerson.asi",
+          "to": "{exe}/plugins/"
+        },
+        {
+          "from": "NativeFirstPerson.ini",
+          "to": "{exe}/plugins/"
+        }
+      ],
+      "keep_on_update": [
+        "{exe}/plugins/NativeFirstPerson.ini"
+      ],
+      "changelog": {
+        "en": "This release is a **convenient packaged build** of what is in the repo, not the only way to use NativeFirstPerson.\n\n> Prefer not to trust a binary? [Clone the source](https://github.com/0xAuro/NativeFirstPerson), run `cargo fetch --locked`, `./.github/scripts/patch-vodka-larp-loader-cpuid.ps1`, and `cargo build --release --locked`, rename `NativeFirstPerson.dll` → `NativeFirstPerson.asi`, and copy `NativeFirstPerson.ini.example` beside it.\n\n## Install\n\n* Download `NativeFirstPerson-v0.3.2.zip` from the assets below and extract `NativeFirstPerson.asi` and `NativeFirstPerson.ini` into the host **`plugins/`** folder (alongside other VISE modules).\n\n## Changelog\n\n### Added\r\n- Embedded [Kenney In"
+      }
+    },
+    {
+      "version": "0.2.1",
+      "released": "2026-12-18",
+      "asset": {
+        "url": "https://github.com/0xAuro/NativeFirstPerson/releases/download/v0.2.1/NativeFirstPerson-v0.2.1.zip",
+        "sha256": "9f6dcafe94cf1ac9be486160e928e8b159e857da9c90214f7089a44a97d12a06",
+        "size": 168660
+      },
+      "builds": {
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "NativeFirstPerson.asi",
+          "to": "{exe}/plugins/"
+        },
+        {
+          "from": "NativeFirstPerson.ini",
+          "to": "{exe}/plugins/"
+        }
+      ],
+      "keep_on_update": [
+        "{exe}/plugins/NativeFirstPerson.ini"
+      ],
+      "changelog": {
+        "en": "This release is a **convenient packaged build** of what is in the repo, not the only way to use NativeFirstPerson.\r\n\r\n> Prefer not to trust a binary? [Clone the source](https://github.com/0xAuro/NativeFirstPerson), run `cargo fetch --locked`, `./.github/scripts/patch-vodka-larp-loader-cpuid.ps1`, and `cargo build --release --locked`, rename `NativeFirstPerson.dll` → `NativeFirstPerson.asi`, and copy `NativeFirstPerson.ini.example` beside it.\r\n\r\n## Install\r\n\r\n* Download `NativeFirstPerson-v0.2.1.zip` from the assets below, extract `NativeFirstPerson.asi` and `NativeFirstPerson.ini` into the host **`plugins/`** folder (alongside other VISE modules).\r\n\r\n## Changelog\r\n\r\n### Added\r\n\r\n- Added a `p"
+      }
+    },
+    {
+      "version": "0.2.0",
+      "released": "2026-12-18",
+      "asset": {
+        "url": "https://github.com/0xAuro/NativeFirstPerson/releases/download/v0.2.0/NativeFirstPerson-v0.2.0.zip",
+        "sha256": "d2056cb5819821d59c4a64abb1f29c73dcebe81e87f7a9857d446c7508b1ab33",
+        "size": 164881
+      },
+      "builds": {
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "NativeFirstPerson.asi",
+          "to": "{exe}/plugins/"
+        },
+        {
+          "from": "NativeFirstPerson.ini",
+          "to": "{exe}/plugins/"
+        }
+      ],
+      "keep_on_update": [
+        "{exe}/plugins/NativeFirstPerson.ini"
+      ],
+      "changelog": {
+        "en": "This release is a **convenient packaged build** of what is in the repo, not the only way to use NativeFirstPerson.\r\n\r\n> Prefer not to trust a binary? [Clone the source](https://github.com/0xAuro/NativeFirstPerson), run `cargo fetch --locked`, `./.github/scripts/patch-vodka-larp-loader-cpuid.ps1`, and `cargo build --release --locked`, rename `NativeFirstPerson.dll` -> `NativeFirstPerson.asi`, and copy `NativeFirstPerson.ini.example` beside it.\r\n\r\n## Install\r\n\r\n* Download `NativeFirstPerson-v0.2.0.zip` from the assets below, extract `NativeFirstPerson.asi` and `NativeFirstPerson.ini` into the host **`plugins/`** folder (alongside other VISE modules).\r\n\r\n## Changelog\r\n\r\n### Added\r\n\r\n- Native Pa"
+      }
+    },
+    {
+      "version": "0.1.2",
+      "released": "2026-12-18",
+      "asset": {
+        "url": "https://github.com/0xAuro/NativeFirstPerson/releases/download/v0.1.2/NativeFirstPerson-v0.1.2.zip",
+        "sha256": "7d3f5b57f88eaf01ffc1ac0166db1ac99fcc122f8f4196c42719d617a5ac902d",
+        "size": 155244
+      },
+      "builds": {
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "NativeFirstPerson.asi",
+          "to": "{exe}/plugins/"
+        },
+        {
+          "from": "NativeFirstPerson.ini",
+          "to": "{exe}/plugins/"
+        }
+      ],
+      "keep_on_update": [
+        "{exe}/plugins/NativeFirstPerson.ini"
+      ],
+      "changelog": {
+        "en": "This release is a **convenient packaged build** of what is in the repo, not the only way to use NativeFirstPerson.\r\n\r\n> Prefer not to trust a binary? [Clone the source](https://github.com/0xAuro/NativeFirstPerson), run `cargo fetch --locked`, `./.github/scripts/patch-vodka-larp-loader-cpuid.ps1`, and `cargo build --release --locked`, rename `NativeFirstPerson.dll` → `NativeFirstPerson.asi`, and copy `NativeFirstPerson.ini.example` beside it.\r\n\r\n## Install\r\n\r\n* Download `NativeFirstPerson-v0.1.2.zip` from the assets below, extract `NativeFirstPerson.asi` and `NativeFirstPerson.ini` into the host **`plugins/`** folder (alongside other VISE modules).\r\n\r\n## Changelog\r\n\r\n### Added\r\n\r\n- Startup up"
       }
     }
   ]

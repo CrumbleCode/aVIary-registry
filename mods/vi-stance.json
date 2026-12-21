@@ -345,6 +345,41 @@
       "changelog": {
         "en": "## Drift mode and independent axle grip\r\n\r\nOne Windows x64 ZIP includes the VI-Stance plugin, the F6 interface and the optional Stance phone app with its vehicle and rim images.\r\n\r\n### What's new\r\n\r\n- Open **F6** in a supported four-wheel car and toggle **Drift mode** below the profile buttons. Drift controls are in F6 only.\r\n- Use steering and traction settings measured on a Drift-equipped Vectre: approximately **75.1 degrees** of steering lock, revised traction bias, low-speed loss, and road and off-road grip. This does not install a shop kit or change the engine, transmission or suspension.\r\n- Adjust **Front peak grip** and **Rear peak grip** independently while Drift is on. The range is "
       }
+    },
+    {
+      "version": "0.8.7-alpha.1",
+      "released": "2026-12-20",
+      "asset": {
+        "url": "https://github.com/embrayage/VI-Stance/releases/download/v0.8.7-alpha.1/VI-Stance-v0.8.7-alpha.1-windows-x64.zip",
+        "sha256": "b3dbc5ecebe4ac658e7d987238427118e4d97a2785c17f418916c398ad5096ca",
+        "size": 32899754
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "plugins/vi-stance.asi",
+          "to": "{exe}/plugins/"
+        },
+        {
+          "from": "plugins/vi-stance/**",
+          "to": "{exe}/plugins/vi-stance/"
+        },
+        {
+          "from": "scripts/lib/vise_stance_*",
+          "to": "{exe}/scripts/lib/"
+        },
+        {
+          "from": "scripts/lib/vi_stance_*",
+          "to": "{exe}/scripts/lib/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "## F6 with Frame Generation and Shop access\r\n\r\n**One Windows x64 ZIP** includes VI-Stance, the F6 panel, the optional phone app and all matching pictures.\r\n\r\n### F6\r\n\r\n- Fixes the brief camera lock with no panel on VISE 0.9.1 when Frame Generation safe mode skips the DX12 overlay. VI-Stance can now draw directly in the game's HUD. You don't need to turn Frame Generation off.\r\n- The compact panel sits in the top-right corner and shows the vehicle name instead of its plate. Use the mouse wheel to scroll, or navigate with the keyboard or controller. Hold Ctrl for the camera.\r\n- The new cursor uses one arrow sprite in Game HUD mode. The normal overlay remains available on compatible setups.\r\n\r\n#"
+      }
     }
   ]
 }

@@ -52,6 +52,72 @@
       "changelog": {
         "en": "the default is now R3 (right stick click) + D-pad, so no more conflict with Vice Mod. You can also pick RB, LB, View or none in the phone: Settings → Controller."
       }
+    },
+    {
+      "version": "2.35",
+      "released": "2026-12-20",
+      "asset": {
+        "url": "https://github.com/TUE-HOT/gta6-arms-dealer-mod/releases/download/2.35/vente_armes_2.35.zip",
+        "sha256": "76408bfd14f0329794684ffdb3bfc3d1371448455b98608d3d580a05f951209d",
+        "size": 4656258
+      },
+      "builds": {
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "scripts/**",
+          "to": "{exe}/scripts/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "Fix gang order to soon."
+      }
+    },
+    {
+      "version": "2.31",
+      "released": "2026-12-18",
+      "asset": {
+        "url": "https://github.com/TUE-HOT/gta6-arms-dealer-mod/releases/download/2.31/vente_armes_2.31.zip",
+        "sha256": "46f5e90a792230ea601a42cad94971464ca9dc3fcd7c08d54a4aacef058c01a2",
+        "size": 4653985
+      },
+      "builds": {
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "scripts/**",
+          "to": "{exe}/scripts/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "Controller controls Added\r\n\r\nButton Action\r\nRB + D-pad left\tTake out / put away phone\r\nRB + D-pad right\tInteract (e.g., search, open a stash, etc.)\r\nD-pad\tNavigate menus; left/right for settings\r\nA / B\tSelect / go back or close\r\n\r\nCustomizable: the buttons can be changed at the top of the file (manette_menu, manette_agir)."
+      }
+    },
+    {
+      "version": "2.30",
+      "released": "2026-12-18",
+      "asset": {
+        "url": "https://github.com/TUE-HOT/gta6-arms-dealer-mod/releases/download/2.30/vente_armes_2.30.zip",
+        "sha256": "a1a6c4e98b555a8a665ea1aef2985194b6e36b8da5fb5e0081b4e7a9ca76e554",
+        "size": 4652724
+      },
+      "builds": {
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "scripts/**",
+          "to": "{exe}/scripts/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "## What's new\r\n- Stashes: trailer, storage unit, house, warehouse\r\n- New losses: arrested = all weapons you carry, killed = half. Carry limit by level: 50 / 75 / 100 / 125\r\n- Dirty cop to clear your wanted stars\r\n- English and Spanish translations (auto from the game language)\r\n- Heist bag worn like the game's own bag\r\n- New weapon prices, rebalanced heists\r\n\r\n## Install\r\nCopy the `scripts` folder from the zip into your VODKA folder (next to `vodka.exe`). See the README for details."
+      }
     }
   ]
 }

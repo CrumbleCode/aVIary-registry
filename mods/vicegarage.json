@@ -58,6 +58,98 @@
       "changelog": {
         "en": "![ViceGarage: 4 lots to buy, 172 spaces for your cars](https://raw.githubusercontent.com/vicegarage/vicegarage/v0.3.0/images/banner.jpg)\n\nThere are now four parking lots for your cars, and you buy them in the realty app on your phone, just like the game's own garages.\n\n| Lot | Where | Spaces | Price | On sale from |\n|---|---|---|---|---|\n| Taco Bomb Lot | Port Gellhorn | 9 | $7,500 | your 2nd home |\n| Crescent Apartment Lot | Bayside | 11 | $85,000 | your 3rd home |\n| The Y Parking Lot | Ocean Beach | 34 | $350,000 | your 4th home |\n| Pegassi Tower | Tequesta Retreat | 118 | $1,000,000 | your "
       }
+    },
+    {
+      "version": "0.4.0",
+      "released": "2026-12-21",
+      "asset": {
+        "url": "https://github.com/vicegarage/vicegarage/releases/download/v0.4.0/ViceGarage-0.4.0.zip",
+        "sha256": "e8d8fb73b0b27f4b086aa17e5cc66df629cf8819eb03ade45a59cd962f1149b4",
+        "size": 696677
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "ViceGarage.asi",
+          "to": "{exe}/plugins/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "**The ViceGarage app on your phone, and two fixes for crashes and empty lots.** The settings moved from the pause menu into an app on the phone, with one tab per mod of the suite: the prices as sliders, the parking direction, where your cars go, and getting your lots for free. The page in the pause menu could not be seen with frame generation on ([#2](https://github.com/vicegarage/vicegarage/issues/2)); the app can.\n\n<p align=\"center\"><img src=\"https://raw.githubusercontent.com/vicegarage/vicegarage/v0.4.0/images/app.jpg\" width=\"800\" alt=\"The ViceGarage app: the lots' prices, parking direction and where cars go\"></p>\n\n- **New setting:** cars you put away can go to the nearest garage with roo"
+      }
+    },
+    {
+      "version": "0.2.2",
+      "released": "2026-12-18",
+      "asset": {
+        "url": "https://github.com/vicegarage/vicegarage/releases/download/v0.2.2/ViceGarage-0.2.2.zip",
+        "sha256": "96f33a166d37c76a97578a461e96e120655340bbed0f8e09d01895178e18ba66",
+        "size": 105065
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "ViceGarage.asi",
+          "to": "{exe}/plugins/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "Your own garage in Pegassi Tower: 118 parking spots inside the game's own garage system. Story mode only. Part of the ViceGarage suite of plugins.\n\n**Fixed:** the garage never appeared when another mod adds items to the game, such as Wardrobe Studio. ViceGarage now works together with those mods. If it still can't add the garage, `vise.log` says why.\n\n**If your parked cars went missing because of this:** once the game has saved or autosaved without the garage, the cars that were parked in it are gone from that save. Install this version, then load a save from before they went missing.\n\n**Requires** [VISE](https://github.com/letilav0/VISE/releases), version 0.5.2 or later. Game build 1.0.2.1 "
+      }
+    },
+    {
+      "version": "0.2.1",
+      "released": "2026-12-18",
+      "asset": {
+        "url": "https://github.com/vicegarage/vicegarage/releases/download/v0.2.1/ViceGarage-0.2.1.zip",
+        "sha256": "9c0d8918c9ca343ade16ca4ecd37cf80bf645d5846d34ced4f24ada068355d62",
+        "size": 104079
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "ViceGarage.asi",
+          "to": "{exe}/plugins/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "Your own garage in Pegassi Tower: 118 parking spots inside the game's own garage system. Story mode only. Part of the ViceGarage suite of plugins.\n\n**Fixed:** cars stored in the garage were locked in place and could not be driven out. They now come free when you get into one.\n\n**Requires** [VISE](https://github.com/letilav0/VISE/releases), version 0.5.2 or later. Game build 1.0.2.1 only.\n\n**Install or update:** copy `ViceGarage.asi` from the zip into VISE's `plugins` folder, over the old one, and load your story save. Your garage and the cars in it carry over.\n\n**Removing the mod loses the cars parked in this garage.** The save still loads without it, but the garage and its cars are missing."
+      }
+    },
+    {
+      "version": "0.2.0",
+      "released": "2026-12-18",
+      "asset": {
+        "url": "https://github.com/vicegarage/vicegarage/releases/download/v0.2.0/ViceGarage-0.2.0.zip",
+        "sha256": "1d9e9fba578934cd1feb75eb0dbc1540627308420ba95d3f935513086be9643f",
+        "size": 103610
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "ViceGarage.asi",
+          "to": "{exe}/plugins/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "Your own garage in Pegassi Tower: 118 parking spots inside the game's own garage system. Story mode only. Part of the ViceGarage suite of plugins.\n\n**Now a VISE plugin.** It needs [VISE](https://github.com/letilav0/VISE/releases), version 0.5.2 or later, and no longer works with ViceHook. Game build 1.0.2.1 only.\n\n**Install:** copy `ViceGarage.asi` from the zip into VISE's `plugins` folder and load your story save.\n\n**Coming from 0.1.1:** delete the old `ViceGarage.asi` from your ViceHook mods folder. Your garage and the cars in it carry over.\n\n**Back up your saves first.** This is an early version, and the garage becomes part of your save. Loading that save later without the mod has not bee"
+      }
     }
   ]
 }

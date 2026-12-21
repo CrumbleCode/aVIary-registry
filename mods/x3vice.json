@@ -59,6 +59,122 @@
       "changelog": {
         "en": "**Full Changelog**: https://github.com/Alexr03/x3Vice/compare/v0.4.1...v0.5.0"
       }
+    },
+    {
+      "version": "0.4.1",
+      "released": "2026-12-08",
+      "asset": {
+        "url": "https://github.com/Alexr03/x3Vice/releases/download/v0.4.1/x3Vice-v0.4.1.zip",
+        "sha256": "73a9d233aade74fc1efcd670cf8fb739852d4936568bd7761471387cdef1edae",
+        "size": 4862789
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "x3Vice.dll",
+          "to": "{mods}/"
+        },
+        {
+          "from": "x3viceStuff/**",
+          "to": "{mods}/x3viceStuff/"
+        }
+      ],
+      "keep_on_update": [
+        "{mods}/x3viceStuff/x3viceConfig.ini"
+      ],
+      "changelog": {
+        "en": "**Full Changelog**: https://github.com/Alexr03/x3Vice/compare/v0.4.0...v0.4.1"
+      }
+    },
+    {
+      "version": "0.4.0",
+      "released": "2026-12-08",
+      "asset": {
+        "url": "https://github.com/Alexr03/x3Vice/releases/download/v0.4.0/x3Vice-v0.4.0.zip",
+        "sha256": "b1b62bd9e6cfe8e63ecb616bf4475cccd72c156c3aa992323674d4228abdc52d",
+        "size": 4862482
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "x3Vice.dll",
+          "to": "{mods}/"
+        },
+        {
+          "from": "x3viceStuff/**",
+          "to": "{mods}/x3viceStuff/"
+        }
+      ],
+      "keep_on_update": [
+        "{mods}/x3viceStuff/x3viceConfig.ini"
+      ],
+      "changelog": {
+        "en": "**Full Changelog**: https://github.com/Alexr03/x3Vice/compare/v0.3.0...v0.4.0"
+      }
+    },
+    {
+      "version": "0.3.0",
+      "released": "2026-12-07",
+      "asset": {
+        "url": "https://github.com/Alexr03/x3Vice/releases/download/v0.3.0/x3Vice-v0.3.0.zip",
+        "sha256": "1861572291d1c307fa6701294eaf39ebcc69b853ef8fad37281ec155223ae848",
+        "size": 4772952
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "x3Vice.dll",
+          "to": "{mods}/"
+        },
+        {
+          "from": "x3viceStuff/**",
+          "to": "{mods}/x3viceStuff/"
+        }
+      ],
+      "keep_on_update": [
+        "{mods}/x3viceStuff/x3viceConfig.ini"
+      ],
+      "changelog": {
+        "en": "**Full Changelog**: https://github.com/Alexr03/x3Vice/compare/v0.2.0...v0.3.0"
+      }
+    },
+    {
+      "version": "0.2.0",
+      "released": "2026-12-07",
+      "asset": {
+        "url": "https://github.com/Alexr03/x3Vice/releases/download/v0.2.0/x3Vice-v0.2.0.zip",
+        "sha256": "d793267d6e672aa3e71b5ef9c5154505edbfaae12e343107217a122cee60ba78",
+        "size": 4638147
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "x3Vice.dll",
+          "to": "{mods}/"
+        },
+        {
+          "from": "x3viceStuff/**",
+          "to": "{mods}/x3viceStuff/"
+        }
+      ],
+      "keep_on_update": [
+        "{mods}/x3viceStuff/x3viceConfig.ini"
+      ],
+      "changelog": {
+        "en": "**Full Changelog**: https://github.com/Alexr03/x3Vice/compare/v0.1.0...v0.2.0"
+      }
     }
   ]
 }

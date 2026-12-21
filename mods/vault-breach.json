@@ -61,6 +61,114 @@
       "changelog": {
         "en": "**Beta.** This build has passed the script checks but has not been played yet. The main release is still [v2.4.2](https://github.com/YeokiNoewChi/vault-sticky-bombs/releases/tag/v2.4.2); take this one if you want to help try it.\n\nNothing about how planting looks or plays is meant to change. This is a clean-up after a code review:\n\n- **Lighter while you play.** Near a vault door the script asked the game about 69 things per door every frame to spot a blast; it now asks 2. Away from any vault it looks for doors every 2 seconds, not twice a second, and skips its ammo and clock reads.\n- **A reload"
       }
+    },
+    {
+      "version": "2.4.2",
+      "released": "2026-12-19",
+      "asset": {
+        "url": "https://github.com/YeokiNoewChi/vault-sticky-bombs/releases/download/v2.4.2/vault-sticky-bombs-v2.4.2.zip",
+        "sha256": "d07e7c780cdd1cec61477a64e1c535b72654fe3f9d008e1ea6b6543b54fa4326",
+        "size": 73960
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "vault_sticky.luau",
+          "to": "{exe}/scripts/"
+        },
+        {
+          "from": "vault_sticky/**",
+          "to": "{exe}/scripts/vault_sticky/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "Replaced by [v2.5.0 beta](https://github.com/YeokiNoewChi/vault-sticky-bombs/releases/tag/v2.5.0-beta), which is now the main release.\n\n- A charge now stops at the door's surface while it is still in her hand. On raised parts of a vault door the low charge used to go a few centimetres in and be pushed back out as she let go.\n- Everything from v2.4.1: the door's surface is measured at the spot before the walk-up, so charges are not held short of the door either.\n\nInstall: put `vault_sticky.luau` and the `vault_sticky` folder in VISE's `scripts` folder."
+      }
+    },
+    {
+      "version": "2.4.1",
+      "released": "2026-12-19",
+      "asset": {
+        "url": "https://github.com/YeokiNoewChi/vault-sticky-bombs/releases/download/v2.4.1/vault-sticky-bombs-v2.4.1.zip",
+        "sha256": "9353cd7150b8a4b1454d540beaf114968ee1fc3bd8ee84d2d2e74480ebce42f2",
+        "size": 73492
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "vault_sticky.luau",
+          "to": "{exe}/scripts/"
+        },
+        {
+          "from": "vault_sticky/**",
+          "to": "{exe}/scripts/vault_sticky/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "**Replaced.** This version is old. Get the newest one here: [latest release](https://github.com/YeokiNoewChi/vault-sticky-bombs/releases/latest)\n\n- Charges no longer slide forward onto the door as she lets go. On some parts of a vault door the surface lies a few centimetres behind the face the mod read; the surface is now measured at the spot before the walk-up, and she stands and holds the charge to match.\n- Everything from v2.4: steps timed on the game's own clock (steady at low frame rates), a charge is only let go once it is square on the door, no slide onto her mark when pressed right at the door.\n\nInstall: put `vault_sticky.luau` and the `vault_sticky` folder in VISE's `scripts` folder"
+      }
+    },
+    {
+      "version": "2.4.0",
+      "released": "2026-12-19",
+      "asset": {
+        "url": "https://github.com/YeokiNoewChi/vault-sticky-bombs/releases/download/v2.4.0/vault-sticky-bombs-v2.4.0.zip",
+        "sha256": "848ea7373776a5716c33d2d029ed9c637b590b9f95ee58b024863d3e3f3e4f99",
+        "size": 75963
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "vault_sticky.luau",
+          "to": "{exe}/scripts/"
+        },
+        {
+          "from": "vault_sticky/**",
+          "to": "{exe}/scripts/vault_sticky/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "**Replaced.** This version is old. Get the newest one here: [latest release](https://github.com/YeokiNoewChi/vault-sticky-bombs/releases/latest)\n\n- Charges no longer drift or shift onto the door at low frame rates. Under about 30 frames a second the game slows down, and the plant used to run ahead of the animation; every step is now timed on the game's own clock.\n- A charge is only let go once it is square on the door.\n- Pressed right at the door, she is no longer slid onto her mark before the first charge; she turns to the spot while reaching for the bag.\n- Everything from v2.3: clean start after the walk-up, she stays in her stance between the two charges, both charges flat on the door, an"
+      }
+    },
+    {
+      "version": "2.3.0",
+      "released": "2026-12-19",
+      "asset": {
+        "url": "https://github.com/YeokiNoewChi/vault-sticky-bombs/releases/download/v2.3.0/vault-sticky-bombs-v2.3.0.zip",
+        "sha256": "224d7283e05cd0b9905d91628407d3a2ff4b5a1c6e70e3eeb17b7f7db7c5efc7",
+        "size": 75020
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "vault_sticky.luau",
+          "to": "{exe}/scripts/"
+        },
+        {
+          "from": "vault_sticky/**",
+          "to": "{exe}/scripts/vault_sticky/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "**Replaced.** This version is old. Get the newest one here: [latest release](https://github.com/YeokiNoewChi/vault-sticky-bombs/releases/latest)\n\n- No hitch before the first charge: she finishes the walk and comes to rest on her mark by herself, and whatever she holds is put away during the walk-up.\n- The second charge sits flat on the door: she turns slightly to face it while reaching for the bag, instead of the charge sinking in and being pushed back out.\n- Tighter pacing: the first charge is brought up to the door less abruptly, and she no longer holds either charge over its spot for a long beat before pressing.\n- Everything from v2.2: she stays in her stance between the two charges, the "
+      }
     }
   ]
 }

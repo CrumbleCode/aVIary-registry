@@ -56,6 +56,52 @@
       "changelog": {
         "en": "## What's new\n\n- **O now works with the siren muted or off.** Hold it and the siren winds up, even without the siren switched on (with it off, the lights flash too). Let go and it winds down the way it does with the left stick, then goes back to muted or off.\n- The panel no longer dims O.\n- `ViceHook.log` now shows the mod version.\n\n## Updating\n\nClose the game and replace the old `ViceNativeELS.asi` in your port's `mods` folder with this one.\n\nRequires a PC port of GTA VI 1.0.2.1 (larp-amd or another), with ViceHook installed.\n\nSHA-256: `4688bf45ef9406c7aefa19a35d11ba13cd8d2290cdf6bd1787b8ada2"
       }
+    },
+    {
+      "version": "1.1.1",
+      "released": "2026-12-21",
+      "asset": {
+        "url": "https://github.com/paulohenriquekavasouza/vicenativeels/releases/download/v1.1.1/ViceNativeELS.asi",
+        "sha256": "5eb87b7be001c037c48680148925558a689dc0790387247f2add0e087b5db9ed",
+        "size": 161280
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "ViceNativeELS.asi",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "## What's new\n\n- `ViceHook.log` shows the new version.\n\n## Updating\n\nClose the game and replace the old `ViceNativeELS.asi` in your port's `mods` folder with this one.\n\nRequires a PC port of GTA VI 1.0.2.1 (larp-amd or another), with ViceHook installed.\n\nSHA-256: `5eb87b7be001c037c48680148925558a689dc0790387247f2add0e087b5db9ed`"
+      }
+    },
+    {
+      "version": "1.0.0",
+      "released": "2026-12-10",
+      "asset": {
+        "url": "https://github.com/paulohenriquekavasouza/vicenativeels/releases/download/v1.0.0/ViceNativeELS.asi",
+        "sha256": "c373ebbe2e6dabb948420f58cd62323c28aa3271d70e84cad966a6e14004e00d",
+        "size": 156160
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "ViceNativeELS.asi",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "First release of ViceNativeELS: ELS-style control of the emergency lights and siren for GTA VI.\n\n**Compatible with ViceHook (ScriptHook VI)** on PC ports of GTA VI build 1.0.2.1, larp-amd among them.\n\n### Install\n\n1. Copy `ViceNativeELS.asi` into your port's `mods` folder, next to `ViceHook.dll`.\n2. Start the game. `ViceHook.log` gets a `[ViceNativeELS] ready` line.\n\nControls and details: see the [README](https://github.com/paulohenriquekavasouza/vicenativeels#readme).\n\n`ViceNativeELS.asi` SHA-256: `c373ebbe2e6dabb948420f58cd62323c28aa3271d70e84cad966a6e14004e00d`\n"
+      }
     }
   ]
 }

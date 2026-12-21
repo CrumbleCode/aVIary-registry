@@ -59,6 +59,122 @@
       "changelog": {
         "en": "# Kerosene Multiplayer 1.3.0 — Shared streets and PvP\r\n\r\n**Update everyone in the lobby to 1.3.0.** Existing players can keep their settings.\r\n\r\n## Shared streets\r\n\r\n- The host controls the movement of nearby pedestrians and traffic. Clients animate pedestrians using the same walking and running system as remote players. Drivers remain visible while their cars follow the host's route.\r\n- With `entities=1` and `local_population=0`, local traffic suppression stays active throughout the client session, including gaps between updates. Cleanup follows the client and protects player vehicles, replic"
       }
+    },
+    {
+      "version": "1.4.0",
+      "released": "2026-12-20",
+      "asset": {
+        "url": "https://github.com/Satanas1275/Kerosene-multiplayer/releases/download/1.4.0/kerosene-multiplayer-1.4.0.zip",
+        "sha256": "72289756596ed2ef34dd33a363fdf487553d9786ace587072bc8d92db003ca80",
+        "size": 1201809
+      },
+      "builds": {
+        "victory": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "Multi.asi",
+          "to": "{mods}/"
+        },
+        {
+          "from": "Multi/**",
+          "to": "{mods}/Multi/"
+        }
+      ],
+      "keep_on_update": [
+        "{mods}/Multi/settings.ini"
+      ],
+      "changelog": {
+        "en": "## Lobby chat, voice and Discord\r\n\r\n**Update everyone in the lobby to 1.4.0.** Open **Addons → Kerosene Multi → Multiplayer → Chat** to set up text and voice.\r\n\r\n- Press **T** to type, **Enter** to send or **Esc** to cancel. Hold **F6** for history. Messages stay in memory until you leave the lobby or turn chat off.\r\n- Voice starts **disabled**. Choose push-to-talk (hold **N**) or open mic, then select your input and output devices. Open mic stays enabled across launches. Opening the menu, typing or switching windows pauses transmission. Hiding the voice widget does not mute you.\r\n- Discord Rich Presence shows lobby type, role, player count and elapsed time without sharing the lobby code. Se"
+      }
+    },
+    {
+      "version": "1.2.0",
+      "released": "2026-12-16",
+      "asset": {
+        "url": "https://github.com/Satanas1275/Kerosene-multiplayer/releases/download/1.2.0/kerosene-multiplayer-1.2.0.zip",
+        "sha256": "a4fb9ae2b85dd46123ee95f0a517916a9835b4bd40d78510dea790042fe44981",
+        "size": 472660
+      },
+      "builds": {
+        "victory": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "Multi.asi",
+          "to": "{mods}/"
+        },
+        {
+          "from": "Multi/**",
+          "to": "{mods}/Multi/"
+        }
+      ],
+      "keep_on_update": [
+        "{mods}/Multi/settings.ini"
+      ],
+      "changelog": {
+        "en": "# Kerosene Multiplayer 1.2.0 — co-op for America\r\n\r\n**Update everyone in the lobby to 1.2.0.** Passengers now share the driver’s vehicle. Each player sends their character model and the clothes they wear. Existing users can keep their settings.\r\n\r\n## Tested with one game and a bot\r\n\r\nIn a public lobby on VIctory, the host’s game reported the bot in the same car with no extra vehicle assigned to it. The bot matched the host’s character model and all four requested clothing items, with no extras. This was a mirror test on the pre-release code. A second human client, different outfits on two machines and extended driving still need in-game verification.\r\n\r\nThe release build passed 137 automated"
+      }
+    },
+    {
+      "version": "1.1.1",
+      "released": "2026-12-13",
+      "asset": {
+        "url": "https://github.com/Satanas1275/Kerosene-multiplayer/releases/download/1.1.1/kerosene-multiplayer-1.1.1.zip",
+        "sha256": "15831637f7eae233626f8788a1f96835e6ce880b1eeea3d990916151903ceb9c",
+        "size": 451273
+      },
+      "builds": {
+        "victory": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "Multi.asi",
+          "to": "{mods}/"
+        },
+        {
+          "from": "Multi/**",
+          "to": "{mods}/Multi/"
+        }
+      ],
+      "keep_on_update": [
+        "{mods}/Multi/settings.ini"
+      ],
+      "changelog": {
+        "en": "# Kerosene Multiplayer 1.1.1 — co-op for America\r\n\r\n> ## Played in a real lobby\r\n>\r\n> The host ran this build on VIctory and a client joined it under larp. The\r\n> doubles walk, the automatic gait keeps the walk it found, the host's street\r\n> comes over without a stray pedestrian, and the lobby no longer drops on\r\n> Windows error 997. The airborne part (`in_air`) has only been checked with\r\n> unit tests and a stand-in ViceHook: nobody has flown in noclip with this\r\n> build yet.\r\n\r\nFree roam co-op for **America** on VIctory and Kerosene: players in one lobby\r\nsee each other, follow each other, get into cars together, and the host hands\r\nits clock, weather, wanted level and its own street (pede"
+      }
+    },
+    {
+      "version": "1.1.0",
+      "released": "2026-12-09",
+      "asset": {
+        "url": "https://github.com/Satanas1275/Kerosene-multiplayer/releases/download/1.1.0/kerosene-multiplayer-1.1.0.zip",
+        "sha256": "4bc818c36583aa96376135e693d22220f07336d7f951e1260f77fa61d513f207",
+        "size": 407549
+      },
+      "builds": {
+        "victory": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "Multi.asi",
+          "to": "{mods}/"
+        },
+        {
+          "from": "Multi/**",
+          "to": "{mods}/Multi/"
+        }
+      ],
+      "keep_on_update": [
+        "{mods}/Multi/settings.ini"
+      ],
+      "changelog": {
+        "en": "# Kerosene Multiplayer 1.1.0 — co-op for America\r\n\r\n> ## ⚠️ Not tested in game yet\r\n>\r\n> This build **has not been played**. The code compiles, the unit tests pass and\r\n> the addon interface was loaded outside the game with Kerosene's own header,\r\n> but nobody has opened the pages under Addons with this `Multi.asi` yet, nor\r\n> seen the weapon, bullet and damage sync on screen. Expect tuning and please\r\n> report what breaks: this is a test 1.1.0, not a validated build.\r\n\r\nFree roam co-op for **America** on VIctory and Kerosene: players in one lobby\r\nsee each other, follow each other, get into cars together, and the host hands\r\nits clock, weather, wanted level and its own street (pedestrians a"
+      }
     }
   ]
 }

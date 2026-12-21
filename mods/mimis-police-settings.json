@@ -61,6 +61,37 @@
       "changelog": {
         "en": "## What's new in 1.7.2\r\n\r\n- Redesigned and modernised settings menu.\r\n- Rarer highway-only speed cameras.\r\n- Maximum of 70 cameras, spaced 1.5 km apart.\r\n- Camera map icons and sidebar filter.\r\n- Personal best speed tracking.\r\n- Reduced speeding fines to $50.\r\n- Cash-first payments with BuckMe fallback.\r\n- Improved camera detection and payment verification.\r\n\r\n## Installation\r\n\r\nComplete — For new installations.\r\nUpdate — For existing installations with VISE.\r\n\r\nExtract the ZIP and run Install.cmd."
       }
+    },
+    {
+      "version": "1.6.1",
+      "released": "2026-12-15",
+      "asset": {
+        "url": "https://github.com/Mimiasfff/Mimis-police-overhall/releases/download/1.6.1/Mimi-Police-Settings-1.6.1-Complete.zip",
+        "sha256": "4f17c18d32c9b9e320ae42b07ad3170e7ec023b0817fb69304805fb8a5133fa4",
+        "size": 2772109
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "plugins/MimiPoliceSettings.asi",
+          "to": "{exe}/plugins/"
+        },
+        {
+          "from": "scripts/SpeedingPolice.luau",
+          "to": "{exe}/scripts/"
+        },
+        {
+          "from": "scripts/MimiHUD/**",
+          "to": "{exe}/scripts/MimiHUD/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "Use the installer its easier (located inside the folders)\r\nalternatively you also have the files too manually do it "
+      }
     }
   ]
 }

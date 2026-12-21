@@ -50,6 +50,98 @@
       "changelog": {
         "en": "- Added support for static and animated WebP wallpapers, including HTTPS imports.\r\n- Renamed Live Wallpapers\r\n- Fixed animation cache freezing and increased limit to 64 MiB.\r\n- Redesigned the home screen.\r\n- Press A to apply a wallpaper or ringtone directly. Press X on a controller or B on a keyboard to open its context menu. Custom ringtones can now be deleted from the app.\r\n- Added a restart reminder after an update downloads and a confirmation when the new version loads."
       }
+    },
+    {
+      "version": "0.3.1",
+      "released": "2026-12-18",
+      "asset": {
+        "url": "https://github.com/Nagatito/bsvi/releases/download/v0.3.1/BetterSettings.dll",
+        "sha256": "2c65f78e83f63e803fe1b4b138a508a929392fd84a134d0179528cec616f2202",
+        "size": 27781120
+      },
+      "builds": {
+        "clancy": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "BetterSettings.dll",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "- Added GIF playback settings: Disabled, 10, 15, 20, or 25 FPS. Existing disabled GIF settings are preserved.\r\n- Added a High image quality option with 512 × 1024 still wallpapers and 256 × 512 animated GIF frames.\r\n- Updated visual on settings select boxes."
+      }
+    },
+    {
+      "version": "0.3.0",
+      "released": "2026-12-17",
+      "asset": {
+        "url": "https://github.com/Nagatito/bsvi/releases/download/v0.3.0/BetterSettings.dll",
+        "sha256": "8e9dda6f03499dfd3710f734c0483b7c31b7b49cdde3cc8a78e1b81f1c5c41db",
+        "size": 27775488
+      },
+      "builds": {
+        "clancy": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "BetterSettings.dll",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "- Browse larger wallpaper collections with on-demand thumbnails and no 32-wallpaper cap.\r\n- Switch between All, Favorites, and GIFs with LB/RB or Q/Tab. Open the wallpaper folder or reload files from the gallery menu.\r\n- Adjust ringtone preview volume independently of incoming calls.\r\n- Improved ringtone compatibility with newer loaders. Previews remain available when native playback is unavailable.\r\n- See a one-time confirmation after updating. Old updater backups are removed after a successful restart."
+      }
+    },
+    {
+      "version": "0.2.0",
+      "released": "2026-12-17",
+      "asset": {
+        "url": "https://github.com/Nagatito/bsvi/releases/download/v0.2.0/BetterSettings.dll",
+        "sha256": "c212e8a7d120e9d579f2d225be5ad04f652a2038ce9e82607441b7bef504b54f",
+        "size": 27688960
+      },
+      "builds": {
+        "clancy": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "BetterSettings.dll",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "New features\r\n- Favorite wallpapers and find them at the top of the gallery. Wallpapers are sorted alphabetically within each group.\r\n- In the gallery, open More options to favorite, unfavorite, or delete a wallpaper. Deleting a file requires confirmation.\r\n- Set Random to Disabled, All wallpapers, or Favorites only.\r\n- Turn off Animate GIFs to use the first frame on the phone and in the gallery.\r\n\r\nExperimental updates\r\n- When a new version is available, open Settings → View update to read its release notes in-game.\r\n- Choose GitHub to open the release page or Update to download the new DLL from the game.\r\n- Once the download is ready, close the game to install the update. The new version l"
+      }
+    },
+    {
+      "version": "0.1.1",
+      "released": "2026-12-16",
+      "asset": {
+        "url": "https://github.com/Nagatito/bsvi/releases/download/v0.1.1/BetterSettings.dll",
+        "sha256": "a8719fcf79c398e6f32a4fead4c6a5d469c275d2332cb867e75edccece9f826b",
+        "size": 27516416
+      },
+      "builds": {
+        "clancy": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "BetterSettings.dll",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "Improved game perfomance while using animated wallpapers by locking gif to 15 fps and stopping then from running while using a native app from the phone.\r\n\r\nTo install/update, simply place the DLL in your launcher's mod folder."
+      }
     }
   ]
 }

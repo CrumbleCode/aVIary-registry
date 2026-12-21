@@ -55,6 +55,90 @@
       "changelog": {
         "en": "## GTA VI Türkçe Yama — v1.0.1 (Hata Düzeltmeleri)\n\nv1.0.0'daki çeviri hataları düzeltildi. Toplam **334 satır** güncellendi; satır sayısı (572.462) ve tüm oyun etiketleri (`~INPUT_...~`, `~BLIP_...~`, `~sl:...~`) aynen korundu.\n\n### Düzeltilenler\n- **Yanlış çeviriler:** silah parçası *stock* artık \"dipçik\", *Till* \"Yazar Kasa\", diyalog seçeneği *Mock* \"Alay Et\", *Lockup* \"Depo\", *Defuse* \"Etkisiz Hale Getir\"; *Pick-Up*, poligon zorluk seviyeleri (Usta / Pazar) ve benzerleri.\n- **\"fire\" argosu:** \"That car is fire\" gibi cümleler \"ateş ediyor\" yerine \"yakıyor / bomba\" olarak çevrildi (67 satır)"
       }
+    },
+    {
+      "version": "1.0.0",
+      "released": "2026-11-28",
+      "asset": {
+        "url": "https://github.com/emretascii/gta6-tr-yama/releases/download/v1.0.0/GTA6-TR-Yama.zip",
+        "sha256": "fd8964d3ac08d8b3b69b0b5ed39c6120725d42eb7414b80211fd5ddf203dff57",
+        "size": 12544623
+      },
+      "builds": {
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "winmm.dll",
+          "to": "{mods}/"
+        },
+        {
+          "from": "tr_yama/**",
+          "to": "{mods}/tr_yama/"
+        }
+      ],
+      "keep_on_update": [
+        "{mods}/tr_yama/tr_yama.ini"
+      ],
+      "changelog": {
+        "en": "## GTA VI Türkçe Yama — v1.0.0 (Tam Oyun %100 Türkçe)\n\n`.exe` değiştirmeden çalışan, tamamen çevrimdışı (offline) GTA VI Türkçe yamasının **%100 tam oyun** sürümü!\nOyundaki tüm `.rpf` arşivlerinden (`data.rpf`, `story000.rpf`, `shared_minigame000.rpf`) çıkarılan **2.347 İngilizce metin tablosunun tamamındaki her çevrilebilir satır** — menüler, ayarlar, görev hedefleri, HUD, eşyalar, sosyal medya, mini oyunlar, **ana hikâye ara sahne/görev altyazıları ve tüm sokak/NPC çevre konuşmaları dahil** — eksiksiz ve sansürsüz olarak Türkçeye çevrildi.\n\n### Tam Kapsam — `572.462` Aktif Türkçe Satır (`UNTRANSLATED = 0`)\n- `01_ui_prompts.tsv` — **23.955** satır: Ana menü, duraklatma menüsü, ayarlar, HUD "
+      }
+    },
+    {
+      "version": "0.2.0",
+      "released": "2026-11-28",
+      "asset": {
+        "url": "https://github.com/emretascii/gta6-tr-yama/releases/download/v0.2.0/GTA6-TR-Yama.zip",
+        "sha256": "155a7a10d844fcbdbe7713a56721168b40f8c99d7da1d8090511665a1d6a6125",
+        "size": 7998862
+      },
+      "builds": {
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "winmm.dll",
+          "to": "{mods}/"
+        },
+        {
+          "from": "tr_yama/**",
+          "to": "{mods}/tr_yama/"
+        }
+      ],
+      "keep_on_update": [
+        "{mods}/tr_yama/tr_yama.ini"
+      ],
+      "changelog": {
+        "en": "## GTA VI Türkçe Yama — v0.2.0 (Oynanış, Görevler ve Ana Hikâye Altyazıları)\n\n`.exe` değiştirmeden çalışan, %100 çevrimdışı GTA VI Türkçe yamasının büyük kapsam güncellemesi!\nArtık yalnızca menüler değil; **tüm görev hedefleri, HUD uyarıları, dünya/eşya/sosyal medya metinleri ve ana hikâye konuşma altyazılarının tamamı** Türkçedir.\n\n### Neler Eklendi?\n- **368.385 toplam aktif Türkçe satır** (`v0.1.0`'daki 36.032 satırdan 10 kat artış):\n  - `01_ui_prompts.tsv` — **23.955** satır (Menüler, ayarlar, HUD, tuş ipuçları)\n  - `02_gameplay_messages.tsv` — **10.709** satır (Oynanış bildirimleri, telefon, açıklamalar)\n  - `03_world_articles.tsv` — **1.368** satır (Haberler, internet siteleri, uzun met"
+      }
+    },
+    {
+      "version": "0.1.0",
+      "released": "2026-11-28",
+      "asset": {
+        "url": "https://github.com/emretascii/gta6-tr-yama/releases/download/v0.1.0/GTA6-TR-Yama.zip",
+        "sha256": "7947df6b31490628a176556ddf941c15dba6161c5c3dc85ed44df9f4028cf17e",
+        "size": 1233800
+      },
+      "builds": {
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "winmm.dll",
+          "to": "{mods}/"
+        },
+        {
+          "from": "tr_yama/**",
+          "to": "{mods}/tr_yama/"
+        }
+      ],
+      "keep_on_update": [
+        "{mods}/tr_yama/tr_yama.ini"
+      ],
+      "changelog": {
+        "en": "﻿## GTA VI Türkçe Yama v0.1.0\n\n**.exe değiştirmeden** çalışan, tamamen çevrimdışı (offline) ilk sürüm.\n\n### Kurulum\n1. Aşağıdaki **GTA6-TR-Yama.zip** dosyasını indirin.\n2. İçindeki **winmm.dll** dosyasını ve **\tr_yama** klasörünü doğrudan **GTA VI oyun klasörüne** (\u000bictory.exe yanına) atın.\n3. Oyunu her zamanki gibi başlatın.\n\n### İçerik\n- winmm.dll — Tüm VIctory sürümleriyle uyumlu sıfır-bağımlılıklı proxy yükleyici (game_scarlett_master.exe v1.0.2.1)\n- \u00001_ui_prompts.tsv — 23.955 satır (menü, ayarlar, HUD, kontrol ipuçları, harita/eşya)\n- \u00002_gameplay_messages.tsv — 10.709 satır (oynanış, görev özetleri, telefon mesajları, açıklamalar)\n- \u00003_world_articles.tsv — 1.368 satır (haberler, interne"
+      }
     }
   ]
 }

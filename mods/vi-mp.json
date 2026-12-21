@@ -831,6 +831,71 @@
       "changelog": {
         "en": "The biggest update since 0.3.0: almost every part of the sync plan is now always on, people and traffic are shared\nagain, cars are drawn where their driver really is, servers can add custom maps and streamed files, and players can\npick a server from inside the game. Both the **Stable** and **Beta** update channels get this version; it brings\neverything from `0.3.5-beta.1` through `0.3.5-beta.9` (`0.3.5-beta.5` was never published).\n\nA server of this version lets in `0.3.5` or newer by default (`vimp_min_client_version`), so players on 0.3.4 are\nasked to update; `set vimp_min_client_version 0.3.4` in `server.cfg` lets them in.\n\nSee `README-RELEASE.txt` in the zip to install and play.\n\n## Pick"
       }
+    },
+    {
+      "version": "0.3.6",
+      "released": "2026-12-21",
+      "asset": {
+        "url": "https://github.com/VI-MP/VI-MP/releases/download/v0.3.6/VI-MP-v0.3.6-windows-x64.zip",
+        "sha256": "ab0c8ab5fbee5add2b7965700fa8f0820f5c435663b8eebc2991d70d9cade6a0",
+        "size": 9402180
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "VI-MP-v0.3.6-windows-x64/ViceHook.dll",
+          "to": "{mods}/"
+        },
+        {
+          "from": "VI-MP-v0.3.6-windows-x64/vimp.asi",
+          "to": "{mods}/"
+        },
+        {
+          "from": "VI-MP-v0.3.6-windows-x64/vimp_stream.dll",
+          "to": "{mods}/"
+        },
+        {
+          "from": "VI-MP-v0.3.6-windows-x64/vimp.exe",
+          "to": "{mods}/",
+          "program": true
+        },
+        {
+          "from": "VI-MP-v0.3.6-windows-x64/vimp-server.exe",
+          "to": "{mods}/VI-MP/",
+          "program": true
+        },
+        {
+          "from": "VI-MP-v0.3.6-windows-x64/server/**",
+          "to": "{mods}/VI-MP/server/"
+        },
+        {
+          "from": "VI-MP-v0.3.6-windows-x64/vimp.ini.example",
+          "to": "{mods}/VI-MP/"
+        }
+      ],
+      "keep_on_update": [],
+      "launch": [
+        {
+          "from": "VI-MP-v0.3.6-windows-x64/vimp.exe",
+          "label": {
+            "en": "Open VI:MP",
+            "nl": "Open VI:MP"
+          }
+        },
+        {
+          "from": "VI-MP-v0.3.6-windows-x64/vimp-server.exe",
+          "label": {
+            "en": "Start VI:MP server",
+            "nl": "Start VI:MP-server"
+          }
+        }
+      ],
+      "changelog": {
+        "en": "Smoother running players, synced number plates and dents, a key for each session, and a launcher that checks a\nserver's version before the game opens. Both the **Stable** and **Beta** update channels get this version; it brings\neverything from `0.3.6-beta.1` through `0.3.6-beta.6`, whose notes in this folder list every change.\n\nA server of this version lets in `0.3.6` or newer by default (`vimp_min_client_version`), so players on 0.3.5 are\nasked to update; `set vimp_min_client_version 0.3.5` in `server.cfg` lets them in.\n\nSee `README-RELEASE.txt` in the zip to install and play.\n\n## Other players on foot\n\n- Running and sprinting copies keep their player's pace, set off without falling behind "
+      }
     }
   ]
 }

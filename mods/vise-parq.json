@@ -66,6 +66,130 @@
       "changelog": {
         "en": "**Parq 0.3.8-alpha: signs the right way round, the right car per save, no stray sign parts.**\n\n> [!CAUTION]\n> **Back up your saves before you install this alpha.** Parq changes game behaviour that ends up in your story save: `vise-parq-garage` adds **16 garages of its own** with **20 car slots each**, and the game saves your cars in them.\n\n## What's new\n\n- **Signs the right way round.** A row standing in one line with another row no longer decides which side is the back. Before, the sign of such rows could face the wall: 340 rows in all car parks, among them a bay at Saltmarsh Parking Deck.\n- "
       }
+    },
+    {
+      "version": "0.3.9-alpha",
+      "released": "2026-12-20",
+      "asset": {
+        "url": "https://github.com/bagelshootingvertigo/vise-parq/releases/download/v0.3.9-alpha/vise-parq-0.3.9-alpha.zip",
+        "sha256": "d2da44bd4878deb851e7cd888c9222ced0071036ccb6c846ddafe44f49764585",
+        "size": 11836218
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "bin/plugins/**",
+          "to": "{exe}/plugins/"
+        },
+        {
+          "from": "bin/scripts/**",
+          "to": "{exe}/scripts/"
+        },
+        {
+          "from": "bin/mods/stream/**",
+          "to": "{exe}/mods/stream/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "Parq 0.3.9-alpha: messages from Parq in the phone, three kinds of offers, works with ViceGarage.\n\n> [!CAUTION]\n> **Back up your saves before you install this alpha.** Parq changes game behaviour that ends up in your story save: `vise-parq-garage` adds 16 garages of its own with 20 car slots each, and the game saves your cars in them.\n\n## What's new\n- **Messages from Parq.** The new plugin `vise-parq-sms` puts Parq into the phone's Messages app as its own conversation. A new message shows the game's own notification card. Each message carries the game's map pin of its car park: select it to set your waypoint. Once the offer is over, the pin says \"Map Pin Expired\". Opening the chat sets no rou"
+      }
+    },
+    {
+      "version": "0.3.7-alpha",
+      "released": "2026-12-19",
+      "asset": {
+        "url": "https://github.com/bagelshootingvertigo/vise-parq/releases/download/v0.3.7-alpha/vise-parq-0.3.7-alpha.zip",
+        "sha256": "a5b04f3c8ef9a51e735baf2b1f859fe8e38842c67ccecfc7dd0b0f745f72739e",
+        "size": 11663715
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "bin/plugins/**",
+          "to": "{exe}/plugins/"
+        },
+        {
+          "from": "bin/scripts/**",
+          "to": "{exe}/scripts/"
+        },
+        {
+          "from": "bin/mods/stream/**",
+          "to": "{exe}/mods/stream/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "**Parq 0.3.7-alpha: no more flickering plate on the sign.**\n\n> [!CAUTION]\n> **Back up your saves before you install this alpha.** Parq changes game behaviour that ends up in your story save: `vise-parq-garage` adds **16 garages of its own** with **20 car slots each**, and the game saves your cars in them.\n\n## What's new\n\n- **No more flickering plate on the sign.** A car standing in your bay that the game's garage does not hold (yet) now keeps its plate on the sign. Before, Parq put the plate on and took it off again over and over, and saved your bays each time. Once the car drives off, the plate comes off as before.\n\nEverything from 0.3.6 is in: the controller VISE reads is in `vise.log` whe"
+      }
+    },
+    {
+      "version": "0.3.6-alpha",
+      "released": "2026-12-19",
+      "asset": {
+        "url": "https://github.com/bagelshootingvertigo/vise-parq/releases/download/v0.3.6-alpha/vise-parq-0.3.6-alpha.zip",
+        "sha256": "de6e40730ad50eb3b52eff02f7e468136878374683373566b5ac57d74820b98b",
+        "size": 11663468
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "bin/plugins/**",
+          "to": "{exe}/plugins/"
+        },
+        {
+          "from": "bin/scripts/**",
+          "to": "{exe}/scripts/"
+        },
+        {
+          "from": "bin/mods/stream/**",
+          "to": "{exe}/mods/stream/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "**Parq 0.3.6-alpha: the controller VISE reads, in the log.**\n\n> [!CAUTION]\n> **Back up your saves before you install this alpha.** Parq changes game behaviour that ends up in your story save: `vise-parq-garage` adds **16 garages of its own** with **20 car slots each**, and the game saves your cars in them.\n\n## What's new\n\n- **Controller in the log.** When you open the app, `vise.log` now says which controller VISE reads, its type and whether it comes through SDL3 or XInput, for example `vise_parq: controller: connected, type dualsense, read through sdl3, name …`. If the app does not react to your pad, please add this line (or your whole `vise.log`) to an [issue](https://github.com/bagelshoot"
+      }
+    },
+    {
+      "version": "0.3.5-alpha",
+      "released": "2026-12-19",
+      "asset": {
+        "url": "https://github.com/bagelshootingvertigo/vise-parq/releases/download/v0.3.5-alpha/vise-parq-0.3.5-alpha.zip",
+        "sha256": "08a534329baedb68e4969038e3eb8c8a1d04d9747acc0f53300594bdea30064f",
+        "size": 11663051
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "bin/plugins/**",
+          "to": "{exe}/plugins/"
+        },
+        {
+          "from": "bin/scripts/**",
+          "to": "{exe}/scripts/"
+        },
+        {
+          "from": "bin/mods/stream/**",
+          "to": "{exe}/mods/stream/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "**Parq 0.3.5-alpha: your bays count as garages for everyone, and the route is the game's own waypoint.**\n\n> [!CAUTION]\n> **Back up your saves before you install this alpha.** Parq changes game behaviour that ends up in your story save: `vise-parq-garage` adds **16 garages of its own** with **20 car slots each**, and the game saves your cars in them.\n\n## What's new\n\n- **Garages for everyone** ([#1](https://github.com/bagelshootingvertigo/vise-parq/issues/1)). `vise-parq-garage` 0.3.1 no longer needs the game's item tables to have exactly the size of the game it was made on. That size differs between players (the add-ons the game is given). On any other size the plugin used to turn itself off,"
+      }
     }
   ]
 }

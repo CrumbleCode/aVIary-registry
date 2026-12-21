@@ -62,6 +62,118 @@
       "changelog": {
         "en": "## Homestead RC21\n\nThis update focuses on cars that disappeared when you switched vehicles and garages that stayed off the map after purchase.\n\n### Parking at home\n\n* Each marked space can keep one car. Driving away keeps the record, and parking the same car in another free space moves it there.\n* If the game removes an unregistered car, Homestead can recreate it and checks that its saved parts are fitted.\n* When you call another car for the same character, the game can send the first one to storage. If Homestead confirms it is in a regular garage, a driveable stand-in can appear in its reserv"
       }
+    },
+    {
+      "version": "0.2.0-rc.25",
+      "released": "2026-12-20",
+      "asset": {
+        "url": "https://git.gtahub.st/seven/homestead/releases/download/v0.2.0-rc.25/Homestead-0.2.0-rc.25.zip",
+        "sha256": "fe2af3e727f3c71cc207d449a7d35170355a7356537228a0a9711925599475e1",
+        "size": 80355809
+      },
+      "builds": {
+        "larpcity": "untested",
+        "victory": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "homestead.dll",
+          "to": "{mods}/"
+        },
+        {
+          "from": "Homestead/**",
+          "to": "{mods}/Homestead/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "## Homestead RC25\n\n**You can now watch TV and take a shower at home.**\n\nFace a TV and press **F** or **Y** to turn it on, change the channel and turn it off. In **H**, open **Add furniture** and look under **Appliances** for a TV, a freestanding shower or a shower basket for an existing stall.\n\nThe kettlebell and bench bar now move with your hands, and the exercise bike pedals follow your feet.\n\nI fixed cash transfers at safes, fridge pickups and the sliding doors by the gym at **Star Island Mansion**. Your furniture loads as you approach the house, small items are easier to select and the Homestead icon stays visible when you move over Marina on the phone.\n\nOn Windows, close the game and op"
+      }
+    },
+    {
+      "version": "0.2.0-rc.20",
+      "released": "2026-12-19",
+      "asset": {
+        "url": "https://git.gtahub.st/seven/homestead/releases/download/v0.2.0-rc.20/Homestead-0.2.0-rc.20.zip",
+        "sha256": "6a7063acf3073074277cca37a6d1034a077f7b8c218937f8ddd77c72e3372226",
+        "size": 78815802
+      },
+      "builds": {
+        "larpcity": "untested",
+        "victory": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "homestead.dll",
+          "to": "{mods}/"
+        },
+        {
+          "from": "Homestead/**",
+          "to": "{mods}/Homestead/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "## Homestead RC20\n\nPay for the furniture you add, light your home at night, keep a **farm animal** in the yard and edit the yard with your editor key.\n\n### Furnishing\n\n* **Furniture prices** are on. Pieces you add in the editor cost money from checking, shown on each card. Homestead takes the visit's total in one payment when you close the editor. Moving pieces is free. Turn off **Settings → Economy → Furniture prices** for free furniture. See [paying for furniture](https://git.gtahub.st/seven/homestead/src/branch/main/GUIDE.md#paying-for-furniture).\n\n* Press your editor key (default **H**) outdoors on your home's own lot to edit the yard. Move garden furniture, planters and other loose obje"
+      }
+    },
+    {
+      "version": "0.2.0-rc.19",
+      "released": "2026-12-18",
+      "asset": {
+        "url": "https://git.gtahub.st/seven/homestead/releases/download/v0.2.0-rc.19/Homestead-0.2.0-rc.19.zip",
+        "sha256": "341168edbd1a2503f0a8f2454651069c2f590adf18c3ac9de1171ec23af90462",
+        "size": 77069576
+      },
+      "builds": {
+        "larpcity": "untested",
+        "victory": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "homestead.dll",
+          "to": "{mods}/"
+        },
+        {
+          "from": "Homestead/**",
+          "to": "{mods}/Homestead/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "## Homestead RC19\n\nBuy and furnish **20 garages**, and change outfits at home using the game's own wardrobe.\n\n### Garages and phone\n\n* Pause and open **Homestead → Garages**. Choose from 18 singles and two doubles, priced from $4,400 to $75,000. Garages owned by either character show as **Owned**.\n\n* Press your editor key (default **H**) inside to furnish a garage.\n\n* On your phone, page right from **Listings** to **My garages** and **For sale**. Set a waypoint or quick warp to a garage you own.\n\n### At home\n\n* Preview and wear outfits at a wardrobe or tall chest of drawers. Wardrobe Studio is optional. If it's running, its clothing page still opens.\n\n* Sleep until **7 AM** and wake up reste"
+      }
+    },
+    {
+      "version": "0.2.0-rc.18",
+      "released": "2026-12-18",
+      "asset": {
+        "url": "https://git.gtahub.st/seven/homestead/releases/download/v0.2.0-rc.18/Homestead-0.2.0-rc.18.zip",
+        "sha256": "6d6d92d82ed1a35d8d3c01b6a51cddf785282aadc47f1e878ea0442bc7b541b9",
+        "size": 65949209
+      },
+      "builds": {
+        "larpcity": "untested",
+        "victory": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "homestead.dll",
+          "to": "{mods}/"
+        },
+        {
+          "from": "Homestead/**",
+          "to": "{mods}/Homestead/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "## Homestead RC18\n\nThe **Homestead** phone app now works on more launchers. In free roam, look for the purple and orange **H**. Your closest home comes up first. Open a home to set a waypoint or quick warp there on foot.\n\nWith VISE, check **Next Page** if you have other phone apps. If the icon is missing, pause in free roam and press **H**. See [On the phone](https://git.gtahub.st/seven/homestead/src/branch/main/GUIDE.md#on-the-phone).\n\n## Updating\n\nClose the game and back up your save folder first. Try the release on a copy.\n\n- **RC16 or RC17** · Open your existing **Homestead.exe** and choose **Update** beside your game or **Update all**. The desktop app hasn't changed.\n- **New install or "
+      }
     }
   ]
 }
