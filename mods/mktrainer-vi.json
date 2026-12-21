@@ -53,7 +53,8 @@
           "to": "{mods}/"
         }
       ],
-      "keep_on_update": []
+      "keep_on_update": [],
+      "available": false
     },
     {
       "version": "0.0.25",
@@ -78,7 +79,8 @@
       "keep_on_update": [],
       "changelog": {
         "en": "## Highlights\r\n\r\n- **Lighter, Smoother Menu:** The menu overlay now skips redrawing when nothing on screen has changed and reuses its fonts and logo between frames, so it sits lighter on your system and stays smoother while open.\r\n- **Faster Vehicle Lists:** The vehicle catalogs now load faster when opening them.\r\n- **More Reliable Controller Support:** The gamepad hook now validates everything it touches before installing, so the button block that keeps menu presses out of gameplay comes up on more setups, and pad connection handling tolerates odd devices better.\r\n- **Mission Score Playing Marker:** The playing marker on the current mission score now refreshes while music plays.\r\n\r\n## Fixes"
-      }
+      },
+      "available": false
     },
     {
       "version": "0.0.26",
@@ -103,7 +105,8 @@
       "keep_on_update": [],
       "changelog": {
         "en": "## Highlights\r\n\r\n- **Custom Radio *(Experimental)*:** Replace WKTT under **Radio > Custom Radio** with your own **Local Folder** (`mods/mktrainervi/music/` — MP3, FLAC, WAV, M4A, AAC, WMA) or **Spotify Desktop**. Includes **Shuffle**, **Subfolders**, **3D Exterior Audio** (muffled exterior panning, cabin attenuation, and indoor/outdoor occlusion), spotify/local music headbanging, and support for your vehicles, **Nearest Car Radio**, nearby NPC vehicles, and Clef earbuds/headphones. *(Custom Radio is an experimental feature — world stereos and boomboxes are not yet supported.)*\r\n- **Physics-Driven Fly / Jetpack:** Rebuilt **Player > Movement > Fly / Jetpack** with closed-loop hover and flight"
-      }
+      },
+      "available": false
     },
     {
       "version": "0.1.1",
