@@ -18,8 +18,8 @@
     "nl": "Lucia en Jason stel je apart in; de hoofdpersoon houdt zijn bewegingen, telefoon, missies en tussenfilmpjes. Personages kunnen op hun eigen skelet en lengte spelen. De meeste van de 312 zijn nog niet getest door de makers; de hoofdcast (Vicki, Mandy, Cal, Raul en anderen) werkt het best. Niet samen met Vicky Love, Mandy Love of andere mods die het uiterlijk veranderen."
   },
   "how_to_use": {
-    "en": "Load your save and press F5 (controller: RB + D-pad right) to pick who Lucia and Jason play as. Save, then load that save once so the wardrobe works.",
-    "nl": "Laad je save en druk op F5 (controller: RB + D-pad rechts) om te kiezen wie Lucia en Jason spelen. Bewaar en laad die save één keer zodat de garderobe werkt."
+    "en": "Load your save and press F5 (controller: RB + D-pad right) to pick who Lucia and Jason play as. From alpha-2.5 the wardrobe and shops work at once, and each character keeps her outfit when wardrobe_profiles = on in protagonist-swap.ini. alpha-2.5 is one big file (about 800 MB) because it brings Vicki's voice for Lucia.",
+    "nl": "Laad je save en druk op F5 (controller: RB + D-pad rechts) om te kiezen wie Lucia en Jason spelen. Vanaf alpha-2.5 werken de kledingkast en winkels meteen, en houdt elk personage haar outfit als wardrobe_profiles = on staat in protagonist-swap.ini. alpha-2.5 is één groot bestand (ongeveer 800 MB) omdat het Vicki's stem voor Lucia meebrengt."
   },
   "images": [
     "https://raw.githubusercontent.com/Sweet-Victory/protagonist-swap-mod/main/images/vicki-and-raul-story-scene.jpg",
@@ -40,6 +40,31 @@
     "mandy-love"
   ],
   "versions": [
+    {
+      "version": "alpha-2.5",
+      "released": "2026-12-21",
+      "asset": {
+        "url": "https://github.com/Sweet-Victory/protagonist-swap-mod/releases/download/alpha-2.5/protagonist-swap.dll",
+        "sha256": "09fe6085b8b1e1cb75b8d73fd5467ab739304d03c368a76b9d607af3d2a0ee9c",
+        "size": 797512256
+      },
+      "builds": {
+        "vodka": "untested",
+        "larp-more-better": "untested"
+      },
+      "install": [
+        {
+          "from": "protagonist-swap.dll",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [
+        "{mods}/protagonist-swap.ini"
+      ],
+      "changelog": {
+        "en": "\r\n\r\nSwitch characters and keep playing. No more save and reload.\r\n\r\n## ✨ What's new\r\n\r\n**Instant wardrobe**\r\nThe game's wardrobe, clothes shops, barber and body armour now work on the new character the moment you switch in F5.\r\n\r\n**Outfits per character**\r\nEvery character keeps what they wore. Switch from Vicki to Mandy to Roxy and back — each one comes back dressed exactly as you left her.\r\n\r\n**Larp More Better support**\r\nThe mod now runs on Larp More Better as well as VODKA, with its own installer.\r\n\r\n**Still included**\r\n- Vicki's voice for Lucia, in gameplay and in 211 cutscenes\r\n- The picture-grid character menu from alpha 2.4\r\n\r\n## 📦 Install\r\n\r\n1. Download **`protagonist-swap.dll`** below.\r\n2. Close the game and put it in your runtime's `mods` folder:\r\n   - **VODKA:** `mods\\` next to `vodka.exe`\r\n   - **Larp More Better:** `mods\\` in the main folder, or `bin\\mods\\`\r\n3. For outfits per character, set `wardrobe_profiles = on` in `protagonist-swap.ini`.\r\n4. In F5: **Lucia** = Vicki, **Vicki voice** = On.\r\n\r\nPrefer one click? Put the DLL next to `Install for VODKA.cmd` or `Install for Larp More Better.cmd` and drag your runtime's folder onto it.\r\n\r\n## ⚠️ Known issues\r\n\r\n- Larp More Better is not tested yet; VODKA 0.7.7 is.\r\n- Outfits per character last for one play session; after a reload they start from the save.\r\n- The saved-outfit list at the wardrobe is still shared between characters.\r\n- Right after a switch, the old clothes can flash for a second before the right ones go back on.\r\n- Lucia's grunts and breaths are not in Vicki's voice yet.\r\n\r\n---\r\n\r\nWorks with the Xbox version of the game, **1.0.2.1** only. No game files included."
+      }
+    },
     {
       "version": "alpha-2.2",
       "released": "2026-12-11",
