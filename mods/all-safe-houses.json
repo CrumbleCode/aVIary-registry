@@ -91,6 +91,35 @@
       "changelog": {
         "en": "All Safe Houses keeps all five story safehouses usable at runtime and leaves your save alone.\n\nThis is a modified version of Home Sweet Home by sjackp. The original mod restores Jason's house after Chapter 1. This release adds the other four safehouses and keeps that restoration.\n\nWhat changed\n\n- Fixed the loading scene being skipped. Safehouse ownership and Key Lento restoration now wait for gameplay.\n- Added the other four story safehouses.\n- One ASI now handles all five safehouses and Jason's house.\n- The extra houses are applied when a save loads. They are not written into the save file.\n- Reduced hitches from the background house checks.\n\nInstall\n\n1. Close the game.\n2. Open the mods fol"
       }
+    },
+    {
+      "version": "0.2.1",
+      "released": "2026-12-21",
+      "asset": {
+        "url": "https://github.com/Ho-Lee-Shit/AllSafeHouses/releases/download/0.2.1/AllSafeHouses.zip",
+        "sha256": "a128164d49b228c37928e23e02b78e3843fe2d55356cd0465b9ccf6c0faec71f",
+        "size": 279881
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "AllSafeHouses.asi",
+          "to": "{mods}/"
+        },
+        {
+          "from": "AllSafeHouses.early.ini",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [
+        "{mods}/AllSafeHouses.early.ini"
+      ],
+      "changelog": {
+        "en": "All Safe Houses keeps all five story safehouses usable at runtime and leaves your save alone.\n\nThis is a modified version of Home Sweet Home by sjackp. The original mod restores Jason's house after Chapter 1. This release adds the other four safehouses and keeps that restoration.\n\nWhat changed\n\n- Fixed the loading scene being skipped. Safehouse ownership and Key Lento restoration now wait for gameplay.\n- Added the other four story safehouses.\n- One ASI now handles all five safehouses and Jason's house.\n- The extra houses are applied when a save loads. They are not written into the save file.\n- Reduced hitches from the background house checks.\n\nInstall\n\n1. Close the game.\n2. Open the mods fol"
+      }
     }
   ]
 }

@@ -39,8 +39,8 @@
         "size": 296054
       },
       "builds": {
-        "vodka": "untested",
-        "larpcity": "untested"
+        "larpcity": "untested",
+        "vodka": "untested"
       },
       "install": [
         {
@@ -57,6 +57,122 @@
       ],
       "changelog": {
         "en": "## Changes since 0.2.11\n\n- Pull loaded planes, helicopters and boats into range for Magneto controls.\n- Aim at an occupied seat to pull an eligible NPC out before lifting them.\n- Improve two-sided train impacts, collision retries and cleanup.\n- In Ped mode, request left and right leg cuts at pressure stages 4 and 6 while the NPC is alive. Full pressure requests ragdoll and arm cuts, then applies final damage after a 700 ms delay.\n- Increase blood pools and request them when a leg cut succeeds. The game may reject particle effects; check `mods/ViceHook.log` for accepted requests.\n\n## Install\n\nExtract `Magneto-v0.2.15-win64.zip` into the GTA VI game directory so its `mods` folder merges with yours. Requires GTA VI 1.0.2.1 and ViceHook 0.27.1 with ViceLua enabled. If the game is open, press **Insert** to reload the ASI plugin. Back up any custom `ped_effects.ini` before replacing it.\n\nThe C++ test suite and Lua control checks pass. The new leg sequence still needs visual confirmation in game.\n"
+      }
+    },
+    {
+      "version": "0.2.11",
+      "released": "2026-12-20",
+      "asset": {
+        "url": "https://github.com/s14t3r/Magneto/releases/download/v0.2.11/Magneto-v0.2.11-win64.zip",
+        "sha256": "34b879dba1c2bccb70025b63361f660338d00c62d2a3a0258e4d85d407da9c08",
+        "size": 283341
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "mods/MagnetoPress.asi",
+          "to": "{mods}/"
+        },
+        {
+          "from": "mods/scripts/**",
+          "to": "{mods}/scripts/"
+        }
+      ],
+      "keep_on_update": [
+        "{mods}/scripts/magneto/store.json"
+      ],
+      "changelog": {
+        "en": "## Fix for planes that lock but keep flying away\n\nMagneto now measures how far the plane actually moves. If air traffic ignores the velocity command, the script guides the same plane toward you in small steps and verifies its arrival. Persistent movement failures release the hold with a warning.\n\n- If 0.2.10 is already running, update main.lua and manifest.ini in mods/scripts/magneto. The included MagnetoPress 0.2.10 plugin is unchanged.\n- Turn Magneto on again with **L1 / LB + D-pad Left** after a reload. Leave Group and Ped modes off.\n- Aim a pistol at a plane. Keep **L2 / LT** held while the distance falls. At about 50 m, hold **R1 / RB** to crush or tap **R2 / RT** to throw.\n\nNative and "
+      }
+    },
+    {
+      "version": "0.2.10",
+      "released": "2026-12-20",
+      "asset": {
+        "url": "https://github.com/s14t3r/Magneto/releases/download/v0.2.10/Magneto-v0.2.10-win64.zip",
+        "sha256": "9842cd44ed26ad583bfca6dd0c1dc782c4c736fede36e5118d38b4b59ac7abe9",
+        "size": 282252
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "mods/MagnetoPress.asi",
+          "to": "{mods}/"
+        },
+        {
+          "from": "mods/scripts/**",
+          "to": "{mods}/scripts/"
+        }
+      ],
+      "keep_on_update": [
+        "{mods}/scripts/magneto/store.json"
+      ],
+      "changelog": {
+        "en": "## Pull a plane from the sky\n\nInstall the Windows ZIP over the game folder and use both the Lua files and the plugin from this version. If story mode is open, release any targets and press **Insert** once to reload ViceHook.\n\n1. Toggle Magneto with **L1 / LB + D-pad Left**. Leave Group and Ped modes off.\n2. Draw a pistol and hold **L2 / LT** on the plane. Aim at the aircraft itself and keep the line of sight clear.\n3. Watch for **Plane locked**. Keep holding aim while the distance falls. The plane settles about 50 m ahead.\n4. Once the normal controls return, hold **R1 / RB** to crush, tap **R2 / RT** to throw or release aim to drop.\n\nThe 3.5-degree assist can find loaded airborne planes up t"
+      }
+    },
+    {
+      "version": "0.2.9",
+      "released": "2026-12-20",
+      "asset": {
+        "url": "https://github.com/s14t3r/Magneto/releases/download/v0.2.9/Magneto-v0.2.9-win64.zip",
+        "sha256": "cc5b09f4cd2c3e4adb4b33c20e4f3a192b30214c3dcb91ae42093d78463227e3",
+        "size": 273978
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "mods/MagnetoPress.asi",
+          "to": "{mods}/"
+        },
+        {
+          "from": "mods/scripts/**",
+          "to": "{mods}/scripts/"
+        }
+      ],
+      "keep_on_update": [
+        "{mods}/scripts/magneto/store.json"
+      ],
+      "changelog": {
+        "en": "**Install** — Extract Magneto-v0.2.9-win64.zip into the game folder and merge mods. Requires ViceHook 0.27.1 and Lua support. Back up custom ped_effects.ini changes. Drop held targets and press Insert once to reload all ViceHook plugins.\n\n**Try the train press** — Draw a pistol, enable Magneto with L1 / LB + D-pad Left, then hold L2 / LT on a car in an open area. Tap D-pad Down and keep aiming for about four seconds. Use single-vehicle mode.\n\nThe trains now travel under physics for the final part of the approach. Weak hits can trigger five more strikes, including alternating impacts against a braced train. When both engines have hit the selected car, the final squeeze can break its front sid"
+      }
+    },
+    {
+      "version": "0.2.8",
+      "released": "2026-12-20",
+      "asset": {
+        "url": "https://github.com/s14t3r/Magneto/releases/download/v0.2.8/Magneto-v0.2.8-win64.zip",
+        "sha256": "adcaa4c9c16e7ff8c57971b92381ab79f12e2ec4b790968d32d322875b29102f",
+        "size": 272067
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "mods/MagnetoPress.asi",
+          "to": "{mods}/"
+        },
+        {
+          "from": "mods/scripts/**",
+          "to": "{mods}/scripts/"
+        }
+      ],
+      "keep_on_update": [
+        "{mods}/scripts/magneto/store.json"
+      ],
+      "changelog": {
+        "en": "**Install** — Download Magneto-v0.2.8-win64.zip below, extract into the game folder and merge mods. Requires ViceHook 0.27.1 with Lua support. Back up changes to ped_effects.ini before updating. Insert reloads all ViceHook plugins.\n\n**Controls** — In story mode, draw a pistol. Press L1 / LB + D-pad Left. Hold L2 / LT to lift, add R1 / RB to crush, or tap R2 / RT to throw a vehicle.\n\n**Train press** — In single-vehicle mode, aim at a lifted car, tap D-pad Down, then keep aiming for four seconds. The two trains close on the car's centre. The HUD reports actual engine contact separately from vehicle hits.\n\n**Ped mode** — L1 / LB + D-pad Down switches modes. This version fixes native access for "
       }
     }
   ]

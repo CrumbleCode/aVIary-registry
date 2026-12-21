@@ -130,6 +130,30 @@
       "changelog": {
         "en": "### New\r\n\r\n- **Route arrows on the road.** While you drive, the game's own race chevrons lie along the route\r\n  to your waypoint, on the road and following its slope, so you can follow the route without\r\n  watching the minimap. They fade as you reach them and after ten seconds standing still.\r\n- Five new menu rows for them: on or off, colour (ten, Blue to start with), spacing (3 to 10 m),\r\n  distance (50 to 600 m) and pulse. With the pulse off the arrows lie still.\r\n\r\n### Fixed\r\n\r\n- **Clashes with other mods that hook `PLAYER_PED_ID`.** x3GPS no longer detours that native.\r\n  With PandaMart loaded, one mod blocked the other or the game crashed with a stack overflow;\r\n  the same detour is wha"
       }
+    },
+    {
+      "version": "0.3.2",
+      "released": "2026-12-21",
+      "asset": {
+        "url": "https://github.com/Alexr03/x3GPS/releases/download/v0.3.2/x3GPS-v0.3.2.zip",
+        "sha256": "f2b1ca49905ea244f24c0a1882f06dde471fd8f7a827b37ad6ed7d8d778bf580",
+        "size": 155748
+      },
+      "builds": {
+        "larpcity": "untested"
+      },
+      "install": [
+        {
+          "from": "x3GPS.dll",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [
+        "{mods}/x3gps.ini"
+      ],
+      "changelog": {
+        "en": "### Added\r\n\r\n- **x3Console.** With [x3Console](https://github.com/Alexr03/x3Console) installed, `gps` in the\r\n  console lists x3GPS's settings, `gps <setting> <value>` sets one and `gps preset smart` picks a\r\n  preset and `gps menu` opens or closes x3GPS's menu; the console's Mods menu has an \"Open the menu\" button for x3GPS. Without x3Console\r\n  nothing changes.\r\n\r\n### Fixed\r\n\r\n- **No tick beside PandaMart v7.** PandaMart hooks the place where the game's scripts call every\r\n  native, so the calls x3GPS ticks from reached it from PandaMart's code, and x3GPS took them for\r\n  PandaMart's own calls and ignored them: no better side, minimap zoom or arrows, and a change of\r\n  settings did nothing"
+      }
     }
   ]
 }

@@ -58,6 +58,34 @@
       "changelog": {
         "en": "## GTA VI Load Where Saved 1.1.0\n\n**Save anywhere. Load right there.** Load Where Saved makes loading in GTA VI work the way it does in other games. Same spot, same vehicle, same weapons, same boosts.\n\n**Needs:** GTA VI build **1.0.2.1** on **VODKA**, and **[VISE](https://github.com/letilav0/VISE/releases/latest) 0.9.1 or newer**.\n\n### What it does\n- You load where and how you saved, from a manual save, an autosave or a story save.\n- Weapons and items stay on you.\n- Health, armour, boosts, the weapon in your hands, the map waypoint, time of day and weather are as you left them.\n- Your vehicles are where you parked them, dents and all. The stolen ones you used are still there.\n- Saved in a boat or mid-air, you carry on from there.\n- Every part has its own on/off switch in `load-where-saved.ini`.\n- Saves stay normal and work without the mod.\n\n### Install\n1. Install/update VISE (VODKA launcher: **Mods → VISE**).\n2. Close the game, extract `load-where-saved-v1.1.0.zip` into the VODKA folder (next to `vodka.exe`).\n3. Start the game and look for `load where saved 1.1.0: ready` in `vise.log`.\n4. Make a new save once so it stores the extras.\n\nFull guide: [README](https://github.com/utachiwana/gta6-load-where-saved#readme) ([по-русски](https://github.com/utachiwana/gta6-load-where-saved/blob/main/README.ru.md)). Problems: open an issue and attach the `load where saved` lines of `vise.log`.\n\nSHA-256 of the ZIP is in `SHA256SUMS.txt`.\n\n<sub>Unofficial fan mod. Not affiliated with, endorsed by or sponsored by Rockstar Games or Take-Two Interactive. \"Grand Theft Auto\" and \"GTA\" are trademarks of their respective owners. No game files are included.</sub>\n"
       }
+    },
+    {
+      "version": "1.0.0",
+      "released": "2026-12-20",
+      "asset": {
+        "url": "https://github.com/utachiwana/gta6-load-where-saved/releases/download/v1.0.0/load-where-saved-v1.0.0.zip",
+        "sha256": "a707b5115eaee432a6b146a1e8be546ee341d9ef05c19a410b2eb7a8fb738b01",
+        "size": 79587
+      },
+      "builds": {
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "plugins/load-where-saved.asi",
+          "to": "{exe}/plugins/"
+        },
+        {
+          "from": "plugins/load-where-saved.ini",
+          "to": "{exe}/plugins/"
+        }
+      ],
+      "keep_on_update": [
+        "{exe}/plugins/load-where-saved.ini"
+      ],
+      "changelog": {
+        "en": "## GTA VI Load Where Saved 1.0.0\n\nLoad your save **exactly where you saved it**: no random spawn point, no respawn animation, and the weapons you carry stay with you.\n\n**Needs:** GTA VI build **1.0.2.1** on **VODKA**, and **[VISE](https://github.com/letilav0/VISE/releases/latest) 0.9.1 or newer**.\n\n### What it does\n- Story saves (manual, autosave, story save) load at the exact spot they were made, without the respawn animation scene.\n- Carried weapons and items are no longer removed or stowed in the car trunk during a load (no more `(-)` / `(lock)` weapons).\n- Facing, health, weapon in hand, time of day, weather and your vehicle come back as saved.\n- Saves stay normal and work without the mo"
+      }
     }
   ]
 }

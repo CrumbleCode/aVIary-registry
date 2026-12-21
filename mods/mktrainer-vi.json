@@ -53,7 +53,8 @@
           "to": "{mods}/"
         }
       ],
-      "keep_on_update": []
+      "keep_on_update": [],
+      "available": false
     },
     {
       "version": "0.0.25",
@@ -78,7 +79,8 @@
       "keep_on_update": [],
       "changelog": {
         "en": "## Highlights\r\n\r\n- **Lighter, Smoother Menu:** The menu overlay now skips redrawing when nothing on screen has changed and reuses its fonts and logo between frames, so it sits lighter on your system and stays smoother while open.\r\n- **Faster Vehicle Lists:** The vehicle catalogs now load faster when opening them.\r\n- **More Reliable Controller Support:** The gamepad hook now validates everything it touches before installing, so the button block that keeps menu presses out of gameplay comes up on more setups, and pad connection handling tolerates odd devices better.\r\n- **Mission Score Playing Marker:** The playing marker on the current mission score now refreshes while music plays.\r\n\r\n## Fixes"
-      }
+      },
+      "available": false
     },
     {
       "version": "0.0.26",
@@ -103,7 +105,8 @@
       "keep_on_update": [],
       "changelog": {
         "en": "## Highlights\r\n\r\n- **Custom Radio *(Experimental)*:** Replace WKTT under **Radio > Custom Radio** with your own **Local Folder** (`mods/mktrainervi/music/` — MP3, FLAC, WAV, M4A, AAC, WMA) or **Spotify Desktop**. Includes **Shuffle**, **Subfolders**, **3D Exterior Audio** (muffled exterior panning, cabin attenuation, and indoor/outdoor occlusion), spotify/local music headbanging, and support for your vehicles, **Nearest Car Radio**, nearby NPC vehicles, and Clef earbuds/headphones. *(Custom Radio is an experimental feature — world stereos and boomboxes are not yet supported.)*\r\n- **Physics-Driven Fly / Jetpack:** Rebuilt **Player > Movement > Fly / Jetpack** with closed-loop hover and flight"
-      }
+      },
+      "available": false
     },
     {
       "version": "0.1.1",
@@ -203,6 +206,31 @@
       "keep_on_update": [],
       "changelog": {
         "en": "## Highlights\n\n### New in 0.2.0\n\n- **Active Effects** — See a live count on the main menu and stop individual effects, including fitness controls for each character and skill. Pin **Turn Off All Cheats** or find it in Settings. It keeps your preferences, training history and saved items.\n- **Garage delivery** — **Call Vehicle from Garage** brings a temporary copy. Your active car and stored record stay in place. Automatic parking is disabled.\n- **Menu appearance** — Choose 80% to 140% scale and 60% to 100% opacity under **Settings > Appearance**. The menu adjusts to fit smaller windows.\n- **Controller navigation** — Hold the D-pad to scroll or use the character strip to type. Tap **LB / L1**"
+      }
+    },
+    {
+      "version": "0.2.1",
+      "released": "2026-12-21",
+      "asset": {
+        "url": "https://github.com/mikakod/MKTrainerVI/releases/download/v0.2.1/MKTrainerV0.2.1.zip",
+        "sha256": "1c1d9c4b271370962255f71d7c14381d3552aa908324e4a489b50e4733b0c3d8",
+        "size": 5981874
+      },
+      "builds": {
+        "darner": "untested",
+        "larpcity": "untested",
+        "victory": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "mktrainervi.dll",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "## Highlights\r\n\r\n### New in 0.2.1\r\n\r\n- **ESP classification** — Bodyguards now highlight as allies, armed NPCs stand out from unarmed bystanders, wrecked vehicles are marked distinctly from drivable ones, and the ped selected in **NPC Inspector** gets a mint highlight and overhead marker.\r\n- **ESP readability** — Distant and dead targets fade smoothly behind nearby threats so close dangers stay on top. Label pills avoid overlapping one another, relocate important callouts above their box when crowded, and combine vehicle names, status and distance onto a single cleaner pill.\r\n- **ESP loot and beacons** — Loot detection now uses the embedded world catalog with cleaner filtering to cut down fa"
       }
     }
   ]

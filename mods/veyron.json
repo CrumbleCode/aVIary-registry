@@ -58,6 +58,75 @@
       "changelog": {
         "en": "### Added\n\n- Vehicle → Spawn vehicle spawns any of 329 cars in front of you. Browse 25 classes, search by name, pin favorites, or respawn one of your last 10 cars from Recent.\n- Spawn options: Warp in, Delete previous, Unlocked & ready and Remove tracker. All four are on by default and saved in `Veyron.ini` with your favorites and recent cars.\n- Vehicle → Wash vehicle.\n- Pin a car with F or the left face button (Square, X).\n\n### Changed\n\n- The menu is now a nested page tree. Back returns to the page you came from, and deeper pages show their path above the title.\n- Restore defaults also turns all spawn options back on. Favorites and recent cars stay.\n- Built against the VISE 0.9.5 SDK. ABI 1.10 is unchanged.\n\n## Install\n\n1. Download `Veyron-0.4.3-windows-x64.zip` and extract it.\n2. Close the game, then copy `Veyron.asi` into your VISE `plugins` folder.\n3. Start story mode and press **F3** to open the menu.\n\nTo update, replace `Veyron.asi` and keep `Veyron.ini`. See the [installation guide](https://github.com/itzdaimy/Veyron/blob/v0.4.3/documentation/installation.md) for requirements and removal.\n\n## SHA-256\n\n```text\neb3a347c7caa8cf42f6abaa3c3f95e89cd2a573a9a210edf19837a2b791b958e  Veyron-0.4.3-windows-x64.zip\n202e01c3d768db5a1c2cc50f844ebc4adf88fb8083df60d8efd46e17c35853a1  Veyron.asi\n```\n"
       }
+    },
+    {
+      "version": "0.4.4",
+      "released": "2026-12-21",
+      "asset": {
+        "url": "https://github.com/itzdaimy/Veyron/releases/download/v0.4.4/Veyron-0.4.4-windows-x64.zip",
+        "sha256": "356a4c19e7bdc5070a53859bc57c9f6bd6e51bdc7423fc90bd63f1c73408dffe",
+        "size": 312476
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "Veyron.asi",
+          "to": "{exe}/plugins/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "### Added\n\n- Car lists show the game's own photo of the selected car in a card next to the menu, with its name and class. Photos are read from your game's `ttdb_ui.ttpf` while you browse, so no images ship with Veyron. 279 of the 329 cars have one.\n- Settings → Vehicle photos turns the photo card off. It is saved as `photos` in `Veyron.ini`, and Restore defaults turns it back on.\n- Updater. Once per session Veyron checks GitHub for a newer release. The next time you open the menu it asks whether to update: Update now, Later or Skip this version. Update now downloads the new `Veyron.asi`, checks its SHA-256 and swaps it in for the next game start, keeping the old one in `plugins/Veyron/backup"
+      }
+    },
+    {
+      "version": "0.4.2",
+      "released": "2026-12-20",
+      "asset": {
+        "url": "https://github.com/itzdaimy/Veyron/releases/download/v0.4.2/Veyron-0.4.2-windows-x64.zip",
+        "sha256": "96b8a8456f5ef8c75bfff6fd2bb633d5bf3012e371b9da6f1121c0e1463ca47c",
+        "size": 171206
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "Veyron.asi",
+          "to": "{exe}/plugins/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "### Added\n\n- The harbor header photo is built into `Veyron.asi`, so the menu shows it without any extra files. A PNG at `plugins/Veyron/banner.png` still replaces it.\n\n### Changed\n\n- Menu text uses Oswald for titles and prompts and Outfit for rows, the same fonts as the VISE site, drawn by Veyron at the exact size for your resolution and scale.\n- Square corners on the selection bar, toggles, key caps and scroll bar, and the VISE site's pink.\n\n### Fixed\n\n- Menu text looked wobbly, mostly while the panel slid in or at resolutions above 1080p. Page titles were drawn from line segments and text landed between pixels. Text and panel edges now snap to whole pixels.\n\n## Install\n\n1. Download `Veyron"
+      }
+    },
+    {
+      "version": "0.4.1",
+      "released": "2026-12-20",
+      "asset": {
+        "url": "https://github.com/itzdaimy/Veyron/releases/download/v0.4.1/Veyron-0.4.1-windows-x64.zip",
+        "sha256": "aeb681e6266e215e83acd38ceedb1b3609deb18523ac86e2c8189f01436dc4b7",
+        "size": 68252
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "Veyron.asi",
+          "to": "{exe}/plugins/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "### Added\n\n- Toggles are saved to `Veyron.ini` and turn back on when the game starts.\n- Settings → Remember toggles switches saving toggles off. Restore defaults leaves your toggles alone.\n\n### Changed\n\n- Auto flip now triggers when the car is tilted past about 60° and nearly stopped, including on its side. Slow helicopters and idle boats are left alone.\n- Redrew the row icons as one consistent outline set.\n\n### Fixed\n\n- Vehicle god mode let cars take damage. It now blocks dents, smoke, flat tires and explosions, and repairs anything that gets through.\n\n## Install\n\n1. Download `Veyron-0.4.1-windows-x64.zip` and extract it.\n2. Close the game, then copy `Veyron.asi` into your VISE `plugins` fo"
+      }
     }
   ]
 }

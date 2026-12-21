@@ -179,6 +179,35 @@
       "changelog": {
         "en": "# VI Ultimate Radio 0.2.1\n\n**by vzlslvt**\n\nOne station on the radio wheel in 6/VI — **VZLSLVT RADIO** — for Yandex Music, Spotify, desktop players, any browser and local players.\n\nThis is the stability and quality update for the unified 0.2 engine. It replaces the previous **0.2.0** build and, cumulatively, the old **0.1.5-r4** release from [vi-radio-yandex-music](https://github.com/jecknaguib-pixel/vi-radio-yandex-music/releases/tag/v0.1.5-r4).\n\n## New in 0.2.1\n\n### Playback stability\n- **No more synthetic `K` presses in Yandex Music.** Those were causing random pauses and track re-selections at track transitions; removed.\n- If an app's Windows media session temporarily disappears (Yandex d"
       }
+    },
+    {
+      "version": "1.1.0",
+      "released": "2026-12-21",
+      "asset": {
+        "url": "https://github.com/jecknaguib-pixel/VI_Ultimate_Radio/releases/download/v1.1.0/VI_Ultimate_Radio-1.1.0.zip",
+        "sha256": "0ba3fee1b10add81cec1380fece0274a36bf920d5d0d0c0105babe8de93624b0",
+        "size": 5264741
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "VI_Ultimate_Radio-1.1.0/plugins/**",
+          "to": "{exe}/plugins/"
+        },
+        {
+          "from": "VI_Ultimate_Radio-1.1.0/scripts/**",
+          "to": "{exe}/scripts/"
+        }
+      ],
+      "keep_on_update": [
+        "{exe}/plugins/vi_ultimate_radio.toml"
+      ],
+      "changelog": {
+        "en": "# VI Ultimate Radio 1.1.0\n\n**by vzlslvt**\n\nOne station on the radio wheel in **6/VI** — **VZLSLVT RADIO** — for Yandex Music, Spotify, Apple Music, Deezer, Tidal, VK Music, Twitch, browsers and local players.\n\n**1.1.0 is the big bass update** — the stable release of everything that was tested in 1.0.0pr, with a new bass analyzer, a reworked body deformation engine, a Controls tab, radio-wheel hints and a set of fixes. It replaces **1.0.0pr** and **0.3.0** and includes everything from them.\n\n## New in 1.1.0\n\n### Bass analyzer (reworked)\n- **Four fast band envelopes:** sub 20–60 Hz, kick 60–120 Hz, low-mid 120–250 Hz and click 1–6 kHz (3–15 ms attack, 45–180 ms release), mapped to dBFS.\n- **Cl"
+      }
     }
   ]
 }

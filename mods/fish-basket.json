@@ -97,6 +97,37 @@
       "changelog": {
         "en": "## Cooler box\r\n\r\nEvery fish you land now goes into a cooler full of ice that appears behind you.\r\n\r\n- Press â—¯ / B within 3 seconds to throw a catch back, or L1 + D-pad down to put it in at once\r\n- Walk up to the cooler and press Triangle / interact at \"TAKE COOLER\": all its fish go into your basket\r\n- The cooler stays where it is, leaves the world when you're far away and comes back when you return. It's saved with your story save\r\n- Prefer the old way? Set `COOLER = false`\r\n\r\n## Also new\r\n\r\n- No throw-back animation after the catch anymore\r\n- The glowing lure now hides behind your character, people, cars and walls\r\n- New file names: `Patasnijak_FishBasket.luau`, `Patasnijak_FishBasket_glow.png`, `Patasnijak_FishScale.asi`. The installer removes the old files and keeps your own spots\r\n- Installer 1.1.0 with a new banner\r\n\r\n## Install or update\r\n\r\nUnpack `FishBasket-1.3.0.zip`, double-click `Install-Patasnijak.cmd` and choose **1**. Close the game first so the plugin can be updated too.\r\n\r\n**Glowing dot never shows?** With VODKA's frame generation, add `frame_gen_compat = off` under `[vise]` in `vise.ini` next to your runner's .exe.\r\n\r\nTested with VISE 0.9.1 on GTA VI 1.0.2.1."
       }
+    },
+    {
+      "version": "1.4.0",
+      "released": "2026-12-21",
+      "asset": {
+        "url": "https://github.com/Patasnijak/fish-basket/releases/download/v1.4.0/FishBasket-1.4.0.zip",
+        "sha256": "c69789b4f8235545ae0c32e03551047ee90eac06ab321b8d5a98a8485222060f",
+        "size": 243423
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "FishBasket/Patasnijak_FishBasket.luau",
+          "to": "{exe}/scripts/"
+        },
+        {
+          "from": "FishBasket/Patasnijak_FishBasket_glow.png",
+          "to": "{exe}/scripts/"
+        },
+        {
+          "from": "FishBasket/plugins/Patasnijak_FishScale.asi",
+          "to": "{exe}/plugins/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "The biggest update so far: your catch now goes into a basket first, a cooler takes the big haul, and you can carry it to your car and to the fish buyer. Grilling now happens on a real grill.\r\n\r\nWhat's new\r\n- Basket first, cooler for a big catch: every catch goes into your basket (6 fish, always with you). Once it's full, a cooler appears behind you (20 fish).\r\n- Carry the cooler: at the cooler, Triangle / interact → \"Carry the cooler\". Jason carries it with both hands, the game's own way. Put it down with Square or L1 + D-pad down.\r\n- Load it into any car: at an open trunk or tailgate press D-pad right (F7) to load the cooler and to take it out again. After loading a save it's back in your c"
+      }
     }
   ]
 }

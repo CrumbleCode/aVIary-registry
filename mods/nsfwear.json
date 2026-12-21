@@ -39,8 +39,8 @@
         "size": 174592
       },
       "builds": {
-        "vodka": "untested",
-        "larpcity": "untested"
+        "larpcity": "untested",
+        "vodka": "untested"
       },
       "install": [
         {
@@ -51,6 +51,29 @@
       "keep_on_update": [],
       "changelog": {
         "en": "## NSFWear v0.2.0\n\nAdults only. Needs **[Villain Wear v0.2.2-alpha.5](https://github.com/Villain-GH/Villain-Wear/releases/tag/v0.2.2-alpha.5)** or newer.\n\n### Changes since v0.1.0\n- Villain Wear shows the NSFW tab while NSFWear is installed, with an **NSFW content** on/off row in its Settings. On PengVIn the Launcher switches NSFWear on the first time it finds it.\n- Penis cards are now the three shapes (Flaccid, Flaccid Alt Shape, Extended). The new **Penis Tone** panel recolours the penis to any of 10 skin tones, with Intensity, Brightness and Shading sliders. Looks saved with the old tone cards still load.\n- Areola and Vulva Lips share one list of 10 tones, light to dark; each panel keeps its own pick.\n- Lip colour is painted on Vulva Shape A only. Shapes B to D keep stock lips for now (the paint showed as a red patch on them).\n- Character files exported in Villain Wear carry NSFWear's pieces and tones in an encoded block, so a character moves to another install with them.\n- Windows build: `nsfwear.dll`. The colour customizers need PengVIn's texture hook, so they are off on Windows.\n\n### Not yet tested in the title\nThe Penis Tone panel and the Windows DLL. Report problems in Issues.\n\n### Install\nWindows: close the game and put `nsfwear.dll` beside `villain-wear.dll` in your launcher's `mods\\` folder.\n\nLinux (PengVIn): close the title and extract `NSFWear.zip` into your PengVIn mods folder, so you have `mods/NSFWear/libnsfwear.so`.\n\nCheck downloads against `SHA256SUMS.txt`. `nsfwear-0.2.0-source.tar.gz` is the source of both files.\n"
+      }
+    },
+    {
+      "version": "0.1.0",
+      "released": "2026-12-15",
+      "asset": {
+        "url": "https://github.com/Villain-GH/NSFWear/releases/download/v0.1.0/nsfwear.dll",
+        "sha256": "ce0c288eb4794ca9f0f260635bdf17ad15ec7f1f25b2a15254072d822fb34ade",
+        "size": 299520
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "nsfwear.dll",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "## NSFWear v0.1.0\n\nOptional NSFW add-on for Villain Wear (27 bare body layers, 2 presets, strip rules, adult gate, adult animations, and vulva material fix).\n\n### Windows (VODKA / Tequila / LARP / Jaxe)\n1. Download **`nsfwear.dll`** below.\n2. Drop **`nsfwear.dll`** into the **same folder** as `villain-wear.dll` (your launcher's `mods\\` folder, or `bin\\` if using an older `winmm.dll` install).\n3. Right-click `nsfwear.dll` -> **Properties -> Unblock** (if blocked by Windows).\n4. In-game, open Villain Wear -> **Settings** -> enable **NSFW / Adult**, then use the **Add-on** tab.\n\n### Linux (PengVIn)\n1. Download **`NSFWear.zip`** below and drop `libnsfwear.so` into your PengVIn `mods/` folder."
       }
     }
   ]
