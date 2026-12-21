@@ -1,0 +1,61 @@
+{
+  "schema": 1,
+  "id": "deadcity",
+  "name": "Dead City",
+  "author": "Swat",
+  "homepage": "https://git.gtahub.st/Swat/DeadCity",
+  "license": "MIT",
+  "kind": "framework",
+  "category": [
+    "gameplay"
+  ],
+  "summary": {
+    "en": "A post-apocalyptic city: empty streets, abandoned cars with their doors open, and the undead.",
+    "nl": "Een postapocalyptische stad: lege straten, achtergelaten auto's met open deuren, en ondoden."
+  },
+  "description": {},
+  "how_to_use": {
+    "en": "Press F5 and choose Enable Dead City. Arrow keys move, Enter acts, Esc closes; the game keeps running.",
+    "nl": "Druk op F5 en kies Enable Dead City. Pijltjes bewegen, Enter kiest, Esc sluit; het spel loopt door."
+  },
+  "images": [
+    "https://git.gtahub.st/Swat/DeadCity/raw/branch/main/Docs/screenshot.jpg"
+  ],
+  "claims": {
+    "files": [],
+    "hotkeys": [
+      "F5"
+    ]
+  },
+  "requires": [
+    {
+      "id": "vicehook"
+    }
+  ],
+  "conflicts": [],
+  "versions": [
+    {
+      "version": "0.3.19",
+      "released": "2026-12-20",
+      "asset": {
+        "url": "https://git.gtahub.st/Swat/DeadCity/releases/download/0.3.19/DeadCity-v0.3.19-Standalone.zip",
+        "sha256": "23be030fb02adbe3c9b688af6c1423533417c81622c82b92a40331b14fde0e2c",
+        "size": 1193550
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "DeadCityStandalone.asi",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "DeadCity v0.3.19\n\n- Abandoned Traffic\n- Parked Cars\n- Police Roadblocks\n- Ammo & Weapons inside Police Cars\n- Zombie Hordes\n- Noise Waves\n- Optional Mood"
+      }
+    }
+  ]
+}

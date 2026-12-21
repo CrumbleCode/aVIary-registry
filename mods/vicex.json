@@ -1,0 +1,65 @@
+{
+  "schema": 1,
+  "id": "vicex",
+  "name": "ViceX",
+  "author": "Draco",
+  "homepage": "https://git.gtahub.st/Draco/ViceX",
+  "license": "Proprietary: free to use, no redistribution",
+  "kind": "mod",
+  "category": [
+    "menus"
+  ],
+  "summary": {
+    "en": "A story-mode trainer with its own menu, for VODKA, larp and darner.",
+    "nl": "Een trainer voor de verhaalmodus met een eigen menu, voor VODKA, larp en darner."
+  },
+  "description": {
+    "en": "The author keeps all rights: free to use, not to share elsewhere. aVIary downloads it from the author's own release page.",
+    "nl": "De maker houdt alle rechten: gratis te gebruiken, niet elders te delen. aVIary downloadt hem van de eigen releasepagina van de maker."
+  },
+  "how_to_use": {
+    "en": "Press F4 in the game. Story mode only: under VI:MP it stays idle. Some options change your save, so back it up first.",
+    "nl": "Druk in het spel op F4. Alleen voor de verhaalmodus: onder VI:MP doet hij niets. Sommige opties veranderen je save, maak dus eerst een back-up."
+  },
+  "images": [
+    "https://git.gtahub.st/Draco/ViceX/raw/branch/main/branding/png/banner-v2.png"
+  ],
+  "claims": {
+    "files": [],
+    "hotkeys": [
+      "F4"
+    ]
+  },
+  "requires": [],
+  "conflicts": [],
+  "versions": [
+    {
+      "version": "2.0.0",
+      "released": "2026-12-18",
+      "asset": {
+        "url": "https://git.gtahub.st/Draco/ViceX/releases/download/v2.0.0/ViceX-2.0.0.zip",
+        "sha256": "3f479b6b945c418373b3a084c8846f59736ec5cc6e2a50e051cbd5d345d8bba0",
+        "size": 1577638
+      },
+      "builds": {
+        "darner": "untested",
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "mods/vicex.dll",
+          "to": "{mods}/"
+        },
+        {
+          "from": "mods/vicex/**",
+          "to": "{mods}/vicex/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "ViceX 2.0.0 for **VODKA**, **LarpCity** (larp) and **darner**: one zip for the three.\r\n\r\n**Install:** extract the whole zip, close the game, run `install.bat` and choose your build. Start the game and press **F4**. `update.bat` looks for new versions. The old ViceX launcher isn't needed any more and doesn't offer this version: close it first.\r\n\r\n**New**\r\n- **A new menu** with a sidebar, drawn about 13 times faster. Search, named profiles, and a key of your own for any option (K).\r\n- **383 options**, about 140 of them new. Among them: Wardrobe and outfits, Play as another character, Animations, Training, Items, vehicle Parts and saved vehicles, Engine power, No spread, No recoil, weapon loadouts, Sandbox (Telekinesis, Tornado, Meteor shower and more), Objects, First person, Free camera, Places.\r\n- **`install.bat` and `update.bat`** replace the launcher. They keep your options, save what they replace, and can go back (`install.bat /restore`) or uninstall (`/remove`).\r\n\r\n**Fixed**\r\n- FPS: far less work on the game's thread, with the menu open or closed.\r\n- Cash and bank money are paid the game's own way.\r\n- Options wait during cutscenes; Criminal profile reads its stats in small steps instead of one long stall.\r\n\r\n**Please read:** 2.0 has been tried in VODKA, LarpCity and darner, and it works in all three. The longest session was about 4 hours in VODKA with no crash. Some players say the menu doesn't open in larp 1.4 rc1; that isn't solved. **Back up your saves first**, and tell us what works on [Fluxer](https://fluxer.gg/h3nLqh5s). Story mode only.\r\n\r\nFull list: CHANGELOG.md. The files aren't signed: compare the zip with SHA256SUMS.txt.\r\n\r\n---\r\n\r\nViceX 2.0.0 para **VODKA**, **LarpCity** y **darner**, en un solo zip. Extrae el zip entero, cierra el juego, abre `install.bat` y elige tu build; en el juego pulsa **F4**. Menú nuevo con barra lateral, 383 opciones (unas 140 nuevas), menos carga para el juego, y `update.bat` para actualizar. El launcher antiguo ya no hace fa"
+      }
+    }
+  ]
+}

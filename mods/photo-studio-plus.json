@@ -1,0 +1,59 @@
+{
+  "schema": 1,
+  "id": "photo-studio-plus",
+  "name": "Photo Studio PLUS",
+  "author": "durg",
+  "homepage": "https://git.gtahub.st/durg/Photo-Studio-PLUS",
+  "license": "CC-BY-NC-SA-4.0",
+  "kind": "mod",
+  "category": [
+    "camera"
+  ],
+  "summary": {
+    "en": "Adds long exposures, a free studio camera, super resolution and better output to the game's own photo mode.",
+    "nl": "Voegt lange sluitertijden, een vrije studiocamera, superresolutie en betere uitvoer toe aan de eigen fotomodus van het spel."
+  },
+  "description": {},
+  "how_to_use": {
+    "en": "Open the game's photo mode; the new options are in its own menu. Settings without a menu row are in plugins/PhotoStudioPlus.ini.",
+    "nl": "Open de fotomodus van het spel; de nieuwe opties staan in zijn eigen menu. Instellingen zonder menuregel staan in plugins/PhotoStudioPlus.ini."
+  },
+  "images": [],
+  "claims": {
+    "files": [],
+    "hotkeys": []
+  },
+  "requires": [
+    {
+      "id": "vise"
+    }
+  ],
+  "conflicts": [],
+  "versions": [
+    {
+      "version": "0.2.0",
+      "released": "2026-12-20",
+      "asset": {
+        "url": "https://git.gtahub.st/durg/Photo-Studio-PLUS/releases/download/v0.2.0/PhotoStudioPlus-v0.2.0.zip",
+        "sha256": "26bf9457e0b2e64e45321ccacb8adaa8453450581d22aadfca2e613dd875d5a9",
+        "size": 234076
+      },
+      "builds": {
+        "vodka": "untested",
+        "larpcity": "untested"
+      },
+      "install": [
+        {
+          "from": "PhotoStudioPlus.asi",
+          "to": "{exe}/plugins/"
+        }
+      ],
+      "keep_on_update": [
+        "{exe}/plugins/PhotoStudioPlus.ini"
+      ],
+      "changelog": {
+        "en": "## Photo Studio PLUS v0.2.0\n\n**New**\n- Series S support: the world pool size now follows the console profile. Series S keeps the game's own size (doubling it crashed at the login slideshow); full-budget profiles (Series X / PS5 Pro) still get 2x.\n- Override in `PhotoStudioPlus.ini`: `[pools]` `world_pool_percent` (0 = auto, default; 100â€“500 = that percent of the stock size).\n- Save as **RAW only**: writes just the DNG, with no PNG/JPG next to it.\n\n**Since v0.1.0**\n- L3 = Autofocus (replaces photo mode's camera reset, moves the Focus Distance slider)\n- Shutter speeds from 1/8000 s to 8 s\n- Studio camera trigger zoom across 1â€“130Â°, with depth of field that uses the right lens\n- Requires VISE (README: tested with VISE 0.8)\n\n**Install:** unzip, then run `Install-PhotoStudioPlus.cmd` (VISE must already be installed).\n"
+      }
+    }
+  ]
+}

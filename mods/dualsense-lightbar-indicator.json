@@ -1,0 +1,65 @@
+{
+  "schema": 1,
+  "id": "dualsense-lightbar-indicator",
+  "name": "DualSense Lightbar Indicator",
+  "author": "rdtg",
+  "homepage": "https://git.gtahub.st/rdtg/dualsense-lightbar-indicator",
+  "license": "GPL-3.0",
+  "kind": "mod",
+  "category": [
+    "tools"
+  ],
+  "summary": {
+    "en": "The DualSense light bar shows your health, wanted level and more in colour.",
+    "nl": "De lichtbalk van de DualSense toont je gezondheid, wanted-niveau en meer in kleur."
+  },
+  "description": {},
+  "how_to_use": {
+    "en": "Press Shift+F4 in the game to open the settings and pick what the light bar shows.",
+    "nl": "Druk in het spel op Shift+F4 om de instellingen te openen en te kiezen wat de lichtbalk toont."
+  },
+  "images": [],
+  "claims": {
+    "files": [],
+    "hotkeys": [
+      "Shift+F4"
+    ]
+  },
+  "requires": [
+    {
+      "id": "vise"
+    }
+  ],
+  "conflicts": [],
+  "versions": [
+    {
+      "version": "0.1.0",
+      "released": "2026-12-14",
+      "asset": {
+        "url": "https://git.gtahub.st/rdtg/dualsense-lightbar-indicator/releases/download/0.1.0/DualSense%20Lightbar%20Indicator%20v0.1.0.zip",
+        "sha256": "445dc124a21e1f0ffffd8fc115bfae9682841391c258847b426d63ba258fd219",
+        "size": 122373
+      },
+      "builds": {
+        "vodka": "untested",
+        "larpcity": "untested"
+      },
+      "install": [
+        {
+          "from": "DualSense Lightbar Indicator.asi",
+          "to": "{exe}/plugins/"
+        },
+        {
+          "from": "DualSense Lightbar Indicator.ini",
+          "to": "{exe}/plugins/"
+        }
+      ],
+      "keep_on_update": [
+        "{exe}/plugins/DualSense Lightbar Indicator.ini"
+      ],
+      "changelog": {
+        "en": "Turn your DualSense lightbar into an in-game status indicator for health, stamina, wanted level, stealth detection, and vehicle fuel. The player LEDs can show wanted stars or remaining magazine ammo.\r\n\r\nCustomize colors, flashing patterns, and the menu hotkey in-game or through the included INI. Press Shift+F4 to open the menu by default.\r\n\r\nSupports version 1.0.2.1 with either ScriptHook VI 1.5+ or VISE 1.1+."
+      }
+    }
+  ]
+}
