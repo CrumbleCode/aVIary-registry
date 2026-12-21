@@ -1,0 +1,57 @@
+{
+  "schema": 1,
+  "id": "nsfwear",
+  "name": "NSFWear",
+  "author": "Villain-GH",
+  "homepage": "https://github.com/Villain-GH/NSFWear",
+  "license": "GPL-3.0",
+  "kind": "mod",
+  "category": [
+    "characters"
+  ],
+  "summary": {
+    "en": "18+: an add-on for Villain Wear that adds nudity and adult pieces to its studio.",
+    "nl": "18+: een uitbreiding voor Villain Wear die naaktheid en volwassen kledingstukken aan de studio toevoegt."
+  },
+  "description": {},
+  "how_to_use": {
+    "en": "Adults only. Open Villain Wear (F3): the extra pieces and options are in its tabs. Remove NSFWear to make Villain Wear safe for work again.",
+    "nl": "Alleen voor volwassenen. Open Villain Wear (F3): de extra stukken en opties staan in de tabbladen. Verwijder NSFWear om Villain Wear weer netjes te maken."
+  },
+  "images": [],
+  "claims": {
+    "files": [],
+    "hotkeys": []
+  },
+  "requires": [
+    {
+      "id": "villain-wear"
+    }
+  ],
+  "conflicts": [],
+  "versions": [
+    {
+      "version": "0.2.0",
+      "released": "2026-12-19",
+      "asset": {
+        "url": "https://github.com/Villain-GH/NSFWear/releases/download/v0.2.0/nsfwear.dll",
+        "sha256": "32c5d52f2877740d600f925b828906c221b6b2d55a2028d370197e52985ec807",
+        "size": 174592
+      },
+      "builds": {
+        "vodka": "untested",
+        "larpcity": "untested"
+      },
+      "install": [
+        {
+          "from": "nsfwear.dll",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "## NSFWear v0.2.0\n\nAdults only. Needs **[Villain Wear v0.2.2-alpha.5](https://github.com/Villain-GH/Villain-Wear/releases/tag/v0.2.2-alpha.5)** or newer.\n\n### Changes since v0.1.0\n- Villain Wear shows the NSFW tab while NSFWear is installed, with an **NSFW content** on/off row in its Settings. On PengVIn the Launcher switches NSFWear on the first time it finds it.\n- Penis cards are now the three shapes (Flaccid, Flaccid Alt Shape, Extended). The new **Penis Tone** panel recolours the penis to any of 10 skin tones, with Intensity, Brightness and Shading sliders. Looks saved with the old tone cards still load.\n- Areola and Vulva Lips share one list of 10 tones, light to dark; each panel keeps its own pick.\n- Lip colour is painted on Vulva Shape A only. Shapes B to D keep stock lips for now (the paint showed as a red patch on them).\n- Character files exported in Villain Wear carry NSFWear's pieces and tones in an encoded block, so a character moves to another install with them.\n- Windows build: `nsfwear.dll`. The colour customizers need PengVIn's texture hook, so they are off on Windows.\n\n### Not yet tested in the title\nThe Penis Tone panel and the Windows DLL. Report problems in Issues.\n\n### Install\nWindows: close the game and put `nsfwear.dll` beside `villain-wear.dll` in your launcher's `mods\\` folder.\n\nLinux (PengVIn): close the title and extract `NSFWear.zip` into your PengVIn mods folder, so you have `mods/NSFWear/libnsfwear.so`.\n\nCheck downloads against `SHA256SUMS.txt`. `nsfwear-0.2.0-source.tar.gz` is the source of both files.\n"
+      }
+    }
+  ]
+}
