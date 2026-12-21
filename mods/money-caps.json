@@ -1,0 +1,59 @@
+{
+  "schema": 1,
+  "id": "money-caps",
+  "name": "Deep Pockets (money caps)",
+  "author": "Mikamari",
+  "homepage": "https://github.com/Mikamari/deep-pockets",
+  "license": "MIT",
+  "kind": "mod",
+  "category": [
+    "gameplay"
+  ],
+  "summary": {
+    "en": "Sets how much money BuckMe and pocket cash can hold, up to about $2.1 billion.",
+    "nl": "Bepaalt hoeveel geld BuckMe en je zakgeld kunnen bevatten, tot ongeveer 2,1 miljard dollar."
+  },
+  "description": {},
+  "how_to_use": {
+    "en": "Start the game once, then set your limits in deep_pockets.ini in the plugins folder and restart. Removing the mod cuts money above the game's own cap on the next load.",
+    "nl": "Start het spel één keer, stel dan je limieten in in deep_pockets.ini in de plugins-map en herstart. Verwijder je de mod, dan valt geld boven de eigen limiet van het spel weg bij het volgende laden."
+  },
+  "images": [],
+  "claims": {
+    "files": [],
+    "hotkeys": []
+  },
+  "requires": [
+    {
+      "id": "vise",
+      "min": "0.9.5"
+    }
+  ],
+  "conflicts": [],
+  "versions": [
+    {
+      "version": "0.1.0",
+      "released": "2026-12-21",
+      "asset": {
+        "url": "https://github.com/Mikamari/deep-pockets/releases/download/v0.1.0/deep-pockets-0.1.0.zip",
+        "sha256": "1f87e55de214b8cfdc28037842ccff13f35db69220673e471023b6d098580c10",
+        "size": 32079
+      },
+      "builds": {
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "deep-pockets/deep_pockets.asi",
+          "to": "{exe}/plugins/"
+        }
+      ],
+      "keep_on_update": [
+        "{exe}/plugins/deep_pockets.ini"
+      ],
+      "changelog": {
+        "en": "First release.\n\nSets how much money BuckMe and pocket cash can hold, up to $2,147,483,647 (above that the game's HUD, ATM and BuckMe app show the balance wrong). BuckMe can have one cap for the whole game or its own cap per story chapter. Mods can change the limits live through VISE events.\n\n**Install:** needs [VISE](https://github.com/letilav0/VISE) 0.9.5 or later and game build 1.0.2.1. Unzip, put `deep_pockets.asi` in the game's `plugins` folder, start the game once, then set your limits in `deep_pockets.ini` next to it and restart. See the read-me for the settings.\n\n**Heads up:** removing the plugin or lowering a limit cuts any money over the cap the next time a save loads.\n\nTested on Vodka.\n"
+      }
+    }
+  ]
+}

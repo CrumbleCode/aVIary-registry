@@ -1,0 +1,63 @@
+{
+  "schema": 1,
+  "id": "honest-races",
+  "name": "Honest Races",
+  "author": "utachiwana",
+  "homepage": "https://github.com/utachiwana/gta6-honest-races",
+  "license": "MIT",
+  "kind": "mod",
+  "category": [
+    "gameplay"
+  ],
+  "summary": {
+    "en": "Races without rubber banding: no catch-up boost for opponents and no slowed-down leaders.",
+    "nl": "Races zonder rubber banding: geen inhaalboost voor tegenstanders en geen afgeremde koplopers."
+  },
+  "description": {},
+  "how_to_use": {
+    "en": "Just race. Settings are in honest-races.ini in the plugins folder and apply after a restart.",
+    "nl": "Gewoon racen. De instellingen staan in honest-races.ini in de plugins-map en werken na een herstart."
+  },
+  "images": [],
+  "claims": {
+    "files": [],
+    "hotkeys": []
+  },
+  "requires": [
+    {
+      "id": "vise",
+      "min": "0.9.1"
+    }
+  ],
+  "conflicts": [],
+  "versions": [
+    {
+      "version": "1.0.0",
+      "released": "2026-12-21",
+      "asset": {
+        "url": "https://github.com/utachiwana/gta6-honest-races/releases/download/v1.0.0/honest-races-v1.0.0.zip",
+        "sha256": "a18950ff24ec42ed6a1f91f425e882272c81d7a6e575894908d4221927e0065a",
+        "size": 99194
+      },
+      "builds": {
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "plugins/honest-races.asi",
+          "to": "{exe}/plugins/"
+        },
+        {
+          "from": "plugins/honest-races.ini",
+          "to": "{exe}/plugins/"
+        }
+      ],
+      "keep_on_update": [
+        "{exe}/plugins/honest-races.ini"
+      ],
+      "changelog": {
+        "en": "## GTA VI Honest Races 1.0.0\n\n**Win by driving, lose by driving.** Honest Races stops GTA VI from keeping races close for you: opponents behind get no extra speed, and leaders are not slowed down.\n\n**Needs:** GTA VI build **1.0.2.1** on **VODKA**, and **[VISE](https://github.com/letilav0/VISE/releases/latest) 0.9.1 or newer**.\n\n### What it does\n- No catch-up for opponents who fall behind.\n- No held-back leaders.\n- An opponent is not faster than the top speed of their vehicle.\n- Only races change; chases and missions work as usual.\n- Settings in `honest-races.ini`.\n\n### Install\n1. Install/update VISE (VODKA launcher: **Mods → VISE**).\n2. Close the game, extract `honest-races-v1.0.0.zip` into the VODKA folder (next to `vodka.exe`).\n3. Start the game and look for `honest races 1.0.0: ready` in `vise.log`.\n\nFull guide: [README](https://github.com/utachiwana/gta6-honest-races#readme) ([по-русски](https://github.com/utachiwana/gta6-honest-races/blob/main/README.ru.md)). Problems: open an issue and attach the `honest races` lines of `vise.log`.\n\nSHA-256 of the ZIP is in `SHA256SUMS.txt`.\n\nMore mods by the author: [Load Where Saved](https://github.com/utachiwana/gta6-load-where-saved).\n\n<sub>Unofficial fan mod. Not affiliated with, endorsed by or sponsored by Rockstar Games or Take-Two Interactive. \"Grand Theft Auto\" and \"GTA\" are trademarks of their respective owners. No game files are included.</sub>\n"
+      }
+    }
+  ]
+}

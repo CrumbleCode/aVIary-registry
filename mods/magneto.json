@@ -1,0 +1,63 @@
+{
+  "schema": 1,
+  "id": "magneto",
+  "name": "Magneto",
+  "author": "s14t3r",
+  "homepage": "https://github.com/s14t3r/Magneto",
+  "license": "GPL-3.0",
+  "kind": "mod",
+  "category": [
+    "gameplay"
+  ],
+  "summary": {
+    "en": "Lift, throw and crush vehicles, with group controls and a two-train press.",
+    "nl": "Til voertuigen op, gooi ze weg en plet ze, met groepsbediening en een pers van twee treinen."
+  },
+  "description": {},
+  "how_to_use": {
+    "en": "Needs ViceHook with ViceLua. Magneto starts switched off; turn it on from its menu.",
+    "nl": "Heeft ViceHook met ViceLua nodig. Magneto staat eerst uit; zet hem aan in zijn menu."
+  },
+  "images": [],
+  "claims": {
+    "files": [],
+    "hotkeys": []
+  },
+  "requires": [
+    {
+      "id": "vicehook"
+    }
+  ],
+  "conflicts": [],
+  "versions": [
+    {
+      "version": "0.2.15",
+      "released": "2026-12-21",
+      "asset": {
+        "url": "https://github.com/s14t3r/Magneto/releases/download/v0.2.15/Magneto-v0.2.15-win64.zip",
+        "sha256": "8c9029ab2a75006f96d47a5d4e3b0b01c3e467bbb505c4a62e30e89013eaadc6",
+        "size": 296054
+      },
+      "builds": {
+        "vodka": "untested",
+        "larpcity": "untested"
+      },
+      "install": [
+        {
+          "from": "mods/MagnetoPress.asi",
+          "to": "{mods}/"
+        },
+        {
+          "from": "mods/scripts/**",
+          "to": "{mods}/scripts/"
+        }
+      ],
+      "keep_on_update": [
+        "{mods}/scripts/magneto/store.json"
+      ],
+      "changelog": {
+        "en": "## Changes since 0.2.11\n\n- Pull loaded planes, helicopters and boats into range for Magneto controls.\n- Aim at an occupied seat to pull an eligible NPC out before lifting them.\n- Improve two-sided train impacts, collision retries and cleanup.\n- In Ped mode, request left and right leg cuts at pressure stages 4 and 6 while the NPC is alive. Full pressure requests ragdoll and arm cuts, then applies final damage after a 700 ms delay.\n- Increase blood pools and request them when a leg cut succeeds. The game may reject particle effects; check `mods/ViceHook.log` for accepted requests.\n\n## Install\n\nExtract `Magneto-v0.2.15-win64.zip` into the GTA VI game directory so its `mods` folder merges with yours. Requires GTA VI 1.0.2.1 and ViceHook 0.27.1 with ViceLua enabled. If the game is open, press **Insert** to reload the ASI plugin. Back up any custom `ped_effects.ini` before replacing it.\n\nThe C++ test suite and Lua control checks pass. The new leg sequence still needs visual confirmation in game.\n"
+      }
+    }
+  ]
+}

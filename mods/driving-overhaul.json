@@ -1,0 +1,58 @@
+{
+  "schema": 1,
+  "id": "driving-overhaul",
+  "name": "Driving Overhaul",
+  "author": "atef1995",
+  "homepage": "https://github.com/atef1995/gta6-driving-overhaul",
+  "license": "GPL-3.0",
+  "kind": "mod",
+  "category": [
+    "vehicles"
+  ],
+  "summary": {
+    "en": "Smarter gear shifts, traction and stability modes, and a driving HUD.",
+    "nl": "Slimmer schakelen, tractie- en stabiliteitsmodi en een rij-HUD."
+  },
+  "description": {},
+  "how_to_use": {
+    "en": "Drive with an analog controller; the mod finds your car's gearbox from the right trigger. See ViceHook.log if nothing happens.",
+    "nl": "Rij met een analoge controller; de mod herkent de versnellingsbak via de rechtertrigger. Kijk in ViceHook.log als er niets gebeurt."
+  },
+  "images": [],
+  "claims": {
+    "files": [],
+    "hotkeys": []
+  },
+  "requires": [
+    {
+      "id": "vicehook",
+      "min": "0.10.0"
+    }
+  ],
+  "conflicts": [],
+  "versions": [
+    {
+      "version": "0.2.1",
+      "released": "2026-12-21",
+      "asset": {
+        "url": "https://github.com/atef1995/gta6-driving-overhaul/releases/download/v0.2.1/DrivingOverhaul-v0.2.1.zip",
+        "sha256": "f74d25edca60209a171f7ad58bb68c69a1ed49d1e0969babd38967144a08d2be",
+        "size": 217073
+      },
+      "builds": {
+        "vodka": "untested",
+        "larpcity": "untested"
+      },
+      "install": [
+        {
+          "from": "DrivingOverhaul.asi",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "Traction control now works at speed, the assists show themselves on the HUD, and every settings row explains itself.\n\n## Traction control that actually cuts at speed\n\nThe old cut keyed on `_GET_VEHICLE_WHEEL_TRACTION`, which returns a constant 1.0 on game build 1.0.2.1 (measured over a 1,198-sample log). So above the launch limiter traction control did nothing, which is why a powerful car could spin its tyres at 200 km/h with TC set to Normal.\n\nThe rpm-to-road-speed ratio is not a fix either: at full throttle it sits 11-27% above the same gear's part-throttle ratio, in every gear, because the game's drivetrain takes up slip under load. A reference learned at part throttle flags half a hard drive as wheelspin.\n\nWhat is measured now is how fast the engine gains against how fast the road speed does, over a rolling 400 ms window. With grip they rise together; when the tyres break loose the engine climbs faster. The comparison cancels the load offset, needs no per-car setup, and starts a fresh window after every gear change.\n\nThe cut also deepens with the size of the excess, down to 0.05 in Normal. A single fixed multiplier (0.25) was measured holding for ten seconds with the tyres still lit, which read in the car as being strangled rather than helped. Sport keeps its configured cut as a floor, so it stays the looser setting.\n\n## Dashboard lamps\n\nThe TC and SC chips now double as warning lights: dim while armed, bright amber and flashing while that assist is correcting the car. Default and Off never light. The lamp holds for 250 ms after the last frame it cut, so a pulsing intervention reads as one event.\n\n## Settings tooltips\n\nEvery row in the F11 menu explains itself in a box under the panel, so `TC cut Normal` or `Brake bias` no longer needs the README open on a second monitor.\n\n## Fixed\n\n- On foot, the pad can only open and close the menu. The driving bindings were already gated on being in a car, but the menu's d-pad was not, so walking around with the menu open cou"
+      }
+    }
+  ]
+}

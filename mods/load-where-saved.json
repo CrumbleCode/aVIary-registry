@@ -1,0 +1,63 @@
+{
+  "schema": 1,
+  "id": "load-where-saved",
+  "name": "Load Where Saved",
+  "author": "utachiwana",
+  "homepage": "https://github.com/utachiwana/gta6-load-where-saved",
+  "license": "MIT",
+  "kind": "mod",
+  "category": [
+    "gameplay"
+  ],
+  "summary": {
+    "en": "Save anywhere and load right there, with your vehicles, weapons, boosts, time and weather.",
+    "nl": "Sla overal op en laad precies daar, met je voertuigen, wapens, boosts, tijd en weer."
+  },
+  "description": {},
+  "how_to_use": {
+    "en": "Save as usual; loading puts you back where you saved. Health, vehicles and the rest only come back in saves made with the mod.",
+    "nl": "Sla op zoals altijd; laden zet je terug waar je opsloeg. Gezondheid, voertuigen en de rest komen alleen terug in saves die met de mod gemaakt zijn."
+  },
+  "images": [],
+  "claims": {
+    "files": [],
+    "hotkeys": []
+  },
+  "requires": [
+    {
+      "id": "vise",
+      "min": "0.9.1"
+    }
+  ],
+  "conflicts": [],
+  "versions": [
+    {
+      "version": "1.1.0",
+      "released": "2026-12-21",
+      "asset": {
+        "url": "https://github.com/utachiwana/gta6-load-where-saved/releases/download/v1.1.0/load-where-saved-v1.1.0.zip",
+        "sha256": "7e2cf6e1d6f5a8e0a69c0f4dcd9adeb023851e25cf9257de5090bd72ee26a9a7",
+        "size": 92507
+      },
+      "builds": {
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "plugins/load-where-saved.asi",
+          "to": "{exe}/plugins/"
+        },
+        {
+          "from": "plugins/load-where-saved.ini",
+          "to": "{exe}/plugins/"
+        }
+      ],
+      "keep_on_update": [
+        "{exe}/plugins/load-where-saved.ini"
+      ],
+      "changelog": {
+        "en": "## GTA VI Load Where Saved 1.1.0\n\n**Save anywhere. Load right there.** Load Where Saved makes loading in GTA VI work the way it does in other games. Same spot, same vehicle, same weapons, same boosts.\n\n**Needs:** GTA VI build **1.0.2.1** on **VODKA**, and **[VISE](https://github.com/letilav0/VISE/releases/latest) 0.9.1 or newer**.\n\n### What it does\n- You load where and how you saved, from a manual save, an autosave or a story save.\n- Weapons and items stay on you.\n- Health, armour, boosts, the weapon in your hands, the map waypoint, time of day and weather are as you left them.\n- Your vehicles are where you parked them, dents and all. The stolen ones you used are still there.\n- Saved in a boat or mid-air, you carry on from there.\n- Every part has its own on/off switch in `load-where-saved.ini`.\n- Saves stay normal and work without the mod.\n\n### Install\n1. Install/update VISE (VODKA launcher: **Mods → VISE**).\n2. Close the game, extract `load-where-saved-v1.1.0.zip` into the VODKA folder (next to `vodka.exe`).\n3. Start the game and look for `load where saved 1.1.0: ready` in `vise.log`.\n4. Make a new save once so it stores the extras.\n\nFull guide: [README](https://github.com/utachiwana/gta6-load-where-saved#readme) ([по-русски](https://github.com/utachiwana/gta6-load-where-saved/blob/main/README.ru.md)). Problems: open an issue and attach the `load where saved` lines of `vise.log`.\n\nSHA-256 of the ZIP is in `SHA256SUMS.txt`.\n\n<sub>Unofficial fan mod. Not affiliated with, endorsed by or sponsored by Rockstar Games or Take-Two Interactive. \"Grand Theft Auto\" and \"GTA\" are trademarks of their respective owners. No game files are included.</sub>\n"
+      }
+    }
+  ]
+}

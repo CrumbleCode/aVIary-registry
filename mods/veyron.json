@@ -1,0 +1,63 @@
+{
+  "schema": 1,
+  "id": "veyron",
+  "name": "Veyron",
+  "author": "itzdaimy",
+  "homepage": "https://github.com/itzdaimy/Veyron",
+  "license": "MIT",
+  "kind": "mod",
+  "category": [
+    "menus"
+  ],
+  "summary": {
+    "en": "A mod menu made to look like the game's own menus.",
+    "nl": "Een modmenu dat eruitziet als de menu's van het spel zelf."
+  },
+  "description": {},
+  "how_to_use": {
+    "en": "Load story mode and press F3.",
+    "nl": "Laad de verhaalmodus en druk op F3."
+  },
+  "images": [
+    "https://raw.githubusercontent.com/itzdaimy/Veyron/main/assets/screenshots/home.png",
+    "https://raw.githubusercontent.com/itzdaimy/Veyron/main/assets/screenshots/player.png",
+    "https://raw.githubusercontent.com/itzdaimy/Veyron/main/assets/screenshots/teleport.png"
+  ],
+  "claims": {
+    "files": [],
+    "hotkeys": [
+      "F3"
+    ]
+  },
+  "requires": [
+    {
+      "id": "vise"
+    }
+  ],
+  "conflicts": [],
+  "versions": [
+    {
+      "version": "0.4.3",
+      "released": "2026-12-21",
+      "asset": {
+        "url": "https://github.com/itzdaimy/Veyron/releases/download/v0.4.3/Veyron-0.4.3-windows-x64.zip",
+        "sha256": "eb3a347c7caa8cf42f6abaa3c3f95e89cd2a573a9a210edf19837a2b791b958e",
+        "size": 204966
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "Veyron.asi",
+          "to": "{exe}/plugins/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "### Added\n\n- Vehicle → Spawn vehicle spawns any of 329 cars in front of you. Browse 25 classes, search by name, pin favorites, or respawn one of your last 10 cars from Recent.\n- Spawn options: Warp in, Delete previous, Unlocked & ready and Remove tracker. All four are on by default and saved in `Veyron.ini` with your favorites and recent cars.\n- Vehicle → Wash vehicle.\n- Pin a car with F or the left face button (Square, X).\n\n### Changed\n\n- The menu is now a nested page tree. Back returns to the page you came from, and deeper pages show their path above the title.\n- Restore defaults also turns all spawn options back on. Favorites and recent cars stay.\n- Built against the VISE 0.9.5 SDK. ABI 1.10 is unchanged.\n\n## Install\n\n1. Download `Veyron-0.4.3-windows-x64.zip` and extract it.\n2. Close the game, then copy `Veyron.asi` into your VISE `plugins` folder.\n3. Start story mode and press **F3** to open the menu.\n\nTo update, replace `Veyron.asi` and keep `Veyron.ini`. See the [installation guide](https://github.com/itzdaimy/Veyron/blob/v0.4.3/documentation/installation.md) for requirements and removal.\n\n## SHA-256\n\n```text\neb3a347c7caa8cf42f6abaa3c3f95e89cd2a573a9a210edf19837a2b791b958e  Veyron-0.4.3-windows-x64.zip\n202e01c3d768db5a1c2cc50f844ebc4adf88fb8083df60d8efd46e17c35853a1  Veyron.asi\n```\n"
+      }
+    }
+  ]
+}
