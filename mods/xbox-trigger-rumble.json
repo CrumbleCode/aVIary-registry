@@ -1,0 +1,58 @@
+{
+  "schema": 1,
+  "id": "xbox-trigger-rumble",
+  "name": "Xbox Trigger Rumble",
+  "author": "SkullboyNL",
+  "homepage": "https://github.com/SkullboyNL/LMB-Xbox-trigger-vibration",
+  "license": "GPL-3.0",
+  "kind": "mod",
+  "category": [
+    "vehicles"
+  ],
+  "summary": {
+    "en": "Grip rumble and vehicle feedback through the impulse triggers of an Xbox Series controller.",
+    "nl": "Trillingen bij grip en voertuigfeedback via de impulse triggers van een Xbox Series-controller."
+  },
+  "description": {},
+  "how_to_use": {
+    "en": "Drive and brake to feel the left trigger. Tune the motors in XboxRumble.ini while playing. Only for LarpMoreBetter 0.7.0 Hotfix 2 (Zen 5 exe).",
+    "nl": "Rij en rem om de linkertrigger te voelen. Stel de motoren tijdens het spelen bij in XboxRumble.ini. Alleen voor LarpMoreBetter 0.7.0 Hotfix 2 (Zen 5-exe)."
+  },
+  "images": [],
+  "claims": {
+    "files": [],
+    "hotkeys": []
+  },
+  "requires": [],
+  "conflicts": [],
+  "versions": [
+    {
+      "version": "0.8.1-LMB",
+      "released": "2026-12-21",
+      "asset": {
+        "url": "https://github.com/SkullboyNL/LMB-Xbox-trigger-vibration/releases/download/0.8.1-LMB/XboxRumble-v0.8.1-win64-LMB.zip",
+        "sha256": "44d30e158efedef98631b6c90537672b8a4138510644bb5978ede0a1e9ed30ce",
+        "size": 153737
+      },
+      "builds": {
+        "larp-more-better": "untested"
+      },
+      "install": [
+        {
+          "from": "mods/xbox_rumble.dll",
+          "to": "{mods}/"
+        },
+        {
+          "from": "mods/XboxRumble.ini",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [
+        "{mods}/XboxRumble.ini"
+      ],
+      "changelog": {
+        "en": "### **Updated version compatible with LMB V0.8.0 and V0.8.1**\r\n\r\n\r\n1. Download **XboxRumble-v0.8.1-win64-LMB.zip** from Releases. The source archive requires a build.\r\n2. Close the game and launcher. Move any older XboxRumble DLL outside the mods folder and back up your INI.\r\n3. Copy the contents of the ZIP’s **mods** directory into the **mods** directory beside **larp-launcher.exe**. Keep your existing INI if you have already tuned it.\r\n4. Launch LarpMoreBetter normally, drive a vehicle and brake. Check **logs/XboxRumble.log** for controller and vehicle status.\r\n5. Fine tune the feedback in the XboxRumble.ini\r\n\r\n~~~text\r\nLarpMoreBetter/\r\n├── larp-launcher.exe\r\n├── bin/SDL3.dll\r\n└── mods/\r\n    ├── xbox_rumble.dll\r\n    └── XboxRumble.ini\r\n~~~"
+      }
+    }
+  ]
+}

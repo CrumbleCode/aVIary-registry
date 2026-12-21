@@ -1,0 +1,63 @@
+{
+  "schema": 1,
+  "id": "first-person-camera-control",
+  "name": "First Person Camera Control",
+  "author": "albert79711",
+  "homepage": "https://github.com/albert79711/first-person-camera-control",
+  "license": "GPL-3.0",
+  "kind": "mod",
+  "category": [
+    "camera"
+  ],
+  "summary": {
+    "en": "Turns on the game's hidden first-person view, with a menu to set field of view and camera behaviour.",
+    "nl": "Zet het verborgen first-person-beeld van het spel aan, met een menu voor gezichtsveld en camera-gedrag."
+  },
+  "description": {},
+  "how_to_use": {
+    "en": "Tap F3 to switch first person on or off. Hold F3 for half a second to open the camera menu.",
+    "nl": "Tik op F3 om first person aan of uit te zetten. Houd F3 een halve seconde ingedrukt voor het cameramenu."
+  },
+  "images": [
+    "https://raw.githubusercontent.com/albert79711/first-person-camera-control/main/screenshot.png"
+  ],
+  "claims": {
+    "files": [],
+    "hotkeys": [
+      "F3"
+    ]
+  },
+  "requires": [
+    {
+      "id": "vise"
+    }
+  ],
+  "conflicts": [],
+  "versions": [
+    {
+      "version": "0.8.1",
+      "released": "2026-12-21",
+      "asset": {
+        "url": "https://github.com/albert79711/first-person-camera-control/releases/download/0.8.1/first-person-camera-control-0.8.1-windows-x64.zip",
+        "sha256": "ced6a0454c7d5dcb50e9fd28bee71ab06b1d1657ad9e9c5698a99ebe1749fbde",
+        "size": 196455
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "plugins/first-person-camera-control.asi",
+          "to": "{exe}/plugins/"
+        }
+      ],
+      "keep_on_update": [
+        "{exe}/plugins/first-person-camera-control/first-person-camera-control.ini"
+      ],
+      "changelog": {
+        "en": "# First Person Camera Control 0.8.1\r\n\r\nThis patch release fixes the release package layout after the first VISE-based 0.8.0 release.\r\nThe mod was renamed from the older standalone build to **First Person Camera Control**.\r\n\r\n## What's changed in 0.8.1\r\n\r\n- The release zip now contains only `plugins/first-person-camera-control.asi` as a drop-in VISE\r\n  plugin layout.\r\n- Removed the duplicate standalone `.asi` release asset; `SHA256SUMS.txt` covers the release zip.\r\n\r\n## Features from 0.8.0\r\n\r\n- Native VISE plugin: `first-person-camera-control.asi`.\r\n- Uses VISE function hooks, keyboard events, logging and the HUD overlay instead of a separate\r\n  GDI window or proxy DLL.\r\n- Full camera menu: hold **F3** to open it, tap **F3** to toggle the view.\r\n- Field of view multiplier, with separate on-foot and vehicle deltas.\r\n- Look down/up limits for on-foot and vehicle views, with page-specific reset.\r\n- Optional head follow with adjustable forward/up offsets and smoothing rate.\r\n- Horizon leniency and shoulder swing controls.\r\n- Per-view settings for FOV, head offsets, leniency and swing.\r\n- Settings moved to:\r\n  `plugins/first-person-camera-control/first-person-camera-control.ini`.\r\n  An older `first-person.ini` beside the plugin is migrated automatically on first run.\r\n- Clean, larger HUD menu text using VISE's `draw_text_px` when available.\r\n- Cross-platform build/test helper (`scripts/build.py`) and GitHub Actions CI.\r\n\r\n## Install\r\n\r\n1. Download `first-person-camera-control-0.8.1-windows-x64.zip`.\r\n2. Extract it into the runner's root folder. The zip contains only\r\n   `plugins/first-person-camera-control.asi`, so the plugin lands in the right place.\r\n3. Start the game and load a save.\r\n4. Tap **F3** to toggle first person. Hold **F3** for about half a second to open the camera menu.\r\n\r\n## Requirements\r\n\r\n- The title build **1.0.2.1** (PE timestamp `1794606036`).\r\n- Windows x64.\r\n- VISE with the in-game overlay enabled.\r\n\r\n## Checksums\r\n\r\n`SHA256SUMS.txt` is included wit"
+      }
+    }
+  ]
+}

@@ -1,0 +1,66 @@
+{
+  "schema": 1,
+  "id": "vice-shift",
+  "name": "Vice Shift",
+  "author": "Claus-GS",
+  "homepage": "https://github.com/Claus-GS/ViceShift",
+  "license": "MIT",
+  "kind": "mod",
+  "category": [
+    "vehicles"
+  ],
+  "summary": {
+    "en": "Forza-style manual gearbox with clutch, rev limiter and a drift chase camera, with race and drift modes.",
+    "nl": "Handgeschakelde versnellingsbak zoals in Forza, met koppeling, toerenbegrenzer en een driftcamera, met race- en driftmodus."
+  },
+  "description": {},
+  "how_to_use": {
+    "en": "Circle shifts up, Square shifts down, L1 can be the clutch. F12 opens the menu. On VODKA with a DualSense, set the PlayStation controller input to SDL.",
+    "nl": "Cirkel schakelt op, Vierkant schakelt terug, L1 kan de koppeling zijn. F12 opent het menu. Op VODKA met een DualSense: zet de PlayStation-controllerinvoer op SDL."
+  },
+  "images": [],
+  "claims": {
+    "files": [],
+    "hotkeys": [
+      "F12"
+    ]
+  },
+  "requires": [
+    {
+      "id": "vicehook",
+      "min": "0.24.0"
+    }
+  ],
+  "conflicts": [],
+  "versions": [
+    {
+      "version": "1.4.0",
+      "released": "2026-12-20",
+      "asset": {
+        "url": "https://github.com/Claus-GS/ViceShift/releases/download/v1.4.0/ViceShift-1.4.0.zip",
+        "sha256": "248e29e5140ce385afcf36cd89dbdbeffd21e55f0aceea98b5196589435a46d6",
+        "size": 62215
+      },
+      "builds": {
+        "vodka": "untested",
+        "larpcity": "untested",
+        "victory": "untested",
+        "darner": "untested"
+      },
+      "install": [
+        {
+          "from": "asi/ViceShift.asi",
+          "to": "{mods}/"
+        },
+        {
+          "from": "scripts/vice-shift/**",
+          "to": "{mods}/scripts/vice-shift/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "\n**Manual Gears is now Vice Shift.** The plugin is `ViceShift.asi` and the Lua mod lives in `scripts\\vice-shift`. From\nan older Manual Gears install, take out `ManualGears.asi` and `scripts\\manual-gears` first, and copy\n`scripts\\manual-gears\\store.json` into `scripts\\vice-shift` to keep your menu settings.\n\n**Testers and contributors wanted.** Drive it in your cars and say how it feels, or send a pull request: see\n*Help wanted* in the README. The goal is full simulator support (wheels, pedals, shifters, force feedback).\n\n- **Race mode** (menu, or `race = true`): for grip driving. No extra pull in low gears, wheelspin that reaches the\n  limiter gains no more speed (without braking the car), and the game's own camera: the drift camera is for drift\n  mode only.\n- **In drift mode a slide no longer pulls the limiter down.** The revs still run ahead of the road speed in a slide,\n  so the limiter shows and buzzes sooner, but its cap stays at the gear's top speed, so the rear wheels keep spinning\n  instead of the drift dying on the limiter.\n- **A clutch**, off unless turned on (menu, or `clutch = true`), on L1 like Forza's (`pad_clutch`; `key_clutch` for\n  a keyboard). Held, the engine is out of gear: no drive (the car coasts), the revs follow the throttle up to the\n  limiter, and a shift is instant. Let out with the revs above the wheels', it kicks: a moment of extra power,\n  stronger the bigger the gap (`clutch_kick`). L1 is kept from the game while the clutch is on.\n- **The pad tells you when to shift** (`limiter_buzz`): a firm tap as the needle reaches the shift point, then\n  full-strength pulses, on and off, while you're on the limiter with the throttle in.\n- **Engine braking is off the menu.** GTA VI's speed cap stops a car's drive but doesn't slow it, so off the throttle\n  it did little; it stays in `config.lua` as an experiment.\n- **Working the menu with a pad no longer reaches the game.** While the F12 menu is open the d-pad and the face\n  buttons steer it but are "
+      }
+    }
+  ]
+}

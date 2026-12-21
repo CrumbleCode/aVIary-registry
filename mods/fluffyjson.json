@@ -1,0 +1,68 @@
+{
+  "schema": 1,
+  "id": "fluffyjson",
+  "name": "FluffyJSON",
+  "author": "Desharmonie258",
+  "homepage": "https://github.com/Desharmonie258/FluffyJSON",
+  "license": "MIT",
+  "kind": "mod",
+  "category": [
+    "characters"
+  ],
+  "summary": {
+    "en": "Jason's Body Hair menu at the safehouse mirror gets 5 levels instead of 2.",
+    "nl": "Het lichaamshaar-menu van Jason bij de spiegel in het safehouse krijgt 5 niveaus in plaats van 2."
+  },
+  "description": {},
+  "how_to_use": {
+    "en": "Go to the bathroom mirror in a safehouse as Jason and open Body Hair.",
+    "nl": "Ga als Jason naar de badkamerspiegel in een safehouse en open Lichaamshaar."
+  },
+  "images": [
+    "https://raw.githubusercontent.com/Desharmonie258/FluffyJSON/main/assets/preview-1.jpg",
+    "https://raw.githubusercontent.com/Desharmonie258/FluffyJSON/main/assets/preview-2.jpg",
+    "https://raw.githubusercontent.com/Desharmonie258/FluffyJSON/main/assets/preview-3.jpg"
+  ],
+  "claims": {
+    "files": [],
+    "hotkeys": []
+  },
+  "requires": [
+    {
+      "id": "vise",
+      "min": "0.9.5"
+    },
+    {
+      "id": "kerosene"
+    }
+  ],
+  "conflicts": [],
+  "versions": [
+    {
+      "version": "1.0.1",
+      "released": "2026-12-21",
+      "asset": {
+        "url": "https://github.com/Desharmonie258/FluffyJSON/releases/download/v1.0.1/FluffyJSON-v1.0.1.zip",
+        "sha256": "a28ee64b40e5ad6e2fa07d306c39f4eda8f40a1b5547eac720a5eb051bdc99ee",
+        "size": 423410
+      },
+      "builds": {
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "mods/FluffyJSON.asi",
+          "to": "{mods}/"
+        },
+        {
+          "from": "scripts/fluffyjson_bodyhair.luau",
+          "to": "{exe}/scripts/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "## What's New in v1.0.1\n\n- **Reliable 5-tier mirror switching**: Fixed intermittent switching and stale \"Applied\" states when switching between Tiers 1–5 in any order without exiting the mirror.\n- **Exclusive \"Applied\" state**: Inactive tiers (including vanilla Tiers 1/2 and previously selected custom tiers) now immediately uncheck when another tier is applied, keeping the Apply button available on all 4 non-active tiers.\n- **No hover-preview false grants**: Replaced component polling in \fluffyjson_bodyhair.luau with direct IPC from FluffyJSON.asi so hovering over Tiers 3–5 never prematurely grants items or hides the Apply button.\n- **Vanilla Tier 2 layering**: Tiers 3, 4, and 5 now explicitly layer vanilla Tier 2 (**Hairy Chest**) underneath their full-body, armpit, leg, and genital hair pieces.\n- **Smoother menu responsiveness**: Removed background preview polling and added burst-scan suppression on mirror open so vanilla Tier 1 ↔ 2 remains completely native and lag-free.\n\n### Installation\nExtract the zip directly into your **VODKA root folder** (mods/FluffyJSON.asi and scripts/fluffyjson_bodyhair.luau). Requires **VISE 0.9.5+**, **ViceHook**, and **Kerosene**."
+      }
+    }
+  ]
+}
