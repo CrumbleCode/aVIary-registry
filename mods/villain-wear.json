@@ -1,0 +1,70 @@
+{
+  "schema": 1,
+  "id": "villain-wear",
+  "name": "Villain Wear",
+  "author": "Villain-GH",
+  "homepage": "https://github.com/Villain-GH/Villain-Wear",
+  "license": "GPL-3.0",
+  "kind": "mod",
+  "category": [
+    "characters"
+  ],
+  "summary": {
+    "en": "A character studio you open anywhere: clothes, hair, face, body, makeup, tattoos and fursuits on a live preview.",
+    "nl": "Een karakterstudio die je overal opent: kleding, haar, gezicht, lichaam, make-up, tatoeages en fursuits op een live voorbeeld."
+  },
+  "description": {},
+  "how_to_use": {
+    "en": "Press F3 (controller: hold RB, then D-pad Left) to open or close it. Hover a card to preview, click to keep, then press Wear. Without the optional HD card pictures it shows plain cards.",
+    "nl": "Druk op F3 (controller: houd RB vast en druk op D-pad links) om hem te openen of te sluiten. Wijs een kaart aan voor een voorbeeld, klik om te houden en druk dan op Wear. Zonder het optionele pakket met HD-kaartfoto's toont hij eenvoudige kaarten."
+  },
+  "images": [
+    "https://raw.githubusercontent.com/Villain-GH/Villain-Wear/main/demos/demo-characters-and-random.gif",
+    "https://raw.githubusercontent.com/Villain-GH/Villain-Wear/main/demos/demo-face-hair-makeup.gif",
+    "https://raw.githubusercontent.com/Villain-GH/Villain-Wear/main/demos/demo-clothing.gif",
+    "https://raw.githubusercontent.com/Villain-GH/Villain-Wear/main/demos/demo-headwear-and-tattoos.gif"
+  ],
+  "claims": {
+    "files": [],
+    "hotkeys": [
+      "F3"
+    ]
+  },
+  "requires": [],
+  "conflicts": [],
+  "versions": [
+    {
+      "version": "0.2.1",
+      "released": "2026-12-17",
+      "asset": {
+        "url": "https://github.com/Villain-GH/Villain-Wear/releases/download/v0.2.1/Villain-Wear-v0.2.1.zip",
+        "sha256": "49fe191b418f88c2d78cd62ba502a7bef1c942c3a148c297932e0ac8fc6deb4c",
+        "size": 6640230
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "villain-wear.dll",
+          "to": "{mods}/"
+        },
+        {
+          "from": "villain-wear-meshpatch-fur/**",
+          "to": "{mods}/villain-wear-meshpatch-fur/"
+        },
+        {
+          "from": "villain-wear-render.txt",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [
+        "{mods}/villain-wear-render.txt"
+      ],
+      "changelog": {
+        "en": "## Villain Wear v0.2.1 (Windows)\n\n### Fixes from live testing\n- HD fursuit fit on both bodies. The fur remesh folder (`villain-wear-meshpatch-fur`) now ships in the zip and `install.bat` copies it next to the DLL.\n- Random keeps the modesty guard: Random no longer rolls a nude or partly nude look.\n- Garment Dye and card fixes.\n\n### Install\n1. Close the game.\n2. Extract the zip anywhere and run `install.bat`.\n3. Optional: run `download-assets.bat` for the card images.\n\nUpgrading from v0.2.0: run the new `install.bat`; it replaces the DLL and adds the fur folder.\n\nCheck downloads against `SHA256SUMS.txt`.\n\n\n### Linux (PengVIn) drop-in update\n`Villain-Wear-v0.2.1-PengVIn.tar.gz` replaces the Villain Wear that PengVIn builds from its own source with v0.2.1. Saved looks and settings are kept, and PengVIn updates leave it alone.\n\nNeeds PengVIn with native mod support, an x86-64-v2 CPU and glibc 2.35 or newer (Ubuntu 22.04, Fedora 36, Arch and newer).\n\n1. Close the title.\n2. `tar xzf Villain-Wear-v0.2.1-PengVIn.tar.gz && cd Villain-Wear-v0.2.1-PengVIn && ./install.sh`\n   (it uses `title.mods` from `~/.config/PengVIn/config.toml`, or `~/.local/share/PengVIn/mods`; pass a folder to pick another: `./install.sh /path/to/mods`)\n3. In the PengVIn Launcher's **Mods** tab, switch Villain Wear on if it is not on yet.\n\nManual install and uninstall steps are in `INSTALL.txt` inside the archive.\n\n\n\n### Optional NSFWear add-on\nGet it from **[NSFWear](https://github.com/Villain-GH/NSFWear)**.\n\n\n\n### Source code\nTwo source archives are attached, one per system. Check them against `SHA256SUMS-source.txt`.\n\n- **`villain-wear-0.2.1-linux-source.tar.gz`**: source of `libvillain_wear.so` in the PengVIn tarball, taken from the commit the binary was built from. Rebuilt in the original build directory, that commit gives a byte-identical `.so`.\n- **`villain-wear-0.2.1-windows-source-build-verified-snapshot.tar.gz`**: source of `villain-wear.dll`. This is a build-verified source snapshot, not an a"
+      }
+    }
+  ]
+}
