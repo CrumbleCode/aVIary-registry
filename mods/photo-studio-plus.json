@@ -39,8 +39,8 @@
         "size": 234076
       },
       "builds": {
-        "vodka": "untested",
-        "larpcity": "untested"
+        "larpcity": "untested",
+        "vodka": "untested"
       },
       "install": [
         {
@@ -53,6 +53,31 @@
       ],
       "changelog": {
         "en": "## Photo Studio PLUS v0.2.0\n\n**New**\n- Series S support: the world pool size now follows the console profile. Series S keeps the game's own size (doubling it crashed at the login slideshow); full-budget profiles (Series X / PS5 Pro) still get 2x.\n- Override in `PhotoStudioPlus.ini`: `[pools]` `world_pool_percent` (0 = auto, default; 100â€“500 = that percent of the stock size).\n- Save as **RAW only**: writes just the DNG, with no PNG/JPG next to it.\n\n**Since v0.1.0**\n- L3 = Autofocus (replaces photo mode's camera reset, moves the Focus Distance slider)\n- Shutter speeds from 1/8000 s to 8 s\n- Studio camera trigger zoom across 1â€“130Â°, with depth of field that uses the right lens\n- Requires VISE (README: tested with VISE 0.8)\n\n**Install:** unzip, then run `Install-PhotoStudioPlus.cmd` (VISE must already be installed).\n"
+      }
+    },
+    {
+      "version": "0.1.0",
+      "released": "2026-12-17",
+      "asset": {
+        "url": "https://git.gtahub.st/durg/Photo-Studio-PLUS/releases/download/v0.1.0/PhotoStudioPlus-v0.1.0.zip",
+        "sha256": "97a1f4a2d5b7fd247a7f34d2aa575b8849d66b94ae19ef651304a36bfe3a7651",
+        "size": 226915
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "PhotoStudioPlus.asi",
+          "to": "{exe}/plugins/"
+        }
+      ],
+      "keep_on_update": [
+        "{exe}/plugins/PhotoStudioPlus.ini"
+      ],
+      "changelog": {
+        "en": "First release of the ground-up rewrite.\r\n\r\n**Install:** you need VISE in your runner first. Download `PhotoStudioPlus-v0.1.0.zip`, extract it, and run `Install-PhotoStudioPlus.cmd`. Full steps, controls and caveats are in the [README](https://git.gtahub.st/durg/Photo-Studio-PLUS#readme).\r\n\r\n**What's in it**\r\n- Long exposures that run the world for the exposure time, on foot and in vehicles, with smooth light trails\r\n- Follow player: the camera rides along during a long exposure\r\n- Super resolution up to 4x for stills\r\n- Free Studio camera and a lockable shot camera\r\n- PNG, JPG and RAW (DNG) output, with the shot settings stored in each PNG/JPG\r\n- All options live at the bottom of photo mode'"
       }
     }
   ]

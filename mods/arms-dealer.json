@@ -118,6 +118,28 @@
       "changelog": {
         "en": "## What's new\r\n- Stashes: trailer, storage unit, house, warehouse\r\n- New losses: arrested = all weapons you carry, killed = half. Carry limit by level: 50 / 75 / 100 / 125\r\n- Dirty cop to clear your wanted stars\r\n- English and Spanish translations (auto from the game language)\r\n- Heist bag worn like the game's own bag\r\n- New weapon prices, rebalanced heists\r\n\r\n## Install\r\nCopy the `scripts` folder from the zip into your VODKA folder (next to `vodka.exe`). See the README for details."
       }
+    },
+    {
+      "version": "2.33",
+      "released": "2026-12-20",
+      "asset": {
+        "url": "https://github.com/TUE-HOT/gta6-arms-dealer-mod/releases/download/2.33/vente_armes_2.33.zip",
+        "sha256": "f2c8dec6b49c50ab5a3d6ecd1d7cf886f602e9c130741af7d5dcb615928496cc",
+        "size": 4654618
+      },
+      "builds": {
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "scripts/**",
+          "to": "{exe}/scripts/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "Indépendant Money safe."
+      }
     }
   ]
 }

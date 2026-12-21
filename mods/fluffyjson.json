@@ -63,6 +63,32 @@
       "changelog": {
         "en": "## What's New in v1.0.1\n\n- **Reliable 5-tier mirror switching**: Fixed intermittent switching and stale \"Applied\" states when switching between Tiers 1–5 in any order without exiting the mirror.\n- **Exclusive \"Applied\" state**: Inactive tiers (including vanilla Tiers 1/2 and previously selected custom tiers) now immediately uncheck when another tier is applied, keeping the Apply button available on all 4 non-active tiers.\n- **No hover-preview false grants**: Replaced component polling in \fluffyjson_bodyhair.luau with direct IPC from FluffyJSON.asi so hovering over Tiers 3–5 never prematurely grants items or hides the Apply button.\n- **Vanilla Tier 2 layering**: Tiers 3, 4, and 5 now explicitly layer vanilla Tier 2 (**Hairy Chest**) underneath their full-body, armpit, leg, and genital hair pieces.\n- **Smoother menu responsiveness**: Removed background preview polling and added burst-scan suppression on mirror open so vanilla Tier 1 ↔ 2 remains completely native and lag-free.\n\n### Installation\nExtract the zip directly into your **VODKA root folder** (mods/FluffyJSON.asi and scripts/fluffyjson_bodyhair.luau). Requires **VISE 0.9.5+**, **ViceHook**, and **Kerosene**."
       }
+    },
+    {
+      "version": "1.0.0",
+      "released": "2026-12-21",
+      "asset": {
+        "url": "https://github.com/Desharmonie258/FluffyJSON/releases/download/v1.0.0/FluffyJSON-v1.0.0.zip",
+        "sha256": "1621c3ac23029489f58818326cf80e7814d86075574469fd66b601c3bfca36c7",
+        "size": 159910
+      },
+      "builds": {
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "mods/FluffyJSON.asi",
+          "to": "{mods}/"
+        },
+        {
+          "from": "scripts/fluffyjson_bodyhair.luau",
+          "to": "{exe}/scripts/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "# Changelog\n\nAll notable changes to **FluffyJSON** will be documented in this file.\n\n## [1.0.0] - 2026-12-21\n\n### Initial Release\n- Expanded Jason's native safehouse bathroom mirror **Body Hair** menu from 2 vanilla tiers to **5 tiers** (memory-only, no game files modified):\n  - Tier 1 (Vanilla): Shaved Chest / 剃毛胸部\n  - Tier 2 (Vanilla): Hairy Chest / 多毛胸部\n  - Tier 3: **Hairier Chest** / **更多毛胸部** (`bodyhairfull` 007 + `armpithairfull` 000 + `leghairfull` 002 straight-regular + `genitalhairfull` 000)\n  - Tier 4: **Very Hairy Chest** / **甚多毛胸部** (`bodyhairfull` 001 + `armpithairfull` 000 + `leghairfull` 002 straight-regular + `genitalhairfull` 000)\n  - Tier 5: **Illegal Fluff** / **违法毛绒** (`b"
+      }
     }
   ]
 }

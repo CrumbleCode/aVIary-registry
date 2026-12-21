@@ -239,6 +239,29 @@
       "changelog": {
         "en": "New\n- The Ober Driver app opens anywhere. A shift still starts at the wheel of the car you want to drive.\n- Livelier fares, with a little more small talk.\n- Fares lose patience when you keep them waiting.\n\nChanges\n- Better offers: loading a save no longer brings up the same ones every time.\n- More room on foot while a fare is aboard.\n- 1,372 points: removed unneeded ones and made others easier to reach.\n\nFixes\n- Loading a save during a shift.\n- Fares on their way to the door.\n\nNeeds VISE 0.9.0 or newer from [letilav0/VISE](https://github.com/letilav0/VISE/releases/latest).\n\nInstall: copy the `scripts` folder over VISE's `scripts` folder.\n"
       }
+    },
+    {
+      "version": "0.5.1",
+      "released": "2026-12-21",
+      "asset": {
+        "url": "https://github.com/armaku-mods/OberDriver/releases/download/v0.5.1/OberDriver-0.5.1.zip",
+        "sha256": "34891e41ebd03c48988d7ab3872411c993fea46d1c62acd00728af5b67ef1209",
+        "size": 1469893
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "scripts/**",
+          "to": "{exe}/scripts/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "New\n- The app's Winning Streak card is now your average speed. It counts every finished ride from the moment the fare sits to the stop, waiting at lights included.\n\nFixes\n- Fares only use real, free seats. Without one no shift starts, and a running shift ends.\n- A fare who reaches your car while you refuel waits at the door and gets in afterwards.\n- Accepting a ride is no longer overridden by other prompts, such as eating.\n- The app could stay on the phone over another screen.\n- The app's splash screen is shorter and takes no input while it shows.\n- The driver thanks only for a real tip.\n\nNeeds VISE 0.9.5 or newer from [letilav0/VISE](https://github.com/letilav0/VISE/releases/latest).\n\nInsta"
+      }
     }
   ]
 }

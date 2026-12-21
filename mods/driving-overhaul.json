@@ -40,8 +40,8 @@
         "size": 217073
       },
       "builds": {
-        "vodka": "untested",
-        "larpcity": "untested"
+        "larpcity": "untested",
+        "vodka": "untested"
       },
       "install": [
         {
@@ -52,6 +52,98 @@
       "keep_on_update": [],
       "changelog": {
         "en": "Traction control now works at speed, the assists show themselves on the HUD, and every settings row explains itself.\n\n## Traction control that actually cuts at speed\n\nThe old cut keyed on `_GET_VEHICLE_WHEEL_TRACTION`, which returns a constant 1.0 on game build 1.0.2.1 (measured over a 1,198-sample log). So above the launch limiter traction control did nothing, which is why a powerful car could spin its tyres at 200 km/h with TC set to Normal.\n\nThe rpm-to-road-speed ratio is not a fix either: at full throttle it sits 11-27% above the same gear's part-throttle ratio, in every gear, because the game's drivetrain takes up slip under load. A reference learned at part throttle flags half a hard drive as wheelspin.\n\nWhat is measured now is how fast the engine gains against how fast the road speed does, over a rolling 400 ms window. With grip they rise together; when the tyres break loose the engine climbs faster. The comparison cancels the load offset, needs no per-car setup, and starts a fresh window after every gear change.\n\nThe cut also deepens with the size of the excess, down to 0.05 in Normal. A single fixed multiplier (0.25) was measured holding for ten seconds with the tyres still lit, which read in the car as being strangled rather than helped. Sport keeps its configured cut as a floor, so it stays the looser setting.\n\n## Dashboard lamps\n\nThe TC and SC chips now double as warning lights: dim while armed, bright amber and flashing while that assist is correcting the car. Default and Off never light. The lamp holds for 250 ms after the last frame it cut, so a pulsing intervention reads as one event.\n\n## Settings tooltips\n\nEvery row in the F11 menu explains itself in a box under the panel, so `TC cut Normal` or `Brake bias` no longer needs the README open on a second monitor.\n\n## Fixed\n\n- On foot, the pad can only open and close the menu. The driving bindings were already gated on being in a car, but the menu's d-pad was not, so walking around with the menu open cou"
+      }
+    },
+    {
+      "version": "0.2.0",
+      "released": "2026-12-20",
+      "asset": {
+        "url": "https://github.com/atef1995/gta6-driving-overhaul/releases/download/v0.2.0/DrivingOverhaul-v0.2.0.zip",
+        "sha256": "61421f1c74850d7544451111407d404cca80c2b93ca23377ea62db9318debb77",
+        "size": 212413
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "DrivingOverhaul.asi",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "Manual shifting on the pad, and the whole F11 menu usable without a keyboard.\n\n## Gearbox\n\n- Upshift / downshift on the pad: **B** up, **X** down, rebindable on the Controls tab.\n- The drive mode is back on **RB**, cycled on press.\n\n## Menu (F11)\n\n- Six tabs: Drive, Assists, Brakes, Display, Controls, System.\n- Works on the pad alone: **B + A** opens and closes it, **A** activates the selected row,\n  the **d-pad** selects (up/down) and changes values (left/right), and\n  **B + d-pad left/right** switches tabs.\n- The bumpers are deliberately unused for the menu: ViceHook can only keep the d-pad, A and B\n  from the game, so a bumper-driven menu action fires the weapon on foot.\n- One action per "
+      }
+    },
+    {
+      "version": "0.1.4",
+      "released": "2026-12-18",
+      "asset": {
+        "url": "https://github.com/atef1995/gta6-driving-overhaul/releases/download/v0.1.4/DrivingOverhaul-v0.1.4.zip",
+        "sha256": "0237c48093e1003ce922420eb38691de54fc11426c06856a86b5be66d3e3aa25",
+        "size": 207342
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "DrivingOverhaul.asi",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "## Patch notes\r\n\r\n### Launch control\r\n- New **Launch control** entry in the **Assists** tab. With it on, hold **LT + RT** at a standstill to hold the engine on the **Launch RPM** (0.40-0.90, default 0.60).\r\n- Release **LT** with RT still held to launch; release RT first and the attempt is cancelled.\r\n- While holding, the mod takes the driver's inputs over: brake and handbrake held, throttle modulated around the target, so the car sits still instead of doing a burnout.\r\n- After the launch, power is trimmed whenever the driven wheels lose traction (until about 16 m/s or until you lift), so the car pulls away without wheelspin.\r\n- HUD shows an `LC` chip (bar layout) and `LC ARMED` / `LC HOLD` /"
+      }
+    },
+    {
+      "version": "0.1.3",
+      "released": "2026-12-18",
+      "asset": {
+        "url": "https://github.com/atef1995/gta6-driving-overhaul/releases/download/v0.1.3/DrivingOverhaul-v0.1.3.zip",
+        "sha256": "f8defc270c93d5b3794993958a9dcf5d70a933950d8bdff07511523e4a76ef86",
+        "size": 198489
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "DrivingOverhaul.asi",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "## Patch notes\n\n### Driving feel\n- Stability control no longer adds a fake lateral grip force; it trims engine power based on slip angle instead.\n- Handbrake now bypasses TC and SC, so the car can rotate and slide on purpose.\n- Traction control ramps power down/up smoothly and only writes the torque multiplier while it is actually cutting.\n- TC/SC are per-mode tunable: **TC cut Normal/Sport** and **SC slip Normal/Sport** in the Assists tab.\n\n### HUD\n- Added a compact **Circular** tachometer style, selectable under **Display → HUD style**.\n- TC and SC status chips show `D`/`N`/`S`/`OFF` with colour coding.\n- Moved both HUD layouts up so they no longer cover bottom-right messages.\n- Refreshed "
+      }
+    },
+    {
+      "version": "0.1.2",
+      "released": "2026-12-17",
+      "asset": {
+        "url": "https://github.com/atef1995/gta6-driving-overhaul/releases/download/v0.1.2/DrivingOverhaul-v0.1.2.zip",
+        "sha256": "0fd1cc4ed4b7a324d4d7272232479aef9fe453303bb98794c433bf6624c19165",
+        "size": 186918
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "DrivingOverhaul.asi",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "## Patch notes\n\n### VISE / telemetry\n- Added a direct vehicle-throttle fallback for VISE installs where the ViceHook `getPadState` bridge is empty.\n- Added startup logging of the bridge and game versions (`bridge 0x... game 0x...`).\n- A missing game base now produces a log line and an in-game notification after 5 seconds instead of silently showing a dead HUD.\n- Added `nativeExists` guards for wheel traction, speed vector, throttle input and camera natives.\n\n### Controls\n- The HUD key is now configurable from F11; default is **F9**.\n- Menu and system keys are rejected while binding, preventing the hood/HUD keys from blocking F11, F12 or menu navigation.\n- Existing `hood_cam_key=189` configs "
       }
     }
   ]

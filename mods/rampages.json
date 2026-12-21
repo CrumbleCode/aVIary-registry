@@ -93,6 +93,38 @@
       "changelog": {
         "en": "The pickup card, stats, timer, results and overhead arrows now hide during pause and map menus. Native map icons remain available. Close the game and replace Rampages.asi beside ViceHook.dll. Keep your existing Rampages.dat and Rampages.ini.\n\nDownload the **win64 ZIP** for offline story mode. [ViceHook](https://github.com/0x000NULL/vicehook) is installed separately. The source archive built successfully and passed automated tests. In-game menu behavior still needs confirmation."
       }
+    },
+    {
+      "version": "1.3.0",
+      "released": "2026-12-20",
+      "asset": {
+        "url": "https://github.com/KingofKFCJamal/Rampages-GTA6/releases/download/1.3.0/Rampages-GTA6-1.3.0-V75-win64.zip",
+        "sha256": "dc8bb547e0b3aa26e86cbb3f1fb20d6fd92fef797db167c7fa33b495129b69e0",
+        "size": 563334
+      },
+      "builds": {
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "Rampages.asi",
+          "to": "{mods}/"
+        },
+        {
+          "from": "Rampages.ini",
+          "to": "{mods}/"
+        },
+        {
+          "from": "Rampages-Gold.wav",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [
+        "{mods}/Rampages.ini"
+      ],
+      "changelog": {
+        "en": "# Rampages GTA6 1.3.0 (V75)\n\n- Gang missions now show moving minimap dots and overhead arrows for visible targets within 20 meters. Vehicle missions keep their existing behavior.\n- The pickup card and local stats float above the skull. The ViceHook HUD shows time, objective progress, the Gold countdown and boundary warnings.\n- Full-width result banners explain failures and show finish times, rewards and Gold replay targets.\n- Gang scoring checks for knockouts and incapacitation while replacements load. A temporary fall alone earns no credit.\n- Preserves V65 saves and existing controls.\n\n## Installation\nDownload the **win64 ZIP** for offline story mode. Install [ViceHook](https://github.com/0"
+      }
     }
   ]
 }

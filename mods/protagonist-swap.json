@@ -49,8 +49,8 @@
         "size": 797512256
       },
       "builds": {
-        "vodka": "untested",
-        "larp-more-better": "untested"
+        "larp-more-better": "untested",
+        "vodka": "untested"
       },
       "install": [
         {
@@ -198,6 +198,31 @@
       "keep_on_update": [],
       "changelog": {
         "en": "## New in alpha 2.3\n\n- **A smaller menu:** about two thirds of the width it was, with smaller names, tucked into the top-left corner so it covers less of the scene. A long help line now wraps onto a second line.\n\n![Lucia playing as Vicki in a story scene, with the alpha 2.3 menu open](https://raw.githubusercontent.com/Sweet-Victory/protagonist-swap-mod/main/images/vicki-story-scene-with-menu-2.3.jpg)\n\n![Lucia as Vicki and Jason as Raul in a park, in gameplay](https://raw.githubusercontent.com/Sweet-Victory/protagonist-swap-mod/main/images/vicki-and-raul-park-gameplay.jpg)\n\nEverything else is as in alpha 2.2. Download `ProtagonistSwapMod-alpha2.3.zip`, unzip the whole thing, and run the insta"
+      }
+    },
+    {
+      "version": "alpha-2.5.1",
+      "released": "2026-12-21",
+      "asset": {
+        "url": "https://github.com/Sweet-Victory/protagonist-swap-mod/releases/download/alpha-2.5.1/protagonist-swap.dll",
+        "sha256": "dce58c733eefcdc06cd5497e305913399b715cfc48e06f8b565f387ed4abad2d",
+        "size": 797512256
+      },
+      "builds": {
+        "larp-more-better": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "protagonist-swap.dll",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [
+        "{mods}/protagonist-swap.ini"
+      ],
+      "changelog": {
+        "en": "**Fixed:** Vicki's voice now works when you start the game from the **VODKA launcher**. Before, the voice couldn't find the game folder and turned itself off (the rest of the mod worked fine). No `game-dir.txt` needed anymore.\r\n\r\nComing from 2.5? Just replace `protagonist-swap.dll` in your `mods` folder."
       }
     }
   ]

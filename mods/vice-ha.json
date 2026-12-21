@@ -131,6 +131,41 @@
       "changelog": {
         "en": "**Download [ViceHA-Setup.exe](https://github.com/dekiller82/ViceHA/releases/latest/download/ViceHA-Setup.exe)** and run it,\nor let your Setup update itself. It opens on one screen that shows what's out of date: click **Update** and you're done.\nRather not run an exe? Take `ViceHA-0.4.1.zip` and copy `ViceHA.asi`, `ViceHA.manifest.ini` and `ViceHook.dll` into your\nmods folder (keep your `ViceHA.ini`).\n\nThen get the **Light effects** blueprint, version 3:\n\n[![Add to Home Assistant](https://my.home-assistant.io/badges/blueprint_import.svg)](https://my.home-assistant.io/redirect/blueprint_import/?blueprint_url=https%3A%2F%2Fgithub.com%2Fdekiller82%2FViceHA%2Fblob%2Fmain%2Fblueprints%2Fautomation"
       }
+    },
+    {
+      "version": "0.4.0",
+      "released": "2026-12-20",
+      "asset": {
+        "url": "https://github.com/dekiller82/ViceHA/releases/download/v0.4.0/ViceHA-0.4.0.zip",
+        "sha256": "a2f73f448d1734d2f5dd1f03e54d45b8b11a93ca6629a19d01d06e6db74b2123",
+        "size": 1232095
+      },
+      "builds": {
+        "darner": "untested",
+        "larpcity": "untested",
+        "victory": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "mods/ViceHA.asi",
+          "to": "{mods}/"
+        },
+        {
+          "from": "mods/ViceHA.ini",
+          "to": "{mods}/"
+        },
+        {
+          "from": "mods/ViceHA.manifest.ini",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [
+        "{mods}/ViceHA.ini"
+      ],
+      "changelog": {
+        "en": "**Download [ViceHA-Setup.exe](https://github.com/dekiller82/ViceHA/releases/latest/download/ViceHA-Setup.exe)** and run it,\nor let your Setup update itself. Then click **Update ViceHA in the game** on the Overview page.\nRather not run an exe? Take `ViceHA-0.4.0.zip` and copy `ViceHA.asi`, `ViceHA.manifest.ini` and `ViceHook.dll` into your\nmods folder (keep your `ViceHA.ini`).\n\nThen get the new **Light effects** blueprint:\n\n[![Add to Home Assistant](https://my.home-assistant.io/badges/blueprint_import.svg)](https://my.home-assistant.io/redirect/blueprint_import/?blueprint_url=https%3A%2F%2Fgithub.com%2Fdekiller82%2FViceHA%2Fblob%2Fmain%2Fblueprints%2Fautomation%2Fviceha%2Flights.yaml)\n\nAlread"
+      }
     }
   ]
 }

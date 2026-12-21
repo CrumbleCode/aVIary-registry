@@ -150,6 +150,29 @@
       "changelog": {
         "en": "Your own garage in Pegassi Tower: 118 parking spots inside the game's own garage system. Story mode only. Part of the ViceGarage suite of plugins.\n\n**Now a VISE plugin.** It needs [VISE](https://github.com/letilav0/VISE/releases), version 0.5.2 or later, and no longer works with ViceHook. Game build 1.0.2.1 only.\n\n**Install:** copy `ViceGarage.asi` from the zip into VISE's `plugins` folder and load your story save.\n\n**Coming from 0.1.1:** delete the old `ViceGarage.asi` from your ViceHook mods folder. Your garage and the cars in it carry over.\n\n**Back up your saves first.** This is an early version, and the garage becomes part of your save. Loading that save later without the mod has not bee"
       }
+    },
+    {
+      "version": "0.4.1",
+      "released": "2026-12-21",
+      "asset": {
+        "url": "https://github.com/vicegarage/vicegarage/releases/download/v0.4.1/ViceGarage-0.4.1.zip",
+        "sha256": "4d466d86515299accdaadde63ba820a866356e7c8f34b3bf00839a9016a6ddcb",
+        "size": 700927
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "ViceGarage.asi",
+          "to": "{exe}/plugins/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "**Ready for Parq as a VISE package.** Parq is moving into VISE's one-folder packages (`packages/vise_parq`). ViceGarage 0.4.0 only looks for it in the `plugins` folder, so each mod took one of the game functions both need, and both turned their garages off. Cars in them could then be lost at the next save. ViceGarage now looks in the packages too, and waits for Parq before it starts its own garages. If you use Parq, update before you install its package version. With Parq as a loose file in `plugins`, as it is today, nothing changes.\n\n- **Changed:** at the title screen `vise.log` now says \"waiting for a save to load\". It used to say \"the garage is off for now\", which was not a problem but lo"
+      }
     }
   ]
 }
