@@ -61,6 +61,30 @@
       "changelog": {
         "en": "Blackline Private v1.2.0\r\n"
       }
+    },
+    {
+      "version": "1.3.0",
+      "released": "2026-12-20",
+      "asset": {
+        "url": "https://github.com/Ghosty224/Blackline-Private/releases/download/v1.3.0/Blackline-Private-v1.3.0.zip",
+        "sha256": "24352060047245d4b3b80cf3a4632fcc2e07eacf9ef3440a66655552f680388f",
+        "size": 2684947
+      },
+      "builds": {
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "ghosty224.blackline-private/scripts/**",
+          "to": "{exe}/scripts/"
+        }
+      ],
+      "keep_on_update": [
+        "{exe}/scripts/lib/blackline_config.luau"
+      ],
+      "changelog": {
+        "en": "Blackline Private v1.3.0"
+      }
     }
   ]
 }

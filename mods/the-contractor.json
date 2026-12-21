@@ -325,6 +325,10 @@
         {
           "from": "The Contractor by ZazaTsar/files/scripts/contractor_moves.luau",
           "to": "{exe}/scripts/"
+        },
+        {
+          "from": "The Contractor by ZazaTsar/files/plugins/contractor-prone.asi",
+          "to": "{exe}/plugins/"
         }
       ],
       "keep_on_update": [],

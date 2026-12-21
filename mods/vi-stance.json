@@ -370,6 +370,10 @@
         {
           "from": "scripts/lib/vise_stance_*",
           "to": "{exe}/scripts/lib/"
+        },
+        {
+          "from": "scripts/lib/vi_stance_*",
+          "to": "{exe}/scripts/lib/"
         }
       ],
       "keep_on_update": [],

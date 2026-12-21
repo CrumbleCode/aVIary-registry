@@ -119,6 +119,10 @@
         {
           "from": "mods/ViceHA.ini",
           "to": "{mods}/"
+        },
+        {
+          "from": "mods/ViceHA.manifest.ini",
+          "to": "{mods}/"
         }
       ],
       "keep_on_update": [

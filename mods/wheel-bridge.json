@@ -132,6 +132,42 @@
       "changelog": {
         "en": "### Tyre force feedback: the game's own tyre data (new, on by default) biggest update.\r\nWheel Bridge now reads each tyre's real forces from the game: sideways and braking force, the weight on it, and its wheel speed. The wheel gets heavier as the front tyres work, goes light at their grip limit (understeer) or when they lock, and gets heavier under braking. Lock-up judders the rim; wheelspin gives a short rumble. Each car's grip is learned as you drive. Prefer the old feel? Force feedback > Tyre force feedback off. Telemetry > Tyres shows each tyre's grip live. It's new, so tell us how it feel"
       }
+    },
+    {
+      "version": "0.9.0",
+      "released": "2026-12-20",
+      "asset": {
+        "url": "https://github.com/maruyamajin/wheel-bridge/releases/download/0.9.0/WheelBridge-0.9.0-beta.zip",
+        "sha256": "7def2fc34396ff7ab5b9fcbaace095daf8778aa6687779ab1423c29362f58b33",
+        "size": 5989301
+      },
+      "builds": {
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "WheelBridge-0.9.0-beta/WheelBridge.asi",
+          "to": "{mods}/"
+        },
+        {
+          "from": "WheelBridge-0.9.0-beta/WheelBridge.ini",
+          "to": "{mods}/"
+        },
+        {
+          "from": "WheelBridge-0.9.0-beta/WheelBridge.manifest.ini",
+          "to": "{mods}/"
+        },
+        {
+          "from": "WheelBridge-0.9.0-beta/WheelBridge/**",
+          "to": "{mods}/WheelBridge/"
+        }
+      ],
+      "keep_on_update": [
+        "{mods}/WheelBridge.ini"
+      ],
+      "changelog": {
+        "en": "# Wheel Bridge 0.9.0 Beta — Feel the Road | 1K Downloads Special\r\n\r\n**1K downloads. Thank you!**\r\n\r\nI started Wheel Bridge because I wanted to drive around GTA VI with a steering wheel. Since then, people have tested hardware I’ve never owned, sent logs and spent evenings helping me track down bugs. Thank you for making this release possible.\r\n\r\n## Feel the road beneath you\r\n\r\nWheel Bridge now reads suspension movement at all four wheels. Try clipping a kerb with one front tyre, then drive straight over a speed bump. You should feel a tug toward the kerb and an even thump over the bump.\r\n\r\n- **Directional kerb feedback** — Feel which side of the car hits a kerb or pothole.\r\n- **Dynamic suspension feedback** — Feel the steering lighten over crests and the suspension compress on landing.\r\n- **Adaptive road surfaces** — Feel the change as you move from asphalt onto gravel, dirt or grass.\r\n- **Wet roads** — Rain lightens the steering, with simulated aquaplaning at speed in heavy rain.\r\n- **Collision feedback** — Harder impacts deliver a stronger jolt.\r\n- **Tyre feedback** — Feel more detail as weight shifts between tyres.\r\n\r\nAdjust individual road effects under **Simulation**. For collision feedback, open **Force feedback → Slides and crashes**.\r\n\r\n## A more connected driving experience\r\n\r\n- 1:1 in-game steering wheel rotation.\r\n- First-person cockpit camera with head movement and tracking options.\r\n- Optional steering rack friction and drivetrain effects.\r\n- Smoother steering around centre and improved deadzone compensation.\r\n- Adjustable force feedback limits and steering endstops.\r\n- Optional indicator and gearbox sounds.\r\n\r\n## Hardware and compatibility\r\n\r\n- Experimental Logitech RPM LED support for the G27, G29 and PlayStation/PC G923. Disabled by default.\r\n- Improved ODDOR-GEAR shifter and SIMAKER handbrake detection.\r\n- Controller stick drift protection.\r\n- Improved wheel recovery after pausing or opening the map.\r\n- Missing SDL3 detection and input diagnostics.\r\n\r\n## Quality of life\r\n\r\n- Simplified settings menu with advanced options.\r\n- Driving session recording and offline analysis.\r\n- Suspension recording tools.\r\n- Local diagnostic reports you can review before sharing.\r\n- Optional ViceHook update notifications.\r\n- Auto-blip and launch control disabled by default for new installations.\r\n\r\n## Installation\r\n\r\n**Requirements**\r\n\r\n- GTA VI 1.0.2.1\r\n- VODKA 0.7.0 or newer\r\n- ViceHook 0.27.1 or newer\r\n- SDL3 installed through VODKA\r\n- Windows x64\r\n\r\nDownload `WheelBridge-0.9.0-beta.zip` from **Assets** below and follow the included `START-HERE.txt`.\r\n\r\n**Existing users** — Close the game and back up your installation. Keep your existing `WheelBridge.ini` to preserve calibration and bindings. Replace `WheelBridge.asi`, copy `WheelBridge.manifest.ini` beside it and merge the updated `WheelBridge` folder.\r\n\r\nStart with low force feedback strength while testing the new effects.\r\n\r\n## What's next?\r\n\r\nWe’ll stay in the 0.9 development cycle for a while to refine driving physics, improve hardware compatibility and expand telemetry. If you test the new road effects, tell me which wheelbase you use and how the same corner feels in the dry and in the rain.\r\n\r\n## Support development\r\n\r\nWheel Bridge will always remain **free and open source**.\r\n\r\nIf you enjoy the mod and would like to support me as an independent developer, you can buy me a coffee. Every contribution is optional and genuinely appreciated.\r\n\r\n[![Support on Ko-fi](https://img.shields.io/badge/Ko--fi-Support_Development-FF5E8A?style=for-the-badge&logo=kofi&logoColor=white)](https://ko-fi.com/mrmjin)\r\n\r\n[Watch the drift demo](https://youtu.be/kjk8xyQRXvA) · [Report an issue](https://github.com/maruyamajin/wheel-bridge/issues) · [Full changelog](https://github.com/maruyamajin/wheel-bridge/blob/2c3b4c040317587fba299a2aed52e16774cf11d0/CHANGELOG.md)\r\n\r\n---\r\n\r\nSee you on the road.\r\n\r\n— mrmjin"
+      }
     }
   ]
 }

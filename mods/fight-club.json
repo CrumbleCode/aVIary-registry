@@ -54,6 +54,28 @@
       "changelog": {
         "en": "Drop the .asi file in GTA 6 Mods folder, must have a ViceHook and VISE-compatible launcher."
       }
+    },
+    {
+      "version": "2",
+      "released": "2026-12-20",
+      "asset": {
+        "url": "https://github.com/KingofKFCJamal/Fight-Club-GTA6/releases/download/v2/FightClub-v2.zip",
+        "sha256": "8659b25219193111754c2ff0bb4a6e8dfd1958e95e1ddc2fd0b02fae8ef45ded",
+        "size": 230248
+      },
+      "builds": {
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "FightClub.asi",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "Updated Fight Club HUD\n\n- Challenger health bars and live wave, wager, payout and player rules.\n- Career, survival and booker panels outside fights.\n- Styled ViceHook HUD notifications.\n- HUD hiding while the game timer is paused.\n\nInstall FightClub.asi in the active ViceHook mods folder and restart the launcher. Requires GTA VI build 1.0.2.1. Pause map behavior has not been verified in game."
+      }
     }
   ]
 }

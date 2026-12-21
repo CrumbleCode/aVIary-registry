@@ -309,6 +309,10 @@
           "from": "ViceNet-2.1.93-vise/bin/plugins/ViceNet/**",
           "to": "{exe}/plugins/ViceNet/",
           "program": true
+        },
+        {
+          "from": "ViceNet-2.1.93-vise/bin/scripts/lib/vicenet_phone_screen.luau",
+          "to": "{exe}/scripts/lib/"
         }
       ],
       "keep_on_update": [],
