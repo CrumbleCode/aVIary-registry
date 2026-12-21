@@ -28,7 +28,7 @@
   "requires": [
     {
       "id": "vise",
-      "min": "0.5.2"
+      "min": "0.9.0"
     }
   ],
   "conflicts": [],
@@ -141,6 +141,18 @@
         {
           "from": "scripts/agiis_euphoria.luau",
           "to": "{exe}/scripts/"
+        },
+        {
+          "from": "scripts/lib/agiis_euphoria_reactions.luau",
+          "to": "{exe}/scripts/lib/"
+        },
+        {
+          "from": "scripts/lib/agiis_euphoria_compat.luau",
+          "to": "{exe}/scripts/lib/"
+        },
+        {
+          "from": "plugins/AgiisCompatibility.asi",
+          "to": "{exe}/plugins/"
         }
       ],
       "keep_on_update": [],
@@ -164,6 +176,18 @@
         {
           "from": "scripts/agiis_euphoria.luau",
           "to": "{exe}/scripts/"
+        },
+        {
+          "from": "scripts/lib/agiis_euphoria_reactions.luau",
+          "to": "{exe}/scripts/lib/"
+        },
+        {
+          "from": "scripts/lib/agiis_euphoria_compat.luau",
+          "to": "{exe}/scripts/lib/"
+        },
+        {
+          "from": "plugins/AgiisCompatibility.asi",
+          "to": "{exe}/plugins/"
         }
       ],
       "keep_on_update": [],

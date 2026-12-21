@@ -76,7 +76,7 @@
       ],
       "keep_on_update": [],
       "changelog": {
-        "en": "> **Superseded by [v0.1.0-alpha.3](https://github.com/peva3/enrage-vi/releases/tag/v0.1.0-alpha.3)** — please download and test the latest alpha release.\n\n# enRAGE VI v0.1.0-alpha.2 ΓÇö GTA VI Nemesis & Living World Mod (Alpha)\r\n\r\n**Status: Alpha / work in progress ΓÇö loads in game and open for testing.**\r\n\r\nSecond hardening sweep before wider posting. Download the zip below and follow `INSTALL.md` inside it. This is a normal GitHub release (clearly labeled Alpha) so the downloadable archive is easy to find; please test the latest build.\r\n\r\n## Fixed in this build\r\n\r\n- **HUD render-thread safety:** the F8/debug HUD no longer evaluates the safety hold or calls native hooks from the DX12 `on_h"
+        "en": "> **Superseded by [v0.1.0-alpha.3](https://github.com/peva3/enrage-vi/releases/tag/v0.1.0-alpha.3)** — please download and test the latest alpha release.\n\n# enRAGE VI v0.1.0-alpha.2 — GTA VI Nemesis & Living World Mod (Alpha)\r\n\r\n**Status: Alpha / work in progress — loads in game and open for testing.**\r\n\r\nSecond hardening sweep before wider posting. Download the zip below and follow `INSTALL.md` inside it. This is a normal GitHub release (clearly labeled Alpha) so the downloadable archive is easy to find; please test the latest build.\r\n\r\n## Fixed in this build\r\n\r\n- **HUD render-thread safety:** the F8/debug HUD no longer evaluates the safety hold or calls native hooks from the DX12 `on_h"
       }
     },
     {
@@ -99,7 +99,7 @@
       ],
       "keep_on_update": [],
       "changelog": {
-        "en": "> **Superseded by [v0.1.0-alpha.3](https://github.com/peva3/enrage-vi/releases/tag/v0.1.0-alpha.3)** ΓÇö please download and test the latest alpha release.\r\n\r\n# enRAGE VI v0.1.0-alpha.1 ╬ô├ç├╢ GTA VI Nemesis & Living World Mod (Alpha hardening)\r\n\r\n**Status: Alpha / work in progress ╬ô├ç├╢ loads in game and open for testing.**\r\n\r\nPre-release hardening pass before wider posting. This supersedes `v0.1.0-alpha` and fixes obvious edge-state bugs found in a deep review.\r\n\r\n## Fixed in this build\r\n\r\n- **Burner messages while masked:** peace, threaten and pay-off messages now work while wearing a mask (a mask hides your face on the street, not on a direct message).\r\n- **Masked deeds no longer pollut"
+        "en": "> **Superseded by [v0.1.0-alpha.3](https://github.com/peva3/enrage-vi/releases/tag/v0.1.0-alpha.3)** — please download and test the latest alpha release.\r\n\r\n# enRAGE VI v0.1.0-alpha.1 — GTA VI Nemesis & Living World Mod (Alpha hardening)\r\n\r\n**Status: Alpha / work in progress — loads in game and open for testing.**\r\n\r\nPre-release hardening pass before wider posting. This supersedes `v0.1.0-alpha` and fixes obvious edge-state bugs found in a deep review.\r\n\r\n## Fixed in this build\r\n\r\n- **Burner messages while masked:** peace, threaten and pay-off messages now work while wearing a mask (a mask hides your face on the street, not on a direct message).\r\n- **Masked deeds no longer pollut"
       }
     },
     {
@@ -122,7 +122,7 @@
       ],
       "keep_on_update": [],
       "changelog": {
-        "en": "> **Superseded by [v0.1.0-alpha.3](https://github.com/peva3/enrage-vi/releases/tag/v0.1.0-alpha.3)** ΓÇö please download and test the latest alpha release.\r\n\r\n> **Superseded by [v0.1.0-alpha.1](https://github.com/peva3/enrage-vi/releases/tag/v0.1.0-alpha.1)** ╬ô├ç├╢ this first alpha build had masked-deed and story-save switching bugs fixed in alpha.1. Please test the latest pre-release.\r\n\r\n# enRAGE VI v0.1.0-alpha Γò¼├┤Γö£├ºΓö£Γòó GTA VI Nemesis & Living World Mod (Public Alpha)\r\n\r\n**Status: Alpha / work in progress Γò¼├┤Γö£├ºΓö£Γòó loads in game and open for testing.**\r\n\r\nenRAGE VI is an original **GTA VI Story Mode Nemesis system and living-world mod**: named NPCs remember your deeds, hold"
+        "en": "> **Superseded by [v0.1.0-alpha.3](https://github.com/peva3/enrage-vi/releases/tag/v0.1.0-alpha.3)** — please download and test the latest alpha release.\r\n\r\n> **Superseded by [v0.1.0-alpha.1](https://github.com/peva3/enrage-vi/releases/tag/v0.1.0-alpha.1)** — this first alpha build had masked-deed and story-save switching bugs fixed in alpha.1. Please test the latest pre-release.\r\n\r\n# enRAGE VI v0.1.0-alpha — GTA VI Nemesis & Living World Mod (Public Alpha)\r\n\r\n**Status: Alpha / work in progress — loads in game and open for testing.**\r\n\r\nenRAGE VI is an original **GTA VI Story Mode Nemesis system and living-world mod**: named NPCs remember your deeds, hold"
       }
     }
   ]
