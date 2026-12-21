@@ -54,6 +54,31 @@
       "changelog": {
         "en": "Crime City Game 6 Spotify Radio v0.4.0\r\n\r\nThis is a fork of c4k3ss's original Spotify radio project, based on upstream v0.3.2. The original work and most of the game research are theirs. This release adds fixes that were tested together as one build.\r\n\r\nFixes and changes:\r\n- The Vault keeps its own name, icon and music. The custom station no longer borrows The Vault's label or icon. The hidden Thrillbilly Mud Club donor row is still reused, and its real station label is retargeted to \"Spotify\".\r\n- The Spotify station name now appears on the radio wheel, with the song title and artist lines below it.\r\n- The station icon and optional album cover were reworked. The icon refresh no longer reuses a texture after a world reload.\r\n- Audio leveling was added for streamed tracks. Tracks that arrive below the game's target are raised to -14 LUFS, and local files are measured and lowered when needed.\r\n- The car-audio correction was rebuilt after measuring the game's radio path. The signal is split into low and high bands, the bass shelf was reduced, only the bass band is limited, and the game's own mixing still runs after the mod's feed.\r\n- Pause and direct-output handling was tightened. The direct Spotify signal is turned down much further while the station plays.\r\n- The station can be skipped from a controller and the character dances to the measured beat.\r\n- Auto-update is off by default in this fork. The update code uses a placeholder GitHub owner. Change the paths in asi/src/update.rs before enabling updates from your own repository.\r\n\r\nInstall:\r\n1. Download vi_radio.zip or vi_radio.asi.\r\n2. Check the SHA-256 against SHA256SUMS.txt.\r\n3. Close the game.\r\n4. Put vi_radio.asi in the loader's mods folder. For larp or a larp fork that is its mods folder. For VISE or another .asi loader, use its plugin folder.\r\n5. Keep any existing vi_radio.toml and icon_rgba.bin.\r\n\r\nSettings, known issues and build notes are in README.md. The short version: auto_update is off, and the optional"
       }
+    },
+    {
+      "version": "0.4.1",
+      "released": "2026-12-20",
+      "asset": {
+        "url": "https://github.com/Ho-Lee-Shit/Crime-City-Game-6-Spotify-Radio/releases/download/0.4.1/vi_radio.zip",
+        "sha256": "e72565710a1f57db4f91cd22c2aed6228a0fa52e24aeac9f67e895cafb6cccc0",
+        "size": 500713
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "vi_radio.asi",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [
+        "{mods}/vi_radio.toml"
+      ],
+      "changelog": {
+        "en": "Crime City Game 6 Spotify Radio v0.4.1\n\nThis is a small follow-up to v0.4.0. It makes vi_radio.log quiet by default. The Spotify station, station label, car audio, loudness matching, song text, album art, controller handling and dance behavior are unchanged.\n\nWhat changed:\n- Routine start-up diagnostics are now opt-in. Set verbose_log = true in vi_radio.toml to write the full station-wheel dump, hook and texture details, raw memory dumps, update polling results, and periodic audio and beat statistics to vi_radio.log.\n- The default log keeps the start-up summary, errors, panics, failed hooks, playback and controller state changes, and unload diagnostics.\n- The diagnostic Spotify volume lookup"
+      }
     }
   ]
 }

@@ -287,6 +287,34 @@
       "changelog": {
         "en": "**ViceNET – Major Changes (2.1.30 → 2.1.47)**\r\n\r\nThe following are the biggest changes across 18 releases, grouped by feature rather than version.\r\n\r\n**⚔️ Companion Combat**\r\n\r\n- **Improved Target Selection (2.1.38–2.1.46):** Companions now independently target nearby threats in all directions, including enemies behind them. Enemies attacking companions are prioritized. Companions distribute themselves across different enemies and reassess targets every second.\r\n\r\n- **Defensive Positioning (2.1.39–2.1.41):** Companions remain within a defensive perimeter around the player without unnecessarily disengaging from combat.\r\n\r\n- **Friendly Hostility Correction:** If the game causes a companion to "
       }
+    },
+    {
+      "version": "2.1.93",
+      "released": "2026-12-21",
+      "asset": {
+        "url": "https://github.com/trevaun23/ViceNET/releases/download/2.1.93/ViceNet-2.1.93-vise.zip",
+        "sha256": "da220668dc9fa1c78c39dd27db80f56232f049c620169ef12b9172bbd5049664",
+        "size": 14001281
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "ViceNet-2.1.93-vise/bin/plugins/ViceNet.asi",
+          "to": "{exe}/plugins/"
+        },
+        {
+          "from": "ViceNet-2.1.93-vise/bin/plugins/ViceNet/**",
+          "to": "{exe}/plugins/ViceNet/",
+          "program": true
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "# ViceNet 2.1.93\r\n\r\n**Changes since 2.1.47**\r\n\r\nThis update introduces major expansions to employee management, business ownership, NPC intelligence, companion behavior, clothing customization (thanks to @shyncf-source ), voice synthesis (Thanks to TanTan), combat, and in-game phone integration (Thanks to @shyncf-source ).\r\n\r\n**Existing players:** To access messages from your companions and others, use the \"ViceNet\" app on your in-game phone. It is no longer accessible via a keybind.\r\n\r\n## Employee & Business Management\r\n\r\n- Introduced a comprehensive employee and business management system through SeverActions.\r\n- Hire multiple NPCs simultaneously with customizable roles, descriptions, sala"
+      }
     }
   ]
 }

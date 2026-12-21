@@ -68,6 +68,108 @@
       "changelog": {
         "en": "**Full Changelog**: https://github.com/Shaun-Fong/vise-advance-control/compare/v1.0.5...v1.0.7"
       }
+    },
+    {
+      "version": "1.0.5",
+      "released": "2026-12-19",
+      "asset": {
+        "url": "https://github.com/Shaun-Fong/vise-advance-control/releases/download/v1.0.5/advance_control-1.0.5-windows-x64.zip",
+        "sha256": "d4a292b3d4b30fa105fe31cb177181b164dc214cc472a6a82dae1e2db3266b7e",
+        "size": 328621
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "plugins/advance_control.asi",
+          "to": "{exe}/plugins/"
+        },
+        {
+          "from": "plugins/advance_control.ini",
+          "to": "{exe}/plugins/"
+        },
+        {
+          "from": "plugins/advance_control/**",
+          "to": "{exe}/plugins/advance_control/"
+        }
+      ],
+      "keep_on_update": [
+        "{exe}/plugins/advance_control.ini",
+        "{exe}/plugins/advance_control/keymap.ini"
+      ],
+      "changelog": {
+        "en": "**Full Changelog**: https://github.com/Shaun-Fong/vise-advance-control/compare/v1.0.4...v1.0.5"
+      }
+    },
+    {
+      "version": "1.0.4",
+      "released": "2026-12-17",
+      "asset": {
+        "url": "https://github.com/Shaun-Fong/vise-advance-control/releases/download/v1.0.4/advance_control-1.0.4-windows-x64.zip",
+        "sha256": "c3c8bcf7ab09e10ef86461f09626852ad281a1429b9facfb8c946b232fda0b87",
+        "size": 328529
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "plugins/advance_control.asi",
+          "to": "{exe}/plugins/"
+        },
+        {
+          "from": "plugins/advance_control.ini",
+          "to": "{exe}/plugins/"
+        },
+        {
+          "from": "plugins/advance_control/**",
+          "to": "{exe}/plugins/advance_control/"
+        }
+      ],
+      "keep_on_update": [
+        "{exe}/plugins/advance_control.ini",
+        "{exe}/plugins/advance_control/keymap.ini"
+      ],
+      "changelog": {
+        "en": "**Full Changelog**: https://github.com/Shaun-Fong/vise-advance-control/compare/v1.0.2...v1.0.4"
+      }
+    },
+    {
+      "version": "1.0.2",
+      "released": "2026-12-16",
+      "asset": {
+        "url": "https://github.com/Shaun-Fong/vise-advance-control/releases/download/v1.0.2/advance_control-1.0.2-windows-x64.zip",
+        "sha256": "a1619235070c5a531ee8a6a1b93fd6147dd6f9b175fe0f10d67eeae912a383da",
+        "size": 325939
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "plugins/advance_control.asi",
+          "to": "{exe}/plugins/"
+        },
+        {
+          "from": "plugins/advance_control.ini",
+          "to": "{exe}/plugins/"
+        },
+        {
+          "from": "plugins/advance_control/**",
+          "to": "{exe}/plugins/advance_control/"
+        }
+      ],
+      "keep_on_update": [
+        "{exe}/plugins/advance_control.ini",
+        "{exe}/plugins/advance_control/keymap.ini"
+      ],
+      "changelog": {
+        "en": "**Full Changelog**: https://github.com/Shaun-Fong/vise-advance-control/compare/v1.0.1...v1.0.2"
+      }
     }
   ]
 }

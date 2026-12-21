@@ -53,6 +53,28 @@
       "changelog": {
         "en": "Fixed some bugs and added hard coded footer, and message when opening the menu first.\r\n\r\nSimply download the .zip file and extract it. Inside, you'll find the install.bat file. Run it, and it will automatically install all the mod components into your Mods folder.\r\n\r\nOnce the installation is complete, launch the game and press F4 to open the mod menu!\r\n\r\nhere is the virus total scan for the install.ps1 (.bat runs this)[install.ps1](https://www.virustotal.com/gui/file/64cfc0252dff4046a5eeddb2e122645bf27049b45630e34aae46496678bd0ef6?nocache=1)\r\n\r\nand heres the scan for the super-menu.asi [menu.a"
       }
+    },
+    {
+      "version": "1.5",
+      "released": "2026-12-19",
+      "asset": {
+        "url": "https://github.com/kwazii31/supermenu-gta-vi/releases/download/v1.5/SuperMenu-v1.5.zip",
+        "sha256": "556cce11021b0280e57b62f2bbc8d7f0a04d3b2289b8879d0208b4f8dee99382",
+        "size": 638784
+      },
+      "builds": {
+        "larpcity": "untested"
+      },
+      "install": [
+        {
+          "from": "SuperMenu.asi",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "Super Menu v1.5\r\n\r\nA major update featuring a redesigned, easier-to-use transformation system.\r\n\r\nNew Transformations tab\r\n304 animal transformations\r\nSearch for characters and animals\r\nRandom character and random animal options\r\nRestore the original character\r\nSorted Cats, Dogs, Wolves, Sea Creatures, Birds, Reptiles, Amphibians, and Mammals\r\nImproved character, animal, vehicle, and weapon controls\r\nFixed search double typing\r\nImproved weapon inventory giving\r\nMenu controls no longer affect the game while active\r\nUpdated installer for easier automatic installation\r\n\r\nfixed vodka mods folder installation bug"
+      }
     }
   ]
 }

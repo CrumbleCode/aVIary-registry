@@ -179,6 +179,31 @@
       "changelog": {
         "en": "## Highlights\r\n\r\n### New in 0.1.2\r\n\r\n- **Fitness & Stats (Experimental)** - Edit Strength, Cardio and Focus levels, points and workouts under **Character**, then review changes and confirm twice. Includes **Physical Attributes**, five named level presets per character (saved in trainer settings), temporary snapshots with undo, **Compare Characters** and optional **Prevent Decay**, **Lock Level** or **Freeze Progress** controls. Changing weight leaves training progress intact and **Body** uses the same muscle rules. Back up your save first.\r\n- **Criminal Profile (Experimental)** - Choose Jason's or Lucia's profile, preview a target tier or score, apply it once, clear **Irredeemable**, block f"
       }
+    },
+    {
+      "version": "0.2.0",
+      "released": "2026-12-20",
+      "asset": {
+        "url": "https://github.com/mikakod/MKTrainerVI/releases/download/v0.2.0/MKTrainerV0.2.0.zip",
+        "sha256": "af62c737bd0996153d82d33e77e5a14f6bc1e9296394dd697ed00acabfb7bdf1",
+        "size": 5959653
+      },
+      "builds": {
+        "darner": "untested",
+        "larpcity": "untested",
+        "victory": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "mktrainervi.dll",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "## Highlights\n\n### New in 0.2.0\n\n- **Active Effects** — See a live count on the main menu and stop individual effects, including fitness controls for each character and skill. Pin **Turn Off All Cheats** or find it in Settings. It keeps your preferences, training history and saved items.\n- **Garage delivery** — **Call Vehicle from Garage** brings a temporary copy. Your active car and stored record stay in place. Automatic parking is disabled.\n- **Menu appearance** — Choose 80% to 140% scale and 60% to 100% opacity under **Settings > Appearance**. The menu adjusts to fit smaller windows.\n- **Controller navigation** — Hold the D-pad to scroll or use the character strip to type. Tap **LB / L1**"
+      }
     }
   ]
 }

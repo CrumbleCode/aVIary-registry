@@ -42,8 +42,8 @@
         "size": 56320
       },
       "builds": {
-        "vodka": "untested",
-        "larpcity": "untested"
+        "larpcity": "untested",
+        "vodka": "untested"
       },
       "install": [
         {
@@ -54,6 +54,29 @@
       "keep_on_update": [],
       "changelog": {
         "en": "Fixed the timer bug.\r\n\r\nBack to no known issues :)"
+      }
+    },
+    {
+      "version": "0.1",
+      "released": "2026-12-19",
+      "asset": {
+        "url": "https://github.com/kardashev-source/VI-Configurable-Police-Dispatch/releases/download/v0.1/police_response_time.asi",
+        "sha256": "7faccadd9c36573646509b4f51f235e2bd9dc697bbb5bdfb1dedb0fd990d9c6f",
+        "size": 54784
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "police_response_time.asi",
+          "to": "{exe}/plugins/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "First release.\r\n\r\nKnown issue:\r\nThe timer is not allowing dispatches to resume correctly i.e 100 second delay = 1 cop car every 100 seconds, currently fixing..."
       }
     }
   ]

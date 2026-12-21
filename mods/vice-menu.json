@@ -66,6 +66,29 @@
       "changelog": {
         "en": "Based on [Kerosene](https://github.com/ACDevkit/Kerosene) 0.12.1-alpha by ACDevkit (was 0.10.2-alpha).\r\n\r\n**New from Kerosene**\r\n- Sandbox: 24 toys such as Tornado, Black Hole, Zombie Mode, Vehicle Gun and Telekinesis\r\n- Spooner: place objects, vehicles and peds from a free camera\r\n- Mod Shop, Wheels, Saved Vehicles, Auto Drive, Police Siren\r\n- Key Bindings, Remember Options, Training Levels, Heat, Spawn by Hash, Wear Their Look\r\n\r\n**New in VICE Menu**\r\n- Jetpack, Rewind Time, Flying Car, slow motion while aiming or on a kill\r\n- Waves, Flood, day length, Reckless Drivers, Auto-Skip for cutscen"
       }
+    },
+    {
+      "version": "1.0.0",
+      "released": "2026-12-13",
+      "asset": {
+        "url": "https://github.com/Exanety/vice-menu/releases/download/v1.0.0/VICE-Menu-v1.0.0.zip",
+        "sha256": "758b80bec4dca066c6a9e8c0e1145295a558321c486716f32886745f13f6764f",
+        "size": 2834514
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "mods/**",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "First release of VICE Menu, a story-mode mod menu for GTA VI based on [Kerosene](https://github.com/ACDevkit/Kerosene) 0.10.2-alpha by ACDevkit.\r\n\r\n**Install:** you need a working Kerosene install first. Close the game, then copy everything inside the zip's `mods` folder into your port's `mods` folder and replace the files. `INSTALL.txt` in the zip has the full steps and the menu keys.\r\n\r\n**Good to know**\r\n- VICE Menu replaces Kerosene, so only one of them can run.\r\n- Rows marked EXP haven't been fully checked in game and may do nothing.\r\n- GitHub builds the zip from this repo's source. The build log is under Actions.\r\n\nSHA-256 of `VICE-Menu-v1.0.0.zip`:\n\n    758b80bec4dca066c6a9e8c0e1145295"
+      }
     }
   ]
 }

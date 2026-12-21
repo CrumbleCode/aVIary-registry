@@ -159,6 +159,31 @@
       "changelog": {
         "en": "A fix for arms while aiming, reported by @xkiragod-glitch. Thank you!\r\n\r\n## Fixed\r\n\r\n- **Arms no longer glitch when aiming at the bigger stages.** When Lucia or Jason raised a gun, the arm kept the push meant to keep a hanging arm off the hips for up to a second. On an arm pointing ahead, that push only twisted it, so the forearm dropped and the gun pointed at the ground. Now an arm that is well clear of hips, butt and thighs gets no push at all, and the push fades at once as an arm points forward. Hanging arms, and arms swinging back as you walk, are pushed just as before. (#3)\r\n\r\n## Good to know\r\n\r\nTested with Kerosene 0.13.0 (ViceHook 0.10.1), where Belly Physics and Arms Avoid Hips both "
       }
+    },
+    {
+      "version": "1.0.0",
+      "released": "2026-12-21",
+      "asset": {
+        "url": "https://github.com/sweetbellly/heavy-weight-kerosene/releases/download/1.0.0/HeavyWeight-1.0.0.zip",
+        "sha256": "d0e73d4210270b1bbe65513183a8183b2e6a1677a9858a2c0b38f94a334c60c2",
+        "size": 547245
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "mods/**",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [
+        "{mods}/Kerosene/addons/heavy-weight/garments.ini"
+      ],
+      "changelog": {
+        "en": "**Muscle levels, full support for Lucia's training mission, and a more reliable record search.**\r\n\r\n## New\r\n\r\n- **Muscle levels.** Past the game's top strength level, every full workout ring is one more muscle level: up to **Level 10** for Jason and **Level 11** for Lucia. Skipped workouts take the added levels first, one at a time, as the game would take its own. The game stays at its own top level underneath, so fat can still come and go.\r\n  - Everywhere in the game the strength levels are now called **Level 1** to **Level 11**: the Fitness app, the workout popup (\"Reached level 7/11!\") and the pause menu.\r\n  - Lucia's Level 5 is the game's own steroid-era body, and from Level 5 on she has"
+      }
     }
   ]
 }

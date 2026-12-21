@@ -129,6 +129,31 @@
       "changelog": {
         "en": "- New look: Xbox and PlayStation themes much closer to the consoles, ten compact rows a page with a details panel; the own theme keeps its two columns with an English title.\r\n- Recently unlocked: the last five achievements on the All tab; the Unlocked tab goes from newest to oldest.\r\n- Play time from the game itself: total in the header, Jason, Lucia and together on the 100% tab.\r\n- Settings: **Test notification** shows a sample unlock with its sound.\r\n- A soft glow on unlock; the notification no longer blinks over the open list.\r\n- Achievements and the 100% tab in all 12 languages of the menu: Ukrainian, Spanish, Italian, Polish, Brazilian Portuguese, Turkish and Traditional Chinese join En"
       }
+    },
+    {
+      "version": "3.2.1",
+      "released": "2026-12-21",
+      "asset": {
+        "url": "https://github.com/Sumo1433/SumoNoir-Achievements/releases/download/v3.2.1/SumoNoir-Achievements-3.2.1.zip",
+        "sha256": "9b4b2c937ef1bf7c9746c147a6390e70aee90b0f613344a60c8c79852fa7a361",
+        "size": 2223222
+      },
+      "builds": {
+        "darner": "untested",
+        "larpcity": "untested",
+        "victory": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "mods/Achievements.dll",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "- Fixed the input conflict with WorldSmith (#6). Keep both mods in the same folder. If you renamed the trainer, set `input_hold = off` in `config.ini` and restart the game.\r\n- Added support for LarpMoreBetter 0.8.0 (#5). Put `Achievements.dll` in the `mods` folder next to `larp-launcher.exe`. The first launch imports progress from `achievements.txt`. New installs use F3 for the list so F11 stays free for screenshots. Existing key bindings stay the same.\r\n- Fixed the list and notification positions in Bogdy’s stretch mode.\r\n- Fixed a crash when SDL3 initialized a gamepad on startup.\r\n- Removed the January 1970 date from imported achievements with no unlock date.\r\n\r\nTo update, replace `mods/Ac"
+      }
     }
   ]
 }

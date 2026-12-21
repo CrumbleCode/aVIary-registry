@@ -61,6 +61,38 @@
       "changelog": {
         "en": "## Rampages 1.2.0 (V65)\r\n\r\nEarn gold by finishing with at least 60 seconds left. Each site pays a one-time $40,000 gold bonus, bringing total default rewards to $2 million. Collect all 25 bonuses for a new fanfare.\r\n\r\n- Press T on foot within 5 meters of an idle pickup to see local kills or vehicles destroyed, overall earnings and medals.\r\n- Replays can improve your personal best and earn an outstanding gold bonus.\r\n- Customize timers, objectives, payouts and pickup effects in Rampages.ini.\r\n- Successful runs now check for existing police heat before cleanup.\r\n\r\n## Installation and upgrades\r\n\r"
       }
+    },
+    {
+      "version": "1.3.1",
+      "released": "2026-12-20",
+      "asset": {
+        "url": "https://github.com/KingofKFCJamal/Rampages-GTA6/releases/download/1.3.1/Rampages-GTA6-1.3.1-V77-win64.zip",
+        "sha256": "94ff7bb48f67225db22d506f4da5cba748efea4e48d36ce80c5fdf6e6008783f",
+        "size": 564245
+      },
+      "builds": {
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "Rampages.asi",
+          "to": "{mods}/"
+        },
+        {
+          "from": "Rampages.ini",
+          "to": "{mods}/"
+        },
+        {
+          "from": "Rampages-Gold.wav",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [
+        "{mods}/Rampages.ini"
+      ],
+      "changelog": {
+        "en": "The pickup card, stats, timer, results and overhead arrows now hide during pause and map menus. Native map icons remain available. Close the game and replace Rampages.asi beside ViceHook.dll. Keep your existing Rampages.dat and Rampages.ini.\n\nDownload the **win64 ZIP** for offline story mode. [ViceHook](https://github.com/0x000NULL/vicehook) is installed separately. The source archive built successfully and passed automated tests. In-game menu behavior still needs confirmation."
+      }
     }
   ]
 }

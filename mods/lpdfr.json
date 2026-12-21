@@ -44,8 +44,8 @@
         "size": 1249162
       },
       "builds": {
-        "vodka": "untested",
-        "larpcity": "untested"
+        "larpcity": "untested",
+        "vodka": "untested"
       },
       "install": [
         {
@@ -56,6 +56,75 @@
       "keep_on_update": [],
       "changelog": {
         "en": "## LPDFR 0.9.0\n\nThe big one before 1.0.\n\n### Every agency\n- Go on duty for **any of Leonida's 16 agencies**: the Vice City, Vice Beach, Vice-Dale, Hamlet, Capri, Belville, Waning Sands, Ambrosia, Watson Bay, Key Lento and Port Gellhorn police, the Leonard, Lummox, Mariana and Kelly County sheriffs, and the **Leonida Highway Patrol** (state troopers, black cars, blue lights).\n- Their uniform, their station, and their cars **built the way the game builds them**: each agency's livery, light bar, light pattern and siren. Pick your patrol car on the go-on-duty page.\n\n### On patrol\n- **Crimes on pat"
+      }
+    },
+    {
+      "version": "0.5.0",
+      "released": "2026-12-19",
+      "asset": {
+        "url": "https://github.com/LPDFRMOD/LPDFR/releases/download/v0.5.0/LPDFR-0.5.0.zip",
+        "sha256": "fc97fe8cff43d69ead98bccdea91e87e9ba9468a846cbe0de0c94025a3f537b3",
+        "size": 1059537
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "LPDFR.asi",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "## LPDFR 0.5.0\n\n### New\n- **Discord status.** Your friends see what you're doing on shift as it happens: *On patrol*, *Foot patrol*, *Dispatch: Armed robbery*, *Responding: Armed robbery (Code 3)*, *On scene*, *Traffic stop*, *Stopped someone on foot*, *Vehicle pursuit*, *Foot chase*, *Air search*, *Transporting a suspect*, *Booking a suspect*, *Waiting for the tow truck*. It also shows the area, your time on shift, this shift's arrests, stops and calls, and **Download LPDFR** / **About the mod** buttons. Built into the plugin, no extra program. `discord_presence=0` turns it off.\n- **Update checker.** When the game starts, LPDFR checks GitHub for a newer version. If there is one you get a no"
+      }
+    },
+    {
+      "version": "0.4.0",
+      "released": "2026-12-19",
+      "asset": {
+        "url": "https://github.com/LPDFRMOD/LPDFR/releases/download/v0.4.0/LPDFR-0.4.0.zip",
+        "sha256": "1785e9e522b326ed6d25770512b5fb365da4fbe222f12a8df2c8c862aa235bfa",
+        "size": 1032455
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "LPDFR.asi",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "**LPDFR 0.4.0**: traffic radar, a new HUD, a Leonida licence and plate, backup that helps on stops and works the scene, and calls that change with what you ask.\n\nDownload **`LPDFR-0.4.0.zip`** (or just `LPDFR.asi`) and drop `LPDFR.asi` next to `ViceHook.dll`. Everything in depth is in the [Wiki](https://github.com/LPDFRMOD/LPDFR/blob/master/docs/wiki/Home.md).\n\n## 📡 Traffic radar\n- Front and rear antennas, patrol speed and a target lock (**J** / **L**, the radio page or your voice).\n- The road's own speed limit on a limit sign; speeders flash red with how far over they are, with an alert tone and a blinking SPEEDING marker over the car.\n- Parked and standing cars are ignored.\n\n## 🖥️ New HUD\n"
+      }
+    },
+    {
+      "version": "0.3.0",
+      "released": "2026-12-19",
+      "asset": {
+        "url": "https://github.com/LPDFRMOD/LPDFR/releases/download/v0.3.0/LPDFR-0.3.0.zip",
+        "sha256": "a71527328d637203969227903a3adf0e512a2b2a1fb5cb568b829d7ded9b08c9",
+        "size": 976742
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "LPDFR.asi",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "**LPDFR 0.3.0** is a big one: a remade in-game UI, voice commands, backup that shows up fast and fights, and police cars that look exactly like the real VCPD ones, light bar and all.\n\nDownload **`LPDFR-0.3.0.zip`** (or just `LPDFR.asi`) and drop `LPDFR.asi` next to `ViceHook.dll`. New to LPDFR? Read the [README](https://github.com/LPDFRMOD/LPDFR#readme); everything in depth is in the new [Wiki](https://github.com/LPDFRMOD/LPDFR/blob/master/docs/wiki/Home.md).\n\n## 🖥️ A remade in-game UI\n- **Name plates** over the people you deal with: name, a coloured tag (SUSPECT, HOSTILE, FLEEING, VICTIM, OFFICER, CUSTODY), their status and the button to talk to them.\n- **Find the people on your call:** eve"
       }
     }
   ]

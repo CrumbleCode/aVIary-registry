@@ -50,6 +50,72 @@
       "changelog": {
         "en": "### ViceCallVI v1.0.4 (Fix Release — replaces v1.0.2)\n\n- **Critical crash fix ("
       }
+    },
+    {
+      "version": "1.0.2",
+      "released": "2026-12-19",
+      "asset": {
+        "url": "https://github.com/rxrevrxrev-maker/ViceCallVI/releases/download/v1.0.2/ViceCallVI.dll",
+        "sha256": "c4751061b04dc35506b9f67d3bfa5727ed4067038b7c072aa2dbd739d2f0efc5",
+        "size": 826880
+      },
+      "builds": {
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "ViceCallVI.dll",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "## ViceCallVI v1.0.2\n\n- **Includes v1.0.1 VODKA hook fix** (wildcarded `gs:[0x58]` TLS instruction + fallback anchor past `GodAmmoVI`'s hook).\n- **Spawn right in front of you:** default `spawn_in_front=1`, `spawn_distance=4.0 m` (great for beaches, nature, rooftops, anywhere outdoors).\n- **Instant Quick Call (`F12`):** summon a dancer right in front of you without opening the phone (`F11` still opens the full phone).\n- **New Vice Beach / Summer group:** 7 vanilla GTA VI swimwear, beach, yoga, and activewear models (21 contacts total).\n- **25 Dance Scenarios + Auto-Mix:** added energetic rave, festival, cocktail, samba, street bounce, and party dances with automatic dance rotation every `16 s"
+      }
+    },
+    {
+      "version": "1.0.1",
+      "released": "2026-12-19",
+      "asset": {
+        "url": "https://github.com/rxrevrxrev-maker/ViceCallVI/releases/download/v1.0.1/ViceCallVI.dll",
+        "sha256": "cb0ea28d8816212575cba6796feae4fac4f49eecd5b80c42929cc0ade6080bd9",
+        "size": 822272
+      },
+      "builds": {
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "ViceCallVI.dll",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "## ViceCallVI v1.0.1 (Hook Fix for VODKA)\n\n- **Fixed** `script runner sig (hits=0)` on live VODKA launches: wildcarded the 9-byte `gs:[0x58]` TLS instruction rewritten by VODKA at load time, and added a fallback anchored on the unpatched tail of `scrThread_interp` (`+12` bytes past `GodAmmoVI`'s hook).\n- **Fixed** infinite retry log spam (now stops cleanly after 3 attempts).\n\n**SHA-256:**\n`CB0EA28D8816212575CBA6796FEAE4FAC4F49EECD5B80C42929CC0ADE6080BD9`  `ViceCallVI.dll`"
+      }
+    },
+    {
+      "version": "1.0.0",
+      "released": "2026-12-19",
+      "asset": {
+        "url": "https://github.com/rxrevrxrev-maker/ViceCallVI/releases/download/v1.0.0/ViceCallVI.dll",
+        "sha256": "55b3270815703fa8d0e150e7d96cf89f21abd1477080166127b947a791c85a54",
+        "size": 821760
+      },
+      "builds": {
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "ViceCallVI.dll",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "## ViceCallVI v1.0.0 (GTA VI Xbox Series 1.0.2.1 via VODKA)\n\n**Русский:**\n- Скачайте `ViceCallVI.dll` и скопируйте в `%LOCALAPPDATA%\\VODKA\\mods\\ViceCallVI.dll`.\n- В игре нажмите **`F11`** чтобы открыть/закрыть смартфон (**`Esc`** — закрыть).\n- 6 клубов и баров GTA VI, 14 контактов (с проверкой моделей и резервным списком), 18 танцевальных сценариев, до 3 танцовщиц одновременно.\n- Подробная инструкция: [README.ru.md](https://github.com/rxrevrxrev-maker/ViceCallVI/blob/main/README.ru.md).\n- Примечание: в v1.0.0 используется пеший подход (спавн позади камеры -> подход -> танец); приезд на авто появится после верификации `CREATE_VEHICLE`.\n\n**English:**\n- Download `ViceCallVI.dll` and copy it to "
+      }
     }
   ]
 }

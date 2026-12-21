@@ -151,6 +151,34 @@
       "changelog": {
         "en": "For GTA VI build 1.0.2.1 (Xbox Series) with ViceHook. Developed on vodka.\n\n**New**\n- **Works with [Kerosene](https://github.com/ACDevkit/Kerosene):** the wheel runs on Kerosene's ViceHook as it is, and all its settings, looks and stations are in Kerosene's menu under **Addons > Radio Wheel**. Show the Wheel there keeps the wheel on screen while you change things.\n- **Favorites and your own order:** star stations to get a page of just those, drag stations around the ring, and hide the ones you never play.\n- **Radio on with the engine off:** a middle click on the open wheel turns the radio on or off, also in a car that isn't running.\n- **Controls on screen, as icons:** keys, mouse buttons and "
       }
+    },
+    {
+      "version": "0.11.2",
+      "released": "2026-12-20",
+      "asset": {
+        "url": "https://github.com/qub3d2/gta6-radio-wheel/releases/download/v0.11.2/RadioWheel-v0.11.2.zip",
+        "sha256": "bd6cf84d5113ccd638e26d38051c603573e778c6a23b6d2be115456b4f70224a",
+        "size": 259338
+      },
+      "builds": {
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "mods/RadioWheel.asi",
+          "to": "{mods}/"
+        },
+        {
+          "from": "mods/RadioWheel/**",
+          "to": "{mods}/RadioWheel/"
+        }
+      ],
+      "keep_on_update": [
+        "{mods}/RadioWheel.ini"
+      ],
+      "changelog": {
+        "en": "For GTA VI build 1.0.2.1 (Xbox Series) with ViceHook. Developed on vodka.\n\n**New**\n- **Two-tone logos:** `tools/two_tone_logos.py` in the repository makes the black and white logo sets as plain white art on black, like GTA V's wheel, and sizes the round color badges to match. It works on logos you've already made; see the [README](https://github.com/qub3d2/gta6-radio-wheel#install). Nothing changes until you run it.\n\n**Fixed**\n- **A short stall every second:** the wheel stalled the game for about 6 ms once a second, with the wheel open or closed. Measured in game, the wheel's own work per frame went from 0.65 ms (6 ms at worst) to 0.05 ms (0.14 ms at worst).\n- **The seek bar** moves in steps"
+      }
     }
   ]
 }

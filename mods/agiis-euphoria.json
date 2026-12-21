@@ -124,6 +124,29 @@
       "changelog": {
         "en": "**Brutal, dramatic ragdoll and injury reactions for GTA VI, as a VISE script.**\r\nMade by **Agnar**, with help from Claude Opus 5.5 (an AI by Anthropic).\r\n\r\n### Install\r\n1. Close the game.\r\n2. Download **Agiis-Euphoria-v7.5.2.zip** below and copy its `scripts` folder into your game folder\r\n   (the one that already has `scripts/lib`).\r\n3. Start the game and press **F1** (or R1 + L1 + Up on a controller).\r\n\r\nUpdating: copy the new `scripts\\agiis_euphoria.luau` over the old one. Your settings and saves stay.\r\nThe first time the mod saves, your settings move into one stored value; an older version can't\r\nread them after that and starts at its defaults (your named saves stay).\r\n\r\nNeeds **VISE 0.5."
       }
+    },
+    {
+      "version": "7.5.3",
+      "released": "2026-12-21",
+      "asset": {
+        "url": "https://github.com/Agnaren/agiis-euphoria/releases/download/v7.5.3/Agiis-Euphoria-v7.5.3.zip",
+        "sha256": "72aa9c86073fa6dcf7dcd8564cdec9db453ded00d2b6ed6a626c146aca0c15fd",
+        "size": 258455
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "scripts/agiis_euphoria.luau",
+          "to": "{exe}/scripts/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "**Brutal, dramatic ragdoll and injury reactions for GTA VI.**\r\nMade by **Agnar**, with some help from Claude.\r\n\r\nIn the ring, Agii handles the blood and Fight Club VI decides who goes down.\r\nBack on the street, ground fights last longer and people can take a few more shots on Standard.\r\n\r\n### Install\r\n\r\n1. Close the game. If you're updating, back up `scripts/.data/agiis_euphoria.json`.\r\n2. Download **Agiis-Euphoria-v7.5.3.zip** below. Copy **both** `scripts` and `plugins`\r\n   into your game folder. Merge the folders and replace the matching Agii files.\r\n3. Start the game and press **F1** or **R1 + L1 + Up**.\r\n\r\nUse **VISE 0.9.0** with its `scripts/lib` folder. Both new Luau libraries are req"
+      }
     }
   ]
 }

@@ -150,6 +150,29 @@
       "changelog": {
         "en": "- Friendly fire off now really protects your guards from you: a guard your aim is on (aim assist too) can't be hurt while you aim at it, and for a moment after.\n- MARK only shows when you have bodyguards, and never on Jason or Lucia when they're with you as a companion.\n- On a guard you greeted, the game's GOODBYE line reads STAY / FOLLOW too (looked up by its likely names).\n\n**Install:** copy what's in the zip's `mods` folder into your layer's `mods` folder next to `ViceHook.dll` (0.10 or newer).\n\nSHA-256 of the zip: `5c3564c31fcce1ede8fe2a41fcfe89c38ae354fb2860a30ea25628d1f23aec02`\n"
       }
+    },
+    {
+      "version": "1.2.0",
+      "released": "2026-12-21",
+      "asset": {
+        "url": "https://github.com/affifuddin-hazam/persistent-bodyguard/releases/download/v1.2.0/PersistentBodyguard-v1.2.0.zip",
+        "sha256": "5bc82d281dffc8772fba1da3d1b36dd1a5ad90b206fb1610dec508113c25e200",
+        "size": 1997616
+      },
+      "builds": {
+        "larpcity": "untested",
+        "victory": "untested"
+      },
+      "install": [
+        {
+          "from": "mods/**",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "- Everything new uses the game's own UI: its aim-menu lines, its list menu (the one a fridge opens) and its \"Press\"\r\n  prompts.\r\n- LOADOUT: lock on to a guard and press F (a line of the game's menu) to pick that guard's weapons: Default (the menu's\r\n  weapon), one of the game's four weapon sets, or any weapon by class. Each guard keeps its own, saved across loads.\r\n- Car orders: aim at a car with guards along for ORDERS.\r\n  - STEAL IT: a guard pulls the driver out (or gets into a parked car the game's way) and brings the car to you if you\r\n    are far, then opens the door for you.\r\n  - DRIVE ME TO THE WAYPOINT: a guard takes the wheel, you get in as a passenger, and it drives you there caref"
+      }
     }
   ]
 }

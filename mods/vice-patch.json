@@ -52,6 +52,94 @@
       "changelog": {
         "en": "Vice Patch 0.3.0 adds support for the Americas Launcher and makes the pause menu rows work with a DualSense on USB.\n\n## What is new\n\n- The Americas Launcher is supported. It runs the game through Vodka, and the Mods and Exit game rows now work there with an Xbox pad, a DualSense and the keyboard and mouse.\n- DualSense on USB: Vodka reads this pad straight from the HID device, a path that neither XInput nor SDL see, so the rows could not be reached with it. Vice Patch now takes the buttons from what the game itself reads.\n- The mouse pointer follows the last input Vodka reports, and is cleared "
       }
+    },
+    {
+      "version": "1.0.0",
+      "released": "2026-12-20",
+      "asset": {
+        "url": "https://github.com/HexAbyss/vice-patch/releases/download/v1.0.0/VicePatch.zip",
+        "sha256": "c3434177f3cfdc97964fab3b4c29352084d87eec152eb6461994de14f2181470",
+        "size": 439707
+      },
+      "builds": {
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "VicePatch.dll",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "Vice Patch 1.0.0 makes the Mods and Exit game rows part of the game's own pause menu and gives the mod its own way of telling which device you are using.\r\n\r\n## What is new\r\n\r\n- The Mods and Exit game rows are rows of the pause list itself. They move, highlight, slide in and answer the mouse like the rows around them. If the game build is not the one the code knows, the old drawn rows stay as a fallback.\r\n- The mod finds the last real input on its own: keyboard and mouse, an Xbox pad or a PlayStation pad, including a pad that a game client presents as an Xbox one. The prompts on the Mods page, the exit question and the update page show the matching buttons, and the pointer follows the same re"
+      }
+    },
+    {
+      "version": "0.2.0",
+      "released": "2026-12-18",
+      "asset": {
+        "url": "https://github.com/HexAbyss/vice-patch/releases/download/v0.2.0/VicePatch.zip",
+        "sha256": "377b6bfdc0bd2ad06c8b87ef993c6e41defb82590108a12ae404f0021acc525d",
+        "size": 380080
+      },
+      "builds": {
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "VicePatch.dll",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "Vice Patch 0.2.0 adds a Mods page to the pause menu and lets you turn the game's screen filters down or off.\n\n## What is new\n\n- A \"Mods\" row above \"Exit game\" opens a page that looks like the game's own Settings page, with a tab for each mod. Vice Patch's tab has a slider for each screen filter, and your choices are kept between runs.\n- Screen filters: the vignette, the colour filter, film grain, lens effects and heat haze can each go from 0 (removed) to 10 (the game's own). They start at 10, so nothing changes until you move a slider.\n- The Mods and Exit game rows now show up every time the pause menu opens. The patch notes where the pause list is the moment the game builds it, instead of s"
+      }
+    },
+    {
+      "version": "0.1.1",
+      "released": "2026-12-17",
+      "asset": {
+        "url": "https://github.com/HexAbyss/vice-patch/releases/download/v0.1.1/VicePatch.zip",
+        "sha256": "cf432adcd5aee02b938cb29ea9476009df58b594ce72b8f6b19e99538b6cea1a",
+        "size": 337883
+      },
+      "builds": {
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "VicePatch.dll",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "Vice Patch now updates itself from inside the game.\n\n## What is new\n\n- When a newer release exists, a page in the style of the game's own screens shows what changed and asks before it does anything. It never restarts the game for you.\n- Every file is checked against a signed manifest before anything is replaced, and the old files stay if something fails.\n- The page follows the game's language and has a language picker at the bottom left (L1/R1, the arrow keys or a click).\n- Startup now runs in two steps: the update page first, then skip-start and the Exit row.\n- Fixes: the game no longer reacts to the page's buttons, the pointer stays hidden while the stick is in use, and the page stays on t"
+      }
+    },
+    {
+      "version": "0.1.0-alpha",
+      "released": "2026-12-17",
+      "asset": {
+        "url": "https://github.com/HexAbyss/vice-patch/releases/download/v0.1.0-alpha/VicePatch.zip",
+        "sha256": "64c56ce282d11cf0202940181a3d9375a882ad4fcbf57b65758532fa434bf7fd",
+        "size": 129894
+      },
+      "builds": {
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "VicePatch.dll",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "First version of Vice Patch: fixes and small additions for GTA VI on Vodka, in one DLL.\n\n## Install\n\n1. Download `VicePatch.zip`.\n2. Extract it into Vodka's `mods` folder (Vodka launcher: **Mods > Open folder**).\n3. Start the game.\n\nNo installer, no extra folder. To remove it, delete `VicePatch.dll`.\n\n## What is in it\n\n- Exit game: a row at the end of the pause menu, in the game's language, with a confirmation question in the game's style. It works with the D-pad, the stick, the arrow keys and the mouse.\n- Skip start: presses the button on the dark title screen for you, with the pad first and Shift as a fallback.\n- Pad cursor: the mouse pointer stays hidden while a pad is in use and comes ba"
+      }
     }
   ]
 }

@@ -35,10 +35,10 @@
         "size": 740352
       },
       "builds": {
-        "vodka": "untested",
+        "darner": "untested",
         "larpcity": "untested",
         "victory": "untested",
-        "darner": "untested"
+        "vodka": "untested"
       },
       "install": [
         {
@@ -49,6 +49,106 @@
       "keep_on_update": [],
       "changelog": {
         "en": "## Fixes\n- **Pause menu and settings haptics on every other item over Bluetooth.** The mod stopped sending haptics to the pad between sounds and started again for the next one, and the pad lost every other short tick doing that. It now keeps sending silence between sounds, so every item ticks, as on a PS5. USB already worked this way.\n\n## Logging\n- `log_haptics=1` now also logs dropped haptic frames and the reports the layer sends to the pad, which helps with bug reports. It is off by default.\n\n## Install\nReplace `dualsense-ps5.dll` in your `mods` folder. Your `dualsense-ps5.ini` can stay. You"
+      }
+    },
+    {
+      "version": "1.2.2",
+      "released": "2026-12-21",
+      "asset": {
+        "url": "https://github.com/StuartVoid/dualsense-ps5-compatibility/releases/download/v1.2.2/dualsense-ps5.dll",
+        "sha256": "6b67935ef89101afde3a2ba688e1830ede2a8b756e44c25ec5ea28662c50887e",
+        "size": 823296
+      },
+      "builds": {
+        "darner": "untested",
+        "larpcity": "untested",
+        "victory": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "dualsense-ps5.dll",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "## New\n- **The speaker follows Windows' output.** While Windows plays on headphones, phone calls and the police radio stay in your headphones and the pad's speaker is silent. Switch Windows to speakers or a television and they come from the pad again, without a restart. Headphones are told by the device's type or by its name (\"Headphones\", \"Headset\"), since some sound cards call their headphone output speakers.\n\n## Fixes\n- **Haptics and the speaker come back after a slow Bluetooth spell.** When the Bluetooth link was too slow, the pad went back to its own rumble until the game restarted. The link is now counted again every 10 seconds, and haptics and the speaker return once it is fast enough"
+      }
+    },
+    {
+      "version": "1.0.3",
+      "released": "2026-12-18",
+      "asset": {
+        "url": "https://github.com/StuartVoid/dualsense-ps5-compatibility/releases/download/v1.0.3/dualsense-ps5.dll",
+        "sha256": "89f869a5da1b71988a88bc431f1b2d7056461e9420d996d671ab3d016f620022",
+        "size": 737280
+      },
+      "builds": {
+        "darner": "untested",
+        "larpcity": "untested",
+        "victory": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "dualsense-ps5.dll",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "## Fixes\n- **Haptics broke after the first rumble (1.0.2).** 1.0.2 could not hook the layer's reports to the pad, because that part of the layer's executable is read-only, so its fix never ran. The log said `layer's DualSense reports: not seen: ... could not be written`. 1.0.3 makes that one entry writable, then read-only again. With 1.0.3 the log should say `layer's DualSense reports: seen`.\n- **Pause menu haptics on every other item, and haptics lost after driving.** A DualSense either rumbles or plays haptics, never both, and switching between the two lost haptics. While haptics stream, the pad now stays in haptics mode: the mod plays the layer's rumble in the haptics, a low hum on the le"
+      }
+    },
+    {
+      "version": "1.0.2",
+      "released": "2026-12-17",
+      "asset": {
+        "url": "https://github.com/StuartVoid/dualsense-ps5-compatibility/releases/download/v1.0.2/dualsense-ps5.dll",
+        "sha256": "7a94ed25c114db05963635ebe820fb1f3539cd93eaf35741a2fd76a0dc929055",
+        "size": 596992
+      },
+      "builds": {
+        "darner": "untested",
+        "larpcity": "untested",
+        "victory": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "dualsense-ps5.dll",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "## Fixes\n- **Adaptive triggers, the R2 bump and the speaker could stop working (1.0.1).** 1.0.1 sent a report of its own to the pad once a second while haptics played. That made the pad drop the trigger effects and the speaker route. The report is gone.\n- **Haptics muted in a car, and after it.** Instead of that report, the mod clears the two vibration bits and the motors from the layer's own DualSense reports, but only while haptics sound. Trigger effects and the light bar in those reports go through as the layer sent them. When haptics start, the mod sends the layer's last report again without those bits, so the pad leaves rumble mode. When they stop, it sends that report as it was, so nor"
+      }
+    },
+    {
+      "version": "1.0.1",
+      "released": "2026-12-17",
+      "asset": {
+        "url": "https://github.com/StuartVoid/dualsense-ps5-compatibility/releases/download/v1.0.1/dualsense-ps5.dll",
+        "sha256": "dead1c2baeaad98c511f8cbcf89c2b9f129b7079f837f6af2a1272c32d2119cb",
+        "size": 591360
+      },
+      "builds": {
+        "darner": "untested",
+        "larpcity": "untested",
+        "victory": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "dualsense-ps5.dll",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "## Fixes\n- **USB: haptics stopped in a car and never came back.** A layer's rumble report puts the DualSense in rumble mode, which mutes haptics. The mod now switches the pad back to haptics whenever they start sounding, and keeps doing so once a second while they play. This works over USB and Bluetooth, and adaptive triggers and the light bar are left alone.\n- **No more checking for the controller every 2 seconds.** The mod looks once at start, then only when Windows reports that a device was connected or disconnected. A controller you connect or turn off is noticed instantly.\n\n## For layer authors\nThe exports `dualsense_ps5_bt_streaming` and `dualsense_ps5_bt_playing` are now `dualsense_ps"
       }
     }
   ]

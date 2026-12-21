@@ -52,6 +52,29 @@
       "changelog": {
         "en": "Removes the altitude ceiling for aircraft and the map limit in GTA VI 1.0.2.1 (ViceHook / ScriptHook VI).\n\n- Aircraft keep their lift and engine power above 2,000 m.\n- The altimeter's red line and ceiling warning no longer appear.\n- Aircraft no longer disappear above 5,400 m.\n- No map limit: far from the map, the game no longer applies its out-of-bounds penalties.\n\n**Warning:** the game can crash far from the map with a GPU error. ViceUnbound only lifts the game's own limits; it\ndoes not make those areas safe. Save before flying far.\n\n**Install:** copy `ViceUnbound.asi` into your port's `mods`"
       }
+    },
+    {
+      "version": "1.0.1",
+      "released": "2026-12-21",
+      "asset": {
+        "url": "https://github.com/paulohenriquekavasouza/viceunbound/releases/download/v1.0.1/ViceUnbound.asi",
+        "sha256": "b3d8516940dafe8739d6010cd07341a76b0089be3dd40ae289063b7f9602ce2a",
+        "size": 141824
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "ViceUnbound.asi",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "Maintenance update.\n\n## Updating\n\nClose the game and replace the old `ViceUnbound.asi` in your port's `mods` folder with this one.\n\nRequires a PC port of GTA VI 1.0.2.1, with ViceHook installed.\n\n`ViceUnbound.asi` SHA-256: `b3d8516940dafe8739d6010cd07341a76b0089be3dd40ae289063b7f9602ce2a`"
+      }
     }
   ]
 }

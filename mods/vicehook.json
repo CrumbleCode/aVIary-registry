@@ -395,6 +395,39 @@
       "changelog": {
         "en": "For the Xbox Series build v1.0.2.1 (PE timestamp 1794606036).\r\n\r\n**Install / upgrade:** unzip and double-click **install.bat** (close the game first). Enter keeps Kerosene as the menu. On Linux or a Mac, run `sh install.sh` in the unzipped folder. By hand: copy bin/ViceHook.dll, bin/ViceLua.asi, bin/ViceLuau.asi, bin/ViceJS.asi, bin/ViceModSdk.asi and, if you want it, bin/ViceMenu.asi into your layer's mods folder.\r\n\r\n**Fixed: `worldGetAll` under VODKA 0.8.1 (#83).** The peds and objects pools failed there with \"the pool's entities can't be read\", because the pool isn't readable in one piece. ViceHook now reads it region by region when that happens and leaves out only slots it can't read.\r\n\r"
       }
+    },
+    {
+      "version": "0.28.1",
+      "released": "2026-12-20",
+      "asset": {
+        "url": "https://github.com/0x000NULL/vicehook/releases/download/v0.28.1/ViceHook-0.28.1-windows-x64.zip",
+        "sha256": "1f680106b9502a3d7cdaec89749875ab07e2cb22f9b08ca73a4272abf6870834",
+        "size": 15251198
+      },
+      "builds": {
+        "darner": "untested",
+        "larpcity": "untested",
+        "victory": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "bin/ViceHook.dll",
+          "to": "{mods}/"
+        },
+        {
+          "from": "bin/ViceMenu.asi",
+          "to": "{mods}/"
+        },
+        {
+          "from": "bin/ViceLua.asi",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "For the Xbox Series build v1.0.2.1 (PE timestamp 1794606036).\r\n\r\n**Install / upgrade:** unzip and double-click **install.bat** (close the game first). Enter keeps Kerosene as the menu. On Linux or a Mac, run `sh install.sh` in the unzipped folder. By hand: copy bin/ViceHook.dll, bin/ViceLua.asi, bin/ViceLuau.asi, bin/ViceJS.asi, bin/ViceModSdk.asi and, if you want it, bin/ViceMenu.asi into your layer's mods folder.\r\n\r\n0.28.0 was tagged but not released: a test was out of date. Everything in it comes out with 0.28.1.\r\n\r\n**Fixed: another mod's hooks failed next to ViceHook (#93).** Since 0.25.0 ViceHook kept a read-only copy of the game mapped, and a mod that finds the game by scanning memory "
+      }
     }
   ]
 }

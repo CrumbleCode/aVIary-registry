@@ -277,6 +277,60 @@
       "changelog": {
         "en": "## The Contractor by ZazaTsar, v2.0 beta 8: the undressed-in-a-disguise fix (early beta, open source)\n\n> **Early beta.** Please report bugs with your `vise.log` (beside `vodka.exe`) on the Issues page. Copy it right after the problem, before you restart the game: the game rewrites it at every start.\n\n**Needs:** GTA VI build 1.0.2.1 on PC through VODKA. Everything else is in the zip.\n\nThis is beta 7 with one fix. Only `scripts\\contractor_cover.luau` and the README changed.\n\n### Fixed: a disguise could leave you undressed\nWhile you wear a disguise the game sometimes takes garments off you again: after a takedown, getting out of a car, taking off a hat, glasses or body armour. The mod is meant "
       }
+    },
+    {
+      "version": "2.0-beta.9",
+      "released": "2026-12-20",
+      "asset": {
+        "url": "https://github.com/ZazaTsar/the-contractor/releases/download/v2.0-beta.9/The-Contractor-by-ZazaTsar-v2.0-beta.9.zip",
+        "sha256": "29354866943513df5f3ff27ebed1ba3980028e9074696e004863f73c8d92d337",
+        "size": 4116138
+      },
+      "builds": {
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "The Contractor by ZazaTsar/files/plugins/contractor-dress.asi",
+          "to": "{exe}/plugins/"
+        },
+        {
+          "from": "The Contractor by ZazaTsar/files/plugins/contractor-pay.asi",
+          "to": "{exe}/plugins/"
+        },
+        {
+          "from": "The Contractor by ZazaTsar/files/scripts/contractor.luau",
+          "to": "{exe}/scripts/"
+        },
+        {
+          "from": "The Contractor by ZazaTsar/files/scripts/contractor_cover.luau",
+          "to": "{exe}/scripts/"
+        },
+        {
+          "from": "The Contractor by ZazaTsar/files/scripts/contractor.readme.txt",
+          "to": "{exe}/scripts/"
+        },
+        {
+          "from": "The Contractor by ZazaTsar/files/scripts/lib/contractor_*",
+          "to": "{exe}/scripts/lib/"
+        },
+        {
+          "from": "The Contractor by ZazaTsar/files/scripts/lib/disguise/**",
+          "to": "{exe}/scripts/lib/disguise/"
+        },
+        {
+          "from": "The Contractor by ZazaTsar/files/plugins/contractor-helper.bin",
+          "to": "{exe}/plugins/"
+        },
+        {
+          "from": "The Contractor by ZazaTsar/files/scripts/contractor_moves.luau",
+          "to": "{exe}/scripts/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "\n> **Early beta.** Please report bugs with your `vise.log` (beside `vodka.exe`) on the Issues page. Copy it right after the problem, before you restart the game: the game rewrites it at every start.\n\n**Needs:** GTA VI build 1.0.2.1 on PC through VODKA. Everything else is in the zip.\n\n### STORY MODE\nThe Contractor now has a story. **STORY MODE** is the first row of the app: one story, played in order, from the bottom of a chain of money, blackmail and protection to the top. The app shows it as a ladder. Each chapter is decrypted once you cut the one below it, with its own dossier and the Cicada's texts along the way, and keeps your best run (done, professional, silent assassin).\n\n| | Chapter "
+      }
     }
   ]
 }

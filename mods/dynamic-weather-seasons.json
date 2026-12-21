@@ -41,10 +41,10 @@
         "size": 703782
       },
       "builds": {
-        "vodka": "untested",
+        "darner": "untested",
         "larpcity": "untested",
         "victory": "untested",
-        "darner": "untested"
+        "vodka": "untested"
       },
       "install": [
         {
@@ -55,6 +55,106 @@
       "keep_on_update": [],
       "changelog": {
         "en": "**New**\r\n- **Falling snow** (Snow in the menu, off by default): the game's own white flakes, in winter only or in every season. Set how often it snows in dry weather and how often a rain is snow instead, 0% to 100% each (then no rain falls or sounds, only drops stay on the ground), and in which dry weathers, rains and mission weathers it can snow. Also a White Christmas (snow all day from 24 to 26 December in the game) and snow in missions on or off. It is falling snow only: the ground is not covered.\r\n- **Weather types:** the weathers of every season can now come at any time (the default), or"
+      }
+    },
+    {
+      "version": "0.7.1",
+      "released": "2026-12-20",
+      "asset": {
+        "url": "https://github.com/kGierek/dynamic-weather-seasons/releases/download/0.7.1/DynamicWeatherSeasons-0.7.1.zip",
+        "sha256": "ae46b042209d0db0e7dd1d8889f1fd7f72978b8453c1340fce874cce2ce0f60b",
+        "size": 687452
+      },
+      "builds": {
+        "darner": "untested",
+        "larpcity": "untested",
+        "victory": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "DynamicWeatherSeasons.asi",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "Fixes instant weather changes when a mission or activity starts or ends: missions that don't set their own weather now keep the mod's weather, rain and snow."
+      }
+    },
+    {
+      "version": "0.6.1",
+      "released": "2026-12-18",
+      "asset": {
+        "url": "https://github.com/kGierek/dynamic-weather-seasons/releases/download/v0.6.1/DynamicWeatherSeasons-0.6.1.zip",
+        "sha256": "32b36449486d5f1e0adddee7dc130d28dca4e6ea921dc903c23fa815331255da",
+        "size": 663382
+      },
+      "builds": {
+        "darner": "untested",
+        "larpcity": "untested",
+        "victory": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "DynamicWeatherSeasons.asi",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "**Fixed**\r\n- Hurricanes no longer appear all at once. A hurricane now rolls in with the weather schedule's own smooth blend, and passes the same way. After a load or a wake-up it is already there, behind the loading or black screen.\r\n- Hurricanes now have the light of the season you are in, instead of always the same one.\r\n- Changing a weather choice in the menu no longer makes the weather jump. A new choice applies from the next weather the schedule brings in.\r\n\r\n**Install**\r\nCopy `DynamicWeatherSeasons.asi` into your layer's mods folder, next to `ViceHook.dll` (replace the old one). Your settings are kept"
+      }
+    },
+    {
+      "version": "0.6.0",
+      "released": "2026-12-18",
+      "asset": {
+        "url": "https://github.com/kGierek/dynamic-weather-seasons/releases/download/v0.6.0/DynamicWeatherSeasons-0.6.0.zip",
+        "sha256": "714c4e63b77a52a2fc3132480e957f0c21ca0f1cecb69b6501390188fb8fd410",
+        "size": 664072
+      },
+      "builds": {
+        "darner": "untested",
+        "larpcity": "untested",
+        "victory": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "DynamicWeatherSeasons.asi",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "Dynamic weather and seasons for GTA VI (ViceHook plugin). Download DynamicWeatherSeasons-0.6.0.zip below and copy DynamicWeatherSeasons.asi into your launcher's mods folder (ViceHook required).\r\n\r\n0.6.0\r\n\r\nSeason modes: Vanilla seasons (as the game has them), Florida Overhaul (seasons one after another, and every season can rain) and Random seasons.\r\nFlorida Overhaul weather: rain and storms in the dry seasons too, least in winter, with a 48-hour pause after winter rain. Dry season rain in Weather chances scales it from 0% to 300% of the mod's own amount (100%: rain about 5% of the time in winter, 7-10% in spring and autumn, 15% in early summer).\r\nSeasons change where you don't see it: only "
+      }
+    },
+    {
+      "version": "0.5.2",
+      "released": "2026-12-18",
+      "asset": {
+        "url": "https://github.com/kGierek/dynamic-weather-seasons/releases/download/v0.5.2/DynamicWeatherSeasons-0.5.2.zip",
+        "sha256": "951ce15546a1e724b1628f8230c7251ccffaa8e23a62dd38e0d53c8c571a6213",
+        "size": 644949
+      },
+      "builds": {
+        "darner": "untested",
+        "larpcity": "untested",
+        "victory": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "DynamicWeatherSeasons.asi",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "Dynamic weather and seasons for GTA VI (ViceHook plugin). Download **DynamicWeatherSeasons-0.5.2.zip** below and copy `DynamicWeatherSeasons.asi` into your launcher's `mods` folder (ViceHook required).\r\n\r\n**0.5.2**\r\n- The season now stays the same when you restart the game or load a save, until its days are over. You can also get a new season after every restart or every load.\r\n- The weather is set within seconds after loading, instead of changing for a minute. This can be switched off.\r\n- Fixed: after loading, the game's own season could replace the chosen one until you slept or went inside a building.\r\n\r\nTo uninstall, delete DynamicWeatherSeasons.asi, .ini, .season and .log from the mods f"
       }
     }
   ]

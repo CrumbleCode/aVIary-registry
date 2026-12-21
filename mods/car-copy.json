@@ -52,6 +52,28 @@
       "changelog": {
         "en": "Copies the car's exact paint (primary, secondary, pearl, wheels, interior, livery). Police cars keep their parts. Car names fixed."
       }
+    },
+    {
+      "version": "1.0.0",
+      "released": "2026-12-19",
+      "asset": {
+        "url": "https://github.com/shapowed/GTA-6-Car-Copy/releases/download/1.0.0/CarCopy-1.0.0.zip",
+        "sha256": "8615d3dd9f1e376e9474a0221bac2e85949baab92de99f4a215e8528c23af0d7",
+        "size": 184277
+      },
+      "builds": {
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "CarCopy.asi",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "Look at any car and get an exact copy, even unobtainable ones at Hit n Run, the Raceway and more. Copies can be registered (from what I've tested).\r\n\r\nControls: hold B (keyboard) or L1 + D-pad right (controller), aim at a car, let go. You can change the keybinds in the addon's menu (Addons > Car Copy).\r\n\r\nInstall: put CarCopy.asi next to Kerosene.asi in your mods folder, then restart the game. Needs Kerosene 0.13.5+."
+      }
     }
   ]
 }

@@ -61,6 +61,50 @@
       "changelog": {
         "en": "Built on Kerosene 0.13.1-alpha. The menu is Kerosene's; this fork only changes how you install it.\n\n**Install:** extract `EZKerosene.zip` into Vodka's `mods` folder (Vodka launcher: Mods > Open folder), start the game and press F4. No installer, no command prompt. Press Insert in game to reload the menu.\n\n**New in Kerosene 0.13.1:** Jason and Lucia no longer load faceless or invisible after a restart, Wear Their Look can be changed and kept, RB and d-pad Left work again in the pause menu, map and photo mode, a key Windows reads as held no longer runs the menu away, and Fix Game Weather no long"
       }
+    },
+    {
+      "version": "0.13.0-alpha",
+      "released": "2026-12-16",
+      "asset": {
+        "url": "https://github.com/HexAbyss/ez-kerosene/releases/download/v0.13.0-alpha/EZKerosene.zip",
+        "sha256": "88a4ff0ef23da36089bac1884c2c5f1504ffc2531e46293d7ee674dd2e4114a3",
+        "size": 7310415
+      },
+      "builds": {
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "EZKerosene.asi",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "Built on Kerosene 0.13.0-alpha. The menu is Kerosene's; this fork only changes how you install it.\n\n**Install:** extract `EZKerosene.zip` into Vodka's `mods` folder (Vodka launcher: Mods > Open folder), start the game and press F4. No installer, no command prompt. Press Insert in game to reload the menu.\n\n**New in Kerosene 0.13.0:** Customize Weapons, Saved Weapons and Loadouts, No Spread and No Recoil, every weapon and an Item Spawner, Search All, Favorites, Vehicle Pictures and Fix Game Weather. The full list is in the [Kerosene release notes](https://github.com/ACDevkit/Kerosene/releases/tag/v0.13.0-alpha).\n\n**Also:** ViceHook is 0.10.1 (it was 0.3.5). Updating from 0.12.1 replaces the tw"
+      }
+    },
+    {
+      "version": "0.12.1-alpha",
+      "released": "2026-12-15",
+      "asset": {
+        "url": "https://github.com/HexAbyss/ez-kerosene/releases/download/v0.12.1-alpha/EZKerosene.zip",
+        "sha256": "70bd7780d94275dcf36eb204ed431b5e6c7b0aa471a14b1ff6c345ca217d9931",
+        "size": 6274829
+      },
+      "builds": {
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "EZKerosene.asi",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "EZ Kerosene is a version of [Kerosene](https://github.com/ACDevkit/Kerosene) 0.12.1-alpha made for [Vodka](https://github.com/skuza-oss/vodka), with a much shorter install.\n\n## Install\n\n1. Download `EZKerosene.zip` below.\n2. Extract it into Vodka's `mods` folder. In the Vodka launcher, **Mods > Open folder** opens it.\n3. Start the game and press **F4**.\n\nPress **Insert** in game to reload the menu. You do not have to restart the game.\n\nThe zip holds three files: `ViceHook.dll`, `EZKerosene.asi` and `EZKerosene-licenses.txt` (safe to delete). The translations, Mod Shop data and pictures are packed inside the `.asi`, so there is nothing else to copy. The menu makes `mods\\EZKerosene\\` by itself"
+      }
     }
   ]
 }

@@ -13,11 +13,17 @@
     "en": "Work as a private chauffeur, with bookings in an app on the phone.",
     "nl": "Werk als privéchauffeur, met ritten in een app op de telefoon."
   },
+  "description": {},
   "how_to_use": {
     "en": "Open the Blackline Private app on the phone and go online.",
     "nl": "Open de app Blackline Private op de telefoon en ga online."
   },
-  "images": [],
+  "images": [
+    "https://raw.githubusercontent.com/Ghosty224/Blackline-Private/main/scripts/phone_kit/apps/blackline/coast.png",
+    "https://raw.githubusercontent.com/Ghosty224/Blackline-Private/main/docs/home.png",
+    "https://raw.githubusercontent.com/Ghosty224/Blackline-Private/main/docs/trips.png",
+    "https://raw.githubusercontent.com/Ghosty224/Blackline-Private/main/docs/earnings.png"
+  ],
   "claims": {
     "files": [],
     "hotkeys": []

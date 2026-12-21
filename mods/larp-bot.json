@@ -73,6 +73,162 @@
       "changelog": {
         "en": "**Beta.** This is the main release now and the one to install; it replaces 1.6.2 beta. It is a beta because parts of it have not been played by hand (see below); the older, most-played version is [1.2.0](https://github.com/YeokiNoewChi/larp-bot/releases/tag/v1.2.0).\n\nUnzip into VISE's `scripts` folder: `tracker_hack.luau` (Larp Bot 1.6.3 beta), the optional `larp_ram_addon.luau` (Larp RAM Addon 0.51), the optional `living_weather.luau`, the `tracker_hack` folder with its pictures, and the `lib` folder, which is needed (its files go into `scripts/lib`). Game build 1.0.2.1, single-player, VISE 0"
       }
+    },
+    {
+      "version": "1.7.1-beta",
+      "released": "2026-12-21",
+      "asset": {
+        "url": "https://github.com/YeokiNoewChi/larp-bot/releases/download/v1.7.1-beta/larp-bot-v1.7.1-beta.zip",
+        "sha256": "c498aa4f861cac690ba67b7fb4c714613c85159c96720b7e07d8d5104836f8e1",
+        "size": 321090
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "tracker_hack.luau",
+          "to": "{exe}/scripts/"
+        },
+        {
+          "from": "larp_ram_addon.luau",
+          "to": "{exe}/scripts/"
+        },
+        {
+          "from": "living_weather.luau",
+          "to": "{exe}/scripts/"
+        },
+        {
+          "from": "tracker_hack/**",
+          "to": "{exe}/scripts/tracker_hack/"
+        },
+        {
+          "from": "lib/**",
+          "to": "{exe}/scripts/lib/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "**Beta.** This is the main release now and the one to install; it replaces 1.7.0 beta. The older, most-played version is [1.2.0](https://github.com/YeokiNoewChi/larp-bot/releases/tag/v1.2.0).\r\n\r\nUnzip into VISE's `scripts` folder, as for 1.7.0. Only the language files in `lib` changed (`larp_lang_de`, `_es`, `_fr`, `_it`, `_pt_br`); the app script and the add-on are the same as in 1.7.0 beta. Game build 1.0.2.1, single-player, VISE 0.6.2.\r\n\r\n**Fixed: long lines cut off in other languages**\r\n\r\n- Introduced with the language support in 1.6.x; fixed now. A pop-up line that is too long for the phone is first made smaller and then cut with \"...\". In German, Spanish and French the \"no cameras in r"
+      }
+    },
+    {
+      "version": "1.6.2-beta",
+      "released": "2026-12-20",
+      "asset": {
+        "url": "https://github.com/YeokiNoewChi/larp-bot/releases/download/v1.6.2-beta/larp-bot-v1.6.2-beta.zip",
+        "sha256": "d9d7583d37c849b237029fc34e02baa9bb013066b806750265e7e386e4fcf723",
+        "size": 273882
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "tracker_hack.luau",
+          "to": "{exe}/scripts/"
+        },
+        {
+          "from": "larp_ram_addon.luau",
+          "to": "{exe}/scripts/"
+        },
+        {
+          "from": "living_weather.luau",
+          "to": "{exe}/scripts/"
+        },
+        {
+          "from": "tracker_hack/**",
+          "to": "{exe}/scripts/tracker_hack/"
+        },
+        {
+          "from": "lib/**",
+          "to": "{exe}/scripts/lib/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "**Replaced.** This version is old. Get the newest one here: [latest release](https://github.com/YeokiNoewChi/larp-bot/releases/latest)\n\nUnzip into VISE's `scripts` folder: `tracker_hack.luau` (Larp Bot 1.6.2 beta), the optional `larp_ram_addon.luau` (Larp RAM Addon 0.51), the optional `living_weather.luau`, the `tracker_hack` folder with its pictures, and the `lib` folder, which is needed (its files go into `scripts/lib`). Game build 1.0.2.1, single-player, VISE 0.6.2.\n\n**New: `./lights --kill` is a real blackout for the block**\n\nUntil now this hack only switched off the far city lights; street lamps stayed on. Now, for a minute and a half:\n\n- **Every street lamp, sign and lit fixture within"
+      }
+    },
+    {
+      "version": "1.6.1-beta",
+      "released": "2026-12-19",
+      "asset": {
+        "url": "https://github.com/YeokiNoewChi/larp-bot/releases/download/v1.6.1-beta/larp-bot-v1.6.1-beta.zip",
+        "sha256": "d521c5138bec3be8731d7fd829562ae2a7f00d283c7d38d9ecaf543d1958ca9b",
+        "size": 269754
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "tracker_hack.luau",
+          "to": "{exe}/scripts/"
+        },
+        {
+          "from": "larp_ram_addon.luau",
+          "to": "{exe}/scripts/"
+        },
+        {
+          "from": "living_weather.luau",
+          "to": "{exe}/scripts/"
+        },
+        {
+          "from": "tracker_hack/**",
+          "to": "{exe}/scripts/tracker_hack/"
+        },
+        {
+          "from": "lib/**",
+          "to": "{exe}/scripts/lib/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "**Replaced.** This version is old. Get the newest one here: [latest release](https://github.com/YeokiNoewChi/larp-bot/releases/latest)\n\nUnzip into VISE's `scripts` folder: `tracker_hack.luau` (Larp Bot 1.6.1 beta), the optional `larp_ram_addon.luau` (Larp RAM Addon 0.50), the optional `living_weather.luau`, the `tracker_hack` folder with its pictures, and the `lib` folder, which is needed (its files go into `scripts/lib`). Game build 1.0.2.1, single-player, VISE 0.6.2.\n\n**New: admin jailbreak**\n\nA mode for the bot without its limits. Pick it on the first-time install page (a third line, MODE, under bot and language) or turn `admin` on under `./config`. It is off on a new install, and the ins"
+      }
+    },
+    {
+      "version": "1.6.0-beta",
+      "released": "2026-12-19",
+      "asset": {
+        "url": "https://github.com/YeokiNoewChi/larp-bot/releases/download/v1.6.0-beta/larp-bot-v1.6.0-beta.zip",
+        "sha256": "1ba9405b8b6633c9978708a9237b4171f9d3668cc821a2e9f360a7a0813d1c66",
+        "size": 262155
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "tracker_hack.luau",
+          "to": "{exe}/scripts/"
+        },
+        {
+          "from": "larp_ram_addon.luau",
+          "to": "{exe}/scripts/"
+        },
+        {
+          "from": "living_weather.luau",
+          "to": "{exe}/scripts/"
+        },
+        {
+          "from": "tracker_hack/**",
+          "to": "{exe}/scripts/tracker_hack/"
+        },
+        {
+          "from": "lib/**",
+          "to": "{exe}/scripts/lib/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "**This is the beta, and it is the one to try.** It has the newest things; the last stable version is still [1.2.0](https://github.com/YeokiNoewChi/larp-bot/releases/tag/v1.2.0), the one that has been played most. This beta replaces 1.5.4 beta.\n\nUnzip into VISE's `scripts` folder. You get `tracker_hack.luau` (Larp Bot 1.6.0 beta), the optional `larp_ram_addon.luau` (Larp RAM Addon 0.49), the optional `living_weather.luau`, the `tracker_hack` folder with its pictures, and a `lib` folder. Game build 1.0.2.1, single-player, VISE 0.6.2.\n\n**The `lib` folder is now needed.** Its files go into VISE's `scripts/lib`. If you update only `tracker_hack.luau`, the app will not load.\n\n**New since 1.5.4 bet"
+      }
     }
   ]
 }

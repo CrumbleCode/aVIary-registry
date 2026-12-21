@@ -53,6 +53,94 @@
       "changelog": {
         "en": "- **Roue libre** : au point mort ou embrayage enfoncé, la voiture roule librement, en pente aussi (avant, le jeu la freinait tout seul). Réglage `freewheel`.\n- **Ralenti en 1re** : embrayage relâché doucement en 1re ou en marche arrière, la voiture avance seule ; lâché d’un coup, ça cale. Les rapports suivants tirent aussi au ralenti, avec du frein moteur pied levé. Réglage `creep`.\n\n---\n\n- **Freewheel**: in neutral or with the clutch pressed, the car rolls freely, down a slope too (the game used to brake it on its own). Setting `freewheel`.\n- **Idle creep**: let the clutch out slowly in 1st o"
       }
+    },
+    {
+      "version": "0.8.3",
+      "released": "2026-12-17",
+      "asset": {
+        "url": "https://github.com/kipavy/gta6-wheel/releases/download/v0.8.3/gta6_wheel.dll",
+        "sha256": "7f4555558f95602317406e56b3277488442d5e83545c848d1b48e3e04176cd92",
+        "size": 1447424
+      },
+      "builds": {
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "gta6_wheel.dll",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "\n**Français**\n- Clignotants dans « Assigner les commandes » : mettez-les sur les boutons du volant que vous voulez.\n\n**English**\n- Turn signals in \"Assign controls\": put them on any buttons of your wheel.\n\n\n---\nInstall: copy `gta6_wheel.dll` into `VODKA\\mods` (see README.md, French then English).\n"
+      }
+    },
+    {
+      "version": "0.8.2",
+      "released": "2026-12-17",
+      "asset": {
+        "url": "https://github.com/kipavy/gta6-wheel/releases/download/v0.8.2/gta6_wheel.dll",
+        "sha256": "de49912303dcda33e3ec2b283e9495719a0406fb1fb36cc73fdd308ed903e20e",
+        "size": 1443840
+      },
+      "builds": {
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "gta6_wheel.dll",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "\n**Français**\n- Le menu en jeu s'affiche en haut à gauche (il était centré en hauteur).\n\n**English**\n- The in-game menu shows at the top left (it was vertically centred).\n\n\n---\nInstall: copy `gta6_wheel.dll` into `VODKA\\mods` (see README.md, French then English).\n"
+      }
+    },
+    {
+      "version": "0.8.1",
+      "released": "2026-12-17",
+      "asset": {
+        "url": "https://github.com/kipavy/gta6-wheel/releases/download/v0.8.1/gta6_wheel.dll",
+        "sha256": "14cdb1310e3c942cfde29e9a38049813ac11ba4a8e0b1aa40be775b39e2933e9",
+        "size": 1444864
+      },
+      "builds": {
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "gta6_wheel.dll",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "\n**Français**\n- Corrige un crash du jeu à l'ouverture du menu en jeu (0.8.0).\n\n**English**\n- Fixes a game crash when opening the in-game menu (0.8.0).\n\n\n---\nInstall: copy `gta6_wheel.dll` into `VODKA\\mods` (see README.md, French then English).\n"
+      }
+    },
+    {
+      "version": "0.7.0",
+      "released": "2026-12-17",
+      "asset": {
+        "url": "https://github.com/kipavy/gta6-wheel/releases/download/v0.7.0/gta6_wheel.dll",
+        "sha256": "66bec43f1f7db983f57b728cb32264ff84da30a00a92c6b0ef55c5f28860c9f2",
+        "size": 1227264
+      },
+      "builds": {
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "gta6_wheel.dll",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "\n**Français**\n- Bateaux : le volant barre les bateaux (accélérateur = en avant, frein = en arrière). `boats = 0` pour revenir à la\n  manette / au clavier seulement.\n- Retour de force en bateau : la houle dans la barre, une claque quand la coque retombe, la barre qui devient légère en\n  l'air, un grondement quand la coque racle le fond, et les chocs comme en voiture. Réglage `boat_feel` (60 par défaut,\n  0 = désactivé), aussi dans le menu en jeu.\n- Mesuré et essayé en jeu sur un Como ; les dosages n'ont pas encore été essayés sur un vrai volant.\n\n**English**\n- Boats: the wheel steers them (throttle = ahead, brake = astern). `boats = 0` for pad / keyboard only.\n- Force feedback in a boat: the "
+      }
     }
   ]
 }

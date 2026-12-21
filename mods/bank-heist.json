@@ -117,6 +117,33 @@
       "changelog": {
         "en": "### New\r\n- **Change the drill keys.** The keyboard keys for the drill can now be set in the settings:\r\n  `key_ring_left`, `key_ring_right`, `key_stop` and `key_drill` (a letter, or a name like\r\n  `\"SPACE\"`, `\"SHIFT\"` or `\"NUMPAD4\"`). The on-screen hints show the keys you picked. You can change\r\n  them while the game runs: save `scripts\\bhm.luau` and the mod reloads with your keys.\r\n  Controller buttons stay the same. (Asked for by a player - thanks!)\r\n- **Works with VISE 0.9** as well as 0.7.1. VISE 0.8 is still not supported (it cannot place the drill).\r\n- **VODKA support.** The installer finds VODKA's runner by itself and asks you to confirm, including\r\n  a VODKA built from source (`target"
       }
+    },
+    {
+      "version": "1.0.3",
+      "released": "2026-12-20",
+      "asset": {
+        "url": "https://github.com/SIEMIPIER/Bank-Heist-Mod/releases/download/v1.0.3/BankHeistMod-1.0.3.zip",
+        "sha256": "bf06363bb8d297efdcde6f4de05c10f25025bde9a6669c0449b40dcdc0cf3f18",
+        "size": 798177
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "BankHeistMod-1.0.3/bin/plugins/bhm-alarm-guard.asi",
+          "to": "{exe}/plugins/"
+        },
+        {
+          "from": "BankHeistMod-1.0.3/bin/scripts/**",
+          "to": "{exe}/scripts/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "Fixes the free-roam stutter reported on GitHub and slims the mod down to what a heist needs.\r\n\r\n### Performance\r\n- No more stutter in free roam: away from the banks and Yasmani's store (75 m) the mod sleeps and only keeps its timers running.\r\n- Game functions are looked up once at load instead of by name every frame (a single name lookup could take 6-58 ms).\r\n- No more world searches. Earlier versions still carried the self-setup from before the banks were mapped and searched for vault doors every 2 seconds near a bank, although all 8 banks are built in. That is gone.\r\n- The HUD no longer creates new tables every frame, so fewer memory clean-up pauses while drilling.\r\n\r\n### Changes\r\n- **Requ"
+      }
     }
   ]
 }
