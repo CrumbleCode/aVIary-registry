@@ -493,6 +493,34 @@
       "changelog": {
         "en": "## Custom clothing: game files with Vodka and clearer vicerpf errors\n\n0.41.1 fixes the one-time **Custom clothing → Game files** step that wearing an imported garment needs, and makes its messages say what went wrong ([#102](https://github.com/Modmee/modmee-character-editor/issues/102)).\n\n- **Game folder with Vodka.** Modmee looked for the game's `packs.rpf` only beside the program that runs the game. With Vodka that is Vodka's own folder, so **Read them with my vicerpf.exe** could not find the game folder and **Import a file** could not tell its converter where the game is. Modmee now also looks in the folders the game and Vodka use. **Game files → Choose the game folder** lets you pick the"
       }
+    },
+    {
+      "version": "0.42.0",
+      "released": "2026-12-22",
+      "asset": {
+        "url": "https://github.com/Modmee/modmee-character-editor/releases/download/v0.42.0/ModmeeCharacterEditor-0.42.0-Universal.zip",
+        "sha256": "539060348214b0d50101976461106e525e22d15ce60091eb7f08540b2ffe1db9",
+        "size": 19082675
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "payload/editor/plugins/**",
+          "to": "{exe}/plugins/"
+        },
+        {
+          "from": "payload/editor/plugins/modmee_core/modmee_garment.exe",
+          "to": "{exe}/plugins/modmee_core/",
+          "program": true
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "## More characters and clothes come in, and your look stays on\n\nThe importers for characters and clothes read many more files. Modmee opens your FurrVI Studio looks and projects, and saves imports as files for the Studio. Hair and make-up from the game's shops stay on over a look, the face sliders work on newer LMB and Vodka versions, and many of the problems you reported are fixed. Most changes have a switch in `modmee.ini`: `0` brings back what 0.41.2 did.\n\n**Tried in the game** on Vodka with VISE 0.9.5: the start and F5, Lucia and Jason with their looks, a face slider and an eye colour that stay when F5 closes, someone else's whole look on each of them, Lucia's own look back, make-up and "
+      }
     }
   ]
 }

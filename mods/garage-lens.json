@@ -184,6 +184,43 @@
       "changelog": {
         "en": "**Garage Lens 0.5.2 beta** brings VISE installation and updates into Windows setup. On LarpSandwich, select the launcher or package folder and setup finds `bin\\larp.exe` for you.\n\n[**Download Windows setup**](https://github.com/GreyTheImp/Garage-Lens/releases/download/v0.5.2/Garage-Lens-Setup.exe) · [Manual ZIP](https://github.com/GreyTheImp/Garage-Lens/releases/download/v0.5.2/Garage-Lens-0.5.2-manual.zip) · [SHA-256 checksums](https://github.com/GreyTheImp/Garage-Lens/releases/download/v0.5.2/SHA256SUMS.txt)\n\n![Baller ST-D selected in Scooter Bros on LarpSandwich](https://raw.githubusercontent.com/GreyTheImp/Garage-Lens/v0.5.2/docs/larpsandwich-baller-st-d.jpg)\n\n### How to update\n\n1. Close"
       }
+    },
+    {
+      "version": "0.6.0",
+      "released": "2026-12-22",
+      "asset": {
+        "url": "https://github.com/GreyTheImp/Garage-Lens/releases/download/v0.6.0/Garage-Lens-0.6.0-manual.zip",
+        "sha256": "980017ce83d31db93132851546f845a6486917179e63d76b76f3871b9a8ae247",
+        "size": 92668850
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "plugins/**",
+          "to": "{exe}/plugins/"
+        },
+        {
+          "from": "scripts/**",
+          "to": "{exe}/scripts/"
+        }
+      ],
+      "keep_on_update": [
+        "{exe}/plugins/GarageLens/GarageLens.ini"
+      ],
+      "ini": [
+        {
+          "file": "{exe}/vise.ini",
+          "section": "vise",
+          "key": "enable_overlay",
+          "value": "true"
+        }
+      ],
+      "changelog": {
+        "en": "Highlight a vehicle in Scooter Bros to see its portrait beside the phone. **Garage Lens 0.6.0 beta** refreshes all 413 portraits and makes it easier to find your Windows port during setup.\r\n\r\n[**Windows setup**](https://github.com/GreyTheImp/Garage-Lens/releases/download/v0.6.0/Garage-Lens-Setup.exe) · [**Manual ZIP**](https://github.com/GreyTheImp/Garage-Lens/releases/download/v0.6.0/Garage-Lens-0.6.0-manual.zip) · [SHA-256 checksums](https://github.com/GreyTheImp/Garage-Lens/releases/download/v0.6.0/SHA256SUMS.txt)\r\n\r\n![Elegy Venturas BLVD selected in Scooter Bros](https://raw.githubusercontent.com/GreyTheImp/Garage-Lens/v0.6.0/docs/elegy-venturas-in-game.jpg)\r\n\r\n*Both gameplay illustratio"
+      }
     }
   ]
 }

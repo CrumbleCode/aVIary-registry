@@ -457,6 +457,53 @@
       "changelog": {
         "en": "**Korean and the whole menu in every language, pictures beside the menu, clothes that stay after a load, and a menu that catches every press.** Fourteen pull requests from twelve contributors are in this one.\n\n## ✨ Highlights\n\n### 🌐 Korean, and the whole menu in all eleven languages\n*Settings > Language*\n\n- **Korean** (*한국어*): every menu text and category, and the game's own Korean names for items, weapons and wardrobe pieces. By [bscyn](https://github.com/bscyn) ([#360](https://github.com/ACDevkit/Kerosene/pull/360))\n- **French**: the 1,755 texts that had none. By [fraustiz](https://github.com/fraustiz) ([#370](https://github.com/ACDevkit/Kerosene/pull/370))\n- **Turkish**: the 5,588 texts a"
       }
+    },
+    {
+      "version": "0.14.5-alpha",
+      "released": "2026-12-22",
+      "asset": {
+        "url": "https://github.com/ACDevkit/Kerosene/releases/download/v0.14.5-alpha/Kerosene-0.14.5-alpha-larp.zip",
+        "sha256": "499cdbd3e5a0d3d32eba5689a3531c4bdc996dbf641d42320f0de3c4d23463ea",
+        "size": 11870655
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "mods/Kerosene.asi",
+          "to": "{mods}/"
+        },
+        {
+          "from": "mods/Kerosene/*.txt",
+          "to": "{mods}/Kerosene/"
+        },
+        {
+          "from": "mods/Kerosene/banner.png",
+          "to": "{mods}/Kerosene/"
+        },
+        {
+          "from": "mods/Kerosene/locales/**",
+          "to": "{mods}/Kerosene/locales/"
+        },
+        {
+          "from": "mods/Kerosene/pricedown/**",
+          "to": "{mods}/Kerosene/pricedown/"
+        },
+        {
+          "from": "mods/Kerosene/themes/**",
+          "to": "{mods}/Kerosene/themes/"
+        },
+        {
+          "from": "mods/Kerosene/xmas/**",
+          "to": "{mods}/Kerosene/xmas/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "**The game's own armour on any vehicle, names for your saved outfits, a keyboard-only menu, and fixes for controllers, Auto Repair and the Wardrobe.** Three pull requests from three contributors are in this one.\r\n\r\n## ✨ Highlights\r\n\r\n### 🛡️ Vehicle Armour\r\n*Vehicle > Mod Shop > Vehicle Armour* (EXP)\r\n\r\n- **The bulletproof parts the game's armoured cars come with, on any vehicle**: Full Armour, or Bulletproof Glass, Tyre Armour, Body Armour and Protected Fuel Tank one at a time. The parts stay on the car when you get out. By [D-E-N-U](https://github.com/D-E-N-U) ([#262](https://github.com/ACDevkit/Kerosene/pull/262)), asked for in [#240](https://github.com/ACDevkit/Kerosene/issues/240)\r\n\r\n###"
+      }
     }
   ]
 }

@@ -896,6 +896,83 @@
       "changelog": {
         "en": "Smoother running players, synced number plates and dents, a key for each session, and a launcher that checks a\nserver's version before the game opens. Both the **Stable** and **Beta** update channels get this version; it brings\neverything from `0.3.6-beta.1` through `0.3.6-beta.6`, whose notes in this folder list every change.\n\nA server of this version lets in `0.3.6` or newer by default (`vimp_min_client_version`), so players on 0.3.5 are\nasked to update; `set vimp_min_client_version 0.3.5` in `server.cfg` lets them in.\n\nSee `README-RELEASE.txt` in the zip to install and play.\n\n## Other players on foot\n\n- Running and sprinting copies keep their player's pace, set off without falling behind "
       }
+    },
+    {
+      "version": "0.3.7",
+      "released": "2026-12-22",
+      "asset": {
+        "url": "https://github.com/VI-MP/VI-MP/releases/download/v0.3.7/VI-MP-v0.3.7-windows-x64.zip",
+        "sha256": "5795cd43242df302e31b1624880e3f95edf38791fc8fe019c584c759ae78d260",
+        "size": 10140383
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "VI-MP-v0.3.7-windows-x64/ViceHook.dll",
+          "to": "{mods}/"
+        },
+        {
+          "from": "VI-MP-v0.3.7-windows-x64/vimp.asi",
+          "to": "{mods}/"
+        },
+        {
+          "from": "VI-MP-v0.3.7-windows-x64/vimp_stream.dll",
+          "to": "{mods}/"
+        },
+        {
+          "from": "VI-MP-v0.3.7-windows-x64/vimp.exe",
+          "to": "{mods}/",
+          "program": true
+        },
+        {
+          "from": "VI-MP-v0.3.7-windows-x64/vimp-server.exe",
+          "to": "{mods}/VI-MP/",
+          "program": true
+        },
+        {
+          "from": "VI-MP-v0.3.7-windows-x64/server/**",
+          "to": "{mods}/VI-MP/server/"
+        },
+        {
+          "from": "VI-MP-v0.3.7-windows-x64/vimp.ini.example",
+          "to": "{mods}/VI-MP/"
+        },
+        {
+          "from": "VI-MP-v0.3.7-windows-x64/cs/**",
+          "to": "{mods}/cs/"
+        },
+        {
+          "from": "VI-MP-v0.3.7-windows-x64/cs/**",
+          "to": "{mods}/VI-MP/cs/"
+        },
+        {
+          "from": "VI-MP-v0.3.7-windows-x64/base-save/**",
+          "to": "{mods}/base-save/"
+        }
+      ],
+      "keep_on_update": [],
+      "launch": [
+        {
+          "from": "VI-MP-v0.3.7-windows-x64/vimp.exe",
+          "label": {
+            "en": "Open VI:MP",
+            "nl": "Open VI:MP"
+          }
+        },
+        {
+          "from": "VI-MP-v0.3.7-windows-x64/vimp-server.exe",
+          "label": {
+            "en": "Start VI:MP server",
+            "nl": "Start VI:MP-server"
+          }
+        }
+      ],
+      "changelog": {
+        "en": "Other players move, fight and drive much closer to what they really do, servers can have their own loading screen, and\nresources download faster. Both the **Stable** and **Beta** update channels get this version; it brings everything from\n`0.3.7-beta.1` and `0.3.7-beta.2`, whose notes in this folder list every change.\n\nA server of this version lets in `0.3.7` or newer by default (`vimp_min_client_version`), so players on 0.3.6 are\nasked to update; `set vimp_min_client_version 0.3.6` in `server.cfg` lets them in. A 0.3.7 player can join a 0.3.6\nserver.\n\nSee `README-RELEASE.txt` in the zip to install and play.\n\n## Other players on foot\n\n- They set off, walk, run and stop at their player's pace"
+      }
     }
   ]
 }

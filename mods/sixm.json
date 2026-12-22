@@ -411,6 +411,33 @@
       "changelog": {
         "en": "## ⬇️ Which file do I download?\r\n\r\n**Playing (Windows):** download **`SixM-Windows-Launcher.zip`**, unzip it and run the launcher. It installs FasterMP into your game folder and keeps it updated. Then in game, press **F8** to find a server. That's all most people need.\r\n\r\n**Hosting a server:**\r\n- Windows: **`sixm-server-p11.zip`**, unzip and run `start.bat`\r\n- Linux: **`sixm-server-linux-x64.tar.gz`**, or the Docker image `ghcr.io/traidy2222/fastermp-server`\r\n- Guide: [HOSTING.md](https://github.com/traidy2222/FasterMP/blob/main/apps/sixm-server/HOSTING.md)\r\n\r\n**Installing by hand instead of the launcher:** `sixm-mod-p11.zip` has both DLLs (`sixm.dll` and `sixm_host.dll`) and where they go.\r"
       }
+    },
+    {
+      "version": "p11.203",
+      "released": "2026-12-22",
+      "asset": {
+        "url": "https://github.com/traidy2222/FasterMP/releases/download/p11.203/sixm-mod-p11.zip",
+        "sha256": "435951de462fdf6161370ef160abf581cc59abf8a3a055f81f78f2cc1a22e965",
+        "size": 16987092
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "sixm.dll",
+          "to": "{mods}/"
+        },
+        {
+          "from": "sixm_host.dll",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "## ⬇️ Which file do I download?\r\n\r\n**Playing (Windows):** download **`SixM-Windows-Launcher.zip`**, unzip it and run the launcher. It installs FasterMP into your game folder and keeps it updated. Then in game, press **F8** to find a server. That's all most people need.\r\n\r\n**Hosting a server:**\r\n- Windows: **`sixm-server-p11.zip`**, unzip and run `start.bat`\r\n- Linux: **`sixm-server-linux-x64.tar.gz`**, or the Docker image `ghcr.io/traidy2222/fastermp-server`\r\n- Guide: [HOSTING.md](https://github.com/traidy2222/FasterMP/blob/main/apps/sixm-server/HOSTING.md)\r\n\r\n**Installing by hand instead of the launcher:** `sixm-mod-p11.zip` has both DLLs (`sixm.dll` and `sixm_host.dll`) and where they go.\r"
+      }
     }
   ]
 }

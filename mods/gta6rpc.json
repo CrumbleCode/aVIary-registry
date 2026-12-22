@@ -77,6 +77,31 @@
       "changelog": {
         "en": "Discord Rich Presence for **Grand Theft Auto VI** story mode, as a `.asi` plugin. It needs a plugin host, not a\nparticular layer: **VISE** or **ViceHook**, over any layer that supports mods (VIctory, larp, darner, VODKA, foxhound,\na fork).\n\n```\nPlaying Grand Theft Auto VI\nJason · VODKA 0.7.1\nJason's House · 09:48 · 3/148 missions\n[ VODKA 0.7.1 ]        <- button, linking to the layer's page\n```\n\nDiscord counts the session's elapsed time by itself, from the card's start timestamp.\n\n## Install\n\nCopy `GTA6RPC.asi` into your host's plugin folder, then start the game. Nothing else: no Discord application, no\nconfig file, no key press.\n\n| Host | Where the `.asi` goes |\n|---|---|\n| **VISE** (its ow"
       }
+    },
+    {
+      "version": "1.3.1",
+      "released": "2026-12-21",
+      "asset": {
+        "url": "https://github.com/ras-rap/gta6-rpc/releases/download/v1.3.1/GTA6RPC-1.3.1.zip",
+        "sha256": "3911206e45fa171fdd4dda93f4385586766b85b1bf385022cbc09c7c96a5478b",
+        "size": 228702
+      },
+      "builds": {
+        "darner": "untested",
+        "larpcity": "untested",
+        "victory": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "GTA6RPC.asi",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "**1.3.1** fixes the mission line and two smaller things found in play.\n\n- **The mission named is the one you are playing.** 1.3.0 took an active node whose content looked like it was\n  listening, which minutes into play was an offer (`Skunk Apeology 101`) while `Girls' Trip` ran. Now the name is the\n  node that was active a moment before the run started and has left the active set — the game takes a mission's own\n  node out of the flow while it runs, while offers stay listed. If none left (a mission that starts by itself inside\n  one poll), it falls back to the story's next unfinished Story-kind mission. Logged per pick:\n  `GTA6RPC: mission Girls' Trip (node 0x33EE17F7, Story, left the offer"
+      }
     }
   ]
 }

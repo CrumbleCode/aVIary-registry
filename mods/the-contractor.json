@@ -335,6 +335,36 @@
       "changelog": {
         "en": "\n> **Early beta.** Please report bugs with your `vise.log` (beside `vodka.exe`) on the Issues page. Copy it right after the problem, before you restart the game: the game rewrites it at every start.\n\n**Needs:** GTA VI build 1.0.2.1 on PC through VODKA. Everything else is in the zip.\n\n### STORY MODE\nThe Contractor now has a story. **STORY MODE** is the first row of the app: one story, played in order, from the bottom of a chain of money, blackmail and protection to the top. The app shows it as a ladder. Each chapter is decrypted once you cut the one below it, with its own dossier and the Cicada's texts along the way, and keeps your best run (done, professional, silent assassin).\n\n| | Chapter "
       }
+    },
+    {
+      "version": "2.0-beta.9.1",
+      "released": "2026-12-22",
+      "asset": {
+        "url": "https://github.com/ZazaTsar/the-contractor/releases/download/v2.0-beta.9.1/The-Contractor-by-ZazaTsar-v2.0-beta.9.1.zip",
+        "sha256": "509a2228dcb6d661bc542be662a594b5cd29f10325572f9f4d9d493ba96b41ad",
+        "size": 4112582
+      },
+      "builds": {
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "The Contractor by ZazaTsar/2 - The Contractor/plugins/*.asi",
+          "to": "{exe}/plugins/"
+        },
+        {
+          "from": "The Contractor by ZazaTsar/2 - The Contractor/plugins/contractor-helper.dll",
+          "to": "{exe}/plugins/"
+        },
+        {
+          "from": "The Contractor by ZazaTsar/2 - The Contractor/scripts/**",
+          "to": "{exe}/scripts/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "**This is beta 9 packed again, with the same game.** What changed is how it comes:\n- **No installer.** Nothing in the zip runs by itself: there are no `.cmd` or PowerShell files. You copy two folders yourself.\n- The helper plugin is now `plugins\\contractor-helper.dll` (it was `contractor-helper.bin`).\n\nEverything new in beta 9 (STORY MODE, prone, THE SHOWMAN, the pink route, rune's fixes) is in the [beta 9 notes](https://github.com/ZazaTsar/the-contractor/releases/tag/v2.0-beta.9)."
+      }
     }
   ]
 }

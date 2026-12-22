@@ -150,6 +150,29 @@
       "changelog": {
         "en": "**FreeCam, Teleport & Benchmarker** — a lightweight, standalone DirectX 12 camera utility with a Vice-Neon trainer overlay, simultaneous Controller + Keyboard/Mouse navigation, and persisted waypoint tours.\n\n## Highlights\n\n- **Fully Customizable Controls:** Rebind every keyboard key and controller button/trigger — including `F1`–`F4` hotkeys, flight axes, speed modifiers, and XInput chords — directly inside `ViceCamLauncher.exe`'s **CONTROLS** tab or via `ViceCam.ini` (`[controls]` / `[hotkeys]`), with live hot-reload in-game.\n- **Standalone Native Bridge:** No external runtime or profile setup required.\n- **Smooth 6-DoF FreeCam:** Damped exponential flight, mouse / stick look, roll, FOV (`1"
       }
+    },
+    {
+      "version": "1.2.2",
+      "released": "2026-12-22",
+      "asset": {
+        "url": "https://github.com/PEVsufferer/ViceCam/releases/download/v1.2.2/ViceCam-v1.2.2-win64.zip",
+        "sha256": "bfa25ac0118c9a4909f0b4aa55bf88b07ca5e9b40f53f12ddc0399254012cfb7",
+        "size": 673242
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "ViceCam.asi",
+          "to": "{exe}/plugins/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "**Full Changelog**: https://github.com/PEVsufferer/ViceCam/compare/v1.2.1...v1.2.2"
+      }
     }
   ]
 }

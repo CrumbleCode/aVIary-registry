@@ -223,6 +223,28 @@
       "changelog": {
         "en": "## English\n\n**Spotify Radio 1.4.6**: a new station on the GTA VI radio wheel (VODKA emulator) that plays your PC's Spotify, with a Brazilian trunk-bass rattle, and in nightclubs too.\n\nWhat's new:\n- **Closing the game pauses Spotify**, if it was playing through the game (the station in the car or a nightclub). It also works if the game crashes. If you were only listening on the PC, it's left alone. Turn it off with `pauseonexit=0` under `[station]` in `spotify-radio.ini`.\n\nEverything from 1.4.5 stays.\n\n**Install / update:** extract the zip next to `vodka.exe`, so `spotify-radio.dll` and `rattle_long.wav` end up in the `mods` folder (replace the old files). Your `spotify-radio.ini` is kept; ad"
       }
+    },
+    {
+      "version": "1.4.8",
+      "released": "2026-12-22",
+      "asset": {
+        "url": "https://github.com/vinioliveiras/gta6-spotify-radio/releases/download/v1.4.8/spotify-radio.zip",
+        "sha256": "a7d5e00fb3f16a466329dd54febbb633f6d9a0c9c8fa2c65bfec6ee1284ebee0",
+        "size": 327249
+      },
+      "builds": {
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "mods/**",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "## English\n\n**Spotify Radio 1.4.8**: a new station on the GTA VI radio wheel (VODKA emulator) that plays your PC's Spotify, with a Brazilian trunk-bass rattle, and in nightclubs too.\n\nFix:\n- **Spotify no longer pauses when you step out of a running car.** The game keeps a parked car's radio playing, but the mod paused Spotify after 20 s out of the car (`away_car`). That rule is now off by default (`away_car=0`): Spotify plays on until the game itself stops the car's radio.\n- **No more pause right after leaving the car.** The out-of-car count could carry over from an earlier time out of the car; it now starts again when you tune the station in again.\n\nEverything from 1.4.7 stays.\n\n**Already h"
+      }
     }
   ]
 }

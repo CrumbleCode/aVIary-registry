@@ -124,6 +124,29 @@
       "changelog": {
         "en": "> **Superseded by [v0.1.0-alpha.3](https://github.com/peva3/enrage-vi/releases/tag/v0.1.0-alpha.3)** — please download and test the latest alpha release.\r\n\r\n> **Superseded by [v0.1.0-alpha.1](https://github.com/peva3/enrage-vi/releases/tag/v0.1.0-alpha.1)** — this first alpha build had masked-deed and story-save switching bugs fixed in alpha.1. Please test the latest pre-release.\r\n\r\n# enRAGE VI v0.1.0-alpha — GTA VI Nemesis & Living World Mod (Public Alpha)\r\n\r\n**Status: Alpha / work in progress — loads in game and open for testing.**\r\n\r\nenRAGE VI is an original **GTA VI Story Mode Nemesis system and living-world mod**: named NPCs remember your deeds, hold"
       }
+    },
+    {
+      "version": "0.1.0-alpha.6",
+      "released": "2026-12-22",
+      "asset": {
+        "url": "https://github.com/peva3/enrage-vi/releases/download/v0.1.0-alpha.6/enrage-vi-v0.1.0-alpha.6.zip",
+        "sha256": "57ac4e9bf6c5d7851cb0c212d23afafc73f8a2c3c446aaad13b45a408b3a3ff5",
+        "size": 263183
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "scripts/**",
+          "to": "{exe}/scripts/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "# enRAGE VI v0.1.0-alpha.6 — Encounter Flow 2.0 + Tuning/Safety (Alpha)\n\n**Status: Alpha / work in progress — loads in game and open for testing.**\n\nSprint 8 of the RDR2 enRAGE parity roadmap: encounters now open with a standoff beat, tuning lives in persistent settings, and a calm-while-wanted hold keeps the mod out of the law's way. Download the zip below and follow `INSTALL.md` inside it. Keep a backed-up Story Mode save.\n\n> **Verification note:** alpha.6 is offline-verified (88 tests across 33 files, strict Luau 12 files 0 errors/0 warnings, safety validator OK with 30 audited natives). The new standoff flow, GRUDGE standoff buttons/LAB toggles and wanted-state calm hold have **not yet b"
+      }
     }
   ]
 }

@@ -172,6 +172,35 @@
       "changelog": {
         "en": "**Added:** Linux support. The mod now also runs as a native mod under PengVIn, from @hlriffel's pull request #1. The Linux ZIP (`VarIableWeather-v0.2.2-pengvin.zip`) is added to this release automatically, and the README has the install steps.\n\n**Windows:** nothing changed from 0.2.1, so there is no need to update.\n\nChecksums for the Windows files are in `SHA256SUMS.txt`. Source and licence (GPL-3.0-or-later) are in this repository.\n"
       }
+    },
+    {
+      "version": "0.2.3",
+      "released": "2026-12-22",
+      "asset": {
+        "url": "https://github.com/Adstar123/VarIable-Weather-Everywhere/releases/download/v0.2.3/VarIable-Weather-Everywhere-0.2.3.zip",
+        "sha256": "90a51893c7895c6479a4bf9a8c8c26ea3c32d0052e43234ab6e74411733b6d9d",
+        "size": 202719
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "VarIable-Weather-Everywhere/VarIableWeather.dll",
+          "to": "{mods}/"
+        },
+        {
+          "from": "VarIable-Weather-Everywhere/VarIableWeather.ini",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [
+        "{mods}/VarIableWeather.ini"
+      ],
+      "changelog": {
+        "en": "**Fixed:** a bug that stopped certain missions from keeping their own weather. Only some missions were affected.\n\n**Updating from 0.2.x:** replace `VarIableWeather.dll`. Your `.ini` and `.state` can stay.\n\nChecksums are in `SHA256SUMS.txt`. Source and licence (GPL-3.0-or-later) are in this repository.\n"
+      }
     }
   ]
 }

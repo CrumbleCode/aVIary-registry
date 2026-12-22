@@ -55,6 +55,30 @@
       "keep_on_update": [],
       "changelog": {
         "en": "DeadCity v0.3.19\n\n- Abandoned Traffic\n- Parked Cars\n- Police Roadblocks\n- Ammo & Weapons inside Police Cars\n- Zombie Hordes\n- Noise Waves\n- Optional Mood"
+      },
+      "available": false
+    },
+    {
+      "version": "0.3.22",
+      "released": "1970-01-01",
+      "asset": {
+        "url": "https://git.gtahub.st/Swat/DeadCity/releases/download/0.3.22/DeadCity-v0.3.22-Standalone.zip",
+        "sha256": "f15c50e3ec357bb8dada4b7fe21328e1b230d2694101e62845bb5fef42dc2bab",
+        "size": 1319271
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "DeadCityStandalone.asi",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "DeadCity v0.3.22:\r\n\r\n- Abandoned Traffic\r\n- Parked Cars\r\n- Police Roadblocks\r\n- Ammo & Weapons inside Police Cars\r\n- Zombie Hordes\r\n- Noise Waves\r\n- Optional Mood\r\n\r\nWhat's new in 0.3.22 (bug-fix release):\r\n\r\n- Fixed: nothing spawns after driving.\r\n- Fixed: barriers spawn in the air.\r\n- Menu key (standalone): DeadCity.ini next to the .asi → [deadcity] → menukey=F5 (F1–F12 / INSERT / DELETE / etc.). Press Insert in game. (ini file gets generated on first start)"
       }
     }
   ]

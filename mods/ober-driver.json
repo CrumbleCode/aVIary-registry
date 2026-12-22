@@ -262,6 +262,29 @@
       "changelog": {
         "en": "New\n- The app's Winning Streak card is now your average speed. It counts every finished ride from the moment the fare sits to the stop, waiting at lights included.\n\nFixes\n- Fares only use real, free seats. Without one no shift starts, and a running shift ends.\n- A fare who reaches your car while you refuel waits at the door and gets in afterwards.\n- Accepting a ride is no longer overridden by other prompts, such as eating.\n- The app could stay on the phone over another screen.\n- The app's splash screen is shorter and takes no input while it shows.\n- The driver thanks only for a real tip.\n\nNeeds VISE 0.9.5 or newer from [letilav0/VISE](https://github.com/letilav0/VISE/releases/latest).\n\nInsta"
       }
+    },
+    {
+      "version": "0.6.0",
+      "released": "2026-12-22",
+      "asset": {
+        "url": "https://github.com/armaku-mods/OberDriver/releases/download/v0.6.0/OberDriver-0.6.0.zip",
+        "sha256": "8c6dff9d54067e9f46b514b37859d7361d6999159210aa2c308a918405f4ffa0",
+        "size": 1476174
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "scripts/**",
+          "to": "{exe}/scripts/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "New\n- Rush rides: now and then a fare is in a hurry. The clock runs from the moment you accept. In time the tip is bigger, too late there is none.\n- The distance to your target now shows on the compass and at the marker in the world. Thanks to @albert79711 for reporting that it was missing.\n- Your own waypoint and the ride's route now show side by side.\n\nFixes\n- Fares get into the car more smoothly, also when it rolls on.\n\nNeeds VISE 0.9.5 or newer from [letilav0/VISE](https://github.com/letilav0/VISE/releases/latest).\n\nInstall: copy the `scripts` folder over VISE's `scripts` folder.\n"
+      }
     }
   ]
 }

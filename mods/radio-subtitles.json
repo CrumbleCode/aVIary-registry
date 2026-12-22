@@ -252,6 +252,46 @@
       "changelog": {
         "en": "## 更新内容 / What's new\n\n- **新增简体中文与英文切换**。按 **Ctrl+Alt+7 → 语言 / Language** 切换游戏菜单、提示和字幕，立即生效。英文模式仅显示原版歌曲、节目与播客的原文，保留非英语内容。自电台的本地歌词和直播曲名保持原样。\n- **警用无线电支持英文**。调度使用原始英文，警员和空警优先显示录音原文。方括号表示事件摘要。此功能仍在实验中，可单独关闭。\n- **歌词间距自适应**。首句、单语歌词和缺少歌手信息时减少留白，双语和长句按实际高度排列。\n- **RadioManager 支持双语**。点击主列表左下角的「简体中文 / English」切换。首次跟随插件语言，之后独立保存。安装包附中英文使用指南。\n\n<details>\n<summary>English</summary>\n\n- Press **Ctrl+Alt+7 → 语言 / Language** to switch menus, notifications and captions. English mode displays original lyrics and dialogue in the recorded language. Local lyrics and stream titles stay unchanged.\n- Experimental police captions now support English dispatch, officer and air unit messages. Brackets mark summaries.\n- Lyrics adjust to the space needed for each line, including bilingual text and missing artist details.\n- Switch RadioManager independently using **简体中文 / English** at the bottom left. Both languages are included in the guides.\n</details>\n\n## 安装方式 / Installation\n\n1. 退出游戏和 RadioManager。使用支持原生模组的启动器，安装并启用 [ViceHook 0.10.1 或更高版本](https://github.com/0x000NULL/vicehook/releases)。发布包不含启动器和 ViceHook。\n2. 下载 **radio-subtitles-v0.5.0.zip**，解压到启动器根目录，合并 `mods` 文件夹。升级时请一并覆盖两份 TSV 字幕表。个人配置、收藏、曲库和自定义图标会保留。\n3. 完整重启游戏，按 **Ctrl+Alt+7** 打开设置。网络广播管理器位于 `mods/self-radio/RadioManager/RadioManager.exe`。\n\n<details>\n<summary>English</summary>\n\n1. Close the game and RadioManager. Enable native mods and install [ViceHook 0.10.1 or later](https://github.com/0x000NULL/vicehook/releases) separately.\n2. Extract **radio-subtitles-v0.5.0.zip** into the launcher root. Merge the `mods` folder and replace both TSV files. Your settings, favorites, library and custom icon are preserved.\n3. Fully restart the game. Press **Ctrl+Alt+7 → 语言 / Language** and choose **English**. For internet radio, open `mods/self-radio/RadioManager/RadioManager.exe`.\n</details>"
       }
+    },
+    {
+      "version": "0.6.0",
+      "released": "2026-12-22",
+      "asset": {
+        "url": "https://github.com/Rxdey/radio-subtitles-mod/releases/download/v0.6.0/radio-subtitles-v0.6.0.zip",
+        "sha256": "2809913d9f3a04711b4083dc912b1680298c7b27a45161416621f962a9cdf3f1",
+        "size": 13387525
+      },
+      "builds": {
+        "larpcity": "untested"
+      },
+      "install": [
+        {
+          "from": "mods/radio-subtitles.asi",
+          "to": "{mods}/"
+        },
+        {
+          "from": "mods/self-radio/*.tsv",
+          "to": "{mods}/self-radio/"
+        },
+        {
+          "from": "mods/self-radio/*.txt",
+          "to": "{mods}/self-radio/"
+        },
+        {
+          "from": "mods/self-radio/*.md",
+          "to": "{mods}/self-radio/"
+        },
+        {
+          "from": "mods/self-radio/*.png",
+          "to": "{mods}/self-radio/"
+        }
+      ],
+      "keep_on_update": [
+        "{mods}/self-radio/config.ini"
+      ],
+      "changelog": {
+        "en": "## 更新内容 / What's new\n\n- **网络电台支持独立音量**。默认跟随全局，也可为每个频道单独设置 0%–200%。独立值直接替代全局值，0% 静音但保持连接。本地音乐继续使用全局音量。\n- **直接在游戏内频道列表调节**。打开「网络广播」，高亮任意频道，用左右键或手柄十字键每次调整 5%，支持长按。按 R / 手柄 X 恢复跟随全局，按 Enter / 手柄 A 切台。调节其他频道不会打断当前播放。\n- **RadioManager 支持试听和同步**。编辑收藏时取消勾选「跟随全局音量」，试听时拖动滑块即可听到变化。保存后自动同步至游戏，无需重新载入或重连。频道改名或移动分组后保留音量。\n\n<details>\n<summary>English</summary>\n\n- **Per-station volume** for internet radio. Each station follows global volume by default. Set an override from 0% to 200% to replace the global value. Zero mutes the stream without disconnecting. Local music still uses global volume.\n- **Adjust directly in the station list.** Highlight any station under **Internet radio** and press or hold left/righ"
+      }
     }
   ]
 }

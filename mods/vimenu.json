@@ -133,6 +133,31 @@
       "changelog": {
         "en": "## VImenu v1.2.1\n\n**Fixed:** installing and restoring the shared script-tick hook now holds the `Local\\ViceSuite_ScriptHook_Lock` mutex (bounded wait), so VImenu, ViceCam and ViceDrive never patch the hook at the same time, whatever order they load in. Ships alongside VImenu, ViceCam and ViceDrive v1.2.1; use all three at the same version.\n\nBuilt from `main` with Release x64 (`/W4 /WX`, 0 warnings), and all unit tests passed. Not yet verified in a running game.\n\nInstall: copy `VImenu.asi` into your ASI loader's plugin folder. Verify the download against `SHA256SUMS.txt`.\n\nPart of [ViceSuite](https://github.com/PEVsufferer/ViceSuite).\n\n**Full Changelog**: https://github.com/PEVsufferer/VImenu"
       }
+    },
+    {
+      "version": "1.2.2",
+      "released": "2026-12-22",
+      "asset": {
+        "url": "https://github.com/PEVsufferer/VImenu/releases/download/v1.2.2/VImenu-v1.2.2-win64.zip",
+        "sha256": "c63da97d56bda4651dc261c3b7d446a6fa2e3b65c34022913cb96caa8184a57f",
+        "size": 766710
+      },
+      "builds": {
+        "darner": "untested",
+        "larpcity": "untested",
+        "victory": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "VImenu.asi",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "**Full Changelog**: https://github.com/PEVsufferer/VImenu/compare/v1.2.1...v1.2.2"
+      }
     }
   ]
 }

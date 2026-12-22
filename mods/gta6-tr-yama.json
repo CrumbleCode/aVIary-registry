@@ -139,6 +139,34 @@
       "changelog": {
         "en": "﻿## GTA VI Türkçe Yama v0.1.0\n\n**.exe değiştirmeden** çalışan, tamamen çevrimdışı (offline) ilk sürüm.\n\n### Kurulum\n1. Aşağıdaki **GTA6-TR-Yama.zip** dosyasını indirin.\n2. İçindeki **winmm.dll** dosyasını ve **\tr_yama** klasörünü doğrudan **GTA VI oyun klasörüne** (\u000bictory.exe yanına) atın.\n3. Oyunu her zamanki gibi başlatın.\n\n### İçerik\n- winmm.dll — Tüm VIctory sürümleriyle uyumlu sıfır-bağımlılıklı proxy yükleyici (game_scarlett_master.exe v1.0.2.1)\n- \u00001_ui_prompts.tsv — 23.955 satır (menü, ayarlar, HUD, kontrol ipuçları, harita/eşya)\n- \u00002_gameplay_messages.tsv — 10.709 satır (oynanış, görev özetleri, telefon mesajları, açıklamalar)\n- \u00003_world_articles.tsv — 1.368 satır (haberler, interne"
       }
+    },
+    {
+      "version": "1.0.3",
+      "released": "2026-12-21",
+      "asset": {
+        "url": "https://github.com/emretascii/gta6-tr-yama/releases/download/v1.0.3/GTA6-TR-Yama.zip",
+        "sha256": "c7c25549b1b0dc5917d191f82fa35726c4a54064b695a2c9d41b0784c7615982",
+        "size": 12543895
+      },
+      "builds": {
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "winmm.dll",
+          "to": "{mods}/"
+        },
+        {
+          "from": "tr_yama/**",
+          "to": "{mods}/tr_yama/"
+        }
+      ],
+      "keep_on_update": [
+        "{mods}/tr_yama/tr_yama.ini"
+      ],
+      "changelog": {
+        "en": "<div align=\"center\">\n\n## GTA VI Türkçe Yama — v1.0.3\n\n**Larp More Better (LMB) desteği** · Çeviriler v1.0.2 ile aynı.\n\n[**⬇️ GTA6-TR-Yama.zip dosyasını indir**](https://github.com/emretascii/gta6-tr-yama/releases/download/v1.0.3/GTA6-TR-Yama.zip)\n\n</div>\n\n---\n\n### ✨ Yenilikler\n\n- **Larp More Better (LMB) desteği.** LMB modları oyun açıldıktan sonra yüklediği için yama orada devreye girmiyordu. Yama artık oyundan sonra yüklendiğinde de çalışıyor. Kurulum: [README → Larp More Better](https://github.com/emretascii/gta6-tr-yama#larp-more-better-lmb)\n- **Diğer portlarda değişiklik yok.** LarpCity, VODKA ve diğer portlarda yama eskisi gibi çalışıyor. Yeni sürüm LarpCity'de denendi.\n\nBu değişikliği"
+      }
     }
   ]
 }

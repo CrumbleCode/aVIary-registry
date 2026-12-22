@@ -177,6 +177,34 @@
       "changelog": {
         "en": "This release is a **convenient packaged build** of what is in the repo, not the only way to use NativeFirstPerson.\r\n\r\n> Prefer not to trust a binary? [Clone the source](https://github.com/0xAuro/NativeFirstPerson), run `cargo fetch --locked`, `./.github/scripts/patch-vodka-larp-loader-cpuid.ps1`, and `cargo build --release --locked`, rename `NativeFirstPerson.dll` → `NativeFirstPerson.asi`, and copy `NativeFirstPerson.ini.example` beside it.\r\n\r\n## Install\r\n\r\n* Download `NativeFirstPerson-v0.1.2.zip` from the assets below, extract `NativeFirstPerson.asi` and `NativeFirstPerson.ini` into the host **`plugins/`** folder (alongside other VISE modules).\r\n\r\n## Changelog\r\n\r\n### Added\r\n\r\n- Startup up"
       }
+    },
+    {
+      "version": "0.4.0",
+      "released": "2026-12-21",
+      "asset": {
+        "url": "https://github.com/0xAuro/NativeFirstPerson/releases/download/v0.4.0/NativeFirstPerson-v0.4.0.zip",
+        "sha256": "b72801e726d5f4f09cecd645a3f06fa59a2dead79120a93c3827fa84fcd40b58",
+        "size": 231536
+      },
+      "builds": {
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "NativeFirstPerson.asi",
+          "to": "{exe}/plugins/"
+        },
+        {
+          "from": "NativeFirstPerson.ini",
+          "to": "{exe}/plugins/"
+        }
+      ],
+      "keep_on_update": [
+        "{exe}/plugins/NativeFirstPerson.ini"
+      ],
+      "changelog": {
+        "en": "This release is a **convenient packaged build** of what is in the repo, not the only way to use NativeFirstPerson.\n\n> [!NOTE]\r\n> Prefer not to trust a binary? [Clone the source](https://github.com/0xAuro/NativeFirstPerson), run `cargo fetch --locked`, `./.github/scripts/patch-vodka-larp-loader-cpuid.ps1`, and `cargo build --release --locked`, rename `NativeFirstPerson.dll` → `NativeFirstPerson.asi`, and copy `NativeFirstPerson.ini.example` beside it.\n\n## Install\n\n* Download `NativeFirstPerson-v0.4.0.zip` from the assets below and extract `NativeFirstPerson.asi` and `NativeFirstPerson.ini` into the host **`plugins/`** folder (alongside other VISE modules).\n\n## Changelog\n\n### Features\r\n\r\n* add"
+      }
     }
   ]
 }

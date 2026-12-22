@@ -319,6 +319,38 @@
       "changelog": {
         "en": "# ViceNet 2.1.93\r\n\r\n**Changes since 2.1.47**\r\n\r\nThis update introduces major expansions to employee management, business ownership, NPC intelligence, companion behavior, clothing customization (thanks to @shyncf-source ), voice synthesis (Thanks to TanTan), combat, and in-game phone integration (Thanks to @shyncf-source ).\r\n\r\n**Existing players:** To access messages from your companions and others, use the \"ViceNet\" app on your in-game phone. It is no longer accessible via a keybind.\r\n\r\n## Employee & Business Management\r\n\r\n- Introduced a comprehensive employee and business management system through SeverActions.\r\n- Hire multiple NPCs simultaneously with customizable roles, descriptions, sala"
       }
+    },
+    {
+      "version": "2.2.3",
+      "released": "2026-12-22",
+      "asset": {
+        "url": "https://github.com/trevaun23/ViceNET/releases/download/2.2.3/ViceNet-2.2.3-vise.zip",
+        "sha256": "e8f9e6ee0b8ab9ff619ba43d1da13f26a0806b2e7d6e8f8a96208dc9f2192271",
+        "size": 14206916
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "ViceNet-2.2.3-vise/bin/plugins/ViceNet.asi",
+          "to": "{exe}/plugins/"
+        },
+        {
+          "from": "ViceNet-2.2.3-vise/bin/plugins/ViceNet/**",
+          "to": "{exe}/plugins/ViceNet/",
+          "program": true
+        },
+        {
+          "from": "ViceNet-2.2.3-vise/bin/scripts/lib/vicenet_phone_screen.luau",
+          "to": "{exe}/scripts/lib/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "# ViceNet changelog\r\n\r\n## 2.2.3\r\n\r\n- **Guns change hands for real** (pull request #85, by shyncf-source).\r\n  - **You give a gun:** it leaves your inventory, and the NPC gets the same model with the same parts and colours. They're told what's on it, but only the parts the game confirmed. You can name a gun you've put away (\"take this Kozlov\"); if you don't have the gun you named, nothing is taken.\r\n  - **An NPC gives you a gun:** it goes into your inventory instead of dropping at your feet. If that fails, they keep it and know they still have it.\r\n  - **Parts come back:** they're kept per person (`given_parts.json`), so a persistent NPC gets them back when they return.\r\n  - **Give All Gun:** "
+      }
     }
   ]
 }

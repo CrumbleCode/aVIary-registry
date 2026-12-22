@@ -207,6 +207,30 @@
       "changelog": {
         "en": "**路人字幕与覆盖层稳定性修复。** 修正 VODKA 0.8.x 路人托管数组解析，恢复路人头顶字幕。游戏窗口被兼容层或分辨率切换重建后，覆盖层会自动重新创建。后台设置面板和预览状态同步也已修正。\n\n**Pedestrian captions and overlay stability fixes.** VODKA 0.8.x managed nearby-ped arrays are decoded correctly, restoring pedestrian captions. The overlay recreates itself after the game window is replaced by a compatibility layer or resolution switch. Background settings and preview state synchronization is also corrected.\n\n[GTAVI-Radio-ZH](https://github.com/liusihang/GTAVI-Radio-ZH) · [GameSub / LocalizationPlus](https://github.com/liusihang/Veyra-LocalizationPlus) · [GameSub Overlay](https://github.com/jimokulou2-ops/gamesub-overlay) · [Credits](https://github.com/Rakanrkk/LeonidaSub/bl"
       }
+    },
+    {
+      "version": "0.2.7",
+      "released": "2026-12-22",
+      "asset": {
+        "url": "https://github.com/Rakanrkk/LeonidaSub/releases/download/v0.2.7/LeonidaSub-windows-x64.zip",
+        "sha256": "38ec2dabb399bc5cd46d16c4a862ee599b3f1d6061b48716578e996ccc3739ae",
+        "size": 3813175
+      },
+      "builds": {
+        "larpcity": "untested"
+      },
+      "install": [
+        {
+          "from": "LeonidaSub.asi",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [
+        "{mods}/LeonidaSub.toml"
+      ],
+      "changelog": {
+        "en": "**修复电影视角模式（Cinematic Camera）下电台字幕、滚动歌词与路人头顶浮字被隐藏的问题。** 此前电台与路人探测仅以 `CAM::IS_GAMEPLAY_CAM_RENDERING` 作为过场门控，导致玩家在驾驶或漫游时切换电影视角后被误判为过场动画而关闭覆盖层。现新增 `CAM::IS_CINEMATIC_CAM_RENDERING`（`0xCE552407408387F8`）联合判定，电影视角下车台对白、歌词与路人 3D 浮字均正常显示，同时保持剧情过场动画期间自动隐藏。\n\n**Fixes missing radio captions, scrolling lyrics, and pedestrian overhead captions in Cinematic Camera mode.** Radio and pedestrian probes previously gated visibility solely on `CAM::IS_GAMEPLAY_CAM_RENDERING`, which evaluates to `false` when the player enables the cinematic camera and caused LeonidaSub to treat it as a cutscene. Now combines `CAM::IS_CINEMATIC_CAM_RENDERING` (`0xCE552407408387F8`) so radio dialogue, lyrics, and 3D overhead capti"
+      }
     }
   ]
 }
