@@ -1,0 +1,64 @@
+{
+  "schema": 1,
+  "id": "tempo",
+  "name": "Tempo",
+  "author": "KingofKFCJamal",
+  "homepage": "https://github.com/KingofKFCJamal/Tempo-GTA6",
+  "license": "GPL-3.0",
+  "kind": "mod",
+  "category": [
+    "gameplay"
+  ],
+  "summary": {
+    "en": "A slow-motion pill on the Quick Select wheel, with a heartbeat that speeds up as it wears off.",
+    "nl": "Een slow-motionpil in het snelmenu, met een hartslag die versnelt als het effect uitwerkt."
+  },
+  "how_to_use": {
+    "en": "Focus a vendor and press G to buy a pill. Hold Tab and press H to take one.",
+    "nl": "Richt op een verkoper en druk op G om een pil te kopen. Houd Tab ingedrukt en druk op H om er een te nemen."
+  },
+  "images": [],
+  "claims": {
+    "files": [],
+    "hotkeys": [
+      "G",
+      "H"
+    ]
+  },
+  "requires": [
+    {
+      "id": "vicehook"
+    }
+  ],
+  "conflicts": [],
+  "versions": [
+    {
+      "version": "1.0.0",
+      "released": "2026-12-22",
+      "asset": {
+        "url": "https://github.com/KingofKFCJamal/Tempo-GTA6/releases/download/v1.0.0/Tempo-v1.0.0-win64.zip",
+        "sha256": "5db57486c94ebd390d37f4eefb762232414a6e36d0deb74dd7e017b9a8803f19",
+        "size": 156976
+      },
+      "builds": {
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "Tempo.asi",
+          "to": "{mods}/"
+        },
+        {
+          "from": "Tempo.ini",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [
+        "{mods}/Tempo.ini"
+      ],
+      "changelog": {
+        "en": "Download **Tempo-v1.0.0-win64.zip** for GTA VI story mode on Xbox build 1.0.2.1 with ViceHook.\n\nHold **Tab**, press **H** on the Quick Select wheel, then release Tab. The 45-second slowdown starts after the pill animation finishes. The heartbeat and red pulse climb from 50 to 150 BPM during the final 15 seconds.\n\nFocus a shopkeeper and press **G** to buy a pill for $25. With $25 or less, one free pill is available every five minutes. Carry up to five. Doses cannot stack.\n\nBack up your save and close the game. Copy Tempo.asi and Tempo.ini into the ViceHook mods folder. Remove Adrenaline.asi if present and keep Adrenaline.asi.txt for inventory migration. The two audio effects can be disabled separately in Tempo.ini."
+      }
+    }
+  ]
+}

@@ -1,0 +1,68 @@
+{
+  "schema": 1,
+  "id": "native-transmission",
+  "name": "NativeTransmission",
+  "author": "0xAuro",
+  "homepage": "https://github.com/0xAuro/NativeTransmission",
+  "license": "GPL-3.0",
+  "kind": "mod",
+  "category": [
+    "vehicles"
+  ],
+  "summary": {
+    "en": "Manual gearbox with clutch, real reverse and park.",
+    "nl": "Handgeschakelde versnellingsbak met koppeling, echte achteruit en parkeerstand."
+  },
+  "description": {},
+  "how_to_use": {
+    "en": "Controller: X + B switches between manual and automatic, LB is the clutch. Keyboard: = switches, - is the clutch.",
+    "nl": "Controller: X + B wisselt tussen handgeschakeld en automaat, LB is de koppeling. Toetsenbord: = wisselt, - is de koppeling."
+  },
+  "images": [
+    "https://raw.githubusercontent.com/0xAuro/NativeTransmission/main/assets/controls.png"
+  ],
+  "claims": {
+    "files": [],
+    "hotkeys": [
+      "=",
+      "-"
+    ]
+  },
+  "requires": [
+    {
+      "id": "vise"
+    }
+  ],
+  "conflicts": [],
+  "versions": [
+    {
+      "version": "0.3.0",
+      "released": "2026-12-21",
+      "asset": {
+        "url": "https://github.com/0xAuro/NativeTransmission/releases/download/v0.3.0/NativeTransmission-v0.3.0.zip",
+        "sha256": "4b1148ca051a30e1051ead0d3454e355c5a8440835ecdfc1067e06492c0c67a1",
+        "size": 318824
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "NativeTransmission.asi",
+          "to": "{exe}/plugins/"
+        },
+        {
+          "from": "NativeTransmission.ini",
+          "to": "{exe}/plugins/"
+        }
+      ],
+      "keep_on_update": [
+        "{exe}/plugins/NativeTransmission.ini"
+      ],
+      "changelog": {
+        "en": "This release is a **convenient packaged build** of what is in the repo, not the only way to use NativeTransmission.\n\n> [!NOTE]\r\n> Prefer not to trust a binary? [Clone the source](https://github.com/0xAuro/NativeTransmission), run `cmake -B build -A x64` and `cmake --build build --config Release`, and copy `build\\Release\\NativeTransmission.asi` and `NativeTransmission.ini.example` (renamed to `NativeTransmission.ini`) into `plugins/`.\n\n## Install\n\n* Download `NativeTransmission-v0.3.0.zip` from the assets below and extract `NativeTransmission.asi` and `NativeTransmission.ini` into the host **`plugins/`** folder (alongside other VISE modules).\n\n## Changelog\n\n### Features\r\n\r\n* add unified NativeSeries one-time feature alerts ([#20](https://github.com/0xAuro/NativeTransmission/issues/20)) ([77a7190](https://github.com/0xAuro/NativeTransmission/commit/77a7190eac5dfc6cbc872caedc08b597f6da60ca))\r\n* append missing template keys to outdated NativeTransmission.ini ([#22](https://github.com/0xAuro/NativeTransmission/issues/22)) ([8dadc3b](https://github.com/0xAuro/NativeTransmission/commit/8dadc3b9d3b7a9deb25631a3af6efcf269448006))\r\n\r\n\r\n### Bug Fixes\r\n\r\n* smooth cross-mod toast board and 15s alert duration ([#23](https://github.com/0xAuro/NativeTransmission/issues/23)) ([73bd232](https://github.com/0xAuro/NativeTransmission/commit/73bd23236f40f290330fb6dcbc2bc99bb4f359f4))\r\n* support PlayStation and multi-controller input via GameInput hook ([#25](https://github.com/0xAuro/NativeTransmission/issues/25)) ([8ce96a6](https://github.com/0xAuro/NativeTransmission/commit/8ce96a6feb2bc46d513fde9acb70b78df01e6bda))\n\n## Integrity\n\nSHA-256 of `NativeTransmission.asi` (verify the file you downloaded matches this hash):\n\n```\n0e05d3af94849f88a39900286e445ecd9257ba4fe55710e2e14e58ff526f0388\n```\n\n---\n\n_Full history: [CHANGELOG.md](https://github.com/0xAuro/NativeTransmission/blob/v0.3.0/CHANGELOG.md)_\n"
+      }
+    }
+  ]
+}

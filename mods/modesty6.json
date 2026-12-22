@@ -1,0 +1,60 @@
+{
+  "schema": 1,
+  "id": "modesty6",
+  "name": "Modesty 6",
+  "author": "omar-raslan-16006931",
+  "homepage": "https://github.com/omar-raslan-16006931/modesty6",
+  "license": "MIT",
+  "kind": "mod",
+  "category": [
+    "characters",
+    "menus"
+  ],
+  "summary": {
+    "en": "Modesty mod: no nudity, bikinis or underwear, plus a mod menu and an outfit studio.",
+    "nl": "Zedigheidsmod: geen naakt, bikini's of ondergoed, plus een modmenu en een outfitstudio."
+  },
+  "how_to_use": {
+    "en": "F6 opens the menu, F9 the Outfit Studio.",
+    "nl": "F6 opent het menu, F9 de Outfit Studio."
+  },
+  "images": [],
+  "claims": {
+    "files": [],
+    "hotkeys": [
+      "F6",
+      "F9"
+    ]
+  },
+  "requires": [
+    {
+      "id": "vicehook"
+    }
+  ],
+  "conflicts": [],
+  "versions": [
+    {
+      "version": "6.13.2",
+      "released": "2026-12-22",
+      "asset": {
+        "url": "https://github.com/Omar-Raslan-16006931/Modesty6/releases/download/v6.13.2/Modesty6.asi",
+        "sha256": "9ad176c1b7324327aaa8fa12df0e5d9106345408adb966f34c9b91a81ab7f35c",
+        "size": 483840
+      },
+      "builds": {
+        "vodka": "untested",
+        "larpcity": "untested"
+      },
+      "install": [
+        {
+          "from": "Modesty6.asi",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "Download **Modesty6Manager.exe**, run it, click **Install**. It updates itself.\n(Modesty6.asi is the bare mod, for manual installs into your layer's mods folder.)\n"
+      }
+    }
+  ]
+}

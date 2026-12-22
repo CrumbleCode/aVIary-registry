@@ -1,0 +1,57 @@
+{
+  "schema": 1,
+  "id": "youtube-music-radio",
+  "name": "YouTube Music Radio",
+  "author": "Fantastic-Dave",
+  "homepage": "https://github.com/Fantastic-Dave/GTA-VI-YouTube-Music-Radio",
+  "license": "MIT",
+  "kind": "mod",
+  "category": [
+    "music"
+  ],
+  "summary": {
+    "en": "Your YouTube Music playlists as a station on the radio wheel. A fork of GTA VI Spotify Radio.",
+    "nl": "Je YouTube Music-afspeellijsten als zender op het radiowiel. Een fork van GTA VI Spotify Radio."
+  },
+  "description": {
+    "en": "Needs Windows 11 and a YouTube Music desktop app (Pear Desktop or YTMDesktop). It can't be installed next to the Spotify version.",
+    "nl": "Vereist Windows 11 en een YouTube Music-app voor de desktop (Pear Desktop of YTMDesktop). Kan niet naast de Spotify-versie staan."
+  },
+  "how_to_use": {},
+  "images": [
+    "https://raw.githubusercontent.com/Fantastic-Dave/GTA-VI-YouTube-Music-Radio/main/docs/images/screenshot-1.png"
+  ],
+  "claims": {
+    "files": [],
+    "hotkeys": []
+  },
+  "requires": [],
+  "conflicts": [
+    "vi-radio"
+  ],
+  "versions": [
+    {
+      "version": "0.4.2",
+      "released": "2026-12-20",
+      "asset": {
+        "url": "https://github.com/Fantastic-Dave/GTA-VI-YouTube-Music-Radio/releases/download/v0.4.2/vi_radio.zip",
+        "sha256": "992ae46162b32cf9a27b2b369884eda65358febc8c52532dda38a166863771fa",
+        "size": 454707
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "vi_radio.asi",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "**Fixes a \"Missing entry: vi_guard\" error box during updates.**\r\n\r\nUpdating from v0.3.0 or earlier while the game was running could show a RunDLL error box saying `Missing entry: vi_guard` (once, during the switch-over). The old version, still running, started its volume helper on the new file, which no longer has it. This version has a harmless stand-in for that entry, so the box doesn't appear.\r\n\r\nIf you saw the box: click OK, nothing is broken. If YouTube Music was quiet on your PC afterwards, start the game once (it puts the volume back) or raise YouTube Music in Windows' volume mixer.\r\n\r\nOn v0.2.0 or later this arrives by itself at your next game start.\r\n\r\nBuilt on [c4k3ss/GTA-VI-Spotify-Radio](https://github.com/c4k3ss/GTA-VI-Spotify-Radio), which does all the game-side work.\r\n\n\n**Full Changelog**: https://github.com/Fantastic-Dave/GTA-VI-YouTube-Music-Radio/compare/v0.4.1...v0.4.2"
+      }
+    }
+  ]
+}

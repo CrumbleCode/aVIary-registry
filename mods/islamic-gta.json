@@ -1,0 +1,64 @@
+{
+  "schema": 1,
+  "id": "islamic-gta",
+  "name": "Islamic GTA (Modest Leonida)",
+  "author": "iiMBdr",
+  "homepage": "https://github.com/iiMBdr/Islamic-GTA",
+  "license": "MIT",
+  "kind": "mod",
+  "category": [
+    "characters"
+  ],
+  "summary": {
+    "en": "Dresses people in the streets modestly, at full spawn range.",
+    "nl": "Kleedt mensen op straat bedekt, tot op volle afstand."
+  },
+  "description": {},
+  "how_to_use": {
+    "en": "Starts by itself. F3 turns it on or off.",
+    "nl": "Start vanzelf. F3 zet het aan of uit."
+  },
+  "images": [
+    "https://raw.githubusercontent.com/iiMBdr/Islamic-GTA/main/assets/beach-before.jpg",
+    "https://raw.githubusercontent.com/iiMBdr/Islamic-GTA/main/assets/beach-after.jpg",
+    "https://raw.githubusercontent.com/iiMBdr/Islamic-GTA/main/assets/club-before.jpg",
+    "https://raw.githubusercontent.com/iiMBdr/Islamic-GTA/main/assets/club-after.jpg"
+  ],
+  "claims": {
+    "files": [],
+    "hotkeys": [
+      "F3"
+    ]
+  },
+  "requires": [
+    {
+      "id": "vise"
+    }
+  ],
+  "conflicts": [],
+  "versions": [
+    {
+      "version": "1.0.0",
+      "released": "2026-12-18",
+      "asset": {
+        "url": "https://github.com/iiMBdr/Islamic-GTA/releases/download/v1.0.0/Islamic-GTA-v1.0.0.zip",
+        "sha256": "d5754aad7fd7c195a6e85d1e060ca2a505db390381bf97f0e5985d7be0e00915",
+        "size": 102368
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "IslamicGTA.asi",
+          "to": "{exe}/plugins/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "﻿# Islamic GTA v1.0.0 (Modest Leonida for GTA VI PC)\n\nFirst official release of **Islamic GTA**, a lightweight, open-source native C++ (\\.asi\\) modesty mod for GTA VI PC (\\1.0.2.1\\).\n\n## Highlights\n- **Full-World Spawn-Range Dressing (\\150–300m\\):** Scans \\CPedPool\\ directly so beaches, clubs, and streets are modestly dressed from afar before you walk close.\n- **78 Varied Gender-Matched Outfits:** 48 full-length Women's sweatshirts/hoodies + high-waist joggers/jeans (zero cropped-waist gaps) + 30 Men's long-sleeve shirts/sweatshirts + full-length pants.\n- **Lucia Executive Bank-Employee Suit & Shower Protection:** Automatically dresses Lucia in a classy formal Bank-Employee outfit (*White Long-Sleeve Satin Blouse + Black Single-Breasted Blazer + Black Wide Creased Suit Pants*) in showers or any revealing scene, and keeps Jason clothed in showers without blocking wardrobe outfits or controls.\n- **Zero-Stutter Performance:** 48-slot heap \\Regions\\ cache + 1-ped-per-16ms budget pacing + one-time asset pre-warming.\n- **100% Open-Source & Safe:** Imports only \\ViceHook.dll\\, \\KERNEL32.dll\\, and \\USER32.dll\\. Zero network imports, zero game file modifications.\n\n## Installation\n- **VISE:** Copy \\IslamicGTA.asi\\ into \\plugins\\IslamicGTA.asi\\.\n- **ViceHook:** Copy \\IslamicGTA.asi\\ into \\mods\\IslamicGTA.asi\\.\n- **Toggle:** Auto-ON at launch; press **\\F3\\** anytime in-game to toggle ON/OFF.\r\n"
+      }
+    }
+  ]
+}

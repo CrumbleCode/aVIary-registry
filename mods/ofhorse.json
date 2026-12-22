@@ -1,0 +1,68 @@
+{
+  "schema": 1,
+  "id": "ofhorse",
+  "name": "Ofhorse",
+  "author": "keiranross",
+  "homepage": "https://github.com/keiranross/Ofhorse",
+  "license": "GPL-3.0",
+  "kind": "mod",
+  "category": [
+    "gameplay"
+  ],
+  "summary": {
+    "en": "Call a horse, climb into the saddle, then walk, trot and gallop.",
+    "nl": "Roep een paard, stap in het zadel en loop, draf en galoppeer."
+  },
+  "description": {},
+  "how_to_use": {
+    "en": "H (D-pad left) calls a horse, F (Y) gets on or off, hold Shift (A) to gallop.",
+    "nl": "H (D-pad links) roept een paard, F (Y) stapt op of af, houd Shift (A) ingedrukt om te galopperen."
+  },
+  "images": [
+    "https://raw.githubusercontent.com/keiranross/Ofhorse/main/.github/ofhorse-ride.gif"
+  ],
+  "claims": {
+    "files": [],
+    "hotkeys": [
+      "H",
+      "F",
+      "P"
+    ]
+  },
+  "requires": [
+    {
+      "id": "vise",
+      "min": "0.9.0"
+    }
+  ],
+  "conflicts": [],
+  "versions": [
+    {
+      "version": "1.0.0",
+      "released": "2026-12-19",
+      "asset": {
+        "url": "https://github.com/keiranross/Ofhorse/releases/download/v1.0.0/Ofhorse-1.0.0.zip",
+        "sha256": "81bf6a2e79a08070976c5a4a581ee97b4ae2efca32f98280f107d2c7caa3f4ff",
+        "size": 7741882
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "scripts/horseride.luau",
+          "to": "{exe}/scripts/"
+        },
+        {
+          "from": "mods/stream/addon/**",
+          "to": "{exe}/mods/stream/addon/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "The first release of Ofhorse. GTA VI has horses, saddles and a whole state to ride across; now it has riding too.\n\n**What's in it**\n\n- **Call a horse** with H (D-pad left). It's brought to you, or comes back if it wandered off.\n- **Get on and off** with F (Triangle / Y): a foot in the stirrup and a swing up into the saddle, then the same thing backwards. Borrowed from the game's quad bike. The horse hasn't noticed.\n- **Walk, trot and gallop** with WASD or the left stick; hold sprint to gallop.\n- **The game's own saddle and blanket**, a bridle fitted to the horse's head in seven sizes, and reins that follow your hands.\n- **A rider who rides**: he breathes when you stop, sways at a walk, sits the trot and leans into the gallop.\n- **Camera bob** that moves with the horse's stride.\n- **P (D-pad right)** puts you in the game's other seats, the quad bike or the back of a motorbike. Nobody asked for this.\n\n**Install**\n\nYou need GTA VI 1.0.2.1 and [VISE](https://github.com/letilav0/VISE) v0.9.0 or newer. Unzip `Ofhorse-1.0.0.zip` into your game folder (it holds `scripts/horseride.luau` and the tack and animations in `mods/stream/addon/`), then start or restart the game.\n\n**Known quirks**\n\n- The horse steers itself where you point, so it takes tight corners like it's thinking about it.\n- Jason rides each gait at the right rhythm but not always on the same beat as the hooves. First lesson.\n"
+      }
+    }
+  ]
+}

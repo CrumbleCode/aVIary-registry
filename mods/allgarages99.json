@@ -1,0 +1,58 @@
+{
+  "schema": 1,
+  "id": "allgarages99",
+  "name": "AllGarages99",
+  "author": "psd8p9czyk-lang",
+  "homepage": "https://github.com/psd8p9czyk-lang/AllGarages99",
+  "license": "MIT",
+  "kind": "mod",
+  "category": [
+    "vehicles"
+  ],
+  "summary": {
+    "en": "Garages hold 99 cars, and up to 400 vehicles can be registered.",
+    "nl": "Garages bieden plaats aan 99 auto's, en je kunt tot 400 voertuigen registreren."
+  },
+  "description": {},
+  "how_to_use": {},
+  "images": [
+    "https://raw.githubusercontent.com/psd8p9czyk-lang/AllGarages99/main/assets/gallery-1-before-after.png",
+    "https://raw.githubusercontent.com/psd8p9czyk-lang/AllGarages99/main/assets/gallery-2-install.png",
+    "https://raw.githubusercontent.com/psd8p9czyk-lang/AllGarages99/main/assets/gallery-3-tested.png"
+  ],
+  "claims": {
+    "files": [],
+    "hotkeys": []
+  },
+  "requires": [
+    {
+      "id": "vise",
+      "min": "0.6.0"
+    }
+  ],
+  "conflicts": [],
+  "versions": [
+    {
+      "version": "1.0.4",
+      "released": "2026-12-21",
+      "asset": {
+        "url": "https://github.com/psd8p9czyk-lang/AllGarages99/releases/download/v1.0.4/AllGarages99-v1.0.4.zip",
+        "sha256": "60374562ace0f19d87acd84b54d0ef34ca9cc3ff900a333e1bba5fd8a5c9e4dc",
+        "size": 884023
+      },
+      "builds": {
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "AllGarages99.asi",
+          "to": "{exe}/plugins/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "# AllGarages99 v1.0.4 — 修复“我的载具”空卡选中崩溃（0x22FA017）\n\n## 修复\n- 个人车不足 2 辆时，游戏脚本 `gamemodes func_23B642` 会经条件 `0xC95E7E5E` 补一张 `_isEmpty=1` 的“空”占位卡；光标移到它上面时游戏在 `larp-image+0x22FA017` 崩溃（3DM ISSUE-3 同签名）。\n- v1.0.4 在条件求值器 `larp-image+0xFCE80` 上只把这个 hash 强制为 **false**：游戏不再补空卡，“我的载具”从真实个人车直接进入“车库”列表；其它条件 hash 原样传递。\n- 实测（41 行复现档，D:\\Vodka\\data）：进入“飞车兄弟 → 我的载具”，全部车库 chunk 一遍，无报错、无崩溃；用户确认“问题解决”。`crashes.log` 无新记录。\n\n## 包含此前改动\n- v1.0.3：40 → 400 已登记车辆上限（hook `+0x5D19040`，size 表项 `0xC5CAFB2C`），99 行存档读入/自动保存/重读实测通过；已去掉实验性 bypass。\n- v1.0.2 登记崩溃修复、v1.0.1 tower 例外、99 格车位扩展。\n\n## 注意\n- 个人车为 **0 辆** 时，游戏的另一条 fallback 分支仍可能补一张空卡（未在本次报告场景中）；有 1 辆及以上个人车时已不补空卡。\n- 有超过 40 辆已登记车的存档，请始终带着 v1.0.3+ 加载。\n- Build: `AllGarages99.asi` 182,784 B，SHA256 `01799B3D9F3E1ED961DC455FEB546957E8C11E7C01BA492CB1AEA19EF52C4D78`。\n- 详见 `CHANGELOG.md` / `README.md`。"
+      }
+    }
+  ]
+}

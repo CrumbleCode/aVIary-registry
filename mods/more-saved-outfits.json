@@ -1,0 +1,66 @@
+{
+  "schema": 1,
+  "id": "more-saved-outfits",
+  "name": "More Saved Outfits and Rename",
+  "author": "Vausito",
+  "homepage": "https://github.com/Vausito/more-saved-outfits-and-rename",
+  "license": "MIT",
+  "kind": "mod",
+  "category": [
+    "characters"
+  ],
+  "summary": {
+    "en": "Up to 31 saved outfits per character instead of 10, and give them any name.",
+    "nl": "Tot 31 opgeslagen outfits per personage in plaats van 10, met een naam naar keuze."
+  },
+  "description": {},
+  "how_to_use": {
+    "en": "Wardrobe > Outfits > Saved Outfits: pick an outfit and press RENAME to type a name.",
+    "nl": "Kledingkast > Outfits > Saved Outfits: kies een outfit en druk op RENAME om een naam te typen."
+  },
+  "images": [
+    "https://raw.githubusercontent.com/Vausito/more-saved-outfits-and-rename/main/screenshots/cover.png",
+    "https://raw.githubusercontent.com/Vausito/more-saved-outfits-and-rename/main/screenshots/saved-outfits.jpg"
+  ],
+  "claims": {
+    "files": [],
+    "hotkeys": []
+  },
+  "requires": [
+    {
+      "id": "vise"
+    }
+  ],
+  "conflicts": [],
+  "versions": [
+    {
+      "version": "1.0.1",
+      "released": "2026-12-22",
+      "asset": {
+        "url": "https://github.com/Vausito/more-saved-outfits-and-rename/releases/download/v1.0.1/More-Saved-Outfits-and-Rename-1.0.1.zip",
+        "sha256": "2599b5827ec069fdc815ea26b94085d5acef3e55a3fb12e269caa51cc42a114f",
+        "size": 172280
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "More-Saved-Outfits-and-Rename/plugins/saved_outfits.asi",
+          "to": "{exe}/plugins/"
+        },
+        {
+          "from": "More-Saved-Outfits-and-Rename/plugins/saved_outfits.txt",
+          "to": "{exe}/plugins/"
+        }
+      ],
+      "keep_on_update": [
+        "{exe}/plugins/saved_outfits.txt"
+      ],
+      "changelog": {
+        "en": "- **Fixed: with Wardrobe Studio, the list stayed at 10 outfits.** The mod now adds its rows to the shop catalogue the game really uses. (#1)\n- **Fixed: on some setups the mod needed several minutes to start.** It now finds the game's scripts as soon as they are loaded.\n- Fixed: the extra outfits were turned off if another mod had already changed the same item lookup. Both now work together.\n- Your outfits, names and settings are kept.\n- Tested in game on LMB, and on VODKA together with Wardrobe Studio 1.0.8 and Extended Trunk Outfits 1.1.0.\n\nTo update: close the game, extract the zip and run `Install.cmd`, or copy `plugins\\saved_outfits.asi` by hand (see README). Needs GTA VI v1.0.2.1 with VISE.\n\n**Back up your save first:** outfits number 11 and up only exist while the mod is there.\n\nThe zip contains no game files. Source code is in this repository (MIT).\n\nSHA-256 of `More-Saved-Outfits-and-Rename-1.0.1.zip`: `2599b5827ec069fdc815ea26b94085d5acef3e55a3fb12e269caa51cc42a114f`\n"
+      }
+    }
+  ]
+}

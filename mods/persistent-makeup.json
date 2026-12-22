@@ -1,0 +1,57 @@
+{
+  "schema": 1,
+  "id": "persistent-makeup",
+  "name": "Persistent Makeup",
+  "author": "Vausito",
+  "homepage": "https://github.com/Vausito/persistent-makeup",
+  "license": "MIT",
+  "kind": "mod",
+  "category": [
+    "characters"
+  ],
+  "summary": {
+    "en": "Lucia's makeup no longer wears off, also after the sink, the shower and sleeping.",
+    "nl": "De make-up van Lucia slijt niet meer, ook niet na de wasbak, de douche of slapen."
+  },
+  "description": {},
+  "how_to_use": {},
+  "images": [
+    "https://raw.githubusercontent.com/Vausito/persistent-makeup/main/screenshots/cover.png",
+    "https://raw.githubusercontent.com/Vausito/persistent-makeup/main/screenshots/makeup-swimming.jpg"
+  ],
+  "claims": {
+    "files": [],
+    "hotkeys": []
+  },
+  "requires": [
+    {
+      "id": "vise"
+    }
+  ],
+  "conflicts": [],
+  "versions": [
+    {
+      "version": "1.0.0",
+      "released": "2026-12-22",
+      "asset": {
+        "url": "https://github.com/Vausito/persistent-makeup/releases/download/v1.0.0/Persistent-Makeup-1.0.0.zip",
+        "sha256": "3980f96b5c6e5cf8363db7fdab1c84d91553cfdb8bb4614c4a6c18594020a6bf",
+        "size": 98305
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "Persistent-Makeup/plugins/persistent_makeup.asi",
+          "to": "{exe}/plugins/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "First release.\n\n- Lucia's makeup no longer wears off: swimming, water, sweat, hits and time no longer damage it.\n- It stays on after the sink (Freshen up), the shower and sleeping.\n- You still change it or take it off at the mirror or the salon, as usual.\n- Missions are left alone: when a mission's own script damages or removes the makeup for a scene, the mod lets it.\n\nNothing to set up. Works with your existing save, and you can remove the mod whenever you want.\n\nTo install: close the game, extract the zip and run `Install.cmd`, or copy the `plugins` folder by hand (see README). Needs GTA VI v1.0.2.1 with VISE and its ViceHook.dll.\n\nTested in game on LMB with VISE 0.9.0. Not tested on VODKA yet: feedback welcome.\n\nThe zip contains no game files. Source code is in this repository (MIT).\n\nSHA-256 of `Persistent-Makeup-1.0.0.zip`: `3980f96b5c6e5cf8363db7fdab1c84d91553cfdb8bb4614c4a6c18594020a6bf`\n"
+      }
+    }
+  ]
+}

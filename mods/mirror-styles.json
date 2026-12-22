@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "id": "mirror-styles",
+  "name": "Mirror Styles",
+  "author": "Vausito",
+  "homepage": "https://github.com/Vausito/mirror-styles",
+  "license": "MIT",
+  "kind": "mod",
+  "category": [
+    "characters"
+  ],
+  "summary": {
+    "en": "Use the hairstyles, beards and makeup you bought at the safehouse mirror, for free.",
+    "nl": "Gebruik de kapsels, baarden en make-up die je kocht gratis bij de spiegel in je safehouse."
+  },
+  "description": {},
+  "how_to_use": {},
+  "images": [
+    "https://raw.githubusercontent.com/Vausito/mirror-styles/main/screenshots/cover.png",
+    "https://raw.githubusercontent.com/Vausito/mirror-styles/main/screenshots/mirror-hairstyle.webp"
+  ],
+  "claims": {
+    "files": [],
+    "hotkeys": []
+  },
+  "requires": [
+    {
+      "id": "vise",
+      "min": "0.8.0"
+    }
+  ],
+  "conflicts": [],
+  "versions": [
+    {
+      "version": "1.0.1",
+      "released": "2026-12-22",
+      "asset": {
+        "url": "https://github.com/Vausito/mirror-styles/releases/download/v1.0.1/Mirror-Styles-1.0.1.zip",
+        "sha256": "f0374fc7fe30b92edad7eb8a16b046a07519af174bfd227167567162e948ccab",
+        "size": 140249
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "Mirror-Styles/plugins/mirror.asi",
+          "to": "{exe}/plugins/"
+        },
+        {
+          "from": "Mirror-Styles/plugins/mirror.txt",
+          "to": "{exe}/plugins/"
+        },
+        {
+          "from": "Mirror-Styles/scripts/mirror_tracker.luau",
+          "to": "{exe}/scripts/"
+        },
+        {
+          "from": "Mirror-Styles/scripts/lib/mirror_candidates.luau",
+          "to": "{exe}/scripts/lib/"
+        }
+      ],
+      "keep_on_update": [
+        "{exe}/plugins/mirror.txt"
+      ],
+      "changelog": {
+        "en": "- Fixed: the plugin scanned the game's memory every second and read too far, which filled the LMB / VODKA log with 0xc0000005 errors and could cause stutter.\n- Fixed: \"Current hair is too short\" could come back if the game reloaded its script somewhere else in memory.\n- Corrected the description: the game only remembers the style you are wearing, so styles bought before installing the mod have to be bought once more.\n- This version passed my tests outside the game, but I have not tested it in game yet. Please report any problem, with your mirror.log.\n\nTo update: close the game, extract the zip and run `Install.cmd`, or copy the files by hand (see README). Needs GTA VI v1.0.2.1 with VISE.\n\nThe zip contains no game files. Source code is in this repository (MIT).\n\nSHA-256 of `Mirror-Styles-1.0.1.zip`: `f0374fc7fe30b92edad7eb8a16b046a07519af174bfd227167567162e948ccab`\n"
+      }
+    }
+  ]
+}

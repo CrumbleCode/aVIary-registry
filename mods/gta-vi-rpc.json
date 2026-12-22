@@ -1,0 +1,55 @@
+{
+  "schema": 1,
+  "id": "gta-vi-rpc",
+  "name": "GTA VI RPC",
+  "author": "c4k3ss",
+  "homepage": "https://github.com/c4k3ss/GTA-VI-RPC",
+  "license": "MIT",
+  "kind": "mod",
+  "category": [
+    "tools"
+  ],
+  "summary": {
+    "en": "Discord status that shows where you are (area, building, street) and the in-game time.",
+    "nl": "Discord-status die laat zien waar je bent (gebied, gebouw, straat) en hoe laat het in het spel is."
+  },
+  "description": {},
+  "how_to_use": {
+    "en": "Have the Discord desktop app open when you start the game.",
+    "nl": "Zorg dat de Discord-app openstaat als je het spel start."
+  },
+  "images": [
+    "https://raw.githubusercontent.com/c4k3ss/GTA-VI-RPC/main/presence.png"
+  ],
+  "claims": {
+    "files": [],
+    "hotkeys": []
+  },
+  "requires": [],
+  "conflicts": [],
+  "versions": [
+    {
+      "version": "0.4.1",
+      "released": "2026-12-19",
+      "asset": {
+        "url": "https://github.com/c4k3ss/GTA-VI-RPC/releases/download/v0.4.1/vi_rpc.zip",
+        "sha256": "0f3d0ca5de5334a2faa7aa1caf876b8a1baeb99ed16ef1b8441db95b6932dc51",
+        "size": 268439
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "vi_rpc.asi",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "**Fixes the presence staying on \"Loading\"** when your in-game date is in January (#1).\r\n\r\nThe game counts its months from 0, so January is month 0. v0.4.0 only took months 1 to 12, so in January it never accepted the game's clock and never got past \"Loading\". It now takes 0 to 11. Thanks to @SNAIDYx for the report and the full log.\r\n\r\n## Update\r\n\r\n- **With `auto_update = on` (the default):** v0.4.0 downloads this version by itself at the next game start, and it loads at the start after that.\r\n- **By hand:** download `vi_rpc.zip`, check it against `SHA256SUMS.txt`, close the game, and replace `vi_rpc.asi` in your `mods` (or .asi loader plugin) folder.\r\n\r\nNothing else changed. The old app (`vi-rpc.exe`) is still attached for 0.3.x copies, unchanged at 0.4.0.\r\n\r\n## Testing and compatibility\r\n\r\nv0.4.0 is tested by us on Windows 11 with VODKA 0.8.1, on the Xbox Series game build 1.0.2.1. This fix changes that one check and is covered by unit tests. We have no January save to try it in game. Something wrong? [Open an issue](https://github.com/c4k3ss/GTA-VI-RPC/issues) with your `vi_rpc.log` (next to `vi_rpc.asi`).\r\n\r\nAlso by me: [GTA VI Spotify Radio](https://github.com/c4k3ss/GTA-VI-Spotify-Radio), a Spotify station on the game's radio wheel.\r\n"
+      }
+    }
+  ]
+}

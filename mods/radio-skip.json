@@ -1,0 +1,55 @@
+{
+  "schema": 1,
+  "id": "radio-skip",
+  "name": "Radio Skip",
+  "author": "robzombie91",
+  "homepage": "https://git.gtahub.st/robzombie91/radio-skip-mod",
+  "license": "GPL-3.0",
+  "kind": "mod",
+  "category": [
+    "music"
+  ],
+  "summary": {
+    "en": "Skip the song on the radio and stay on your station.",
+    "nl": "Sla het nummer op de radio over en blijf op je zender."
+  },
+  "how_to_use": {
+    "en": "Press F11 in a car.",
+    "nl": "Druk op F11 in een auto."
+  },
+  "images": [],
+  "claims": {
+    "files": [],
+    "hotkeys": [
+      "F11"
+    ]
+  },
+  "requires": [
+    {
+      "id": "vicehook"
+    }
+  ],
+  "conflicts": [],
+  "versions": [
+    {
+      "version": "0.1.0",
+      "released": "2026-12-18",
+      "asset": {
+        "url": "https://git.gtahub.st/robzombie91/radio-skip-mod/releases/download/v0.1.0/radio_skip.asi",
+        "sha256": "cb99d86cbe7aa25f24433d4aedde02b1671fdaf8d56f5aaac5df2ef03d6e13d6",
+        "size": 186880
+      },
+      "builds": {
+        "vodka": "untested",
+        "larpcity": "untested"
+      },
+      "install": [
+        {
+          "from": "radio_skip.asi",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": []
+    }
+  ]
+}

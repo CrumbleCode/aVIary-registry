@@ -1,0 +1,56 @@
+{
+  "schema": 1,
+  "id": "keep-headphones",
+  "name": "KeepHeadphones",
+  "author": "realdegrees",
+  "homepage": "https://github.com/realdegrees/KeepHeadphones",
+  "license": "MIT",
+  "kind": "mod",
+  "category": [
+    "music"
+  ],
+  "summary": {
+    "en": "Keep your headphones on in vehicles that have a radio.",
+    "nl": "Houd je koptelefoon op in voertuigen met een radio."
+  },
+  "description": {},
+  "how_to_use": {},
+  "images": [
+    "https://raw.githubusercontent.com/realdegrees/KeepHeadphones/main/assets/banner.png"
+  ],
+  "claims": {
+    "files": [],
+    "hotkeys": []
+  },
+  "requires": [
+    {
+      "id": "vise",
+      "min": "0.7.1"
+    }
+  ],
+  "conflicts": [],
+  "versions": [
+    {
+      "version": "1.1.0",
+      "released": "2026-12-18",
+      "asset": {
+        "url": "https://github.com/realdegrees/KeepHeadphones/releases/download/v1.1.0/KeepHeadphones.asi",
+        "sha256": "0e5abab0eaf43104f5f5dc425c3908aa05c0c8c6b1631b5bf666a731c10cdd98",
+        "size": 149504
+      },
+      "builds": {
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "KeepHeadphones.asi",
+          "to": "{exe}/plugins/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "The mod no longer syncs the radio station between the vehicle radio and the headphones. Each keeps whatever station it was set to. Everything else is unchanged: headphones stay on when you enter a vehicle, and the vehicle radio stays off while you wear them."
+      }
+    }
+  ]
+}

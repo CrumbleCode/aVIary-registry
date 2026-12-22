@@ -18,7 +18,9 @@
     "en": "Start the game: the text is in Turkish.",
     "nl": "Start het spel: de tekst is in het Turks."
   },
-  "images": [],
+  "images": [
+    "https://raw.githubusercontent.com/emretascii/gta6-tr-yama/main/.github/assets/larp-bin.png"
+  ],
   "claims": {
     "files": [],
     "hotkeys": []
