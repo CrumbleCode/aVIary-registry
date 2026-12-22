@@ -239,6 +239,33 @@
       "changelog": {
         "en": "### Changes\n- Fixed an intermittent crash on launch caused by a race while installing hooks.\r\n"
       }
+    },
+    {
+      "version": "0.6.3",
+      "released": "2026-12-22",
+      "asset": {
+        "url": "https://github.com/reqlay/fp-drivecam/releases/download/v0.6.3/fp_drivecam.dll",
+        "sha256": "cf7395202cf005eb28953e67298e04211b70c992219dc92201e2110ff3b61c6c",
+        "size": 338432
+      },
+      "builds": {
+        "darner": "untested",
+        "larpcity": "untested",
+        "victory": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "fp_drivecam.dll",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [
+        "{mods}/fp-drivecam.ini"
+      ],
+      "changelog": {
+        "en": "### Changes\n- The view now looks down over crests, up out of dips, and toward the landing on jumps (less while turning).\n- Added `motion_scale` to tone down all camera movement at once.\n- Horizon leveling now stays at full strength while your phone is out.\n- On leaning bikes and banked aircraft, the view now turns along the horizon instead of dipping.\n\n### New `fp-drivecam.ini` keys (added automatically on launch)\n```ini\nmotion_scale = 1.0 # overall strength, 0 to 1 (horizon leveling stays full until 0)\n\n# Look-ahead and drift tracking\nvertical_look_enabled = true # crests, dips and jumps (not on boats or aircraft)\nvertical_look_scale = 1.0\n```\n"
+      }
     }
   ]
 }

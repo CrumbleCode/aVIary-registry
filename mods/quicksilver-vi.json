@@ -89,6 +89,35 @@
       "changelog": {
         "en": "Initial release 0.1.0. Keyboard controls: E toggles slow motion, T speeds up, G slows down, Y resets. All keyboard keys and gamepad buttons are in quicksilver.ini. Install: unzip into the runner bin folder. You get plugins/quicksilver.asi and quicksilver.ini. Requires VISE."
       }
+    },
+    {
+      "version": "0.3.0",
+      "released": "2026-12-21",
+      "asset": {
+        "url": "https://github.com/ApolloVulpez/QuicksilverVI/releases/download/v0.3.0/QuicksilverVI-0.3.0.zip",
+        "sha256": "3d005b17dbd99ff473538201321df1b93c3a43dc355ecbde21d86889383e4ce6",
+        "size": 241944
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "plugins/quicksilver.asi",
+          "to": "{exe}/plugins/"
+        },
+        {
+          "from": "quicksilver.ini",
+          "to": "{exe}/"
+        }
+      ],
+      "keep_on_update": [
+        "{exe}/quicksilver.ini"
+      ],
+      "changelog": {
+        "en": "## Whats New\n\n### Physics & Movement\n\n* Complete physics rewrite: Quicksilver now uses its own physics code to control Jasons velocity, removing instability caused by conflicting game collisions and movement code. This solves random air launches, walking up stairs or inclines, and other things\n* All jumps, and other climbing physics works like normal in slow mo now. Allowing for more precise control, and more fun traversal\n* Collisions are fixed, cars and props no longer launch/teleport Jason\n* You can now climb stairs\n\n### Abilities\n\n* New Toggle for abilities such as the smash, mass, touch knockback and windows smash allowing for more precision whilst inside interiors\n\n### World Speed & HU"
+      }
     }
   ]
 }

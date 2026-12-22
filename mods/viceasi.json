@@ -80,6 +80,29 @@
       "changelog": {
         "en": "Part of [ViceSuite](https://github.com/PEVsufferer/ViceSuite): ViceSuite branding, a conflict-free keymap, settings and logs under `%LOCALAPPDATA%\\ViceSuite\\`, and safer D3D12/WndProc hook sharing between the suite mods.\n\nBuilt from `main` with Release x64 (0 warnings), and all unit tests passed. The UIs were checked visually in a headless D3D12/D3D11 test harness on a hidden desktop (all overlays open at once, 1920x1080), not yet in the game itself.\n\n**Full Changelog**: https://github.com/PEVsufferer/ViceASI/compare/v1.1.0...v1.2.0\n"
       }
+    },
+    {
+      "version": "1.2.1",
+      "released": "2026-12-22",
+      "asset": {
+        "url": "https://github.com/PEVsufferer/ViceASI/releases/download/v1.2.1/ViceASI-v1.2.1-win64.zip",
+        "sha256": "71edb2815c11ecc71e03c2ee9def9f6f50a1f1ba6a70172511fa97f6dbb25f77",
+        "size": 925734
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "dlls/winmm.dll",
+          "to": "{exe}/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "**Full Changelog**: https://github.com/PEVsufferer/ViceASI/compare/v1.2.0...v1.2.1"
+      }
     }
   ]
 }

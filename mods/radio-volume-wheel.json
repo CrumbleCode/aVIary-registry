@@ -94,6 +94,29 @@
       "changelog": {
         "en": "## GTA VI Radio Wheel Volume Control v1.0.0\n\nZero-detour standalone `.asi` plugin for GTA VI 1.0.2.1 (VODKA / Larp / ViceHook).\n\n### Highlights\n- Adjusts **Vehicle** & **Earbuds** radio volume on the fly without touching game master/dialogue/SFX volume\n- **Native Horizontal `CUiPrompt`** on the Radio Wheel (`Hold D-Pad Left + Y` cycles `Mute → 25% → 50% → 75% → 100%`), gated on `hud_quick_select` (`0x2C790E9C`)\n- **Keyboard shortcuts**: `Ctrl + PageUp` / `Ctrl + PageDown` / `Ctrl + M`\n- **Zero `.text` detours** — compatible with all other radio & HUD mods\n\n### Quick Install\nDrop `gta_vi_radio_volume.asi` into your runtime's `mods/` folder.\n\n### SHA-256 Checksums\n```\neb54f5d9f39a22c69b55ac411"
       }
+    },
+    {
+      "version": "1.0.3",
+      "released": "2026-12-22",
+      "asset": {
+        "url": "https://github.com/nvianin/GTA-VI-Radio-Volume/releases/download/v1.0.3/GTA-VI-Radio-Volume-v1.0.3.zip",
+        "sha256": "2594886862c69527eef1aace2601945421474d4c464aad31669697328298acf9",
+        "size": 145759
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "gta_vi_radio_volume.asi",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "## What's Changed\n\n- **Eliminated per-tick `VirtualQuery` calls (Proton / VODKA FPS fix)**: Replaced runtime readability checks with a single-instruction VEH read probe (`rv_probe_byte`) plus a 250 ms per-thread cache for write checks, preventing contention on Wine/Proton's process-wide memory lock (inspired by `@7eventy7`'s fix on `GTA-VI-Minimap-Speedometer`).\n- **Native `ioPad` controller fallback**: Reads GTA VI's internal `ioPad` state alongside XInput so non-XInput / Proton controllers reliably trigger the `Y` volume cycle on the Radio Wheel.\n- **Radio-tab-only prompt gating**: Verifies `ACT_INVENTORY_AUDIO_MENU` and the radio wheel tray before displaying the volume prompt so it never "
+      }
     }
   ]
 }

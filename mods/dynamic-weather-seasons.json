@@ -156,6 +156,31 @@
       "changelog": {
         "en": "Dynamic weather and seasons for GTA VI (ViceHook plugin). Download **DynamicWeatherSeasons-0.5.2.zip** below and copy `DynamicWeatherSeasons.asi` into your launcher's `mods` folder (ViceHook required).\r\n\r\n**0.5.2**\r\n- The season now stays the same when you restart the game or load a save, until its days are over. You can also get a new season after every restart or every load.\r\n- The weather is set within seconds after loading, instead of changing for a minute. This can be switched off.\r\n- Fixed: after loading, the game's own season could replace the chosen one until you slept or went inside a building.\r\n\r\nTo uninstall, delete DynamicWeatherSeasons.asi, .ini, .season and .log from the mods f"
       }
+    },
+    {
+      "version": "0.8.3",
+      "released": "2026-12-22",
+      "asset": {
+        "url": "https://github.com/kGierek/dynamic-weather-seasons/releases/download/0.8.3/DynamicWeatherSeasons-0.8.3.zip",
+        "sha256": "020985edc481a829a069514aa94f7c8c680facb715de7869712b39f22ca9644a",
+        "size": 760853
+      },
+      "builds": {
+        "darner": "untested",
+        "larpcity": "untested",
+        "victory": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "DynamicWeatherSeasons.asi",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "0.8.3\r\n\r\n- Fixed: grass and fields in the distance had no snow and turned white only when you got close\r\n- Fuller snow on the ground, roads, grass, trees and roofs\r\n\r\n**Notes**\r\n- Everything is in `DynamicWeatherSeasons.asi`, nothing else is needed.\r\n- For game build 1.0.2.1.\r\n- The source is public (GPL-3.0). Feel free to learn from it and build on it.\r\n\r\n**Requirements**\r\n\r\n- **One** mod loader, **not both**:\r\n  - **ViceHook** (https://github.com/0x000NULL/vicehook), or\r\n  - **VISE** (tested on VISE 0.9.7), which runs ViceHook mods by itself\r\n- Turn **off** your launcher's weather fix, as this mod replaces it:\r\n  - VODKA: *Dynamic Weather Fix* in the launcher\r\n  - LMB: *Weather fix* in F10"
+      }
     }
   ]
 }

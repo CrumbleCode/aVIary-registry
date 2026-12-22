@@ -184,6 +184,31 @@
       "changelog": {
         "en": "**Muscle levels, full support for Lucia's training mission, and a more reliable record search.**\r\n\r\n## New\r\n\r\n- **Muscle levels.** Past the game's top strength level, every full workout ring is one more muscle level: up to **Level 10** for Jason and **Level 11** for Lucia. Skipped workouts take the added levels first, one at a time, as the game would take its own. The game stays at its own top level underneath, so fat can still come and go.\r\n  - Everywhere in the game the strength levels are now called **Level 1** to **Level 11**: the Fitness app, the workout popup (\"Reached level 7/11!\") and the pause menu.\r\n  - Lucia's Level 5 is the game's own steroid-era body, and from Level 5 on she has"
       }
+    },
+    {
+      "version": "1.1.0",
+      "released": "2026-12-22",
+      "asset": {
+        "url": "https://github.com/sweetbellly/heavy-weight-kerosene/releases/download/1.1.0/HeavyWeight-1.1.0.zip",
+        "sha256": "7b84c6cf21fd21c988f0f19805f556d8d41f3b230ae7a2d4f7c2424163ff4403",
+        "size": 550563
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "mods/**",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [
+        "{mods}/Kerosene/addons/heavy-weight/garments.ini"
+      ],
+      "changelog": {
+        "en": "## Heavy Weight 1.1.0\r\n\r\n### Making Gainz: Unified Muscle Gain Logic\r\nLucia now gains three muscle levels through the montage, a scene at a time as the game raises its own:\r\n\r\n| Before the mission | After it |\r\n|---|---|\r\n| Low | Level 5 (+4 the game's own way) |\r\n| Medium | Level 5 (+3 the game's own way) |\r\n| High | Level 6 (+3) |\r\n| Max | Level 7 (+3) |\r\n| Level 5 | Level 8 (+3) |\r\n| Level 8 and up | Level 11 |\r\n\r\nFrom Max or higher, the levels come at about scenes 4, 8 and 16 of the montage. From High, the first one is the game's own step to Max, at about scene 8. If the mission is started again, she goes back to what she had before it.\r\n\r\n### Fixes\r\n- **Kerosene's Lock Current Strength*"
+      }
     }
   ]
 }

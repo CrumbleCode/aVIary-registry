@@ -124,6 +124,29 @@
       "changelog": {
         "en": "ViceMon v1.0.0: DirectX 12 frametime overlay and launcher for Windows x64.\nWrites NVIDIA FrameView-style `_Log.csv` and summary files to a `ViceMon\\` folder next to `ViceMon.asi`.\nQuick Start is in the README. Hotkeys: `Ctrl+F1` HUD mode, `Ctrl+F2` benchmark, `Ctrl+F3` reset, `Ctrl+F4` corner.\n\n### SHA-256 Checksums\n```text\nf5a2767542b3ae8c50b332c8d5708375a5176a83cbcfbac173080248f5e5100c  ViceMon.asi\nc5b2cab3856c0179664070e2474874482bd5680defda021bf162b4be4b1f3f0b  ViceMonLauncher.exe\nec5abf920bfe2f6e056ceb8b4fceec476ffabfd70cdb27fc14e527b8fb9afb3b  ViceMon-v1.0.0-win64.zip\n```"
       }
+    },
+    {
+      "version": "1.2.1",
+      "released": "2026-12-22",
+      "asset": {
+        "url": "https://github.com/PEVsufferer/ViceMon/releases/download/v1.2.1/ViceMon-v1.2.1-win64.zip",
+        "sha256": "597e016c42fbf5bef25f0921499863a1a0424141b89bdd879b88292e741189a5",
+        "size": 616680
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "ViceMon.asi",
+          "to": "{exe}/plugins/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "**Full Changelog**: https://github.com/PEVsufferer/ViceMon/compare/v1.2.0...v1.2.1"
+      }
     }
   ]
 }

@@ -388,6 +388,33 @@
       "changelog": {
         "en": "- The Workshop moved from the main menu into Settings (Settings > Workshop).\n\nOn 1.13.0 or newer: Settings > Advanced > Install Update.\n\n\n**Download** the zip for your launcher: `vodka`, `larp` or `darner`. Each has an INSTALL.txt. Updating: copy the whole `Riptide` folder too, not only Riptide.asi. Started in game on VODKA."
       }
+    },
+    {
+      "version": "1.20.6",
+      "released": "2026-12-22",
+      "asset": {
+        "url": "https://github.com/Dev-gu/Riptide/releases/download/v1.20.6/Riptide-1.20.6-darner.zip",
+        "sha256": "6b2fbf18ddb3be794bbe606458523006f095738dfa94846058121c257dd828b5",
+        "size": 12706730
+      },
+      "builds": {
+        "darner": "untested",
+        "larpcity": "untested"
+      },
+      "install": [
+        {
+          "from": "mods/Riptide.asi",
+          "to": "{mods}/"
+        },
+        {
+          "from": "mods/Riptide/**",
+          "to": "{mods}/Riptide/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "**Laser eyes of Riptide's own, and they blow up cars and people, near or far.**\n\n- The laser eyes (d-pad up, or B) are Riptide's own now and no longer need the Superpowers mod. The beams are drawn inside\n  the game's picture: white-hot with a red edge, by day and by night, hidden by whatever is in front of them. They need\n  DLSS on in your launcher.\n- Hold to fire, on foot or in flight. In flight the camera moves to the side, so you see what you aim at (Side Camera In\n  Flight turns that off), and your head turns to the aim.\n- They leave a glowing line on walls and ground that cools to a dark burn, throw sparks, light up what is round them, and\n  have a sound of their own.\n- Cars explode aft"
+      }
     }
   ]
 }

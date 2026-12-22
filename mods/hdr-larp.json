@@ -154,6 +154,28 @@
       "changelog": {
         "en": "### What's New in v1.4.0\n\n- **Native `larp-more-better` (LMB `0.6.3+` zero-HLSL ULDC & `0.6.2`) Support:**\n  - Full 3-ABI shader support (`Classic t252/t253`, `LMB ULDC b0/b1 space3`, and `LMB Compact t252` + global static sampler bank) across all 12 `PS_Composite*` variants, `6c948c6e` PQ output, and `886e627b` HDR UI — works directly on LMB `0.6.3+` with zero `bin\\shader-replace\\` files.\n  - Added a persistently-mapped 16 KiB upload CBV ring for LMB's 2-DWORD Root CBV `b13/space50` slot (`D3D12_ROOT_PARAMETER_TYPE_CBV`), cleanly overriding host constants per draw without exceeding D3D12's 64-DWORD root signature limit.\n  - Added LMB `0.6.2` `6c948c6e` / `76cf` `ISG1` signature support so P"
       }
+    },
+    {
+      "version": "1.5.0",
+      "released": "2026-12-21",
+      "asset": {
+        "url": "https://github.com/sov87/hdr-larp/releases/download/v1.5.0/hdr-larp-v1.5.0.zip",
+        "sha256": "ff3ee7ef960057ab019fe58234830975d154f29f205416ce33120ab00844b326",
+        "size": 2971576
+      },
+      "builds": {
+        "larpcity": "untested"
+      },
+      "install": [
+        {
+          "from": "larp-hdr.addon64",
+          "to": "{exe}/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "### What's New in v1.5.0\n\n- **Full `larp-more-better` (LMB `0.8.1+`) Support:**\n  - Whitelisted LMB `0.8+` `space4` static-view SRV/UAV descriptor tables and `space2` promoted CBVs in `on_create_pipeline_layout`, with exact D3D12 root-signature DWORD accounting (0 DW for static samplers, 1 DW for descriptor tables, 2 DW for Root CBVs).\n  - Added ABI-independent DXIL variant detection (`DM` / `NMB` / `MLUT` / `Noise`) for LMB `0.8.1+` `PS_Composite*` shaders whose `b0`/`b1 space3` flat-table loads use `USER_ZERO` row offsetting and `space4`/`space2` promotions.\n  - Fixed a black-screen bug on `space4`/`space2`-promoted LMB `0.8.1+` pipelines where metadata-only `i64` `ShaderFlags` (`0x0008001"
+      }
     }
   ]
 }

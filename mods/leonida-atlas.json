@@ -58,6 +58,32 @@
       "changelog": {
         "en": "# 🌴 Leonida Atlas — v1.0.0\r\n\r\nThe first official release of Leonida Atlas, an open-source interactive in-game map and progression companion for GTA VI.\r\n\r\n## ✨ Main Features\r\n\r\n- Interactive map with thousands of points of interest and collectibles.\r\n- Manual 100% completion tracking.\r\n- In-game GPS integration.\r\n- Custom route planner and tracking overlay.\r\n- Mission journal with spoiler protection.\r\n- In-game phone integration.\r\n- Keyboard, mouse and optional controller support.\r\n- Customizable interface, opacity, size and position.\r\n- Automatic and manual display scaling.\r\n- English and French language support.\r\n- Integrated WebView2 interface with no separate executable to launch.\r\n\r\n## 📋 Requirements\r\n\r\n- Windows x64\r\n- VODKA 0.8.0 or 0.8.1\r\n- VISE 0.9.1 (recommended and tested version)\r\n- Microsoft Edge WebView2 Runtime\r\n\r\nCompatibility with other VISE versions is not guaranteed.\r\n\r\n## 📥 Installation\r\n\r\n1. Download `Leonida-Atlas-1.0.0.zip` below.\r\n2. Extract the archive.\r\n3. Copy the `plugins` and `scripts` folders into your main VODKA directory.\r\n4. Launch the game.\r\n5. Press **F8** or open Leonida Atlas from the in-game phone.\r\n\r\nDo not install the entire archive inside the VODKA mods folder.\r\n\r\n## 🔓 Open Source\r\n\r\nThe original Leonida Atlas source code is available under the MIT License.\r\n\r\nEveryone is welcome to use, modify, improve and reuse the code in their own projects.\r\n\r\nThird-party resources remain subject to their respective licenses.\r\n\r\n## 🐛 Feedback & Bug Reports\r\n\r\nPlease use the GitHub Issues section to report bugs or suggest improvements.\r\n\r\nInclude your hardware configuration, VODKA and VISE versions, and relevant logs when reporting an issue.\r\n\r\n## ❤️ Special Thanks\r\n\r\nThanks to ShikoMT, the VODKA and VISE developers, and everyone who helped test Leonida Atlas.\r\n\r\nIf you enjoy the mod, consider leaving a ⭐ on the repository!\r\n\r\n**Enjoy exploring Leonida! 🌴**"
       }
+    },
+    {
+      "version": "1.1.0",
+      "released": "2026-12-22",
+      "asset": {
+        "url": "https://github.com/Litchy88/Leonida-Atlas/releases/download/v1.1.0/Leonida-Atlas-1.1.0.zip",
+        "sha256": "524985c7034961112d922eeb110309691c897617c97e674b9214e70757fef250",
+        "size": 343517796
+      },
+      "builds": {
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "plugins/**",
+          "to": "{exe}/plugins/"
+        },
+        {
+          "from": "scripts/**",
+          "to": "{exe}/scripts/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "# Leonida Atlas v1.1.0\r\n\r\nA reliability update: mouse, controller, keyboard and saved progress.\r\n\r\n## What's new\r\n\r\n- **Mouse:** Atlas recovers the mouse when VODKA takes it back while the map is open, and returns it properly when you close.\r\n- **Controller:** zooming and moving no longer stop when you touch the mouse or when a frame is late.\r\n- **Keyboard:** typing in Atlas is hidden from the game when VISE's ViceHook bridge is available.\r\n- **F8** no longer changes VODKA's vehicle camera setting.\r\n- **Saved progress:** an unknown place no longer wipes your progress, and unreadable saves are copied before being replaced.\r\n- **Export and import** now include tours, journal and shortcuts. Old"
+      }
     }
   ]
 }

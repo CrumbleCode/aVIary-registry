@@ -179,6 +179,34 @@
       "changelog": {
         "en": "For GTA VI build 1.0.2.1 (Xbox Series) with ViceHook. Developed on vodka.\n\n**New**\n- **Two-tone logos:** `tools/two_tone_logos.py` in the repository makes the black and white logo sets as plain white art on black, like GTA V's wheel, and sizes the round color badges to match. It works on logos you've already made; see the [README](https://github.com/qub3d2/gta6-radio-wheel#install). Nothing changes until you run it.\n\n**Fixed**\n- **A short stall every second:** the wheel stalled the game for about 6 ms once a second, with the wheel open or closed. Measured in game, the wheel's own work per frame went from 0.65 ms (6 ms at worst) to 0.05 ms (0.14 ms at worst).\n- **The seek bar** moves in steps"
       }
+    },
+    {
+      "version": "0.12.0",
+      "released": "2026-12-22",
+      "asset": {
+        "url": "https://github.com/qub3d2/gta6-radio-wheel/releases/download/v0.12.0/RadioWheel-v0.12.0.zip",
+        "sha256": "9faf88f573e14ba8f73535178b65c3ce640d99ce2155caf05be95f2990ba7d01",
+        "size": 303119
+      },
+      "builds": {
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "mods/RadioWheel.asi",
+          "to": "{mods}/"
+        },
+        {
+          "from": "mods/RadioWheel/**",
+          "to": "{mods}/RadioWheel/"
+        }
+      ],
+      "keep_on_update": [
+        "{mods}/RadioWheel.ini"
+      ],
+      "changelog": {
+        "en": "For GTA VI build 1.0.2.1 (Xbox Series) with ViceHook. Developed on vodka.\n\n![The wheel with no background over a red supercar under palm trees at Vice Beach](https://raw.githubusercontent.com/qub3d2/gta6-radio-wheel/ff48e925cc7169ae268f4c94c1c9fc646f38233b/docs/images/wheel.jpg)\n\n**New**\n- **Wheel background:** a see-through shape behind the wheel, so logos and text read on any scene. Its color, opacity, size and border are settings, and it can be turned off.\n- **Wheel shapes:** a circle, a rounded square, or a square with a station in each corner.\n- **Station spacing and logo size**, each on its own.\n- **Same as Station:** every color setting can follow the selected station's own color: tex"
+      }
     }
   ]
 }

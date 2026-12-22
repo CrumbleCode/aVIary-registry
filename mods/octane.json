@@ -62,6 +62,34 @@
       "changelog": {
         "en": "Octane 2 is a new trainer for GTA VI story mode, written from scratch. It is made for game build **1.0.2.1** and runs on [ViceHook](https://github.com/0x000NULL/vicehook) 0.9.0, which is included.\r\n\r\n**It has only been tried on jaxe.** It may work on other layers that load mods from a `mods` folder, but nobody has checked yet. If you try one, please [open an issue](https://github.com/Nihtmaere/Octane/issues) and say how it went.\r\n\r\n## What's in it\r\n\r\n- **Player:** god mode, heal, clean up, never wanted, noclip, money, training levels, shop unlocks\r\n- **Weapons:** every weapon, infinite ammo, r"
       }
+    },
+    {
+      "version": "2.1.0",
+      "released": "2026-12-22",
+      "asset": {
+        "url": "https://github.com/Nihtmaere/Octane/releases/download/v2.1.0/Octane-2.1.0.zip",
+        "sha256": "d881570bb7ad0610904f05f914e36a04095fbbf0534e9f91630e693dfcc3daa9",
+        "size": 2015856
+      },
+      "builds": {
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "mods/Octane.dll",
+          "to": "{mods}/"
+        },
+        {
+          "from": "mods/Octane/**",
+          "to": "{mods}/Octane/"
+        }
+      ],
+      "keep_on_update": [
+        "{mods}/Octane/settings.ini"
+      ],
+      "changelog": {
+        "en": "Octane 2.1.0 is for GTA VI story mode, game build **1.0.2.1**. It runs on [ViceHook](https://github.com/0x000NULL/vicehook) 0.9.0, which is included. It has only been tried on jaxe.\r\n\r\n## New\r\n\r\n- **Search:** a box at the top of Home finds any option on any page by part of its name, and you can use it right there.\r\n- **Shortcuts** (Settings > Shortcuts): waypoint teleport, teleport back, repair, flip upright, heal, clear wanted, refill ammo and god mode, each on a key or on R1 (RB) + a button you pick. They work with the menu closed. Noclip can have a pad combo too.\r\n- **Performance Test** (Vehicle > Performance Test): 0-60 mph, 0-100 km/h, 0-100 mph and the quarter mile. It shows your last "
+      }
     }
   ]
 }

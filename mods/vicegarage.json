@@ -173,6 +173,29 @@
       "changelog": {
         "en": "**Ready for Parq as a VISE package.** Parq is moving into VISE's one-folder packages (`packages/vise_parq`). ViceGarage 0.4.0 only looks for it in the `plugins` folder, so each mod took one of the game functions both need, and both turned their garages off. Cars in them could then be lost at the next save. ViceGarage now looks in the packages too, and waits for Parq before it starts its own garages. If you use Parq, update before you install its package version. With Parq as a loose file in `plugins`, as it is today, nothing changes.\n\n- **Changed:** at the title screen `vise.log` now says \"waiting for a save to load\". It used to say \"the garage is off for now\", which was not a problem but lo"
       }
+    },
+    {
+      "version": "0.4.2",
+      "released": "2026-12-22",
+      "asset": {
+        "url": "https://github.com/vicegarage/vicegarage/releases/download/v0.4.2/ViceGarage-0.4.2.zip",
+        "sha256": "e95331cc080af4b935252a23dd4f096246e87d850002d2b07244522c1dd1f597",
+        "size": 840044
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "ViceGarage.asi",
+          "to": "{exe}/plugins/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "**The ViceGarage app is on the phone itself.** The app used to open a page over the whole screen. Now it is drawn on the phone in your hand, like the game's own apps: the list of lots with their prices, a page for each lot with its price as a slider, and a question before a lot is given away for free. It has its own loading picture and a new icon. Tabs switch with Tab and Q, or LB and RB on a controller.\n\n<p align=\"center\"><img src=\"https://raw.githubusercontent.com/vicegarage/vicegarage/v0.4.2/images/app.jpg\" width=\"800\" alt=\"The ViceGarage app on the phone: the lots with their prices and the settings\"></p>\n\n**New in the suite:** [ViceGarageBoats](https://github.com/vicegarage/ViceGarageBoa"
+      }
     }
   ]
 }

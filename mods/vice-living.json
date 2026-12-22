@@ -167,6 +167,32 @@
       "changelog": {
         "en": "- **New:** the house's own beds can be slept in. Look at one and press E / D-pad right, as with its chairs and sofas. Before, only beds you bought worked.\n- **Fix:** after sleeping, you get up beside the bed where you lay down. On an upstairs bed, Jason sank through the floor and woke outside, a floor down.\n- **Fix:** reloading the mods with Insert stopped Vice Living a second later: no prompts at home, the phone apps' purchases went unanswered. It kept a link to Kerosene's menu from before the reload, and that Kerosene was unloaded. Nothing else had this problem.\n- **Fix:** when you stand still a while, the game shows its idle camera (bars at the top and bottom). Vice Living used that camer"
       }
+    },
+    {
+      "version": "1.17",
+      "released": "2026-12-22",
+      "asset": {
+        "url": "https://github.com/pictoe/vice-living/releases/download/v1.17/ViceLiving.zip",
+        "sha256": "e687739037546a5f5a62e2b09a5188b3f073fe3ca26757c9188f0278c0a83879",
+        "size": 212924498
+      },
+      "builds": {
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "mods/ViceLiving.asi",
+          "to": "{mods}/"
+        },
+        {
+          "from": "mods/ViceLiving/**",
+          "to": "{mods}/ViceLiving/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "\n### New: running a business\n\n- **Delivery shifts.** At a door of a business you own, hold **E** / **D-pad right** to work a shift. You start with the first order: a red marker shows the customer's house, 0.3 to 1.5 km away. Get out at the driveway and press **E** to hand it over, then go back for the next one, five in a shift. Each order pays into the business's takings, with a 30% tip if you're early. Late orders pay half, and a customer gives up 5 minutes after the time. The food place delivers food, the gas station a can of fuel, the shop its shopping.\n- **A rating for every business**, 0 to 5 stars, 3 to start. It moves the business's income from 30% less to 20% more. Orders on time, re"
+      }
     }
   ]
 }
