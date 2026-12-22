@@ -1,0 +1,77 @@
+{
+  "schema": 1,
+  "id": "vicewaves",
+  "name": "ViceWaves",
+  "author": "felizardoneto23-dev",
+  "homepage": "https://github.com/felizardoneto23-dev/vicewaves-gta6",
+  "license": "MIT",
+  "kind": "mod",
+  "category": [
+    "music"
+  ],
+  "summary": {
+    "en": "Custom radio stations from your own music, podcasts and 3D nightclubs.",
+    "nl": "Eigen radiozenders met je eigen muziek, podcasts en 3D-nachtclubs."
+  },
+  "description": {},
+  "how_to_use": {
+    "en": "F3 (controller: LB + D-pad up) opens the station grid. Put your own music in scripts\\vicewaves_stations, one folder per station.",
+    "nl": "F3 (controller: LB + D-pad omhoog) opent het zenderoverzicht. Zet je eigen muziek in scripts\\vicewaves_stations, één map per zender."
+  },
+  "images": [
+    "https://raw.githubusercontent.com/felizardoneto23-dev/vicewaves-gta6/main/stations/01_CDR_2000/cover.png"
+  ],
+  "claims": {
+    "files": [],
+    "hotkeys": [
+      "F3"
+    ]
+  },
+  "requires": [
+    {
+      "id": "vise",
+      "min": "0.5.0"
+    }
+  ],
+  "conflicts": [],
+  "versions": [
+    {
+      "version": "0.7.5",
+      "released": "2026-12-22",
+      "asset": {
+        "url": "https://github.com/felizardoneto23-dev/ViceWaves-GTA6/releases/download/v0.7.5/ViceWaves-v0.7.5-windows-x64.zip",
+        "sha256": "63ed225e4181b23da61a8beb494af2999f27a7277957d10080fc707a84796320",
+        "size": 16180896
+      },
+      "builds": {
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "ViceWaves-v0.7.5-windows-x64/dist/plugins/vicewaves_audio.asi",
+          "to": "{exe}/plugins/"
+        },
+        {
+          "from": "ViceWaves-v0.7.5-windows-x64/luau/vicewaves.luau",
+          "to": "{exe}/scripts/"
+        },
+        {
+          "from": "ViceWaves-v0.7.5-windows-x64/luau/vicewaves_club_dancers.luau",
+          "to": "{exe}/scripts/"
+        },
+        {
+          "from": "ViceWaves-v0.7.5-windows-x64/luau/lib/vicewaves_bridge.luau",
+          "to": "{exe}/scripts/lib/"
+        },
+        {
+          "from": "ViceWaves-v0.7.5-windows-x64/stations/**",
+          "to": "{exe}/scripts/vicewaves_stations/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "## ViceWaves v0.7.5 — Mod Mais Robusto\r\n\r\n### Batida do carro\r\n- **A batida não mexe mais no som:** saíram o chiado e a engasgada. Se o rádio do jogo desligar sozinho na pancada, a música do mod continua.\r\n\r\n### Rádios ao vivo\r\n- **Fim do uso de CPU preso** ao trocar de rádio ao vivo.\r\n- **Sem estalos e sem inverter os lados** direito e esquerdo no meio da música.\r\n- **Reconecta sozinha** quando a transmissão reinicia, quando chega um trecho corrompido ou quando a saída de som muda (fone Bluetooth, por exemplo).\r\n\r\n### Correções\r\n- As 4 rádios escolhidas no `F3` não são mais trocadas pelo modo \"Todas\".\r\n- `Delete` dentro da balada para a música até você sair.\r\n- Desligar o mod (`Ctrl+F3`) devolve também o clima do jogo.\r\n- O clima não muda mais de repente no fim de uma missão.\r\n- Capas da roda sempre atualizadas depois do `F11`.\r\n- Erro de digitação em `world_radio.json` ou `clubs.json` não apaga mais suas edições: fica uma cópia `.invalido.bak`.\r\n\r\n### Atualizador\r\n- Nunca troca uma versão mais nova por uma antiga.\r\n- Se algo falhar no meio, a versão anterior volta inteira.\r\n- Se o Google Drive atingir o limite do dia, o download do pack não fica mais estragado.\r\n- Downloads mais rápidos, e o pack de músicas pode ser baixado mesmo com o GitHub fora do ar.\r\n\r\n### Como atualizar\r\n- **Feche o jogo** e dê duplo clique em **`Atualizar_ViceWaves.bat`** (na pasta do VODKA, ao lado do `vodka.exe`).\r\n- O **Pack Completo v0.7.0** de músicas **não mudou** — não precisa baixar de novo!\r\n"
+      }
+    }
+  ]
+}

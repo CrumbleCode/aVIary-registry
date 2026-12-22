@@ -1,0 +1,65 @@
+{
+  "schema": 1,
+  "id": "extended-trunk-outfits",
+  "name": "Extended Trunk Outfits",
+  "author": "Vausito",
+  "homepage": "https://github.com/Vausito/extended-trunk-outfits",
+  "license": "MIT",
+  "kind": "mod",
+  "category": [
+    "characters"
+  ],
+  "summary": {
+    "en": "Store more than 5 outfits in your vehicle trunk (up to 200).",
+    "nl": "Bewaar meer dan 5 outfits in de kofferbak van je auto (tot 200)."
+  },
+  "description": {},
+  "how_to_use": {},
+  "images": [
+    "https://raw.githubusercontent.com/Vausito/extended-trunk-outfits/main/screenshots/cover.png",
+    "https://raw.githubusercontent.com/Vausito/extended-trunk-outfits/main/screenshots/trunk-wardrobe.jpg",
+    "https://raw.githubusercontent.com/Vausito/extended-trunk-outfits/main/screenshots/trunk-eyewear.jpg",
+    "https://raw.githubusercontent.com/Vausito/extended-trunk-outfits/main/screenshots/trunk-headwear.jpg"
+  ],
+  "claims": {
+    "files": [],
+    "hotkeys": []
+  },
+  "requires": [
+    {
+      "id": "vise"
+    }
+  ],
+  "conflicts": [],
+  "versions": [
+    {
+      "version": "1.1.0",
+      "released": "2026-12-22",
+      "asset": {
+        "url": "https://github.com/Vausito/extended-trunk-outfits/releases/download/v1.1.0/Extended-Trunk-Outfits-1.1.0.zip",
+        "sha256": "a440c59bd45fea4f607ecefebd350c389786a09c764de0f0cf3f9934e01fd44e",
+        "size": 112226
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "Extended-Trunk-Outfits/plugins/trunk_outfits.asi",
+          "to": "{exe}/plugins/"
+        },
+        {
+          "from": "Extended-Trunk-Outfits/plugins/trunk_outfits.txt",
+          "to": "{exe}/plugins/"
+        }
+      ],
+      "keep_on_update": [
+        "{exe}/plugins/trunk_outfits.txt"
+      ],
+      "changelog": {
+        "en": "- **New: more hats, masks and glasses in the trunk.** The game holds 3 of each, now you choose: from 3 to 30 (10 by default), with `trunk_accessories` in `plugins\\trunk_outfits.txt`.\n- Updating: your settings file is kept, and the new line is added to it the first time you start the game.\n- Outfits work as before.\n- Tested in game on LMB with 8 hats, 8 masks and 10 glasses, still there after a save and a full restart. Not tested on VODKA yet.\n- Before lowering the number or removing the mod, take the extra hats, masks and glasses out of the trunk.\n\nTo update: close the game, extract the zip and run `Install.cmd`, or copy the files by hand (see README). Needs GTA VI v1.0.2.1 with VISE.\n\nThe zip contains no game files. Source code is in this repository (MIT).\n\nSHA-256 of `Extended-Trunk-Outfits-1.1.0.zip`: `a440c59bd45fea4f607ecefebd350c389786a09c764de0f0cf3f9934e01fd44e`\n"
+      }
+    }
+  ]
+}

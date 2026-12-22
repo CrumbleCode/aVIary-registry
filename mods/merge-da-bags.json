@@ -1,0 +1,58 @@
+{
+  "schema": 1,
+  "id": "merge-da-bags",
+  "name": "Merge Da Bags",
+  "author": "NaveeleaL",
+  "homepage": "https://github.com/NaveeleaL/VItamins",
+  "license": "MIT",
+  "kind": "mod",
+  "category": [
+    "gameplay"
+  ],
+  "summary": {
+    "en": "Merges the loose loot bags you carry into one.",
+    "nl": "Voegt losse buitzakken die je draagt samen tot één."
+  },
+  "description": {},
+  "how_to_use": {},
+  "images": [
+    "https://raw.githubusercontent.com/NaveeleaL/VItamins/main/Frozen%20Rivals/Frozen_Rivals_Thumbnail.png",
+    "https://raw.githubusercontent.com/NaveeleaL/VItamins/main/Merge%20Da%20Bags/Thumbnail.png"
+  ],
+  "claims": {
+    "files": [],
+    "hotkeys": []
+  },
+  "requires": [
+    {
+      "id": "vise",
+      "min": "0.7.1"
+    }
+  ],
+  "conflicts": [],
+  "versions": [
+    {
+      "version": "1.0.1",
+      "released": "2026-12-22",
+      "asset": {
+        "url": "https://github.com/NaveeleaL/VItamins/releases/download/merge-da-bags-v1.0.1/Merge_Da_Bags_1.0.1.zip",
+        "sha256": "6054dd1e3f2fd206414e76e6905cc781fab236bacc641898773fe04affe3c2d3",
+        "size": 22406
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "VISE/merge_da_bags.luau",
+          "to": "{exe}/scripts/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "- Added Imitation Jewelry. It was left alone before because its size wasn't known.\r\n- Jewelry takes 1.9 % instead of 2 %, so 52 pieces fit into a bag instead of 50.\r\n\r\nTo update, replace the old file (VISE) or the merge-da-bags folder (ViceHook). The ViceHook version hasn't been tested in the game yet, feedback is welcome.\r\n"
+      }
+    }
+  ]
+}

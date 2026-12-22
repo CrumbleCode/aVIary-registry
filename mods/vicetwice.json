@@ -1,0 +1,56 @@
+{
+  "schema": 1,
+  "id": "vicetwice",
+  "name": "ViceTwice",
+  "author": "EmberReD",
+  "homepage": "https://git.gtahub.st/EmberReD/vicetwice",
+  "license": "AGPL-3.0",
+  "kind": "mod",
+  "category": [
+    "coop"
+  ],
+  "summary": {
+    "en": "Play the story with a friend: two-player co-op, the host plays Jason and the guest Lucia.",
+    "nl": "Speel het verhaal met een vriend: co-op voor twee spelers, de host speelt Jason en de gast Lucia."
+  },
+  "description": {
+    "en": "Each player needs their own copy of the game with VISE. It is a mirror of gitlab.com/vicetwice/vicetwice.",
+    "nl": "Elke speler heeft een eigen exemplaar van het spel met VISE nodig. Dit is een spiegel van gitlab.com/vicetwice/vicetwice."
+  },
+  "images": [
+    "https://git.gtahub.st/EmberReD/vicetwice/raw/branch/main/assets/readme/banner.png"
+  ],
+  "claims": {
+    "files": [],
+    "hotkeys": []
+  },
+  "requires": [
+    {
+      "id": "vise",
+      "min": "0.7.1"
+    }
+  ],
+  "conflicts": [],
+  "versions": [
+    {
+      "version": "0.6.0",
+      "released": "2026-12-18",
+      "asset": {
+        "url": "https://git.gtahub.st/EmberReD/vicetwice/releases/download/v0.6.0/vicetwice-0.6.0.asi",
+        "sha256": "44493f036db3bc414d2d256d4df7d15027edaca5e250044cd8edc23a10531ede",
+        "size": 4644352
+      },
+      "builds": {
+        "vodka": "untested",
+        "larpcity": "untested"
+      },
+      "install": [
+        {
+          "from": "vicetwice-0.6.0.asi",
+          "to": "{exe}/plugins/vicetwice.asi"
+        }
+      ],
+      "keep_on_update": []
+    }
+  ]
+}

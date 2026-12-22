@@ -1,0 +1,66 @@
+{
+  "schema": 1,
+  "id": "steady-time",
+  "name": "Steady Time",
+  "author": "dydrmr",
+  "homepage": "https://github.com/dydrmr/steady-time-vi",
+  "license": "GPL-3.0",
+  "kind": "mod",
+  "category": [
+    "gameplay"
+  ],
+  "summary": {
+    "en": "Keeps the in-game clock at a steady pace you choose, by day and by night.",
+    "nl": "Laat de klok in het spel in een vast tempo lopen dat je zelf kiest, overdag en 's nachts."
+  },
+  "description": {},
+  "how_to_use": {
+    "en": "Settings: ViceMenu > Plugins > Steady Time.",
+    "nl": "Instellingen: ViceMenu > Plugins > Steady Time."
+  },
+  "images": [
+    "https://raw.githubusercontent.com/dydrmr/steady-time-vi/main/images/before-after.png"
+  ],
+  "claims": {
+    "files": [],
+    "hotkeys": []
+  },
+  "requires": [
+    {
+      "id": "vicehook",
+      "min": "0.12.0"
+    }
+  ],
+  "conflicts": [],
+  "versions": [
+    {
+      "version": "1.0.0",
+      "released": "2026-12-22",
+      "asset": {
+        "url": "https://github.com/dydrmr/steady-time-vi/releases/download/v1.0.0/SteadyTime-1.0.0.zip",
+        "sha256": "3de7fc80059e82b5ec08572539f4d833b16af5b9d8a97ecf07a3b50906e7df75",
+        "size": 128810
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "SteadyTime.asi",
+          "to": "{mods}/"
+        },
+        {
+          "from": "SteadyTime.ini",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [
+        "{mods}/SteadyTime.ini"
+      ],
+      "changelog": {
+        "en": "Steady Time runs GTA VI's clock at a steady pace of your choosing: by default, one game minute lasts 4 real seconds, all day and all night.\r\n\r\n- Separate settings for day and night, in ViceMenu or in `SteadyTime.ini`.\r\n- Steps aside during missions and cutscenes, where the game sets the pace.\r\n- Optional debug window (`Debug=1`) with the measured length of a game minute, a live chart and how long a full day lasts.\r\n\r\n**Needs** ViceHook 0.12.0 or newer and game build 1.0.2.1. On any other build it does nothing and says so.\r\n\r\n**Install:** copy `SteadyTime.asi` and `SteadyTime.ini` from the zip into your mods folder, beside `ViceHook.dll`.\r\n\r\nBased on [Dynamic Weather & Seasons](https://github.com/kGierek/dynamic-weather-seasons) by lagman (kGierek). GPL-3.0-or-later. Created with [Claude Code](https://claude.com/claude-code).\r\n"
+      }
+    }
+  ]
+}

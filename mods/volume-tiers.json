@@ -1,0 +1,59 @@
+{
+  "schema": 1,
+  "id": "volume-tiers",
+  "name": "VolumeTiers",
+  "author": "realdegrees",
+  "homepage": "https://github.com/realdegrees/VolumeTiers",
+  "license": "MIT",
+  "kind": "mod",
+  "category": [
+    "music"
+  ],
+  "summary": {
+    "en": "Low, medium and high volume for car radios and headphones.",
+    "nl": "Laag, middel en hoog volume voor autoradio's en koptelefoons."
+  },
+  "description": {},
+  "how_to_use": {
+    "en": "Use the Volume button on the Radio tab of the radio wheel.",
+    "nl": "Gebruik de knop Volume op het tabblad Radio van het radiowiel."
+  },
+  "images": [
+    "https://raw.githubusercontent.com/realdegrees/VolumeTiers/main/assets/banner.png"
+  ],
+  "claims": {
+    "files": [],
+    "hotkeys": []
+  },
+  "requires": [
+    {
+      "id": "vise",
+      "min": "0.7.1"
+    }
+  ],
+  "conflicts": [],
+  "versions": [
+    {
+      "version": "1.0.0",
+      "released": "2026-12-19",
+      "asset": {
+        "url": "https://github.com/realdegrees/VolumeTiers/releases/download/v1.0.0/VolumeTiers.asi",
+        "sha256": "8bc811dc6a519f6e5f5131f9c4dfbddfc165152100fe4b8e09a8812ae825b1e7",
+        "size": 121344
+      },
+      "builds": {
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "VolumeTiers.asi",
+          "to": "{exe}/plugins/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "First release. The radio wheel now has the game's own Volume button for car radios and headphones, with the same low, medium and high levels a stationary radio has.\n\nEvery car keeps its own level, and headphones have a level of their own. The button is on the wheel's Radio tab and uses the game's texts, so it follows your game language."
+      }
+    }
+  ]
+}

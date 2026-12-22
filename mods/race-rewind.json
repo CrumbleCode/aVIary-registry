@@ -1,0 +1,63 @@
+{
+  "schema": 1,
+  "id": "race-rewind",
+  "name": "Race Rewind",
+  "author": "Einsli1",
+  "homepage": "https://github.com/Einsli1/GTA6-Race-Rewind",
+  "license": "MIT",
+  "kind": "mod",
+  "category": [
+    "vehicles"
+  ],
+  "summary": {
+    "en": "Rewind the last 12 seconds of a race, opponents and race timer included.",
+    "nl": "Spoel de laatste 12 seconden van een race terug, met tegenstanders en racetijd."
+  },
+  "how_to_use": {
+    "en": "Only in races: hold Y to rewind, A to carry on from there, B to cancel.",
+    "nl": "Alleen in races: houd Y ingedrukt om terug te spoelen, A om vanaf daar verder te gaan, B om te annuleren."
+  },
+  "images": [],
+  "claims": {
+    "files": [],
+    "hotkeys": []
+  },
+  "requires": [
+    {
+      "id": "vise",
+      "min": "0.9.7"
+    }
+  ],
+  "conflicts": [],
+  "versions": [
+    {
+      "version": "1.0.0",
+      "released": "2026-12-22",
+      "asset": {
+        "url": "https://github.com/Einsli1/GTA6-Race-Rewind/releases/download/v1.0.0/race-rewind-v1.0.0.zip",
+        "sha256": "4aa945c5e9880d1d810f6312ae44e9fd1c45784e6a3294b98590967d2623b8c4",
+        "size": 171935
+      },
+      "builds": {
+        "vodka": "untested",
+        "larpcity": "untested"
+      },
+      "install": [
+        {
+          "from": "race-rewind-v1.0.0/plugins/race-rewind.asi",
+          "to": "{exe}/plugins/"
+        },
+        {
+          "from": "race-rewind-v1.0.0/plugins/race-rewind.ini",
+          "to": "{exe}/plugins/"
+        }
+      ],
+      "keep_on_update": [
+        "{exe}/plugins/race-rewind.ini"
+      ],
+      "changelog": {
+        "en": "Race Rewind 1.0.0 — GTA VI Xbox Series 1.0.2.1 赛车倒转 Mod（VODKA + VISE）。\n\n功能：\n- 比赛中长按 Y 倒转，松开后按 A 继续，按 B 取消\n- 玩家汽车与所有已识别对手车辆同步回退\n- 比赛计时随倒转回退；松开 Y 等待 A 时计时冻结\n- 比赛期间默认关闭参赛车辆损伤，避免引擎损坏强制退赛\n- REWIND HUD、配置文件、键盘后备按键\n\n验证环境：VODKA 0.8.1 / VISE 0.9.7 / GTA VI 1.0.2.1\n真实 16 车比赛：抓取 16 辆车（玩家+15 对手），对手同步回退；计时回退并在等待 A 时停住；日志中引擎健康值保持 1.00。\n\n安装：下载 race-rewind-v1.0.0.zip，解压后把 plugins 里的文件放到 <VODKA目录>\\plugins，或运行 install.ps1 -VodkaDir \"D:\\Games\\VODKA\"。\n\n注意：检查点进度和竞速脚本/AI 内部状态不回退；仅单人离线使用；不包含游戏文件。\n\nSHA256（race-rewind-v1.0.0.zip）：4aa945c5e9880d1d810f6312ae44e9fd1c45784e6a3294b98590967d2623b8c4"
+      }
+    }
+  ]
+}

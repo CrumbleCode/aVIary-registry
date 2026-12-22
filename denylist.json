@@ -410,5 +410,205 @@
   {
     "repo": "Medusa-Bench/medusa-bench",
     "reason": "benchmark tool, not a mod"
+  },
+  {
+    "repo": "evaildev/vodka-evail",
+    "reason": "runner, not a mod"
+  },
+  {
+    "repo": "lugS0/six-vodka",
+    "reason": "runner, not a mod"
+  },
+  {
+    "repo": "sh4rron/vcrr",
+    "reason": "runner, not a mod"
+  },
+  {
+    "repo": "Adg-GVI/Adg-Larp-NVIDIA",
+    "reason": "runner, not a mod"
+  },
+  {
+    "repo": "Dekubi/Dekubi-Ally-X",
+    "reason": "runner, not a mod"
+  },
+  {
+    "repo": "git.gtahub.st/arcvi/larp-on-arc",
+    "reason": "runner, not a mod"
+  },
+  {
+    "repo": "git.gtahub.st/blutiger/larp-amd-rdna1",
+    "reason": "runner, not a mod"
+  },
+  {
+    "repo": "git.gtahub.st/bosequiousbohai/native-runtime-amd",
+    "reason": "runner, not a mod"
+  },
+  {
+    "repo": "git.gtahub.st/dev2047/victorylarp2077",
+    "reason": "runner, not a mod"
+  },
+  {
+    "repo": "git.gtahub.st/gotischer/kelvaroq",
+    "reason": "runner, not a mod"
+  },
+  {
+    "repo": "git.gtahub.st/resurrectum/kelvaroq-resurrectum",
+    "reason": "runner, not a mod"
+  },
+  {
+    "repo": "git.gtahub.st/mochamishu/larpsandwich",
+    "reason": "runner, not a mod"
+  },
+  {
+    "repo": "git.gtahub.st/nevar/larp-nr",
+    "reason": "runner, not a mod"
+  },
+  {
+    "repo": "git.gtahub.st/nerr/larp-nerr",
+    "reason": "runner, not a mod"
+  },
+  {
+    "repo": "git.gtahub.st/ritchietos/larc-linux",
+    "reason": "runner, not a mod"
+  },
+  {
+    "repo": "git.gtahub.st/thanontos/cnf-inevitable-build",
+    "reason": "runner, not a mod"
+  },
+  {
+    "repo": "git.gtahub.st/vglalala/vodka-rdna",
+    "reason": "runner, not a mod"
+  },
+  {
+    "repo": "git.gtahub.st/baianoleek2/acontese-amd-legacy",
+    "reason": "runner, not a mod"
+  },
+  {
+    "repo": "git.gtahub.st/gimzzy/gimzzylarp",
+    "reason": "runner, not a mod"
+  },
+  {
+    "repo": "git.gtahub.st/jotaroxyz/vodka-rdna4",
+    "reason": "runner, not a mod"
+  },
+  {
+    "repo": "git.gtahub.st/libang18/vodka-teamred",
+    "reason": "runner, not a mod"
+  },
+  {
+    "repo": "git.gtahub.st/moistman/moist_larp",
+    "reason": "runner, not a mod"
+  },
+  {
+    "repo": "git.gtahub.st/pyrodonkey/larpcity-amd-refined",
+    "reason": "runner, not a mod"
+  },
+  {
+    "repo": "zakme/larp-club-sandwich",
+    "reason": "runner, not a mod"
+  },
+  {
+    "repo": "aardappelding/quickshell-larp",
+    "reason": "runner, not a mod"
+  },
+  {
+    "repo": "N2nd/nightsecond",
+    "reason": "launcher, not a mod"
+  },
+  {
+    "repo": "brlauncher/brlauncher",
+    "reason": "launcher, not a mod"
+  },
+  {
+    "repo": "kozmoslauncher-max/kozmoslauncher",
+    "reason": "launcher, not a mod"
+  },
+  {
+    "repo": "ianjos1993/TekilaLauncherGTAVI",
+    "reason": "launcher, not a mod"
+  },
+  {
+    "repo": "heqzz/strange",
+    "reason": "launcher, not a mod"
+  },
+  {
+    "repo": "ordasin/ordasin-vi",
+    "reason": "launcher, not a mod"
+  },
+  {
+    "repo": "theantipopau/palmetto-releases",
+    "reason": "launcher, not a mod"
+  },
+  {
+    "repo": "git.gtahub.st/paliton/topo-launcher",
+    "reason": "launcher, not a mod"
+  },
+  {
+    "repo": "git.gtahub.st/ackquwa/sauce-launcher",
+    "reason": "launcher, not a mod"
+  },
+  {
+    "repo": "wiktorekdev/leonida-pc",
+    "reason": "launcher, not a mod"
+  },
+  {
+    "repo": "spiderman-park/ScriptViceHookVI",
+    "reason": "loader, not a mod"
+  },
+  {
+    "repo": "Two-Play/openRAGE",
+    "reason": "tool, not a mod"
+  },
+  {
+    "repo": "Noamb15/gta6-save-to-anything",
+    "reason": "tool, not a mod"
+  },
+  {
+    "repo": "tpheremk/frame-generation-but-better",
+    "reason": "tool, not a mod"
+  },
+  {
+    "repo": "joe85/vehicle-workshop",
+    "reason": "tool, not a mod"
+  },
+  {
+    "repo": "maxzlikescode/leonida-mods-manager-macos",
+    "reason": "tool, not a mod"
+  },
+  {
+    "repo": "mehdiiiii-hub/veritas",
+    "reason": "not about GTA VI mods"
+  },
+  {
+    "repo": "utensil/awesome-stars",
+    "reason": "not about GTA VI mods"
+  },
+  {
+    "repo": "ang3lo-azevedo/my-awesome-stars",
+    "reason": "not about GTA VI mods"
+  },
+  {
+    "repo": "buttercannfly/awesome-games",
+    "reason": "not about GTA VI mods"
+  },
+  {
+    "repo": "manuelpaulo/awesome-mitnc",
+    "reason": "not about GTA VI mods"
+  },
+  {
+    "repo": "lineality/ai_2024_in_review",
+    "reason": "not about GTA VI mods"
+  },
+  {
+    "repo": "scheigster/palworld-slib",
+    "reason": "not about GTA VI mods"
+  },
+  {
+    "repo": "scheigster/palworld-smartutilities",
+    "reason": "not about GTA VI mods"
+  },
+  {
+    "repo": "0thernes/0thernes-research-archive",
+    "reason": "not about GTA VI mods"
   }
 ]

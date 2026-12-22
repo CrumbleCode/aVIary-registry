@@ -1,0 +1,63 @@
+{
+  "schema": 1,
+  "id": "equusvi",
+  "name": "EquusVI",
+  "author": "minervamagicka",
+  "homepage": "https://git.gtahub.st/minervamagicka/EquusVI",
+  "license": "GPL-3.0",
+  "kind": "mod",
+  "category": [
+    "gameplay"
+  ],
+  "summary": {
+    "en": "Horseback riding with gaits, 3D tack and reins, and quick travel to the stables.",
+    "nl": "Paardrijden met gangen, 3D-zadels en teugels, en snel reizen naar de stallen."
+  },
+  "how_to_use": {
+    "en": "Alt+F8 and Alt+F9 take you and your horse to the arena and the ranch stables. See the mod page for all controls.",
+    "nl": "Alt+F8 en Alt+F9 brengen je met je paard naar de arena en de stallen van de ranch. Zie de modpagina voor alle toetsen."
+  },
+  "images": [],
+  "claims": {
+    "files": [],
+    "hotkeys": [
+      "Alt+F8",
+      "Alt+F9"
+    ]
+  },
+  "requires": [],
+  "conflicts": [],
+  "versions": [
+    {
+      "version": "0.4.2",
+      "released": "2026-12-20",
+      "asset": {
+        "url": "https://git.gtahub.st/minervamagicka/EquusVI/releases/download/v0.4.2/EquusVI-v0.4.2-win64.zip",
+        "sha256": "4971113937d9ba67b0172a25ba3fff8aeeb2d42e756f244b3e245113736a8456",
+        "size": 43015761
+      },
+      "builds": {
+        "vodka": "untested",
+        "larpcity": "untested",
+        "darner": "untested"
+      },
+      "install": [
+        {
+          "from": "mods/equus_vi.dll",
+          "to": "{mods}/"
+        },
+        {
+          "from": "mods/equus_vi.ini",
+          "to": "{mods}/"
+        },
+        {
+          "from": "mods/equus_vi_tack/*.etack",
+          "to": "{mods}/equus_vi_tack/"
+        }
+      ],
+      "keep_on_update": [
+        "{mods}/equus_vi.ini"
+      ]
+    }
+  ]
+}

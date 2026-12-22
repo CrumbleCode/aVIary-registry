@@ -1,0 +1,74 @@
+{
+  "schema": 1,
+  "id": "companion-pets-k9",
+  "name": "Companion Pets K9",
+  "author": "alborlin",
+  "homepage": "https://github.com/alborlin/gta6-companion-pets",
+  "license": "MIT",
+  "kind": "mod",
+  "category": [
+    "gameplay"
+  ],
+  "summary": {
+    "en": "Dog companion with police-dog takedowns, drug sniffing, fetch and rides along. A fork of Companion Pets.",
+    "nl": "Een hond als maatje: politiehond-takedowns, drugs snuffelen, apporteren en meerijden. Een fork van Companion Pets."
+  },
+  "description": {},
+  "how_to_use": {
+    "en": "F6 opens the menu.",
+    "nl": "F6 opent het menu."
+  },
+  "images": [
+    "https://raw.githubusercontent.com/alborlin/gta6-companion-pets/main/docs/hud/overview.png",
+    "https://raw.githubusercontent.com/alborlin/gta6-companion-pets/main/docs/hud/menu.png"
+  ],
+  "claims": {
+    "files": [],
+    "hotkeys": [
+      "F6"
+    ]
+  },
+  "requires": [],
+  "conflicts": [
+    "companion-pets"
+  ],
+  "versions": [
+    {
+      "version": "1.3.0",
+      "released": "2026-12-18",
+      "asset": {
+        "url": "https://github.com/alborlin/gta6-companion-pets/releases/download/v1.3.0/companion-pets-k9-v1.3.0.zip",
+        "sha256": "d8b383463ea647d8dcd21c5930dedaccbdc2313f39322c5a4a5e632a4ce12e2d",
+        "size": 561361
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "companion-pets.dll",
+          "to": "{mods}/"
+        },
+        {
+          "from": "companion-pets.ini",
+          "to": "{mods}/"
+        },
+        {
+          "from": "breeds.json",
+          "to": "{mods}/"
+        },
+        {
+          "from": "companion-pets/fonts/*.ttf",
+          "to": "{mods}/companion-pets/fonts/"
+        }
+      ],
+      "keep_on_update": [
+        "{mods}/companion-pets.ini"
+      ],
+      "changelog": {
+        "en": "## Companion Pets: K9 v1.3.0\n\nA new look: the **dog companion's HUD is redrawn from scratch** in the game's own style, and it comes and goes with the game's HUD.\n\n![The HUD](https://raw.githubusercontent.com/alborlin/gta6-companion-pets/main/docs/hud/overview.png)\n\n### New\n- **New HUD** under the game's health bars: your pet's face and three chips that show at a glance what he is doing, whether he defends you (defending / passive / attacks off) and how he tackles (hold / lethal). A chip shows its word for two seconds when it changes. `HURT` and `LETHAL` now show together.\n- **Health bar** for your pet, only while he is hurt or was just hit.\n- **Drug search** shows an arrow to your dog, the distance and the drug he found.\n- **Messages** are cards with a coloured tab (pink for danger, gold for drugs), and long ones wrap instead of being cut off.\n- **F6 menu** redrawn in the same style.\n- **Follows the game's HUD:** it shows when the game's HUD does (the show-HUD key `V`, your health or stamina going down, aiming, combat, and your dog fighting, sniffing or hurt), fades after 10 quiet seconds, and hides on loading screens, fades to black, cutscenes, the pause menu and the map.\n- **Scales with the game's height**, so it is no longer tiny at 1440p under Proton.\n\n### Fixes\n- **No more black box or smeared chips under Proton/Wine.**\n- **Text is no longer cut off:** the HUD keeps one size and measures its text.\n- **No crash dump on every pause:** pausing, opening the map or loading no longer writes a `companion-pets-hang-*.dmp` into your mods folder. You can delete the old ones.\n\n### Notes\n- The Turkish translation is kept but no longer updated, so newer messages may show in English.\n\n### Install or update\nPut `companion-pets.dll` **and the `companion-pets\\fonts` folder** into your build's `mods\\` folder, replacing the old DLL (and add `companion-pets.ini` if you do not have one yet). The zip has them laid out that way: extract it into `mods\\`. Without the fonts the HUD stil"
+      }
+    }
+  ]
+}

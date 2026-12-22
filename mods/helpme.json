@@ -1,0 +1,61 @@
+{
+  "schema": 1,
+  "id": "helpme",
+  "name": "HelpMe",
+  "author": "keiranross",
+  "homepage": "https://github.com/keiranross/HelpMe",
+  "license": "GPL-3.0",
+  "kind": "mod",
+  "category": [
+    "gameplay"
+  ],
+  "summary": {
+    "en": "Call 911 from the phone: police, fire or an ambulance come to you.",
+    "nl": "Bel 112 (911) met de telefoon: politie, brandweer of ambulance komt naar je toe."
+  },
+  "how_to_use": {
+    "en": "Open the 911 app on the phone and choose a service.",
+    "nl": "Open de app 911 op de telefoon en kies een dienst."
+  },
+  "images": [],
+  "claims": {
+    "files": [],
+    "hotkeys": []
+  },
+  "requires": [
+    {
+      "id": "vise",
+      "min": "0.9.0"
+    }
+  ],
+  "conflicts": [],
+  "versions": [
+    {
+      "version": "1.1.0",
+      "released": "2026-12-19",
+      "asset": {
+        "url": "https://github.com/keiranross/HelpMe/releases/download/v1.1.0/HelpMe-1.1.0.zip",
+        "sha256": "1bd67ba55509c2e5dbb4adff1ddaa149640eec60ee99ce4ebdc9194b80655d28",
+        "size": 165289
+      },
+      "builds": {
+        "vodka": "untested",
+        "larpcity": "untested"
+      },
+      "install": [
+        {
+          "from": "helpme.luau",
+          "to": "{exe}/scripts/"
+        },
+        {
+          "from": "helpme/**",
+          "to": "{exe}/scripts/helpme/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "Help Me! 1.1.0: crews from your area, response times, and a tow truck.\n\n## What's new\n\n- **Crews from the area you're in.** Each county sends its own firefighters, paramedics and police, in their own vehicles. Out in the countryside, the sheriff comes in a pickup.\n- **Response times by area.** Units set off at once in the city, after about 15 seconds in town and about 40 seconds in the countryside. You can change these or turn them off.\n- **Responders do the job.**\n  - Firefighters walk up to each fire and hose it down, cars on fire too. The fire engine's driver stays in the truck at its water cannon.\n  - Paramedics kneel by the people they treat: you first, then anyone hurt nearby.\n- **A Tow Truck contact.** Call it and a real tow truck comes, hooks your car and takes it to the impound lot.\n- **No more no-shows after a big fire.** If the game won't make the unit's vehicle straight away, Help Me! keeps asking for up to 45 seconds instead of giving up.\n\n## New settings\n\n`response_by_area`, `delay_city_s`, `delay_town_s`, `delay_rural_s`, `medics_kneel`, `firefighters_hose`, `firetruck_cannon`, `tow_truck`, `tow_fixed_fallback`. The [README](https://github.com/keiranross/HelpMe#settings) explains each one.\n\n## Update\n\nYou need GTA VI 1.0.2.1 and **[VISE](https://github.com/letilav0/VISE) v0.9.0** or newer.\n\nDownload **`HelpMe-1.1.0.zip`** below and unzip it into your `scripts` folder over the old files, so that `helpme.luau` and the `helpme` folder sit side by side. If you changed any settings, set them again in the new file.\n"
+      }
+    }
+  ]
+}

@@ -1,0 +1,98 @@
+{
+  "schema": 1,
+  "id": "fpvi",
+  "name": "FPVI",
+  "author": "abelbrata",
+  "homepage": "https://github.com/abelbrata/fpvi",
+  "license": "GPL-3.0",
+  "kind": "mod",
+  "category": [
+    "vehicles"
+  ],
+  "summary": {
+    "en": "FPV drone simulator with Betaflight, USB radios and DJI remotes, racing and kamikaze modes.",
+    "nl": "FPV-dronesimulator met Betaflight, USB-zenders en DJI-afstandsbedieningen, met race- en kamikazemodus."
+  },
+  "description": {},
+  "how_to_use": {
+    "en": "Ctrl+Alt+C sets up your radio, Ctrl+Alt+D opens the menu, Ctrl+Alt+F takes off or lands.",
+    "nl": "Ctrl+Alt+C stelt je zender in, Ctrl+Alt+D opent het menu, Ctrl+Alt+F stijgt op of landt."
+  },
+  "images": [
+    "https://raw.githubusercontent.com/abelbrata/fpvi/main/docs/media/ui-race.webp",
+    "https://raw.githubusercontent.com/abelbrata/fpvi/main/docs/media/ui-kamikaze.webp",
+    "https://raw.githubusercontent.com/abelbrata/fpvi/main/docs/media/ui-drone.webp",
+    "https://raw.githubusercontent.com/abelbrata/fpvi/main/docs/media/ui-fly.webp"
+  ],
+  "claims": {
+    "files": [],
+    "hotkeys": [
+      "Ctrl+Alt+C",
+      "Ctrl+Alt+D",
+      "Ctrl+Alt+F"
+    ]
+  },
+  "requires": [
+    {
+      "id": "vicehook",
+      "min": "0.27.1"
+    }
+  ],
+  "conflicts": [],
+  "versions": [
+    {
+      "version": "1.2.1",
+      "released": "2026-12-22",
+      "asset": {
+        "url": "https://github.com/abelbrata/fpvi/releases/download/v1.2.1/FPVI-1.2.1.zip",
+        "sha256": "a41fb6abc2c4ab00ade171fca6298ea345a7300f7f19eca4668b9d7299934922",
+        "size": 5391264
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "mods/FPVI.asi",
+          "to": "{mods}/"
+        },
+        {
+          "from": "mods/FPVI/libfpv.dll",
+          "to": "{mods}/FPVI/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "Better targets, and races that start in the open.\n\n![Kamikaze target marker](https://raw.githubusercontent.com/abelbrata/fpvi/v1.2.1/docs/media/ui-kamikaze-hud.webp)\n<sub>Rendered from the mod's UI code with sample data, not an in-game screenshot.</sub>\n\n**New**\n- **Kamikaze targets are picked at random:** cars, boats, trains and aircraft, from 40 to 700 m away\n- The target marker is thicker and bigger, and says what the target is and how far. Boats and trains count as hit within 12 m\n- FLY, RACE and KAMIKAZE have one start button each: the big one\n\n**Fixed**\n- Dalton Trefoil started in the sea or among trees. It is now **Ocean Beach Trefoil**, on open sand\n- Kalaga Crossover, Buckskin Arrowhead and Runway Drag look for a clear place before the race, which takes a few seconds. Without open ground the drone starts in the air\n- Races no longer start in the water: another gate is used when there is land, else the drone waits above the waves\n- Ctrl, Alt or Shift held in another window blocked the mod's keys\n\nLow bushes without a trunk can still be in the way on those three courses, because the game hardly reports leaves.\n\nThe full list is in the [changelog](https://github.com/abelbrata/fpvi/blob/v1.2.1/CHANGELOG.md).\n\n**Update from 1.2.0:** FPVI tells you about this version in the game and can install it from its menu.\n**Install, or update from an older version:** close the game, extract `FPVI-1.2.1.zip` and copy the contents of its `mods` folder into your runner's `mods` folder (the one that contains `ViceHook.dll` v0.27.1). Your `fpvi.ini` and radio calibration are kept. The other files on this page are for the in-game updater. Full steps are in the [README](https://github.com/abelbrata/fpvi#installation).\n\nMade for game build 1.0.2.1. If something goes wrong, open an [issue](https://github.com/abelbrata/fpvi/issues) and attach `mods\\FPVI\\fpvi.log`.\n\n`FPVI.asi` is built from the `v1.2.1` tag. `libfpv.dll` is unchanged: bwcon/libfpv at commit `05d11f3` (GPL-3.0). ViceH"
+      }
+    },
+    {
+      "version": "1.2.0",
+      "released": "2026-12-22",
+      "asset": {
+        "url": "https://github.com/abelbrata/fpvi/releases/download/v1.2.0/FPVI-1.2.0.zip",
+        "sha256": "3ba52304d1ba32e82bd62b416fba7cff476d40c41558e700f2adad2ea8af92ce",
+        "size": 5374438
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "mods/FPVI.asi",
+          "to": "{mods}/"
+        },
+        {
+          "from": "mods/FPVI/libfpv.dll",
+          "to": "{mods}/FPVI/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "Three ways to fly: freely, around a race course, or as a kamikaze drone.\n\n![RACE tab](https://raw.githubusercontent.com/abelbrata/fpvi/v1.2.0/docs/media/ui-race.webp)\n<sub>Rendered from the mod's UI code with sample data, not an in-game screenshot.</sub>\n\n**New**\n- **Racing:** nine arenas on the beach, over rooftops, in the mountains, at the airport and more, with laps and saved best times. Six gate shapes, built from the game's own rings\n- **Kamikaze mode:** a charge that goes off on impact, a marked vehicle as the target, and three blast sizes\n- **Turtle mode:** crashed on its back? **T** flips the drone over\n- **K** stops a race or a kamikaze run, and you fly on freely\n- Analog goggles: grain, scan lines and interference, light or strong\n- Camera angle from 0 to 70 degrees, also in flight (Page Up / Page Down, or Ctrl + and Ctrl -)\n- The drone is visible in the chase and line of sight cameras\n- A menu that starts with FLY, RACE and KAMIKAZE, one big start/stop button, and mouse control\n- FPVI can look for new versions and install them from the menu, or by itself if you choose so\n\n**Fixed**\n- Ctrl+Alt shortcuts did nothing while flying. **M** (menu) and **L** (land) now work in flight too\n- Mouse and keyboard no longer move the game while the menu is open\n- The drone preview could show strips of an older picture\n\nThe full list is in the [changelog](https://github.com/abelbrata/fpvi/blob/v1.2.0/CHANGELOG.md).\n\n**Install:** close the game, extract `FPVI-1.2.0.zip` and copy the contents of its `mods` folder into your runner's `mods` folder (the one that contains `ViceHook.dll` v0.27.1). The other files on this page are for the in-game updater. Full steps are in the [README](https://github.com/abelbrata/fpvi#installation).\n**Update from an older version:** do the same and overwrite. Your `fpvi.ini` and radio calibration are kept.\n\nMade for game build 1.0.2.1. If something goes wrong, open an [issue](https://github.com/abelbrata/fpvi/issues) and attach `mods\\FPVI\\fpvi."
+      }
+    }
+  ]
+}

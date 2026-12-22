@@ -1,0 +1,66 @@
+{
+  "schema": 1,
+  "id": "cop-scanner-subtitles",
+  "name": "Cop Scanner Subtitles",
+  "author": "Mbappinho",
+  "homepage": "https://github.com/Mbappinho/gta6-cop-scanner-subtitles",
+  "license": "MIT",
+  "kind": "mod",
+  "category": [
+    "tools"
+  ],
+  "summary": {
+    "en": "Subtitles for the police radio of the Cop Scanner phone app (English).",
+    "nl": "Ondertitels voor de politieradio van de app Cop Scanner op de telefoon (Engels)."
+  },
+  "how_to_use": {
+    "en": "Open the Cop Scanner app on the phone.",
+    "nl": "Open de app Cop Scanner op de telefoon."
+  },
+  "images": [],
+  "claims": {
+    "files": [],
+    "hotkeys": []
+  },
+  "requires": [
+    {
+      "id": "vise",
+      "min": "0.9.0"
+    }
+  ],
+  "conflicts": [],
+  "versions": [
+    {
+      "version": "1.0.0",
+      "released": "2026-12-21",
+      "asset": {
+        "url": "https://github.com/Mbappinho/gta6-cop-scanner-subtitles/releases/download/v1.0.0/cop-scanner-subtitles-v1.0.0-EN.zip",
+        "sha256": "494cdfa27a6ae0dac514e37ac8bd3b33877731313cd4b5c81079c39fdeb88244",
+        "size": 242157
+      },
+      "builds": {
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "cop-scanner-subtitles.asi",
+          "to": "{exe}/plugins/"
+        },
+        {
+          "from": "cop-scanner-en.json",
+          "to": "{exe}/plugins/"
+        },
+        {
+          "from": "cop-scanner-subtitles.ini",
+          "to": "{exe}/plugins/"
+        }
+      ],
+      "keep_on_update": [
+        "{exe}/plugins/cop-scanner-subtitles.ini"
+      ],
+      "changelog": {
+        "en": "First public release of **GTA 6 Cop Scanner Subtitles** for **GTA 6 (1.0.2.1)** on **VODKA + VISE 0.9.0**.\n\n### Downloads\n- **English Edition (\\cop-scanner-subtitles-v1.0.0-EN.zip\\):** Live RAM transcript passthrough with clean formatting and English prefixes.\n- **French Edition (\\cop-scanner-subtitles-v1.0.0-FR.zip\\):** 100% French translation covering Dispatch, Commentary & VCPD Helicopter (\\695\\ exact sentences, \\1,742\\ templates, \\91\\ slot groups / \\1,580\\ values).\n\n### Highlights\n- Native bottom subtitle bar via \\ViceHook.dll\\ (\\hudSubtitle\\).\n- Audio-synced timing using per-phrase RAGE \\delay_ms\\ pre-delay.\n- Audibility filter via \\UpdateScannerEmitter\\ (\\ScannerFE\\ vs \\ScannerPos\\) — eliminates phantom subtitles from distant NPC police radios.\n- Official mission/cutscene dialogue always keeps priority.\n- Debug logging disabled by default (\\debug_log = false\\).\n- Standalone C++20 \\.asi\\ plugin depending **only on \\KERNEL32.dll\\**.\n- Multi-language support with custom \\location_rules\\ and translator tools (\\TRANSLATING.md\\).\n\n### Installation\nExtract the 3 files from your chosen archive (\\.asi\\, \\.json\\, \\.ini\\) into \\%LOCALAPPDATA%\\VODKA\\plugins\\."
+      }
+    }
+  ]
+}

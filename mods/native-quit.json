@@ -1,0 +1,63 @@
+{
+  "schema": 1,
+  "id": "native-quit",
+  "name": "NativeQuit",
+  "author": "0xAuro",
+  "homepage": "https://github.com/0xAuro/NativeQuit",
+  "license": "GPL-3.0",
+  "kind": "mod",
+  "category": [
+    "tools"
+  ],
+  "summary": {
+    "en": "Adds Quit Game to the pause menu, with an offer to save first.",
+    "nl": "Voegt Spel afsluiten toe aan het pauzemenu, met de vraag of je eerst wilt opslaan."
+  },
+  "description": {},
+  "how_to_use": {},
+  "images": [
+    "https://raw.githubusercontent.com/0xAuro/NativeQuit/main/assets/banner.png",
+    "https://raw.githubusercontent.com/0xAuro/NativeQuit/main/assets/pause-menu-entry.png"
+  ],
+  "claims": {
+    "files": [],
+    "hotkeys": []
+  },
+  "requires": [
+    {
+      "id": "vise"
+    }
+  ],
+  "conflicts": [],
+  "versions": [
+    {
+      "version": "0.4.0",
+      "released": "2026-12-22",
+      "asset": {
+        "url": "https://github.com/0xAuro/NativeQuit/releases/download/v0.4.0/NativeQuit-v0.4.0.zip",
+        "sha256": "ca024c65a64f065bb9f43c1359f7b579ac6f88ae432fdc1d6e0ebd6287e45889",
+        "size": 228896
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "NativeQuit.asi",
+          "to": "{exe}/plugins/"
+        },
+        {
+          "from": "NativeQuit.ini",
+          "to": "{exe}/plugins/"
+        }
+      ],
+      "keep_on_update": [
+        "{exe}/plugins/NativeQuit.ini"
+      ],
+      "changelog": {
+        "en": "This release is a **convenient packaged build** of what is in the repo, not the only way to use NativeQuit.\n\n> [!NOTE]\n> Prefer not to trust a binary? [Clone the source](https://github.com/0xAuro/NativeQuit), run `cargo build --release --locked`, rename `NativeQuit.dll` -> `NativeQuit.asi`, and copy `NativeQuit.ini.example` beside it.\n\n## Install\n\n* Download `NativeQuit-v0.4.0.zip` from the assets below and extract `NativeQuit.asi` and `NativeQuit.ini` into the host **`plugins/`** folder (alongside other VISE modules).\n\n## Changelog\n\n### Features\r\n\r\n* smoother Save & Quit screen with a native-style loading spinner, fade-to-black when quitting without saving, and a clear on-screen notice if auto-save isn't available (keeping the game open so you can choose Quit Without Saving) ([#48](https://github.com/0xAuro/NativeQuit/issues/48)) ([8470647](https://github.com/0xAuro/NativeQuit/commit/8470647ee64b2d7843f1bbad26863f4e57ed15a9))\n\nAnd a special thank you to @JGtm for contributing to this release.\n\n## Integrity\n\nSHA-256 of `NativeQuit.asi` (verify the file you downloaded matches this hash):\n\n```\nfb4f3e7fcc104b74e36c17a91e356676838fff79e6c0cbf9576bb47467262c78\n```\n\n---\n\n_Full history: [CHANGELOG.md](https://github.com/0xAuro/NativeQuit/blob/v0.4.0/CHANGELOG.md)_\n"
+      }
+    }
+  ]
+}

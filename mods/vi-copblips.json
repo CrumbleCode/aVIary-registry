@@ -1,0 +1,58 @@
+{
+  "schema": 1,
+  "id": "vi-copblips",
+  "name": "VI-CopBlips",
+  "author": "IkBrian",
+  "homepage": "https://github.com/IkBrian/VI-CopBlips",
+  "license": "MIT",
+  "kind": "mod",
+  "category": [
+    "gameplay"
+  ],
+  "summary": {
+    "en": "Red and blue police dots back on the minimap.",
+    "nl": "Rood-blauwe politiestippen terug op de minimap."
+  },
+  "description": {},
+  "how_to_use": {},
+  "images": [
+    "https://raw.githubusercontent.com/IkBrian/VI-CopBlips/main/docs/modpage/gallery-1-minimap.png",
+    "https://raw.githubusercontent.com/IkBrian/VI-CopBlips/main/docs/modpage/gallery-3-flash.png",
+    "https://raw.githubusercontent.com/IkBrian/VI-CopBlips/main/docs/modpage/gallery-2-vehicles.png"
+  ],
+  "claims": {
+    "files": [],
+    "hotkeys": []
+  },
+  "requires": [
+    {
+      "id": "vise"
+    }
+  ],
+  "conflicts": [],
+  "versions": [
+    {
+      "version": "1.1.0",
+      "released": "2026-12-20",
+      "asset": {
+        "url": "https://github.com/IkBrian/VI-CopBlips/releases/download/v1.1.0/VI-CopBlips.asi",
+        "sha256": "cc800d5b28577690b869df7bd50926b00b60cae776f98f37d350b9e61e11a849",
+        "size": 146944
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "VI-CopBlips.asi",
+          "to": "{exe}/plugins/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "VI-CopBlips now works with VISE.\n\n- **New: VISE version.** Running VISE? Download `VI-CopBlips.asi` and put **only** that file in your runner's `plugins` folder. Don't put `VI-CopBlips.dll` in `mods` as well, and delete it if it's there from before.\n- It runs on VISE's script tick instead of hooking the game itself, so it works alongside your other VISE plugins. Same red and blue dots, same shared car dots.\n- **Not using VISE?** Nothing changes: keep using `VI-CopBlips.dll` in your `mods` folder (same as 1.0.3).\n\nThanks to [OGShotz](https://github.com/OGShotz) for the VISE version (#2). Fixes #1.\n\nNeeds game build 1.0.2.1, story mode. The VISE version was tested with VISE 0.6.2 and needs VISE ABI 1.7 or newer.\n"
+      }
+    }
+  ]
+}

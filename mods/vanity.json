@@ -1,0 +1,60 @@
+{
+  "schema": 1,
+  "id": "vanity",
+  "name": "VanIty",
+  "author": "properrrr",
+  "homepage": "https://github.com/properrrr/VanIty",
+  "license": "MIT",
+  "kind": "mod",
+  "category": [
+    "vehicles"
+  ],
+  "summary": {
+    "en": "Custom license plates with an in-game editor; your plates stay on your cars.",
+    "nl": "Eigen kentekenplaten met een editor in het spel; je platen blijven op je auto's."
+  },
+  "how_to_use": {
+    "en": "Sit in a vehicle and press F8 (or Ctrl+Shift+V) to open the plate editor.",
+    "nl": "Ga in een voertuig zitten en druk op F8 (of Ctrl+Shift+V) om de kentekeneditor te openen."
+  },
+  "images": [],
+  "claims": {
+    "files": [],
+    "hotkeys": [
+      "F8",
+      "Ctrl+Shift+V"
+    ]
+  },
+  "requires": [
+    {
+      "id": "vise"
+    }
+  ],
+  "conflicts": [],
+  "versions": [
+    {
+      "version": "0.3.1",
+      "released": "2026-12-19",
+      "asset": {
+        "url": "https://github.com/properrrr/VanIty/releases/download/v0.3.1/VanIty-v0.3.1.zip",
+        "sha256": "6305fb114dec7aed95dcc554df6ebc0cd29460e3b44248d8fbe616cbb01c6878",
+        "size": 19641
+      },
+      "builds": {
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "plugins/VanIty.asi",
+          "to": "{exe}/plugins/"
+        }
+      ],
+      "keep_on_update": [
+        "{exe}/plugins/VanIty.ini"
+      ],
+      "changelog": {
+        "en": "# VanIty v0.3.1 — Initial Public Beta\r\n### Developed by Proper\r\n\r\nIntroducing **VanIty**, a custom license plate modification for GTA VI.\r\n\r\nPersonalize your ride with custom license plates through a Leonida-inspired interface, directly from the driver's seat.\r\n\r\n## ✨ Features\r\n\r\n- Custom license plate text (up to 8 characters)\r\n- Custom Leonida-inspired plate editor\r\n- Live character counter\r\n- Automatic plate saving and restoration\r\n- Individual vehicle plate profiles\r\n- Retains existing plate designs\r\n- Custom save notifications\r\n- Drag-and-drop installation\r\n\r\n## ⚠️ Requirements\r\n\r\n**VISE is required for VanIty to function.**\r\n\r\nOnly the VISE plugin loader is required. The VISE trainer menu is completely optional, and you can continue using Kerosene as your preferred trainer.\r\n\r\n[Download VISE](https://github.com/letilav0/VISE/releases)\r\n\r\n## 📦 Installation\r\n\r\n1. Close GTA VI.\r\n2. Install VISE if you haven't already.\r\n3. Download the VanIty ZIP from the Assets section below.\r\n4. Extract the plugins folder into your VODKA installation directory.\r\n5. Launch the game and enter a vehicle.\r\n6. Press F8 to open VanIty.\r\n\r\n## 🎮 Controls\r\n\r\n| Key | Function |\r\n| --- | --- |\r\n| F8 | Open VanIty |\r\n| Ctrl + Shift + V | Alternative shortcut |\r\n| Enter | Apply and save |\r\n| ESC | Cancel |\r\n\r\n## 💾 Plate Persistence\r\n\r\nCustom license plates are saved locally in VanIty.ini.\r\n\r\nVanIty automatically attempts to restore saved plates when a matching vehicle is detected.\r\n\r\nKeep your VanIty.ini file when updating to future versions.\r\n\r\n## 📝 Known Issues\r\n\r\n- Some plate combinations may require a space between letters and numbers.\r\n- Vehicles spawned with randomized license plates may not retain previous customizations.\r\n- Persistence across game restarts is still being tested.\r\n- Borderless or windowed mode is recommended.\r\n\r\n## Compatibility\r\n\r\n- VODKA\r\n- VISE\r\n- Windows x64\r\n\r\nOther ports have not been tested.\r\n\r\n## 🐛 Bug Reports\r\n\r\nThis is the initial public beta. Feedback and s"
+      }
+    }
+  ]
+}

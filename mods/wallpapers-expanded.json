@@ -1,0 +1,56 @@
+{
+  "schema": 1,
+  "id": "wallpapers-expanded",
+  "name": "Wallpapers Expanded",
+  "author": "Nexomorph",
+  "homepage": "https://git.gtahub.st/Nexomorph/wallpapers-expanded",
+  "license": "MIT",
+  "kind": "mod",
+  "category": [
+    "tools"
+  ],
+  "summary": {
+    "en": "Your own pictures as phone wallpapers, picked from an app on the phone, with shuffle.",
+    "nl": "Je eigen foto's als achtergrond op de telefoon, gekozen in een app op de telefoon, met shuffle."
+  },
+  "how_to_use": {
+    "en": "Load your save once; the mod makes a pictures folder. Put PNG or JPG files there and pick one in the app.",
+    "nl": "Laad één keer je save; de mod maakt dan een fotomap. Zet daar PNG- of JPG-bestanden in en kies er een in de app."
+  },
+  "images": [
+    "https://git.gtahub.st/Nexomorph/wallpapers-expanded/raw/branch/main/docs/banner.jpg",
+    "https://git.gtahub.st/Nexomorph/wallpapers-expanded/raw/branch/main/docs/in-game.jpg"
+  ],
+  "claims": {
+    "files": [],
+    "hotkeys": []
+  },
+  "requires": [
+    {
+      "id": "vise",
+      "min": "0.6.2"
+    }
+  ],
+  "conflicts": [],
+  "versions": [
+    {
+      "version": "1.0.0",
+      "released": "2026-12-20",
+      "asset": {
+        "url": "https://git.gtahub.st/Nexomorph/wallpapers-expanded/releases/download/v1.0.0/WallpapersExpanded.asi",
+        "sha256": "e09ed9dd8fcfd67ae1942f7843025450824fb770f40930c435b591864b46bf51",
+        "size": 1268736
+      },
+      "builds": {
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "WallpapersExpanded.asi",
+          "to": "{exe}/plugins/"
+        }
+      ],
+      "keep_on_update": []
+    }
+  ]
+}

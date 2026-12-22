@@ -1,0 +1,68 @@
+{
+  "schema": 1,
+  "id": "native-night-vision",
+  "name": "Native Night Vision",
+  "author": "thisfkngletters",
+  "homepage": "https://github.com/thisfkngletters/native-night-vision",
+  "license": "MIT",
+  "kind": "mod",
+  "category": [
+    "gameplay"
+  ],
+  "summary": {
+    "en": "Night vision in story mode, as a Kerosene add-on.",
+    "nl": "Nachtzicht in de verhaalmodus, als add-on voor Kerosene."
+  },
+  "description": {},
+  "how_to_use": {
+    "en": "Hold Ctrl+N (controller: hold D-pad left on foot) to switch it on or off.",
+    "nl": "Houd Ctrl+N ingedrukt (controller: D-pad links te voet) om het aan of uit te zetten."
+  },
+  "images": [
+    "https://raw.githubusercontent.com/thisfkngletters/native-night-vision/main/docs/off.jpg",
+    "https://raw.githubusercontent.com/thisfkngletters/native-night-vision/main/docs/on.jpg",
+    "https://raw.githubusercontent.com/thisfkngletters/native-night-vision/main/docs/style-olive.jpg",
+    "https://raw.githubusercontent.com/thisfkngletters/native-night-vision/main/docs/style-amber.jpg"
+  ],
+  "claims": {
+    "files": [],
+    "hotkeys": [
+      "Ctrl+N"
+    ]
+  },
+  "requires": [
+    {
+      "id": "kerosene",
+      "min": "0.13.5"
+    }
+  ],
+  "conflicts": [],
+  "versions": [
+    {
+      "version": "1.0.0",
+      "released": "2026-12-22",
+      "asset": {
+        "url": "https://github.com/thisfkngletters/native-night-vision/releases/download/v1.0.0/NativeNightVision-1.0.0.zip",
+        "sha256": "00550a613ae41fbd41a31c2fe10868a154f7a4c7e81828319ce1112a16d3c889",
+        "size": 133432
+      },
+      "builds": {
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "NativeNightVision.asi",
+          "to": "{mods}/"
+        },
+        {
+          "from": "NativeNightVision/*.wav",
+          "to": "{mods}/NativeNightVision/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "First public release.\r\n\r\n- The game's own night vision filter, with 9 colour styles\r\n- Strength, exposure, bloom, noise and noise size controls\r\n- Goggles Only mode\r\n- On and off sounds, with volume\r\n- Hold Ctrl+N, or d-pad left on a controller\r\n\r\n**Install:** extract `NativeNightVision-1.0.0.zip` into VODKA's `mods` folder, next to `Kerosene.asi`. Requires Kerosene 0.13.5 or later. See the [README](https://github.com/thisfkngletters/native-night-vision#readme) for details.\r\n\r\nSHA-256: `00550a613ae41fbd41a31c2fe10868a154f7a4c7e81828319ce1112a16d3c889`\r\n"
+      }
+    }
+  ]
+}

@@ -1,0 +1,69 @@
+{
+  "schema": 1,
+  "id": "meth-distribution",
+  "name": "Meth Distribution",
+  "author": "KingofKFCJamal",
+  "homepage": "https://github.com/KingofKFCJamal/MethDistribution-GTA6",
+  "license": "GPL-3.0",
+  "kind": "mod",
+  "category": [
+    "gameplay"
+  ],
+  "summary": {
+    "en": "Run a dealing route from the Journey RV, with regional markets, rival crews and fuel.",
+    "nl": "Run een dealroute vanuit de Journey-camper, met regionale markten, rivaliserende bendes en brandstof."
+  },
+  "how_to_use": {
+    "en": "In the Journey driver seat press M to start or stop. Press R to refuel near a pump.",
+    "nl": "Druk op de bestuurdersstoel van de Journey op M om te starten of te stoppen. Druk op R om te tanken bij een pomp."
+  },
+  "images": [],
+  "claims": {
+    "files": [],
+    "hotkeys": [
+      "M",
+      "R"
+    ]
+  },
+  "requires": [
+    {
+      "id": "vicehook",
+      "min": "0.16.0"
+    }
+  ],
+  "conflicts": [],
+  "versions": [
+    {
+      "version": "1.0.1",
+      "released": "2026-12-22",
+      "asset": {
+        "url": "https://github.com/KingofKFCJamal/MethDistribution-GTA6/releases/download/v1.0.1/MethDistribution-GTA6-v1.0.1.zip",
+        "sha256": "31482d2ace481c7339bd187661410ed6757ddd04a84f72628ae2970895141d85",
+        "size": 324391
+      },
+      "builds": {
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "MethDistribution.asi",
+          "to": "{mods}/"
+        },
+        {
+          "from": "MethDistribution.ini",
+          "to": "{mods}/"
+        },
+        {
+          "from": "MethDistribution-*.wav",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [
+        "{mods}/MethDistribution.ini"
+      ],
+      "changelog": {
+        "en": "Windows x64 story mode for ViceHook 0.16.0 and game build 1.0.2.1.\n\n- The rival countdown starts with your first sale and follows you across region boundaries. A crew comes from the current region.\n- Set PoliceStarScaling=0 in MethDistribution.ini to keep alerts at one requested star. The default is 1. Rival crews still scale with sales.\n- Includes the Journey service, regional prices, pager sounds, fuel gauge and station refueling.\n\nDownload the release ZIP and copy the ASI, INI and three WAVs beside ViceHook.dll. Preserve existing INI settings when upgrading. Press M in the Journey to start and R at a pump to refuel.\n\nAutomated checks passed. The latest changes still need in-game testing."
+      }
+    }
+  ]
+}

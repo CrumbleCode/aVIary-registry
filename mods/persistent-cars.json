@@ -1,0 +1,70 @@
+{
+  "schema": 1,
+  "id": "persistent-cars",
+  "name": "Persistent Cars",
+  "author": "affifuddin-hazam",
+  "homepage": "https://github.com/affifuddin-hazam/persistent-cars",
+  "license": "GPL-3.0",
+  "kind": "mod",
+  "category": [
+    "vehicles"
+  ],
+  "summary": {
+    "en": "Your kept cars come back to your safehouse every time you load, with their mods.",
+    "nl": "Je bewaarde auto's staan bij elke keer laden weer bij je safehouse, met hun aanpassingen."
+  },
+  "description": {},
+  "how_to_use": {
+    "en": "F2 opens the menu. Sit in a car, press F2 and choose Keep this car.",
+    "nl": "F2 opent het menu. Ga in een auto zitten, druk op F2 en kies Keep this car."
+  },
+  "images": [
+    "https://raw.githubusercontent.com/affifuddin-hazam/persistent-cars/main/art/shot-menu.jpg",
+    "https://raw.githubusercontent.com/affifuddin-hazam/persistent-cars/main/art/shot-menu-parked.jpg",
+    "https://raw.githubusercontent.com/affifuddin-hazam/persistent-cars/main/art/shot-safehouse.jpg"
+  ],
+  "claims": {
+    "files": [],
+    "hotkeys": [
+      "F2"
+    ]
+  },
+  "requires": [
+    {
+      "id": "vicehook",
+      "min": "0.10.0"
+    }
+  ],
+  "conflicts": [],
+  "versions": [
+    {
+      "version": "1.1.0",
+      "released": "2026-12-20",
+      "asset": {
+        "url": "https://github.com/affifuddin-hazam/persistent-cars/releases/download/v1.1.0/PersistentCars-v1.1.0.zip",
+        "sha256": "4e26ded1f50f1f7e2aee5f3d4bdc4eeea1c10399783d0d095cc18c2c275afa87",
+        "size": 84378756
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "mods/PersistentCars.asi",
+          "to": "{mods}/"
+        },
+        {
+          "from": "mods/PersistentCars/**",
+          "to": "{mods}/PersistentCars/"
+        }
+      ],
+      "keep_on_update": [
+        "{mods}/PersistentCars/PersistentCars.ini"
+      ],
+      "changelog": {
+        "en": "**Persistent Cars v1.1.0**\n\n- **Stash bags stay in the trunk.** A stash bag stowed in a kept car, money and all, is still in its trunk when you load in again. Open the trunk from outside; no need to get in first.\n- **Lights and blinkers fixed.** Kept cars that came back with dead headlights and blinkers now have their lights set up again from their parts (#1).\n- **Blinkers on U and O** for the car you sit in; both for hazards. Change them in the ini (`blink_left`, `blink_right`).\n- **Two of the same model.** You can keep two cars of one model, each with its own row.\n- A kept car that comes out on its side or roof is set back on its wheels.\n- A kept car no longer gets moved again and again when another car stands next to its slot.\n- Remove extra copies counts each copy once.\n\nGuns stowed in a kept car's trunk aren't kept yet: that's the next update.\n\n**Install:** copy what's in the zip's `mods` folder (`PersistentCars.asi` and the `PersistentCars` folder) into your layer's `mods` folder next to `ViceHook.dll` (0.10 or newer), replacing the old ones. Your kept cars and slots stay. Game build 1.0.2.1.\n\nSHA-256 of the zip: `4e26ded1f50f1f7e2aee5f3d4bdc4eeea1c10399783d0d095cc18c2c275afa87`\n"
+      }
+    }
+  ]
+}

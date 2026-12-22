@@ -1,0 +1,54 @@
+{
+  "schema": 1,
+  "id": "jf-pc-native-controls",
+  "name": "JF PC Native Controls",
+  "author": "jfmmm",
+  "homepage": "https://git.gtahub.st/jfmmm/jf-pc-native-controls",
+  "license": "GPL-3.0",
+  "kind": "mod",
+  "category": [
+    "tools"
+  ],
+  "summary": {
+    "en": "Native keyboard and mouse controls with live rebinding, also in minigames and on the phone.",
+    "nl": "Echte toetsenbord- en muisbediening met toetsen die je tijdens het spelen aanpast, ook in minigames en op de telefoon."
+  },
+  "how_to_use": {
+    "en": "F2 opens the key menu beside the game. Turn off your launcher's own keyboard and mouse option.",
+    "nl": "F2 opent het toetsenmenu naast het spel. Zet de eigen toetsenbord- en muisoptie van je launcher uit."
+  },
+  "images": [
+    "https://git.gtahub.st/jfmmm/jf-pc-native-controls/raw/branch/main/docs/screenshots/00-thumbnail.jpg"
+  ],
+  "claims": {
+    "files": [],
+    "hotkeys": [
+      "F2"
+    ]
+  },
+  "requires": [],
+  "conflicts": [],
+  "versions": [
+    {
+      "version": "1.3.2",
+      "released": "2026-12-21",
+      "asset": {
+        "url": "https://git.gtahub.st/jfmmm/jf-pc-native-controls/releases/download/v1.3.2/jf-pc-native-controls-1.3.2.zip",
+        "sha256": "a154497f67f68eba4d22453d7f8f7a3b497ad277bf80fdbb9b17f1f46a3cefe5",
+        "size": 1449130
+      },
+      "builds": {
+        "vodka": "untested",
+        "larpcity": "untested",
+        "larp-more-better": "untested"
+      },
+      "install": [
+        {
+          "from": "mods/native_input.dll",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": []
+    }
+  ]
+}

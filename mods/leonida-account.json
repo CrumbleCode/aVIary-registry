@@ -1,0 +1,68 @@
+{
+  "schema": 1,
+  "id": "leonida-account",
+  "name": "Leonida Account",
+  "author": "wnonymoux-rgb",
+  "homepage": "https://github.com/wnonymoux-rgb/leonida-account",
+  "license": "MIT",
+  "kind": "mod",
+  "category": [
+    "gameplay"
+  ],
+  "summary": {
+    "en": "A bank account at every bank teller: deposit, withdraw and fill your BuckMe.",
+    "nl": "Een bankrekening bij elk bankloket: geld storten, opnemen en je BuckMe aanvullen."
+  },
+  "description": {},
+  "how_to_use": {
+    "en": "Walk up to a bank teller and press F at the BANK ACCOUNT prompt.",
+    "nl": "Loop naar een bankloket en druk op F bij BANK ACCOUNT."
+  },
+  "images": [
+    "https://raw.githubusercontent.com/wnonymoux-rgb/leonida-account/main/images/leonida-account-banner-1280x720.png"
+  ],
+  "claims": {
+    "files": [],
+    "hotkeys": []
+  },
+  "requires": [
+    {
+      "id": "vise",
+      "min": "0.8.0"
+    }
+  ],
+  "conflicts": [],
+  "versions": [
+    {
+      "version": "0.4.6",
+      "released": "2026-12-21",
+      "asset": {
+        "url": "https://github.com/wnonymoux-rgb/leonida-account/releases/download/0.4.6/Leonida-Account-0.4.6.zip",
+        "sha256": "3b2cb7631184843a4d7d1d88c59abe298ba5ab663ec5942a60b74d973a1acd5b",
+        "size": 41791
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "scripts/leonida_account.luau",
+          "to": "{exe}/scripts/"
+        },
+        {
+          "from": "scripts/leonida_account/*.png",
+          "to": "{exe}/scripts/leonida_account/"
+        },
+        {
+          "from": "scripts/lib/leonida_list_menu.luau",
+          "to": "{exe}/scripts/lib/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "## Leonida Account 0.4.6\r\n\r\n| | |\r\n|---|---|\r\n| **Version** | 0.4.6 |\r\n| **Game** | GTA VI 1.0.2.1, offline story mode |\r\n| **Tested on** | VODKA port (AmericasLauncher), VISE 0.9.5, Vice Living (latest, with ViceLivingLink), Xbox controller |\r\n| **Needs** | VISE 0.8.0 or newer (0.9.1 or newer recommended) |\r\n\r\n### What's new\r\n- **Safer late payments:** money that went back on your account because the game didn't pay it out is watched for a minute. If the game pays it out late after all, it comes off the account again, so it is never counted twice. It runs in the background; you never wait for it.\r\n- **Safer menu:** the bank closes by itself if the character changes (Jason / Lucia), dies or is being arrested while it is open.\r\n- **Save check:** when a save loads, anything in the account data that can't be read is reported in `vise.log` and kept as it is.\r\n- **QUICK preview:** in QUICK the panel shows what each row would move right now (all cash, all BuckMe, fill pocket, fill BuckMe).\r\n\r\nNo save change: balances and history from earlier versions carry over.\r\n\r\n### Update\r\nReplace `scripts\\leonida_account.luau` with the one in the zip. Your balances carry over.\r\n"
+      }
+    }
+  ]
+}

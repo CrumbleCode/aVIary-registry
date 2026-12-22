@@ -1,0 +1,66 @@
+{
+  "schema": 1,
+  "id": "vicedrive",
+  "name": "ViceDrive",
+  "author": "PEVsufferer",
+  "homepage": "https://github.com/PEVsufferer/ViceDrive",
+  "license": "GPL-3.0",
+  "kind": "mod",
+  "category": [
+    "vehicles",
+    "music"
+  ],
+  "summary": {
+    "en": "Digital dashboard in the car and a radio for internet streams and your own music.",
+    "nl": "Digitaal dashboard in de auto en een radio voor internetstreams en je eigen muziek."
+  },
+  "description": {},
+  "how_to_use": {
+    "en": "F8 opens the radio panel, Shift+F8 shows or hides the dash.",
+    "nl": "F8 opent het radiopaneel, Shift+F8 toont of verbergt het dashboard."
+  },
+  "images": [
+    "https://raw.githubusercontent.com/PEVsufferer/ViceDrive/main/docs/screenshots/dash-radio.png",
+    "https://raw.githubusercontent.com/PEVsufferer/ViceDrive/main/docs/screenshots/spotify-mode.png",
+    "https://raw.githubusercontent.com/PEVsufferer/ViceDrive/main/docs/screenshots/now-playing.png",
+    "https://raw.githubusercontent.com/PEVsufferer/ViceDrive/main/docs/screenshots/vicesuite-1080p.png"
+  ],
+  "claims": {
+    "files": [],
+    "hotkeys": [
+      "F8",
+      "Shift+F8"
+    ]
+  },
+  "requires": [
+    {
+      "id": "viceasi"
+    }
+  ],
+  "conflicts": [],
+  "versions": [
+    {
+      "version": "1.2.2",
+      "released": "2026-12-22",
+      "asset": {
+        "url": "https://github.com/PEVsufferer/ViceDrive/releases/download/v1.2.2/ViceDrive-v1.2.2-win64.zip",
+        "sha256": "4df392467f07fd0018a75b25eb055825da97c40f07da03093ac527ffad619ed6",
+        "size": 606502
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "ViceDrive.asi",
+          "to": "{exe}/plugins/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "**Full Changelog**: https://github.com/PEVsufferer/ViceDrive/compare/v1.2.1...v1.2.2"
+      }
+    }
+  ]
+}

@@ -1,0 +1,64 @@
+{
+  "schema": 1,
+  "id": "save-manager",
+  "name": "Enhanced Save Manager",
+  "author": "Observe-1",
+  "homepage": "https://github.com/Observe-1/gta6-auto-n-save-manager",
+  "license": "MIT",
+  "kind": "mod",
+  "category": [
+    "tools"
+  ],
+  "summary": {
+    "en": "Save manager with a silent autosaver, backups and save details in the game.",
+    "nl": "Savebeheer met een stille autosave, back-ups en details van je saves in het spel."
+  },
+  "description": {},
+  "how_to_use": {
+    "en": "F2 (controller: LB + D-pad down) opens it. On LarpMoreBetter F2 frees the mouse, so pick another key in its Settings tab.",
+    "nl": "F2 (controller: LB + D-pad omlaag) opent het. Op LarpMoreBetter maakt F2 de muis vrij; kies dan een andere toets in het tabblad Settings."
+  },
+  "images": [
+    "https://raw.githubusercontent.com/Observe-1/gta6-auto-n-save-manager/main/docs/screenshots/v4.1-silent-autosave.jpg",
+    "https://raw.githubusercontent.com/Observe-1/gta6-auto-n-save-manager/main/docs/screenshots/v4.1-settings.jpg",
+    "https://raw.githubusercontent.com/Observe-1/gta6-auto-n-save-manager/main/docs/promo/promo-features-showcase.jpg",
+    "https://raw.githubusercontent.com/Observe-1/gta6-auto-n-save-manager/main/docs/promo/promo-install-safety.jpg"
+  ],
+  "claims": {
+    "files": [],
+    "hotkeys": [
+      "F2"
+    ]
+  },
+  "requires": [
+    {
+      "id": "vise"
+    }
+  ],
+  "conflicts": [],
+  "versions": [
+    {
+      "version": "4.1.1",
+      "released": "2026-12-22",
+      "asset": {
+        "url": "https://github.com/Observe-1/gta6-auto-n-save-manager/releases/download/v4.1.1/GTA6-Enhanced-Save-Manager-v4.1.1.zip",
+        "sha256": "4afba98cf4ab0dc1783f66f42762e426f8debb4a4db46a59fe93b1799df1b9a7",
+        "size": 522683
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "GTA6SaveManager.asi",
+          "to": "{exe}/plugins/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "![GTA 6 Enhanced Save Manager v4.1.1](https://raw.githubusercontent.com/Observe-1/gta6-auto-n-save-manager/main/docs/promo/promo-hero-banner.jpg)\n\n## GTA 6 Enhanced Save Manager **v4.1.1** — Dual Artwork Showcase, Live Leonida Weather & Rock-Solid Silent Autosaving\n\nNever lose progress in Leonida again. Break past GTA 6's 15-slot cap with unlimited protected save slots, official mission art side-by-side with live gameplay screenshots, and truly silent background autosaving that never interrupts a chase or firefight.\n\n![v4.1 Saves Tab](https://raw.githubusercontent.com/Observe-1/gta6-auto-n-save-manager/main/docs/screenshots/v4.1-saves-overview.jpg)\n\n### What's New in `v4.1.1`\n- **100% Accurate `● MOD AUTO` vs `● GTA AUTO` Tagging:** Fixed a timing race where the background watcher could consume a pending Mod Autosave receipt on the previous slot while GTA 6 was still flushing the new save to disk — mod-triggered saves now stay tagged **`● MOD AUTO`** even when GTA 6 finishes writing 15–30 seconds later.\n- **Instant Live Menu Auto-Refresh (Even When Your Autosave Cap Is Full):** Replaced record-count checks with a monotonic library revision counter so newly saved slots always appear immediately in the open menu even while rotating old autosaves.\n- **Verified `Save Now` & `+ Save Now` Feedback:** Fast 1-second polling while a VISE save request is in flight, confirmed toasts only after the new file lands on disk, automatic live-save snapshot fallback on **`+ Save Now`** when GTA 6 is paused or on its internal cooldown, and clear live status on the **Autosave** tab.\n\n### Highlights from `v4.1`\n- **Expanded `1340×840` Window & Dual Visual Showcase:** Your save list leads with real **in-game captures**, and selecting any save shows **Official GTA 6 Mission Art** and your **Live In-Game Capture** side by side.\n- **Click-to-Expand Full-View Lightbox:** Click Mission Art, In-Game Capture, or the Location Backdrop to inspect it full-size with descriptive captions, view switch"
+      }
+    }
+  ]
+}
