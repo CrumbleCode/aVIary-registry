@@ -55,7 +55,8 @@
       "keep_on_update": [],
       "changelog": {
         "en": "DeadCity v0.3.19\n\n- Abandoned Traffic\n- Parked Cars\n- Police Roadblocks\n- Ammo & Weapons inside Police Cars\n- Zombie Hordes\n- Noise Waves\n- Optional Mood"
-      }
+      },
+      "available": false
     },
     {
       "version": "0.3.22",

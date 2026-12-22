@@ -939,6 +939,18 @@
         {
           "from": "VI-MP-v0.3.7-windows-x64/vimp.ini.example",
           "to": "{mods}/VI-MP/"
+        },
+        {
+          "from": "VI-MP-v0.3.7-windows-x64/cs/**",
+          "to": "{mods}/cs/"
+        },
+        {
+          "from": "VI-MP-v0.3.7-windows-x64/cs/**",
+          "to": "{mods}/VI-MP/cs/"
+        },
+        {
+          "from": "VI-MP-v0.3.7-windows-x64/base-save/**",
+          "to": "{mods}/base-save/"
         }
       ],
       "keep_on_update": [],

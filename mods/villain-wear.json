@@ -88,6 +88,10 @@
           "to": "{mods}/villain-wear-meshpatch-fur/"
         },
         {
+          "from": "villain-wear-furcopies/**",
+          "to": "{mods}/villain-wear-furcopies/"
+        },
+        {
           "from": "villain-wear-render.txt",
           "to": "{mods}/"
         }
