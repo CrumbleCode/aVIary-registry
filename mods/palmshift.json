@@ -101,6 +101,10 @@
         {
           "from": "bin/scripts/**",
           "to": "{exe}/scripts/"
+        },
+        {
+          "from": "bin/plugins/PalmshiftInventory.asi",
+          "to": "{exe}/plugins/"
         }
       ],
       "keep_on_update": [],

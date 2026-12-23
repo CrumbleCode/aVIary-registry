@@ -15,8 +15,8 @@
   },
   "description": {},
   "how_to_use": {
-    "en": "Load an offline save, put the phone away and walk outside. Hold to charge, release to throw; the controls are in the README.",
-    "nl": "Laad een offline save, berg de telefoon op en loop naar buiten. Ingedrukt houden laadt op, loslaten gooit; de bediening staat in de README."
+    "en": "Back up your save first. Load an offline save and walk around, then press 1 for the gravity gun (tap again for Pulse) or 2 for the Molecular Attachment Device, which links two cars. Both use the Melee slot; scroll once to go back to ordinary melee.",
+    "nl": "Maak eerst een back-up van je save. Laad een offline save en loop rond, druk dan op 1 voor het zwaartekrachtgeweer (nog eens tikken voor Pulse) of 2 voor het Molecular Attachment Device, dat twee auto's aan elkaar koppelt. Beide gebruiken het Melee-vak; scroll één keer om terug te gaan naar gewone melee."
   },
   "images": [
     "https://raw.githubusercontent.com/NickStemerdink/ZPEFM/main/docs/portwatch-vice-city.png",
@@ -24,7 +24,10 @@
   ],
   "claims": {
     "files": [],
-    "hotkeys": []
+    "hotkeys": [
+      "1",
+      "2"
+    ]
   },
   "requires": [
     {
@@ -34,6 +37,29 @@
   ],
   "conflicts": [],
   "versions": [
+    {
+      "version": "2.0.0",
+      "released": "2026-12-23",
+      "asset": {
+        "url": "https://github.com/NickStemerdink/ZPEFM/releases/download/v2.0.0/ZPEFM-2.0.0-mod.zip",
+        "sha256": "39ea2fdc0ffb178499c3155b353a9f8e4be70a6b4384122fd34672eaef7c2f4b",
+        "size": 1076335
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "mods/ZPEFM.asi",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "**[Download the player ZIP](https://github.com/NickStemerdink/ZPEFM/releases/download/v2.0.0/ZPEFM-2.0.0-mod.zip)** · [Controls and setup](https://github.com/NickStemerdink/ZPEFM/blob/v2.0.0/README.md)\r\n\r\n**Upgrading? Remove standalone `MAD.asi` and any old `ZPEFM.asi` copies first.** One plugin now contains the gravity gun, Pulse, the Molecular Attachment Device and all 12 sound cues.\r\n\r\n## Try it\r\n\r\n1. On foot, release both mouse buttons and press **2** for MAD. Left-click two parked cars to link them.\r\n2. Press **1** for the gravity gun. Wait for the sight, hold right to lift one car and tap left to throw it. The cable pulls the second car as it tightens.\r\n3. Release both buttons and tap **1** again. The double arcs indicate Pulse. Tap left to send a pressure wave up to 90 m down the street.\r\n4. Scroll once for ordinary melee controls or select fists for normal interactions.\r\n\r\nBoth tools share the bottom-left **Melee** slot. Hold **Tab**, highlight **Melee**, press **1** or **2** and release **Tab**. If the custom label is missing, use the same keys with the wheel closed. Wait for the weapon and sight before clicking.\r\n\r\n## Install\r\n\r\nBack up your save. The plugin keeps an existing recognized melee weapon and requests brass knuckles for an empty slot. The game can save the change.\r\n\r\nClose the game. Verify `ZPEFM-2.0.0-mod.zip` against `SHA256SUMS.txt`. Copy `mods/ZPEFM.asi` beside your active `ViceHook.dll` and enable native mods. Use `ZPEFM-2.0.0-source.zip` to build from source.\r\n\r\nThe default setup gives projected cables and Pulse physics. The optional renderer adds the visible wave and depth-aware cables. It requires separate Proton mappings for the adapter and original AMD provider. **Never overwrite an AMD DLL.** Follow the [renderer guide](https://github.com/NickStemerdink/ZPEFM/blob/v2.0.0/README.md#optional-depth-renderer).\r\n\r\n## Verification\r\n\r\nThe reference setup uses Xbox Series build 1.0.2.1, [Vodka 0.9.0](https://github.com/skuza-oss/vodka/releases/tag/v0.9.0), [ViceHook 0.15.0](https://github.com/0x000NULL/vicehook/releases/tag/v0.15.0), Linux, Proton, keyboard and mouse. Use offline single-player. Native Windows and other hosts remain unverified.\r\n\r\nThe source ZIP rebuilt both binaries byte for byte. In a separate save, we checked the melee wheel, a vehicle lift and launch, a visible Pulse wave and a MAD cable catching traffic."
+      }
+    },
     {
       "version": "1.2.2",
       "released": "2026-12-17",

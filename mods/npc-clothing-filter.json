@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "id": "npc-clothing-filter",
-  "name": "NPC Clothing Filter",
+  "name": "Content Filter (was NPC Clothing Filter)",
   "author": "schr5500",
   "homepage": "https://github.com/schr5500/npc-clothing-filter",
   "license": "GPL-3.0",
@@ -10,24 +10,24 @@
     "characters"
   ],
   "summary": {
-    "en": "Choose which clothes NPCs wear across the game, with separate filters for men and women.",
-    "nl": "Kies welke kleren NPC's dragen in het hele spel, met aparte filters voor mannen en vrouwen."
+    "en": "Choose what you see and hear: clothing levels for women and men, and filters for videos, pictures, speech and text.",
+    "nl": "Kies wat je ziet en hoort: kledingniveaus voor vrouwen en mannen, en filters voor video's, afbeeldingen, spraak en tekst."
   },
   "description": {
     "en": "Built on Protagonist Swap and uses the same file name, so the two cannot be on together.",
     "nl": "Gebouwd op Protagonist Swap en gebruikt dezelfde bestandsnaam, dus de twee kunnen niet tegelijk aan."
   },
   "how_to_use": {
-    "en": "In the game, press F5 for the menu.",
-    "nl": "Druk in het spel op F5 voor het menu."
+    "en": "In the game, press F1 (Xbox pad: RB + D-pad Right) for the menu. The key can be changed there.",
+    "nl": "Druk in het spel op F1 (Xbox-pad: RB + D-pad rechts) voor het menu. Daar kun je de toets ook wijzigen."
   },
   "images": [],
   "claims": {
     "files": [
-      "{mods}/protagonist-swap.dll"
+      "{mods}/content-filter.dll"
     ],
     "hotkeys": [
-      "F5"
+      "F1"
     ]
   },
   "requires": [],
@@ -35,6 +35,56 @@
     "protagonist-swap"
   ],
   "versions": [
+    {
+      "version": "2.0.1",
+      "released": "2026-12-23",
+      "asset": {
+        "url": "https://github.com/schr5500/npc-clothing-filter/releases/download/v2.0.1/Content-Filter-2.0.1.zip",
+        "sha256": "ffd97314d51fea08c7d2713f7d28c7c2aea2b0bd0049f0368bbed384ddc00a0e",
+        "size": 15064733
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "content-filter.dll",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [
+        "{mods}/content-filter.ini"
+      ],
+      "changelog": {
+        "en": "**Pictures**\r\n- The same picture now has the same tags everywhere. The game keeps many posters and ads in several files: a large one, small ones for far away, sheets with other posters. They were tagged file by file, so a poster could be hidden from close up and show from far away, or be hidden by one switch here and another there. Every tagged picture was looked at again by one written rule, and the copies are compared by the build's tests.\r\n- About 900 more pictures are covered (about 6,290 now).\r\n- Pictures that were hidden for nothing show again (football cards whose \"SHT\" was read as a swear word, for example), and swear words that were missed in posters are found.\r\n- Ads for strip clubs, suggestive slogans and poses are under Sexual hints everywhere. Sexual content is only for pictures that show an act.\r\n\r\n**Videos**\r\n- Sexual hints now works in videos and on TVs too, not only in pictures.\r\n- Video shots nobody had looked at yet were checked, and the seconds that are covered are more exact.\r\n\r\n**Updating**\r\n- \"An older version is in the mods folder\" although you deleted it? The menu now names the exact file to delete and its folder. Runners can load mods from more than one folder, and a second download has another name (`protagonist-swap (1).dll`), which is now recognised too.\r\n\r\n### Install or update\r\n1. Close the game.\r\n2. Copy `content-filter.dll` from the ZIP into your runner's `mods` folder, over the old one. Your settings stay.\r\n3. Coming from 1.3.0? Delete `protagonist-swap.dll` from every folder your runner loads mods from.\r\n\r\nWhat 2.0.0 brought: [CHANGELOG.md](https://github.com/schr5500/npc-clothing-filter/blob/main/CHANGELOG.md)"
+      }
+    },
+    {
+      "version": "2.0.0",
+      "released": "2026-12-23",
+      "asset": {
+        "url": "https://github.com/schr5500/npc-clothing-filter/releases/download/v2.0.0/Content-Filter-2.0.0.zip",
+        "sha256": "64677a8ebf6f540555155be4d2640394270dbd3052b6d8c59d032adffd1864b6",
+        "size": 15036965
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "content-filter.dll",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [
+        "{mods}/content-filter.ini"
+      ],
+      "changelog": {
+        "en": "**NPC Clothing Filter is now Content Filter.** The biggest update so far: the clothing filter is rebuilt from scratch, and the mod now also filters videos, pictures, speech and text. The file is now `content-filter.dll`; your settings carry over.\r\n\r\n### What changed since the first version (1.3.0)\r\n\r\n| | 1.3.0 | 2.0.0 |\r\n|---|---|---|\r\n| Name | NPC Clothing Filter | **Content Filter** |\r\n| File | `protagonist-swap.dll` | `content-filter.dll` |\r\n| Menu key | F5 | F1 (can be changed), or RB + D-pad Right on an Xbox pad |\r\n| Clothing settings | 13 separate categories | Eight levels for women and eight for men |\r\n| How clothes are judged | By category; unusual combinations could slip through | Garments measured from their 3D models, and an outfit judged by all its layers together |\r\n| Replacements | A compatible alternative, when one was found | Ready-made substitutes matched to the place, occasion and person, with variety in crowds |\r\n| Videos, TVs, posters, pictures | Not filtered | Filtered |\r\n| Cutscenes | Covered by hand only | Covered automatically for the seconds that need it (the manual cover is still there) |\r\n| Loading screens | Not filtered | Only the blocked person is taken out |\r\n| Speech | Not filtered | Single words muted, by category |\r\n| Subtitles, phone, web pages, signs | Not filtered | Words hidden with `****`, by category |\r\n\r\nFull list: [CHANGELOG.md](https://github.com/schr5500/npc-clothing-filter/blob/main/CHANGELOG.md)\r\n\r\n### Clothing\r\n- Eight levels each for women and men, from short sleeves to full nudity. Block one and everything more revealing is blocked too.\r\n- 98% of the game's garments were measured from their 3D models, including sheer and mesh fabric, slits and open backs. The rest are estimated strictly, and unknown garments are blocked.\r\n- A blocked piece is replaced by the closest allowed one that fits the scene: beachwear at the beach, sportswear for a runner, a uniform for a uniform. Only the layer that needs it is changed. A replacement avoids what people close by already wear, and poor people keep poor clothes.\r\n- Replacements follow the game's own rules for what can be worn together, so nothing given falls off.\r\n- Story characters, Lucia and Jason are covered. Changing a filter re-dresses everyone on screen at once.\r\n\r\n### Videos and pictures (new)\r\n- TVs, posters, photos and full-screen videos are greyed out frame by frame, only while they show what you blocked.\r\n- On loading screens, only the blocked person is taken out of the art.\r\n- About 5,300 pictures in the world, on clothes and tattoos, on phones, computers and cards, including words written inside them.\r\n- Words written in videos are covered one by one, only while they are on screen.\r\n- Cutscenes are covered only for the seconds that show what you blocked.\r\n- Separate switches for hugs, kisses, sexual content and sexual hints.\r\n\r\n### Speech and text (new)\r\n- Strong profanity, mild language, slurs, sexual talk and sexual sounds: mute, hide in text (`****`), or both. Text is subtitles, phone messages, e-mail, web pages and signs.\r\n- Only the word itself is muted; the rest of the sentence stays clear.\r\n\r\n### Install\r\nExtract the ZIP, copy `content-filter.dll` into your runner's `mods` folder, start the game and press **F1**.\r\nUpdating from 1.x: delete the old `protagonist-swap.dll` from the `mods` folder. The mod stays off while it is there.\r\n\r\nWorks on all runners that load DLL mods from a `mods` folder. Tested on LARP More Better (LMB) and VODKA.\r\nWindows 64-bit, game version 1.0.2.1.\r\nFound something that slipped through? Open an issue and say where it was."
+      }
+    },
     {
       "version": "1.3.0",
       "released": "2026-12-14",

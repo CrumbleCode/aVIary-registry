@@ -1,9 +1,9 @@
 {
   "schema": 1,
   "id": "local-achievements",
-  "name": "Local Achievements",
+  "name": "Local-Interactive (was Local Achievements)",
   "author": "Kindeeer",
-  "homepage": "https://github.com/Kindeeer/local-achievements",
+  "homepage": "https://github.com/Kindeeer/Local-Interactive",
   "license": "GPL-3.0",
   "kind": "mod",
   "category": [
@@ -18,14 +18,14 @@
     "nl": "De foto's op de kaart zijn een aparte download (ongeveer 650 MB) op de releasepagina van de mod; al de rest werkt zonder."
   },
   "how_to_use": {
-    "en": "In the game, press F7 (or the Xbox / PS button) for the list.",
-    "nl": "Druk in het spel op F7 (of de Xbox- / PS-knop) voor de lijst."
+    "en": "In the game, press F7 (or the Xbox / PS button) for the list and the map. The map photos are a separate 700 MB download (local_achievements.pak) on the author's release page: put it beside local_achievements.dll in your mods folder.",
+    "nl": "Druk in het spel op F7 (of de Xbox- / PS-knop) voor de lijst en de kaart. De foto's voor de kaart zijn een aparte download van 700 MB (local_achievements.pak) op de releasepagina van de maker: zet die naast local_achievements.dll in je modsmap."
   },
   "images": [
-    "https://raw.githubusercontent.com/Kindeeer/local-achievements/main/assets/gallery-5-notices.png",
-    "https://raw.githubusercontent.com/Kindeeer/local-achievements/main/assets/gallery-6-looks.png",
-    "https://raw.githubusercontent.com/Kindeeer/local-achievements/main/assets/gallery-1-list.png",
-    "https://raw.githubusercontent.com/Kindeeer/local-achievements/main/assets/gallery-2-pad.png"
+    "https://raw.githubusercontent.com/Kindeeer/Local-Interactive/main/assets/gallery-5-notices.png",
+    "https://raw.githubusercontent.com/Kindeeer/Local-Interactive/main/assets/gallery-6-looks.png",
+    "https://raw.githubusercontent.com/Kindeeer/Local-Interactive/main/assets/gallery-1-list.png",
+    "https://raw.githubusercontent.com/Kindeeer/Local-Interactive/main/assets/gallery-2-pad.png"
   ],
   "claims": {
     "files": [],
@@ -37,10 +37,33 @@
   "conflicts": [],
   "versions": [
     {
+      "version": "4.2.0",
+      "released": "2026-12-23",
+      "asset": {
+        "url": "https://github.com/Kindeeer/Local-Interactive/releases/download/v4.2.0/local-interactive-4.2.0.zip",
+        "sha256": "dbbc74e47590cd615dcde43d75a66a2d2a119e88cf4a1066bac07e5a58552b45",
+        "size": 23023649
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "mods/**",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "## Local-Interactive 4.2.0 (formerly Local Achievements)\n\n**Pick a place, close the list, drive.** Choose anything on the mod's map and the game itself shows you the way.\n\n### A new name\n**Local Achievements is now Local-Interactive.** It started as a small mod with achievements. Today it is also a 100% checklist, a map of over 6,200 places with photos, timers, Nearby, statistics, and now GPS inside the game, so the old name told only a small part of it. It is the same mod by the same author, and the file names stay, so updating is still just replacing them.\n\n### What's new\n- 📍 **GPS to any place**: choose a place, press **Guide here**, and it is set on the game's own map at once, near or far. In a vehicle the route shows on the minimap.\n- 🖥️ **Second monitor**: have the list and the live map on your other screen while you play. The map follows you. Choose the monitor by its name in the welcome tour or in the settings; **Arrange on screen** opens there too.\n- ⚡ **Back in the game at once**: the game stands still while the list is open and goes on the moment you close it.\n- 👁️ **A clean screen**: the arrow over the game shows only when the game cannot show the way itself. Do you prefer the arrow? Turn **Mark it on the game's map** off in the settings.\n- 🔒 **Lock selections**: your map layers stay as you set them, whatever you click.\n- ✏️ **Edit achievements**: turn it on in the settings and tick any achievement yourself on the list, or take the tick back. Only in the mod, nothing is sent anywhere.\n- 💾 **Better backup**: Back up and Restore also keep what you ticked by hand and the map's layers.\n- 📷 **54 more photos** on the map.\n\n### Fixed\n- 🔧 The criminal profiles of Jason and Lucia could be missing from the statistics.\n- 🔧 A few photos showed the wrong thing: they are gone.\n- 🔧 The words in the small tags were not in the middle.\n\n**The story behind the GPS.** You asked for it, and it was the hardest thing in this mod so far. It took me a whole day and a good part of the night: first the map's cursor crawled to the place, then the game froze for a moment after closing the list, then the car drove on by itself behind the menu... Several versions went to the bin. Now the game sets the route itself the moment you press the button, with nothing opened and nothing frozen. I finally got it ^^\n\n**What's next:** 5.0.0 will bring a giga map update. I'm not saying more yet ^^\n\n**Works best on the newest VODKA version** (tested with 0.9.1). The route needs GTA VI 1.0.2.1; everything else works without it.\n\n### Updating\nReplace **both** files, the DLL and the photo pack: the pack is new, and the one from 4.1.0 does not work with 4.2.0. Your progress, settings and ticks stay.\n\n### New here?\n1. Unzip `local-interactive-4.2.0.zip` into your emulator's folder, so you have `mods\\local_achievements.dll`.\n2. Download `local_achievements.pak` and put it beside the DLL: these are the photos.\n3. Start the game, load a save and press **F7** (or the Xbox / PS button).\n\n**Kelvaroq:** Mods → Add a mod… → `local_achievements.dll`, then Open mods folder and put `local_achievements.pak` there.\n\n### SHA-256\n| File | SHA-256 |\n|---|---|\n| `local-interactive-4.2.0.zip` | `dbbc74e47590cd615dcde43d75a66a2d2a119e88cf4a1066bac07e5a58552b45` |\n| `mods\\local_achievements.dll` | `4e57353cb82bf919ea35786c0bbf3eedda1e203c53418e2a4bfc91f85095e989` |\n| `local_achievements.pak` | `6edc54100d7476f232932f669cdb4b6802aad1f2454d845e537c00d9bcbab347` |"
+      }
+    },
+    {
       "version": "2.0.0",
       "released": "2026-12-12",
       "asset": {
-        "url": "https://github.com/Kindeeer/local-achievements/releases/download/v2.0.0/local-achievements-2.0.0.zip",
+        "url": "https://github.com/Kindeeer/Local-Interactive/releases/download/v2.0.0/local-achievements-2.0.0.zip",
         "sha256": "56db514bfd7a12169dae2b186b8ffdbc205262be3af5aa3da76d97d49d40720a",
         "size": 2785367
       },
@@ -56,14 +79,14 @@
       ],
       "keep_on_update": [],
       "changelog": {
-        "en": "**Local Achievements 2.0.0**: settings in the game, notice styles, 13 languages and smooth notices.\n\n![Notice styles](https://raw.githubusercontent.com/Kindeeer/local-achievements/main/assets/gallery-5-notices.png)\n\n### New\n- **Settings in the game.** Open the list and choose the gear (X / Square on a pad): keys, pad buttons, notices, sound, language and copies of your progress.\n- **Notice styles.** Original, Xbox style, PlayStation style, Minimal and Glass. The list takes the style's colours too.\n- **A style of your own.** Pick Custom and press Y / Triangle: layout, 10 accent colours, 6 backgrounds, see-through or a glow. Full colour themes can be made in `themes\\<name>.ini`.\n- **13 …"
+        "en": "**Local Achievements 2.0.0**: settings in the game, notice styles, 13 languages and smooth notices.\n\n![Notice styles](https://raw.githubusercontent.com/Kindeeer/Local-Interactive/main/assets/gallery-5-notices.png)\n\n### New\n- **Settings in the game.** Open the list and choose the gear (X / Square on a pad): keys, pad buttons, notices, sound, language and copies of your progress.\n- **Notice styles.** Original, Xbox style, PlayStation style, Minimal and Glass. The list takes the style's colours too.\n- **A style of your own.** Pick Custom and press Y / Triangle: layout, 10 accent colours, 6 backgrounds, see-through or a glow. Full colour themes can be made in `themes\\<name>.ini`.\n- **13 …"
       }
     },
     {
       "version": "1.0.0",
       "released": "2026-12-11",
       "asset": {
-        "url": "https://github.com/Kindeeer/local-achievements/releases/download/v1.0.0/local-achievements-1.0.0.zip",
+        "url": "https://github.com/Kindeeer/Local-Interactive/releases/download/v1.0.0/local-achievements-1.0.0.zip",
         "sha256": "cb8025c6cc86d0162347ddd0cda51d48881430a00630efcd22c4f234f6550237",
         "size": 2627197
       },
@@ -86,7 +109,7 @@
       "version": "3.1.0",
       "released": "2026-12-15",
       "asset": {
-        "url": "https://github.com/Kindeeer/local-achievements/releases/download/v3.1.0/local-achievements-3.1.0.zip",
+        "url": "https://github.com/Kindeeer/Local-Interactive/releases/download/v3.1.0/local-achievements-3.1.0.zip",
         "sha256": "7d3e4229565c8f48846d91af2122188a3de0a70652a9aa99463b63227dd294a7",
         "size": 21524712
       },
@@ -109,7 +132,7 @@
       "version": "4.0.0",
       "released": "2026-12-19",
       "asset": {
-        "url": "https://github.com/Kindeeer/local-achievements/releases/download/v4.0.0/local-achievements-4.0.0.zip",
+        "url": "https://github.com/Kindeeer/Local-Interactive/releases/download/v4.0.0/local-achievements-4.0.0.zip",
         "sha256": "309f6c2914ab3ea6821c7f784a4ce05ba6faae59267a2a9a442a886a1585f52e",
         "size": 22966269
       },
@@ -132,7 +155,7 @@
       "version": "4.1.0",
       "released": "2026-12-20",
       "asset": {
-        "url": "https://github.com/Kindeeer/local-achievements/releases/download/v4.1.0/local-achievements-4.1.0.zip",
+        "url": "https://github.com/Kindeeer/Local-Interactive/releases/download/v4.1.0/local-achievements-4.1.0.zip",
         "sha256": "6890756bb70a3f0efd373ba92d0d094cfe96edb1f7ce4e3412b9bf65e63e1240",
         "size": 22967962
       },
