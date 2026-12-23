@@ -269,6 +269,40 @@
       "changelog": {
         "en": "## BBC Mods v0.7.79 + BBC Mod Manager v0.3.79\n\n### VISF v0.1.34\n\n- Call someone through Fappages, then invite another contact on Pester. Both guests can stay with you.\n- With two compatible guests nearby, choose **Spend Time** or use **Quick Start** (**F8** or **LB + D-pad Up** by default). Choose **Pair**, **Trio**, or **Cancel** on clear, level ground indoors or outside. Beds also work.\n- **Pair** uses two-person animations. **Trio** cycles only through three-person animations that match the group.\n- Seven packs add 20 positions, bringing the total to 162 across 22 packs. The new packs cover foot play, two-woman scenes, and three trio combinations.\n\nMod Manager now checks that all 22 pack "
       }
+    },
+    {
+      "version": "0.7.80",
+      "released": "2026-12-23",
+      "asset": {
+        "url": "https://github.com/fxceless/bbc-mods/releases/download/v0.7.80/bbc-mods-universal-0.7.80.zip",
+        "sha256": "6f6e6c1911c7d3708960557e8a025ee9b368d33a951581e9dbede86db65f3b05",
+        "size": 75277171
+      },
+      "builds": {
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "bin/xinput1_4.dll",
+          "to": "{exe}/"
+        },
+        {
+          "from": "bin/bbc_mods.dll",
+          "to": "{exe}/"
+        },
+        {
+          "from": "bin/mods/*.dll",
+          "to": "{mods}/"
+        },
+        {
+          "from": "mods/**",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "## BBC Mods v0.7.80 + BBC Mod Manager v0.3.80\n\n### VISF v0.1.35\n\n- **Strangers** can now find the phone archive from the launch command, `LARP_GAME_DIR`, or the launcher's `game-dir.txt` and `launcher-config.json`. This fixes the case where the switch turned itself off because VISF couldn't find the game folder.\n- **Physics strength** now has two sliders under **Pause → Mod Settings → Intimacy**. Adjust breast and butt movement independently from 0% to 200% in 5% steps. Your existing on and off settings carry over as 100% and 0%.\n- **Wall positions** now use automatic alignment for Wall Seduction. Wall Pinned & Lifted and Wall Pressed From Behind limit added movement to 45% and respect lower"
+      }
     }
   ]
 }
