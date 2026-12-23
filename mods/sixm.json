@@ -21,12 +21,7 @@
     "en": "Start the game and open the SixM menu to join a server. Hosting needs the separate SixM server from the author's page.",
     "nl": "Start het spel en open het SixM-menu om een server te joinen. Zelf hosten kan met de aparte SixM-server van de pagina van de maker."
   },
-  "images": [
-    "https://raw.githubusercontent.com/traidy2222/FasterMP/main/docs/branding/banner.png",
-    "https://raw.githubusercontent.com/traidy2222/FasterMP/main/docs/branding/gallery-1-play.png",
-    "https://raw.githubusercontent.com/traidy2222/FasterMP/main/docs/branding/gallery-2-community.png",
-    "https://raw.githubusercontent.com/traidy2222/FasterMP/main/docs/branding/gallery-3-create.png"
-  ],
+  "images": [],
   "claims": {
     "files": [],
     "hotkeys": []

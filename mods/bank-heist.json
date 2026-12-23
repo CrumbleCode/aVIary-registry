@@ -22,8 +22,9 @@
     "nl": "Haal een kluisset bij Yasmani, schakel het alarm uit bij de beveiligings-pc of de alarmkast en boor dan de kluisdeur open."
   },
   "images": [
-    "https://raw.githubusercontent.com/SIEMIPIER/Bank-Heist-Mod/main/images/showcase.gif",
-    "https://raw.githubusercontent.com/SIEMIPIER/Bank-Heist-Mod/main/images/drilling.jpg"
+    "https://raw.githubusercontent.com/SIEMIPIER/Bank-Heist-Mod/main/images/drill_vault.gif",
+    "https://raw.githubusercontent.com/SIEMIPIER/Bank-Heist-Mod/main/images/pickup.gif",
+    "https://raw.githubusercontent.com/SIEMIPIER/Bank-Heist-Mod/main/images/alarm_cctv.gif"
   ],
   "claims": {
     "files": [],

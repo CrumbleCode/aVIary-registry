@@ -74,6 +74,10 @@
         {
           "from": "plugins/VanIty.asi",
           "to": "{exe}/plugins/"
+        },
+        {
+          "from": "plugins/VanIty/**",
+          "to": "{exe}/plugins/VanIty/"
         }
       ],
       "keep_on_update": [

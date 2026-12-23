@@ -18,10 +18,7 @@
     "en": "Hold LB (Tab) and press RB (Q) twice for the clothes page.",
     "nl": "Hou LB (Tab) in en druk twee keer op RB (Q) voor de kledingpagina."
   },
-  "images": [
-    "https://raw.githubusercontent.com/tv7/OneWheel/main/docs/img/clothes.jpg",
-    "https://raw.githubusercontent.com/tv7/OneWheel/main/docs/img/loadout.jpg"
-  ],
+  "images": [],
   "claims": {
     "files": [],
     "hotkeys": []

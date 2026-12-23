@@ -24,8 +24,11 @@
   "claims": {
     "files": [],
     "hotkeys": [
-      "F8",
-      "F9"
+      "PageDown",
+      "PageUp",
+      "Delete",
+      "Shift+PageDown",
+      "Ctrl+Shift+PageDown"
     ]
   },
   "requires": [
@@ -147,7 +150,7 @@
           "to": "{exe}/scripts/"
         },
         {
-          "from": "FishBasket/Patasnijak_FishBasket_glow.png",
+          "from": "FishBasket/Patasnijak_FishBasket_*.png",
           "to": "{exe}/scripts/"
         },
         {

@@ -31,11 +31,42 @@
   "requires": [
     {
       "id": "vise",
-      "min": "0.8.0"
+      "min": "0.9.5"
     }
   ],
   "conflicts": [],
   "versions": [
+    {
+      "version": "0.4.3-alpha",
+      "released": "2026-12-22",
+      "asset": {
+        "url": "https://github.com/bagelshootingvertigo/vise-parq/releases/download/v0.4.3-alpha/vise-parq-0.4.3-alpha.zip",
+        "sha256": "52ee1731e8fe2aa8ce5a83e7791234d39672e44d30c3b5667ac7a17f2c752dd2",
+        "size": 11865093
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "bin/packages/**",
+          "to": "{exe}/packages/"
+        },
+        {
+          "from": "bin/plugins/**",
+          "to": "{exe}/plugins/"
+        },
+        {
+          "from": "bin/mods/stream/**",
+          "to": "{exe}/mods/stream/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "**Parq 0.4.3-alpha fixes cars that were not stored in your bays after loading a save.**\n\n> [!CAUTION]\n> **Back up your saves before you install this alpha.** Parq changes game behaviour that ends up in your story save: `vise-parq-garage` adds **16 garages of its own** with **20 car slots each**, and the game saves your cars in them.\n\n## Fixed\n\n- **Cars are put away after loading far from home.** After loading a save, Parq's garages did nothing until you had been near one of the game's own garages once. Until then a car left in your bay was not stored: no `parked` message, the map kept its last-car icon, and the car could be gone later.\n- **After changing the character,** storing cars could fail in the same way. Stored cars are there for both characters.\n- **Bays far from the middle of their car park:** Parq recognised a car park only within 70 m of its middle, and 994 of its 14,157 bays are further away or nearer to the next car park. Now your bays count, not the middle.\n- **Deep bays:** in bays that are deeper than usual, a car right at the front or the back was not stored.\n- **No more flood of `first-chance exception 0xc0000005 at vise-parq-sms.asi` lines** in the runner's log. They did no harm to your game, but cost time. Parq is also ready to show its message cards much sooner after the start.\n\n**Cars you left in a bay before this update without the `parked` message are not stored.** Park them there once more.\n\nThanks to **Blacky25** for the reports and the testing!\n\nNew plugin versions: `vise-parq-garage` 0.3.6, `vise-parq-sms` 0.2.9. The room for up to 400 registered cars came with [Parq 0.4.2-alpha](https://github.com/bagelshootingvertigo/vise-parq/releases/tag/v0.4.2-alpha), everything else new in 0.4 with [Parq 0.4.0-alpha](https://github.com/bagelshootingvertigo/vise-parq/releases/tag/v0.4.0-alpha).\n\n> [!WARNING]\n> **With more than 40 registered cars, don't start the game without Parq** (or another mod that makes this room). The game alone has no room for them, and the cars that find none are gone at the next save. Back up your saves and get down to 40 cars before you remove Parq.\n\n## Update\n\n**From 0.4.0, 0.4.1 or 0.4.2:** close the game, copy the contents of the zip's `bin\\` folder into your VISE `bin\\` folder and replace every file.\n\n**From 0.3.9 or older, the old files must go:**\n\n1. Close the game. Update [VISE](https://github.com/letilav0/VISE) to **0.9.5 or newer** first.\n2. Delete the old Parq files:\n\n   ```\n   bin\\scripts\\vise_parq.luau\n   bin\\scripts\\lib\\vise_parq_*      (all of them: .luau, .png, .wav)\n   bin\\plugins\\vise-plate.asi\n   bin\\plugins\\vise-parq-sms.asi\n   ```\n\n   Keep `bin\\scripts\\.data\\vise_parq.json`.\n3. Copy the contents of the zip's `bin\\` folder into your VISE `bin\\` folder and replace every file.\n4. Start the game. `vise.log` should show:\n\n   ```\n   vise-parq-garage: loaded 0.3.6 on game build 1.0.2.1\n   vise-plate: loaded 0.2.2, title 1.0.2.1 found\n   vise-parq-sms: loaded 0.2.9\n   vise_parq: 0.4.3 loaded: 80 car parks\n   ```\n\nYour bays stay in your saves.\n\nNew install: see the [README](https://github.com/bagelshootingvertigo/vise-parq#readme). Needs the title for PC **1.0.2.1** and VISE **0.9.5** or newer. With ViceGarage, use ViceGarage **0.3.1** or newer.\n\n## Known issues\n\n- With several bays in one car park, the game can put a car into **another free bay of yours** there than the one you parked in.\n- The sign's pole has **no collision** yet: you and cars pass through it.\n- At some sun angles the reserved sign shows a **dark vertical streak**.\n- The garages work on build **1.0.2.1** only.\n\nPlease report bugs as an [issue](https://github.com/bagelshootingvertigo/vise-parq/issues) with your `vise.log`. **PRs are welcome!**\n\nThe sign and plate models and the plate pictures in this zip are built from the title's own files and are not covered by the GPL. `vise-parq-garage` is closed source, with its own licence (`LICENSE-vise-parq-garage.txt`). Everything else is GPL-3.0."
+      }
+    },
     {
       "version": "0.3.8-alpha",
       "released": "2026-12-19",

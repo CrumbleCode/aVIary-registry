@@ -38,6 +38,42 @@
   "conflicts": [],
   "versions": [
     {
+      "version": "0.9.2-beta",
+      "released": "2026-12-23",
+      "asset": {
+        "url": "https://github.com/maruyamajin/wheel-bridge/releases/download/0.9.2-beta/WheelBridge-0.9.2-beta.zip",
+        "sha256": "a97e8e94f2ba93ed64bda0c19773302a47c3087540431844df524801a9ca4ac8",
+        "size": 6112067
+      },
+      "builds": {
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "WheelBridge-0.9.2-beta/WheelBridge.asi",
+          "to": "{mods}/"
+        },
+        {
+          "from": "WheelBridge-0.9.2-beta/WheelBridge.ini",
+          "to": "{mods}/"
+        },
+        {
+          "from": "WheelBridge-0.9.2-beta/WheelBridge.manifest.ini",
+          "to": "{mods}/"
+        },
+        {
+          "from": "WheelBridge-0.9.2-beta/WheelBridge/**",
+          "to": "{mods}/WheelBridge/"
+        }
+      ],
+      "keep_on_update": [
+        "{mods}/WheelBridge.ini"
+      ],
+      "changelog": {
+        "en": "## The cockpit · 0.9.2 beta\n\n**[Download Wheel Bridge for Windows x64](https://github.com/maruyamajin/wheel-bridge/releases/download/0.9.2-beta/WheelBridge-0.9.2-beta.zip)** · [Install guide](https://github.com/maruyamajin/wheel-bridge#install) · [Watch the R5 drift](https://youtu.be/kjk8xyQRXvA)\n\nTake the first corner in the driver’s seat. Watch the road come back into view as you unwind the wheel. If the rear gets away from you, open the new drive report and see what your hands, pedals and tyres were doing in the seconds before the spin.\n\n### Three things to try on your first drive\n\n1. **Look through the corner.** First person now uses the driver’s head position when a car has no saved camera setup. No F7 calibration needed. The new glide between cameras addresses roadside flicker and works with opentrack. Tune head turn, return speed and field of view under **View → Camera**.\n2. **Make the cockpit yours.** Park, open the menu and press **H**. Move each telemetry block independently, place the new 20 m car radar where you can see it and switch the drift meter to **Analysis** for angle, speed, steering and a summary of the exit.\n3. **Find out how you caught it.** In **Setup & tools**, enable **Show advanced settings**, select **Record drive** and select it again to save. Open `mods\\WheelBridge\\tools\\drive-report.html` and choose the CSV from `mods`. Compare wheelspin recovery, steering response, force clipping and left/right drive readings. [Read the report guide](https://github.com/maruyamajin/wheel-bridge/blob/0.9.2-beta/docs/drive-analysis.md)\n\n### Behind the wheel\n\n- **Shifting.** Use H-pattern gates, a sequential lever and paddles together. Moving between gates no longer stops in neutral. Sequential drivers get a dedicated Reverse button.\n- **Clutch feel.** Enable **Engine can stall** and **Clutch to shift** to make missed shifts grind. A rough clutch release can make the car lurch.\n- **Controls.** Six menu folders put settings and descriptions together. **Button test** shows live axes and buttons. Map supported actions to two wheel buttons, a key or a controller combination. H-pattern gears and controller-button mappings use wheel buttons only.\n- **Handbrake.** Choose **Detect handbrake** to set up an analog lever.\n- **Personal bests.** Clean slides set records by car, input, assist setting and scoring version. A spin or impact loses the run. A pause or bad sample preserves your best.\n\nThanks to [trevorkinzer](https://github.com/trevorkinzer/wheel-bridge) for the softer steering centre and expanded hardware recognition from the Linux port.\n\n### Updating from an earlier version\n\nClose the game and back up all Wheel Bridge files outside `mods`. Replace `WheelBridge.asi` and `WheelBridge.manifest.ini`, then merge the `WheelBridge` folder so you get the new report tools. **Keep your existing WheelBridge.ini** for bindings and calibration. Restore the backup to roll back.\n\n<details>\n<summary>Verify the download or configure a VI:MP server</summary>\n\n| File | SHA-256 |\n|---|---|\n| WheelBridge-0.9.2-beta.zip | `a97e8e94f2ba93ed64bda0c19773302a47c3087540431844df524801a9ca4ac8` |\n| WheelBridge.asi for VI:MP | `8a54f746d3c615505952e53630225ec4bc6c2ced70c92b7263b1b3b42c337991` |\n\nMultiplayer compatibility is untested. [Compatibility notes](https://github.com/maruyamajin/wheel-bridge#multiplayer-mods)\n\n</details>\n\n[Full changelog](https://github.com/maruyamajin/wheel-bridge/blob/0.9.2-beta/CHANGELOG.md) · [Share a clip or setup on Discord](https://discord.gg/p3cAEgYJYh) · [Report an issue](https://github.com/maruyamajin/wheel-bridge/issues/new/choose)"
+      }
+    },
+    {
       "version": "0.6.0",
       "released": "2026-12-16",
       "asset": {
