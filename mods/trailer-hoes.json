@@ -39,8 +39,8 @@
       "released": "2026-12-13",
       "asset": {
         "url": "https://github.com/bagelshootingvertigo/vise-trailer/releases/download/v0.4.4/vise-trailer-0.4.4.zip",
-        "sha256": "b2c6bcca9a6105f1e9f5abd23d574115e06132babba654500c8490e22e43dd79",
-        "size": 1253678
+        "sha256": "2c14dc195b90d82439bf900c7a9ecd849761f989ea7d09bb036e0e0f441577a7",
+        "size": 1252967
       },
       "builds": {
         "larpcity": "untested",
@@ -63,8 +63,8 @@
       "released": "2026-12-13",
       "asset": {
         "url": "https://github.com/bagelshootingvertigo/vise-trailer/releases/download/v0.4.3/vise-trailer-0.4.3.zip",
-        "sha256": "6900f53fa9b8a1366b8b03ed389e0ae67dec76e1c79087b294ee7a7427c008a8",
-        "size": 1232618
+        "sha256": "1fef276f0aafd65f60f3f1fce2a8451127309f6f3f696310f22f6a52b2694083",
+        "size": 1231895
       },
       "builds": {
         "larpcity": "untested",
@@ -90,8 +90,8 @@
       "released": "2026-12-12",
       "asset": {
         "url": "https://github.com/bagelshootingvertigo/vise-trailer/releases/download/v0.3.65/vise-trailer-0.3.65.zip",
-        "sha256": "78180ff99068cda73163df7b97beec62ae44784f37e51b8ebc951606d819886b",
-        "size": 1213480
+        "sha256": "12b52f5637a21381ffb7db0082b2b52f669d68f1a5248edfb364c39021ff30fb",
+        "size": 1212709
       },
       "builds": {
         "larpcity": "untested",
