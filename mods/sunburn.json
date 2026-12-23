@@ -3,7 +3,7 @@
   "id": "sunburn",
   "name": "SunBurn",
   "author": "SunBurnOffical",
-  "homepage": "https://github.com/SunBurnOffical/SunBurn",
+  "homepage": "https://git.gtahub.st/SunBurnOffical/SunBurn",
   "license": "MIT",
   "kind": "mod",
   "category": [
@@ -19,7 +19,10 @@
     "en": "Start the game; a message names the menu key (F5 on larp).",
     "nl": "Start het spel; een melding toont de menutoets (F5 op larp)."
   },
-  "images": [],
+  "images": [
+    "https://git.gtahub.st/SunBurnOffical/SunBurn/raw/branch/gtahub/art/sunburn-main.png",
+    "https://git.gtahub.st/SunBurnOffical/SunBurn/raw/branch/gtahub/art/sunburn-animals.png"
+  ],
   "claims": {
     "files": [],
     "hotkeys": [
@@ -34,10 +37,62 @@
   "conflicts": [],
   "versions": [
     {
+      "version": "1.6.1",
+      "released": "2026-12-15",
+      "asset": {
+        "url": "https://git.gtahub.st/SunBurnOffical/SunBurn/releases/download/v1.6.1/SunBurn-1.6.1-larp.zip",
+        "sha256": "56df5926a45c72d44d59efec3fbc29f405b7e6d60fb75b7fdb938ae3dda4f492",
+        "size": 1805057
+      },
+      "builds": {
+        "larpcity": "untested"
+      },
+      "install": [
+        {
+          "from": "mods/SunBurn.asi",
+          "to": "{mods}/"
+        },
+        {
+          "from": "mods/SunBurn/**",
+          "to": "{mods}/SunBurn/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "SunBurn v1.6.1 - FPS fix\n\nFixed the severe FPS drop with SunBurn loaded (~25-30 -> 7-15 fps). The script_call detour added for spawning on vodka ran on every native call and dragged the script/frame rate down about 40%. It now runs completely unhooked while idle; the hook re-arms only for the instant a spawn or give-item is serviced, then detaches again. Spawning still works and idle cost is now ~0.\n\nIncludes everything from 1.6.0 (UI re-skin phase A, Collectibles, Physique, Lab statget/statset).\n\nPackages: SunBurn-1.6.1-larp.zip (larp: bin/xinput1_4.dll + mods/) and SunBurn-1.6.1-victory.zip (VIctory/foxhound/darner: mods/ with ViceHook.dll)."
+      }
+    },
+    {
+      "version": "1.5.0",
+      "released": "2026-12-13",
+      "asset": {
+        "url": "https://git.gtahub.st/SunBurnOffical/SunBurn/releases/download/v1.5.0/SunBurn-1.5.0-larp.zip",
+        "sha256": "6700d75cd91a817796a7e4fb93ac7a1df1d1b7e2a88a30d40f2edb4abaf330e9",
+        "size": 1683086
+      },
+      "builds": {
+        "larpcity": "untested"
+      },
+      "install": [
+        {
+          "from": "mods/SunBurn.asi",
+          "to": "{mods}/"
+        },
+        {
+          "from": "mods/SunBurn/**",
+          "to": "{mods}/SunBurn/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "# SunBurn v1.5.0\n\nAn offline, story-mode mod menu for GTA VI (Xbox Series 1.0.2.1), built on ViceHook.\n\n## What's new\n\n- **Drop Items rebuilt** — removed the Jewelry submenu; **Gem → Treasure**, **Gems (Bagged) → Money**; added confirmed treasure loot (**Gold Coins**, Gold Sun Disc, Gold Vessel, Gold Cup, Gold Fish, Gold Snuff Box, Gold Spoon); removed the buggy watches that spawned a meteorite. Drop items are now stable and no longer experimental.\n- **Dogs added to Animals** — Companion, SWAT/Assault and Mechanic/Bounty dog models now spawn under Animals.\n- **VODKA pad support** — SunBurn reads the pad straight from VODKA's DualSense path when ViceHook's is empty.\n- **Menu prompts follow the last-used device** — pad shows D-Pad/A/B prompts, keyboard shows keys.\n- **Modes trimmed** — removed Super Jump and Explosive Melee (unstable pre-full-release); Drunk Camera stays.\n- **Irredeemable stability fix** — applied via the engine's temperament score/lock only (no raw state write), fixing a crash when switching to Irredeemable.\n\n## Downloads\n\n| Package | SHA-256 |\n|---|---|\n| `SunBurn-1.5.0-victory.zip` | `bc4ca587faaddefd9d3ebfe9dd42aef327f44375c260303a64b097e15cb59eb9` |\n| `SunBurn-1.5.0-larp.zip` | `6700d75cd91a817796a7e4fb93ac7a1df1d1b7e2a88a30d40f2edb4abaf330e9` |\n\n- **victory.zip** — VIctory / foxhound / darner / Ocean Drive: drop `mods\\` into your mods folder next to ViceHook.\n- **larp.zip** — larp (CNF / GIMZZY / larp-amd) + VODKA family: copy `bin\\xinput1_4.dll` and `mods\\` as directed in `INSTALL.txt`.\n\nFull changelog in `CHANGELOG.md`. This is a fan project, not affiliated with Rockstar/Take-Two; no game files included."
+      }
+    },
+    {
       "version": "1.4.5",
       "released": "2026-12-10",
       "asset": {
-        "url": "https://github.com/SunBurnOffical/SunBurn/releases/download/v1.4.5/SunBurn-1.4.5-larp.zip",
+        "url": "https://git.gtahub.st/SunBurnOffical/SunBurn/releases/download/v1.4.5/SunBurn-1.4.5-larp.zip",
         "sha256": "1ae4b13a434fc200094dccf40c5477d69756dd9f3806ac0ff0844f745fa22790",
         "size": 1665649
       },
@@ -57,14 +112,13 @@
       "keep_on_update": [],
       "changelog": {
         "en": "## SunBurn 1.4.5\n\n### New & fixed\n- **Weather rebuilt on the engine's live CWeather slot array** — reads the engine's real weather slots at runtime instead of guessing hashes. Fixes entries that previously did nothing (Fog, Heavy Rain, Thunderstorm, etc.).\n- **Gravity fixed** — now calls CPhysics::SetGravityScale and is held every frame; affects the physics pool (vehicles, ragdolled peds, props, dropped items).\n- **Cash cleaned up** — inline Wallet/BuckMe rows removed; money lives in the single Cash & Bank submenu (Pocket / Bank / Safe).\n- **Modes & Cheats** (Player menu): Super Jump, Explosive Melee, Drunk Camera + strength.\n- **Time quick presets**: Dawn 06:30 and Golden Hour 17:30.\n\nPick …"
-      },
-      "available": false
+      }
     },
     {
       "version": "1.4.4",
       "released": "2026-12-09",
       "asset": {
-        "url": "https://github.com/SunBurnOffical/SunBurn/releases/download/v1.4.4/SunBurn-1.4.4-larp.zip",
+        "url": "https://git.gtahub.st/SunBurnOffical/SunBurn/releases/download/v1.4.4/SunBurn-1.4.4-larp.zip",
         "sha256": "8beac07369bfcd5807ec000d93b68233be54ae9a4391d33ee3db246097ba549b",
         "size": 1681143
       },
@@ -84,14 +138,13 @@
       "keep_on_update": [],
       "changelog": {
         "en": "**v1.4.4** — Works with VIctory, foxhound, darner, Ocean Drive, and larp (CNF/GIMZZY/nerr).\n\n- **Criminal Profile → Irredeemable stability fix:** now writes the vanilla **-100** temper score (the game's own floor) instead of the earlier invented **-5000**, which could crash the game moments after setting it. The -100 score + state field (8) + held lock (3) reproduce exactly what the game writes for Irredeemable.\n\n- victory  sha256:fe684d3e19664bb71e5539d954ff33dec6905f376a574789a2b186857a99ca97\n- larp     sha256:8beac07369bfcd5807ec000d93b68233be54ae9a4391d33ee3db246097ba549b"
-      },
-      "available": false
+      }
     },
     {
       "version": "1.4.3",
       "released": "2026-12-09",
       "asset": {
-        "url": "https://github.com/SunBurnOffical/SunBurn/releases/download/v1.4.3/SunBurn-1.4.3-larp.zip",
+        "url": "https://git.gtahub.st/SunBurnOffical/SunBurn/releases/download/v1.4.3/SunBurn-1.4.3-larp.zip",
         "sha256": "2069da1d32c67d1a7a0cc98cc3a3f87076f920528dcf41578fd589cfa9d08d8c",
         "size": 1680973
       },
@@ -111,14 +164,13 @@
       "keep_on_update": [],
       "changelog": {
         "en": "**v1.4.3** — Works with VIctory, foxhound, darner, Ocean Drive, and larp (CNF/GIMZZY/nerr).\n\n- **World → Reveal Map row removed.** It was N/A with no way to enable it, so the dead row is gone.\n- **Criminal Profile → Irredeemable** (from 1.4.2) confirmed working as its own tier in game.\n- **Install:** added a section for the newest larp loaders (larp-nerellic and forks like GIMZZY's build) that bundle their own Kerosene menu — run only ONE menu (the larp zip's `INSTALL.txt` has the steps).\n\n- victory  sha256:28f01ee01f780fc52e86ec1d6fe9d9bcfa14dfa6a74bb08ede0210a2feb89471\n- larp     sha256:2069da1d32c67d1a7a0cc98cc3a3f87076f920528dcf41578fd589cfa9d08d8c"
-      },
-      "available": false
+      }
     },
     {
       "version": "1.4.2",
       "released": "2026-12-09",
       "asset": {
-        "url": "https://github.com/SunBurnOffical/SunBurn/releases/download/v1.4.2/SunBurn-1.4.2-larp.zip",
+        "url": "https://git.gtahub.st/SunBurnOffical/SunBurn/releases/download/v1.4.2/SunBurn-1.4.2-larp.zip",
         "sha256": "d42e17be0f3c6c1c2baab2103e1ff56eb266b6ddf4eba76a2da11b80a525198a",
         "size": 1681004
       },
@@ -138,14 +190,13 @@
       "keep_on_update": [],
       "changelog": {
         "en": "**v1.4.2** — Works with VIctory, foxhound, darner, Ocean Drive, and larp (CNF/GIMZZY/nerr).\n\n### Changes\n- **World → Clear Fog of War removed.** The 1.4.1 button dropped minimap reveal coordinates, but that native doesn't touch the pause-map fog (it lives on the heap), so it left black spots and did nothing useful. Pulled rather than ship something that quietly failed.\n- **Criminal Profile → Irredeemable is now its own tier**, separate from and deeper than Psycho. Irredeemable isn't a lower score (the score clamps at the same floor as Psycho); it's the game's separate temperament state (state field = 8, held lock = 3), which we now reproduce directly.\n\n### Files\n- `SunBurn-1.4.2-victory.zip`"
-      },
-      "available": false
+      }
     },
     {
       "version": "1.4.1",
       "released": "2026-12-08",
       "asset": {
-        "url": "https://github.com/SunBurnOffical/SunBurn/releases/download/v1.4.1/SunBurn-1.4.1-larp.zip",
+        "url": "https://git.gtahub.st/SunBurnOffical/SunBurn/releases/download/v1.4.1/SunBurn-1.4.1-larp.zip",
         "sha256": "4eaba1149bef6d7e60169155d1272444b6bb4a85b8eb6a56a732184411af601a",
         "size": 1679838
       },
@@ -165,8 +216,7 @@
       "keep_on_update": [],
       "changelog": {
         "en": "## v1.4.1\n\nOffline story-mode mod menu for GTA VI (Xbox Series build 1.0.2.1), built on ViceHook.\n\n### Install\n- **VIctory / foxhound / darner / Ocean Drive:** use the `-victory` zip. Copy the `mods` folder into\n  `%LOCALAPPDATA%\\victory\\mods` (or `%LOCALAPPDATA%\\darner\\mods`).\n- **larp (CNF / GIMZZY / larp-amd / larp-nerellic):** use the `-larp` zip. Copy `bin` and `mods` into larp's\n  folder, press **F5**.\n\nPress **F7** (VIctory), **F6** (darner), or **F5** (larp) to open the menu. See `INSTALL.txt` in the zip for the full steps.\n\n### What's new in 1.4.1\n- **World → Clear Fog of War:** reveals the whole map so the fog of war is gone (dropped minimap fog-of-war\n  reveal coordinates across t"
-      },
-      "available": false
+      }
     }
   ]
 }

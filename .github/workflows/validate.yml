@@ -30,7 +30,13 @@ jobs:
           # no programs, own installers or ini changes.
           case "${{ github.event.pull_request.author_association }}" in
             OWNER|MEMBER|COLLABORATOR) ;;
-            *) args+=(--community) ;;
+            *)
+              args+=(--community)
+              # Downloads from a project's own website are a curator's decision.
+              if git diff --name-only "origin/${{ github.base_ref }}...HEAD" | grep -qx 'sites.json'; then
+                echo "::error::sites.json can only be changed by a curator"; exit 1
+              fi
+              ;;
           esac
           registry-tools validate . --download "${args[@]}"
       - name: Index builds

@@ -69,6 +69,11 @@ pull request and downloads the archives the pull request changes.
 | `versions[].reviewed` | curator handle and date |
 | `external_stats` | for a mod not on GitHub: `site`, `url`, `downloads`, `likes`, `checked` (popularity in the app) |
 
+**Downloads from a project's own website.** When a project has no releases and publishes its builds
+only at a fixed link on its own site, a curator lists that link in `sites.json` (`mod`, `url`, and a
+`version` with `{stamp}`). The bot then downloads it every run and adds a new version when the file
+changed. Only curators change `sites.json`; CI refuses it in other pull requests.
+
 `{mods}` is the build's mods folder, `{exe}` the folder with the game program. Builds that keep the
 game program in the game folder (Darner, VIctory) do not accept `{exe}` files at all.
 

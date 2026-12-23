@@ -2,8 +2,8 @@
   "schema": 1,
   "id": "viceradio",
   "name": "ViceRadio",
-  "author": "Ember-ReD",
-  "homepage": "https://github.com/Ember-ReD/ViceRadio",
+  "author": "EmberReD",
+  "homepage": "https://git.gtahub.st/EmberReD/viceradio",
   "license": "AGPL-3.0",
   "kind": "mod",
   "category": [
@@ -21,7 +21,9 @@
     "en": "Press Home in the game to open the menu: add a station, give it a name and pick a folder. Arrow keys and Enter; Esc goes back.",
     "nl": "Druk op Home in het spel om het menu te openen: voeg een zender toe, geef hem een naam en kies een map. Pijltjestoetsen en Enter; Esc gaat terug."
   },
-  "images": [],
+  "images": [
+    "https://git.gtahub.st/EmberReD/viceradio/raw/branch/main/assets/readme/menu.png"
+  ],
   "claims": {
     "files": [],
     "hotkeys": [
@@ -39,9 +41,9 @@
       "version": "2.0.0",
       "released": "2026-12-13",
       "asset": {
-        "url": "https://github.com/Ember-ReD/ViceRadio/releases/download/v2.0.0/viceradio-2.0.0.zip",
-        "sha256": "14337c1012eef8f920e8e01e2dbbc835f87b205b806d62ad7299e5237113a3cd",
-        "size": 1209042
+        "url": "https://git.gtahub.st/EmberReD/viceradio/releases/download/v2.0.0/viceradio-2.0.0.zip",
+        "sha256": "bfa070535ec9d7891acf4c2e07e503a2b5b45bba891643c71342fb99412b717a",
+        "size": 1183212
       },
       "builds": {
         "darner": "untested",
@@ -55,16 +57,15 @@
           "to": "{mods}/"
         }
       ],
-      "keep_on_update": [],
-      "available": false
+      "keep_on_update": []
     },
     {
       "version": "2.1.0",
       "released": "2026-12-15",
       "asset": {
-        "url": "https://github.com/Ember-ReD/ViceRadio/releases/download/v2.1.0/viceradio-2.1.0.zip",
-        "sha256": "70de8b0a90e7d72f064cc179f7bb3cefafd4e2b069f8c1f6010e42808218f435",
-        "size": 1217025
+        "url": "https://git.gtahub.st/EmberReD/viceradio/releases/download/v2.1.0/viceradio-2.1.0.zip",
+        "sha256": "56a7fd6b670f97bdb3262db0fb43bf3cc96816ae5673c27c9e536365d79efeca",
+        "size": 1195675
       },
       "builds": {
         "darner": "untested",
@@ -81,16 +82,15 @@
       "keep_on_update": [],
       "changelog": {
         "en": "Your own music as live stations on GTA VI's radio wheel, played by the game's own audio engine.\n\nNew in 2.1.0:\n\n- Delete the songs you skip: turn on \"Ask to delete a skipped song\" in the menu's Settings (`ask_to_delete = yes` in `viceradio.ini`). After a skip on one of your stations, the song you left shows in the top right corner for 5 seconds: pressing `Delete` twice moves its file to the Recycle Bin and takes it off the station. Off by default.\n- Every key of the mod can be changed in Settings, the new delete key included (`delete` in `viceradio.ini`).\n- When a station's song list changes (songs added, removed or deleted), the song playing carries on instead of the station jumping to anot"
-      },
-      "available": false
+      }
     },
     {
       "version": "2.2.0",
       "released": "2026-12-16",
       "asset": {
-        "url": "https://github.com/Ember-ReD/ViceRadio/releases/download/v2.2.0/viceradio-2.2.0.zip",
-        "sha256": "316ab1fb603cb1ebffca5da2d64af30e7105fc11517b4839fbcafda0f8e86814",
-        "size": 1400568
+        "url": "https://git.gtahub.st/EmberReD/viceradio/releases/download/v2.2.0/viceradio-2.2.0.zip",
+        "sha256": "cf5d3a9a3ace82cf1740775780441a4decc21d2c17e908185ab84209ca449175",
+        "size": 1375426
       },
       "builds": {
         "darner": "untested",
@@ -107,16 +107,15 @@
       "keep_on_update": [],
       "changelog": {
         "en": "Your own music as live stations on GTA VI's radio wheel, played by the game's own audio engine.\n\nNew in 2.2.0, from Ghosty224's contribution:\n\n- M4A songs, in AAC or Apple Lossless, beside FLAC and MP3.\n- Songs play at the same loudness: the next songs of the station you hear are measured, and louder or quieter ones are brought to the same level, without touching the files. On by default; \"Normalize song loudness\", the target loudness and the maximum boost are in the menu's Settings.\n- Commercial breaks: turn them on for a station in the menu and give it a folder of your own adverts. A break of 1 to 4 adverts plays about every 1 to 20 songs. Off by default. In co-op, your friend hears the sa"
-      },
-      "available": false
+      }
     },
     {
       "version": "2.3.0",
       "released": "2026-12-17",
       "asset": {
-        "url": "https://github.com/Ember-ReD/ViceRadio/releases/download/v2.3.0/viceradio-2.3.0.zip",
-        "sha256": "3a548cebd6953d183e7e9ca5be22ce9dddd6679f49d9ac8ae95588f6f9d15035",
-        "size": 1403590
+        "url": "https://git.gtahub.st/EmberReD/viceradio/releases/download/v2.3.0/viceradio-2.3.0.zip",
+        "sha256": "b3e0e8978d75beffd2f9db04c54a67a29a22879e9222763df024fca874e5cc0a",
+        "size": 1378640
       },
       "builds": {
         "darner": "untested",
@@ -133,8 +132,7 @@
       "keep_on_update": [],
       "changelog": {
         "en": "Release 2.3.0\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>"
-      },
-      "available": false
+      }
     }
   ]
 }
