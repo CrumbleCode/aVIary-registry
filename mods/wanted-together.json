@@ -1,0 +1,268 @@
+{
+  "schema": 1,
+  "id": "wanted-together",
+  "name": "Wanted Together",
+  "author": "TalonEye",
+  "homepage": "https://github.com/TalonEye/Wanted-Together",
+  "license": "GPL-3.0",
+  "kind": "mod",
+  "category": [
+    "gameplay"
+  ],
+  "summary": {
+    "en": "Story co-op for two players: one plays Jason, the other Lucia, in the same world.",
+    "nl": "Verhaal-co-op voor twee spelers: de ene speelt Jason, de andere Lucia, in dezelfde wereld."
+  },
+  "description": {},
+  "how_to_use": {
+    "en": "Both players need the same version and load a story save. Open the co-op menu (F1 on VODKA, F7 on Larp, or the Co-op app on the phone with VISE); one hosts, the other joins by address. Over the internet the host forwards UDP 30140, or both pick 'No port forwarding'. H revives your partner, J pings a spot. 'Start a test partner' runs a fake second player. Logs contain both players' IP addresses.",
+    "nl": "Beide spelers hebben dezelfde versie nodig en laden een verhaal-save. Open het co-opmenu (F1 op VODKA, F7 op Larp, of de Co-op-app op de telefoon met VISE); één speler host, de andere doet mee via het adres. Via internet zet de host UDP 30140 open, of kiezen jullie allebei 'No port forwarding'. H brengt je partner terug, J markeert een plek. 'Start een testpartner' start een nep-tweede speler. De logs bevatten de IP-adressen van beide spelers."
+  },
+  "images": [
+    "https://raw.githubusercontent.com/TalonEye/Wanted-Together/main/docs/social-preview.png"
+  ],
+  "claims": {
+    "files": [],
+    "hotkeys": [
+      "F1",
+      "H",
+      "J"
+    ]
+  },
+  "requires": [
+    {
+      "id": "vicehook"
+    }
+  ],
+  "conflicts": [],
+  "versions": [
+    {
+      "version": "0.4.0",
+      "released": "2026-12-23",
+      "asset": {
+        "url": "https://github.com/TalonEye/Wanted-Together/releases/download/v0.4.0/wanted-together-v0.4.0.zip",
+        "sha256": "f1da8f8b0ac584c7a79bdafdcc17f52f729eae244cbd62f7032d625072dacd92",
+        "size": 6043276
+      },
+      "builds": {},
+      "install": [
+        {
+          "from": "gta6coop.asi",
+          "to": "{mods}/"
+        },
+        {
+          "from": "gta6coop.pdb",
+          "to": "{mods}/"
+        },
+        {
+          "from": "coop-bot.exe",
+          "to": "{mods}/gta6coop/",
+          "program": true
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "## Wanted Together 0.4.0\n\nDownload the zip below and read INSTALL.txt. Both players need the same version.\n\n**Both of you need to update:** 0.4.0 can't connect to 0.3.0 or older. Back up your save before you play.\r\n\r\nThe mod has a new name: **gta6coop** is now **Wanted Together**. Its files keep the old name, so copying `gta6coop.asi` over the old one updates it and keeps your settings.\r\n\r\n### What's new\r\n\r\n- **Revive:** your partner stays visible while you're down and watching them. Before, they vanished after a second.\r\n- **A Co-op app on the in-game phone** (VODKA with VISE), with the co-op menu inside it.\r\n- **The host's world on the guest's screen (experimental, off by default):** street people now drive their cars, and fires, doors, rain and wind are shared too. Turn it on in both games under **Co-op menu > Experimental**.\r\n- **Fewer crashes and freezes** with the shared world on.\r\n\r\n### Before you play\r\n\r\n- The shared world has only been tested with a bot as the second player. It can still stutter or crash.\r\n- The guest can't play the host's missions yet.\r\n- Pausing the game for about a minute can drop the connection. It reconnects when you come back.\r\n\r\nIf something looks wrong, press **Home** (**F8** on Larp) as it happens, and [open an issue](https://github.com/TalonEye/Wanted-Together/issues) with what you saw.\n\n### Changes since v0.3.0\n\n- Release v0.4.0\n- Release notes for 0.4.0, and links to the renamed repository\n- Note that the partner stays visible while you are down, seen by hand\n- Stop the partner flickering while you are down\n- Keep the partner visible while you are down and watching them\n- Rename the mod to Wanted Together where people see it\n- README: a short front page, with the detail moved to a guide and a development page\n- Note what the first hand test showed: street and rain look right\n- Listing objects no longer uses up the game's pool and crashes it\n- Note what to try by hand next, and what the bot has already tested\n- The host's open door stands open on the guest too\n- Doors and objects are followed though their ids lapse\n- The host's street has its drivers; driverless cars move too\n- Host shares real doors and objects; stars stay off, no more running riders\n- The host's moving cars drive on the guest instead of jumping\n- Guest side runs to the end: no more freeze when making the host's cars\n- Host side proven in game: shared stars, revive, and the real street sent\n- Auto-test the guest side: the bot hosts, the game joins (test.ps1 -AutoGuest)\n- Fires: start them without a name, which froze the game; auto-test really makes them\n- Docs: two-player world-sync test plan; asked places now used on both sides\n- Objects: note asked blasts and fires for the crowd; fire copies fixed\n- Doors: give the guest's own doors back as they were, keep a round on a stray empty batch, and bound the host's natives\n- Crowd: no double hits in asked blasts, a cap on costly reads, guarded guesses, shots and hurt off\n- Sync: rain and wind behind their own experimental switch, let go when the host stops\n- Asked places: where the guest's own blast or fire was asked of the host\n- Crowd: whom the host's people shoot at, cars' doors/tyres/windows/lights, and people's tasks\n- Doors: the host's locked and held-open doors on the guest (experimental, off)\n- Net: leave impossible ents and props out of a round; cap hazard and door rounds across packets\n- Bot and autotest: protocol 8 asks, hosting extras and loopback tests\n- Objects: the guest's explosions and fires reach the host; the host's fires reach the guest\n- Sync: the host's rain and wind on the guest\n- Net: protocol 8 for the world-sync gaps\n- Phone: the Co-op menu shows live session words\n- Phone: the Co-op app reopens in the same phone session\n- Phone: the Co-op menu's rows reach the mod when selected\n- Phone: Co-op opens a native menu of its own inside the phone\n- Phone: Co-op's own screen shows a native list from our object\n- Phone: Co-op opens as its own app on the phone\n- Phone: show a picture of ours inside the phone's own picture app"
+      },
+      "launch": [
+        {
+          "from": "coop-bot.exe",
+          "label": {
+            "en": "Start a test partner",
+            "nl": "Start een testpartner"
+          }
+        }
+      ]
+    },
+    {
+      "version": "0.3.0",
+      "released": "2026-12-19",
+      "asset": {
+        "url": "https://github.com/TalonEye/Wanted-Together/releases/download/v0.3.0/gta6coop-v0.3.0.zip",
+        "sha256": "9fea1408c911bb4f02424019db52be6a875b4e5f0a835808ca059d220d689052",
+        "size": 5001731
+      },
+      "builds": {},
+      "install": [
+        {
+          "from": "gta6coop.asi",
+          "to": "{mods}/"
+        },
+        {
+          "from": "gta6coop.pdb",
+          "to": "{mods}/"
+        },
+        {
+          "from": "coop-bot.exe",
+          "to": "{mods}/gta6coop/",
+          "program": true
+        }
+      ],
+      "keep_on_update": [],
+      "launch": [
+        {
+          "from": "coop-bot.exe",
+          "label": {
+            "en": "Start a test partner",
+            "nl": "Start een testpartner"
+          }
+        }
+      ],
+      "changelog": {
+        "en": "## gta6coop 0.3.0\n\nDownload the zip below and read INSTALL.txt. Both players need the same version.\n\n### Changes since v0.2.1\n\n- Release v0.3.0\n- Update repo logo with neon co-op icon\n- Core co-op MVP with experimental switches off, unattended auto-test, and a visible partner stand-in\n- Bring: ask the safe-spot native every way and keep the nearest answer\n- Bring: try the safe-spot native several ways and fall back to the ground's height; selftest reports each\n- Name 200 game scripts for the mission channel, log weather by name, land bring on the game's safe spot\n- Read the game's archives with vicerpf: notes on scripts, respawn scenes, missions and weather\n- Hide the guest's own street on join, add probes and a map of the game's natives\n- Split lib.rs and crowd.rs into smaller modules\n- Copy the host's explosions, objects and pickups to the guest; keep the stand-in with a swimmer\n- Add a two-player test checklist, and log checks for the companion, VODKA mission stop and mission channel\n- Add the mission channel: the host's mission starts, ends and blips on the guest\n- Add safe in-game probes: companion PERSCHAR lookup, VODKA mission stop, mission naming\n- Block the phone behind the Co-op app, add controller support, learn which scripts are missions\n- Add the co-op menu as a phone app through VISE, and refresh the README\r\n"
+      }
+    },
+    {
+      "version": "0.2.1",
+      "released": "2026-12-17",
+      "asset": {
+        "url": "https://github.com/TalonEye/Wanted-Together/releases/download/v0.2.1/gta6coop-v0.2.1.zip",
+        "sha256": "3d1995eca14dbeeb59f9767b2cbefbbe03e978fdb2495203ee2e73c1c97ea8d7",
+        "size": 3719449
+      },
+      "builds": {},
+      "install": [
+        {
+          "from": "gta6coop.asi",
+          "to": "{mods}/"
+        },
+        {
+          "from": "gta6coop.pdb",
+          "to": "{mods}/"
+        },
+        {
+          "from": "coop-bot.exe",
+          "to": "{mods}/gta6coop/",
+          "program": true
+        }
+      ],
+      "keep_on_update": [],
+      "launch": [
+        {
+          "from": "coop-bot.exe",
+          "label": {
+            "en": "Start a test partner",
+            "nl": "Start een testpartner"
+          }
+        }
+      ],
+      "changelog": {
+        "en": "## gta6coop 0.2.1\n\nDownload the zip below and read INSTALL.txt. Both players need the same version.\n\n### Changes since v0.2.0\n\n- Release v0.2.1\n- Fix the guest's doubled street, smooth the partner's car, survive loading screens\r\n"
+      }
+    },
+    {
+      "version": "0.2.0",
+      "released": "2026-12-17",
+      "asset": {
+        "url": "https://github.com/TalonEye/Wanted-Together/releases/download/v0.2.0/gta6coop-v0.2.0.zip",
+        "sha256": "5ca112f9d3b0a8f3e59ab07990228a89166232ee100ac679ded5c07d6b6da521",
+        "size": 3545942
+      },
+      "builds": {},
+      "install": [
+        {
+          "from": "gta6coop.asi",
+          "to": "{mods}/"
+        },
+        {
+          "from": "gta6coop.pdb",
+          "to": "{mods}/"
+        },
+        {
+          "from": "coop-bot.exe",
+          "to": "{mods}/gta6coop/",
+          "program": true
+        }
+      ],
+      "keep_on_update": [],
+      "launch": [
+        {
+          "from": "coop-bot.exe",
+          "label": {
+            "en": "Start a test partner",
+            "nl": "Start een testpartner"
+          }
+        }
+      ],
+      "changelog": {
+        "en": "## gta6coop 0.2.0\n\nDownload the zip below and read INSTALL.txt. Both players need the same version.\n\n### Changes since v0.1.1\n\n- Release v0.2.0\n- Make the host the authority over the guest's world: street, save, story and date\n- Keep the seat after a driver swap, fire real shots in the field test, save the police car by itself\r\n"
+      }
+    },
+    {
+      "version": "0.1.1",
+      "released": "2026-12-17",
+      "asset": {
+        "url": "https://github.com/TalonEye/Wanted-Together/releases/download/v0.1.1/gta6coop-v0.1.1.zip",
+        "sha256": "7a8624d5f928baab55ce5055c87e8b7e305922d4a27ec2b4c06f20112cb43497",
+        "size": 2611221
+      },
+      "builds": {},
+      "install": [
+        {
+          "from": "gta6coop.asi",
+          "to": "{mods}/"
+        },
+        {
+          "from": "gta6coop.pdb",
+          "to": "{mods}/"
+        },
+        {
+          "from": "coop-bot.exe",
+          "to": "{mods}/gta6coop/",
+          "program": true
+        }
+      ],
+      "keep_on_update": [],
+      "launch": [
+        {
+          "from": "coop-bot.exe",
+          "label": {
+            "en": "Start a test partner",
+            "nl": "Start een testpartner"
+          }
+        }
+      ],
+      "changelog": {
+        "en": "## gta6coop 0.1.1\n\nDownload the zip below and read INSTALL.txt. Both players need the same version.\n\n### Changes since v0.1.0\n\n- cargo fix\n- Fix the game hanging on load (mod lock taken twice)\r\n"
+      }
+    },
+    {
+      "version": "0.1.0",
+      "released": "2026-12-17",
+      "asset": {
+        "url": "https://github.com/TalonEye/Wanted-Together/releases/download/v0.1.0/gta6coop-v0.1.0.zip",
+        "sha256": "09970225ea0493d7e94d6bd39fa621dce3fe7f80ef4c259b6c0a61b078948e2d",
+        "size": 2610367
+      },
+      "builds": {},
+      "install": [
+        {
+          "from": "gta6coop.asi",
+          "to": "{mods}/"
+        },
+        {
+          "from": "gta6coop.pdb",
+          "to": "{mods}/"
+        },
+        {
+          "from": "coop-bot.exe",
+          "to": "{mods}/gta6coop/",
+          "program": true
+        }
+      ],
+      "keep_on_update": [],
+      "launch": [
+        {
+          "from": "coop-bot.exe",
+          "label": {
+            "en": "Start a test partner",
+            "nl": "Start een testpartner"
+          }
+        }
+      ],
+      "changelog": {
+        "en": "## gta6coop 0.1.0\n\nDownload the zip below and read INSTALL.txt. Both players need the same version.\n\n### Changes\n\n- Publish a GitHub release for each new version\n- Add an automatic two-player field test\n- Add the full co-op feature set: hole punching, reconnect hold, bring/catch-up, spectate, pings, gifts, driver swap\n- Go down at 1 HP, catch deaths, fix riding car copies\n- Add pre-test helpers: player reset, native self-test, bot tour\n- Update .gitignore\n- Initial commit\r\n"
+      }
+    }
+  ]
+}

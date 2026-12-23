@@ -1,0 +1,67 @@
+{
+  "schema": 1,
+  "id": "visf-vise-port",
+  "name": "VISF-VISE-Port (18+)",
+  "author": "froudump",
+  "homepage": "https://git.gtahub.st/froudump/VISF-VISE-Port",
+  "license": "GPL-3.0",
+  "kind": "mod",
+  "category": [
+    "gameplay"
+  ],
+  "summary": {
+    "en": "18+: an unofficial fork of VISF (sexual content between fictional adults) that works next to VISE and Custom Radio. VODKA only.",
+    "nl": "18+: een onofficiële fork van VISF (seksuele inhoud tussen fictieve volwassenen) die samenwerkt met VISE en Custom Radio. Alleen VODKA."
+  },
+  "description": {},
+  "how_to_use": {
+    "en": "Adults only. Not with BBC Mods (the original VISF) at the same time. VISE is recommended for the scene panel and the Pester pictures. In the pause menu, VISF Settings holds the options and keys. Play as Jason outside missions, empty-handed, and hold aim on someone to see the options. Not supported by the original VISF author.",
+    "nl": "Alleen voor volwassenen. Niet tegelijk met BBC Mods (de originele VISF). VISE wordt aangeraden voor het scènepaneel en de Pester-foto's. In het pauzemenu staan onder VISF Settings de opties en toetsen. Speel als Jason buiten missies, zonder wapen, en houd richten op iemand om de opties te zien. Geen ondersteuning van de maker van de originele VISF."
+  },
+  "images": [
+    "https://git.gtahub.st/froudump/VISF-VISE-Port/raw/branch/main/docs/images/focus-stranger.jpg",
+    "https://git.gtahub.st/froudump/VISF-VISE-Port/raw/branch/main/docs/images/focus-companion.jpg",
+    "https://git.gtahub.st/froudump/VISF-VISE-Port/raw/branch/main/docs/images/focus-car-side.jpg",
+    "https://git.gtahub.st/froudump/VISF-VISE-Port/raw/branch/main/docs/images/car-seats.jpg"
+  ],
+  "claims": {
+    "files": [],
+    "hotkeys": []
+  },
+  "requires": [],
+  "conflicts": [
+    "bbc-mods"
+  ],
+  "versions": [
+    {
+      "version": "1.0.0",
+      "released": "2026-12-22",
+      "asset": {
+        "url": "https://git.gtahub.st/froudump/VISF-VISE-Port/releases/download/v1.0.0/VISF-VISE-Port-1.0.0.zip",
+        "sha256": "232b4efd4abff4bf54f870b43e439935c35c63352f73bff8cf4764644f29b1f3",
+        "size": 52303662
+      },
+      "builds": {},
+      "install": [
+        {
+          "from": "mods/visf.dll",
+          "to": "{mods}/"
+        },
+        {
+          "from": "mods/intimacy/**",
+          "to": "{mods}/intimacy/"
+        },
+        {
+          "from": "mods.ini",
+          "to": "{exe}/"
+        }
+      ],
+      "keep_on_update": [
+        "{exe}/mods.ini"
+      ],
+      "changelog": {
+        "en": "> **18+ ONLY.** Explicit sexual content between fictional adults. Do not download it if you are under 18, or where such content is not allowed.\r\n\r\nFirst release of **VISF-VISE-Port**, an unofficial fork of [VISF](https://github.com/fxceless/VISF) by fxceless (`v0.1.25-wip`). It makes VISF work next to VISE and Custom Radio, and adds new options.\r\n\r\n## What's new compared to the original\r\n\r\n- **Works with other mods:** starts next to VISE and Custom Radio, with its own **VISF Settings** page in the pause menu.\r\n- **Options without a dialog:** hold aim on someone and choose from the list, with keyboard or controller.\r\n- **In a parked car:** hold a button to choose the front or back seat. Both stay seated afterwards.\r\n- **On-screen controls** during a scene, with your own keys or buttons.\r\n- **Pester pictures and app icons** on the phone, without changing game files (needs VISE).\r\n- **Health and special ability** are refilled after a scene of 10 seconds or more.\r\n- **Fixed:** clothes, hair and head come back after a scene, and the right stick moves the camera in Game Camera.\r\n- **Adults only:** a check that is always on.\r\n\r\n## Installation\r\n\r\nClose the game first. `VODKA` below is the folder with `vodka.exe`.\r\n\r\n1. **Remove the original VISF DLL** (`bbc_mods.dll`), if you have it. Only one VISF can run. Do not delete `xinput1_4.dll` if you use VISE: VISE has a file with that name.\r\n2. Copy `release\\visf.dll` to `VODKA\\mods\\visf.dll`.\r\n3. Copy `release\\intimacy` into `VODKA\\mods`, so that you have `VODKA\\mods\\intimacy\\packs`, `VODKA\\mods\\intimacy\\pester` and `VODKA\\mods\\intimacy\\apps`. The animations are in `packs`; without them no scene can start.\r\n4. Copy `release\\mods.ini` next to `vodka.exe`. VODKA does not come with this file; it is made for this mod, and without it VISF stays off. **If you already have a `mods.ini`, do not replace it:** add these lines to it. If it already has some of them, change those, because only the first line of each key counts.\r\n\r\n   This f"
+      }
+    }
+  ]
+}
