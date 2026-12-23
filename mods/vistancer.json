@@ -55,6 +55,52 @@
       "changelog": {
         "en": "﻿## VIStancer v1.0.2 (by Bepsi)\n\nIndependent GTA VI suspension, wheel size & stance tuner for **VI Script Extender (VISE)** — works with **VODKA** and any other GTA VI runner with VISE installed.\n\n> **Disclaimer:** Independent GTA VI mod created by **Bepsi**. Not affiliated with or endorsed by the original VStancer team.\n\n### What's Fixed & Improved in v1.0.2\n- **Fixed Controller Disconnect / Reconnect CPU Freezes (5–10 s stalls):** Moved all XInput and SDL3 gamepad polling off GTA VI's script thread onto a dedicated background thread with lock-free atomic handoff (`UiMenu::tick_input()` performs zero OS/HID/SDL calls and acquires zero mutexes when idle).\n- **Eliminated Disconnected XInput Slot Stalls:** Polls only connected XInput slots each cycle, re-probing disconnected slots once every 2.5 s, and skips SDL3 fallback completely whenever an XInput controller is active.\n- **Non-Blocking Async INI Saves:** Offloaded `VIStancer.ini` and `presets.ini` writes to a background I/O worker with write coalescing and clean shutdown flush so saving never blocks the script thread or window loop.\n- **Fast-Pathed On-Foot Vehicle Scanning:** Skips on-foot last-vehicle checks completely (`0` native calls) when `auto_apply_cars` is disabled or no car presets exist, and caches already-checked parked vehicles.\n- **Zero-Allocation HUD Rendering & Telemetry:** Replaced per-frame heap allocations in `UiMenu::render()` and `StanceEngine::snapshot_for_ui()` with fixed inline buffers and lock-free `lock_controls()` reads.\n\n### Install\n1. Download **`VIStancer-v1.0.2-windows-x64.zip`** below and extract it.\n2. Double-click **`Install-VIStancer.cmd`** (for VODKA) or copy `plugins\\VIStancer.asi`, `plugins\\VIStancer.ini`, and `plugins\\VIStancer\\presets.ini` into your VISE runner's `plugins\\` folder.\n3. Press **`F6`** (Keyboard) or **`LB/L1 + D-Pad Down`** (Controller) in-game.\r\n"
       }
+    },
+    {
+      "version": "1.0.1",
+      "released": "2026-12-23",
+      "asset": {
+        "url": "https://github.com/Bepsiii/VIStancer/releases/download/v1.0.1/VIStancer-v1.0.1-windows-x64.zip",
+        "sha256": "26a4f0178cc93b260572ee3356a25354c6f2e989fa9ab51f6256398a866fc29e",
+        "size": 208554
+      },
+      "builds": {},
+      "install": [
+        {
+          "from": "plugins/**",
+          "to": "{exe}/plugins/"
+        }
+      ],
+      "keep_on_update": [
+        "{exe}/plugins/VIStancer.ini",
+        "{exe}/plugins/VIStancer/presets.ini"
+      ],
+      "changelog": {
+        "en": "﻿## VIStancer v1.0.1 (by Bepsi)\n\nIndependent GTA VI suspension, wheel size & stance tuner for **VI Script Extender (VISE)** — works with **VODKA** and any other GTA VI runner with VISE installed.\n\n> **Disclaimer:** Independent GTA VI mod created by **Bepsi**. Not affiliated with or endorsed by the original VStancer team.\n\n### What's Fixed & Improved in v1.0.1\n- **Fixed VISE 0.9.8+ Launch Hang:** Added a 60-tick (~2 s) boot-settle guard and clamped `dt_seconds` so VIStancer waits for GTA VI to finish spawning and VISE's script-thread bridge to settle before calling game natives, vehicle memory helpers, XInput, or SDL3.\n- **Thread-Safe SDL3 Gamepad Polling:** Guarded SDL3 controller reads with"
+      }
+    },
+    {
+      "version": "1.0.0",
+      "released": "2026-12-23",
+      "asset": {
+        "url": "https://github.com/Bepsiii/VIStancer/releases/download/v1.0.0/VIStancer-v1.0.0-windows-x64.zip",
+        "sha256": "9a97b177f805a9dcbf741ff97032b4494f03f87419ab67912b1480c0b1212503",
+        "size": 208063
+      },
+      "builds": {},
+      "install": [
+        {
+          "from": "plugins/**",
+          "to": "{exe}/plugins/"
+        }
+      ],
+      "keep_on_update": [
+        "{exe}/plugins/VIStancer.ini",
+        "{exe}/plugins/VIStancer/presets.ini"
+      ],
+      "changelog": {
+        "en": "# VIStancer v1.0.0\n\n**Full real-time Suspension, Wheel Size, and Stance Tuner for Grand Theft Auto VI**  \n**Created by Bepsi**\n\n> **Disclaimer:** VIStancer is an independent mod for Grand Theft Auto VI created by **Bepsi**. It is **not affiliated with, endorsed by, or associated with the original VStancer team**.\n\n## Requirements\n- **VISE Build Profile:** `1.0.2.1`\n- **VODKA** (or compatible Windows x64 runner)\n- **VI Script Extender (VISE) `0.9.7+`** with `enable_overlay = true` in `vise.ini`\n- Windows 10/11 x64 (no extra C++ Redistributable required; static CRT, `KERNEL32.dll`-only import)\n\n## Quick Install\n1. Download **`VIStancer-v1.0.0-windows-x64.zip`** below and extract it.\n2. Double-"
+      }
     }
   ]
 }

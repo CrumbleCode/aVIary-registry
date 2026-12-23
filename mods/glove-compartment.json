@@ -47,6 +47,50 @@
       "changelog": {
         "en": "- Compatibility fixes. **Gloves** no longer goes missing from the wardrobe when other mods are installed, including Too Much Baggage and Brian's Boatworks & Marina.\n- `Gloves.log` now shows when another mod gets in the way.\n\n**To update from 2.0 or 2.0.1:** Close the game and replace `Gloves.dll`. Keep `Gloves.ini`, which holds your saved choices. If you use Too Much Baggage or Brian's Boatworks & Marina, update them too: Too Much Baggage 2.0.2 and Marina 1.2.4. Coming from 1.2.5 or older? Follow the steps under v2.0.\n\n**Tested on:** Vodka 0.9.0, larp-more-better 0.8.1 and LarpCity v1.4-rc.2, with all three mods together, ViceHook 0.31.0 and VISE 0.9.8.\n"
       }
+    },
+    {
+      "version": "2.0.1",
+      "released": "2026-12-22",
+      "asset": {
+        "url": "https://github.com/sjackp/glove-compartment/releases/download/v2.0.1/Glove-Compartment-v2.0.1.zip",
+        "sha256": "a41de98c11f3abca93de7bd0722c804ded15ffaca9365cc5541d80352fbc9b0a",
+        "size": 329181
+      },
+      "builds": {},
+      "install": [
+        {
+          "from": "Gloves.dll",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [
+        "{mods}/Gloves.ini"
+      ],
+      "changelog": {
+        "en": "- Your saved gloves now stay on when you wear a helmet.\r\n- Fixed **Gloves** missing from the wardrobe on larp-more-better.\r\n\r\n**To update from 2.0:** Close the game and replace `Gloves.dll`. Keep `Gloves.ini`, which holds your saved choices. If you use Too Much Baggage, update it to 2.0.1 too. Coming from 1.2.5 or older? Follow the steps under v2.0.\r\n\r\n**Tested on:** I tested 2.0.1 on Vodka 0.9.0, larp-more-better 0.8.1 and LarpCity v1.4-rc.2, together with my other mods.\r\n"
+      }
+    },
+    {
+      "version": "2.0",
+      "released": "2026-12-22",
+      "asset": {
+        "url": "https://github.com/sjackp/glove-compartment/releases/download/v2.0/Glove-Compartment-v2.0.zip",
+        "sha256": "1f5208e54f1d5ed06cae74fabb0bfefc1400c24a693d1c7ecc20f024e17fbc14",
+        "size": 328352
+      },
+      "builds": {},
+      "install": [
+        {
+          "from": "Gloves.dll",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [
+        "{mods}/Gloves.ini"
+      ],
+      "changelog": {
+        "en": "**Gloves** is now part of the game’s own wardrobe menu. Pick from nine types, then browse the tiles while your character tries each pair on.\n\n**To update:** Close the game and delete `Gloves.asi` and the `GlovesUI` folder from your mods folder, then copy in `Gloves.dll`. Keep `Gloves.ini`, which holds your saved choices. If you use Too Much Baggage, update it to 2.0 at the same time.\n\n- **Wear** saves your choice for the outfit and **Remove** clears it. A check and the “Wearing” label show what you saved.\n- Fixed the row being skipped or impossible to highlight, and Watches opening in its place.\n- The row now uses the game’s own controls. Older versions read your controller separately, which"
+      }
     }
   ]
 }

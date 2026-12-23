@@ -36,6 +36,63 @@
   ],
   "versions": [
     {
+      "version": "0.3.8",
+      "released": "2026-12-23",
+      "asset": {
+        "url": "https://github.com/VI-MP/VI-MP/releases/download/v0.3.8/VI-MP-v0.3.8-windows-x64.zip",
+        "sha256": "5468421a71fab774dc8ab2ab843a9792a39ab148f2d4c1f1f362fb1f9e56cb32",
+        "size": 10192377
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "VI-MP-v0.3.8-windows-x64/ViceHook.dll",
+          "to": "{mods}/"
+        },
+        {
+          "from": "VI-MP-v0.3.8-windows-x64/vimp.asi",
+          "to": "{mods}/"
+        },
+        {
+          "from": "VI-MP-v0.3.8-windows-x64/vimp_stream.dll",
+          "to": "{mods}/"
+        },
+        {
+          "from": "VI-MP-v0.3.8-windows-x64/vimp.exe",
+          "to": "{mods}/",
+          "program": true
+        },
+        {
+          "from": "VI-MP-v0.3.8-windows-x64/vimp-server.exe",
+          "to": "{mods}/VI-MP/",
+          "program": true
+        },
+        {
+          "from": "VI-MP-v0.3.8-windows-x64/server/**",
+          "to": "{mods}/VI-MP/server/"
+        },
+        {
+          "from": "VI-MP-v0.3.8-windows-x64/vimp.ini.example",
+          "to": "{mods}/VI-MP/"
+        },
+        {
+          "from": "VI-MP-v0.3.8-windows-x64/cs/**",
+          "to": "{mods}/cs/"
+        },
+        {
+          "from": "VI-MP-v0.3.8-windows-x64/cs/**",
+          "to": "{mods}/VI-MP/cs/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "Fist fights, walking and driving look much closer to what the other player really does, players and cars carry more of\ntheir state into every game, and servers get many more script functions. Both the **Stable** and **Beta** update channels\nget this version; it brings everything from `0.3.8-beta.1` and `0.3.8-beta.2`, whose notes in this folder list every\nchange.\n\nA server of this version lets in `0.3.8` or newer by default (`vimp_min_client_version`), so players on 0.3.7 are\nasked to update; `set vimp_min_client_version 0.3.7` in `server.cfg` lets them in. A 0.3.8 player can join a 0.3.7\nserver. What is new in the sync needs this version in each game, and some of it on the server too.\n\nSee `README-RELEASE.txt` in the zip to install and play.\n\n## Other players\n\n- Punches, kicks and knife blows are seen, each one its player throws and no other. Another player's copy can no longer\n  really kill you, and a blow with a gun in hand counts (#625).\n- A walking player's copy turns when they turn (#636), and running copies no longer brake at every step and jump\n  ahead (#616).\n- A player standing or walking on a moving car stays on it (#567), and one inside an interior is inside it in every\n  game (#570).\n- A stun gun puts the player it reaches down for 4 seconds (#568), and a player on fire is seen on fire (#569).\n- An animation a resource plays on its player is seen by all (#583).\n- Other players are dressed much sooner on a full server (#609).\n\n## Cars and the world\n\n- Another player's car turns more evenly through bends and settles better when it brakes (#626).\n- The parts fitted to a car (#630) and the petrol in it (#582) are the same in every game, also after a new driver or a\n  late join.\n- A trailer goes with its truck and passes to whoever takes the wheel next (#571).\n- Another player's explosion throws players and cars (#576), and loose objects a player pushes move in every game near\n  them (#572).\n- A passenger a resource seats with `SetPedIntoVehicle` no longer falls out after a few seconds (#638).\n\n## In the game and the launcher\n\n- Freeroam no longer comes with a save game: the **Base save** option is gone, and the pause map stays locked unless you\n  start from your own save past the prologue (#587).\n- No slow-motion crash and kill cameras (#506), and short taps of the movement keys are no longer lost (#622).\n- A game function that fails when a script calls it with wrong values no longer freezes the game (#577).\n- Italian, and controls that were cut off in small windows (#534). A server password you are typing is no longer erased\n  when the list refreshes (#578). VIctory Suspect is found as an engine (#484).\n\n## Server owners\n\n- `quit [reason]`, Ctrl+C and SIGTERM stop the server cleanly: players see why, and resources can save (#603).\n- On Windows, the server no longer loses packets while it waits for them (#596), and snapshots carry less data at the\n  same rate (#478).\n- The PvP rules, the limits on shots and hits, and the ban list are written anew (#632). `/passive`, `/pvp` and `/team`\n  answer in other words. **A ban file with text after the end of its JSON is now an error.**\n\n## Scripts\n\n- Server events that `CancelEvent()` can refuse: `explosionEvent`, `vehicleDamageEvent` (#584) and `propAttachEvent`\n  (#588).\n- Server: `SetHttpHandler` (#306), `entityRemoved` (#460), `VimpSpectate` (#573), `DeleteEntity` and `DeleteVehicle` for\n  vehicles (#586), `StartResource` and `StopResource` (#591), `RegisterConsoleListener`, `GetConsoleBuffer` and\n  `rconCommand` (#592), `SetPlayerCullingRadius` and `SetEntityDistanceCullingRadius` (#595). `GetPlayerLastMsg` was\n  always 0 and now works (#544).\n- Client: pages on the game's phone, a TV or any render target (#483), 3D interaction prompts and list menus (#531),\n  a resource's own settings in F2 (#267), Discord Rich Presence (#627, #631), `RemoveWeaponFromPed` and\n  `RemoveAllPedWeapons` (#628). A prop attached to a player or a vehicle is in the same place in every game (#566).\n- Pages play sound without a click first (#590), and `nui://` images set directly on a style show (#559).\n- A number plate can be blanked, and reads back as blank (#575, #637).\n- More natives have names (#617, #620, #623, #624). **In C#, `GetScenarioPointType` and `IsScenarioPointFlagSet` take\n  other arguments:** a script written for the old ones has to drop the extra one (#618).\n\n## Known limits\n\n- After a brisk walk that stops dead or a walk backwards, a copy can still end up to about 5 m off for a moment.\n- After a knock-out its player survives, a copy sometimes stops throwing blows for a moment, until it is made again.\n- With a high ping (around 200 ms), another player's car improves little in this version.\n- A car copy standing on a slope trembles a little.\n- `TaskWarpPedIntoVehicle` seldom seats a player in a moving car; `SetPedIntoVehicle` does.\n- Batteries, trains and tow trucks are not shared, nor how a fire on the ground spreads. The server cannot delete props\n  yet, only vehicles.\n\nThe sync was measured in the game with bots, part by part, and `0.3.8-beta.2`, which has the same code as this version,\nwas played before this release. Not every change on this list was tried in the game.\n\nThanks to Atomik0, BluntEXE, DKSus17, Emanuelele, heyyubov, marquezlale-creator, RNGD-Development, RobiZona, Schnuble,\nShibaJr-EXE, SirKingg, storybored379, victorzambelli, zGxgTa and zugg-zugg.\n\n\n## SHA-256\n\n```\n5468421a71fab774dc8ab2ab843a9792a39ab148f2d4c1f1f362fb1f9e56cb32  VI-MP-v0.3.8-windows-x64.zip\nffc40f46cad97d393d8bf75be95ede12e76ef6944467fe825ad2d1edfdb794cf  VI-MP-Setup-v0.3.8-windows-x64.exe\n\nFiles in the zip (VI-MP-v0.3.8-windows-x64/):\n\n6fe30dd092c3a1674d795cb9509dfc2c609a1cc3b6818c432449202afc42e695  client.sha256\nc75f1f5e3c4c9af9c85f1a3d74368a3df5a572cbb5af4bd6b986fbbdd520b38e  cs/CitizenFX.Core.Client.deps.json\n0b579ea772d8051d32b9b2a5213580b35636483d2b4fbaa08072a784e9fb2a89  cs/CitizenFX.Core.Client.dll\ndfaf19dc25af235678783bcf2f47fa3f4ef81a326cc06c972f"
+      }
+    },
+    {
       "version": "0.2.6",
       "released": "2026-12-11",
       "asset": {

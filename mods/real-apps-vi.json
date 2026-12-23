@@ -58,6 +58,84 @@
       "changelog": {
         "en": "![Real-Apps-VI](https://raw.githubusercontent.com/ZBGC/Real-Apps-VI/main/docs/banner.jpg)\r\n\r\n- **New phone icon:** the green iPhone look, large, small and on the call screen.\r\n- **Chase** picture for the bank contact, and a sharper Apple mark.\r\n\r\n### Install\r\nClose the game, extract the zip and double-click `Install.bat`. Needs VISE 0.9.5 or newer.\r\n"
       }
+    },
+    {
+      "version": "1.5.1",
+      "released": "2026-12-23",
+      "asset": {
+        "url": "https://github.com/ZBGC/Real-Apps-VI/releases/download/v1.5.1/Real-Apps-VI-v1.5.1.zip",
+        "sha256": "8b467085184d520254068e54059513c250eaff14d0d442b43214c6578282e062",
+        "size": 4706739
+      },
+      "builds": {},
+      "install": [
+        {
+          "from": "bin/scripts/**",
+          "to": "{exe}/scripts/"
+        },
+        {
+          "from": "bin/mods/**",
+          "to": "{exe}/mods/"
+        }
+      ],
+      "keep_on_update": [
+        "{exe}/scripts/lib/real_apps_vi_config.luau"
+      ],
+      "changelog": {
+        "en": "![Real Apps VI v1.5.1](https://raw.githubusercontent.com/ZBGC/Real-Apps-VI/main/docs/banner.jpg)\r\n\r\n- **Fix:** the Cash App background and the eight wallpapers had small broken blocks in them. They have been made again.\r\n\r\n### Install\r\nClose the game, extract the zip anywhere and double-click `Install.bat`. Needs GTA VI 1.0.2.1 and VISE 0.9.5 or newer (0.9.7 recommended).\r\n"
+      }
+    },
+    {
+      "version": "1.5.0",
+      "released": "2026-12-22",
+      "asset": {
+        "url": "https://github.com/ZBGC/Real-Apps-VI/releases/download/v1.5.0/Real-Apps-VI-v1.5.0.zip",
+        "sha256": "806c0de2ee197cac283a8e93396c4a30d4d384278b2caca1962da375ae075889",
+        "size": 4648152
+      },
+      "builds": {},
+      "install": [
+        {
+          "from": "bin/scripts/**",
+          "to": "{exe}/scripts/"
+        },
+        {
+          "from": "bin/mods/**",
+          "to": "{exe}/mods/"
+        }
+      ],
+      "keep_on_update": [
+        "{exe}/scripts/lib/real_apps_vi_config.luau"
+      ],
+      "changelog": {
+        "en": "## What's New in v1.5.0\n- **Auto 10-Language Localization (`LOCALIZATION::GET_CURRENT_LANGUAGE`):** Automatically localizes smartphone action phrases & labels across **10+ languages** (EN / FR / ES / DE / PT / IT / PL / RU / JA / KO / ZH-CN / ZH-TW) while keeping global app brands (*Uber, WhatsApp, Instagram, Cash App, ChatGPT, Coinbase, Zillow, Miami Herald*) authentic!\n- Includes all **79 verified phone labels** (`VISE::_SET_TEXT_LABEL`) + **48 native `.dgtex` visual overrides** (`36` icons + `4` in-app assets + `8` Miami wallpapers, `0` `picture_bind` slots!)."
+      }
+    },
+    {
+      "version": "1.4.0",
+      "released": "2026-12-22",
+      "asset": {
+        "url": "https://github.com/ZBGC/Real-Apps-VI/releases/download/v1.4.0/Real-Apps-VI-v1.4.0.zip",
+        "sha256": "01fd6ebf6d9f44078083506486d6f117b104d1b15cd2de89498fbf4a9a6e532c",
+        "size": 4645116
+      },
+      "builds": {},
+      "install": [
+        {
+          "from": "bin/scripts/**",
+          "to": "{exe}/scripts/"
+        },
+        {
+          "from": "bin/mods/**",
+          "to": "{exe}/mods/"
+        }
+      ],
+      "keep_on_update": [
+        "{exe}/scripts/lib/real_apps_vi_config.luau"
+      ],
+      "changelog": {
+        "en": "## What's New in v1.4.0 (Zero out_of_memory Errors!)\n- **Native .dgtex Phone Visuals (48 files — \u0000 picture_bind slots!):** All **36** home/small icons across all 18 apps + **4** in-app brand screens (*Cash App, Coinbase, AAA*) + **8** Miami Vice Sunset / Brickell Neon wallpapers now stream natively via \u000bise-textures.asi in mods\\textures\\real-apps\\{icons,inapp,wallpapers}\\ — completely eliminating VISE's 16-slot picture_bind limit!\n- **All 79 Phone App Labels Enabled by Default:** Routed through VISE's 1,024-slot VISE::_SET_TEXT_LABEL store (Install.ps1 auto-configures \u000bise.ini) with seamless fallback to \u000bise.gameui.text_override."
+      }
     }
   ]
 }

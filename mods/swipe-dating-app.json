@@ -59,6 +59,30 @@
       "changelog": {
         "en": "Download **Swipe-Better-Relationship-1.5.0-beta.zip** below. Installation steps are in the README.\r\n\r\n### New\r\n- Every person now has their own conversations, all in the 8 languages.\r\n- Profile page for each person, opened from the chat.\r\n- Dates on the map: choose a place, pick them up and take them there.\r\n- Scene camera for hugs, kisses and dances. You can turn it off in Swipe > Profile.\r\n- Real in-game photos for everyone, women and men.\r\n- Men have new looks, and each person keeps the same face on every date.\r\n- If your date is invisible, the chat has an option to change the look.\r\n- The app knows four homes from the story. You can still set any other place yourself.\r\n- Controller vibration for matches, messages and affection.\r\n\r\n### Changed\r\n- You can go out sooner: fewer points are needed.\r\n- A like without a match comes back later, so you can try again.\r\n\r\n### Fixed\r\n- The app could close or keep flashing when nothing could be drawn. It now opens over the phone or tells you what to do.\r\n- The dance could be ignored right after a hug.\r\n- A person called to a tall building could stop on the way, or stay far from you after a look change.\r\n- Some hugs gave no points.\r\n\r\n**Updating:** close the game, copy the `plugins` and `scripts` folders again and replace all files. Your matches and chats are kept.\r\n\r\nRequires GTA VI 1.0.2.1 and VISE 0.7.1 or newer (not included). Tested with VISE 0.9.5. This version was tested mostly as Lucia. Beta: back up your save first.\r\n"
       }
+    },
+    {
+      "version": "1.4.1-beta",
+      "released": "2026-12-21",
+      "asset": {
+        "url": "https://git.gtahub.st/luskinhamod/swipe-better-relationship/releases/download/v1.4.1-beta/Swipe-Better-Relationship-1.4.1-beta.zip",
+        "sha256": "de765cc0f2cad32c35246f7b64dcdc8db510a244515a0ebd0878760194e3a472",
+        "size": 3037760
+      },
+      "builds": {},
+      "install": [
+        {
+          "from": "plugins/**",
+          "to": "{exe}/plugins/"
+        },
+        {
+          "from": "scripts/**",
+          "to": "{exe}/scripts/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "Download **Swipe-Better-Relationship-1.4.1-beta.zip** below. Installation steps are in the README.\r\n\r\n- Five new languages: French, German, Italian, Polish and Russian\r\n- One package for all languages: the app detects the language of the game\r\n- Language option inside the app, in the Profile tab\r\n- Fixed: with newer VISE versions and frame generation on, the app could close right after opening\r\n- Fixed: a match could lock the phone and the controls\r\n- When VISE cannot draw the date buttons, the choices appear as a game notification\r\n\r\nRequires GTA VI 1.0.2.1 and VISE 0.7.1 or newer (not included). Beta: back up your save first."
+      }
     }
   ]
 }
