@@ -21,12 +21,7 @@
     "en": "Press \"Open ReVIved launcher\" in aVIary and pick a server. In the game, F8 opens the menu.",
     "nl": "Druk in aVIary op \"Open ReVIved-launcher\" en kies een server. In het spel opent F8 het menu."
   },
-  "images": [
-    "https://raw.githubusercontent.com/ReVIvedMP/ReVIved-MP/main/docs/branding/screenshots/servers.png",
-    "https://raw.githubusercontent.com/ReVIvedMP/ReVIved-MP/main/docs/branding/screenshots/host.png",
-    "https://raw.githubusercontent.com/ReVIvedMP/ReVIved-MP/main/docs/branding/screenshots/quick.png",
-    "https://raw.githubusercontent.com/ReVIvedMP/ReVIved-MP/main/docs/branding/screenshots/update.png"
-  ],
+  "images": [],
   "claims": {
     "files": [],
     "hotkeys": [

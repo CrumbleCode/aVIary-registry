@@ -472,6 +472,29 @@
       "changelog": {
         "en": "**Leonida-Map-Tracker 1.36** — édition française de Leonida Interactive Map, par Dimouch-Mod. Version dérivée non officielle de [LeonidaInteractiveMap 1.0.0](https://github.com/dimouch-design/Leonida-Map-Tracker/blob/main/docs/README-upstream.md) (MIT).\n\n> Build du jeu `1794606036` (Xbox Series 1.0.2.1) uniquement. VODKA avec **[VISE](https://github.com/letilav0/VISE) 0.9.1 (conseillé)**, ou ViceHook 0.10.0 / 0.3.3. Testé sur une seule machine. À utiliser à vos risques.\n\n## Nouveau dans la 1.36\n\n- **La fiche à la manette, sur la carte de pause** ([issue 19](https://github.com/dimouch-design/Leonida-Map-Tracker/issues/19)) : le sélecteur du jeu sur une icône, **maintenir Y / △** une demi-seco"
       }
+    },
+    {
+      "version": "1.37",
+      "released": "2026-12-22",
+      "asset": {
+        "url": "https://github.com/dimouch-design/Leonida-Map-Tracker/releases/download/v1.37/Leonida-Map-Tracker-1.37.zip",
+        "sha256": "bb942f4dc9f21c17720ddbd9fafc7d34539ee8ced48a377d54ab49e67b5c8e91",
+        "size": 4918981
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "Leonida-Map-Tracker-1.37/mods/**",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "**Leonida-Map-Tracker 1.37** — édition française de Leonida Interactive Map, par Dimouch-Mod. Version dérivée non officielle de [LeonidaInteractiveMap 1.0.0](https://github.com/dimouch-design/Leonida-Map-Tracker/blob/main/docs/README-upstream.md) (MIT).\n\n> Build du jeu `1794606036` (Xbox Series 1.0.2.1) uniquement. VODKA avec **[VISE](https://github.com/letilav0/VISE) 0.9.1 (conseillé)**, ou ViceHook 0.10.0 / 0.3.3. Testé sur une seule machine. À utiliser à vos risques.\n\n## Nouveau dans la 1.37\n\n- **Progression par quartier** : dans l'onglet 100 %, « Par quartier » range ce qui est sur la carte en 29 quartiers, avec leur pourcentage et ce qu'il reste. Un clic ne montre que ce qui manque dans"
+      }
     }
   ]
 }

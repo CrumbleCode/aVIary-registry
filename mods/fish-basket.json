@@ -24,8 +24,11 @@
   "claims": {
     "files": [],
     "hotkeys": [
-      "F8",
-      "F9"
+      "PageDown",
+      "PageUp",
+      "Delete",
+      "Shift+PageDown",
+      "Ctrl+Shift+PageDown"
     ]
   },
   "requires": [
@@ -103,8 +106,8 @@
       "released": "2026-12-21",
       "asset": {
         "url": "https://github.com/Patasnijak/fish-basket/releases/download/v1.4.0/FishBasket-1.4.0.zip",
-        "sha256": "c69789b4f8235545ae0c32e03551047ee90eac06ab321b8d5a98a8485222060f",
-        "size": 243423
+        "sha256": "5a43e6da3b7bfd13b73b629b8568e5a695745fb5fdde8db566adb17e37ea9743",
+        "size": 244300
       },
       "builds": {
         "larpcity": "untested",
@@ -127,6 +130,37 @@
       "keep_on_update": [],
       "changelog": {
         "en": "The biggest update so far: your catch now goes into a basket first, a cooler takes the big haul, and you can carry it to your car and to the fish buyer. Grilling now happens on a real grill.\r\n\r\nWhat's new\r\n- Basket first, cooler for a big catch: every catch goes into your basket (6 fish, always with you). Once it's full, a cooler appears behind you (20 fish).\r\n- Carry the cooler: at the cooler, Triangle / interact → \"Carry the cooler\". Jason carries it with both hands, the game's own way. Put it down with Square or L1 + D-pad down.\r\n- Load it into any car: at an open trunk or tailgate press D-pad right (F7) to load the cooler and to take it out again. After loading a save it's back in your c"
+      }
+    },
+    {
+      "version": "1.5.0",
+      "released": "2026-12-22",
+      "asset": {
+        "url": "https://github.com/Patasnijak/fish-basket/releases/download/v1.5.0/FishBasket-1.5.0.zip",
+        "sha256": "0ab64130f9f0b07a2d4c26c7c25f90b96d8a89951fc5b82e033c59375f21c1d2",
+        "size": 279679
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "FishBasket/Patasnijak_FishBasket.luau",
+          "to": "{exe}/scripts/"
+        },
+        {
+          "from": "FishBasket/Patasnijak_FishBasket_*.png",
+          "to": "{exe}/scripts/"
+        },
+        {
+          "from": "FishBasket/plugins/Patasnijak_FishScale.asi",
+          "to": "{exe}/plugins/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "The grill comes alive, and there are new places to sell your catch.\r\n\r\nWhat's new\r\n- Fire and smoke in the grill: flickering embers, small flames and rising smoke.\r\n- Turn the fish: a button shows over the grill, press Cross / A (E) and the fish turn over, browned and with grill marks. Optional.\r\n- Two new fish buyers: Peterson Fisheries (easy by boat) and Fish Bits Seafood Processing (at the crates on the quay).\r\n- Palmer Fisheries is guarded, they shoot. It pays 25 % more, or 50 % more if you get there unseen and without violence.\r\n- Your cooler is on the map, also when it is in your car.\r\n- New keyboard keys: Page Down (basket), Page Up (eat), Delete (trunk). VODKA uses F5 to F11 itself.\r"
       }
     }
   ]

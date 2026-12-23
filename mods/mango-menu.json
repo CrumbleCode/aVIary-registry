@@ -22,9 +22,10 @@
     "nl": "Zodra je je personage bestuurt, druk op F11. Pijltjestoetsen bewegen, Enter kiest, Backspace gaat terug. F4 zet vliegen aan/uit (WASD, Spatie/Ctrl)."
   },
   "images": [
-    "https://raw.githubusercontent.com/Lorkydey/MangoMenu/main/resources/banner.png",
     "https://raw.githubusercontent.com/Lorkydey/MangoMenu/main/docs/home.png",
-    "https://raw.githubusercontent.com/Lorkydey/MangoMenu/main/docs/player.png"
+    "https://raw.githubusercontent.com/Lorkydey/MangoMenu/main/docs/bodyguards.jpg",
+    "https://raw.githubusercontent.com/Lorkydey/MangoMenu/main/docs/garage.png",
+    "https://raw.githubusercontent.com/Lorkydey/MangoMenu/main/docs/workbench.png"
   ],
   "claims": {
     "files": [

@@ -21,11 +21,7 @@
     "en": "Press Home in the game to open the menu: add a station, give it a name and pick a folder. Arrow keys and Enter; Esc goes back.",
     "nl": "Druk op Home in het spel om het menu te openen: voeg een zender toe, geef hem een naam en kies een map. Pijltjestoetsen en Enter; Esc gaat terug."
   },
-  "images": [
-    "https://raw.githubusercontent.com/Ember-ReD/ViceRadio/main/assets/readme/banner.png",
-    "https://raw.githubusercontent.com/Ember-ReD/ViceRadio/main/assets/readme/menu.png",
-    "https://raw.githubusercontent.com/Ember-ReD/ViceRadio/main/assets/readme/cover.png"
-  ],
+  "images": [],
   "claims": {
     "files": [],
     "hotkeys": [

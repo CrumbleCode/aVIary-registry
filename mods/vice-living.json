@@ -193,6 +193,32 @@
       "changelog": {
         "en": "\n### New: running a business\n\n- **Delivery shifts.** At a door of a business you own, hold **E** / **D-pad right** to work a shift. You start with the first order: a red marker shows the customer's house, 0.3 to 1.5 km away. Get out at the driveway and press **E** to hand it over, then go back for the next one, five in a shift. Each order pays into the business's takings, with a 30% tip if you're early. Late orders pay half, and a customer gives up 5 minutes after the time. The food place delivers food, the gas station a can of fuel, the shop its shopping.\n- **A rating for every business**, 0 to 5 stars, 3 to start. It moves the business's income from 30% less to 20% more. Orders on time, re"
       }
+    },
+    {
+      "version": "1.18",
+      "released": "2026-12-22",
+      "asset": {
+        "url": "https://github.com/pictoe/vice-living/releases/download/v1.18/ViceLiving.zip",
+        "sha256": "f76be78cef06598fe6cb162361184c7fb36b9571f9aeddd747213a3c9c115447",
+        "size": 212950900
+      },
+      "builds": {
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "mods/ViceLiving.asi",
+          "to": "{mods}/"
+        },
+        {
+          "from": "mods/ViceLiving/**",
+          "to": "{mods}/ViceLiving/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "\r\n### New\r\n\r\n- **Tidy Up** (issue #9). Many homes come lived-in: clothes and shoes on the floor, litter, party leftovers, drugs. That mess belongs to the house itself, which is why it couldn't be picked up (the clothes in House 6, La Perle). In Rearrange House, press **T** (**View** on a controller, **Create** on a PlayStation pad) and it's cleared away, and it stays gone every time you come back. Press it again to bring it back. 11 of the game's home designs have mess to clear; a few small things that are part of the room itself stay.\r\n- **Wake up here** (issue #9). Hold **E** / **D-pad right** at the front door inside one of your homes, or at one of the house's own beds. You then start in "
+      }
     }
   ]
 }

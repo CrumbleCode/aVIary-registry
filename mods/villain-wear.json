@@ -101,6 +101,81 @@
       ],
       "changelog": {
         "en": "## Villain Wear v0.2.21\n\nHotfix release for **Windows (VODKA / LARP)** and **Linux (PengVIn)** — built reproducibly from commit `e74c04b869e01db987f7101d42881357fb1f600e`.\n\n### Fixes in v0.2.21\n- **Face Sculpt Unlock & Mod Compatibility**:\n  - Added chainable post-call hooking (`hook_entry_after_chainable`) for the skeleton pose routine (`S_SKEL_POSE`, `0x04DA_5740`), allowing Villain Wear to chain cleanly onto existing `jmp` detours placed by sibling mods (such as Kerosene or Modmee) instead of locking out Face editing.\n  - Relaxed the 4 call-only skeleton helper checks (`S_SKEL_UPDATE`, `S_SKEL_WORLD_POS`, `S_SKEL_WORLD_ROT`, `S_BONE_ID_TO_IDX`) to accept valid entry detours (`call_site_ok"
+      },
+      "available": false
+    },
+    {
+      "version": "0.2.21-beta.1",
+      "released": "2026-12-22",
+      "asset": {
+        "url": "https://github.com/Villain-GH/Villain-Wear/releases/download/v0.2.21-beta.1/Villain-Wear-v0.2.21-beta.1.zip",
+        "sha256": "a1c82e6883f850682a90d4a3cd2ef12d56a4641e8c1b60420c0541037f83ebc4",
+        "size": 13962933
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "villain-wear.dll",
+          "to": "{mods}/"
+        },
+        {
+          "from": "villain-wear-meshpatch-fur/**",
+          "to": "{mods}/villain-wear-meshpatch-fur/"
+        },
+        {
+          "from": "villain-wear-furcopies/**",
+          "to": "{mods}/villain-wear-furcopies/"
+        },
+        {
+          "from": "villain-wear-render.txt",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [
+        "{mods}/villain-wear-render.txt"
+      ],
+      "changelog": {
+        "en": "## Villain Wear v0.2.21-beta.1\n\nHotfix release for **Windows (VODKA / LARP)** and **Linux (PengVIn)** — built reproducibly (`buildA == buildB`, `0 %ymm` on Linux x86-64-v2) from commit `b76e765a65985a0b78b0256232b2f41bbeab6097`.\n\n### Fixes in v0.2.21-beta.1\n- **Single Overlay Cursor (Windows)**:\n  - Fixed the double mouse arrow issue where both a stuck Windows cursor and the studio overlay cursor appeared together. While the studio is open on Windows, `WM_SETCURSOR` now hides the native OS arrow over the client area with `SetCursor(NULL)` without altering the `ShowCursor` counter, restores it on close, and stops the low-level mouse hook immediately on close.\n- **Slider Lag, Mask/Suit Apply L"
+      }
+    },
+    {
+      "version": "0.2.2",
+      "released": "2026-12-21",
+      "asset": {
+        "url": "https://github.com/Villain-GH/Villain-Wear/releases/download/v0.2.2/Villain-Wear-v0.2.2.zip",
+        "sha256": "75fec9cc062714bb1486f9bb2784e704ffe0bbd44f1f3ad384dea21345125c6e",
+        "size": 13953564
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "villain-wear.dll",
+          "to": "{mods}/"
+        },
+        {
+          "from": "villain-wear-meshpatch-fur/**",
+          "to": "{mods}/villain-wear-meshpatch-fur/"
+        },
+        {
+          "from": "villain-wear-furcopies/**",
+          "to": "{mods}/villain-wear-furcopies/"
+        },
+        {
+          "from": "villain-wear-render.txt",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [
+        "{mods}/villain-wear-render.txt"
+      ],
+      "changelog": {
+        "en": "## Villain Wear v0.2.2\n\nStable release for **Windows (VODKA)** and **Linux (PengVIn)** — built reproducibly from commit `1b127e0d7e267aa8341958640bc64587ece6b5ac`.\n\n### Highlights & Fixes since v0.2.1\n- **Full Fursuits on Lucia & Jason**:\n  - Complete female fur copies (`39` `.zdd` meshes, `123` `.zsm` strand files) with exact per-LOD bone-palette matching across Fox, Cat, Wolf, and German Shepherd suits, gloves, shoes, masks, and tails — no more arm/leg/chest/tail distortion or clipping.\n  - Added lifted fur strands for Jason's Fox tail, fixed Fox-to-Cat full-set tail switching and worn chips, fixed Cat mask under-fur tinting, and restricted Rabbit masks to same-sex variants.\n  - Pressing `"
       }
     }
   ]

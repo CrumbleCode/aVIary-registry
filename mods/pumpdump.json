@@ -57,6 +57,50 @@
       "changelog": {
         "en": "**Windows x64** · Story Mode · VISE GameUI\r\n\r\nDownload **PumpDump.asi** below and place it in the `plugins` folder next to `vodka.exe`. [Installation guide](https://github.com/cursssed/PumpDump/blob/c46240b75007acca6c46295e54a9b8c31eeb4b47/README.md#installation)\r\n\r\n## Contributors\r\n\r\n[@cursssed](https://github.com/cursssed) · [@kgbcupcake](https://github.com/kgbcupcake) · Codex\r\n\r\n## Commits\r\n\r\n[Compare v0.6.2 → v0.7.0](https://github.com/cursssed/PumpDump/compare/v0.6.2...v0.7.0)\r\n\r\n| Commit | Change | Author & co-authors |\r\n| --- | --- | --- |\r\n| [`c46240b`](https://github.com/cursssed/PumpDump/commit/c46240b75007acca6c46295e54a9b8c31eeb4b47) | Restore full-width app screenshots and finalize the 0.7.0 changelog | Codex |\r\n| [`fdb82ba`](https://github.com/cursssed/PumpDump/commit/fdb82badece98aac3cab3a5768cf186bbe4eaf97) | List commits and credit GitHub authors and co-authors in tagged releases | Codex |\r\n| [`00a44c5`](https://github.com/cursssed/PumpDump/commit/00a44c5f083e6f60d9c60137ebcb0f4f3ab0d361) | Streamline the player guide and move build instructions to Contributing | Codex |\r\n| [`b82d7af`](https://github.com/cursssed/PumpDump/commit/b82d7af895dd89a20e7cb89f923fabe0994a2b49) | Replace upstream contributor and agent instructions with Pump &amp; Dump guidance | Codex |\r\n| [`54fa7e4`](https://github.com/cursssed/PumpDump/commit/54fa7e49384dbc45b86372cdd8285b44d55cb7be) | Test v0.6.2 GeckoTerminal cache expiry and fresh order quotes offline | Codex |\r\n| [`d58266c`](https://github.com/cursssed/PumpDump/commit/d58266c6f36a77a1050a1bee3a711dcac0b33b6b) | Document the Proton and BuckMe fallback decisions from #1 at their call sites | Codex |\r\n| [`d103fc4`](https://github.com/cursssed/PumpDump/commit/d103fc45ed4a5be03d94b3b8e1c0cfe1f4b15ee7) | Adapt Proton controls and split BuckMe debit from @kgbcupcake for 0.7.0 (#1) | Codex, [@kgbcupcake](https://github.com/kgbcupcake) |\r\n| [`8e9a05b`](https://github.com/cursssed/PumpDump/commit/8e9a05b4b97a304aef38dd3af1e4a5f"
       }
+    },
+    {
+      "version": "0.6.2",
+      "released": "2026-12-21",
+      "asset": {
+        "url": "https://github.com/cursssed/PumpDump/releases/download/v0.6.2/PumpDump.asi",
+        "sha256": "a0da573a99aadb89c90b4befa9c97be43c4bb9928fd2e775a70a5969ea1e4a07",
+        "size": 7984128
+      },
+      "builds": {
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "PumpDump.asi",
+          "to": "{exe}/plugins/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "**Full Changelog**: https://github.com/cursssed/PumpDump/compare/v0.6.1...v0.6.2"
+      }
+    },
+    {
+      "version": "0.6.1",
+      "released": "2026-12-21",
+      "asset": {
+        "url": "https://github.com/cursssed/PumpDump/releases/download/v0.6.1/PumpDump.asi",
+        "sha256": "ed897612834bb1087f636ac3b7817066ed6f707f97bef33093afa4900c8c69df",
+        "size": 7954944
+      },
+      "builds": {
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "PumpDump.asi",
+          "to": "{exe}/plugins/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "**Full Changelog**: https://github.com/cursssed/PumpDump/commits/v0.6.1"
+      }
     }
   ]
 }

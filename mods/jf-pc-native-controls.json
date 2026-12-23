@@ -13,6 +13,7 @@
     "en": "Native keyboard and mouse controls with live rebinding, also in minigames and on the phone.",
     "nl": "Echte toetsenbord- en muisbediening met toetsen die je tijdens het spelen aanpast, ook in minigames en op de telefoon."
   },
+  "description": {},
   "how_to_use": {
     "en": "F2 opens the key menu beside the game. Turn off your launcher's own keyboard and mouse option.",
     "nl": "F2 opent het toetsenmenu naast het spel. Zet de eigen toetsenbord- en muisoptie van je launcher uit."
@@ -38,9 +39,9 @@
         "size": 1449130
       },
       "builds": {
-        "vodka": "untested",
+        "larp-more-better": "untested",
         "larpcity": "untested",
-        "larp-more-better": "untested"
+        "vodka": "untested"
       },
       "install": [
         {
@@ -49,6 +50,102 @@
         }
       ],
       "keep_on_update": []
+    },
+    {
+      "version": "1.3.3",
+      "released": "2026-12-22",
+      "asset": {
+        "url": "https://git.gtahub.st/jfmmm/jf-pc-native-controls/releases/download/v1.3.3/jf-pc-native-controls-1.3.3.zip",
+        "sha256": "e31e77299dcc2a734a5068895453d00151d80c7076dfef3f33911e238402ae0c",
+        "size": 1932719
+      },
+      "builds": {
+        "larp-more-better": "untested",
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "mods/native_input.dll",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "**Keys and controls**\n\n- The binoculars come up on right click near people. Before, the same click also locked on to talk, and the binoculars often stayed down. With empty hands or a gun, right click works as before.\n- Drone races: `A` / `D` now turn the drone left and right (issue #28). Before, only the mouse could turn it, and slowly. Hold left mouse and move to tilt it, and use `W` / `S` for up and down. While you hold `A` or `D` in a drone, the mouse doesn't move the camera.\n- Fixed left click grabbing people on larp-more-better 0.8.1\n- With larp-more-better's own keyboard and mouse on, the game now stops at the start with a message that sends you to the README. Before, F2 and the mod's "
+      }
+    },
+    {
+      "version": "1.3.1",
+      "released": "2026-12-20",
+      "asset": {
+        "url": "https://git.gtahub.st/jfmmm/jf-pc-native-controls/releases/download/v1.3.1/jf-pc-native-controls-1.3.1.zip",
+        "sha256": "730fca105a4c375c8a686dbdb078503b06b57169cf756cc7c8b33de8dad95492",
+        "size": 1382204
+      },
+      "builds": {
+        "larp-more-better": "untested",
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "mods/native_input.dll",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "- Fixed taps on fire / throw / attack: the mod made the game read the trigger as a half-pressed stick, so a quick press was not seen as one. Throwing into a bin works again (tap left click at its prompt), a tap in first person no longer starts the aimed throw and cancels it, throwing works with a controller, and Attack works on left click.\n- Kicking open a door that can be broken open is now part of Attack. The menu's separate \"Kick door open\" row is gone, so the kick follows Attack's key. If you already moved Attack to another key, set the Attack row once more and the kick moves with it: until then `R` still kicks, and does one attack.\n- The WAINK app (the car scanner) opens by holding midd"
+      }
+    },
+    {
+      "version": "1.3.0",
+      "released": "2026-12-19",
+      "asset": {
+        "url": "https://git.gtahub.st/jfmmm/jf-pc-native-controls/releases/download/v1.3.0/jf-pc-native-controls-1.3.0.zip",
+        "sha256": "e49082ce24562a831aa00a7b9045075638e0158aa64b7cb0e7909b564403d876",
+        "size": 1359329
+      },
+      "builds": {
+        "larp-more-better": "untested",
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "mods/native_input.dll",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "**1.3.0 in short**\r\n\r\n- **Steer with the mouse.** Hold left click to drive cars, bikes and boats and to fly planes and helicopters. There's a new Steering tab for each kind of vehicle with settings.\r\n- **The phone is an interactable touchscreen.** Click to tap, drag to swipe, the wheel scrolls. You can also look around while on the phone in a car holding middle mouse click.\r\n- **Fixed the phone camera and photo mode.** The mouse fully works for both, and photo mode's screenshots get saved into the mod folder.\r\n- **Fixed many shop cameras and some controls:** tattoo and barber cameras, the tuner's garage and the gas pump all now work.\r\n- **New keys in vehicles:** middle finger on `B` (on foot"
+      }
+    },
+    {
+      "version": "1.2.1",
+      "released": "2026-12-16",
+      "asset": {
+        "url": "https://git.gtahub.st/jfmmm/jf-pc-native-controls/releases/download/v1.2.1/jf-pc-native-controls-1.2.1.zip",
+        "sha256": "2b1ba0b0f047852305b02d6aa2873b42f340b52fd531639fd749aae2cb1ba302",
+        "size": 1192897
+      },
+      "builds": {
+        "larp-more-better": "untested",
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "mods/native_input.dll",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "- The camera menu (hold `Z`) changes tabs with `Q` / `E`, as the other menus do, and its prompts show those keys.\n- The mod now works with larp-more-better (tested with v0.5.1), where it did nothing before. That launcher's own keyboard and mouse has to be off: the README has the lines for its `env.ini`, and the log names them when they are missing.\n- The flashlight has a key of its own: `H` on foot takes it out and puts it away. While aiming `H` is still the weapon flashlight, and in a vehicle the headlights.\n"
+      }
     }
   ]
 }

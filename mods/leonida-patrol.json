@@ -21,9 +21,7 @@
     "en": "Drive to a police station or sheriff's office and go on duty; F4 → Extensions & Custom Menus → Leonida Patrol.",
     "nl": "Rij naar een politiebureau of sheriffkantoor en ga in dienst; F4 → Extensions & Custom Menus → Leonida Patrol."
   },
-  "images": [
-    "https://raw.githubusercontent.com/Zockernext/leonida-patrol/main/.github/banner-skyline.jpg"
-  ],
+  "images": [],
   "claims": {
     "files": [],
     "hotkeys": []

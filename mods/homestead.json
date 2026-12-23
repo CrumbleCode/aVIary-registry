@@ -174,6 +174,34 @@
       "changelog": {
         "en": "## Homestead RC18\n\nThe **Homestead** phone app now works on more launchers. In free roam, look for the purple and orange **H**. Your closest home comes up first. Open a home to set a waypoint or quick warp there on foot.\n\nWith VISE, check **Next Page** if you have other phone apps. If the icon is missing, pause in free roam and press **H**. See [On the phone](https://git.gtahub.st/seven/homestead/src/branch/main/GUIDE.md#on-the-phone).\n\n## Updating\n\nClose the game and back up your save folder first. Try the release on a copy.\n\n- **RC16 or RC17** · Open your existing **Homestead.exe** and choose **Update** beside your game or **Update all**. The desktop app hasn't changed.\n- **New install or "
       }
+    },
+    {
+      "version": "0.3.0",
+      "released": "2026-12-22",
+      "asset": {
+        "url": "https://git.gtahub.st/seven/homestead/releases/download/v0.3.0/Homestead-0.3.0.zip",
+        "sha256": "08a3ebc6af29665ce96ddb589edecca7ee5920f26d59d7dc57b29962b96c76b1",
+        "size": 80059869
+      },
+      "builds": {
+        "larpcity": "untested",
+        "victory": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "homestead.dll",
+          "to": "{mods}/"
+        },
+        {
+          "from": "Homestead/**",
+          "to": "{mods}/Homestead/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "## Homestead 0.3.0\n\n**Jason or Lucia can now live in a home you own, and you can upgrade your cars in your own workshop.**\n\n![Five yellow workshop tools beside a red car in Foundry Garage](https://git.gtahub.st/seven/homestead/releases/download/v0.3.0/workshop.jpg)\n\n### New\n\n- **Jason or Lucia at home.** Open **My homes**, pick a house and choose **Lives here**. Whoever you aren't playing walks around, sits down and can **Meet Up** from there, when the story leaves them free. This replaces **Partner visits**, so choose who lives where once.\n- **Workshop.** Five garage tools restore your car or sell it wheel kits, rims, engine upgrades, transmissions and boost. The car shows each part before "
+      }
     }
   ]
 }

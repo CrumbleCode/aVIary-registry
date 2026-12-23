@@ -17,6 +17,7 @@
     "en": "Each player needs their own copy of the game with VISE. It is a mirror of gitlab.com/vicetwice/vicetwice.",
     "nl": "Elke speler heeft een eigen exemplaar van het spel met VISE nodig. Dit is een spiegel van gitlab.com/vicetwice/vicetwice."
   },
+  "how_to_use": {},
   "images": [
     "https://git.gtahub.st/EmberReD/vicetwice/raw/branch/main/assets/readme/banner.png"
   ],
@@ -41,8 +42,8 @@
         "size": 4644352
       },
       "builds": {
-        "vodka": "untested",
-        "larpcity": "untested"
+        "larpcity": "untested",
+        "vodka": "untested"
       },
       "install": [
         {
@@ -51,6 +52,98 @@
         }
       ],
       "keep_on_update": []
+    },
+    {
+      "version": "0.5.0",
+      "released": "2026-12-17",
+      "asset": {
+        "url": "https://git.gtahub.st/EmberReD/vicetwice/releases/download/v0.5.0/vicetwice-0.5.0.asi",
+        "sha256": "9afe6c140c290d02f7b83f6dca811d86d0c0ccdb669c068754ca6dfbc43aa983",
+        "size": 3966976
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "vicetwice-0.5.0.asi",
+          "to": "{exe}/plugins/vicetwice.asi"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "ViceTwice now runs on VISE, and the other player's character moves exactly like them.\n\n- The other player's character takes their exact pose, frame by frame: walking, running, aiming, climbing, crouching, and riding a car, bike or aircraft.\n- Jumping out of a helicopter: the character climbs out with you, falls tilted the way you dive, opens their parachute with yours and lets it go when you do.\n- Copied helicopters turn their rotors, hold your height in the air, and a wrecked copy is replaced while you still ride.\n- A copied vehicle loses the same pieces as yours, and keeps the ones it is built with.\n- The other player's map icon moves smoothly.\n- The panels are drawn like a game menu, larg"
+      }
+    },
+    {
+      "version": "0.4.0",
+      "released": "2026-12-10",
+      "asset": {
+        "url": "https://git.gtahub.st/EmberReD/vicetwice/releases/download/v0.4.0/vicetwice-0.4.0.asi",
+        "sha256": "fd5c650036500957ba6f92e64fb9e995f32c9fc48a9a862535dbd63655f6a14c",
+        "size": 3824128
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "vicetwice-0.4.0.asi",
+          "to": "{exe}/plugins/vicetwice.asi"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "The other player now wears your clothes, and copied aircraft fly with you.\n\n- The other player's character wears the same clothes as you: every item and its colour, updated when you change.\n- A copied jet or helicopter holds your height and follows your nose up and down, not only your banking.\n- In Echo mode, the copy of a big vehicle (a jet, a bus) sits far enough from yours not to touch it.\n\nInstall: copy `vicetwice-0.4.0.asi` into larp's `mods` folder, beside ViceHook (0.3.2), as `vicetwice.asi`. New protocol: both players need 0.4.0.\n\nKnown issue: with LarpCity's frame generation on, ViceHook's overlay (and so these panels) does not show."
+      }
+    },
+    {
+      "version": "0.3.3",
+      "released": "2026-12-09",
+      "asset": {
+        "url": "https://git.gtahub.st/EmberReD/vicetwice/releases/download/v0.3.3/vicetwice-0.3.3.asi",
+        "sha256": "e08d9f8dbbfdb439136ab09da5efa3727fcfd920379a5dc0fa18ebcf80103443",
+        "size": 3830272
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "vicetwice-0.3.3.asi",
+          "to": "{exe}/plugins/vicetwice.asi"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "The copy of the other player's car now plays the same radio, and follows the roof, windows, sirens and horn.\n\n- The copy's radio plays your station, on the same song.\n- Indicators and hazard lights blink on the copy too.\n- Lowering or raising a convertible's roof does the same on the copy.\n- Rolling a window down or up does the same on the copy.\n- Siren lights, siren sound and the horn are heard and seen on the copy.\n\nInstall: copy `vicetwice-0.3.3.asi` into larp's `mods` folder, beside ViceHook (0.3.2), as `vicetwice.asi`. New protocol: both players need 0.3.3.\n\nKnown issue: with LarpCity's frame generation on, ViceHook's overlay (and so these panels) does not show until LarpCity includes l"
+      }
+    },
+    {
+      "version": "0.3.2",
+      "released": "2026-12-09",
+      "asset": {
+        "url": "https://git.gtahub.st/EmberReD/vicetwice/releases/download/v0.3.2/vicetwice-0.3.2.asi",
+        "sha256": "ef0c42874ef189ab2bfd1e8a0d2f033539959ecd5c2a732855bae7d5713ddfe8",
+        "size": 3828736
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "vicetwice-0.3.2.asi",
+          "to": "{exe}/plugins/vicetwice.asi"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "The copy of the other player's car now behaves like the real one: same wheels, same lamps, same lights and doors.\n\n- The copy's wheels and throttle follow the real car at once, including when steering while stopped (they used to take about a second).\n- Broken headlights and tail lights now break on the copy too.\n- The copy follows the engine on and off, the light switches and open doors.\n- Repairing your car repairs the copy.\n- Every damaged part of the car is synced, and a new copy shows its body kit, colours and damage straight away instead of loading over a few seconds.\n- Clearer wording in the panels.\n\nInstall: copy `vicetwice-0.3.2.asi` into larp's `mods` folder, beside ViceHook (0.3.2)"
+      }
     }
   ]
 }

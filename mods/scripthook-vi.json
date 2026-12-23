@@ -21,12 +21,7 @@
     "en": "Start the game; scripts go in the shvi folder in your mods folder.",
     "nl": "Start het spel; scripts gaan in de map shvi in je mods-map."
   },
-  "images": [
-    "https://raw.githubusercontent.com/modpapi/scripthook-vi/main/assets/trainer-menu.jpg",
-    "https://raw.githubusercontent.com/modpapi/scripthook-vi/main/assets/trainer-player.jpg",
-    "https://raw.githubusercontent.com/modpapi/scripthook-vi/main/assets/trainer-vehicle.jpg",
-    "https://raw.githubusercontent.com/modpapi/scripthook-vi/main/assets/trainer-time.jpg"
-  ],
+  "images": [],
   "claims": {
     "files": [
       "{mods}/ScriptHookVI.dll"

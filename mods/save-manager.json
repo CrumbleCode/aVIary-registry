@@ -59,6 +59,98 @@
       "changelog": {
         "en": "![GTA 6 Enhanced Save Manager v4.1.1](https://raw.githubusercontent.com/Observe-1/gta6-auto-n-save-manager/main/docs/promo/promo-hero-banner.jpg)\n\n## GTA 6 Enhanced Save Manager **v4.1.1** — Dual Artwork Showcase, Live Leonida Weather & Rock-Solid Silent Autosaving\n\nNever lose progress in Leonida again. Break past GTA 6's 15-slot cap with unlimited protected save slots, official mission art side-by-side with live gameplay screenshots, and truly silent background autosaving that never interrupts a chase or firefight.\n\n![v4.1 Saves Tab](https://raw.githubusercontent.com/Observe-1/gta6-auto-n-save-manager/main/docs/screenshots/v4.1-saves-overview.jpg)\n\n### What's New in `v4.1.1`\n- **100% Accurate `● MOD AUTO` vs `● GTA AUTO` Tagging:** Fixed a timing race where the background watcher could consume a pending Mod Autosave receipt on the previous slot while GTA 6 was still flushing the new save to disk — mod-triggered saves now stay tagged **`● MOD AUTO`** even when GTA 6 finishes writing 15–30 seconds later.\n- **Instant Live Menu Auto-Refresh (Even When Your Autosave Cap Is Full):** Replaced record-count checks with a monotonic library revision counter so newly saved slots always appear immediately in the open menu even while rotating old autosaves.\n- **Verified `Save Now` & `+ Save Now` Feedback:** Fast 1-second polling while a VISE save request is in flight, confirmed toasts only after the new file lands on disk, automatic live-save snapshot fallback on **`+ Save Now`** when GTA 6 is paused or on its internal cooldown, and clear live status on the **Autosave** tab.\n\n### Highlights from `v4.1`\n- **Expanded `1340×840` Window & Dual Visual Showcase:** Your save list leads with real **in-game captures**, and selecting any save shows **Official GTA 6 Mission Art** and your **Live In-Game Capture** side by side.\n- **Click-to-Expand Full-View Lightbox:** Click Mission Art, In-Game Capture, or the Location Backdrop to inspect it full-size with descriptive captions, view switch"
       }
+    },
+    {
+      "version": "4.1.0",
+      "released": "2026-12-22",
+      "asset": {
+        "url": "https://github.com/Observe-1/gta6-auto-n-save-manager/releases/download/v4.1.0/GTA6-Enhanced-Save-Manager-v4.1.0.zip",
+        "sha256": "cebb14dbb7d253551a4707ac9a4ece63c4073ba8c792dc91058a087a448ce6c2",
+        "size": 517563
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "GTA6SaveManager.asi",
+          "to": "{exe}/plugins/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "### What's New in v4.1.0\n- **Expanded 1340×840 UI & Dual Visual Showcase:** Side-by-side official GTA 6 Mission Art + live In-Game Capture, live gameplay thumbnails in the save list, and click-to-expand lightbox previews (Esc minimizes without closing the Save Manager).\n- **Location, In-Game Time & Weather Banner:** Full-width bottom visual card with Leonida region backdrop, 12-hour in-game time & date, and live GTA 6 weather tracking via VISE (u32 weather native call).\n- **Reliability Fixes:** Single steady_clock timer, deterministic VISE Mod Auto receipt handshake, cross-runner path guard, inline VISE Luau hot-reload, and + Save Now live trigger.\n\n### SHA-256 Checksums\n- `GTA6SaveManager.a"
+      }
+    },
+    {
+      "version": "4.0.0",
+      "released": "2026-12-21",
+      "asset": {
+        "url": "https://github.com/Observe-1/gta6-auto-n-save-manager/releases/download/v4.0.0/GTA6-Enhanced-Save-Manager-v4.0.0.zip",
+        "sha256": "d8759b6dbea97b16b5f1df118be06109cbd35889f698c38f5e27fe2756cddfa1",
+        "size": 485280
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "GTA6SaveManager.asi",
+          "to": "{exe}/plugins/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "![GTA 6 Enhanced Save Manager v4.0.0](https://raw.githubusercontent.com/Observe-1/gta6-auto-n-save-manager/main/docs/promo/promo-hero-banner.jpg)\n\n## GTA 6 Enhanced Save Manager **v4.0.0** — Modern Matte Dark UI, Official GTA 6 Mission Artwork & Smart Retention\n\n**One `~1.1 MB` pure native C++20 `.asi` file — works with VODKA, LarpMoreBetter, LARP, or custom runners. Zero Python install, zero extra folders, zero bundled game assets.**\n\n| Feature Overview (`v4.0.0`) | Drop-In Single-File Install & Safety |\n| :---: | :---: |\n| ![Feature Showcase](https://raw.githubusercontent.com/Observe-1/gta6-auto-n-save-manager/main/docs/promo/promo-features-showcase.jpg) | ![Quick Install & Safety](https:/"
+      }
+    },
+    {
+      "version": "3.2.0",
+      "released": "2026-12-21",
+      "asset": {
+        "url": "https://github.com/Observe-1/gta6-auto-n-save-manager/releases/download/v3.2.0/GTA6-Enhanced-Save-Manager-v3.2.0.zip",
+        "sha256": "925dbea26d79ab1e90599600f45a8e4ee871dedfac4854fb7cd96b9589ee8a00",
+        "size": 403110
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "GTA6SaveManager.asi",
+          "to": "{exe}/plugins/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "![GTA 6 Enhanced Save Manager v3.2.0](https://raw.githubusercontent.com/Observe-1/gta6-auto-n-save-manager/main/docs/promo/promo-hero-banner.jpg)\n\n## GTA 6 Enhanced Save Manager **v3.2.0** (Multi-Runner Native `.ASI` Release)\n\n**One `~922 KB` native C++20 `.asi` file — works with VODKA, LarpMoreBetter, LARP, or custom runners. Zero Python install, zero external folders.**\n\n| Feature Overview | Drop-In Single-File Install & Safety |\n| :---: | :---: |\n| ![Feature Showcase](https://raw.githubusercontent.com/Observe-1/gta6-auto-n-save-manager/main/docs/promo/promo-features-showcase.jpg) | ![Quick Install & Safety](https://raw.githubusercontent.com/Observe-1/gta6-auto-n-save-manager/main/docs/pro"
+      }
+    },
+    {
+      "version": "3.1.0",
+      "released": "2026-12-20",
+      "asset": {
+        "url": "https://github.com/Observe-1/gta6-auto-n-save-manager/releases/download/v3.1.0/GTA6-Enhanced-Save-Manager-v3.1.0.zip",
+        "sha256": "2ab863665aefae5b69dc9a829980d954ffdce20f5bdf622525d9b4fa0e0f73ef",
+        "size": 367633
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "GTA6SaveManager.asi",
+          "to": "{exe}/plugins/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "## GTA 6 Enhanced Save Manager **v3.1.0** (Single-File Native `.ASI` Release)\n\n**One `~840 KB` native C++20 `.asi` file — zero Python installation, zero installer scripts, zero external folders.**\n\n| In-Game Save Library & Decoded Save Info | 100% Silent Background Autosave (VISE) |\n| :---: | :---: |\n| ![Saves & Info](https://raw.githubusercontent.com/Observe-1/gta6-auto-n-save-manager/main/docs/screenshots/saves-and-info.png) | ![Silent Autosave](https://raw.githubusercontent.com/Observe-1/gta6-auto-n-save-manager/main/docs/screenshots/silent-autosave.png) |\n\n| Side-by-Side Save Compare / Diff | About & Version History (`v3.1.0`) |\n| :---: | :---: |\n| ![Save Diff](https://raw.githubusercont"
+      }
     }
   ]
 }

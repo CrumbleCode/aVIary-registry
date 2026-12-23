@@ -18,7 +18,10 @@
     "en": "Connect the DualSense and start the game.",
     "nl": "Sluit de DualSense aan en start het spel."
   },
-  "images": [],
+  "images": [
+    "https://raw.githubusercontent.com/StuartVoid/dualsense-ps5-compatibility/main/images/banner.jpg",
+    "https://raw.githubusercontent.com/StuartVoid/dualsense-ps5-compatibility/main/images/social-preview.jpg"
+  ],
   "claims": {
     "files": [],
     "hotkeys": []
@@ -149,6 +152,31 @@
       "keep_on_update": [],
       "changelog": {
         "en": "## Fixes\n- **USB: haptics stopped in a car and never came back.** A layer's rumble report puts the DualSense in rumble mode, which mutes haptics. The mod now switches the pad back to haptics whenever they start sounding, and keeps doing so once a second while they play. This works over USB and Bluetooth, and adaptive triggers and the light bar are left alone.\n- **No more checking for the controller every 2 seconds.** The mod looks once at start, then only when Windows reports that a device was connected or disconnected. A controller you connect or turn off is noticed instantly.\n\n## For layer authors\nThe exports `dualsense_ps5_bt_streaming` and `dualsense_ps5_bt_playing` are now `dualsense_ps"
+      }
+    },
+    {
+      "version": "1.2.3",
+      "released": "2026-12-22",
+      "asset": {
+        "url": "https://github.com/StuartVoid/dualsense-ps5-compatibility/releases/download/v1.2.3/dualsense-ps5.dll",
+        "sha256": "fc78516afdca86f932506defcd3cb4428c2ca80e0c2f47f34f0cdddbe037529b",
+        "size": 833024
+      },
+      "builds": {
+        "darner": "untested",
+        "larpcity": "untested",
+        "victory": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "dualsense-ps5.dll",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "## Fixes\n- **Bluetooth haptics are about three times quicker.** Over Bluetooth the pad was asked to hold about a fifth of a second of haptics before playing them, so they came after the sound like an echo. It now holds about 64 ms. The new setting `bt_haptics_buffer` (8 to 255) sets it: lower feels quicker, higher rides out a Bluetooth link that stalls. On a clean link 32 or 16 work too. Thanks to @hiddengecko0451 for finding it (#3).\n\n## New\n- **SteelSeries Sonar.** With Sonar as Windows' output, the speaker now follows the device chosen in Sonar (its Classic mode): on speakers, phone calls and the police radio come from the pad again; on headphones they stay in them. To find that device th"
       }
     }
   ]

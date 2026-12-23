@@ -84,6 +84,32 @@
       "changelog": {
         "en": "# Leonida Atlas v1.1.0\r\n\r\nA reliability update: mouse, controller, keyboard and saved progress.\r\n\r\n## What's new\r\n\r\n- **Mouse:** Atlas recovers the mouse when VODKA takes it back while the map is open, and returns it properly when you close.\r\n- **Controller:** zooming and moving no longer stop when you touch the mouse or when a frame is late.\r\n- **Keyboard:** typing in Atlas is hidden from the game when VISE's ViceHook bridge is available.\r\n- **F8** no longer changes VODKA's vehicle camera setting.\r\n- **Saved progress:** an unknown place no longer wipes your progress, and unreadable saves are copied before being replaced.\r\n- **Export and import** now include tours, journal and shortcuts. Old"
       }
+    },
+    {
+      "version": "1.1.1",
+      "released": "2026-12-22",
+      "asset": {
+        "url": "https://github.com/Litchy88/Leonida-Atlas/releases/download/v1.1.1/Leonida-Atlas-1.1.1.zip",
+        "sha256": "9e77bc3905cdfc5e4e082f4eb6176f588c8c04fabcf596fe747156c65e1eefc8",
+        "size": 343519870
+      },
+      "builds": {
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "plugins/**",
+          "to": "{exe}/plugins/"
+        },
+        {
+          "from": "scripts/**",
+          "to": "{exe}/scripts/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "# Leonida Atlas v1.1.1\n\nA smoothness update. Your progress is kept.\n\n## What's new\n\n- **Mouse wheel:** each notch now zooms smoothly instead of jumping 38% in one frame.\n- **Lighter map:** zooming and moving need less work per frame, with mouse or controller.\n- **First F8:** Atlas no longer gives up preloading when you switch to another window while the game loads. In our test, the first opening took 0.13 s instead of 1.2 s.\n\nNew to Atlas or coming from 1.0.0? See also the [1.1.0 notes](https://github.com/Litchy88/Leonida-Atlas/releases/tag/v1.1.0).\n\n## Requirements\n\n- Windows x64 and Microsoft Edge WebView2 Runtime\n- VODKA: tested in game with 0.9.0, designed for 0.8.0 and later\n- VISE: tes"
+      }
     }
   ]
 }

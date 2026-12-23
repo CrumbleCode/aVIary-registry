@@ -14,6 +14,7 @@
     "en": "Modesty mod: no nudity, bikinis or underwear, plus a mod menu and an outfit studio.",
     "nl": "Zedigheidsmod: geen naakt, bikini's of ondergoed, plus een modmenu en een outfitstudio."
   },
+  "description": {},
   "how_to_use": {
     "en": "F6 opens the menu, F9 the Outfit Studio.",
     "nl": "F6 opent het menu, F9 de Outfit Studio."
@@ -42,8 +43,100 @@
         "size": 483840
       },
       "builds": {
-        "vodka": "untested",
-        "larpcity": "untested"
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "Modesty6.asi",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "Download **Modesty6Manager.exe**, run it, click **Install**. It updates itself.\n(Modesty6.asi is the bare mod, for manual installs into your layer's mods folder.)\n"
+      }
+    },
+    {
+      "version": "6.13.1",
+      "released": "2026-12-21",
+      "asset": {
+        "url": "https://github.com/Omar-Raslan-16006931/Modesty6/releases/download/v6.13.1/Modesty6.asi",
+        "sha256": "19013d9ab7705b3b550f9b299b5f1a393d215ed4c474c6a599a47d5d8f0894f0",
+        "size": 483840
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "Modesty6.asi",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "Download **Modesty6Manager.exe**, run it, click **Install**. It updates itself.\n(Modesty6.asi is the bare mod, for manual installs into your layer's mods folder.)\n"
+      }
+    },
+    {
+      "version": "6.13.0",
+      "released": "2026-12-21",
+      "asset": {
+        "url": "https://github.com/Omar-Raslan-16006931/Modesty6/releases/download/v6.13.0/Modesty6.asi",
+        "sha256": "17cc2560e323c5dfab64778916fd0718eab0fb96f7b415f08654b67598793efe",
+        "size": 478720
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "Modesty6.asi",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "Download **Modesty6Manager.exe**, run it, click **Install**. It updates itself.\n(Modesty6.asi is the bare mod, for manual installs into your layer's mods folder.)\n"
+      }
+    },
+    {
+      "version": "6.12.2",
+      "released": "2026-12-21",
+      "asset": {
+        "url": "https://github.com/Omar-Raslan-16006931/Modesty6/releases/download/v6.12.2/Modesty6.asi",
+        "sha256": "98b9c88aa05e574a4f93a47d67ebda071308c68bd389d35a4a74d32d1b395f6e",
+        "size": 475136
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "Modesty6.asi",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "Download **Modesty6Manager.exe**, run it, click **Install**. It updates itself.\n(Modesty6.asi is the bare mod, for manual installs into your layer's mods folder.)\n"
+      }
+    },
+    {
+      "version": "6.12.1",
+      "released": "2026-12-20",
+      "asset": {
+        "url": "https://github.com/Omar-Raslan-16006931/Modesty6/releases/download/v6.12.1/Modesty6.asi",
+        "sha256": "8c521a98cf65513f153433de9dfb45834dcb444d3e0871f3ef3614ad215a8069",
+        "size": 473088
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
       },
       "install": [
         {

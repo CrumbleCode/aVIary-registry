@@ -461,6 +461,39 @@
       "changelog": {
         "en": "For the Xbox Series build v1.0.2.1 (PE timestamp 1794606036).\r\n\r\n**Install / upgrade:** unzip and double-click **install.bat** (close the game first). Enter keeps Kerosene as the menu. On Linux or a Mac, run `sh install.sh` in the unzipped folder. By hand: copy bin/ViceHook.dll, bin/ViceLua.asi, bin/ViceLuau.asi, bin/ViceJS.asi, bin/ViceModSdk.asi and, if you want it, bin/ViceMenu.asi into your layer's mods folder.\r\n\r\n0.29.0 and 0.29.1 were tagged but not released: 0.29.0 had an unsigned ViceLua.asi in its zip, and ViceMenu's self-test failed on 0.29.1 before it went out. Everything in both comes out with 0.29.2.\r\n\r\n**Signed files.** ViceHook.dll, the .asi files and the loader DLLs now carry"
       }
+    },
+    {
+      "version": "0.31.0",
+      "released": "2026-12-23",
+      "asset": {
+        "url": "https://github.com/0x000NULL/vicehook/releases/download/v0.31.0/ViceHook-0.31.0-windows-x64.zip",
+        "sha256": "f28c4b142b94ff1127463a40ebeed7840bb9ad4f5985aed4bb51d05098b0f367",
+        "size": 16602907
+      },
+      "builds": {
+        "darner": "untested",
+        "larpcity": "untested",
+        "victory": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "bin/ViceHook.dll",
+          "to": "{mods}/"
+        },
+        {
+          "from": "bin/ViceMenu.asi",
+          "to": "{mods}/"
+        },
+        {
+          "from": "bin/ViceLua.asi",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "For the Xbox Series build v1.0.2.1 (PE timestamp 1794606036).\n\n**Install / upgrade:** download `ViceHook-0.31.0-windows-x64.zip`, unzip it and double-click **install.bat** (close the game first). If it asks for a menu, Enter picks Kerosene. On Linux or a Mac, run `sh install.sh` in the unzipped folder. By hand: copy bin/ViceHook.dll, bin/ViceLua.asi, bin/ViceLuau.asi, bin/ViceJS.asi, bin/ViceModSdk.asi and, if you want it, bin/ViceMenu.asi into your layer's mods folder.\n\n**ViceHook keeps copies of your saves.** It copies them once each time it starts and keeps the last 10 in `%LOCALAPPDATA%\\ViceHook\\save-backups`. It only reads the save folder. You put a copy back by hand, with the game clos"
+      }
     }
   ]
 }

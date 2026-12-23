@@ -22,8 +22,9 @@
     "nl": "Haal een kluisset bij Yasmani, schakel het alarm uit bij de beveiligings-pc of de alarmkast en boor dan de kluisdeur open."
   },
   "images": [
-    "https://raw.githubusercontent.com/SIEMIPIER/Bank-Heist-Mod/main/images/showcase.gif",
-    "https://raw.githubusercontent.com/SIEMIPIER/Bank-Heist-Mod/main/images/drilling.jpg"
+    "https://raw.githubusercontent.com/SIEMIPIER/Bank-Heist-Mod/main/images/drill_vault.gif",
+    "https://raw.githubusercontent.com/SIEMIPIER/Bank-Heist-Mod/main/images/pickup.gif",
+    "https://raw.githubusercontent.com/SIEMIPIER/Bank-Heist-Mod/main/images/alarm_cctv.gif"
   ],
   "claims": {
     "files": [],
@@ -143,6 +144,33 @@
       "keep_on_update": [],
       "changelog": {
         "en": "Fixes the free-roam stutter reported on GitHub and slims the mod down to what a heist needs.\r\n\r\n### Performance\r\n- No more stutter in free roam: away from the banks and Yasmani's store (75 m) the mod sleeps and only keeps its timers running.\r\n- Game functions are looked up once at load instead of by name every frame (a single name lookup could take 6-58 ms).\r\n- No more world searches. Earlier versions still carried the self-setup from before the banks were mapped and searched for vault doors every 2 seconds near a bank, although all 8 banks are built in. That is gone.\r\n- The HUD no longer creates new tables every frame, so fewer memory clean-up pauses while drilling.\r\n\r\n### Changes\r\n- **Requ"
+      }
+    },
+    {
+      "version": "1.0.4",
+      "released": "2026-12-22",
+      "asset": {
+        "url": "https://github.com/SIEMIPIER/Bank-Heist-Mod/releases/download/v1.0.4/BankHeistMod-1.0.4.zip",
+        "sha256": "c3b00bfa3cf80e806262f10cacef29d1e5e4c276ddc9f70daa558c56124564a2",
+        "size": 801747
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "BankHeistMod-1.0.4/bin/plugins/bhm-alarm-guard.asi",
+          "to": "{exe}/plugins/"
+        },
+        {
+          "from": "BankHeistMod-1.0.4/bin/scripts/**",
+          "to": "{exe}/scripts/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "Fixes from player reports - thanks to everyone who wrote in.\r\n\r\n### Fixes\r\n- **Yasmani now also gets in touch on saves past VCIA Takedown or with the story finished.** Before, the mod only noticed this while a later story mission was open, so finished saves needed a change in the settings file. It now also counts as done once no mission up to VCIA Takedown is open any more (about 30 seconds of free roam).\r\n- **The drill is quieter:** the sound now starts at 50 % (was 100 %).\r\n\r\n### New: settings in VISE's menu (no file editing)\r\nVISE's menu > Extensions & Custom Menus > Bank Heist Mod:\r\n- **Skip the mission check** - Yasmani texts you without waiting for VCIA Takedown.\r\n- **Give me the vault"
       }
     }
   ]

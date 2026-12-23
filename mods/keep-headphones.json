@@ -51,6 +51,28 @@
       "changelog": {
         "en": "The mod no longer syncs the radio station between the vehicle radio and the headphones. Each keeps whatever station it was set to. Everything else is unchanged: headphones stay on when you enter a vehicle, and the vehicle radio stays off while you wear them."
       }
+    },
+    {
+      "version": "1.0.0",
+      "released": "2026-12-17",
+      "asset": {
+        "url": "https://github.com/realdegrees/KeepHeadphones/releases/download/v1.0.0/KeepHeadphones.asi",
+        "sha256": "4c15d4fc565df4b0c3508c0b794e88281fba700e94eb44167ea119234e46aca8",
+        "size": 152576
+      },
+      "builds": {
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "KeepHeadphones.asi",
+          "to": "{exe}/plugins/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "First release.\n\n- Headphones stay on when you get into a vehicle with a radio.\n- You can put them on and take them off while seated.\n- The vehicle radio is off while you wear them and comes on when you take them off.\n\nNeeds Vodka with VISE 0.7.1 or newer, game build 1.0.2.1. Put `KeepHeadphones.asi` in the `plugins` folder next to `vodka.exe`."
+      }
     }
   ]
 }

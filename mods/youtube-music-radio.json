@@ -52,6 +52,75 @@
       "changelog": {
         "en": "**Fixes a \"Missing entry: vi_guard\" error box during updates.**\r\n\r\nUpdating from v0.3.0 or earlier while the game was running could show a RunDLL error box saying `Missing entry: vi_guard` (once, during the switch-over). The old version, still running, started its volume helper on the new file, which no longer has it. This version has a harmless stand-in for that entry, so the box doesn't appear.\r\n\r\nIf you saw the box: click OK, nothing is broken. If YouTube Music was quiet on your PC afterwards, start the game once (it puts the volume back) or raise YouTube Music in Windows' volume mixer.\r\n\r\nOn v0.2.0 or later this arrives by itself at your next game start.\r\n\r\nBuilt on [c4k3ss/GTA-VI-Spotify-Radio](https://github.com/c4k3ss/GTA-VI-Spotify-Radio), which does all the game-side work.\r\n\n\n**Full Changelog**: https://github.com/Fantastic-Dave/GTA-VI-YouTube-Music-Radio/compare/v0.4.1...v0.4.2"
       }
+    },
+    {
+      "version": "0.4.1",
+      "released": "2026-12-20",
+      "asset": {
+        "url": "https://github.com/Fantastic-Dave/GTA-VI-YouTube-Music-Radio/releases/download/v0.4.1/vi_radio.zip",
+        "sha256": "6c4cd124ba2aaf8df64f9842c8bd0cf7868818c003b5e42249036eefcd421c70",
+        "size": 455039
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "vi_radio.asi",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "**A tidy-up release.** Nothing changes in how the station plays; on v0.2.0 or later this arrives by itself at your next game start.\r\n\r\n- The code is now built around the YouTube Music app: the parts that only ever worked with Spotify are gone (reading Spotify's window for the artist list, Spotify's local-file scanner and its background thread, local-file loudness matching, reading Spotify's settings file). About 1,500 lines lighter, one background thread fewer.\r\n- Log messages say YouTube Music throughout.\r\n\r\nBuilt on [c4k3ss/GTA-VI-Spotify-Radio](https://github.com/c4k3ss/GTA-VI-Spotify-Radio), which does all the game-side work.\r\n\n\n**Full Changelog**: https://github.com/Fantastic-Dave/GTA-V"
+      }
+    },
+    {
+      "version": "0.4.0",
+      "released": "2026-12-20",
+      "asset": {
+        "url": "https://github.com/Fantastic-Dave/GTA-VI-YouTube-Music-Radio/releases/download/v0.4.0/vi_radio.zip",
+        "sha256": "7c192511ae28d2cc19843468027c58cdc7ef62a11076242c17cda618504c1740",
+        "size": 482143
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "vi_radio.asi",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "**Easy settings, plus the latest fixes from the original mod.** On v0.2.0 or later this arrives by itself at your next game start; or download `vi_radio.zip` below.\r\n\r\n## Easy settings\r\n\r\nThe first time the game runs with this version, the mod writes a `vi_radio.toml` file next to `vi_radio.asi` listing every setting with a short explanation, each at its default behind a `#`. To change one, open it in Notepad, delete the `#` in front of the setting, change the value, save and restart the game.\r\n\r\nAlready have a `vi_radio.toml`? It's left exactly as it is. Rename or delete it to get the new one with everything listed (then copy your changes back in).\r\n\r\n## From c4k3ss's GTA VI Spotify Radio ("
+      }
+    },
+    {
+      "version": "0.3.0",
+      "released": "2026-12-20",
+      "asset": {
+        "url": "https://github.com/Fantastic-Dave/GTA-VI-YouTube-Music-Radio/releases/download/v0.3.0/vi_radio.zip",
+        "sha256": "7313d992fa3ebf0325426b438819a5a77631069a3264e144d64a2e3d687363fe",
+        "size": 461954
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "vi_radio.asi",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "**No more loud second when you tune in.** If you're on v0.2.0 this arrives by itself at your next game start (or download `vi_radio.zip` below).\r\n\r\n- **Fade-in:** each time you tune to the station the music rises gently from silence over 2 seconds. `fade_in_ms = 3000` in `vi_radio.toml` makes it slower, `0` turns it off.\r\n- **No full-volume blast on the PC:** the YouTube Music app now stays turned down in the Windows volume mixer while it's paused between tune-ins, so starting it again never plays a moment at full volume on your PC speakers while Windows turns it down. Its volume comes back as soon as you play it on the PC yourself, and when the game exits.\r\n- **Leaner:** the station's audio"
+      }
     }
   ]
 }

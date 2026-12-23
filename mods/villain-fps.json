@@ -1,9 +1,9 @@
 {
   "schema": 1,
   "id": "villain-fps",
-  "name": "Villain-FPS",
+  "name": "Villain-FPV",
   "author": "Villain-GH",
-  "homepage": "https://github.com/Villain-GH/Villain-FPS",
+  "homepage": "https://github.com/Villain-GH/Villain-FPV",
   "license": "GPL-3.0",
   "kind": "mod",
   "category": [
@@ -19,19 +19,20 @@
     "nl": "Zet de eerste-persoonsweergave van je launcher uit, anders werkt deze mod niet goed. De First-Person Drive Cam zit er al in. Instellingen: villain_fps.ini in de mods-map."
   },
   "how_to_use": {
-    "en": "Press V (controller: View) until you reach first person. In a car, B + X turns the manual gearbox on.",
-    "nl": "Druk op V (controller: View) tot je in eerste persoon zit. In een auto zet B + X de handbak aan."
+    "en": "Press V (controller: View) until you reach first person. F6 (or hold D-pad down + RB) opens the settings overlay. In a car, B + X turns the manual gearbox on.",
+    "nl": "Druk op V (controller: View) tot je in eerste persoon zit. F6 (of D-pad omlaag + RB vasthouden) opent het instellingenmenu. In een auto zet B + X de handbak aan."
   },
   "images": [
-    "https://raw.githubusercontent.com/Villain-GH/Villain-FPS/main/docs/first-person.jpg",
-    "https://raw.githubusercontent.com/Villain-GH/Villain-FPS/main/docs/speedometer-dial.png",
-    "https://raw.githubusercontent.com/Villain-GH/Villain-FPS/main/docs/speedometer-forza.png",
-    "https://raw.githubusercontent.com/Villain-GH/Villain-FPS/main/docs/speedometer-nfs.png"
+    "https://raw.githubusercontent.com/Villain-GH/Villain-FPV/main/docs/speedometers.gif",
+    "https://raw.githubusercontent.com/Villain-GH/Villain-FPV/main/docs/mirrors-aim-mode.gif",
+    "https://raw.githubusercontent.com/Villain-GH/Villain-FPV/main/docs/sunvisor.gif",
+    "https://raw.githubusercontent.com/Villain-GH/Villain-FPV/main/docs/fov-slider.gif"
   ],
   "claims": {
     "files": [],
     "hotkeys": [
-      "V"
+      "V",
+      "F6"
     ]
   },
   "requires": [],
@@ -40,10 +41,38 @@
   ],
   "versions": [
     {
+      "version": "1.4.3",
+      "released": "2026-12-23",
+      "asset": {
+        "url": "https://github.com/Villain-GH/Villain-FPV/releases/download/v1.4.3/villain_fpv.dll",
+        "sha256": "8a0b5c0a1fe13bf3fcef75d9914eabed6a601f3b40821967ba7da783b754a0d1",
+        "size": 1004544
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "villain_fpv.dll",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [
+        "{mods}/villain_fpv.ini",
+        "{mods}/villain_fps.ini",
+        "{mods}/fp-drivecam.ini",
+        "{mods}/mirrors.ini"
+      ],
+      "changelog": {
+        "en": "## What's New in v1.4.3\n- **Adjust the first-person camera live:** Pick **Adjust Camera Live** in the `VEHICLE` tab (`F6` / hold `D-Pad Down` + `RB`). The menu collapses to a small bar, then **Left Stick** or **WASD / Arrows** moves the camera left/right and up/down, and `LB`/`RB` or `Q`/`E` moves it back/forward. **Right Stick** and **Mouse Look** stay free. `X`/`Backspace` resets, `A`/`B`/`Enter` saves.\n- **New Left/Right camera offset:** Saved per vehicle model in `fp-drivecam.ini` with the existing height and forward values, up to 25 cm each way. Existing settings carry over.\n- **Renamed sliders:** \"This Vehicle Height\" and \"This Vehicle Forward\" are now \"This Vehicle Up/Down\" and \"This Vehicle Forward/Back\", with \"This Vehicle Left/Right\" between them.\n- The camera position needs DriveCam turned on (it is on by default).\n- The live camera adjust mode passes automated tests but is not yet confirmed in game. Please report any problems.\n\n## Install\n\n**Windows (VODKA / Tequila / Jaxe / LARP):**\n1. Download `Villain-FPV-v1.4.3-VODKA-LARP-plugin-windows-x64.zip` (or the bare `villain_fpv.dll`).\n2. Copy `villain_fpv.dll` into your launcher's `mods\\` folder (beside `vodka.exe` / `larp.exe`, or **Mods -> Open folder** in the VODKA launcher). Do **not** replace your launcher `.exe`.\n3. Turn **OFF** your launcher's own First-Person setting (e.g. VODKA `Settings -> Effects & Camera -> First-person view`).\n4. Launch the game. `villain_fpv.ini`, `fp-drivecam.ini` and `villain_fpv.log` appear in `mods\\`. Edits to the `.ini` files apply live.\n\n**Linux (PengVIn):**\n1. Download `Villain-FPV-v1.4.3-PengVIn-linux-x64.tar.gz` (or the bare `villain_fpv.so`).\n2. Copy `villain_fpv.so` into your PengVIn `mods/` folder (or the path in `title.mods` in `config.toml`). Close the game first.\n3. Launch the game. `villain_fpv.ini` and `fp-drivecam.ini` appear beside the `.so`. Edits apply live.\n\nRunning VODKA / LARP under Proton? Use the Windows `villain_fpv.dll`.\n\n**Updating:** drop the new `villain_fpv.dll` / `villain_fpv.so` into `mods/` — Villain-FPV automatically removes any old `villain_fps.dll` / `villain_fps.so` install and migrates `villain_fps.ini` (and PengVIn `state.toml`) to `villain_fpv`.\n\n## Controls\n\n![Villain-FPV Controls Reference](https://raw.githubusercontent.com/Villain-GH/Villain-FPV/v1.4.3/docs/controls.png)\n\n### Park (`P`) Mode (Manual Shifting)\n- Hold **Shift Down** (`X` on gamepad / `]` on keyboard, ~1.2s) while stopped to enter **Park (`P`)** — entering a turned-off car in Manual mode also starts in `P`.\n- While in `P`, the drivetrain is disconnected and the handbrake is locked: the car stays planted on slopes and you can **rev the engine freely without moving**.\n- Tap **Shift Up** (`B` / `[`) to shift into `1st`, or **Shift Down** (`X` / `]`) for Reverse (`R`).\n\n### How to Change Hotkeys\n- **In-game (recommended):** Open the overlay (`F6` or `Hold D-Pad Down + RB`), go to the **HUD** tab, select **Overlay Hotkey** (keyboard or gamepad), click or press `Enter` / `A`, then press the new key or button (`Esc` / `B` unbinds to `off`). **Repair Hotkey** is in **VEHICLE** and **Sunvisor Hotkey** is in **MIRRORS**.\n- **Via `villain_fpv.ini` (live-reloaded every second):** Edit `menu_key` (e.g. `menu_key = F7`, `F8`, `HOME`, `INSERT`, `off`), `menu_button` (e.g. `RB`, `LB`, `Y`, `off`), `repair_key` / `repair_button`, `visor_key` / `visor_button`, or `manual_*` / `manual_key_*` in `mods/villain_fpv.ini`.\n\n> **Mirror reflections note:** Adjustable mirrors steer real-time ray-traced reflections directly, but proper crisp mirror reflections require a launcher that supports full-resolution reflections.\n\n`SHA256SUMS.txt` lists the checksum of every file."
+      }
+    },
+    {
       "version": "1.2.8",
       "released": "2026-12-17",
       "asset": {
-        "url": "https://github.com/Villain-GH/Villain-FPS/releases/download/v1.2.8/villain_fps.dll",
+        "url": "https://github.com/Villain-GH/Villain-FPV/releases/download/v1.2.8/villain_fps.dll",
         "sha256": "f695a560fa73b39be9278d5252cfbeea263881ff296b8640cd34d414f9e719a3",
         "size": 669184
       },
@@ -69,7 +98,7 @@
       "version": "1.2.7",
       "released": "2026-12-16",
       "asset": {
-        "url": "https://github.com/Villain-GH/Villain-FPS/releases/download/v1.2.7/villain_fps.dll",
+        "url": "https://github.com/Villain-GH/Villain-FPV/releases/download/v1.2.7/villain_fps.dll",
         "sha256": "9fc450cebd1f8e725e73317e02bf157de60f27ae09097d86f9c69cf5e08c3504",
         "size": 657920
       },
@@ -95,7 +124,7 @@
       "version": "1.2.6",
       "released": "2026-12-16",
       "asset": {
-        "url": "https://github.com/Villain-GH/Villain-FPS/releases/download/v1.2.6/villain_fps.dll",
+        "url": "https://github.com/Villain-GH/Villain-FPV/releases/download/v1.2.6/villain_fps.dll",
         "sha256": "bd479561879b24003e72b7361dc55beb67cafd2f4d6af7289371d7af9f4b0b17",
         "size": 656384
       },
@@ -121,7 +150,7 @@
       "version": "1.2.5",
       "released": "2026-12-16",
       "asset": {
-        "url": "https://github.com/Villain-GH/Villain-FPS/releases/download/v1.2.5/villain_fps.dll",
+        "url": "https://github.com/Villain-GH/Villain-FPV/releases/download/v1.2.5/villain_fps.dll",
         "sha256": "85d6fbe539eddd27abbe25e6830fe24c7acc30fd3b94adec33bc91244f0cf366",
         "size": 656384
       },
@@ -147,7 +176,7 @@
       "version": "1.2.4",
       "released": "2026-12-16",
       "asset": {
-        "url": "https://github.com/Villain-GH/Villain-FPS/releases/download/v1.2.4/villain_fps.dll",
+        "url": "https://github.com/Villain-GH/Villain-FPV/releases/download/v1.2.4/villain_fps.dll",
         "sha256": "037c1b07087bc751805bf2553ccd09d03300d765381584f6b5c15fb95d7b6f41",
         "size": 653824
       },
@@ -173,7 +202,7 @@
       "version": "1.2.9",
       "released": "2026-12-17",
       "asset": {
-        "url": "https://github.com/Villain-GH/Villain-FPS/releases/download/v1.2.9/villain_fps.dll",
+        "url": "https://github.com/Villain-GH/Villain-FPV/releases/download/v1.2.9/villain_fps.dll",
         "sha256": "3042e2fc6560acb70be93ce376a95163ab51f95b6556b67bbae9f7d48cd87204",
         "size": 692736
       },
@@ -199,7 +228,7 @@
       "version": "1.2.12",
       "released": "2026-12-19",
       "asset": {
-        "url": "https://github.com/Villain-GH/Villain-FPS/releases/download/v1.2.12/villain_fps.dll",
+        "url": "https://github.com/Villain-GH/Villain-FPV/releases/download/v1.2.12/villain_fps.dll",
         "sha256": "3430d8c87ed7eb1950502e3da966ecba3ed981984687d23803f283239fa718ac",
         "size": 644608
       },
@@ -225,7 +254,7 @@
       "version": "1.2.15",
       "released": "2026-12-19",
       "asset": {
-        "url": "https://github.com/Villain-GH/Villain-FPS/releases/download/v1.2.15/villain_fps.dll",
+        "url": "https://github.com/Villain-GH/Villain-FPV/releases/download/v1.2.15/villain_fps.dll",
         "sha256": "0eb9c9a149b23ba2a2a0c13036b6f06c94e8eb3c7a67c18d601a251bd5c8314a",
         "size": 653824
       },
@@ -251,7 +280,7 @@
       "version": "1.2.16",
       "released": "2026-12-19",
       "asset": {
-        "url": "https://github.com/Villain-GH/Villain-FPS/releases/download/v1.2.16/villain_fps.dll",
+        "url": "https://github.com/Villain-GH/Villain-FPV/releases/download/v1.2.16/villain_fps.dll",
         "sha256": "9e242cc528c1113050d39e3d861cd8c0f51a9bd5a9672b98bcbabf704745ec27",
         "size": 653312
       },
