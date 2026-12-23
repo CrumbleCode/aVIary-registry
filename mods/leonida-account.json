@@ -63,6 +63,130 @@
       "changelog": {
         "en": "## Leonida Account 0.4.6\r\n\r\n| | |\r\n|---|---|\r\n| **Version** | 0.4.6 |\r\n| **Game** | GTA VI 1.0.2.1, offline story mode |\r\n| **Tested on** | VODKA port (AmericasLauncher), VISE 0.9.5, Vice Living (latest, with ViceLivingLink), Xbox controller |\r\n| **Needs** | VISE 0.8.0 or newer (0.9.1 or newer recommended) |\r\n\r\n### What's new\r\n- **Safer late payments:** money that went back on your account because the game didn't pay it out is watched for a minute. If the game pays it out late after all, it comes off the account again, so it is never counted twice. It runs in the background; you never wait for it.\r\n- **Safer menu:** the bank closes by itself if the character changes (Jason / Lucia), dies or is being arrested while it is open.\r\n- **Save check:** when a save loads, anything in the account data that can't be read is reported in `vise.log` and kept as it is.\r\n- **QUICK preview:** in QUICK the panel shows what each row would move right now (all cash, all BuckMe, fill pocket, fill BuckMe).\r\n\r\nNo save change: balances and history from earlier versions carry over.\r\n\r\n### Update\r\nReplace `scripts\\leonida_account.luau` with the one in the zip. Your balances carry over.\r\n"
       }
+    },
+    {
+      "version": "0.4.5",
+      "released": "2026-12-20",
+      "asset": {
+        "url": "https://github.com/wnonymoux-rgb/leonida-account/releases/download/0.4.5/Leonida-Account-0.4.5.zip",
+        "sha256": "3cb259496994a0f835b6e10f84ac99c9a3d144d0271acbbaa99c94180f35ff70",
+        "size": 40234
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "scripts/leonida_account.luau",
+          "to": "{exe}/scripts/"
+        },
+        {
+          "from": "scripts/leonida_account/*.png",
+          "to": "{exe}/scripts/leonida_account/"
+        },
+        {
+          "from": "scripts/lib/leonida_list_menu.luau",
+          "to": "{exe}/scripts/lib/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "Fix\r\nACCOUNT TO BUCKME and FILL BUCKME could lose money (0.4.0 to 0.4.4 with VISE 0.9.1). The money left your account but the game sometimes never put it in BuckMe. Fixed: BuckMe is now checked after every move, and money that doesn't show up within a few seconds goes back on your account, with a notice.\r\nPlease update. If you lost money this way, loading a save from before that transaction brings your account back.\r\nUpdate\r\nReplace scripts\\leonida_account.luau with the one in the zip. Your balances carry over."
+      }
+    },
+    {
+      "version": "0.4.4",
+      "released": "2026-12-20",
+      "asset": {
+        "url": "https://github.com/wnonymoux-rgb/leonida-account/releases/download/0.4.4/Leonida-Account-0.4.4.zip",
+        "sha256": "feba4960700e7ad0e28bfeb1da661f67dd7b5c2c95a629eff23b595abe316831",
+        "size": 39773
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "scripts/leonida_account.luau",
+          "to": "{exe}/scripts/"
+        },
+        {
+          "from": "scripts/leonida_account/*.png",
+          "to": "{exe}/scripts/leonida_account/"
+        },
+        {
+          "from": "scripts/lib/leonida_list_menu.luau",
+          "to": "{exe}/scripts/lib/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "## Leonida Account 0.4.4\r\n\r\n| | |\r\n|---|---|\r\n| **Version** | 0.4.4 |\r\n| **Game** | GTA VI 1.0.2.1, offline story mode |\r\n| **Tested on** | VODKA port (AmericasLauncher), VISE 0.9.1, Vice Living 1.13 |\r\n| **Needs** | VISE 0.8.0 or newer (0.9.1 or newer recommended) |\r\n\r\n### What's new\r\n- **Tidier teller menu:** three headings instead of one long list: **QUICK**, **CASH AND BUCKME**, **ACCOUNT**. B goes back one step.\r\n- **QUICK, one press:** DEPOSIT ALL CASH, DEPOSIT ALL BUCKME (leaves $1), FILL POCKET (up to $20,000), FILL BUCKME (up to the limit).\r\n- **Clearer names:** CASH TO ACCOUNT, ACCOUNT TO CASH, BUCKME TO ACCOUNT, ACCOUNT TO BUCKME.\r\n- Shorter pause between lists.\r\n- No save change:"
+      }
+    },
+    {
+      "version": "0.4.1",
+      "released": "2026-12-20",
+      "asset": {
+        "url": "https://github.com/wnonymoux-rgb/leonida-account/releases/download/0.4.1/Leonida-Account-0.4.1.zip",
+        "sha256": "9b3faf00fd1b7e2c34c6320ec074e5934a141dcce6db9369195b971289bbeec4",
+        "size": 37678
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "scripts/leonida_account.luau",
+          "to": "{exe}/scripts/"
+        },
+        {
+          "from": "scripts/leonida_account/*.png",
+          "to": "{exe}/scripts/leonida_account/"
+        },
+        {
+          "from": "scripts/lib/leonida_list_menu.luau",
+          "to": "{exe}/scripts/lib/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "A personal bank account for Jason and Lucia, at the bank teller's counter.\r\n\r\n| | |\r\n|---|---|\r\n| **Version** | 0.4.1 |\r\n| **Game** | GTA VI 1.0.2.1, offline story mode |\r\n| **Tested on** | VODKA port (AmericasLauncher), VISE 0.9.1, Vice Living 1.13, keyboard and Xbox controller |\r\n| **Needs** | VISE 0.8.0 or newer, with its `scripts\\lib` files (0.9.1 or newer recommended) |\r\n| **Works with** | Vice Living 1.13 or newer (optional), Kerosene (not needed) |\r\n\r\n## What's new\r\n- **Stays out of the way during missions and cutscenes:** no [F] BANK ACCOUNT prompt on tellers, and notices wait until it's over.\r\n- **Smaller notices** at the top right (setting `NOTICE_SIZE`). The teller panel keeps its"
+      }
+    },
+    {
+      "version": "0.4.0",
+      "released": "2026-12-20",
+      "asset": {
+        "url": "https://github.com/wnonymoux-rgb/leonida-account/releases/download/0.4.0/Leonida-Account-0.4.0.zip",
+        "sha256": "a99b30bc6d0ce26e24a1e4924a9af387cef29fc943630272957e001c25033996",
+        "size": 37069
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "scripts/leonida_account.luau",
+          "to": "{exe}/scripts/"
+        },
+        {
+          "from": "scripts/leonida_account/*.png",
+          "to": "{exe}/scripts/leonida_account/"
+        },
+        {
+          "from": "scripts/lib/leonida_list_menu.luau",
+          "to": "{exe}/scripts/lib/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "A personal bank account for Jason and Lucia, at the bank teller's counter.\r\n\r\n| | |\r\n|---|---|\r\n| **Version** | 0.4.0 |\r\n| **Game** | GTA VI 1.0.2.1, offline story mode |\r\n| **Tested on** | VODKA port (AmericasLauncher), VISE 0.9.1, Vice Living 1.13, keyboard and Xbox controller |\r\n| **Needs** | VISE 0.8.0 or newer, with its `scripts\\lib` files (0.9.1 or newer recommended) |\r\n| **Works with** | Vice Living 1.13 or newer (optional), Kerosene (not needed) |\r\n\r\n## What's new\r\n- **Vice Living link:** with Vice Living 1.13 or newer, what your pocket cash and BuckMe can't pay for (homes, cars, businesses...) is paid from your account, and business income BuckMe can't hold goes into it. A notice sh"
+      }
     }
   ]
 }

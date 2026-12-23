@@ -205,6 +205,34 @@
       "changelog": {
         "en": "This release is a **convenient packaged build** of what is in the repo, not the only way to use NativeFirstPerson.\n\n> [!NOTE]\r\n> Prefer not to trust a binary? [Clone the source](https://github.com/0xAuro/NativeFirstPerson), run `cargo fetch --locked`, `./.github/scripts/patch-vodka-larp-loader-cpuid.ps1`, and `cargo build --release --locked`, rename `NativeFirstPerson.dll` → `NativeFirstPerson.asi`, and copy `NativeFirstPerson.ini.example` beside it.\n\n## Install\n\n* Download `NativeFirstPerson-v0.4.0.zip` from the assets below and extract `NativeFirstPerson.asi` and `NativeFirstPerson.ini` into the host **`plugins/`** folder (alongside other VISE modules).\n\n## Changelog\n\n### Features\r\n\r\n* add"
       }
+    },
+    {
+      "version": "0.5.0",
+      "released": "2026-12-23",
+      "asset": {
+        "url": "https://github.com/0xAuro/NativeFirstPerson/releases/download/v0.5.0/NativeFirstPerson-v0.5.0.zip",
+        "sha256": "bced8855b6c4fe39db2dd95ae0e47791f1d70d5eec5fd63463fea4f626385b5a",
+        "size": 220239
+      },
+      "builds": {
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "NativeFirstPerson.asi",
+          "to": "{exe}/plugins/"
+        },
+        {
+          "from": "NativeFirstPerson.ini",
+          "to": "{exe}/plugins/"
+        }
+      ],
+      "keep_on_update": [
+        "{exe}/plugins/NativeFirstPerson.ini"
+      ],
+      "changelog": {
+        "en": "This release is a **convenient packaged build** of what is in the repo, not the only way to use NativeFirstPerson.\n\n> [!NOTE]\n> Prefer not to trust a binary? [Clone the source](https://github.com/0xAuro/NativeFirstPerson), run `cargo build --release --locked`, rename `NativeFirstPerson.dll` → `NativeFirstPerson.asi`, and copy `NativeFirstPerson.ini.example` beside it.\n\n## Install\n\n* Download `NativeFirstPerson-v0.5.0.zip` from the assets below and extract `NativeFirstPerson.asi` and `NativeFirstPerson.ini` into the host **`plugins/`** folder (alongside other VISE modules).\n\n## Changelog\n\n### Features\r\n\r\n* support pruning explicitly deprecated keys from NativeFirstPerson.ini ([#51](https://gi"
+      }
     }
   ]
 }

@@ -52,6 +52,94 @@
       "changelog": {
         "en": "You can now also dance near the always-on speakers in shops and on the street."
       }
+    },
+    {
+      "version": "1.2.1",
+      "released": "2026-12-19",
+      "asset": {
+        "url": "https://github.com/realdegrees/GrooveAnywhere/releases/download/v1.2.1/GrooveAnywhere.asi",
+        "sha256": "c60ef4fc045afa85799af0b0e827c5c69ac3ac2d5364ae91c5803d2e3fc132c6",
+        "size": 196096
+      },
+      "builds": {
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "GrooveAnywhere.asi",
+          "to": "{exe}/plugins/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "Fixes the dance action showing up near cars whose radio is switched off. A parked car could keep counting as music after its radio was turned off, so you could dance around it without any music playing. Cars now only count while the game reports their radio as on."
+      }
+    },
+    {
+      "version": "1.2.0",
+      "released": "2026-12-19",
+      "asset": {
+        "url": "https://github.com/realdegrees/GrooveAnywhere/releases/download/v1.2.0/GrooveAnywhere.asi",
+        "sha256": "317a766c8e39542d7d0e9aeaf68134762cec086f7484f3886626cbdc8c67e800",
+        "size": 195584
+      },
+      "builds": {
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "GrooveAnywhere.asi",
+          "to": "{exe}/plugins/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "Dance to car radios. The dance action is now also available near a standing car with its radio on, the same way it is while your headphones are playing.\n\nThe reach follows how loud the music is outside the car: 25 m at full volume, less with a quiet radio, with doors and windows closed, or with the game's music volume turned down.\n\nCars that are driving do not count. To include them, set `include_moving_cars = true` in `GrooveAnywhere.ini`, which the mod creates next to itself on first start.\n\nHeadphone dancing is unchanged."
+      }
+    },
+    {
+      "version": "1.1.0",
+      "released": "2026-12-19",
+      "asset": {
+        "url": "https://github.com/realdegrees/GrooveAnywhere/releases/download/v1.1.0/GrooveAnywhere.asi",
+        "sha256": "81a8cd6aa839ed7f252939ff5b601de8351231869de0e71ce7bfa61a4a35b930",
+        "size": 154112
+      },
+      "builds": {
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "GrooveAnywhere.asi",
+          "to": "{exe}/plugins/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "Headphones only. The game already lets you dance near a playing radio, so the mod's own radio detection is removed to stop it conflicting with that. The dance action is now unlocked whenever your headphones are playing; radio dancing is left to the game. Grapple and weapon input keeps priority over dancing."
+      }
+    },
+    {
+      "version": "1.0.0",
+      "released": "2026-12-18",
+      "asset": {
+        "url": "https://github.com/realdegrees/GrooveAnywhere/releases/download/v1.0.0/GrooveAnywhere.asi",
+        "sha256": "dff8de79d7706e148d5772ddc7e15c7ecc5ee93d34528552ca1c5196a7a7af82",
+        "size": 155136
+      },
+      "builds": {
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "GrooveAnywhere.asi",
+          "to": "{exe}/plugins/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "First release. The dance action is available whenever you have headphones on or stand near a playing radio. Vehicle radios not supported. Grapple and weapon input keeps priority over dancing."
+      }
     }
   ]
 }

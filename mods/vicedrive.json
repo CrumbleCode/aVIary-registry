@@ -61,6 +61,98 @@
       "changelog": {
         "en": "**Full Changelog**: https://github.com/PEVsufferer/ViceDrive/compare/v1.2.1...v1.2.2"
       }
+    },
+    {
+      "version": "1.2.1",
+      "released": "2026-12-13",
+      "asset": {
+        "url": "https://github.com/PEVsufferer/ViceDrive/releases/download/v1.2.1/ViceDrive-v1.2.1-win64.zip",
+        "sha256": "63c71d98d77069f8e9a7d308895abf12cc073c5c51c8993b4268017655ad2159",
+        "size": 589428
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "ViceDrive.asi",
+          "to": "{exe}/plugins/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "## ViceDrive v1.2.1\n\n**Fixed:** installing and restoring the shared script-tick hook now holds the `Local\\ViceSuite_ScriptHook_Lock` mutex (bounded wait), so VImenu, ViceCam and ViceDrive never patch the hook at the same time, whatever order they load in. Ships alongside VImenu, ViceCam and ViceDrive v1.2.1; use all three at the same version.\n\nBuilt from `main` with Release x64 (`/W4 /WX`, 0 warnings), and all unit tests passed. Not yet verified in a running game.\n\nInstall: copy `ViceDrive.asi` into your ASI loader's plugin folder. Verify the download against `SHA256SUMS.txt`.\n\nPart of [ViceSuite](https://github.com/PEVsufferer/ViceSuite).\n\n**Full Changelog**: https://github.com/PEVsufferer/"
+      }
+    },
+    {
+      "version": "1.2.0",
+      "released": "2026-12-13",
+      "asset": {
+        "url": "https://github.com/PEVsufferer/ViceDrive/releases/download/v1.2.0/ViceDrive-v1.2.0-win64.zip",
+        "sha256": "8b5b25523796e7ec7946e3b4e82c199715c78a1e795bd49181083fdb3b979a93",
+        "size": 589060
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "ViceDrive.asi",
+          "to": "{exe}/plugins/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "## ViceDrive v1.2.0\n\n**Automatic live telemetry**, with no INI setup and no other plugin needed. In the supported game build, ViceDrive finds the launcher-mapped game image by its PE fingerprint (ASLR-safe) and hooks the script tick, chaining with VImenu or ViceCam. It reads the following through script natives:\n- in-vehicle state (`[ LIVE ]` / `[ ON FOOT ]`), which also drives Spotify car sync\n- speed (`GET_ENTITY_SPEED` × `speed_scale`)\n- lateral G\n\nGear and RPM are **estimated from speed**: no verified native or offset exists yet.\n\n**`demo_mode=auto` order:**\n1. your `vehicle_ptr_chain` / `pattern`\n2. the native bridge\n3. the demo drive (outside the game only)\n\n**New:** `base_module=@game"
+      }
+    },
+    {
+      "version": "1.1.0",
+      "released": "2026-12-13",
+      "asset": {
+        "url": "https://github.com/PEVsufferer/ViceDrive/releases/download/v1.1.0/ViceDrive-v1.1.0-win64.zip",
+        "sha256": "5080231df21f4a005180630121d5da16beb1d918224103f56632733699150023",
+        "size": 571397
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "ViceDrive.asi",
+          "to": "{exe}/plugins/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "## ViceDrive v1.1.0\n\n**Live vehicle data:** a module-relative pointer chain in `[telemetry]` (`base_module`, `vehicle_ptr_chain`, `in_vehicle_offset`, `speed_is_vec3`, `demo_mode=auto|0|1`) drives speed, RPM, gear and the in-vehicle state.\n- Every read is guarded by `VirtualQuery` checks and SEH, so a bad pointer reads as \"on foot\" instead of crashing.\n- The dash badge shows `LIVE`, `ON FOOT`, `NO SIGNAL` or `DEMO`.\n\n**Spotify in-car radio:** Spotify is the last station, with the `[ SPOTIFY ]` badge and Artist — Title on the dash, the radio panel and the NOW PLAYING banner.\n- It uses Windows media controls, so no API key or login is needed.\n- `[` / `]` skip tracks; `Shift+[` / `Shift+]` chan"
+      }
+    },
+    {
+      "version": "1.0.0",
+      "released": "2026-12-13",
+      "asset": {
+        "url": "https://github.com/PEVsufferer/ViceDrive/releases/download/v1.0.0/ViceDrive-v1.0.0-win64.zip",
+        "sha256": "c9c21ec8566bd27a3fa79caca69e943a321008f18d8fc9030f1ef678ae6210e5",
+        "size": 550610
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "ViceDrive.asi",
+          "to": "{exe}/plugins/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "First release of **ViceDrive**, the sixth [ViceSuite](https://github.com/PEVsufferer/ViceSuite) mod: an in-vehicle digital dash and custom car radio in one DirectX 12 `.asi` plugin.\n\n- **Dash (bottom-left):** digital speedometer (KM/H or MPH), RPM bar with redline, gear, G-force meter, and a 0–100 km/h (0–60 mph) timer. Runs a demo drive until you bind live data in `ViceDrive.ini`.\n- **Radio (`F8`):** six synthwave stream presets plus your own `.mp3/.wav/.ogg/.flac` playlists, with spectrum bars, volume, mute and a now-playing banner. `Shift+F8` hides the dash.\n- Data lives in `%LOCALAPPDATA%\\ViceSuite\\ViceDrive\\`. No extra runtime DLLs.\n\nTested headless at 1920x1080 with VImenu, ViceCam and"
+      }
     }
   ]
 }

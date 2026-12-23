@@ -148,6 +148,29 @@
       "changelog": {
         "en": "**One runtime. Multiple ports.**\r\n\r\nMeritline 1.6.1 introduces the **Meritline Adaptive Runtime (MAR)**, a new architecture designed to make Meritline more adaptable across different PC runtimes.\r\n\r\n### What's New\r\n\r\n- Dynamic runtime discovery and adaptive compatibility validation.\r\n- Reduced dependency on port-specific executable layouts.\r\n- Improved native pause menu integration.\r\n- Adaptive native trophy rendering.\r\n- Independent capability validation.\r\n- Improved runtime diagnostics.\r\n\r\n### Verified Compatibility\r\n\r\nThe same Meritline build has been successfully tested on:\r\n\r\n- LARP\r\n- VODKA\r\n- Clancy\r\n- Goldkuste\r\n\r\nThe native Achievement Hub, trophy icons, controller navigation and vi"
       }
+    },
+    {
+      "version": "1.8.1",
+      "released": "2026-12-22",
+      "asset": {
+        "url": "https://github.com/iamdopamine/Meritline/releases/download/v1.8.1/Achievements.dll",
+        "sha256": "93df5614c835f810275beed791f01b8a5df6479954f24ed4369f67a7d797d3ab",
+        "size": 22478848
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "Achievements.dll",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "## Stability Update\r\n\r\n**A more reliable Achievement Hub experience.**\r\n\r\n### Improvements & Fixes\r\n\r\n- Fixed an issue where the Achievement Hub could appear behind the game window.\r\n- Introduced adaptive window Z-order recovery.\r\n- Improved reliability after Alt+Tab and switching between monitors.\r\n- Preserved native pause-menu integration without permanent always-on-top behavior.\r\n- Removed temporary diagnostic logging.\r\n\r\n### Validation\r\n\r\n- 158/158 automated Windows tests passed.\r\n- Successful Windows x64 release build.\r\n\r\n**Meritline. Every achievement matters.**"
+      }
     }
   ]
 }

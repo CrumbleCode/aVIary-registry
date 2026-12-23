@@ -13,6 +13,7 @@
     "en": "Horseback riding with gaits, 3D tack and reins, and quick travel to the stables.",
     "nl": "Paardrijden met gangen, 3D-zadels en teugels, en snel reizen naar de stallen."
   },
+  "description": {},
   "how_to_use": {
     "en": "Alt+F8 and Alt+F9 take you and your horse to the arena and the ranch stables. See the mod page for all controls.",
     "nl": "Alt+F8 en Alt+F9 brengen je met je paard naar de arena en de stallen van de ranch. Zie de modpagina voor alle toetsen."
@@ -37,9 +38,9 @@
         "size": 43015761
       },
       "builds": {
-        "vodka": "untested",
+        "darner": "untested",
         "larpcity": "untested",
-        "darner": "untested"
+        "vodka": "untested"
       },
       "install": [
         {
@@ -58,6 +59,74 @@
       "keep_on_update": [
         "{mods}/equus_vi.ini"
       ]
+    },
+    {
+      "version": "0.4.1",
+      "released": "2026-12-20",
+      "asset": {
+        "url": "https://git.gtahub.st/minervamagicka/EquusVI/releases/download/v0.4.1/EquusVI-v0.4.1-win64.zip",
+        "sha256": "55381919277956ca2513e7fcbbf8a588c3ba40327acb7af0ead2820a6461aa06",
+        "size": 43011727
+      },
+      "builds": {
+        "darner": "untested",
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "mods/equus_vi.dll",
+          "to": "{mods}/"
+        },
+        {
+          "from": "mods/equus_vi.ini",
+          "to": "{mods}/"
+        },
+        {
+          "from": "mods/equus_vi_tack/*.etack",
+          "to": "{mods}/equus_vi_tack/"
+        }
+      ],
+      "keep_on_update": [
+        "{mods}/equus_vi.ini"
+      ],
+      "changelog": {
+        "en": "### Performance Hotfix (v0.4.1)\n- **Fixed severe unpaused FPS drop (1-2 FPS stall):** Upgraded `win32.rs` memory validation and `FastReader` from a single 4 KB page cache to a 2-tier thread-local region cache (1,024 buckets + 16-slot MRU), eliminating kernel `VirtualQuery` VAD-lock contention against Darner's sparse virtual memory arena.\n- **Throttled on-foot horse proximity scans:** Reduced `PED_POOL` mount-prompt scanning from every tick to `120 ms` (~8 Hz) with cached-entity validation in between.\n- **Improved DLSS Frame Generation pacing:** Increased the D3D12 tack upload ring from 4 to 6 frame slots for smoother coexistence with Streamline DLSS-G."
+      }
+    },
+    {
+      "version": "0.4.0",
+      "released": "2026-12-20",
+      "asset": {
+        "url": "https://git.gtahub.st/minervamagicka/EquusVI/releases/download/v0.4.0/EquusVI-v0.4.0-win64.zip",
+        "sha256": "5c1ebe12e69b6972565054b9ad17ea5c6dec5004f376ec1283b5577f95b4e26c",
+        "size": 43016363
+      },
+      "builds": {
+        "darner": "untested",
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "mods/equus_vi.dll",
+          "to": "{mods}/"
+        },
+        {
+          "from": "mods/equus_vi.ini",
+          "to": "{mods}/"
+        },
+        {
+          "from": "mods/equus_vi_tack/*.etack",
+          "to": "{mods}/equus_vi_tack/"
+        }
+      ],
+      "keep_on_update": [
+        "{mods}/equus_vi.ini"
+      ],
+      "changelog": {
+        "en": "## EquusVI (`EVI`) v0.4.0 — Custom 3D Skinned PBR Tack Kits, Bareback & Dynamic Leather Reins\r\n\r\n### ✨ What's New in v0.4.0\r\n- **5 Live-Switchable 3D Equestrian Tack Kits (`\\` key on foot or mounted):**\r\n  - **`1` — Astride Dressage Kit (Pelham)** *(default)*: Custom deep-seat English dressage saddle, quilted dressage saddlepad, and fitted Pelham double-ring bridle.\r\n  - **`2` — Astride Show-Jumping Kit (Eggbutt)**: Close-contact jumping saddle, contoured jumping pad, fleece hunter halfpad, and fitted Eggbutt snaffle bridle.\r\n  - **`3` — Unbridled L'Aquilla + Tendon Boots**: Luxury L'Aquilla saddle, matching pad & fleece halfpad, anatomic fleece-padded bridle, and **all 4 fitted front & hind"
+      }
     }
   ]
 }

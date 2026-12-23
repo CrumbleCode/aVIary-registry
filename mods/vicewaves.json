@@ -72,6 +72,158 @@
       "changelog": {
         "en": "## ViceWaves v0.7.5 — Mod Mais Robusto\r\n\r\n### Batida do carro\r\n- **A batida não mexe mais no som:** saíram o chiado e a engasgada. Se o rádio do jogo desligar sozinho na pancada, a música do mod continua.\r\n\r\n### Rádios ao vivo\r\n- **Fim do uso de CPU preso** ao trocar de rádio ao vivo.\r\n- **Sem estalos e sem inverter os lados** direito e esquerdo no meio da música.\r\n- **Reconecta sozinha** quando a transmissão reinicia, quando chega um trecho corrompido ou quando a saída de som muda (fone Bluetooth, por exemplo).\r\n\r\n### Correções\r\n- As 4 rádios escolhidas no `F3` não são mais trocadas pelo modo \"Todas\".\r\n- `Delete` dentro da balada para a música até você sair.\r\n- Desligar o mod (`Ctrl+F3`) devolve também o clima do jogo.\r\n- O clima não muda mais de repente no fim de uma missão.\r\n- Capas da roda sempre atualizadas depois do `F11`.\r\n- Erro de digitação em `world_radio.json` ou `clubs.json` não apaga mais suas edições: fica uma cópia `.invalido.bak`.\r\n\r\n### Atualizador\r\n- Nunca troca uma versão mais nova por uma antiga.\r\n- Se algo falhar no meio, a versão anterior volta inteira.\r\n- Se o Google Drive atingir o limite do dia, o download do pack não fica mais estragado.\r\n- Downloads mais rápidos, e o pack de músicas pode ser baixado mesmo com o GitHub fora do ar.\r\n\r\n### Como atualizar\r\n- **Feche o jogo** e dê duplo clique em **`Atualizar_ViceWaves.bat`** (na pasta do VODKA, ao lado do `vodka.exe`).\r\n- O **Pack Completo v0.7.0** de músicas **não mudou** — não precisa baixar de novo!\r\n"
       }
+    },
+    {
+      "version": "0.7.7",
+      "released": "2026-12-23",
+      "asset": {
+        "url": "https://github.com/felizardoneto23-dev/ViceWaves-GTA6/releases/download/v0.7.7/ViceWaves-v0.7.7-windows-x64.zip",
+        "sha256": "1dc077033241c77e9d2c9812a0645717aef035900870336f58b4ef0dec970f20",
+        "size": 16221750
+      },
+      "builds": {
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "ViceWaves-v0.7.7-windows-x64/dist/plugins/vicewaves_audio.asi",
+          "to": "{exe}/plugins/"
+        },
+        {
+          "from": "ViceWaves-v0.7.7-windows-x64/luau/vicewaves.luau",
+          "to": "{exe}/scripts/"
+        },
+        {
+          "from": "ViceWaves-v0.7.7-windows-x64/luau/vicewaves_club_dancers.luau",
+          "to": "{exe}/scripts/"
+        },
+        {
+          "from": "ViceWaves-v0.7.7-windows-x64/luau/lib/vicewaves_bridge.luau",
+          "to": "{exe}/scripts/lib/"
+        },
+        {
+          "from": "ViceWaves-v0.7.7-windows-x64/stations/**",
+          "to": "{exe}/scripts/vicewaves_stations/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "## ViceWaves v0.7.7 — Clima com História, Músicas Conhecidas e Som do Carro\r\n\r\n### Baladas\r\n- **Acabou o corte seco no meio da música:** quando a boate trocava de repertório, a música que estava saindo era derrubada na hora e a nova entrava já pela metade. Agora uma se mistura na outra, e a nova começa do início.\r\n- **As músicas não são mais trocadas aos 2:42:** quase todas tocam até o fim. Só versões muito longas são trocadas antes.\r\n\r\n### Músicas\r\n- **Mais conhecidas, o tempo todo:** elas ficam espalhadas entre as outras. Antes tocavam logo no começo e depois sobrava só o resto.\r\n- **O mod lembra o que você já ouviu,** mesmo depois de fechar o jogo, e começa pelas menos tocadas. Antes ele "
+      }
+    },
+    {
+      "version": "0.7.4",
+      "released": "2026-12-22",
+      "asset": {
+        "url": "https://github.com/felizardoneto23-dev/ViceWaves-GTA6/releases/download/v0.7.4/ViceWaves-v0.7.4-windows-x64.zip",
+        "sha256": "b1a8c6892dadf281379bad94ae5d47719aa8e4f9e6b26340c3454a3bf913e68d",
+        "size": 16174813
+      },
+      "builds": {
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "ViceWaves-v0.7.4-windows-x64/dist/plugins/vicewaves_audio.asi",
+          "to": "{exe}/plugins/"
+        },
+        {
+          "from": "ViceWaves-v0.7.4-windows-x64/luau/vicewaves.luau",
+          "to": "{exe}/scripts/"
+        },
+        {
+          "from": "ViceWaves-v0.7.4-windows-x64/luau/vicewaves_club_dancers.luau",
+          "to": "{exe}/scripts/"
+        },
+        {
+          "from": "ViceWaves-v0.7.4-windows-x64/luau/lib/vicewaves_bridge.luau",
+          "to": "{exe}/scripts/lib/"
+        },
+        {
+          "from": "ViceWaves-v0.7.4-windows-x64/stations/**",
+          "to": "{exe}/scripts/vicewaves_stations/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "## ViceWaves v0.7.4 — Correção dos Cards Vazios no Menu F3\n\n### Correções\n- **Todas as estações aparecendo com capa em todas as páginas do `F3`:** corrigido o bug em que, ao rolar além da 4ª página (por exemplo nas rádios ao vivo a partir da posição 32), alguns ou todos os cards ficavam pretos/vazios. A janela de tiles do plugin (`compute_visible_tile_slots` em `audio-plugin/src/player.rs`) agora acompanha o passo real de **6 colunas (`GRID_COLS = 6`)** da grade com slots estáveis (`pos % 12`).\n- **Carregamento imediato e sem flash de capa antiga:** o script (`luau/vicewaves.luau`) agora prioriza o envio das capas visíveis na página atual, sincroniza a página assim que conecta (`last_sent_sc"
+      }
+    },
+    {
+      "version": "0.7.3",
+      "released": "2026-12-21",
+      "asset": {
+        "url": "https://github.com/felizardoneto23-dev/ViceWaves-GTA6/releases/download/v0.7.3/ViceWaves-v0.7.3-windows-x64.zip",
+        "sha256": "3cbc02fb8b72f5440ec47e04b2c8915de256e95708276b37a66718c66388c59c",
+        "size": 16172456
+      },
+      "builds": {
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "ViceWaves-v0.7.3-windows-x64/dist/plugins/vicewaves_audio.asi",
+          "to": "{exe}/plugins/"
+        },
+        {
+          "from": "ViceWaves-v0.7.3-windows-x64/luau/vicewaves.luau",
+          "to": "{exe}/scripts/"
+        },
+        {
+          "from": "ViceWaves-v0.7.3-windows-x64/luau/vicewaves_club_dancers.luau",
+          "to": "{exe}/scripts/"
+        },
+        {
+          "from": "ViceWaves-v0.7.3-windows-x64/luau/lib/vicewaves_bridge.luau",
+          "to": "{exe}/scripts/lib/"
+        },
+        {
+          "from": "ViceWaves-v0.7.3-windows-x64/stations/**",
+          "to": "{exe}/scripts/vicewaves_stations/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "## ViceWaves v0.7.3 — 29 Rádios Ao Vivo (Latinas, K-Pop, Clássicas & Variedades)\n\n### Novidades\n- **Catálogo expandido de 16 para 29 rádios ao vivo** testadas e verificadas via Radio Browser (`200 OK`, com `fallback_urls` e `radio_browser_uuid`):\n  - **Brasil Pop/Hits:** adicionadas **FM O Dia (100.5)** e **Metropolitana FM (98.5)** (no lugar da Jovem Pan FM), além de **Allzic Bossa Nova**.\n  - **Latinas:** **Latina Reggaeton**, **Latina Salsa** e **Los 40 México**.\n  - **K-Pop & Ásia:** **REYFM #kpop (320k)** e **SBS PopAsia**.\n  - **Clássicas:** **Your Classical Relax** e **WALM 2 Classical HD (320k)**.\n  - **Variedades:** **I Love Chillhop (Lo-Fi 192k)**, **La Grosse Reggae (Dub 192k)**, "
+      }
+    },
+    {
+      "version": "0.7.2",
+      "released": "2026-12-21",
+      "asset": {
+        "url": "https://github.com/felizardoneto23-dev/ViceWaves-GTA6/releases/download/v0.7.2/ViceWaves-v0.7.2-windows-x64.zip",
+        "sha256": "67cd7de2715a01873d525723f0c989a6e72d00d161b52c49c654a8de2b900883",
+        "size": 16169158
+      },
+      "builds": {
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "ViceWaves-v0.7.2-windows-x64/dist/plugins/vicewaves_audio.asi",
+          "to": "{exe}/plugins/"
+        },
+        {
+          "from": "ViceWaves-v0.7.2-windows-x64/luau/vicewaves.luau",
+          "to": "{exe}/scripts/"
+        },
+        {
+          "from": "ViceWaves-v0.7.2-windows-x64/luau/vicewaves_club_dancers.luau",
+          "to": "{exe}/scripts/"
+        },
+        {
+          "from": "ViceWaves-v0.7.2-windows-x64/luau/lib/vicewaves_bridge.luau",
+          "to": "{exe}/scripts/lib/"
+        },
+        {
+          "from": "ViceWaves-v0.7.2-windows-x64/stations/**",
+          "to": "{exe}/scripts/vicewaves_stations/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "# ViceWaves v0.7.2 — Correção Definitiva das Capas na Roda de Rádio\n\n> **Para atualizar sem perder suas músicas:** feche o GTA VI (`vodka.exe`) e dê duplo clique em **`Atualizar_ViceWaves.bat`** (na pasta do jogo, ao lado de `vodka.exe`).\n> **Primeira instalação:** baixe `ViceWaves-v0.7.2-windows-x64.zip`, extraia e rode `Instalar_ViceWaves.bat`.\n\n---\n\n## O que mudou (desde a v0.7.1)\n\n- **Capas sempre corretas em todos os modos da roda (`Q`):** corrigido o bug em que as capas das rádios modificadas desapareciam (exibindo capas originais do jogo / erro `out_of_memory`) ao alternar entre **4 Estações**, **Todas (Modificadas)**, **Original** e **Ao Vivo**.\n- **Atualização *in-place* em 16 vagas"
+      }
     }
   ]
 }

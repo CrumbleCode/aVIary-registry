@@ -59,7 +59,8 @@
       "keep_on_update": [],
       "changelog": {
         "en": "## Crashes now say where they happened\n\n- After a crash, SixM tells the next server you join where in the code it happened: the error number, the part of the game it was in and the calls that led there. Until now a crash report only said that there was one, so most of them could not be fixed.\n- It has no names, files, addresses or anything about you. It is on by default. To turn it off, open the console and enter `mod sixm reports off`. The README lists exactly what is sent.\n\nThis build does not fix crashes by itself. It shows which ones to fix first.\n\nSixM updates itself: leave a server or restart the game to get this build. Servers do not need an update for it."
-      }
+      },
+      "available": false
     },
     {
       "version": "p11.187",
@@ -86,7 +87,8 @@
       "keep_on_update": [],
       "changelog": {
         "en": "## Crash fixes\n\nThe first fixes from the crash reports, all found in the game's own code:\n\n- **The game froze for half a minute and then closed.** SixM could get stuck searching through all of the game's memory. It no longer does that search.\n- **The game closed as players and cars appeared or were moved.** Two parts of the game could give back the same memory. Now only one of them does.\n- **The game closed just after another player's car appeared**, because a car part was not there yet. It is now passed over.\n- **The game closed after a seat change that failed.** Fixed the same way.\n- **Handbrakes, steering and other players' movement could stop working until a restart.** One failed call sw"
-      }
+      },
+      "available": false
     },
     {
       "version": "p11.185",
@@ -113,7 +115,8 @@
       "keep_on_update": [],
       "changelog": {
         "en": "## Far-away players no longer lag seconds behind\n\n- If you play from far away, other players and cars should no longer run seconds behind. A few lost packets made the connection slow itself down to almost nothing. On a simulated 325 ms line, others went from 11 seconds late to 0.4.\n- Chat, hits, spawns and pings no longer get stuck behind old movement. In bad moments they could take 20 seconds.\n- `players` in the console now shows each player's own ping. It used to add your ping to theirs, so 350 looked like 700.\n\nSixM updates itself: leave a server or restart the game to get this build. If you host, update your server too: most of what players receive comes from there. Old and new versions "
-      }
+      },
+      "available": false
     },
     {
       "version": "p11.184",
@@ -140,7 +143,8 @@
       "keep_on_update": [],
       "changelog": {
         "en": "## Switching to free roam or story works on every larp port\n\n- On other larp ports, \"couldn't switch here. Restart the game to play free roam\" kept coming back, even after a restart. Both directions work there now, with nothing extra to install.\n- Your choice is remembered: the next time you start the game, it comes up in the mode you picked last.\n- If you loaded the free-roam mod by hand to get around this, you can take it out again.\n\nSixM updates itself: leave a server or restart the game to get this build. Servers don't need to update for this one.\n"
-      }
+      },
+      "available": false
     },
     {
       "version": "p11.183",
@@ -167,7 +171,8 @@
       "keep_on_update": [],
       "changelog": {
         "en": "## The map\n\n- The list of players on the map stays where you left it. Before, you lost your selection whenever somebody joined or left.\n- Names and chat no longer show on top of the map and the pause menu.\n\n## Fewer crashes\n\n- SixM now holds back new traffic from other players when the game is close to its limit for people. Running past that limit was behind one of the known crashes.\n\n## For people who run a server\n\n- Saving player data no longer holds up your scripts. On a slow disk this showed up as \"[save] took longer than 500 ms\" in the server's log.\n- `IsPauseMenuActive` now works in FiveM scripts.\n- To get the save fix, download the new server from this page and restart it.\n\nSixM updat"
-      }
+      },
+      "available": false
     },
     {
       "version": "p11.190",
@@ -194,7 +199,8 @@
       "keep_on_update": [],
       "changelog": {
         "en": "This one is about seeing the same world as the people you play with: the cars they spawn and the clothes they wear. It also goes after several crashes.\n\n## Cars\n\n- **Cars that other players spawn show up again.** The game allows 100 cars of this kind at once. Every time a player left, a few of their cars stayed behind for good, until there was no room for new ones. Those cars are now given back to the game, and 20 places are always kept free for cars that players drive or spawn.\n- **A car that was refused is asked for again.** Before, SixM tried once and never again, and held up every other car for up to 18 seconds. Now it tries again after 3 seconds. A car that arrives late or broken is rem"
-      }
+      },
+      "available": false
     },
     {
       "version": "p11.193",
@@ -221,7 +227,8 @@
       "keep_on_update": [],
       "changelog": {
         "en": "**SixM build 188**\n\nA small update for one big problem: people couldn't get into busy servers.\n\n**Stuck right now?** Leave the game open. After about a minute it loads the update by itself and tries again.\n\n## Joining\n- **You get into busy servers again.** Joining failed with \"connection lost (protocol: a message of 1416241 bytes)\", over and over. When you join, the server sends your game a list of every car and person in the world. Server programs from before build 185 send it as one big message, and games refused anything over 1 MB. With few players it fitted, with many nobody new got in. That's why it only happened sometimes. Your game now takes up to 12 MB for this one message, so it wor"
-      }
+      },
+      "available": false
     },
     {
       "version": "p11.196",
@@ -248,7 +255,8 @@
       "keep_on_update": [],
       "changelog": {
         "en": "# SixM 191\n\nRaces where everyone gets their car, and chat commands that help you type.\n\n## 🏁 Car races\n- **Everyone gets their car.** On 190 all cars were made on the same spot, so only the first one appeared and the others waited for it to leave. Now every racer has a spot of their own, in two rows.\n- **Your car comes sooner.** It took about ten seconds after joining, because the server waited for your position. Now it makes the car as soon as you're near the start.\n- **The start waits for you.** If somebody isn't in their car yet, the countdown waits up to 20 seconds and the chat says so.\n\n## 💬 Chat commands\n- **Tab finishes what you type:** commands, players, and values like the weather. "
-      }
+      },
+      "available": false
     },
     {
       "version": "p11.197",
@@ -275,7 +283,8 @@
       "keep_on_update": [],
       "changelog": {
         "en": "# SixM 192\n\nA big one: smoother fights and cars, voice you can follow, a launcher for every runner, and a lot more for server owners and script makers. Fifteen people built it.\n\n## 🥊 Fights\n- **Other players' bodies move evenly, and their punches should show.** Bodies used to freeze now and then because their skeletons had no reserve (about 20% of the time in our tests, now under 1%). Their swings are now drawn from their own skeleton. We saw this with test players, not yet between two real people, so please tell us if punches still don't show.\n- **A player you punch no longer locks up on your screen.** After a hit, their body used to stand frozen or stay on the ground and stop following the"
-      }
+      },
+      "available": false
     },
     {
       "version": "p11.198",
@@ -302,7 +311,8 @@
       "keep_on_update": [],
       "changelog": {
         "en": "# SixM 193\r\n\r\n**New players:** download `SixM-Windows-Launcher.zip`, extract it and double-click `launcher.bat`. It finds your runner, installs SixM, starts the game and keeps SixM updated by itself. The mod ZIP is still there for anyone who copies files by hand.\r\n\r\nA big one: less data for everyone, cars that keep all their parts, a radio key, and over twenty new things for script makers. Sixteen people built it. **Servers need 193 too:** from now on a server lets in only its own build, and games switch to it by themselves.\r\n\r\n## 🚗 Cars\r\n- **A car keeps all its parts, not just 64.** A stock Tulip has 155. Copies of cars, late joiners and rejoins used to stop at 64, so some cars looked half-"
-      }
+      },
+      "available": false
     },
     {
       "version": "p11.199",
@@ -329,7 +339,8 @@
       "keep_on_update": [],
       "changelog": {
         "en": "# FasterMP 194\n\nThe first release as FasterMP, and the first a jailbroken PS5 can join. Big desync fixes: cars and bodies show up when they should, far cars stop jumping, there are fewer ghost cars, and servers get new things to do. Eleven people built it. **Servers need 194 too:** a server lets in only its own build.\n\n## 🎮 PS5 (new)\n- **A jailbroken PS5 can join FasterMP servers.** You need a jailbroken PS5 with an ELF loader, your own copy of the game at the exact version the README names, and the in-game payload (Leonida Duo) from the PS5 port's author, which we don't ship. Every release now carries `sixm-bridge-ps5.elf`, built from the same code, so it always matches the servers. Steps: "
-      }
+      },
+      "available": false
     },
     {
       "version": "p11.200",
@@ -356,7 +367,8 @@
       "keep_on_update": [],
       "changelog": {
         "en": "# FasterMP 195\r\n\r\nOur biggest update yet: custom maps and models, server sounds, gestures, voice effects, new admin commands, a pile of scripting tools and about +7 fps online. 85+ pull requests from 13 people built it. **Servers should move to 195 too:** a server with `same_build` (the default) lets in only its own build, and games on an older build update themselves.\r\n\r\n## 🗺️ Maps and custom models\r\n- **Map files:** a server places objects and hides stock parts, the same in every player's game.\r\n- **Whole maps:** up to 32,768 objects per resource (131,072 in a game). Only the ones near you are placed, so a big map stays fast. We tested 60,000 objects over 8.5 km.\r\n- **Your own models (expe"
-      }
+      },
+      "available": false
     },
     {
       "version": "p11.201",
@@ -383,7 +395,8 @@
       "keep_on_update": [],
       "changelog": {
         "en": "## ⬇️ Which file do I download?\n\n**Playing (Windows):** download **`SixM-Windows-Launcher.zip`**, unzip it and run the launcher. It installs FasterMP into your game folder and keeps it updated. Then in game, press **F8** to find a server. That's all most people need.\n\n**Hosting a server:**\n- Windows: **`sixm-server-p11.zip`**, unzip and run `start.bat`\n- Linux: **`sixm-server-linux-x64.tar.gz`**, or the Docker image `ghcr.io/traidy2222/fastermp-server`\n- Guide: [HOSTING.md](https://github.com/traidy2222/FasterMP/blob/main/apps/sixm-server/HOSTING.md)\n\n**Installing by hand instead of the launcher:** `sixm-mod-p11.zip` has both DLLs (`sixm.dll` and `sixm_host.dll`) and where they go.\n\n**PS5 (j"
-      }
+      },
+      "available": false
     },
     {
       "version": "p11.202",
@@ -410,7 +423,8 @@
       "keep_on_update": [],
       "changelog": {
         "en": "## ⬇️ Which file do I download?\r\n\r\n**Playing (Windows):** download **`SixM-Windows-Launcher.zip`**, unzip it and run the launcher. It installs FasterMP into your game folder and keeps it updated. Then in game, press **F8** to find a server. That's all most people need.\r\n\r\n**Hosting a server:**\r\n- Windows: **`sixm-server-p11.zip`**, unzip and run `start.bat`\r\n- Linux: **`sixm-server-linux-x64.tar.gz`**, or the Docker image `ghcr.io/traidy2222/fastermp-server`\r\n- Guide: [HOSTING.md](https://github.com/traidy2222/FasterMP/blob/main/apps/sixm-server/HOSTING.md)\r\n\r\n**Installing by hand instead of the launcher:** `sixm-mod-p11.zip` has both DLLs (`sixm.dll` and `sixm_host.dll`) and where they go.\r"
-      }
+      },
+      "available": false
     },
     {
       "version": "p11.203",
@@ -437,7 +451,8 @@
       "keep_on_update": [],
       "changelog": {
         "en": "## ⬇️ Which file do I download?\r\n\r\n**Playing (Windows):** download **`SixM-Windows-Launcher.zip`**, unzip it and run the launcher. It installs FasterMP into your game folder and keeps it updated. Then in game, press **F8** to find a server. That's all most people need.\r\n\r\n**Hosting a server:**\r\n- Windows: **`sixm-server-p11.zip`**, unzip and run `start.bat`\r\n- Linux: **`sixm-server-linux-x64.tar.gz`**, or the Docker image `ghcr.io/traidy2222/fastermp-server`\r\n- Guide: [HOSTING.md](https://github.com/traidy2222/FasterMP/blob/main/apps/sixm-server/HOSTING.md)\r\n\r\n**Installing by hand instead of the launcher:** `sixm-mod-p11.zip` has both DLLs (`sixm.dll` and `sixm_host.dll`) and where they go.\r"
-      }
+      },
+      "available": false
     }
   ]
 }

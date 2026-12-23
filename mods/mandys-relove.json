@@ -186,6 +186,31 @@
       "changelog": {
         "en": "## What's new\n- **Added:** two switches to keep the game's own names and Lucia's **L** on the map: **Swap Names** and **Mandy's M on the Map**. They are in VISE's menu (F4), under Extensions & Custom Menus > Mandy's RL.\n- **Fixed:** Lucia's ankle monitor stayed on after the story had taken it off.\n- **Fixed:** \"Mandy Default\" could show the picture of another hairstyle in the salon and the mirror.\n- **Fixed:** Lucia could be invisible after removing the mod. Follow the steps in [Removing the mod](https://github.com/Chaneklaus/Mandys-ReLove#removing-the-mod).\n\n## Installation\n1. Back up your saves and close the game.\n2. Download **[Mandys-ReLove-1.3.5.zip](https://github.com/Chaneklaus/Mandys"
       }
+    },
+    {
+      "version": "1.4.0",
+      "released": "2026-12-23",
+      "asset": {
+        "url": "https://github.com/Chaneklaus/Mandys-ReLove/releases/download/v1.4.0/mandy-love.asi",
+        "sha256": "5e19a6b45fd73d382129945ca95cfeb7604f9e3e27eee212efb78dd1e1ccf013",
+        "size": 1700864
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "mandy-love.asi",
+          "to": "{exe}/plugins/"
+        }
+      ],
+      "keep_on_update": [
+        "{exe}/plugins/protagonist-swap.ini"
+      ],
+      "changelog": {
+        "en": "## What's new\n- **Added:** Mandy moves with her own animations: standing, walking, running, stairs, heels, moods, wading and sneaking. You can turn them off with **Mandy's Animations**.\n- **Added:** exercise now shows on Mandy's body. As Lucia trains, Mandy gets abs, muscle and a firmer shape. Without training, her body does not change. You can turn it off with **Training Shows**.\n- **Added:** four more of Mandy's hairstyles in the salon and the mirror: **Curly Bun & Framing**, **Straight Side Ponytail**, **Wavy High Ponytail** and **Messy Ponytail & Bangs**. They are free, and count as long hair.\n- **Added:** Mandy's own make-up, **\"Mandy Default\"**, in the salon and the mirror. Her own lip"
+      }
     }
   ]
 }

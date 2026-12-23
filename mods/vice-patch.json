@@ -140,6 +140,28 @@
       "changelog": {
         "en": "First version of Vice Patch: fixes and small additions for GTA VI on Vodka, in one DLL.\n\n## Install\n\n1. Download `VicePatch.zip`.\n2. Extract it into Vodka's `mods` folder (Vodka launcher: **Mods > Open folder**).\n3. Start the game.\n\nNo installer, no extra folder. To remove it, delete `VicePatch.dll`.\n\n## What is in it\n\n- Exit game: a row at the end of the pause menu, in the game's language, with a confirmation question in the game's style. It works with the D-pad, the stick, the arrow keys and the mouse.\n- Skip start: presses the button on the dark title screen for you, with the pad first and Shift as a fallback.\n- Pad cursor: the mouse pointer stays hidden while a pad is in use and comes ba"
       }
+    },
+    {
+      "version": "1.1.0",
+      "released": "2026-12-22",
+      "asset": {
+        "url": "https://github.com/HexAbyss/vice-patch/releases/download/v1.1.0/VicePatch.zip",
+        "sha256": "c70e620a19d983a1f6780acc093a72e3c3cd848b0c2587a483cd485fb84459bc",
+        "size": 490294
+      },
+      "builds": {
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "VicePatch.dll",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "Vice Patch 1.1.0 adds an option to turn the update check off from inside the game, and makes the Mods and Exit rows work next to other mods that change the same parts of the pause menu.\n\n## What is new\n\n- The Mods page has a new Updates section with a \"Check at startup\" option. When it is off, the mod does not ask for updates at all, and the update page does not appear.\n- Each setting in `hexabyss-update.ini` has a short explanation beside it, and the file is laid out by section.\n- The rows the mod adds to the pause menu work next to other mods that change the same functions of the game, including mods that patch them with a `jmp [rip+0]`. They keep their place when those mods add rows too, "
+      }
     }
   ]
 }

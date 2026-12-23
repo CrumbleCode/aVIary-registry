@@ -13,6 +13,7 @@
     "en": "Subtitles for the police radio of the Cop Scanner phone app (English).",
     "nl": "Ondertitels voor de politieradio van de app Cop Scanner op de telefoon (Engels)."
   },
+  "description": {},
   "how_to_use": {
     "en": "Open the Cop Scanner app on the phone.",
     "nl": "Open de app Cop Scanner op de telefoon."
@@ -60,6 +61,38 @@
       ],
       "changelog": {
         "en": "First public release of **GTA 6 Cop Scanner Subtitles** for **GTA 6 (1.0.2.1)** on **VODKA + VISE 0.9.0**.\n\n### Downloads\n- **English Edition (\\cop-scanner-subtitles-v1.0.0-EN.zip\\):** Live RAM transcript passthrough with clean formatting and English prefixes.\n- **French Edition (\\cop-scanner-subtitles-v1.0.0-FR.zip\\):** 100% French translation covering Dispatch, Commentary & VCPD Helicopter (\\695\\ exact sentences, \\1,742\\ templates, \\91\\ slot groups / \\1,580\\ values).\n\n### Highlights\n- Native bottom subtitle bar via \\ViceHook.dll\\ (\\hudSubtitle\\).\n- Audio-synced timing using per-phrase RAGE \\delay_ms\\ pre-delay.\n- Audibility filter via \\UpdateScannerEmitter\\ (\\ScannerFE\\ vs \\ScannerPos\\) — eliminates phantom subtitles from distant NPC police radios.\n- Official mission/cutscene dialogue always keeps priority.\n- Debug logging disabled by default (\\debug_log = false\\).\n- Standalone C++20 \\.asi\\ plugin depending **only on \\KERNEL32.dll\\**.\n- Multi-language support with custom \\location_rules\\ and translator tools (\\TRANSLATING.md\\).\n\n### Installation\nExtract the 3 files from your chosen archive (\\.asi\\, \\.json\\, \\.ini\\) into \\%LOCALAPPDATA%\\VODKA\\plugins\\."
+      }
+    },
+    {
+      "version": "1.0.1",
+      "released": "2026-12-22",
+      "asset": {
+        "url": "https://github.com/Mbappinho/gta6-cop-scanner-subtitles/releases/download/v1.0.1/cop-scanner-subtitles-v1.0.1-EN.zip",
+        "sha256": "9dc74ebf47175f9eac9391c48f02e420cc29e543823488878fb4bcdcc981cc91",
+        "size": 244479
+      },
+      "builds": {
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "cop-scanner-subtitles.asi",
+          "to": "{exe}/plugins/"
+        },
+        {
+          "from": "cop-scanner-en.json",
+          "to": "{exe}/plugins/"
+        },
+        {
+          "from": "cop-scanner-subtitles.ini",
+          "to": "{exe}/plugins/"
+        }
+      ],
+      "keep_on_update": [
+        "{exe}/plugins/cop-scanner-subtitles.ini"
+      ],
+      "changelog": {
+        "en": "Bugfix and community translation release for **GTA 6 Cop Scanner Subtitles** on **GTA 6 (1.0.2.1)** with **VODKA + VISE 0.9.0**.\n\n### Bug Fix (all editions)\n- Replaced `AUDIO::_IS_ANY_SCRIPTED_CONVERSATION_PLAYING` (`0x6BB86CE0A5ECA795`, which expected a boolean argument and stayed active on ambient/unsubtitled open-world conversations, silently suppressing scanner subtitles) with `ANIMSCENE::_IS_CUTSCENE_PLAYING` (`0x5729033625EDA6F2`) + `hudSubtitleCount()`.\n\n### New Language — Simplified Chinese (`ZH-CN`)\n- Merged PR #1 by @MsorryTang — **100% coverage** (`695` exact sentences, `1,742` templates, `91` slot groups / `1,580` values).\n- Fixed 25 duplicate-preposition location templates (`在`/"
       }
     }
   ]

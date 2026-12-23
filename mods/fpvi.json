@@ -93,6 +93,33 @@
       "changelog": {
         "en": "Three ways to fly: freely, around a race course, or as a kamikaze drone.\n\n![RACE tab](https://raw.githubusercontent.com/abelbrata/fpvi/v1.2.0/docs/media/ui-race.webp)\n<sub>Rendered from the mod's UI code with sample data, not an in-game screenshot.</sub>\n\n**New**\n- **Racing:** nine arenas on the beach, over rooftops, in the mountains, at the airport and more, with laps and saved best times. Six gate shapes, built from the game's own rings\n- **Kamikaze mode:** a charge that goes off on impact, a marked vehicle as the target, and three blast sizes\n- **Turtle mode:** crashed on its back? **T** flips the drone over\n- **K** stops a race or a kamikaze run, and you fly on freely\n- Analog goggles: grain, scan lines and interference, light or strong\n- Camera angle from 0 to 70 degrees, also in flight (Page Up / Page Down, or Ctrl + and Ctrl -)\n- The drone is visible in the chase and line of sight cameras\n- A menu that starts with FLY, RACE and KAMIKAZE, one big start/stop button, and mouse control\n- FPVI can look for new versions and install them from the menu, or by itself if you choose so\n\n**Fixed**\n- Ctrl+Alt shortcuts did nothing while flying. **M** (menu) and **L** (land) now work in flight too\n- Mouse and keyboard no longer move the game while the menu is open\n- The drone preview could show strips of an older picture\n\nThe full list is in the [changelog](https://github.com/abelbrata/fpvi/blob/v1.2.0/CHANGELOG.md).\n\n**Install:** close the game, extract `FPVI-1.2.0.zip` and copy the contents of its `mods` folder into your runner's `mods` folder (the one that contains `ViceHook.dll` v0.27.1). The other files on this page are for the in-game updater. Full steps are in the [README](https://github.com/abelbrata/fpvi#installation).\n**Update from an older version:** do the same and overwrite. Your `fpvi.ini` and radio calibration are kept.\n\nMade for game build 1.0.2.1. If something goes wrong, open an [issue](https://github.com/abelbrata/fpvi/issues) and attach `mods\\FPVI\\fpvi."
       }
+    },
+    {
+      "version": "1.1.0",
+      "released": "2026-12-22",
+      "asset": {
+        "url": "https://github.com/abelbrata/fpvi/releases/download/v1.1.0/FPVI-1.1.0.zip",
+        "sha256": "8f6b12093a9690564e9dc6d39ed3999092e00612978fffef9eda0a277a07ecb0",
+        "size": 4749101
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "mods/FPVI.asi",
+          "to": "{mods}/"
+        },
+        {
+          "from": "mods/FPVI/libfpv.dll",
+          "to": "{mods}/FPVI/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "Pick your drone, see it move with your sticks in the menu, and fly with a clean picture.\n\n![DRONE tab](https://raw.githubusercontent.com/abelbrata/fpvi/v1.1.0/docs/media/ui-drone.webp)\n<sub>Rendered from the mod's UI code with sample data, not an in-game screenshot.</sub>\n\n**New**\n- Seven drones: Tinywhoop 65 mm, 3, 3.5 and 4 inch, 5 inch freestyle and two 5 inch racers\n- A DRONE tab with a 3D preview that follows your sticks\n- Redesigned menu, radio wizard and HUD\n- **H** hides the drone HUD in flight. The game's own minimap and HUD are hidden while flying (game build 1.0.2.1 only, can be turned off in the VIEW tab)\n- Take off and land from the menu\n- Safer switching between the drone and t"
+      }
     }
   ]
 }

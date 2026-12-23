@@ -58,6 +58,122 @@
       "changelog": {
         "en": "This release is a **convenient packaged build** of what is in the repo, not the only way to use NativeQuit.\n\n> [!NOTE]\n> Prefer not to trust a binary? [Clone the source](https://github.com/0xAuro/NativeQuit), run `cargo build --release --locked`, rename `NativeQuit.dll` -> `NativeQuit.asi`, and copy `NativeQuit.ini.example` beside it.\n\n## Install\n\n* Download `NativeQuit-v0.4.0.zip` from the assets below and extract `NativeQuit.asi` and `NativeQuit.ini` into the host **`plugins/`** folder (alongside other VISE modules).\n\n## Changelog\n\n### Features\r\n\r\n* smoother Save & Quit screen with a native-style loading spinner, fade-to-black when quitting without saving, and a clear on-screen notice if auto-save isn't available (keeping the game open so you can choose Quit Without Saving) ([#48](https://github.com/0xAuro/NativeQuit/issues/48)) ([8470647](https://github.com/0xAuro/NativeQuit/commit/8470647ee64b2d7843f1bbad26863f4e57ed15a9))\n\nAnd a special thank you to @JGtm for contributing to this release.\n\n## Integrity\n\nSHA-256 of `NativeQuit.asi` (verify the file you downloaded matches this hash):\n\n```\nfb4f3e7fcc104b74e36c17a91e356676838fff79e6c0cbf9576bb47467262c78\n```\n\n---\n\n_Full history: [CHANGELOG.md](https://github.com/0xAuro/NativeQuit/blob/v0.4.0/CHANGELOG.md)_\n"
       }
+    },
+    {
+      "version": "0.4.1",
+      "released": "2026-12-23",
+      "asset": {
+        "url": "https://github.com/0xAuro/NativeQuit/releases/download/v0.4.1/NativeQuit-v0.4.1.zip",
+        "sha256": "d39fae29f4202e180c39627a5edd7510ce63dbfd46bb935e6b770fcdbc0be664",
+        "size": 230615
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "NativeQuit.asi",
+          "to": "{exe}/plugins/"
+        },
+        {
+          "from": "NativeQuit.ini",
+          "to": "{exe}/plugins/"
+        }
+      ],
+      "keep_on_update": [
+        "{exe}/plugins/NativeQuit.ini"
+      ],
+      "changelog": {
+        "en": "This release is a **convenient packaged build** of what is in the repo, not the only way to use NativeQuit.\n\n> [!NOTE]\n> Prefer not to trust a binary? [Clone the source](https://github.com/0xAuro/NativeQuit), run `cargo build --release --locked`, rename `NativeQuit.dll` -> `NativeQuit.asi`, and copy `NativeQuit.ini.example` beside it.\n\n## Install\n\n* Download `NativeQuit-v0.4.1.zip` from the assets below and extract `NativeQuit.asi` and `NativeQuit.ini` into the host **`plugins/`** folder (alongside other VISE modules).\n\n## Changelog\n\n### Bug Fixes\r\n\r\n* **pause:** keep Quit Game at the top level of the Pause Menu on newer VISE versions that group plugins into a submenu, with automatic fallbac"
+      }
+    },
+    {
+      "version": "0.3.1",
+      "released": "2026-12-22",
+      "asset": {
+        "url": "https://github.com/0xAuro/NativeQuit/releases/download/v0.3.1/NativeQuit-v0.3.1.zip",
+        "sha256": "6581a91f171348917eb5aed6c31c35cbedbf6931c886b932abe04e46af6f59b6",
+        "size": 225482
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "NativeQuit.asi",
+          "to": "{exe}/plugins/"
+        },
+        {
+          "from": "NativeQuit.ini",
+          "to": "{exe}/plugins/"
+        }
+      ],
+      "keep_on_update": [
+        "{exe}/plugins/NativeQuit.ini"
+      ],
+      "changelog": {
+        "en": "This release is a **convenient packaged build** of what is in the repo, not the only way to use NativeQuit.\n\n> [!NOTE]\n> Prefer not to trust a binary? [Clone the source](https://github.com/0xAuro/NativeQuit), run `cargo build --release --locked`, rename `NativeQuit.dll` -> `NativeQuit.asi`, and copy `NativeQuit.ini.example` beside it.\n\n## Install\n\n* Download `NativeQuit-v0.3.1.zip` from the assets below and extract `NativeQuit.asi` and `NativeQuit.ini` into the host **`plugins/`** folder (alongside other VISE modules).\n\n## Changelog\n\n### Bug Fixes\r\n\r\n* **audio:** wait for startup WASAPI session and recover stuck-zero mixer volume ([#45](https://github.com/0xAuro/NativeQuit/issues/45)) ([8c3c"
+      }
+    },
+    {
+      "version": "0.3.0",
+      "released": "2026-12-21",
+      "asset": {
+        "url": "https://github.com/0xAuro/NativeQuit/releases/download/v0.3.0/NativeQuit-v0.3.0.zip",
+        "sha256": "df1f6858af7322aa6cc4a2b61c9c081b8ebacd52b827e0c59b4d7beddd4e8900",
+        "size": 224828
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "NativeQuit.asi",
+          "to": "{exe}/plugins/"
+        },
+        {
+          "from": "NativeQuit.ini",
+          "to": "{exe}/plugins/"
+        }
+      ],
+      "keep_on_update": [
+        "{exe}/plugins/NativeQuit.ini"
+      ],
+      "changelog": {
+        "en": "This release is a **convenient packaged build** of what is in the repo, not the only way to use NativeQuit.\n\n> [!NOTE]\r\n> Prefer not to trust a binary? [Clone the source](https://github.com/0xAuro/NativeQuit), run `cargo build --release --locked`, rename `NativeQuit.dll` -> `NativeQuit.asi`, and copy `NativeQuit.ini.example` beside it.\n\n## Install\n\n* Download `NativeQuit-v0.3.0.zip` from the assets below and extract `NativeQuit.asi` and `NativeQuit.ini` into the host **`plugins/`** folder (alongside other VISE modules).\n\n## Changelog\n\n### Features\r\n\r\n* add fresh-install silent baseline and max unseen feature alert cap ([#39](https://github.com/0xAuro/NativeQuit/issues/39)) ([1f77e6f](https:/"
+      }
+    },
+    {
+      "version": "0.2.4",
+      "released": "2026-12-21",
+      "asset": {
+        "url": "https://github.com/0xAuro/NativeQuit/releases/download/v0.2.4/NativeQuit-v0.2.4.zip",
+        "sha256": "692ce645ff13a26893fb80e149a98adfaf218c2b6c32e23e0b02a330f697f23b",
+        "size": 158508
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "NativeQuit.asi",
+          "to": "{exe}/plugins/"
+        },
+        {
+          "from": "NativeQuit.ini",
+          "to": "{exe}/plugins/"
+        }
+      ],
+      "keep_on_update": [
+        "{exe}/plugins/NativeQuit.ini"
+      ],
+      "changelog": {
+        "en": "This release is a **convenient packaged build** of what is in the repo, not the only way to use NativeQuit.\n\n> [!NOTE]\r\n> Prefer not to trust a binary? [Clone the source](https://github.com/0xAuro/NativeQuit), run `cargo build --release --locked`, rename `NativeQuit.dll` -> `NativeQuit.asi`, and copy `NativeQuit.ini.example` beside it.\n\n## Install\n\n* Download `NativeQuit-v0.2.4.zip` from the assets below and extract `NativeQuit.asi` and `NativeQuit.ini` into the host **`plugins/`** folder (alongside other VISE modules).\n\n## Changelog\n\n### Bug Fixes\r\n\r\n* detect hidden and borderless game windows on quit ([#23](https://github.com/0xAuro/NativeQuit/issues/23)) ([7cee6d1](https://github.com/0xAu"
+      }
     }
   ]
 }

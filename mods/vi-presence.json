@@ -165,6 +165,28 @@
       "changelog": {
         "en": "Money and story progress on your card, an update checker, and verifiable downloads.\n\n- **Money on your card:** add **Cash** (`$1,009`), **Bank** (`Bank $99,097`, both accounts like BuckMe) and **Bag money** (`Bag $480`, only while you carry a bag) to either line. They update live, follow whoever you're playing (Jason and Lucia have their own money) and match the in-game money HUD.\n- **Story progress:** add **Story %** (`45.5% complete`) to show how far you are in the story, from your last save.\n- **Update checker:** the F12 window tells you when a new VI-Presence is out, with a download button. Turn it off under *Options → Update check* (or `CheckUpdates=no`).\n- **Verifiable downloads:** rel"
       }
+    },
+    {
+      "version": "1.6.0",
+      "released": "2026-12-23",
+      "asset": {
+        "url": "https://github.com/IkBrian/VI-Presence/releases/download/v1.6.0/VI-Presence.dll",
+        "sha256": "93d1ee621ffb50c350f198249738d2809c2e1b028fde0c893cddacfe63ac9332",
+        "size": 1990656
+      },
+      "builds": {
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "VI-Presence.dll",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "Three new options for your card, all added by [@Smiiiles](https://github.com/Smiiiles). Thank you!\n\n- **Hide the character picture** ([#2](https://github.com/IkBrian/VI-Presence/pull/2)): under *Options → Character picture* in the F12 window (or `CharacterPicture=no`), the Jason or Lucia picture leaves the corner of the game logo.\n- **Story % without the decimal** ([#3](https://github.com/IkBrian/VI-Presence/pull/3)): show *46% complete* instead of *45.5% complete*. The choice appears under the line in the *Lines* tab while Story % is on it (or `ProgressDecimal=no`).\n- **Build part** ([#4](https://github.com/IkBrian/VI-Presence/pull/4)): add **Build** to a line to show the PC port you play o"
+      }
     }
   ]
 }

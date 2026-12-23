@@ -72,7 +72,8 @@
             "nl": "Start GotTwoApples-server"
           }
         }
-      ]
+      ],
+      "available": false
     },
     {
       "version": "1.0.1",
@@ -116,7 +117,8 @@
       ],
       "changelog": {
         "en": "﻿Patch release of **GotTwoApples** (`v1.0.1`).\n\n> Unofficial fan project, not affiliated with or endorsed by Rockstar Games or Take-Two Interactive. Contains no game files. You must own the game.\n\n## Install / Update\n1. Download `GotTwoApples-1.0.1.zip` and extract it anywhere.\n2. Close the game if running and run `Install GotTwoApples.cmd`. Existing settings, saves, and legacy `TidesTrainer` configs carry over automatically.\n3. Start the game. `Uninstall GotTwoApples.cmd` restores your previous setup.\n\n## What's Changed\n- **Red Hulk highlight:** Added per-item label color support to both Modern and Classic renderers (with contrast adjustment on light selection highlights) and styled the **R"
-      }
+      },
+      "available": false
     },
     {
       "version": "1.0.0",
@@ -160,7 +162,8 @@
       ],
       "changelog": {
         "en": "First public release of **GotTwoApples**: a DirectX 12 trainer menu and experimental free-roam co-op mod for the Xbox game build `1.0.2.1` running on PC under LarpCity. Licensed GPL-3.0-or-later; based on [menyoo-dx12](https://github.com/joeplenty/menyoo-dx12) by joeplenty.\n\n> Unofficial fan project, not affiliated with or endorsed by Rockstar Games or Take-Two Interactive. Contains no game files. You must own the game.\n\n## Install\n1. Download `GotTwoApples-1.0.0.zip` and extract it anywhere.\n2. Run `Install GotTwoApples.cmd`. It finds your LarpCity folder, backs up any `dxgi.dll` it replaces, and moves an older Tide's Trainer install (settings and saves) to `bin\\GotTwoApples\\`.\n3. Start the"
-      }
+      },
+      "available": false
     }
   ]
 }

@@ -53,6 +53,94 @@
       "changelog": {
         "en": "# AllGarages99 v1.0.4 — 修复“我的载具”空卡选中崩溃（0x22FA017）\n\n## 修复\n- 个人车不足 2 辆时，游戏脚本 `gamemodes func_23B642` 会经条件 `0xC95E7E5E` 补一张 `_isEmpty=1` 的“空”占位卡；光标移到它上面时游戏在 `larp-image+0x22FA017` 崩溃（3DM ISSUE-3 同签名）。\n- v1.0.4 在条件求值器 `larp-image+0xFCE80` 上只把这个 hash 强制为 **false**：游戏不再补空卡，“我的载具”从真实个人车直接进入“车库”列表；其它条件 hash 原样传递。\n- 实测（41 行复现档，D:\\Vodka\\data）：进入“飞车兄弟 → 我的载具”，全部车库 chunk 一遍，无报错、无崩溃；用户确认“问题解决”。`crashes.log` 无新记录。\n\n## 包含此前改动\n- v1.0.3：40 → 400 已登记车辆上限（hook `+0x5D19040`，size 表项 `0xC5CAFB2C`），99 行存档读入/自动保存/重读实测通过；已去掉实验性 bypass。\n- v1.0.2 登记崩溃修复、v1.0.1 tower 例外、99 格车位扩展。\n\n## 注意\n- 个人车为 **0 辆** 时，游戏的另一条 fallback 分支仍可能补一张空卡（未在本次报告场景中）；有 1 辆及以上个人车时已不补空卡。\n- 有超过 40 辆已登记车的存档，请始终带着 v1.0.3+ 加载。\n- Build: `AllGarages99.asi` 182,784 B，SHA256 `01799B3D9F3E1ED961DC455FEB546957E8C11E7C01BA492CB1AEA19EF52C4D78`。\n- 详见 `CHANGELOG.md` / `README.md`。"
       }
+    },
+    {
+      "version": "1.0.3",
+      "released": "2026-12-21",
+      "asset": {
+        "url": "https://github.com/psd8p9czyk-lang/AllGarages99/releases/download/v1.0.3/AllGarages99-v1.0.3.zip",
+        "sha256": "cbb3d383d5f6253989ce979d4345ff148a9458373980b35af6606abe4e733ee7",
+        "size": 882331
+      },
+      "builds": {
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "AllGarages99.asi",
+          "to": "{exe}/plugins/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "# AllGarages99 v1.0.3 — 40 → 400 已登记车辆上限；99 行实测通过\n\n## 这版解决什么\n- **真正的 40 辆上限**不是 stored-state 数组，而是游戏启动时建立的“已登记车辆池”：`larp-image+0x5D19040` 读取 size 表项 `0xC5CAFB2C`（=40）并据此分配（容量在 `room+0xC`）。\n- v1.0.3 在启动时把该表项改为 **400**（hook `0x5D19040`，与 ViceGarage 0.3.2 相同机制）；**不再需要 ViceGarage**。\n- 去掉实验性的 `_REMOVE_VEHICLE_CACHED_STATE` 绕过（400 生效后游戏自己的 tracker 能容纳全部车，3 秒对账不再裁车）。\n- stored-state 上限 50 → **120**（99 辆车 + 占位）。\n- 保留 v1.0.2 的登记崩溃修复与 v1.0.1 的 tower 例外；99 格车位扩展不变。\n\n## 实测\n- **41 行** → 读入 / 不裁 / 自动保存 41 行 → 重读仍 41 行（Allander 在内）\n- **99 行**（SaveGarage：99 辆车 + 100 records，97 garage + 2 storage）→ 读入时 stored-state **count=100, cap=141**，无 3 秒掉车 → 自动保存 **vehicles=99, records=100, problem=None** → 重读仍 99 → 再自动"
+      }
+    },
+    {
+      "version": "1.0.2",
+      "released": "2026-12-21",
+      "asset": {
+        "url": "https://github.com/psd8p9czyk-lang/AllGarages99/releases/download/v1.0.2/AllGarages99-v1.0.2.zip",
+        "sha256": "69dfcc38f7d6cb6534145fca0919e9a6ba5a94c9f0267d7b1c6c4e0989751d1e",
+        "size": 878402
+      },
+      "builds": {
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "AllGarages99.asi",
+          "to": "{exe}/plugins/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "﻿# AllGarages99 v1.0.2 — 登记车辆崩溃修复\n\n修好了在车库里 **登记/认领车辆时游戏直接崩溃** 的问题（`0xC0000005`，`larp-image+0x2B241A1`，读 `0x6d7f7fffff`）。\n\n## 崩溃原因\n崩溃前最后一条日志：`chunking garage id=0x6B73F22B with 103 spots`。\n\n崩溃发生在游戏的“最近空位”回调（`kIsNearest = game+0x2B24190`）里。反汇编：\n```\nmov rax, [rcx+8]      ; self+8 是一个 float* 指针（指向最近距离）\nvmovss xmm1, [rax]    ; 读取当前最近距离 ← 在这里崩溃\n```\n旧版 AllGarages99 的 `relay()` 把 `self+8` 当成了 float 变量本身，直接写入 `FLT_MAX`（0x7F7FFFFF），把那个指针低 32 位改成了 `0x7F7FFFFF`，结果指针变成 `0x6d7f7fffff`，游戏下一次读取就访问冲突。\n**只有“登记/认领车辆”这种找最近空位的搜索才会进这个分支**；读档、看列表、普通车辆计数不会，所以之前那些操作一直没崩。\n\n## 修复内容\n- 先读出 `self+8` 里的 `float*`，再通过这个指针写 `FLT_MAX` → 调游戏回调 → 写 `-1.0f`（与 ViceGarage 的 `winNearest` 做法一致），并加 SEH 保护的 `write_float()`。\n- one-spot"
+      }
+    },
+    {
+      "version": "1.0.1",
+      "released": "2026-12-21",
+      "asset": {
+        "url": "https://github.com/psd8p9czyk-lang/AllGarages99/releases/download/v1.0.1/AllGarages99-v1.0.1.zip",
+        "sha256": "63d609e2cc5f680c3e519b57043ab256cc831209f30d0f08fb4416bd9d0f981d",
+        "size": 873964
+      },
+      "builds": {
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "AllGarages99.asi",
+          "to": "{exe}/plugins/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "﻿# AllGarages99 v1.0.1 — 第五章读档崩溃修复\n\n用 Issue #1 报告人的存档（data.rar）复现并修复了读档/第五章过场崩溃。\n\n## 修复内容\n- **第五章/读档崩溃 \u0000x80000003 at larp-image+0x2B2258F**：用报告人存档 A/B 实测，关闭插件可正常进游戏；开启插件读档 3–5 秒后崩溃，栈与报告人 crashes.log 一致。根因是 tower 场景 place 行 \u0000xE8E19F36（由车库 id \u0000x01C675FB 查找，原版 21 点）被扩成 114 点后，游戏一个未 hook 的直接扫描函数（\u0000x2B243D0 → \u0000x2B224D0）触发断言。现在保留该 tower 行原版 21 点（这座塔楼车库维持原版 6 车位），其余 24/27 行照常扩成 99；未扩行的 point 数组改为插件自有缓冲。实测同一份存档可正常进游戏并稳定运行。\n- **items/prices 行数不再写死 27114/26696**：修复升级 VISE 0.9（ViceHook 0x0F00）或其它商店/车库模组改变行数后“只显示 99 车位、叫新车旧车不消失、登记不了、日志没有 all base garage layouts expanded to 99 spots”的分支；未就绪时每 5 秒打印 \tables not ready: items(global=.. rows=.. count=..) prices(...)。\n- 最近空位回调 kIsNearest (0x2B24190) 特殊处理；places"
+      }
+    },
+    {
+      "version": "1.0.0",
+      "released": "2026-12-17",
+      "asset": {
+        "url": "https://github.com/psd8p9czyk-lang/AllGarages99/releases/download/v1.0.0/AllGarages99-v1.0.0.zip",
+        "sha256": "5be6e3479a1670f06abb46e37134baef29eb1db0bebb71df6d940c5cc5993ed9",
+        "size": 108391
+      },
+      "builds": {
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "AllGarages99.asi",
+          "to": "{exe}/plugins/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "﻿AllGarages99 v1.0.0 — one-click capacity extension for VISE-based PC runners.\n\n**What it does**\n- Expands every base garage to **99 spots**.\n- Tested stored-capacity counter: 9 → 695; registration unlocked and one vehicle registered successfully.\n- No menu, no hotkey, no config: install and load a save.\n\n**Requirements**\n- Windows 10/11 x64\n- VODKA 0.7.7 + VISE 0.6.0 or newer (ViceHook compatibility bridge present)\n- A runner `plugins\\` folder\n\n**Install**\n1. Fully exit the game.\n2. Download the zip below and extract it to a normal folder.\n3. Double-click `Install.bat` — it finds the runner automatically (or lets you choose the root folder).\n4. Launch, load a save, then run `Check.bat` or r"
+      }
     }
   ]
 }

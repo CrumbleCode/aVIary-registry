@@ -50,6 +50,29 @@
       "changelog": {
         "en": "**Fixes the presence staying on \"Loading\"** when your in-game date is in January (#1).\r\n\r\nThe game counts its months from 0, so January is month 0. v0.4.0 only took months 1 to 12, so in January it never accepted the game's clock and never got past \"Loading\". It now takes 0 to 11. Thanks to @SNAIDYx for the report and the full log.\r\n\r\n## Update\r\n\r\n- **With `auto_update = on` (the default):** v0.4.0 downloads this version by itself at the next game start, and it loads at the start after that.\r\n- **By hand:** download `vi_rpc.zip`, check it against `SHA256SUMS.txt`, close the game, and replace `vi_rpc.asi` in your `mods` (or .asi loader plugin) folder.\r\n\r\nNothing else changed. The old app (`vi-rpc.exe`) is still attached for 0.3.x copies, unchanged at 0.4.0.\r\n\r\n## Testing and compatibility\r\n\r\nv0.4.0 is tested by us on Windows 11 with VODKA 0.8.1, on the Xbox Series game build 1.0.2.1. This fix changes that one check and is covered by unit tests. We have no January save to try it in game. Something wrong? [Open an issue](https://github.com/c4k3ss/GTA-VI-RPC/issues) with your `vi_rpc.log` (next to `vi_rpc.asi`).\r\n\r\nAlso by me: [GTA VI Spotify Radio](https://github.com/c4k3ss/GTA-VI-Spotify-Radio), a Spotify station on the game's radio wheel.\r\n"
       }
+    },
+    {
+      "version": "0.4.0",
+      "released": "2026-12-18",
+      "asset": {
+        "url": "https://github.com/c4k3ss/GTA-VI-RPC/releases/download/v0.4.0/vi_rpc.zip",
+        "sha256": "9de7f507f698c53bcf20f1f0f800905b4508553ec1acd2a3e12b84ba7e4ad398",
+        "size": 268441
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "vi_rpc.asi",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "**GTA VI RPC is now a game mod.** From v0.4.0 it runs inside the game as one .asi file, `vi_rpc.asi`, instead of a separate app, and it shows where you are: the area and city, the building you're in and the street you're on, next to the in-game time.\r\n\r\n## New\r\n\r\n- **Place names**: \"Exploring Bayside, Vice City\" with \"NE 14th St · 7:42 PM\" under it, or \"In VC Heights Apts, Bayside\" inside. The names are read from the game while it runs.\r\n- **Runs inside the game**: loaded from your runtime's `mods` folder or through an .asi loader such as VISE, so there's nothing to start next to the game.\r\n- **Updates itself**: `auto_update` and `auto_update_rc` in a `vi_rpc.toml` next to it choose how (see"
+      }
     }
   ]
 }

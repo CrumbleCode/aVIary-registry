@@ -126,6 +126,29 @@
       "changelog": {
         "en": "**LPDFR 0.3.0** is a big one: a remade in-game UI, voice commands, backup that shows up fast and fights, and police cars that look exactly like the real VCPD ones, light bar and all.\n\nDownload **`LPDFR-0.3.0.zip`** (or just `LPDFR.asi`) and drop `LPDFR.asi` next to `ViceHook.dll`. New to LPDFR? Read the [README](https://github.com/LPDFRMOD/LPDFR#readme); everything in depth is in the new [Wiki](https://github.com/LPDFRMOD/LPDFR/blob/master/docs/wiki/Home.md).\n\n## 🖥️ A remade in-game UI\n- **Name plates** over the people you deal with: name, a coloured tag (SUSPECT, HOSTILE, FLEEING, VICTIM, OFFICER, CUSTODY), their status and the button to talk to them.\n- **Find the people on your call:** eve"
       }
+    },
+    {
+      "version": "0.9.5",
+      "released": "2026-12-23",
+      "asset": {
+        "url": "https://github.com/LPDFRMOD/LPDFR/releases/download/v0.9.5/LPDFR-0.9.5.zip",
+        "sha256": "bb9ae1f785511045eb3e9f56e21490478906271fd170a191dfcf87668a944663",
+        "size": 1758086
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "LPDFR.asi",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "## LPDFR 0.9.5\n\nThe biggest update so far.\n\n### Calls you investigate\n- **78 stories across 35 calls.** Talk to everyone there, look them over, search the scene and have dispatch ring the caller back. What you've been told and found goes in your **case notes**, and can give you grounds for an arrest or a citation.\n\n### Traffic stops\n- **Loudspeaker.** Tell a driver to **move to a safer place**, **pull a little further ahead** or **stop right there**, from your police car or on foot, in the menu or by voice.\n- A driver you've cited or warned takes a moment before pulling out.\n\n### Backup, EMS, tow and the rest\n- Units **drive to you off the road**, between the trees, and leave the same way. I"
+      }
     }
   ]
 }

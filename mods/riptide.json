@@ -415,6 +415,33 @@
       "changelog": {
         "en": "**Laser eyes of Riptide's own, and they blow up cars and people, near or far.**\n\n- The laser eyes (d-pad up, or B) are Riptide's own now and no longer need the Superpowers mod. The beams are drawn inside\n  the game's picture: white-hot with a red edge, by day and by night, hidden by whatever is in front of them. They need\n  DLSS on in your launcher.\n- Hold to fire, on foot or in flight. In flight the camera moves to the side, so you see what you aim at (Side Camera In\n  Flight turns that off), and your head turns to the aim.\n- They leave a glowing line on walls and ground that cools to a dark burn, throw sparks, light up what is round them, and\n  have a sound of their own.\n- Cars explode aft"
       }
+    },
+    {
+      "version": "1.22.0",
+      "released": "2026-12-23",
+      "asset": {
+        "url": "https://github.com/Dev-gu/Riptide/releases/download/v1.22.0/Riptide-1.22.0-darner.zip",
+        "sha256": "50de71ba824d7fc7ab17a5c41d659252269fc0a5068475fad19cb246d656819e",
+        "size": 21004408
+      },
+      "builds": {
+        "darner": "untested",
+        "larpcity": "untested"
+      },
+      "install": [
+        {
+          "from": "mods/Riptide.asi",
+          "to": "{mods}/"
+        },
+        {
+          "from": "mods/Riptide/**",
+          "to": "{mods}/Riptide/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "**All new sounds, a steady grip on falling planes, and opening the menu never makes you fly.**\n\n- **New sounds** for landings, walls, punches, cars, glass, blasts, take-off and flight, mixed from real recordings. Most have several takes, so they don't sound the same every time. The recordings are public domain (CC0) and listed in [SOURCES.txt](https://github.com/Dev-gu/Riptide/blob/main/src/sounds/SOURCES.txt).\n- **Falling planes and helicopters:** when you hold on to one that has blown up, you no longer shake or slide off it. It still falls by the game's own physics, and the camera stays steady.\n- **Hold on until it hits:** you now stay on a falling plane until it really hits the ground, a "
+      }
     }
   ]
 }

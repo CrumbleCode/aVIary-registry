@@ -207,6 +207,34 @@
       "changelog": {
         "en": "For GTA VI build 1.0.2.1 (Xbox Series) with ViceHook. Developed on vodka.\n\n![The wheel with no background over a red supercar under palm trees at Vice Beach](https://raw.githubusercontent.com/qub3d2/gta6-radio-wheel/ff48e925cc7169ae268f4c94c1c9fc646f38233b/docs/images/wheel.jpg)\n\n**New**\n- **Wheel background:** a see-through shape behind the wheel, so logos and text read on any scene. Its color, opacity, size and border are settings, and it can be turned off.\n- **Wheel shapes:** a circle, a rounded square, or a square with a station in each corner.\n- **Station spacing and logo size**, each on its own.\n- **Same as Station:** every color setting can follow the selected station's own color: tex"
       }
+    },
+    {
+      "version": "0.12.1",
+      "released": "2026-12-23",
+      "asset": {
+        "url": "https://github.com/qub3d2/gta6-radio-wheel/releases/download/v0.12.1/RadioWheel-v0.12.1.zip",
+        "sha256": "18b840fd67e28b40c4961a84e483414c465d47de89cfc66260f69017e2887d51",
+        "size": 331423
+      },
+      "builds": {
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "mods/RadioWheel.asi",
+          "to": "{mods}/"
+        },
+        {
+          "from": "mods/RadioWheel/**",
+          "to": "{mods}/RadioWheel/"
+        }
+      ],
+      "keep_on_update": [
+        "{mods}/RadioWheel.ini"
+      ],
+      "changelog": {
+        "en": "For GTA VI build 1.0.2.1 (Xbox Series) with ViceHook. Developed on vodka.\n\n![The cover of the song that's playing on the wheel, with the ring in its color](https://raw.githubusercontent.com/qub3d2/gta6-radio-wheel/3883158dbb7c327f13680f1a8742e07345f2d027/docs/images/album-cover.jpg)\n\n![The same with black and white logos, on foot](https://raw.githubusercontent.com/qub3d2/gta6-radio-wheel/3883158dbb7c327f13680f1a8742e07345f2d027/docs/images/album-cover-black-and-white.jpg)\n\n**New: Spotify on the wheel**\n- **Works with [GTA VI Spotify Radio](https://github.com/c4k3ss/GTA-VI-Spotify-Radio)** by c4k3ss: its Spotify station is on the ring with its own icon, the song and the artists.\n- **Album cov"
+      }
     }
   ]
 }

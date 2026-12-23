@@ -18,7 +18,9 @@
     "en": "Open the save or load menu and switch pages. The number of pages is set in MoreSaveSlots.ini in the game's data folder.",
     "nl": "Open het opslaan- of laadmenu en wissel van pagina. Het aantal pagina's staat in MoreSaveSlots.ini in de datamap van het spel."
   },
-  "images": [],
+  "images": [
+    "https://raw.githubusercontent.com/PorlocK-BR/More-Save-Slots/main/media/More-Save-Slots.gif"
+  ],
   "claims": {
     "files": [],
     "hotkeys": []

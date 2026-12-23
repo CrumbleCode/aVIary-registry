@@ -60,6 +60,64 @@
       "changelog": {
         "en": "- **New: more hats, masks and glasses in the trunk.** The game holds 3 of each, now you choose: from 3 to 30 (10 by default), with `trunk_accessories` in `plugins\\trunk_outfits.txt`.\n- Updating: your settings file is kept, and the new line is added to it the first time you start the game.\n- Outfits work as before.\n- Tested in game on LMB with 8 hats, 8 masks and 10 glasses, still there after a save and a full restart. Not tested on VODKA yet.\n- Before lowering the number or removing the mod, take the extra hats, masks and glasses out of the trunk.\n\nTo update: close the game, extract the zip and run `Install.cmd`, or copy the files by hand (see README). Needs GTA VI v1.0.2.1 with VISE.\n\nThe zip contains no game files. Source code is in this repository (MIT).\n\nSHA-256 of `Extended-Trunk-Outfits-1.1.0.zip`: `a440c59bd45fea4f607ecefebd350c389786a09c764de0f0cf3f9934e01fd44e`\n"
       }
+    },
+    {
+      "version": "1.0.1",
+      "released": "2026-12-22",
+      "asset": {
+        "url": "https://github.com/Vausito/extended-trunk-outfits/releases/download/v1.0.1/Extended-Trunk-Outfits-1.0.1.zip",
+        "sha256": "94ed8ba0faf531256381983f8e7584cc93310f61a197964462f7de36cdce3250",
+        "size": 110697
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "Extended-Trunk-Outfits/plugins/trunk_outfits.asi",
+          "to": "{exe}/plugins/"
+        },
+        {
+          "from": "Extended-Trunk-Outfits/plugins/trunk_outfits.txt",
+          "to": "{exe}/plugins/"
+        }
+      ],
+      "keep_on_update": [
+        "{exe}/plugins/trunk_outfits.txt"
+      ],
+      "changelog": {
+        "en": "- Fixed: the plugin scanned the game's memory every second and read too far, which filled the LMB / VODKA log with 0xc0000005 errors and could cause stutter.\n- Fixed: the limit could go back to 5 if the game reloaded its script somewhere else in memory.\n- Your setting and your save are kept.\n- This version passed my tests outside the game, but I have not tested it in game yet. Please report any problem, with your trunk_outfits.log.\n\nTo update: close the game, extract the zip and run `Install.cmd`, or copy the files by hand (see README). Needs GTA VI v1.0.2.1 with VISE.\n\nThe zip contains no game files. Source code is in this repository (MIT).\n\nSHA-256 of `Extended-Trunk-Outfits-1.0.1.zip`: `9"
+      }
+    },
+    {
+      "version": "1.0.0",
+      "released": "2026-12-21",
+      "asset": {
+        "url": "https://github.com/Vausito/extended-trunk-outfits/releases/download/v1.0.0/Extended-Trunk-Outfits-1.0.0.zip",
+        "sha256": "56290633834474a002229ca3b0b991bd99596b773d68a23403a7162c281617da",
+        "size": 108835
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "Extended-Trunk-Outfits/plugins/trunk_outfits.asi",
+          "to": "{exe}/plugins/"
+        },
+        {
+          "from": "Extended-Trunk-Outfits/plugins/trunk_outfits.txt",
+          "to": "{exe}/plugins/"
+        }
+      ],
+      "keep_on_update": [
+        "{exe}/plugins/trunk_outfits.txt"
+      ],
+      "changelog": {
+        "en": "Store more than 5 outfits in your vehicle trunk: from 5 to 200 (10 by default), set in `plugins\\trunk_outfits.txt`.\n\n- Works with existing saves; extra outfits are kept after save/load.\n- Everything happens in memory: no game file is modified, no game files in the download.\n- Needs GTA VI v1.0.2.1 with VISE (LMB, VODKA, ...). Tested in game on LMB and VODKA.\n\nExtract the zip and run `Install.cmd`, or copy the `plugins` folder by hand (see README).\n\nSHA-256 of `Extended-Trunk-Outfits-1.0.0.zip`: `56290633834474a002229ca3b0b991bd99596b773d68a23403a7162c281617da`\n"
+      }
     }
   ]
 }

@@ -120,6 +120,35 @@
       "changelog": {
         "en": "## What's New in LeonidaFPV v1.1.1\n\n### Fixed\n- **Darner runner compatibility (loader/src/lib.rs):** Fixed LeonidaFPV.dll exiting early with \no supported game file on the command line on Darner when darner.exe launches without passing the game .exe as a CLI argument. The loader now falls back to zrox_patch::find::find_local(), matching any .exe beside the runner or in the working directory by PE header timestamp and full build 1.0.2.1 signature regardless of filename.\n\n### Changed\n- **Both F-Keys and top-row 1–5 work simultaneously by default (mod/src/lib.rs):** Kept F-Keys (F2/F3/F1/R/F12) as the default preset while also enabling top-row 1 (Fly / Park), 2 (Mod Menu), 3 (Flip / Save Spot), "
       }
+    },
+    {
+      "version": "1.2.0",
+      "released": "2026-12-22",
+      "asset": {
+        "url": "https://github.com/0x-denzel/LeonidaFPV/releases/download/v1.2.0/LeonidaFPV-v1.2.0.zip",
+        "sha256": "ab941a978efb33c48b638fa0a2cbb707acc29509745a39ecf07732e27b217603",
+        "size": 38761231
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "Larp/mods/LeonidaFPV.dll",
+          "to": "{mods}/"
+        },
+        {
+          "from": "Larp/mods/LeonidaFPV/**",
+          "to": "{mods}/LeonidaFPV/"
+        }
+      ],
+      "keep_on_update": [
+        "{mods}/LeonidaFPV/mods/leonida_fpv.toml"
+      ],
+      "changelog": {
+        "en": "## What's new in LeonidaFPV v1.2.0\n\n- **Camera mode:** a third flight mode that flies a DJI Mavic 3. It keeps the picture level, and it brakes and holds its place when you let go of the sticks. Pick Cine, Normal or Sport speed. Choose it in `F12 → FLY → Flight mode`.\n- **Swap drones in the air:** your drone becomes the Mavic for Camera mode, and your own comes back for Angle or Acro. It holds its place until you take over with the throttle.\n- **Video recording:** `V` saves an MP4 with the game's sound, with or without the OSD. Resolution, frame rate, bitrate and folder are in `FLY → Recording settings`.\n- **The game's drone races:** fly them with your own quad, rates and radio.\n- **LED light"
+      }
     }
   ]
 }

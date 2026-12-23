@@ -67,6 +67,80 @@
       "changelog": {
         "en": "- Fixed: the plugin scanned the game's memory every second and read too far, which filled the LMB / VODKA log with 0xc0000005 errors and could cause stutter.\n- Fixed: \"Current hair is too short\" could come back if the game reloaded its script somewhere else in memory.\n- Corrected the description: the game only remembers the style you are wearing, so styles bought before installing the mod have to be bought once more.\n- This version passed my tests outside the game, but I have not tested it in game yet. Please report any problem, with your mirror.log.\n\nTo update: close the game, extract the zip and run `Install.cmd`, or copy the files by hand (see README). Needs GTA VI v1.0.2.1 with VISE.\n\nThe zip contains no game files. Source code is in this repository (MIT).\n\nSHA-256 of `Mirror-Styles-1.0.1.zip`: `f0374fc7fe30b92edad7eb8a16b046a07519af174bfd227167567162e948ccab`\n"
       }
+    },
+    {
+      "version": "1.0.2",
+      "released": "2026-12-22",
+      "asset": {
+        "url": "https://github.com/Vausito/mirror-styles/releases/download/v1.0.2/Mirror-Styles-1.0.2.zip",
+        "sha256": "dc6a423321be3ecb5e25116e03c74fe1cad05627abf92143aec644ef06e2d12a",
+        "size": 142445
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "Mirror-Styles/plugins/mirror.asi",
+          "to": "{exe}/plugins/"
+        },
+        {
+          "from": "Mirror-Styles/plugins/mirror.txt",
+          "to": "{exe}/plugins/"
+        },
+        {
+          "from": "Mirror-Styles/scripts/mirror_tracker.luau",
+          "to": "{exe}/scripts/"
+        },
+        {
+          "from": "Mirror-Styles/scripts/lib/mirror_candidates.luau",
+          "to": "{exe}/scripts/lib/"
+        }
+      ],
+      "keep_on_update": [
+        "{exe}/plugins/mirror.txt"
+      ],
+      "changelog": {
+        "en": "- Fixed: with Wardrobe Studio (and other mods that load their own shop catalog), the styles you bought could be missing from the mirror, or show up without being applied. The mod now uses the shop and price catalogs the game is really using.\n- The mod no longer searches the whole memory for the catalogs.\n- If another mod adds its own styles to the mirror, both are kept.\n- Making a style free at the mirror no longer changes the price of styles added to the shops by other mods.\n\nTested in game with Wardrobe Studio 1.0.8 and VISE 0.9.7.\n\nTo update: close the game, extract the zip and run `Install.cmd`, or copy the files by hand (see README). Your saved styles are kept. Needs GTA VI v1.0.2.1 wit"
+      }
+    },
+    {
+      "version": "1.0.0",
+      "released": "2026-12-21",
+      "asset": {
+        "url": "https://github.com/Vausito/mirror-styles/releases/download/v1.0.0/Mirror-Styles-1.0.0.zip",
+        "sha256": "b43f3a5a24698911e43297241fd4397f16daf61e004fb4d92742899a191557c5",
+        "size": 137738
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "Mirror-Styles/plugins/mirror.asi",
+          "to": "{exe}/plugins/"
+        },
+        {
+          "from": "Mirror-Styles/plugins/mirror.txt",
+          "to": "{exe}/plugins/"
+        },
+        {
+          "from": "Mirror-Styles/scripts/mirror_tracker.luau",
+          "to": "{exe}/scripts/"
+        },
+        {
+          "from": "Mirror-Styles/scripts/lib/mirror_candidates.luau",
+          "to": "{exe}/scripts/lib/"
+        }
+      ],
+      "keep_on_update": [
+        "{exe}/plugins/mirror.txt"
+      ],
+      "changelog": {
+        "en": "First release.\n\nInstall: extract the zip and double-click `Install.cmd` (finds LMB / VODKA installs), or copy `plugins` and `scripts` into your VISE folder by hand (LMB: `bin`). Needs GTA VI v1.0.2.1 and VISE 0.8+ with its Luau runtime. Full instructions in README.txt.\n\nSHA256 of `Mirror-Styles-1.0.0.zip`:\n`b43f3a5a24698911e43297241fd4397f16daf61e004fb4d92742899a191557c5`\n\nThe zip contains no game files. Source code is in this repository (MIT).\n"
+      }
     }
   ]
 }

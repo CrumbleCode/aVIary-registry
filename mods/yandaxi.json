@@ -165,6 +165,32 @@
       "changelog": {
         "en": "## Windows installer\n\nClose the game, extract **Yandaxi-0.4.4-beta.7.zip**, run `Install.cmd` and select `vodka.exe`. Install VISE with Luau first.\n\nThe installer checks for VISE and Luau, backs up `vise.ini` before enabling the overlay and keeps your custom order sound during updates.\n\n## Установка в Windows\n\nСначала установите VISE с Luau. Закройте игру, распакуйте **Yandaxi-0.4.4-beta.7.zip**, запустите `Install.cmd` и выберите `vodka.exe`.\n\nУстановщик проверит наличие VISE и Luau, создаст резервную копию `vise.ini` перед включением оверлея и сохранит ваш звук заказа при обновлении.\n\n[English guide](https://github.com/benzobak83/Yandaxi/blob/v0.4.4-beta.7/README.md) · [Инструкция на русск"
       }
+    },
+    {
+      "version": "0.5.0",
+      "released": "2026-12-22",
+      "asset": {
+        "url": "https://github.com/benzobak83/Yandaxi/releases/download/v0.5.0/Yandaxi-0.5.0.zip",
+        "sha256": "781c929e1114fa88392e2ff636dd459663c31ea652d039558ac708a20206dbb4",
+        "size": 9035535
+      },
+      "builds": {
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "plugins/**",
+          "to": "{exe}/plugins/"
+        },
+        {
+          "from": "scripts/**",
+          "to": "{exe}/scripts/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "# Yandaxi Taxi 0.5.0 — Driver Career\n\n[Русский](#русский)\n\n- **Career.** Comfort+ unlocks after 50 fully paid trips with a rating above 3.00. Business requires 100 trips and a rating above 3.50.\n- **Daily bonus.** Earn $1,000 for 20 fully paid trips within 24 in-game hours. The clock starts when you accept the first order.\n- **Vehicles.** 160 models across four classes. Your car and driver tier determine the fare.\n- **City** shows shift totals and bonus progress. **Profile** shows your rating, trip count and tier requirements.\n- **Orders.** High demand is highlighted in purple. The payout appears after drop-off.\n- **Passengers.** 269 potential models, fewer repeats and new warnings above the"
+      }
     }
   ]
 }

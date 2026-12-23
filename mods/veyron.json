@@ -127,6 +127,29 @@
       "changelog": {
         "en": "### Added\n\n- Toggles are saved to `Veyron.ini` and turn back on when the game starts.\n- Settings → Remember toggles switches saving toggles off. Restore defaults leaves your toggles alone.\n\n### Changed\n\n- Auto flip now triggers when the car is tilted past about 60° and nearly stopped, including on its side. Slow helicopters and idle boats are left alone.\n- Redrew the row icons as one consistent outline set.\n\n### Fixed\n\n- Vehicle god mode let cars take damage. It now blocks dents, smoke, flat tires and explosions, and repairs anything that gets through.\n\n## Install\n\n1. Download `Veyron-0.4.1-windows-x64.zip` and extract it.\n2. Close the game, then copy `Veyron.asi` into your VISE `plugins` fo"
       }
+    },
+    {
+      "version": "0.5.0",
+      "released": "2026-12-22",
+      "asset": {
+        "url": "https://github.com/itzdaimy/Veyron/releases/download/v0.5.0/Veyron-0.5.0-windows-x64.zip",
+        "sha256": "d75fdbb048b8f3ddeefe27a2b54ee3ae4a9633e8c61b5bf46eb0b2b57094bd7e",
+        "size": 328121
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "Veyron.asi",
+          "to": "{exe}/plugins/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "### Added\n\n- Player → Heal & armor fills your health and body armor. It also works during missions.\n- Player → Invisible hides your character. It is only visual, people still notice you.\n- Player → Movement with Run speed from 1.00x to 3.00x, Super jump and No ragdoll.\n- Player → Abilities with Infinite Focus and Infinite breath next to Infinite stamina.\n- Player → Wanted & police with a Wanted level of 1 to 6 stars, Cops ignore you and Everyone ignores you.\n- Player → Money shows your wallet, bank and stash balance and adds or removes up to $1,000,000 at a time. It uses VISE's own money functions and is saved with your story.\n- Run speed is saved as `run_speed` in `Veyron.ini` together with"
+      }
     }
   ]
 }

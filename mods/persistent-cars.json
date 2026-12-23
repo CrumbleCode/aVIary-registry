@@ -65,6 +65,35 @@
       "changelog": {
         "en": "**Persistent Cars v1.1.0**\n\n- **Stash bags stay in the trunk.** A stash bag stowed in a kept car, money and all, is still in its trunk when you load in again. Open the trunk from outside; no need to get in first.\n- **Lights and blinkers fixed.** Kept cars that came back with dead headlights and blinkers now have their lights set up again from their parts (#1).\n- **Blinkers on U and O** for the car you sit in; both for hazards. Change them in the ini (`blink_left`, `blink_right`).\n- **Two of the same model.** You can keep two cars of one model, each with its own row.\n- A kept car that comes out on its side or roof is set back on its wheels.\n- A kept car no longer gets moved again and again when another car stands next to its slot.\n- Remove extra copies counts each copy once.\n\nGuns stowed in a kept car's trunk aren't kept yet: that's the next update.\n\n**Install:** copy what's in the zip's `mods` folder (`PersistentCars.asi` and the `PersistentCars` folder) into your layer's `mods` folder next to `ViceHook.dll` (0.10 or newer), replacing the old ones. Your kept cars and slots stay. Game build 1.0.2.1.\n\nSHA-256 of the zip: `4e26ded1f50f1f7e2aee5f3d4bdc4eeea1c10399783d0d095cc18c2c275afa87`\n"
       }
+    },
+    {
+      "version": "1.0.0",
+      "released": "2026-12-17",
+      "asset": {
+        "url": "https://github.com/affifuddin-hazam/persistent-cars/releases/download/v1.0.0/PersistentCars-v1.0.0.zip",
+        "sha256": "5beaa231e893120eafe243cbf2a917744d1648fd41c6cccbb3383188e6a8f0ab",
+        "size": 84298234
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "mods/PersistentCars.asi",
+          "to": "{mods}/"
+        },
+        {
+          "from": "mods/PersistentCars/**",
+          "to": "{mods}/PersistentCars/"
+        }
+      ],
+      "keep_on_update": [
+        "{mods}/PersistentCars/PersistentCars.ini"
+      ],
+      "changelog": {
+        "en": "First release of **Persistent Cars**: the cars you keep come back every time you load in, parked at your safehouse with their mods.\n\n- Keep up to 12 cars and bikes; each comes back on its own safehouse slot (or where you last left it), made yours, not stolen, tracker off.\n- Mods saved while you drive and put back when the car comes.\n- F2 menu: the CARS card and MY CARS (every kept car with its photo and where it is; Show on map, Teleport there, Bring it here).\n- Registered cars stay the game's: they can't be kept.\n\n**Install:** copy what's in the zip's `mods` folder (`PersistentCars.asi` and the `PersistentCars` folder) into your layer's `mods` folder next to `ViceHook.dll` (0.10 or newer). "
+      }
     }
   ]
 }

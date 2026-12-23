@@ -79,6 +79,31 @@
       "changelog": {
         "en": "First release of the ground-up rewrite.\r\n\r\n**Install:** you need VISE in your runner first. Download `PhotoStudioPlus-v0.1.0.zip`, extract it, and run `Install-PhotoStudioPlus.cmd`. Full steps, controls and caveats are in the [README](https://git.gtahub.st/durg/Photo-Studio-PLUS#readme).\r\n\r\n**What's in it**\r\n- Long exposures that run the world for the exposure time, on foot and in vehicles, with smooth light trails\r\n- Follow player: the camera rides along during a long exposure\r\n- Super resolution up to 4x for stills\r\n- Free Studio camera and a lockable shot camera\r\n- PNG, JPG and RAW (DNG) output, with the shot settings stored in each PNG/JPG\r\n- All options live at the bottom of photo mode'"
       }
+    },
+    {
+      "version": "0.4.6",
+      "released": "2026-12-23",
+      "asset": {
+        "url": "https://git.gtahub.st/durg/Photo-Studio-PLUS/releases/download/v0.4.6/PhotoStudioPlus-v0.4.6.zip",
+        "sha256": "4dc7cb78590fe61f7efcd7ff65988a480ef1e643963123660c3f4ac2ae5b059c",
+        "size": 295475
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "PhotoStudioPlus.asi",
+          "to": "{exe}/plugins/"
+        }
+      ],
+      "keep_on_update": [
+        "{exe}/plugins/PhotoStudioPlus.ini"
+      ],
+      "changelog": {
+        "en": "## Photo Studio PLUS v0.4.6\n\nEverything that changed since v0.2.0.\n\n### New: settings menu\n- Every setting is now in one panel over photo mode, so you can change things while looking at the scene. Open it with **Page Down**, or hold **R3** and press **View**.\n- D-pad up/down picks a setting, left/right changes it, LB / RB turns the page, X puts the default back, B closes it.\n- While it is open it holds the controller, the keyboard controls and the mouse. Neither the camera nor photo mode's own menu moves behind it. Close it to take the photo.\n- The keyboard key can be changed: **Menu Key** on the last page, or `key` under `[overlay]` in the settings file (for example `key=F4`).\n\n### New: liv"
+      }
     }
   ]
 }
