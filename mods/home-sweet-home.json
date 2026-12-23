@@ -60,6 +60,68 @@
       "changelog": {
         "en": "- Fixed Key Lento sometimes staying burned when other mods were installed too. It can now start alongside Checking Out, Glove Compartment and Too Much Baggage. Tested on Vodka 0.9.0, larp-more-better 0.8.1 and LarpCity v1.4-rc.2.\r\n- The off shortcut is now Ctrl+Shift+F12, and the old number shortcuts are gone. Ctrl+Shift+0 and 8 clashed with Brian’s Boatworks & Marina.\r\n- Home Sweet Home is closed source from this version on. Versions up to 0.4.0 stay open source under the MIT license.\r\n- To update from 0.4.0, close the game and replace `HomeSweetHome.dll`.\r\n- **Before you remove it:** Don’t just delete the mod. Load your save, press **Ctrl+Shift+F12**, save, close the game, then delete `HomeSweetHome.dll`. If you skip this, the safehouse icon may stay on your map.\r\n"
       }
+    },
+    {
+      "version": "0.4.0",
+      "released": "2026-12-20",
+      "asset": {
+        "url": "https://github.com/sjackp/Home-Sweet-Home/releases/download/v0.4.0/HomeSweetHome-v0.4.0.zip",
+        "sha256": "ac43b5105a62f6faa84c1034ffa6beadbcc5d2c1170ed450268917e209240ce6",
+        "size": 222298
+      },
+      "builds": {},
+      "install": [
+        {
+          "from": "HomeSweetHome.dll",
+          "to": "{mods}/"
+        },
+        {
+          "from": "HomeSweetHome.ini",
+          "to": "{mods}/"
+        },
+        {
+          "from": "HomeSweetHome.early.ini",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [
+        "{mods}/HomeSweetHome.ini",
+        "{mods}/HomeSweetHome.early.ini"
+      ],
+      "changelog": {
+        "en": "Fixed compatibility with Brian’s Boatworks & Marina 1.2.2. Key Lento restores after the fire with both mods enabled, and Marina’s phone app still opens. Tested on Vodka.\r\n"
+      }
+    },
+    {
+      "version": "0.3.0",
+      "released": "2026-12-19",
+      "asset": {
+        "url": "https://github.com/sjackp/Home-Sweet-Home/releases/download/v0.3.0/HomeSweetHome-v0.3.0.zip",
+        "sha256": "b74a8ff0dc0746e379549aabfd5c63c5e8319de78d655f0664642a5364231112",
+        "size": 222250
+      },
+      "builds": {},
+      "install": [
+        {
+          "from": "HomeSweetHome.dll",
+          "to": "{mods}/"
+        },
+        {
+          "from": "HomeSweetHome.ini",
+          "to": "{mods}/"
+        },
+        {
+          "from": "HomeSweetHome.early.ini",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [
+        "{mods}/HomeSweetHome.ini",
+        "{mods}/HomeSweetHome.early.ini"
+      ],
+      "changelog": {
+        "en": "# Home Sweet Home 0.3.0\n\nGet your Key Lento house back after the fire. The house restores itself when you load your save.\n\nWorks with GTA VI Xbox **1.0.2.1** on Windows. No ViceHook or VISE needed.\n\n**Enable only one of Home Sweet Home and Brian’s Marina at a time.**\n\n## Install\n\n1. In Vodka, turn on **Native mods** and click **Open folder** next to **Mods folder**. Close the game if it’s running.\n2. If you’re updating, move the old `HomeSweetHome.asi` out of the mods folder.\n3. Unzip the download. Copy `HomeSweetHome.dll`, `HomeSweetHome.ini` and `HomeSweetHome.early.ini` into the mods folder. Keep your old settings files if you changed them.\n4. Start the game and visit Key Lento after the "
+      }
     }
   ]
 }

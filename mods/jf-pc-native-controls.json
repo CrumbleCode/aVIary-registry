@@ -146,6 +146,30 @@
       "changelog": {
         "en": "- The camera menu (hold `Z`) changes tabs with `Q` / `E`, as the other menus do, and its prompts show those keys.\n- The mod now works with larp-more-better (tested with v0.5.1), where it did nothing before. That launcher's own keyboard and mouse has to be off: the README has the lines for its `env.ini`, and the log names them when they are missing.\n- The flashlight has a key of its own: `H` on foot takes it out and puts it away. While aiming `H` is still the weapon flashlight, and in a vehicle the headlights.\n"
       }
+    },
+    {
+      "version": "1.4.0",
+      "released": "2026-12-23",
+      "asset": {
+        "url": "https://git.gtahub.st/jfmmm/jf-pc-native-controls/releases/download/v1.4.0/jf-pc-native-controls-1.4.0.zip",
+        "sha256": "08ad4f0d380626375de28f567343bc56909da40f8eb43f244d607a10f73c4a25",
+        "size": 2063936
+      },
+      "builds": {
+        "larp-more-better": "untested",
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "mods/native_input.dll",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "- Steering with `A` / `D` while the phone is out or you're in a call no longer turns the camera (issue #44). This started in 1.3.3.\n- The middle finger on foot works again, on `B` and on a controller: hold right mouse (LT) on someone, then press `B` (RB). Before, neither did anything.\n- Turn signals: `,` for left and `.` for right. Press the same key again to turn them off, or both together for the hazard lights. They stay on until you turn them off. Before, no key worked them. You can change both keys in the F2 menu.\n- New experiment, off until you turn it on in F2 > LAB: a **speed limiter and cruise control** for cars, motorcycles and boats. Scroll to set how fast you can go, from 0 to 100"
+      }
     }
   ]
 }

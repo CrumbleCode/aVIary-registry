@@ -52,6 +52,26 @@
       "changelog": {
         "en": "- Fixed a conflict with ViceHook and with Kerosene’s Wardrobe Anywhere. Motels now only hooks the game’s script function while you’re in a motel room, and puts the original code back when you leave.\n- Fixed the motel wardrobe prompt not showing up if you’d used Wardrobe Anywhere first.\n\n**Known issue:** Wardrobe Anywhere won’t open while you’re inside a motel room.\n\n**Tested on:** Vodka 0.9.0, on its own and with ViceHook 0.29.2 and Kerosene 0.14.5-alpha.\n"
       }
+    },
+    {
+      "version": "0.7.2",
+      "released": "2026-12-22",
+      "asset": {
+        "url": "https://github.com/sjackp/leonida-motels/releases/download/v0.7.2/Leonida-Motels-v0.7.2.zip",
+        "sha256": "cc131c34fa6059b4c94874ffffef9e2d2e4126610ace78132c24c94f588a46c7",
+        "size": 253990
+      },
+      "builds": {},
+      "install": [
+        {
+          "from": "Motels.dll",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "First release. Makes 13 motel rooms at four motels rentable, with a working bed and wardrobe in each. Also restores the boarded-up Starlet Motel and unlocks the 3 Sweetbay Inn rooms from the Halifax mission.\r\n\r\n**Rooms you can rent:**\r\n- **Starlet Motel, $95:** rooms 03, 05, 06, 07, 09, 11, 13 and 14\r\n- **Sweetbay Inn, $350:** rooms 105, 111 and 115\r\n- **Big Day Motel, $140:** room 105\r\n- **Easy Inn, $60:** one room\r\n\r\n**Known issues:**\r\n- The Sweetbay Inn rooms are dark at night.\r\n- Showers don’t work.\r\n- TVs don’t work.\r\n- You may see some clipping.\r\n\r\n**Tested on:** Vodka 0.9.0, larp-more-better 0.8.1 and LarpCity v1.4-rc.2. Other launchers haven’t been tested."
+      }
     }
   ]
 }

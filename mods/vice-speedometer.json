@@ -52,6 +52,46 @@
       "changelog": {
         "en": "**Requires [Kerosene](https://github.com/ACDevkit/Kerosene) 0.13.5 or newer.** The mod does nothing without it.\n\n![The three styles: Classic Gauges, 80s Digital and Minimalist](https://raw.githubusercontent.com/seguundo/velocimetro-vice/main/visuais.png)\n\n*Illustration over a simulated scene.*\n\n**New in 1.3.1**\n- No more flickering when the game stutters: the panel now hides on the game's own pause signal.\n- The panel closes while the phone is open.\n- Higher default position, away from phone messages.\n- Fixes: possible freeze when reloading plugins, panel left on screen after Alt+Tab while paused, RPM lost after a few read errors.\n\n**Styles:** Classic Gauges, 80s Digital, Minimalist. Pick one in Addons > Vice Speedometer > Style.\n\n**Install:** close the game and copy `VelocimetroVice.asi` from the zip into `mods`, next to `Kerosene.asi`.\n\nMade for GTA VI 1.0.2.1. Tested on Vodka with Kerosene 0.14.5-alpha.\n\n---\n\n**Português:** precisa do Kerosene 0.13.5 ou mais novo. O painel não pisca mais quando o jogo engasga, fecha com o celular aberto e fica mais alto por padrão. Feche o jogo e copie `VelocimetroVice.asi` para a pasta `mods`, ao lado do `Kerosene.asi`. O visual se escolhe em Complementos > Velocímetro Vice > Visual.\n"
       }
+    },
+    {
+      "version": "1.3.0",
+      "released": "2026-12-23",
+      "asset": {
+        "url": "https://github.com/seguundo/velocimetro-vice/releases/download/v1.3.0/VelocimetroVice-1.3.0.zip",
+        "sha256": "0c42b9efb110840fe0f0027cd5dc3a5ed227745288a1e79b3b5b4a6427b36214",
+        "size": 252620
+      },
+      "builds": {},
+      "install": [
+        {
+          "from": "VelocimetroVice.asi",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "**Requires [Kerosene](https://github.com/ACDevkit/Kerosene) 0.13.5 or newer.** The mod does nothing without it.\r\n\r\n![The three styles: Classic Gauges, 80s Digital and Minimalist](https://raw.githubusercontent.com/seguundo/velocimetro-vice/main/visuais.png)\r\n\r\n*Illustration over a simulated scene.*\r\n\r\n**New in 1.3.0**\r\n- The menu and style names are now in English or Portuguese, following Kerosene's language.\r\n\r\n**Styles:** Classic Gauges, 80s Digital, Minimalist. Pick one in Addons > Vice Speedometer > Style.\r\n\r\n**Install:** close the game and copy `VelocimetroVice.asi` from the zip into `mods`, next to `Kerosene.asi`.\r\n\r\nMade for GTA VI 1.0.2.1. Tested on Vodka with Kerosene 0.14.5-alpha.\r\n"
+      }
+    },
+    {
+      "version": "1.2.1",
+      "released": "2026-12-23",
+      "asset": {
+        "url": "https://github.com/seguundo/velocimetro-vice/releases/download/v1.2.1/VelocimetroVice-1.2.1.zip",
+        "sha256": "066b4b70d1bc6a0261e38f5c918b25863d35c2cd00cd7537a6575ff438bbcd91",
+        "size": 250590
+      },
+      "builds": {},
+      "install": [
+        {
+          "from": "VelocimetroVice.asi",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "Primeira versão pública do Velocímetro Vice.\n\n**Precisa do [Kerosene](https://github.com/ACDevkit/Kerosene) 0.13.5 ou mais novo.** Sem ele, o mod não funciona.\n\n![Os três visuais: Painel Clássico, Digital Anos 80 e Minimalista](https://raw.githubusercontent.com/seguundo/velocimetro-vice/main/visuais.png)\n\n*Imagem ilustrativa, sobre um cenário simulado.*\n\n**Visuais nesta versão**\n- Painel Clássico\n- Digital Anos 80\n- Minimalista\n\n**Instalar:** feche o jogo e copie `VelocimetroVice.asi`, que está no zip, para a pasta `mods`, ao lado do `Kerosene.asi`. O visual se escolhe em Complementos > Velocímetro Vice > Visual.\n\nTestado no Vodka, com o GTA VI 1.0.2.1 e o Kerosene 0.14.5-alpha.\n\n**English:*"
+      }
     }
   ]
 }

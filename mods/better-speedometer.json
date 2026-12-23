@@ -55,6 +55,26 @@
       "changelog": {
         "en": "## Fixed\n\n- **No more stutter with ViceHook.** The dial made ViceHook rebuild its drawing again and again.\n- **Cars with KERS Boost** show the game's own charge instead of N2O.\n- **Electric cars** show their real battery.\n\n## Update\n\nClose the game and put `BetterSpeedometer.asi` in your runner's `mods` folder, over the old one. Your settings stay.\n\n**Needs:** game version 1.0.2.1, ViceHook and Kerosene.\n\n## Checksums (SHA-256)\n\n| File | SHA-256 |\n|---|---|\n| `BetterSpeedometer.asi` | `9480e1c475ca19adee6423e205ca465da8e3fe2950b5742eb3fcf46392469846` |\n| `BetterSpeedometer-v1.0.1.zip` | `9e6aac999ab1eae4e2a2d9abd49f81d8b4359b115858f868af8ca1e85ca8b3a4` |"
       }
+    },
+    {
+      "version": "1.0.0",
+      "released": "2026-12-21",
+      "asset": {
+        "url": "https://github.com/Yannam-Builds/better-speedometer/releases/download/v1.0.0/BetterSpeedometer-v1.0.0.zip",
+        "sha256": "b8cfaa08d25899b597e3923eeb7af5bc65889516214f2f5fa5de54e854375be7",
+        "size": 271532
+      },
+      "builds": {},
+      "install": [
+        {
+          "from": "BetterSpeedometer.asi",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "# Better Speedometer v1.0.0\n\nA major upgrade to Better Speedometer for VC (`1.0.2.1`) via Kerosene Add-On ABI v1.1 — 5 redesigned themes, a dedicated Aviation Glass-Cockpit PFD for planes & helicopters, real VC fuel/EV/nitrous telemetry, progressive crash-shattered gear glass, 0–100 / 0–60 launch timer, Kerosene vehicle-index integration, and significant CPU/GPU latency optimizations.\n\n---\n\n## What's New\n\n### 5 Redesigned Themes (Analog & Digital + 9 Accent Colors)\n- **Gran Turismo** — Motorsport broadcast precision with luminous sweep ribbon, 7-LED shift strip, and color-graded power-band bar.\n- **Cyber** — Futuristic diegetic HUD with chamfered corner brackets, hexagonal gear housing, and "
+      }
     }
   ]
 }

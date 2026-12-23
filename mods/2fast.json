@@ -57,6 +57,26 @@
       "changelog": {
         "en": "### Changed\n\n- The menu window shows up to 11 rows instead of 4, so the Home page fits on screen without scrolling. The panel grows to fit the page it shows, and long car lists still scroll.\n\n## Install\n\n1. Download `2Fast-0.5.1-windows-x64.zip` and extract it.\n2. Close the game, then copy `2Fast.asi` into your VISE `plugins` folder.\n3. Start the game, story mode or an online session, and press **Insert** to open the menu.\n\nTo update, replace `2Fast.asi` and keep `2Fast.ini`. See the [installation guide](https://github.com/Mr2Fast/2Fast/blob/v0.5.1/documentation/installation.md) for requirements and removal.\n\n## SHA-256\n\n```text\n25c190aed1249c8da4690306ad0b19de50816ffb449fc28378606ae9aa808db0  2Fast-0.5.1-windows-x64.zip\n32fcdf2c7d607953b4028a35c8aaa10b254bbdaa1b0ff2585a51afcbf454c528  2Fast.asi\n```\n"
       }
+    },
+    {
+      "version": "0.5.0",
+      "released": "2026-12-22",
+      "asset": {
+        "url": "https://github.com/Mr2Fast/2Fast/releases/download/v0.5.0/2Fast-0.5.0-windows-x64.zip",
+        "sha256": "862ac63b64f800cefe2bb371e03f176c63b2c699cad3ba287ab5ee7e2d2e08cc",
+        "size": 377520
+      },
+      "builds": {},
+      "install": [
+        {
+          "from": "2Fast.asi",
+          "to": "{exe}/plugins/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "{\"value\" => \"### Added\\n\\n- Works in FasterMP-style online sessions: Home shows live session status next to Online, the Online page lists the roster, ESP and the aimbot include online players, and `vise.log` announces when a session is detected.\\n- Aimbot with options for enable, aim bone, smoothing, range, target filter, only-while-aiming, prediction and auto-fire.\\n- Advanced aimbot lock selection: lock priority (Nearest, Crosshair, Weakest), an aim cone that gates candidates around the camera, and a line-of-sight check that fails open. The aimbot now runs from the plugin tick and also considers online players from the FasterMP roster.\\n- Esp page: online player markers with index tags, di"
+      }
     }
   ]
 }

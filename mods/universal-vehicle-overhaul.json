@@ -52,6 +52,50 @@
       "changelog": {
         "en": "**Full Changelog**: https://github.com/ToffifeeMod/Universal-Vehicle-Overhaul/compare/v2.1.0...v2.1.1"
       }
+    },
+    {
+      "version": "2.1.0",
+      "released": "2026-12-23",
+      "asset": {
+        "url": "https://github.com/ToffifeeMod/Universal-Vehicle-Overhaul/releases/download/v2.1.0/UniversalVehicleOverhaul.zip",
+        "sha256": "fedf7bce4aad26f33d29d9dc03de5d25381b033dda3518bcd4dcbac0fbb27c19",
+        "size": 205756
+      },
+      "builds": {},
+      "install": [
+        {
+          "from": "UniversalVehicleOverhaul.asi",
+          "to": "{exe}/plugins/"
+        }
+      ],
+      "keep_on_update": [
+        "{exe}/plugins/UniversalVehicleOverhaul.ini"
+      ],
+      "changelog": {
+        "en": "**Full Changelog**: https://github.com/ToffifeeMod/Universal-Vehicle-Overhaul/compare/v2.0.0...v2.1.0"
+      }
+    },
+    {
+      "version": "2.0.0",
+      "released": "2026-12-22",
+      "asset": {
+        "url": "https://github.com/ToffifeeMod/Universal-Vehicle-Overhaul/releases/download/v2.0.0/UniversalVehicleOverhaul.zip",
+        "sha256": "e9f909ae7afaad43d6a113a6e63527deca4f96419534d62aae8c4715563d9c12",
+        "size": 170620
+      },
+      "builds": {},
+      "install": [
+        {
+          "from": "UniversalVehicleOverhaul.asi",
+          "to": "{exe}/plugins/"
+        }
+      ],
+      "keep_on_update": [
+        "{exe}/plugins/UniversalVehicleOverhaul.ini"
+      ],
+      "changelog": {
+        "en": "**Full Changelog**: https://github.com/ToffifeeMod/Universal-Vehicle-Overhaul/commits/v2.0.0"
+      }
     }
   ]
 }

@@ -47,6 +47,50 @@
       "changelog": {
         "en": "- Compatibility fixes. **Stash Bags** no longer goes missing from the wardrobe when other mods are installed, including Glove Compartment and Brian's Boatworks & Marina.\n- `StashBag.log` now shows when another mod gets in the way.\n\n**To update from 2.0 or 2.0.1:** Close the game and replace `StashBag.dll`. Keep `StashBag.ini`, which holds your saved choices. If you use Glove Compartment or Brian's Boatworks & Marina, update them too: Glove Compartment 2.0.2 and Marina 1.2.4. Coming from 1.9.7 or older? Follow the steps under v2.0.\n\n**Tested on:** Vodka 0.9.0, larp-more-better 0.8.1 and LarpCity v1.4-rc.2, with all three mods together, ViceHook 0.31.0 and VISE 0.9.8.\n"
       }
+    },
+    {
+      "version": "2.0.1",
+      "released": "2026-12-22",
+      "asset": {
+        "url": "https://github.com/sjackp/Too-Much-Baggage/releases/download/v2.0.1/Too-Much-Baggage-v2.0.1.zip",
+        "sha256": "fc538bc86d914482f78aec26e4c4cbba4e41b228ed5157fbb61694742e07c94c",
+        "size": 290946
+      },
+      "builds": {},
+      "install": [
+        {
+          "from": "StashBag.dll",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [
+        "{mods}/StashBag.ini"
+      ],
+      "changelog": {
+        "en": "- Your saved bag now stays with the outfit when you wear a helmet.\r\n- Fixed **Stash Bags** missing from the wardrobe on larp-more-better.\r\n\r\n**To update from 2.0:** Close the game and replace `StashBag.dll`. Keep `StashBag.ini`, which holds your saved choices. If you use Glove Compartment, update it to 2.0.1 too. Coming from 1.9.7 or older? Follow the steps under v2.0.\r\n\r\n**Tested on:** I tested 2.0.1 on Vodka 0.9.0, larp-more-better 0.8.1 and LarpCity v1.4-rc.2, together with my other mods.\r\n"
+      }
+    },
+    {
+      "version": "2.0",
+      "released": "2026-12-22",
+      "asset": {
+        "url": "https://github.com/sjackp/Too-Much-Baggage/releases/download/v2.0/Too-Much-Baggage-v2.0.zip",
+        "sha256": "8ce0f052ac2477c830575628d5c4e853fea12c1af2ff264277c7df9c8685388a",
+        "size": 290186
+      },
+      "builds": {},
+      "install": [
+        {
+          "from": "StashBag.dll",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [
+        "{mods}/StashBag.ini"
+      ],
+      "changelog": {
+        "en": "**Stash Bags** is now part of the game’s own wardrobe menu. All 19 bags have their own tiles, and your character tries each one on as you browse.\n\n**To update:** Close the game and delete `StashBag.asi` and the `StashBagUI` folder from your mods folder, then copy in `StashBag.dll`. Keep `StashBag.ini`, which holds your saved choices. If you use Glove Compartment, update it to 2.0 at the same time.\n\n- **Wear** saves your choice for the outfit and **Remove** clears it. A check and the “Wearing” label show what you saved.\n- Fixed the row being skipped or impossible to highlight, and Watches opening in its place.\n- The row now uses the game’s own controls. Older versions read your controller sep"
+      }
     }
   ]
 }

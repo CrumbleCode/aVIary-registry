@@ -172,6 +172,33 @@
       "changelog": {
         "en": "Fixes from player reports - thanks to everyone who wrote in.\r\n\r\n### Fixes\r\n- **Yasmani now also gets in touch on saves past VCIA Takedown or with the story finished.** Before, the mod only noticed this while a later story mission was open, so finished saves needed a change in the settings file. It now also counts as done once no mission up to VCIA Takedown is open any more (about 30 seconds of free roam).\r\n- **The drill is quieter:** the sound now starts at 50 % (was 100 %).\r\n\r\n### New: settings in VISE's menu (no file editing)\r\nVISE's menu > Extensions & Custom Menus > Bank Heist Mod:\r\n- **Skip the mission check** - Yasmani texts you without waiting for VCIA Takedown.\r\n- **Give me the vault"
       }
+    },
+    {
+      "version": "1.0.5",
+      "released": "2026-12-23",
+      "asset": {
+        "url": "https://github.com/SIEMIPIER/Bank-Heist-Mod/releases/download/v1.0.5/BankHeistMod-1.0.5.zip",
+        "sha256": "d6e18e27ace7871aed2571cc575aed72fa96c457b654184f50a127a1b8c6ea01",
+        "size": 803019
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "BankHeistMod-1.0.5/bin/plugins/bhm-alarm-guard.asi",
+          "to": "{exe}/plugins/"
+        },
+        {
+          "from": "BankHeistMod-1.0.5/bin/scripts/**",
+          "to": "{exe}/scripts/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "fixes from player reports on 1.0.4.\r\n\r\n- **Keys changed in `bhm.luau` work again.** 1.0.4 saved every key to its settings (also by itself), and those always won over the file. Now only keys you change in VISE's menu are saved, and a key you change in the file wins over what the menu had for it.\r\n- **The interact key can be changed.** Yasmani's counter, cutting the alarm and holding the drill without the minigame used a fixed E / Y, and E can open the game's character switch. New setting `key_interact` / `pad_interact`, also in VISE's menu as **Interact**, so every key and controller button of the mod can be remapped in game.\r\n- **Drilling without the minigame** (`drill_minigame = false`) sho"
+      }
     }
   ]
 }

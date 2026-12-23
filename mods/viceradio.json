@@ -133,6 +133,31 @@
       "changelog": {
         "en": "Release 2.3.0\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>"
       }
+    },
+    {
+      "version": "1.1.1",
+      "released": "2026-12-10",
+      "asset": {
+        "url": "https://git.gtahub.st/EmberReD/viceradio/releases/download/v1.1.1/viceradio-1.1.1.zip",
+        "sha256": "8ec6d67fd4877afb1679b30b3cac8053ba282d458fc62dbb637a34c432090c31",
+        "size": 765194
+      },
+      "builds": {
+        "darner": "untested",
+        "larpcity": "untested",
+        "victory": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "viceradio.asi",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "Your own music as a live station on GTA VI's radio wheel, played by the game's own audio engine.\n\nFixed in 1.1.1:\n\n- The wheel shows the title and artist of the song playing now. In 1.1.0 it could stay on an earlier song.\n\nNew since 1.0.0:\n\n- No more podcasts, ads or other songs over your music: the station has a track of its own instead of borrowing another station's.\n- Same loudness as the game's stations, with a `volume` setting in `viceradio.ini` to adjust it.\n- It is mixed like any other station, so it sounds different from inside and outside the car.\n- `ViceHook.log` says which lines of `viceradio.ini` were ignored.\n- For plugins that feed the station: the interface is the same (versio"
+      }
     }
   ]
 }
