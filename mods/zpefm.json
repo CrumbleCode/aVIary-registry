@@ -1,0 +1,61 @@
+{
+  "schema": 1,
+  "id": "zpefm",
+  "name": "ZPEFM gravity gun",
+  "author": "NickStemerdink",
+  "homepage": "https://github.com/NickStemerdink/ZPEFM",
+  "license": "None given",
+  "kind": "mod",
+  "category": [
+    "gameplay"
+  ],
+  "summary": {
+    "en": "A gravity gun: pull, carry and throw vehicles, people and loose objects.",
+    "nl": "Een zwaartekrachtpistool: trek, draag en gooi voertuigen, mensen en losse voorwerpen."
+  },
+  "description": {},
+  "how_to_use": {
+    "en": "Load an offline save, put the phone away and walk outside. Hold to charge, release to throw; the controls are in the README.",
+    "nl": "Laad een offline save, berg de telefoon op en loop naar buiten. Ingedrukt houden laadt op, loslaten gooit; de bediening staat in de README."
+  },
+  "images": [
+    "https://raw.githubusercontent.com/NickStemerdink/ZPEFM/main/docs/portwatch-vice-city.png",
+    "https://raw.githubusercontent.com/NickStemerdink/ZPEFM/main/docs/zpefm-overview.gif"
+  ],
+  "claims": {
+    "files": [],
+    "hotkeys": []
+  },
+  "requires": [
+    {
+      "id": "vicehook",
+      "min": "0.11.0"
+    }
+  ],
+  "conflicts": [],
+  "versions": [
+    {
+      "version": "1.2.2",
+      "released": "2026-12-17",
+      "asset": {
+        "url": "https://github.com/NickStemerdink/ZPEFM/releases/download/v1.2.2/ZPEFM-1.2.2.zip",
+        "sha256": "ad8f5dd461c74747f7c39f7ae3ff4b25ed2c53ca30ebc7161c40b01c57c86961",
+        "size": 558284
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "ZPEFM.asi",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "**[Download ZPEFM-1.2.2.zip for play](https://github.com/NickStemerdink/ZPEFM/releases/download/v1.2.2/ZPEFM-1.2.2.zip)** · [Installation and controls](https://github.com/NickStemerdink/ZPEFM/blob/v1.2.2/README.md)\r\n\r\n## What changed\r\n\r\n- Removed a nearby vehicle search that could freeze the game after a throw. Aim at the body of the vehicle until the sight turns cyan. Throw power and controls are unchanged.\r\n- A missed follow-up or a quick weapon switch no longer cancels a pedestrian throw already in progress.\r\n- The sight stays white over empty space and ignores incomplete targeting checks. If a prop resists a pull, the sight skips it for two seconds or until it moves more than 18 cm.\r\n- Reloading the plugin stops held vehicles and objects from continuing toward the player.\r\n\r\n## Install or update\r\n\r\nBack up your save and close the game. In Vodka, choose **Mods → Open folder**. Extract `ZPEFM.asi` from the player ZIP beside your active `ViceHook.dll`, replacing the previous plugin. Enable **Native mods** and both files. Restart the game and load an offline save. The game can keep the Brass Knuckles in your inventory.\r\n\r\nChoose the brass knuckles at the lower left of the weapon wheel. Hold right mouse to pull, then tap left for full power. For a gentle toss, release left just as the rising tone starts. Release right first to drop. Choose fists for normal interactions.\r\n\r\n## Verification\r\n\r\nThe simulation, wheel and launcher tests passed. The packaged plugin loaded with ViceHook under Wine, and a clean build from the source ZIP produced an identical plugin. The vehicle throw fix still needs confirmation in a live 1.2.2 game session.\r\n\r\nThe reference setup uses game build 1.0.2.1, Vodka 0.7.7 and [ViceHook 0.11.0](https://github.com/0x000NULL/vicehook/releases/tag/v0.11.0) on Linux with Proton. Native Windows and other hosts remain unverified."
+      }
+    }
+  ]
+}

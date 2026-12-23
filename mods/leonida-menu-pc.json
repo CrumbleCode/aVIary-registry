@@ -1,0 +1,68 @@
+{
+  "schema": 1,
+  "id": "leonida-menu-pc",
+  "name": "Leonida Menu (PC)",
+  "author": "tunczzz",
+  "homepage": "https://github.com/tunczzz/leonida-menu-pc",
+  "license": "None given",
+  "kind": "mod",
+  "category": [
+    "menus"
+  ],
+  "summary": {
+    "en": "PC port of AlexZero's Leonida Menu: 15 sections for player, vehicles, world and more.",
+    "nl": "PC-versie van het Leonida Menu van AlexZero: 15 onderdelen voor speler, voertuigen, wereld en meer."
+  },
+  "description": {},
+  "how_to_use": {
+    "en": "Press F9 (controller: R3 + D-pad right) to open the menu. Needs enable_luau_watch = true in vise.ini.",
+    "nl": "Druk op F9 (controller: R3 + D-pad rechts) om het menu te openen. Heeft enable_luau_watch = true in vise.ini nodig."
+  },
+  "images": [
+    "https://raw.githubusercontent.com/tunczzz/leonida-menu-pc/main/docs/images/thumbnail.png",
+    "https://raw.githubusercontent.com/tunczzz/leonida-menu-pc/main/docs/images/main-menu.jpg",
+    "https://raw.githubusercontent.com/tunczzz/leonida-menu-pc/main/docs/images/menu-closeup.png"
+  ],
+  "claims": {
+    "files": [],
+    "hotkeys": [
+      "F9"
+    ]
+  },
+  "requires": [
+    {
+      "id": "vise",
+      "min": "0.9.0"
+    }
+  ],
+  "conflicts": [],
+  "versions": [
+    {
+      "version": "0.7-pc.7",
+      "released": "2026-12-21",
+      "asset": {
+        "url": "https://github.com/tunczzz/leonida-menu-pc/releases/download/v0.7-pc.7/leonida-menu-pc-v0.7-pc.7.zip",
+        "sha256": "d7884470104f0c9578c73e545d9eff8420af6409899622408e793097b7b5a5fc",
+        "size": 1848990
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "scripts/lib/**",
+          "to": "{exe}/scripts/lib/"
+        },
+        {
+          "from": "scripts/leonida_menu.luau",
+          "to": "{exe}/scripts/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "**Fixes**\n\n- **Abilities menu (#5):** Superman, Walk on air / water and Magic carpet now actually lift and fly. The game's own character movement overrode the speed the menu set; they now move the position directly (like No clip). In air mode the stick / W A S D carry you along the camera.\n- **Burn mode and Ghost rider** now show flames on you (or on the wheels in a car); Ghost rider leaves a fire trail.\n- **Light aura** is much brighter. **Fast swim** adds its extra distance to the position (not tested in water yet).\n- **Rainbow paint (#3)** is a smooth fade: 27 vivid shop colours spread round the colour wheel at similar brightness.\n- **Consumables (#4):** the game accepts the request but never adds the item to the inventory, so the menu now says it is not possible on PC yet instead of claiming success (Ammo Pack and Body Armor still work).\n\n**Install:** download `leonida-menu-pc-v0.7-pc.7.zip` and copy everything inside its `scripts` folder into VODKA's `bin\\scripts` folder, replacing the old files. Copy `lib\\leonida` first and `leonida_menu.luau` last.\n"
+      }
+    }
+  ]
+}

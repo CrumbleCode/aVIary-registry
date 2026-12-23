@@ -1,0 +1,71 @@
+{
+  "schema": 1,
+  "id": "superman",
+  "name": "Superman",
+  "author": "iDannyMZ",
+  "homepage": "https://github.com/iDannyMZ/Superman-GTA6",
+  "license": "None given",
+  "kind": "mod",
+  "category": [
+    "gameplay"
+  ],
+  "summary": {
+    "en": "Become Superman: flight, strength, heat vision and more, from a menu that opens by itself.",
+    "nl": "Word Superman: vliegen, kracht, hittevisie en meer, via een menu dat vanzelf opent."
+  },
+  "description": {},
+  "how_to_use": {
+    "en": "Start the game: the menu opens by itself. Choose Powers to become Superman. Settings are in superman_settings.ini.",
+    "nl": "Start het spel: het menu opent vanzelf. Kies Powers om Superman te worden. Instellingen staan in superman_settings.ini."
+  },
+  "images": [
+    "https://raw.githubusercontent.com/iDannyMZ/Superman-GTA6/main/screenshots/flying.png",
+    "https://raw.githubusercontent.com/iDannyMZ/Superman-GTA6/main/screenshots/landing.png",
+    "https://raw.githubusercontent.com/iDannyMZ/Superman-GTA6/main/screenshots/menu.png"
+  ],
+  "claims": {
+    "files": [],
+    "hotkeys": []
+  },
+  "requires": [
+    {
+      "id": "vise",
+      "min": "0.9.5"
+    },
+    {
+      "id": "vicehook"
+    }
+  ],
+  "conflicts": [],
+  "versions": [
+    {
+      "version": "1.0.2",
+      "released": "2026-12-22",
+      "asset": {
+        "url": "https://github.com/iDannyMZ/Superman-GTA6/releases/download/v1.0.2/SUPERMAN-v1.0.2-by-DannyMZ.zip",
+        "sha256": "2e9d20d8e705a8c7e507345284b0f0fa5cda9aceee4305cc2ea039f8ec1f7674",
+        "size": 9284756
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "packages/**",
+          "to": "{exe}/packages/"
+        },
+        {
+          "from": "mods/**",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [
+        "{mods}/superman_settings.ini"
+      ],
+      "changelog": {
+        "en": "Single player only. If you have an older version, delete it first (see Remove in the README), then install this one.\r\n\r\n**Fixed**\r\n- \"The mod is off: scripts/superman_pose has to be in the mods folder that ViceHook.dll is in\", shown in 1.0.1 although the mod was installed right.\r\n- The mod no longer turns itself off because of where ViceHook is. If its menu can't load, it stays on and tells you which folder to use, or that ViceHook is missing.\r\n\r\n**You need** both of these, installed and working:\r\n- [VISE](https://github.com/letilav0/VISE/releases) 0.9.1 or newer. 0.9.7 is best: Windows Defender can stop a file of older ones (`vise-luau.asi`).\r\n- [ViceHook](https://github.com/0x000NULL/vicehook), with its `ViceLua.asi` or `ViceMenu.asi`. The `ViceHook.dll` that comes with VISE is not enough.\r\n\r\n**Install:** close the game, download `SUPERMAN-v1.0.2-by-DannyMZ.zip` below, unpack it and copy `packages` and `mods` into the `VODKA` folder inside your game folder.\r\n\r\n**larp-more-better 0.8.1:** use its `bin` folder (the one with `larp.exe`) instead. One player said the mod did not work there with 1.0.1. If it doesn't for you, please open an issue with a screenshot and your `ViceHook.log`.\r\n\r\nSHA-256 of the zip: `2E9D20D8E705A8C7E507345284B0F0FA5CDA9ACEEE4305CC2EA039F8EC1F7674`"
+      }
+    }
+  ]
+}

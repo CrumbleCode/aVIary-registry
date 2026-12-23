@@ -1,0 +1,58 @@
+{
+  "schema": 1,
+  "id": "vicejobs",
+  "name": "ViceJobs",
+  "author": "PunkstaRR",
+  "homepage": "https://github.com/PunkstaRR/ViceJobs",
+  "license": "None given",
+  "kind": "mod",
+  "category": [
+    "gameplay"
+  ],
+  "summary": {
+    "en": "Jobs in story mode: start one with the horn or the landing gear and earn to BuckMe or cash. 13 languages.",
+    "nl": "Klussen in verhaalmodus: start er een met de claxon of het landingsgestel en verdien geld via BuckMe of contant. 13 talen."
+  },
+  "description": {},
+  "how_to_use": {
+    "en": "Sound the horn or raise the landing gear to start a job. Settings are in ViceMenu (F4).",
+    "nl": "Toeter of trek het landingsgestel in om een klus te starten. Instellingen staan in ViceMenu (F4)."
+  },
+  "images": [],
+  "claims": {
+    "files": [],
+    "hotkeys": []
+  },
+  "requires": [
+    {
+      "id": "vicehook",
+      "min": "0.20.0"
+    }
+  ],
+  "conflicts": [],
+  "versions": [
+    {
+      "version": "VIP-update",
+      "released": "2026-12-20",
+      "asset": {
+        "url": "https://github.com/PunkstaRR/ViceJobs/releases/download/VIP-update/vicejobs-0.7.4.2.zip",
+        "sha256": "8a7f4a2fea0c480edf8a7284bec729816608d69e59b837f5eaea83a49e69faea",
+        "size": 203602
+      },
+      "builds": {
+        "vodka": "untested",
+        "larpcity": "untested"
+      },
+      "install": [
+        {
+          "from": "scripts/vicejobs/**",
+          "to": "{mods}/scripts/vicejobs/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "<html>\r\n<body>\r\n<!--StartFragment--><h1 data-lfile-copied-in=\"d42ad60b\" data-lfile-drawn-in=\"d42ad60b\" data-lfile-clip=\"16699b66fc975c2d370331bdadcf6c0a\" data-pm-slice=\"1 1 []\">ViceJobs 0.7.4.2: release notes, bug fixes and installation guide</h1><p>ViceJobs 0.7.4.2 adds Helicopter Jobs -<strong>Air Ambulance and VIP transfers</strong>. It needs ViceHook 0.20.0 or newer. This build is a fork of Picerus’s ViceJobs 0.7.2, .</p><h2>Release notes</h2><h3>Air ambulance jobs</h3><p>Raise the landing gear (N, or L3) in a helicopter (Find a swift or spawn in one on a Heli pad). Dispatch sends you to a scene anywhere on the map. Land close to it (hovering does not count); the patient boards with two paramedics and you land at a hospital helipad before the patient’s condition runs out. Pay is $150-600 by distance, speed and care, x1.5 for a patient delivered at 100 %, and nothing at 35 % damage. Hold the button 3 seconds to cancel. The police ignore you for the whole job.</p><p><strong>Call types</strong> (mix 65 / 15 / 20 %):</p><ul><li><strong>Critical accident</strong> (x1.4 pay, the patient loses condition sooner), with an ambulance and police already at the scene. Every accident is critical; there is no plain Accident type any more.</li><li><strong>ICU transfer</strong> between two hospital helipads (x1.1).</li><li><strong>Doctor transfer</strong> (x1.3): a specialist surgeon waits at one helipad and is flown to another hospital for an operation, against the clock. The surgeon is a doctor model and carries no bag.</li></ul><p><strong>Crew and scene.</strong> Two paramedics treat the patient and ride back. Hospital staff meet you on the pad and walk the patient inside. On a road call the police close the road until you take off. Scenes are set up from 675 m out; passengers and staff are put on the real ground, so nobody drops in as you arrive.</p><p><strong>Accident locations.</strong> To stop calls coming at awkward places, you can keep your own: <strong>Save accident lo"
+      }
+    }
+  ]
+}

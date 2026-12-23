@@ -1,0 +1,52 @@
+{
+  "schema": 1,
+  "id": "gallery-exporter",
+  "name": "Gallery Exporter",
+  "author": "kzolka",
+  "homepage": "https://github.com/kzolka/GalleryExporter",
+  "license": "None given",
+  "kind": "mod",
+  "category": [
+    "tools"
+  ],
+  "summary": {
+    "en": "Exports the pictures from the in-game phone gallery to your PC.",
+    "nl": "Zet de foto's uit de galerij van de telefoon in het spel op je pc."
+  },
+  "description": {},
+  "how_to_use": {
+    "en": "Works by itself once it is on.",
+    "nl": "Werkt vanzelf zodra hij aan staat."
+  },
+  "images": [
+    "https://raw.githubusercontent.com/kzolka/GalleryExporter/main/GalleryExporter.png"
+  ],
+  "claims": {
+    "files": [],
+    "hotkeys": []
+  },
+  "requires": [],
+  "conflicts": [],
+  "versions": [
+    {
+      "version": "1",
+      "released": "2026-12-17",
+      "asset": {
+        "url": "https://github.com/kzolka/GalleryExporter/releases/download/v1/GalleryExporter.zip",
+        "sha256": "d2e9d80a9e6a8ff92693fa0daf55854ea7918d79de65d1e5dbc213cb074a9c8c",
+        "size": 33008
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "GalleryExporter.dll",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": []
+    }
+  ]
+}

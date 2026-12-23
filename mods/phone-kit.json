@@ -1,0 +1,80 @@
+{
+  "schema": 1,
+  "id": "phone-kit",
+  "name": "phone-kit",
+  "author": "dazacode",
+  "homepage": "https://github.com/dazacode/phone-kit",
+  "license": "Apache-2.0",
+  "kind": "framework",
+  "category": [
+    "tools"
+  ],
+  "summary": {
+    "en": "Adds web apps to the in-game phone, drawn on the handset; other mods build their phone apps on it.",
+    "nl": "Zet webapps op de telefoon in het spel, getekend op het toestel; andere mods bouwen hun telefoonapps erop."
+  },
+  "description": {
+    "en": "A framework for HTML/JS apps on the game's iFruit phone, built on VISE. Mods that ship a phone_kit app (such as enRAGE VI's GRUDGE app) show it on the home screen once phone-kit is in.",
+    "nl": "Een framework voor HTML/JS-apps op de iFruit-telefoon van het spel, gebouwd op VISE. Mods met een phone_kit-app (zoals de GRUDGE-app van enRAGE VI) verschijnen op het beginscherm zodra phone-kit erin zit."
+  },
+  "how_to_use": {
+    "en": "Open the phone in game: apps from other mods are tiles on the home screen. The d-pad moves, A presses, B goes back. Needs Microsoft Edge WebView2 (part of Windows 11).",
+    "nl": "Open de telefoon in het spel: apps van andere mods staan als tegels op het beginscherm. De D-pad beweegt, A drukt, B gaat terug. Heeft Microsoft Edge WebView2 nodig (zit in Windows 11)."
+  },
+  "images": [
+    "https://raw.githubusercontent.com/dazacode/phone-kit/main/docs/images/wallet.jpg",
+    "https://raw.githubusercontent.com/dazacode/phone-kit/main/docs/images/vi-menu.jpg",
+    "https://raw.githubusercontent.com/dazacode/phone-kit/main/docs/images/shadcn-vi-gallery.jpg",
+    "https://raw.githubusercontent.com/dazacode/phone-kit/main/docs/images/wallet-in-game.jpg"
+  ],
+  "claims": {
+    "files": [
+      "{exe}/plugins/phone-kit.asi"
+    ],
+    "hotkeys": []
+  },
+  "requires": [
+    {
+      "id": "vise",
+      "min": "0.5.2"
+    }
+  ],
+  "conflicts": [
+    "leonida-registry"
+  ],
+  "versions": [
+    {
+      "version": "0.3.0",
+      "released": "2026-12-14",
+      "asset": {
+        "url": "https://github.com/dazacode/phone-kit/releases/download/v0.3.0/dazacode.phone-kit-0.3.0.zip",
+        "sha256": "85332443295f42342b239212cfea98dff1822609f5476ad7ac627c6690140539",
+        "size": 289747
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "dazacode.phone-kit/plugins/phone-kit.asi",
+          "to": "{exe}/plugins/"
+        },
+        {
+          "from": "dazacode.phone-kit/plugins/PhoneKit/phone-kit-host.exe",
+          "to": "{exe}/plugins/PhoneKit/",
+          "program": true
+        },
+        {
+          "from": "dazacode.phone-kit/scripts/**",
+          "to": "{exe}/scripts/",
+          "web": true
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "- New example: VI Menu on the phone.\n- Apps can use other mods' files: `files` in `app.json` names them, and `file.read`, `file.append` and `file.write` reach only those, inside the game folder.\n- `phone.raw = true` lets a page move its own cursor.\n- A held d-pad button repeats.\n\nNeeds VISE 0.5.2 or later."
+      }
+    }
+  ]
+}
