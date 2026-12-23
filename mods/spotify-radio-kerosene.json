@@ -178,6 +178,37 @@
       "changelog": {
         "en": "## New\n\n- Setup gets ViceHook and Kerosene for you from their official releases, and offers an update when yours is old. The `.bat` setup can install Standalone too.\n- Offline Mode: one switch that keeps ViceWave off the internet.\n- Sing Along: lyrics that light up word by word, with word times from Karalyr. It has few songs so far.\n\n## Fixed\n\n- Standalone could load twice, and the two copies kept pausing each other's music. **If you use Standalone, update.**\n- Skipping songs in the radio wheel could switch the car radio off.\n- The animated card made ViceHook redo work on nearly every frame, which could cause stutter.\n- Updating or saving in Setup no longer resets Standalone's settings or mu"
       }
+    },
+    {
+      "version": "2.0.2",
+      "released": "2026-12-23",
+      "asset": {
+        "url": "https://github.com/Yannam-Builds/spotify-radio-kerosene/releases/download/v2.0.2/ViceWave-2.0.2-win64.zip",
+        "sha256": "fa2874446fe9bafff9c846d80976f6329bcfe2975d3a9e860406267bee5310bd",
+        "size": 21739982
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "ViceWave-2.0.2/files/SpotifyRadio.asi",
+          "to": "{mods}/"
+        },
+        {
+          "from": "ViceWave-2.0.2/files/server-library.mjs",
+          "to": "{mods}/"
+        },
+        {
+          "from": "ViceWave-2.0.2/files/data/custom-index.lsix",
+          "to": "{mods}/Kerosene/addons/local.pranav.spotify-radio/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "## New\n\n- Playlists up to 2,000 songs, from 200. Songs you already have are skipped, so a long playlist can go on where it stopped. When YouTube refuses more for now, ViceWave stops and says so instead of failing song after song.\n\n## Fixed\n\n- Headphones from the phone app floated above her head when you play as the woman. She was given the men's pair.\n- Setup said yt-dlp and FFmpeg were installed while the game couldn't find them. Both look in the same places now, and the game says which one is missing.\n- The menu cut pasted links and folder paths to 40 characters. The whole one you copied is used now.\n\n**Needs:** game version 1.0.2.1, ViceHook 0.29.2 or newer, and Kerosene 0.14.5-alpha or n"
+      }
     }
   ]
 }

@@ -177,6 +177,43 @@
       "changelog": {
         "en": "## Villain Wear v0.2.2\n\nStable release for **Windows (VODKA)** and **Linux (PengVIn)** — built reproducibly from commit `1b127e0d7e267aa8341958640bc64587ece6b5ac`.\n\n### Highlights & Fixes since v0.2.1\n- **Full Fursuits on Lucia & Jason**:\n  - Complete female fur copies (`39` `.zdd` meshes, `123` `.zsm` strand files) with exact per-LOD bone-palette matching across Fox, Cat, Wolf, and German Shepherd suits, gloves, shoes, masks, and tails — no more arm/leg/chest/tail distortion or clipping.\n  - Added lifted fur strands for Jason's Fox tail, fixed Fox-to-Cat full-set tail switching and worn chips, fixed Cat mask under-fur tinting, and restricted Rabbit masks to same-sex variants.\n  - Pressing `"
       }
+    },
+    {
+      "version": "0.2.2-beta.3",
+      "released": "2026-12-19",
+      "asset": {
+        "url": "https://github.com/Villain-GH/Villain-Wear/releases/download/v0.2.2-beta.3/Villain-Wear-v0.2.2-beta.3.zip",
+        "sha256": "474af939c6730b798110fabb89ffa43695c10e313640af54deee77d503277152",
+        "size": 11773331
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "villain-wear.dll",
+          "to": "{mods}/"
+        },
+        {
+          "from": "villain-wear-meshpatch-fur/**",
+          "to": "{mods}/villain-wear-meshpatch-fur/"
+        },
+        {
+          "from": "villain-wear-furcopies/**",
+          "to": "{mods}/villain-wear-furcopies/"
+        },
+        {
+          "from": "villain-wear-render.txt",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [
+        "{mods}/villain-wear-render.txt"
+      ],
+      "changelog": {
+        "en": "## Villain Wear v0.2.2-beta.3 (beta)\n\nBeta build. Install it over 0.2.1, beta.2 or any earlier 0.2.2 build; 0.2.1 stays the stable release.\n\n### Changes since beta.2\n- Fur on Lucia: her fur suits, gloves and shoes now move with her body like the game's own female outfits. Her chest no longer pokes through the cat suit when she turns, and the fur strands follow the body.\n- Every part of the animal suits' fur strands now has a female version.\n- A bra and briefs stay on under the full animal suits, so nothing shows through gaps in the fur.\n- Model browser: if you try a character and close the menu without pressing Wear, it now asks whether to wear it or just exit. Before, the character was drop"
+      }
     }
   ]
 }

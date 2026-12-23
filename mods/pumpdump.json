@@ -101,6 +101,28 @@
       "changelog": {
         "en": "**Full Changelog**: https://github.com/cursssed/PumpDump/commits/v0.6.1"
       }
+    },
+    {
+      "version": "0.7.1",
+      "released": "2026-12-23",
+      "asset": {
+        "url": "https://github.com/cursssed/PumpDump/releases/download/v0.7.1/PumpDump.asi",
+        "sha256": "9d7fb346fd0bee017f0f7862f08668c9a65ba3ad160818988d3b3ac1595cc2ac",
+        "size": 7985152
+      },
+      "builds": {
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "PumpDump.asi",
+          "to": "{exe}/plugins/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "**Windows x64** · Story Mode · VISE GameUI\r\n\r\nDownload **PumpDump.asi** below and place it in the `plugins` folder next to `vodka.exe`. [Installation guide](https://github.com/cursssed/PumpDump/blob/caecdd6afde1fda14500e9dbefebcb0cbbfe11fa/README.md#installation)\r\n\r\n## Contributors\r\n\r\n[@cursssed](https://github.com/cursssed) · Codex\r\n\r\n## Commits\r\n\r\n[Compare v0.7.0 → v0.7.1](https://github.com/cursssed/PumpDump/compare/v0.7.0...v0.7.1)\r\n\r\n| Commit | Change | Author & co-authors |\r\n| --- | --- | --- |\r\n| [`caecdd6`](https://github.com/cursssed/PumpDump/commit/caecdd6afde1fda14500e9dbefebcb0cbbfe11fa) | Merge Pump &amp; Dump 0.7.1 | Codex |\r\n| [`2828d0e`](https://github.com/cursssed/PumpDump/c"
+      }
     }
   ]
 }
