@@ -1,0 +1,54 @@
+{
+  "schema": 1,
+  "id": "nude-anatomy",
+  "name": "Nude Anatomy (Kerosene add-on, 18+)",
+  "author": "porkeee",
+  "homepage": "https://git.gtahub.st/porkeee/kerosene-anatomy",
+  "license": "MIT",
+  "kind": "mod",
+  "category": [
+    "characters"
+  ],
+  "summary": {
+    "en": "18+: puts the game's own nude anatomy on undressed characters, with options to undress NPCs or yourself.",
+    "nl": "18+: zet de eigen naakte anatomie van het spel op ontklede personages, met opties om NPC's of jezelf uit te kleden."
+  },
+  "description": {},
+  "how_to_use": {
+    "en": "Adults only. Open Kerosene > Nude Anatomy and turn Anatomy on. Undress All NPCs, Nude Player and the Selected Ped page are there too. No readme from the author.",
+    "nl": "Alleen voor volwassenen. Open Kerosene > Nude Anatomy en zet Anatomy aan. Daar staan ook Undress All NPCs, Nude Player en de pagina Selected Ped. De maker heeft geen readme."
+  },
+  "images": [],
+  "claims": {
+    "files": [],
+    "hotkeys": []
+  },
+  "requires": [
+    {
+      "id": "kerosene"
+    }
+  ],
+  "conflicts": [],
+  "versions": [
+    {
+      "version": "0.6.21",
+      "released": "2026-12-23",
+      "asset": {
+        "url": "https://git.gtahub.st/porkeee/kerosene-anatomy/releases/download/0.6.21/Anatomy.zip",
+        "sha256": "3571cd1d93c8cdf8fe994ba752e9021817991ffd3d18d7244532ebeef1942deb",
+        "size": 146200
+      },
+      "builds": {},
+      "install": [
+        {
+          "from": "Anatomy.asi",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "First version"
+      }
+    }
+  ]
+}
