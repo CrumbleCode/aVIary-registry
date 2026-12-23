@@ -1,0 +1,69 @@
+{
+  "schema": 1,
+  "id": "selector",
+  "name": "Selector",
+  "author": "eyedeuh",
+  "homepage": "https://github.com/eyedeuh/selector",
+  "license": "Proprietary: free to use, no redistribution",
+  "kind": "mod",
+  "category": [
+    "gameplay"
+  ],
+  "summary": {
+    "en": "Fire modes for automatic guns: full auto, three-round burst and semi-auto.",
+    "nl": "Vuurmodi voor automatische wapens: volautomatisch, salvo van drie en semi-automatisch."
+  },
+  "description": {},
+  "how_to_use": {
+    "en": "Switch fire mode while holding an automatic gun; the click volume is in Selector\\selector.ini.",
+    "nl": "Wissel van vuurmodus met een automatisch wapen in de hand; het volume van de klik staat in Selector\\selector.ini."
+  },
+  "images": [
+    "https://raw.githubusercontent.com/eyedeuh/selector/main/selector_main.png",
+    "https://raw.githubusercontent.com/eyedeuh/selector/main/auto.gif",
+    "https://raw.githubusercontent.com/eyedeuh/selector/main/burst.gif",
+    "https://raw.githubusercontent.com/eyedeuh/selector/main/semi.gif"
+  ],
+  "claims": {
+    "files": [],
+    "hotkeys": []
+  },
+  "requires": [
+    {
+      "id": "vicehook",
+      "min": "0.26.0"
+    }
+  ],
+  "conflicts": [],
+  "versions": [
+    {
+      "version": "1.0.3",
+      "released": "2026-12-22",
+      "asset": {
+        "url": "https://github.com/eyedeuh/SELECTOR/releases/download/1.0.3/Selector-1.0.3.zip",
+        "sha256": "7804f9c570f9d834524b9b028b0bb2dcaeb8afad35fd1a0b160836b1e31a0f8d",
+        "size": 693874
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "Selector.asi",
+          "to": "{mods}/"
+        },
+        {
+          "from": "Selector/**",
+          "to": "{mods}/Selector/"
+        }
+      ],
+      "keep_on_update": [
+        "{mods}/Selector/selector.ini"
+      ],
+      "changelog": {
+        "en": "## WHAT'S NEW IN 1.0.3\r\n✣ No more switching by accident while you reload. If your reload kicks in while you hold, that hold won't change the mode. Let go & hold again once the reload is done\r\n✣ A hold right after a reload finishes doesn't count either, so a reload can't run straight into a mode change\r\n✣ With a full mag (no reload), holding switches just like before"
+      }
+    }
+  ]
+}

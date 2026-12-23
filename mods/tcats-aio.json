@@ -1,0 +1,63 @@
+{
+  "schema": 1,
+  "id": "tcats-aio",
+  "name": "tcat's AIO: Leonida Local",
+  "author": "trashcat710",
+  "homepage": "https://github.com/trashcat710/tcats-aio",
+  "license": "None given",
+  "kind": "mod",
+  "category": [
+    "gameplay"
+  ],
+  "summary": {
+    "en": "Six phone apps that add homes, cars, jobs, rides, businesses and finances to story mode.",
+    "nl": "Zes telefoonapps die huizen, auto's, banen, ritten, bedrijven en financiën aan de verhaalmodus toevoegen."
+  },
+  "description": {},
+  "how_to_use": {
+    "en": "In free roam, open the phone and find the folder Leonida Local. The phone needs a free app slot.",
+    "nl": "Open in vrij rondrijden de telefoon en zoek de map Leonida Local. De telefoon heeft een vrije app-plek nodig."
+  },
+  "images": [
+    "https://raw.githubusercontent.com/trashcat710/tcats-aio/main/.github/previews/01-leonida-local.png",
+    "https://raw.githubusercontent.com/trashcat710/tcats-aio/main/.github/previews/02-properties.png",
+    "https://raw.githubusercontent.com/trashcat710/tcats-aio/main/.github/previews/03-motors.png",
+    "https://raw.githubusercontent.com/trashcat710/tcats-aio/main/.github/previews/04-work-and-rydeme.png"
+  ],
+  "claims": {
+    "files": [],
+    "hotkeys": []
+  },
+  "requires": [
+    {
+      "id": "vise",
+      "min": "0.6.0"
+    }
+  ],
+  "conflicts": [],
+  "versions": [
+    {
+      "version": "1.0.0-rc.6",
+      "released": "2026-12-19",
+      "asset": {
+        "url": "https://github.com/trashcat710/tcats-aio/releases/download/v1.0.0-rc.6/tcats-aio-v1.0.0-rc.6.zip",
+        "sha256": "6c77d517fc8242f511dabf1c5e2cecf3c575cab35c21d715b59451d1caed8cc0",
+        "size": 953378
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "scripts/**",
+          "to": "{exe}/scripts/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "**Story mode prerelease** · GTA VI Story 1.0.2.1 · VISE 0.6\n\nDownload **tcats-aio-v1.0.0-rc.6.zip** below. The source archives are for developers. [Installation and controls](https://github.com/trashcat710/tcats-aio/blob/v1.0.0-rc.6/README.md) · [Release notes](https://github.com/trashcat710/tcats-aio/blob/v1.0.0-rc.6/CHANGELOG.md)\n\nOpen your phone and look for **Leonida Local**. The folder brings six apps together using the game’s own phone controls.\n\n- **Properties** lets you browse Palm & Key, buy a home and manage the space inside.\n- **Motors** lists 152 vehicles in Redline. Choose a garage, mark a delivery spot and manage parking.\n- **Work** offers hands-on local shifts, county routes and after-hours jobs.\n- **RydeMe** lets you pick up passengers, complete fares and earn tips.\n- **Businesses** lets you hire staff, restock, buy upgrades and collect profits.\n- **Money** tracks recent activity, spending and savings goals.\n\nHomes and cars are shared by both protagonists. Only the original buyer can claim an eligible refund. Work and business records follow the character.\n\n## Before you install\n\n**Purchases spend real story-mode funds.** Make a separate manual save. Close the game and back up the active saves and the VISE scripts folder together, including its hidden .data folder. Restore matching copies if you need to roll back.\n\nUse the attached install ZIP. Copy its scripts contents into your existing VISE scripts folder and merge lib. Keep file names unchanged. Use the D-pad, A and B to navigate. The game phone needs an available app slot.\n\nVISE with Luau, phone support and standard helper libraries is required. No additional mods or photo downloads are needed. The package uses illustrated categories.\n\n## Changes in RC6\n\nThis update protects vehicle returns and delivery, keeps outfit backups through incomplete reads and checks that you can leave your home before a sale. Jobs and rides wait for an active save to finish before paying out. A payment under review no"
+      }
+    }
+  ]
+}

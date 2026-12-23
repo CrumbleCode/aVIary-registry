@@ -15,7 +15,9 @@ A mod is listed only if all of these hold:
 1. **Open source.** The code is in a public repository on GitHub or git.gtahub.st and the release is
    built from it. A curator can make an exception for a well-known mod without public source; its
    description then says so.
-2. **Licence.** An OSI licence (MIT, GPL, Apache, ...) or written permission to link the download.
+2. **Licence.** An OSI licence (MIT, GPL, Apache, ...) is best. A public repo without a licence, or with
+   "all rights reserved", is listed too: aVIary only links the author's own download and never
+   re-hosts it. The entry's `license` then says `None given` or the author's terms.
 3. **A download from the mod's own repo** on GitHub or git.gtahub.st: a release `.zip`, a single
    release file (a `.dll`, `.asi` or installer `.exe`), or (GitHub only) the source zip of a release tag. No external hosts, no passwords,
    no `.rar`/`.7z`. aVIary downloads exactly that file and checks its SHA-256.
@@ -23,7 +25,9 @@ A mod is listed only if all of these hold:
    runners, emulators or builds (also not bundled inside a mod or its launcher).
 5. **No scripts, ever.** aVIary never places or runs `.bat`, `.cmd`, `.ps1` or similar. A mod's
    programs (`.exe`, such as a co-op launcher) are placed only by a rule marked `program`, and
-   started only when the player presses the mod's button (`launch`). A mod's own installer is used
+   started only when the player presses the mod's button (`launch`). The `.js` of a web page that
+   the mod shows itself (a phone app next to its `index.html`) is placed only by a rule marked
+   `web`. A mod's own installer is used
    only when aVIary cannot place the files itself (for example because they go into the game folder);
    the installer must be able to take the mod out again.
 6. **No malware signs.** New accounts with sudden stars, obfuscated loaders, telemetry without
@@ -34,7 +38,7 @@ A mod is listed only if all of these hold:
 Mod authors are welcome to add their own mod with a pull request (or the **Submit a mod** form).
 Entries from outside the curators must fit aVIary's switch-on/switch-off model: only files that
 aVIary places, so the mod can be switched on, off and removed in one click. CI refuses `program`
-rules, `launch`, `installer` and `ini` in those pull requests; a curator adds those when needed.
+and `web` rules, `launch`, `installer` and `ini` in those pull requests; a curator adds those when needed.
 A curator still reviews and tries every pull request before it is merged.
 
 ## Your own list
@@ -56,7 +60,7 @@ pull request and downloads the archives the pull request changes.
 | `requires` | ids of helpers it needs, with an optional `min` version |
 | `claims.files` | files only one enabled mod may own, e.g. `{exe}/xinput1_4.dll` |
 | `versions[].asset` | release download URL (GitHub or git.gtahub.st), `sha256`, `size` |
-| `versions[].install` | `from` glob in the zip -> `to` under `{mods}/` or `{exe}/`; `"program": true` lets a rule place `.exe` files |
+| `versions[].install` | `from` glob in the zip -> `to` under `{mods}/` or `{exe}/`; `"program": true` lets a rule place `.exe` files; `"web": true` lets it place the `.js` of a phone app's web page |
 | `versions[].launch` | programs the player can start from aVIary: `from` (placed by a program rule) and a `label` |
 | `versions[].provides` | curators only: a helper this version brings its own copy of, as `id`, the helper `version` it matches and the `plugins` folder it loads that helper's plugins from. VISE gives `{"id": "vicehook", "version": "0.17.0", "plugins": "{exe}/plugins/"}`: while VISE is on, aVIary puts the ViceHook mods' `{mods}` files in that folder and switches ViceHook itself off. A mod that needs a newer ViceHook than `version` cannot be installed beside it |
 | `versions[].installer` | only when files cannot be placed: `file` (the `.exe`), `install_args`, `uninstall_args` or `uninstall_help` |

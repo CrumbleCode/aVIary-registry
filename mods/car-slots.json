@@ -1,0 +1,60 @@
+{
+  "schema": 1,
+  "id": "car-slots",
+  "name": "Car Slots",
+  "author": "Megavigore33",
+  "homepage": "https://github.com/Megavigore33/CarSlots",
+  "license": "MIT",
+  "kind": "mod",
+  "category": [
+    "vehicles"
+  ],
+  "summary": {
+    "en": "100 extra vehicle storage slots with a phone app, delivery and BuckMe payments.",
+    "nl": "100 extra opslagplekken voor voertuigen met een telefoonapp, bezorging en betalen met BuckMe."
+  },
+  "description": {},
+  "how_to_use": {
+    "en": "Open the phone and pick the red car icon next to Settings, or press End.",
+    "nl": "Open de telefoon en kies het rode auto-icoon naast Instellingen, of druk op End."
+  },
+  "images": [],
+  "claims": {
+    "files": [],
+    "hotkeys": [
+      "End"
+    ]
+  },
+  "requires": [
+    {
+      "id": "vicehook",
+      "min": "0.19.0"
+    }
+  ],
+  "conflicts": [],
+  "versions": [
+    {
+      "version": "0.8.1",
+      "released": "2026-12-22",
+      "asset": {
+        "url": "https://github.com/Megavigore33/CarSlots/releases/download/v0.8.1/Car-Slots-0.8.1.zip",
+        "sha256": "04e3bc4e06bd8fc7d92d35a26464e3cec703c82c3b5bfb2a53b9770233875c30",
+        "size": 357349
+      },
+      "builds": {
+        "vodka": "untested",
+        "larpcity": "untested"
+      },
+      "install": [
+        {
+          "from": "GarageLibre.asi",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "Car Slots v0.8.1 :\r\n\r\n- Car trunk are now available\r\n\r\nTested only with Vodka 0.9.0"
+      }
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "schema": 1,
+  "id": "wheel-ffb",
+  "name": "Wheel FFB",
+  "author": "gorys4121",
+  "homepage": "https://github.com/gorys4121/Larp-FFB-mod",
+  "license": "None given",
+  "kind": "mod",
+  "category": [
+    "vehicles"
+  ],
+  "summary": {
+    "en": "Steering wheel, pedals and H-shifter support with force feedback, clutch, DriveCam and a sim HUD.",
+    "nl": "Ondersteuning voor stuur, pedalen en H-shifter met force feedback, koppeling, DriveCam en een sim-HUD."
+  },
+  "description": {},
+  "how_to_use": {
+    "en": "Press F8 in the game to bind your wheel, pedals and shifter, then save the config.",
+    "nl": "Druk in het spel op F8 om je stuur, pedalen en shifter in te stellen en sla de configuratie op."
+  },
+  "images": [
+    "https://raw.githubusercontent.com/gorys4121/Larp-FFB-mod/main/WheelFFB-v3.1.0-banner.jpg"
+  ],
+  "claims": {
+    "files": [],
+    "hotkeys": [
+      "F8"
+    ]
+  },
+  "requires": [],
+  "conflicts": [
+    "wheel-bridge"
+  ],
+  "versions": [
+    {
+      "version": "3.1.0",
+      "released": "2026-12-20",
+      "asset": {
+        "url": "https://github.com/gorys4121/Larp-FFB-mod/releases/download/v3.1.0/WheelFFB-v3.1.0.zip",
+        "sha256": "4d4d68633788edc77fa8be62a0e8b0d54807af58a9186ab926d8f065720b24e7",
+        "size": 371620
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "WheelFFB.asi",
+          "to": "{mods}/"
+        },
+        {
+          "from": "WheelFFB.ini",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [
+        "{mods}/WheelFFB.ini"
+      ],
+      "changelog": {
+        "en": "## What's New in v3.1.0\r\n\r\n### SimHub UDP Telemetry Exporter\r\n- Native 324-byte **Forza Horizon 5 \"Data Out\"** UDP stream (`127.0.0.1:9999` default, ~62.5 Hz) for **SimHub** ShakeIt Wind, Bass Shakers, and external dashboards.\r\n- Enable in **`F8 → HUD & Speedometer`** (`SimHub UDP Telemetry` & `SimHub UDP Port`).\r\n- Uses real computed lateral slip ratio and slip angle, and silences cleanly (`IsRaceOn = 0`) when paused or on foot.\r\n\r\n### FFB Smoothing\r\n- Added a `dt`-aware temporal low-pass **FFB Smoothing** slider (`0–95%`, default `15%`; `0%` = raw instant) in **`F8 → FFB & Steering`**.\r\n- Applied before directional crash/curb kicks so steering feels smoother without dulling impact feedback.\r\n\r\n### Manual Ignition & Engine Controls\r\n- **Manual Ignition Only** (`F8 → Gearbox & Clutch`): require your bound Starter/Ignition button to crank or restart instead of auto-cranking with the clutch.\r\n- **Keep Engine On Exit** (`F8 → Gearbox & Clutch`): preserves manual engine-off state when stepping out of and back into a vehicle.\r\n- Bound **Starter / Ignition** button now toggles engine off/on on press (with clutch/neutral safety check) while still supporting hold-to-crank.\r\n- Clutchless stall restart is now properly gated to active shifts.\r\n\r\n### Bindings & Input Improvements\r\n- **D-Pad / POV Button Binding**: bind wheel D-pad directions directly (`D-Up`, `D-Right`, `D-Down`, `D-Left`).\r\n- **Auto Reverse Toggle** binding (`F8 → Device Bindings`): toggle between Automatic and Sequential transmission modes with one button.\r\n- **Clear All Bindings** button in `F8 → Device Bindings`.\r\n- **Gamepad Auto-Filter**: skips XInput/Xbox/DualSense/DualShock/Switch Pro/8BitDo controllers during DirectInput wheel detection.\r\n- **Hot-Reconnect & Poll Safety**: device names update dynamically after USB reconnects, and input reads are gated on successful device polls.\r\n\r\n### Camera & Hotkeys\r\n- **Single-Owner View-Mode State Machine**: eliminates competing mode transitions between menus, veh"
+      }
+    }
+  ]
+}

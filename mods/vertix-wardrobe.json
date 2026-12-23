@@ -1,0 +1,75 @@
+{
+  "schema": 1,
+  "id": "vertix-wardrobe",
+  "name": "Vertix Wardrobe (Outfit Unlocker VI)",
+  "author": "KennelyRay",
+  "homepage": "https://github.com/KennelyRay/OutfitUnlockerVI",
+  "license": "None given",
+  "kind": "mod",
+  "category": [
+    "characters"
+  ],
+  "summary": {
+    "en": "Browse the whole wardrobe for Jason and Lucia, try items on and unlock them, with a save backup first.",
+    "nl": "Blader door de hele garderobe van Jason en Lucia, pas kleding en ontgrendel ze, met eerst een back-up van je save."
+  },
+  "description": {},
+  "how_to_use": {
+    "en": "Press F11 to open and close the wardrobe. Enter puts an item on.",
+    "nl": "Druk op F11 om de garderobe te openen en te sluiten. Enter trekt een stuk aan."
+  },
+  "images": [
+    "https://raw.githubusercontent.com/KennelyRay/OutfitUnlockerVI/main/docs/images/menu-browse.png",
+    "https://raw.githubusercontent.com/KennelyRay/OutfitUnlockerVI/main/docs/images/item-panel.png",
+    "https://raw.githubusercontent.com/KennelyRay/OutfitUnlockerVI/main/docs/images/ready-card.png",
+    "https://raw.githubusercontent.com/KennelyRay/OutfitUnlockerVI/main/docs/images/browse-filters.png"
+  ],
+  "claims": {
+    "files": [],
+    "hotkeys": [
+      "F11"
+    ]
+  },
+  "requires": [
+    {
+      "id": "vicehook",
+      "min": "0.29.2"
+    }
+  ],
+  "conflicts": [],
+  "versions": [
+    {
+      "version": "Release-0.15",
+      "released": "2026-12-22",
+      "asset": {
+        "url": "https://github.com/KennelyRay/OutfitUnlockerVI/releases/download/Release-0.15/VertixWardrobe0.15.0.zip",
+        "sha256": "8b4484bb19a96d6f738c8a12ed9deaa2122a6b4bbae81abb2e3bfedc83c2e015",
+        "size": 602609
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "VertixWardrobe.asi",
+          "to": "{mods}/"
+        },
+        {
+          "from": "VertixWardrobe.manifest.ini",
+          "to": "{mods}/"
+        },
+        {
+          "from": "VertixWardrobe/**",
+          "to": "{mods}/VertixWardrobe/"
+        }
+      ],
+      "keep_on_update": [
+        "{mods}/VertixWardrobe/VertixWardrobe.ini"
+      ],
+      "changelog": {
+        "en": "## VertixWardrobe 0.15.0\r\n\r\n### New\r\n- **Looks tab:** save the outfit you're wearing as a look, then wear, replace or delete it later. Replace and delete ask first. Looks are kept in `looks.txt` and never touch the game's save or its Saved Outfits slots. Wearing a look puts on only what that character owns (plus hair, makeup and tattoos); anything else is left out and named.\r\n- **Hold to compare:** while previewing, hold **X** (controller) or **Delete** (keyboard) to see your own outfit, and let go to see the preview again.\r\n- **Wear owned items:** an item you already own now offers **Wear it** instead of \"Can't unlock\".\r\n- **Apply hair, tattoos and makeup:** looks the game can't unlock now offer **Apply haircut**, **Apply tattoo**, **Apply makeup** and so on. They stay on your character but aren't added to the wardrobe.\r\n- **Menu look settings:** menu size (80–120%), side (left or right) and background opacity (40–100%).\r\n- **Other character's ownership:** with one character chosen in Browse, items both can wear show \"Lucia owns it\" or \"Jason owns it\", and the item panel says since when.\r\n\r\n### Improved\r\n- **Search:** several words in any order (`jacket tan`), colour names, and grey/gray. Matches are highlighted in the list.\r\n- **Tattoo previews:** the camera now frames the upper body.\r\n- **Menu memory:** the menu remembers tabs by name. After updating, it may open on Browse once.\r\n\r\n### Notes\r\n- Wear it, Apply and wearing a look back up your saves first, the same as an unlock.\r\n- Applied hair and tattoos aren't owned, so the game may not keep them after a restart. Reports are welcome.\r\n- Install and update steps are unchanged: see the README."
+      }
+    }
+  ]
+}

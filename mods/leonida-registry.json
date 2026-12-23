@@ -32,7 +32,9 @@
       "min": "0.5.2"
     }
   ],
-  "conflicts": [],
+  "conflicts": [
+    "phone-kit"
+  ],
   "versions": [
     {
       "version": "0.4.0",
@@ -57,7 +59,8 @@
         },
         {
           "from": "scripts/**",
-          "to": "{exe}/scripts/"
+          "to": "{exe}/scripts/",
+          "web": true
         }
       ],
       "keep_on_update": [],
@@ -88,7 +91,8 @@
         },
         {
           "from": "scripts/**",
-          "to": "{exe}/scripts/"
+          "to": "{exe}/scripts/",
+          "web": true
         }
       ],
       "keep_on_update": [],
@@ -119,7 +123,8 @@
         },
         {
           "from": "scripts/**",
-          "to": "{exe}/scripts/"
+          "to": "{exe}/scripts/",
+          "web": true
         }
       ],
       "keep_on_update": [],
@@ -150,7 +155,8 @@
         },
         {
           "from": "scripts/**",
-          "to": "{exe}/scripts/"
+          "to": "{exe}/scripts/",
+          "web": true
         }
       ],
       "keep_on_update": [],
@@ -181,7 +187,8 @@
         },
         {
           "from": "scripts/**",
-          "to": "{exe}/scripts/"
+          "to": "{exe}/scripts/",
+          "web": true
         }
       ],
       "keep_on_update": [],

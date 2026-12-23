@@ -1,0 +1,61 @@
+{
+  "schema": 1,
+  "id": "bikestripper",
+  "name": "BikeStripper",
+  "author": "admmurph",
+  "homepage": "https://github.com/admmurph/BikeStripper",
+  "license": "None given",
+  "kind": "mod",
+  "category": [
+    "vehicles"
+  ],
+  "summary": {
+    "en": "Adds No Mirrors and No Plate options to the bike mod shops.",
+    "nl": "Voegt de opties Geen spiegels en Geen kenteken toe aan de motorzaken."
+  },
+  "description": {},
+  "how_to_use": {
+    "en": "In any shop that customizes bikes, the options are in the mirrors and plate position menus. Prices are in BikeStripper.ini.",
+    "nl": "In elke zaak die motoren aanpast staan de opties in de menu's voor spiegels en kentekenpositie. De prijzen staan in BikeStripper.ini."
+  },
+  "images": [
+    "https://raw.githubusercontent.com/admmurph/BikeStripper/main/docs/screenshot.png"
+  ],
+  "claims": {
+    "files": [],
+    "hotkeys": []
+  },
+  "requires": [],
+  "conflicts": [],
+  "versions": [
+    {
+      "version": "1.1.0",
+      "released": "2026-12-19",
+      "asset": {
+        "url": "https://github.com/admmurph/BikeStripper/releases/download/v1.1.0/BikeStripper-1.1.0.zip",
+        "sha256": "dbc275413fd051c1a9e2b191b21b3f931268066a8e7c73a3fdf4d4e6eca31069",
+        "size": 115203
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "BikeStripper.dll",
+          "to": "{mods}/"
+        },
+        {
+          "from": "BikeStripper.ini",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [
+        "{mods}/BikeStripper.ini"
+      ],
+      "changelog": {
+        "en": "- **No Mirrors** is now on every bike with a mirrors option, not only the bikes with a plate position option. That adds the Ragno, Sovereign 107, FCR, Nimbe, Aphid, Enduro and Blazer 4. Tested on the Ragno and Sovereign 107.\n- **No Plate** is unchanged. It is only on the 12 bikes with a *plate position* option (mostly sport and dirt bikes). Scooters and cruisers only have cosmetic plate options, so they don't get it.\n- The README lists which bikes get which option.\n\n**Install:** put `BikeStripper.dll` and `BikeStripper.ini` from the zip into Vodka's `mods` folder. When updating, replace the DLL; your ini is kept as it is.\n\n**Requires** GTA VI Xbox build 1.0.2.1 running under Vodka. Removing the mod is safe: bikes go back to their stock mirrors and plate.\n"
+      }
+    }
+  ]
+}

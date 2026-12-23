@@ -1,0 +1,92 @@
+{
+  "schema": 1,
+  "id": "real-garages-vi",
+  "name": "Real Garages VI",
+  "author": "korpsicle",
+  "homepage": "https://github.com/korpsicle/real-garages-vi",
+  "license": "MIT",
+  "kind": "mod",
+  "category": [
+    "vehicles",
+    "gameplay"
+  ],
+  "summary": {
+    "en": "Buy parking lots from a phone app, register your cars and find them parked on their spaces for real.",
+    "nl": "Koop parkeerterreinen via een telefoonapp, registreer je auto's en vind ze echt geparkeerd op hun plek terug."
+  },
+  "description": {
+    "en": "Form a company with a lawyer, buy one of four lots from the Sunshine app and register your vehicles there. Registered cars stay on their spaces: walk up and drive one away, or have Rafi bring it to you, fixed up. Your story save keeps a small record of your company, lots and cars that the game ignores.",
+    "nl": "Richt een bedrijf op met een advocaat, koop een van vier terreinen in de Sunshine-app en registreer je voertuigen daar. Geregistreerde auto's blijven op hun plek staan: loop erheen en rij weg, of laat Rafi ze opgeknapt naar je brengen. Je verhaal-save houdt een klein verslag bij van je bedrijf, terreinen en auto's dat het spel zelf negeert."
+  },
+  "how_to_use": {
+    "en": "Open the phone: Sunshine is on the home screen. Read Marv's letter to begin. At Rafi's door press G (controller: D-pad right). Needs Microsoft Edge WebView2 (part of Windows 11).",
+    "nl": "Open de telefoon: Sunshine staat op het beginscherm. Lees de brief van Marv om te beginnen. Bij de deur van Rafi druk je op G (controller: D-pad rechts). Heeft Microsoft Edge WebView2 nodig (zit in Windows 11)."
+  },
+  "images": [
+    "https://raw.githubusercontent.com/korpsicle/real-garages-vi/main/docs/images/hero-features.jpg",
+    "https://raw.githubusercontent.com/korpsicle/real-garages-vi/main/docs/images/header-lots.jpg",
+    "https://raw.githubusercontent.com/korpsicle/real-garages-vi/main/docs/images/header-marinas.jpg",
+    "https://raw.githubusercontent.com/korpsicle/real-garages-vi/main/docs/images/header-airfield.jpg"
+  ],
+  "claims": {
+    "files": [],
+    "hotkeys": [
+      "G"
+    ]
+  },
+  "requires": [
+    {
+      "id": "vise",
+      "min": "0.6.0"
+    }
+  ],
+  "conflicts": [],
+  "versions": [
+    {
+      "version": "0.17.0",
+      "released": "2026-12-23",
+      "asset": {
+        "url": "https://github.com/korpsicle/real-garages-vi/releases/download/v0.17.0/real-garages-vi-0.17.0.zip",
+        "sha256": "4a1947aa9ed25d366973a72317fd5860f988c7c03bad84b2c76a9a38d64280cf",
+        "size": 1439405
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "plugins/*.asi",
+          "to": "{exe}/plugins/"
+        },
+        {
+          "from": "plugins/real-garages-vi.ini",
+          "to": "{exe}/plugins/"
+        },
+        {
+          "from": "plugins/rgvi-phone/rgvi-phone-host.exe",
+          "to": "{exe}/plugins/rgvi-phone/",
+          "program": true
+        },
+        {
+          "from": "scripts/*.luau",
+          "to": "{exe}/scripts/"
+        },
+        {
+          "from": "scripts/lib/**",
+          "to": "{exe}/scripts/lib/"
+        },
+        {
+          "from": "scripts/real_garages_phone/**",
+          "to": "{exe}/scripts/real_garages_phone/"
+        }
+      ],
+      "keep_on_update": [
+        "{exe}/plugins/real-garages-vi.ini"
+      ],
+      "changelog": {
+        "en": "**One download, and the phone app behaves.** Real Garages VI now brings everything the Sunshine app needs, so you no longer have to install phone-kit first.\r\n\r\n- **No more double presses.** On some keyboard setups one press counted twice: the list skipped rows, Buy confirmed itself, and Cancel reopened the sheet (#4). One press is now one step.\r\n- **The phone recovers from a crash.** If Jason loses the phone in a wreck with the app open, it no longer gets stuck.\r\n- **Your own keys work.** The app and Rafi's menu follow what you've bound in the game, including R for Back.\r\n- **Works beside phone-kit.** Keep it if other apps of yours use it. The two share nothing.\r\n\r\nYour save, lots and vehicles carry over.\r\n\r\n**Updating:** close the game, then copy both the `scripts` and `plugins` folders from the zip over the old ones, and say yes to replacing files. Keep your own `real-garages-vi.ini` if you changed it. This also switches off the old Sunshine app in phone-kit's folder, so you don't see two.\r\n\r\n**New in `plugins`:** `rgvi-phone.asi` and the `rgvi-phone` folder. Without them there's no app on the phone.\r\n\r\nTested with a keyboard and a standard XInput controller. If your buttons don't work in the app, please open an issue and attach your `vise.log`.\r\n\r\nFor GTA VI 1.0.2.1, with VISE 0.6.0 or later. VISE 0.9.8 or later puts Marv in the phone's own Messages.\r\n\r\n**Credits:** the phone app is built on [phone-kit](https://github.com/dazacode/phone-kit) by **@dazacode**. This mod ships its own changed copy, so please report phone problems here, not there. Reading buttons through the game's own menu actions follows Swoy's pull request to phone-kit. If you'd like to make a phone app of your own, start with phone-kit.\r\n"
+      }
+    }
+  ]
+}
