@@ -101,7 +101,8 @@
       ],
       "changelog": {
         "en": "## Villain Wear v0.2.21\n\nHotfix release for **Windows (VODKA / LARP)** and **Linux (PengVIn)** — built reproducibly from commit `e74c04b869e01db987f7101d42881357fb1f600e`.\n\n### Fixes in v0.2.21\n- **Face Sculpt Unlock & Mod Compatibility**:\n  - Added chainable post-call hooking (`hook_entry_after_chainable`) for the skeleton pose routine (`S_SKEL_POSE`, `0x04DA_5740`), allowing Villain Wear to chain cleanly onto existing `jmp` detours placed by sibling mods (such as Kerosene or Modmee) instead of locking out Face editing.\n  - Relaxed the 4 call-only skeleton helper checks (`S_SKEL_UPDATE`, `S_SKEL_WORLD_POS`, `S_SKEL_WORLD_ROT`, `S_BONE_ID_TO_IDX`) to accept valid entry detours (`call_site_ok"
-      }
+      },
+      "available": false
     },
     {
       "version": "0.2.21-beta.1",

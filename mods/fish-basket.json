@@ -106,8 +106,8 @@
       "released": "2026-12-21",
       "asset": {
         "url": "https://github.com/Patasnijak/fish-basket/releases/download/v1.4.0/FishBasket-1.4.0.zip",
-        "sha256": "c69789b4f8235545ae0c32e03551047ee90eac06ab321b8d5a98a8485222060f",
-        "size": 243423
+        "sha256": "5a43e6da3b7bfd13b73b629b8568e5a695745fb5fdde8db566adb17e37ea9743",
+        "size": 244300
       },
       "builds": {
         "larpcity": "untested",
