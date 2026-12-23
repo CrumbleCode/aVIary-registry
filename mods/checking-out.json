@@ -26,9 +26,7 @@
     "files": [
       "{mods}/Starlet.dll"
     ],
-    "hotkeys": [
-      "Ctrl+Shift+F12"
-    ]
+    "hotkeys": []
   },
   "requires": [],
   "conflicts": [],

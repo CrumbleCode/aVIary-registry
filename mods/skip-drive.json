@@ -1,0 +1,58 @@
+{
+  "schema": 1,
+  "id": "skip-drive",
+  "name": "Skip Drive",
+  "author": "Eman",
+  "homepage": "https://git.gtahub.st/Eman/skip-drive",
+  "license": "GPL-3.0",
+  "kind": "mod",
+  "category": [
+    "gameplay"
+  ],
+  "summary": {
+    "en": "Skip the ride when your partner drives, with the same Skip Journey button as in taxis. Beta.",
+    "nl": "Sla de rit over als je partner rijdt, met dezelfde Skip Journey-knop als in taxi's. Bèta."
+  },
+  "description": {},
+  "how_to_use": {
+    "en": "With your partner driving and a waypoint more than 300 m away, hold LT on your partner and hold Y on Skip Journey. Tested with a controller.",
+    "nl": "Laat je partner rijden met een waypoint verder dan 300 m, houd LT op je partner en houd Y ingedrukt op Skip Journey. Getest met een controller."
+  },
+  "images": [
+    "https://git.gtahub.st/Eman/skip-drive/raw/branch/main/media/day.gif",
+    "https://git.gtahub.st/Eman/skip-drive/raw/branch/main/media/night.gif"
+  ],
+  "claims": {
+    "files": [],
+    "hotkeys": []
+  },
+  "requires": [
+    {
+      "id": "vicehook",
+      "min": "0.16.0"
+    }
+  ],
+  "conflicts": [],
+  "versions": [
+    {
+      "version": "0.10.4",
+      "released": "2026-12-22",
+      "asset": {
+        "url": "https://git.gtahub.st/Eman/skip-drive/releases/download/v0.10.4/SkipDrive-0.10.4.zip",
+        "sha256": "d64ad3e2c6c764d3915565ba4f01febe20812d42fbf0768471877760d7bd083d",
+        "size": 106209
+      },
+      "builds": {},
+      "install": [
+        {
+          "from": "SkipDrive-0.10.4/SkipDrive.asi",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "First public release. Skip the ride when your partner is driving, the way taxis and RydeMe do.\n\n- Hold LT on your partner, then hold Y: **Skip Journey**\n- Works with Lucia or Jason driving\n- Uses the game's own ride transition, with the HUD hidden\n- Arrives on the road close to your waypoint, and your partner drives the rest\n- The clock moves on by the length of the drive\n\n**Install**\n1. Install [ViceHook](https://github.com/0x000NULL/vicehook/releases/latest) if you don't have it. Skip Drive needs 0.16 or\n   newer and was tested with 0.28.1.\n2. Close the game and unzip `SkipDrive-0.10.4.zip`.\n3. Copy `SkipDrive.asi` into your recomp's `mods` folder, right beside `ViceHook.dll`.\n4. Start the game, set a waypoint and let your partner drive.\n\nThe README has the full guide, with the folder for each recomp and what to check if the button does not show.\n\n**Beta:** not tested on a mission with your partner driving, so save first. Tested with a controller only, in Vodka on game\nbuild 1.0.2.1. The README lists every test, including the ones not done.\n\n**Downloads**\n- `SkipDrive-0.10.4.zip`: the mod\n- `SkipDrive-0.10.4-source.zip`: the source code (GPL-3.0)\n"
+      }
+    }
+  ]
+}

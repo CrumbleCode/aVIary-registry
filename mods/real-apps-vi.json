@@ -1,0 +1,63 @@
+{
+  "schema": 1,
+  "id": "real-apps-vi",
+  "name": "Real Apps VI",
+  "author": "ZBGC",
+  "homepage": "https://github.com/ZBGC/Real-Apps-VI",
+  "license": "MIT",
+  "kind": "mod",
+  "category": [
+    "characters"
+  ],
+  "summary": {
+    "en": "Gives the in-game phone apps real-world names and icons, plus new wallpapers.",
+    "nl": "Geeft de apps op de telefoon in het spel echte namen en iconen, plus nieuwe achtergronden."
+  },
+  "description": {},
+  "how_to_use": {
+    "en": "Works by itself once VISE is on: open the phone. Settings are in scripts/lib/real_apps_vi_config.luau.",
+    "nl": "Werkt vanzelf zodra VISE aan staat: open de telefoon. Instellingen staan in scripts/lib/real_apps_vi_config.luau."
+  },
+  "images": [
+    "https://raw.githubusercontent.com/ZBGC/Real-Apps-VI/main/docs/banner.jpg"
+  ],
+  "claims": {
+    "files": [],
+    "hotkeys": []
+  },
+  "requires": [
+    {
+      "id": "vise",
+      "min": "0.9.5"
+    }
+  ],
+  "conflicts": [],
+  "versions": [
+    {
+      "version": "1.5.2",
+      "released": "2026-12-23",
+      "asset": {
+        "url": "https://github.com/ZBGC/Real-Apps-VI/releases/download/v1.5.2/Real-Apps-VI-v1.5.2.zip",
+        "sha256": "a3f3d53002ae4de21148d1a57a972c15c8c34ba01278060161367ccc674a8035",
+        "size": 5220657
+      },
+      "builds": {},
+      "install": [
+        {
+          "from": "bin/scripts/**",
+          "to": "{exe}/scripts/"
+        },
+        {
+          "from": "bin/mods/**",
+          "to": "{exe}/mods/"
+        }
+      ],
+      "keep_on_update": [
+        "{exe}/scripts/lib/real_apps_vi_config.luau"
+      ],
+      "changelog": {
+        "en": "![Real-Apps-VI](https://raw.githubusercontent.com/ZBGC/Real-Apps-VI/main/docs/banner.jpg)\r\n\r\n- **New phone icon:** the green iPhone look, large, small and on the call screen.\r\n- **Chase** picture for the bank contact, and a sharper Apple mark.\r\n\r\n### Install\r\nClose the game, extract the zip and double-click `Install.bat`. Needs VISE 0.9.5 or newer.\r\n"
+      }
+    }
+  ]
+}

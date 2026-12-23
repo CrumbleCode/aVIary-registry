@@ -1,0 +1,60 @@
+{
+  "schema": 1,
+  "id": "better-speedometer",
+  "name": "Better Speedometer (Kerosene add-on)",
+  "author": "Yannam-Builds",
+  "homepage": "https://github.com/Yannam-Builds/better-speedometer",
+  "license": "GPL-3.0",
+  "kind": "mod",
+  "category": [
+    "vehicles"
+  ],
+  "summary": {
+    "en": "A racing speedometer for Kerosene: five looks, analog or digital, with real gear and RPM.",
+    "nl": "Een race-snelheidsmeter voor Kerosene: vijf stijlen, analoog of digitaal, met echte versnelling en toerental."
+  },
+  "description": {},
+  "how_to_use": {
+    "en": "Open Kerosene > Better Speedometer. Turn off Kerosene's own speedometer so you don't see two.",
+    "nl": "Open Kerosene > Better Speedometer. Zet de eigen snelheidsmeter van Kerosene uit, anders zie je er twee."
+  },
+  "images": [
+    "https://raw.githubusercontent.com/Yannam-Builds/better-speedometer/main/docs/preview-analog.gif",
+    "https://raw.githubusercontent.com/Yannam-Builds/better-speedometer/main/docs/preview-digital.gif",
+    "https://raw.githubusercontent.com/Yannam-Builds/better-speedometer/main/docs/sheet-features.png",
+    "https://raw.githubusercontent.com/Yannam-Builds/better-speedometer/main/docs/sheet-gran-turismo.png"
+  ],
+  "claims": {
+    "files": [],
+    "hotkeys": []
+  },
+  "requires": [
+    {
+      "id": "kerosene",
+      "min": "0.13.0"
+    }
+  ],
+  "conflicts": [],
+  "versions": [
+    {
+      "version": "1.0.1",
+      "released": "2026-12-23",
+      "asset": {
+        "url": "https://github.com/Yannam-Builds/better-speedometer/releases/download/v1.0.1/BetterSpeedometer-v1.0.1.zip",
+        "sha256": "9e6aac999ab1eae4e2a2d9abd49f81d8b4359b115858f868af8ca1e85ca8b3a4",
+        "size": 272140
+      },
+      "builds": {},
+      "install": [
+        {
+          "from": "BetterSpeedometer.asi",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "## Fixed\n\n- **No more stutter with ViceHook.** The dial made ViceHook rebuild its drawing again and again.\n- **Cars with KERS Boost** show the game's own charge instead of N2O.\n- **Electric cars** show their real battery.\n\n## Update\n\nClose the game and put `BetterSpeedometer.asi` in your runner's `mods` folder, over the old one. Your settings stay.\n\n**Needs:** game version 1.0.2.1, ViceHook and Kerosene.\n\n## Checksums (SHA-256)\n\n| File | SHA-256 |\n|---|---|\n| `BetterSpeedometer.asi` | `9480e1c475ca19adee6423e205ca465da8e3fe2950b5742eb3fcf46392469846` |\n| `BetterSpeedometer-v1.0.1.zip` | `9e6aac999ab1eae4e2a2d9abd49f81d8b4359b115858f868af8ca1e85ca8b3a4` |"
+      }
+    }
+  ]
+}

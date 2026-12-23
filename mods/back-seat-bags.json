@@ -1,0 +1,59 @@
+{
+  "schema": 1,
+  "id": "back-seat-bags",
+  "name": "Back Seat Bags",
+  "author": "ZBGC",
+  "homepage": "https://github.com/ZBGC/Back-Seat-Bags",
+  "license": "MIT",
+  "kind": "mod",
+  "category": [
+    "gameplay"
+  ],
+  "summary": {
+    "en": "Put the bags you carry on the back seats of your car, one per seat.",
+    "nl": "Leg de tassen die je draagt op de achterbank van je auto, één per zitplaats."
+  },
+  "description": {},
+  "how_to_use": {
+    "en": "Carry a bag to a back door of a parked car with four or more seats and press F. Press F at the same door to take it back.",
+    "nl": "Loop met een tas naar een achterdeur van een geparkeerde auto met vier of meer zitplaatsen en druk op F. Druk bij dezelfde deur op F om hem terug te nemen."
+  },
+  "images": [
+    "https://raw.githubusercontent.com/ZBGC/Back-Seat-Bags/main/docs/banner.jpg"
+  ],
+  "claims": {
+    "files": [],
+    "hotkeys": []
+  },
+  "requires": [
+    {
+      "id": "vise",
+      "min": "0.9.5"
+    }
+  ],
+  "conflicts": [],
+  "versions": [
+    {
+      "version": "1.0.0",
+      "released": "2026-12-23",
+      "asset": {
+        "url": "https://github.com/ZBGC/Back-Seat-Bags/releases/download/v1.0.0/Back-Seat-Bags-v1.0.0.zip",
+        "sha256": "23f4d6cb40a6147dd4713378e09975d5b12cde98eb9fd4ce2ea9d9e617f3766e",
+        "size": 2670217
+      },
+      "builds": {},
+      "install": [
+        {
+          "from": "bin/scripts/**",
+          "to": "{exe}/scripts/"
+        }
+      ],
+      "keep_on_update": [
+        "{exe}/scripts/lib/back_seat_bags_config.luau"
+      ],
+      "changelog": {
+        "en": "![Back Seat Bags](https://raw.githubusercontent.com/ZBGC/Back-Seat-Bags/main/docs/banner.jpg)\r\n\r\n**Put the bags you carry on the back seats of your car in GTA VI (1.0.2.1), one per seat.** The base game only takes them in the trunk.\r\n\r\n## How it works\r\n1. Carry a bag to a back door of a parked car or truck with four or more seats.\r\n2. Press **F** (**Put Bag on Back Seat**). The door opens, the bag goes on the seat and the door shuts.\r\n3. Walk to the other back door for a second bag.\r\n4. Stand at the same door and press **F** (**Take Bag**) to get it back in your hands.\r\n\r\n- The button only shows at the back door, so the front door stays free for getting in.\r\n- If somebody gets in and needs the seat, the bag moves to the other back seat. When both are taken, it goes on the ground beside the car.\r\n- If the car burns or you turn the mod off, the bag goes on the ground beside the car. The mod never deletes a bag.\r\n- In the VISE menu, **Back Seat Bags** shows how many bags are on the seats and has a button that puts them all beside the car.\r\n\r\n## Good to know\r\n- Your character does not reach for the door yet: it opens by itself. An animation is planned for a later update.\r\n- Bags on seats are not part of a saved game. Take them out before you save and quit.\r\n- Mods that put a bag of their own on your back can hide the game's bag while you carry it.\r\n\r\n### Install\r\nClose the game, extract the zip anywhere and double-click `Install.bat`. `Uninstall.bat` removes it. Needs GTA VI 1.0.2.1 and VISE 0.9.5 or newer.\r\n"
+      }
+    }
+  ]
+}

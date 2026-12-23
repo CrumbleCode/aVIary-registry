@@ -1,0 +1,60 @@
+{
+  "schema": 1,
+  "id": "self-car-wash",
+  "name": "SelfCarWash",
+  "author": "sifou1234-CLOUD",
+  "homepage": "https://github.com/sifou1234-CLOUD/SelfCarWash",
+  "license": "None given",
+  "kind": "mod",
+  "category": [
+    "vehicles"
+  ],
+  "summary": {
+    "en": "Buy a portable pressure washer at a shop, keep it in your trunk and wash your car anywhere. Work in progress.",
+    "nl": "Koop een draagbare hogedrukreiniger in een winkel, bewaar hem in je kofferbak en was je auto overal. Nog in ontwikkeling."
+  },
+  "description": {},
+  "how_to_use": {
+    "en": "Buy the pressure washer at a normal shop, take it out of your trunk and wash the car. Settings are in SelfCarWash.ini.",
+    "nl": "Koop de hogedrukreiniger in een gewone winkel, haal hem uit je kofferbak en was de auto. Instellingen staan in SelfCarWash.ini."
+  },
+  "images": [],
+  "claims": {
+    "files": [],
+    "hotkeys": []
+  },
+  "requires": [
+    {
+      "id": "vicehook"
+    }
+  ],
+  "conflicts": [],
+  "versions": [
+    {
+      "version": "1.2-wip5",
+      "released": "2026-12-23",
+      "asset": {
+        "url": "https://github.com/sifou1234-CLOUD/SelfCarWash/releases/download/v1.2-wip5/SelfCarWash-1.2-wip5.zip",
+        "sha256": "fbed92a8ecc1ac26965122f6a20d18de760449a8a02c51ec229e662e2fd6784c",
+        "size": 230426
+      },
+      "builds": {},
+      "install": [
+        {
+          "from": "SelfCarWash-1.2-wip5/SelfCarWash.asi",
+          "to": "{mods}/"
+        },
+        {
+          "from": "SelfCarWash-1.2-wip5/SelfCarWash.ini",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [
+        "{mods}/SelfCarWash.ini"
+      ],
+      "changelog": {
+        "en": "SelfCarWash v1.2 WIP5: 4-section car cleaning (front-left/right, rear-left/right each 25%), per-section mud/decal clear + dirt level steps (0.75/0.50/0.25/0), clean-car dirt start, mud/interior scaling, van/truck deep clean, native-style bottom-right hold prompt, owned/registered vehicle restriction, walking freedom, smooth 0.40s aim crossfade."
+      }
+    }
+  ]
+}

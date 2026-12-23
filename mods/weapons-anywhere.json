@@ -1,0 +1,64 @@
+{
+  "schema": 1,
+  "id": "weapons-anywhere",
+  "name": "Weapons Anywhere",
+  "author": "Zyder99",
+  "homepage": "https://github.com/Zyder99/weapons-anywhere",
+  "license": "None given",
+  "kind": "mod",
+  "category": [
+    "gameplay"
+  ],
+  "summary": {
+    "en": "Swap between the guns you own from the weapon wheel, anywhere on the map.",
+    "nl": "Wissel tussen je eigen wapens via het wapenwiel, overal op de kaart."
+  },
+  "description": {},
+  "how_to_use": {
+    "en": "Open the weapon wheel as usual. On the keyboard F9 and F8 swap (F8 for long guns only). Can be a bit rough; try another slot if it doesn't take.",
+    "nl": "Open het wapenwiel zoals altijd. Op het toetsenbord wisselen F9 en F8 (F8 alleen voor lange wapens). Kan wat haperen; probeer een ander vak als het niet lukt."
+  },
+  "images": [],
+  "claims": {
+    "files": [],
+    "hotkeys": [
+      "F9",
+      "F8"
+    ]
+  },
+  "requires": [
+    {
+      "id": "vise",
+      "min": "0.8.0"
+    }
+  ],
+  "conflicts": [],
+  "versions": [
+    {
+      "version": "0.22.2",
+      "released": "2026-12-23",
+      "asset": {
+        "url": "https://github.com/Zyder99/weapons-anywhere/releases/download/v0.22.2/weapons-anywhere-0.22.2.zip",
+        "sha256": "24a4ce0a7326dad490f0c748446ddd77980bdc428a68e4de2d5d39e9df04ef41",
+        "size": 164941
+      },
+      "builds": {},
+      "install": [
+        {
+          "from": "weapons-anywhere-0.22.2/wheel-anywhere.asi",
+          "to": "{exe}/plugins/"
+        },
+        {
+          "from": "weapons-anywhere-0.22.2/wheel-anywhere.ini",
+          "to": "{exe}/plugins/"
+        }
+      ],
+      "keep_on_update": [
+        "{exe}/plugins/wheel-anywhere.ini"
+      ],
+      "changelog": {
+        "en": "# Weapons Anywhere - swap your guns without going back to the trunk\n\nSwap between the guns you own right from the weapon wheel, anywhere on the map.\n\n**Download:** get `weapons-anywhere-0.22.2.zip` from the [Releases page](https://github.com/Zyder99/weapons-anywhere/releases/latest).\n\n## INSTALL\n1. Close the game.\n2. Unzip, then copy wheel-anywhere.asi and wheel-anywhere.ini into Larp\\bin\\plugins\\\n3. Start the game.\n\n## SAVE YOUR GUNS FIRST (once for each gun)\n1. Go to a gun locker.\n2. Cycle to the gun you want.\n3. Pull it out.\n4. Put it back in. It is now saved.\n\n## USE IT ANYWHERE\n\n- PS5: hold L1, point at the slot, then R2 = next, L2 = previous.\n- Xbox: hold LB, point at the slot, then RT = next, LT = previous.\n- Keyboard: F9 / F8 (long guns only).\n\n## KNOWN ISSUES\n- The bottom long gun slot does not work. Use the left one.\n- It is not always super smooth and has some bugs. You might have to press R2 a few times, or try a different slot.\n- I don't plan on fixing more, it's at a playable state.\n\nTested on LarpCity v1.4-rc.2, game 1.0.2.1, VISE 0.8.0 with a PS5 DualSense Edge. Also tested on LarpCity v1.2.5 with both PS5 and Xbox (XInput) controllers. Needs VISE 0.8.0.\n\nUnofficial fan-made mod. Not affiliated with Rockstar Games or Take-Two. No game files included.\n"
+      }
+    }
+  ]
+}

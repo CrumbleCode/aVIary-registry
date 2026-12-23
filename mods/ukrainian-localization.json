@@ -1,0 +1,51 @@
+{
+  "schema": 1,
+  "id": "ukrainian-localization",
+  "name": "Ukrainian localization",
+  "author": "tarsus-novictus",
+  "homepage": "https://github.com/tarsus-novictus/gta6-ukrainian-localization",
+  "license": "MIT",
+  "kind": "mod",
+  "category": [
+    "tools"
+  ],
+  "summary": {
+    "en": "Ukrainian translation of the game's texts, loaded in memory.",
+    "nl": "Oekraïense vertaling van de teksten van het spel, geladen in het geheugen."
+  },
+  "description": {},
+  "how_to_use": {
+    "en": "Start the game: the Ukrainian texts are used automatically. No game file is changed.",
+    "nl": "Start het spel: de Oekraïense teksten worden vanzelf gebruikt. Er wordt geen spelbestand gewijzigd."
+  },
+  "images": [],
+  "claims": {
+    "files": [],
+    "hotkeys": []
+  },
+  "requires": [],
+  "conflicts": [],
+  "versions": [
+    {
+      "version": "1.0.1",
+      "released": "2026-12-23",
+      "asset": {
+        "url": "https://github.com/tarsus-novictus/gta6-ukrainian-localization/releases/download/v1.0.1/gta6-ukrainian-localization.zip",
+        "sha256": "87ec1ab61080f7afe1fb1fb874bbc75e2126ce36833120c314374b5e15c704cb",
+        "size": 15364034
+      },
+      "builds": {},
+      "install": [
+        {
+          "from": "GTA6 Localization.dll",
+          "to": "{mods}/"
+        },
+        {
+          "from": "uk_UA.locdb",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": []
+    }
+  ]
+}

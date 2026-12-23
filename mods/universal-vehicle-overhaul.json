@@ -1,0 +1,57 @@
+{
+  "schema": 1,
+  "id": "universal-vehicle-overhaul",
+  "name": "Universal Vehicle Overhaul",
+  "author": "ToffifeeMod",
+  "homepage": "https://github.com/ToffifeeMod/Universal-Vehicle-Overhaul",
+  "license": "MIT",
+  "kind": "mod",
+  "category": [
+    "vehicles"
+  ],
+  "summary": {
+    "en": "Register, sell and modify vehicles that normally can't be, with cosmetics the game hides.",
+    "nl": "Registreer, verkoop en pas voertuigen aan die dat normaal niet kunnen, met cosmetica die het spel verbergt."
+  },
+  "description": {},
+  "how_to_use": {
+    "en": "Back up your save first. Drive up to a mod shop as usual. Settings are in UniversalVehicleOverhaul.ini next to the plugin (1 on, 0 off).",
+    "nl": "Maak eerst een back-up van je save. Rij zoals altijd naar een modshop. De instellingen staan in UniversalVehicleOverhaul.ini naast de plugin (1 aan, 0 uit)."
+  },
+  "images": [],
+  "claims": {
+    "files": [],
+    "hotkeys": []
+  },
+  "requires": [
+    {
+      "id": "vise",
+      "min": "0.7.1"
+    }
+  ],
+  "conflicts": [],
+  "versions": [
+    {
+      "version": "2.1.1",
+      "released": "2026-12-23",
+      "asset": {
+        "url": "https://github.com/ToffifeeMod/Universal-Vehicle-Overhaul/releases/download/v2.1.1/UniversalVehicleOverhaul.zip",
+        "sha256": "ca79d72ab6dcabb4522ea34bfb91eb0a82b6e24f756eb6dd421e867aee609bd1",
+        "size": 206143
+      },
+      "builds": {},
+      "install": [
+        {
+          "from": "UniversalVehicleOverhaul.asi",
+          "to": "{exe}/plugins/"
+        }
+      ],
+      "keep_on_update": [
+        "{exe}/plugins/UniversalVehicleOverhaul.ini"
+      ],
+      "changelog": {
+        "en": "**Full Changelog**: https://github.com/ToffifeeMod/Universal-Vehicle-Overhaul/compare/v2.1.0...v2.1.1"
+      }
+    }
+  ]
+}

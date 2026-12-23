@@ -1,0 +1,59 @@
+{
+  "schema": 1,
+  "id": "native-settings-vise",
+  "name": "Native Settings (VISE)",
+  "author": "rdtg",
+  "homepage": "https://git.gtahub.st/rdtg/native-settings",
+  "license": "GPL-3.0",
+  "kind": "mod",
+  "category": [
+    "tools"
+  ],
+  "summary": {
+    "en": "Adds graphics and visual extras to the game's own Settings screen and extends Display, Controller and UI.",
+    "nl": "Voegt grafische en visuele extra's toe aan het eigen instellingenscherm van het spel en breidt Display, Controller en UI uit."
+  },
+  "description": {},
+  "how_to_use": {
+    "en": "Open the game's Settings. Some changes apply on the next start. Use only one native-settings mod at a time. Made for LarpCity.",
+    "nl": "Open de instellingen van het spel. Sommige wijzigingen gelden pas na een herstart. Gebruik maar één native-settings-mod tegelijk. Gemaakt voor LarpCity."
+  },
+  "images": [],
+  "claims": {
+    "files": [],
+    "hotkeys": []
+  },
+  "requires": [
+    {
+      "id": "vise",
+      "min": "0.3.2"
+    }
+  ],
+  "conflicts": [],
+  "versions": [
+    {
+      "version": "release3",
+      "released": "2026-12-10",
+      "asset": {
+        "url": "https://git.gtahub.st/rdtg/native-settings/releases/download/release3/NativeSettings-vise-v0.2.1.zip",
+        "sha256": "a6630a414cac2f0e3dc10c835fbec04f441fb6a98f66c35f52a81aee5c788952",
+        "size": 397587
+      },
+      "builds": {},
+      "install": [
+        {
+          "from": "NativeSettings.asi",
+          "to": "{exe}/plugins/"
+        },
+        {
+          "from": "NativeSettings.xml",
+          "to": "{exe}/plugins/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "### Native Settings v0.2.1 changelist\r\n\r\n- Fixed missing and unresponsive sliders in Graphics and Visual Extras.\r\n- Included the fix in both the ScriptHook VI and VISE editions. Existing settings carry over."
+      }
+    }
+  ]
+}

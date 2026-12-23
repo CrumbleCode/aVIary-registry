@@ -1,0 +1,54 @@
+{
+  "schema": 1,
+  "id": "gta6-vr",
+  "name": "GTA VI VR",
+  "author": "vilaherba-design",
+  "homepage": "https://github.com/vilaherba-design/gta6-vr",
+  "license": "GPL-3.0",
+  "kind": "mod",
+  "category": [
+    "camera"
+  ],
+  "summary": {
+    "en": "Experimental virtual reality for a Meta Quest 3 through Virtual Desktop (OpenXR).",
+    "nl": "Experimentele virtual reality voor een Meta Quest 3 via Virtual Desktop (OpenXR)."
+  },
+  "description": {},
+  "how_to_use": {
+    "en": "Turn frame generation and HDR off, connect the headset with Virtual Desktop before you start the game. With NumLock on, Numpad0 turns VR on or off, Numpad5 recenters, Ctrl+Alt+M opens the VR menu.",
+    "nl": "Zet frame generation en HDR uit en verbind de headset met Virtual Desktop voor je het spel start. Met NumLock aan zet Numpad0 VR aan of uit, Numpad5 centreert opnieuw, Ctrl+Alt+M opent het VR-menu."
+  },
+  "images": [],
+  "claims": {
+    "files": [],
+    "hotkeys": [
+      "Numpad0",
+      "Numpad5",
+      "Ctrl+Alt+M"
+    ]
+  },
+  "requires": [],
+  "conflicts": [],
+  "versions": [
+    {
+      "version": "0.9.149",
+      "released": "2026-12-16",
+      "asset": {
+        "url": "https://github.com/vilaherba-design/gta6-vr/releases/download/v0.9.149/gta6-vr-v0.9.149.zip",
+        "sha256": "40f09538d7160edc2507901cca80fa894caba0cd21b75c4214927031708f9990",
+        "size": 1359218
+      },
+      "builds": {},
+      "install": [
+        {
+          "from": "gta6-vr-v0.9.149/mods/**",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "**Experimental VR mod for GTA VI on the larp emulator (or its fork VODKA), for Meta Quest 3 with Virtual Desktop.**\nMod 0.9.149 · host 0.5.22 · HUD 0.2.2 · game build 1.0.2.1 only.\n\n### Install\n\n1. Download `gta6-vr-v0.9.149.zip` below.\n2. Copy everything in its `mods` folder into `<larp folder>\\bin\\mods\\` (create it if needed). With VODKA: into the `mods` folder beside `vodka.exe`.\n3. Frame generation **off**, HDR **off**.\n4. Connect the headset with Virtual Desktop **before** starting the game, then start the game as usual.\n5. In game, NumLock on: **Numpad0** VR on/off, **Numpad5** recenter, **Ctrl+Alt+M** (or both thumbsticks held in) VR menu. The first time: VR menu > Body > Calibrate.\n\n**Upgrading from 0.9.128 or older:** the files are now called `vivr*`. Delete the old `viper_vr.dll`, `viper_vr_hud.dll` and `viper_vr_host.dll` from `bin\\mods\\` (otherwise the mod runs twice). To keep your settings, rename your `viper_vr*.toml` files to `vivr*.toml` and the folder `<game>\\mods\\viper_vr\\` to `vivr\\`.\n\nUninstall: delete those files. Full steps in `INSTALL.txt` inside the zip. Controls and settings: [play guide](https://github.com/vilaherba-design/gta6-vr/blob/main/docs/GUIDE.md).\n\n### New since 0.9.145\n\n- **No more camera jerk when you pull a trigger on foot**: the game's own aim turn (about 15 degrees) is kept off the view (`aim_hold` in `vivr.toml`).\n- **Steadier frame pacing**: with `fps_lock`, the game is held to the headset's own frames instead of a clock (`fps_lock_sync`, on by default).\n- **Sharper roads and walls at an angle**: 16x anisotropic filtering (`aniso16`, on by default).\n- Experimental: vivr's body and arms inside larp-vr, with larp-vr showing the picture (`larpvr/` in the source: a bridge build of the host and a larp-vr patch). Not in the zip.\n\n### New in 0.9.145\n\n- **Sharper, steadier picture**: better scaling filter and light sharpening (`sharpen`, 0 to 1), steadier 3D edges, and the head position given to the game is smoothed when your head i"
+      }
+    }
+  ]
+}

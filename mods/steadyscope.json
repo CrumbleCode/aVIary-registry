@@ -1,0 +1,52 @@
+{
+  "schema": 1,
+  "id": "steadyscope",
+  "name": "Steadyscope",
+  "author": "isidrosantiago",
+  "homepage": "https://github.com/isidrosantiago/steadyscope",
+  "license": "GPL-3.0",
+  "kind": "mod",
+  "category": [
+    "camera"
+  ],
+  "summary": {
+    "en": "Smooth mouse aiming through scopes: the view moves about as fast zoomed in as it does without zoom.",
+    "nl": "Soepel richten met de muis door een vizier: het beeld beweegt ingezoomd ongeveer even snel als zonder zoom."
+  },
+  "description": {},
+  "how_to_use": {
+    "en": "Aim through a scope. F12 turns it on and off. Made for VODKA.",
+    "nl": "Richt door een vizier. F12 zet het aan en uit. Gemaakt voor VODKA."
+  },
+  "images": [],
+  "claims": {
+    "files": [],
+    "hotkeys": [
+      "F12"
+    ]
+  },
+  "requires": [],
+  "conflicts": [],
+  "versions": [
+    {
+      "version": "1.0.0",
+      "released": "2026-12-22",
+      "asset": {
+        "url": "https://github.com/isidrosantiago/steadyscope/releases/download/v1.0.0/steadyscope-1.0.0.zip",
+        "sha256": "eb01b709555fa8f701a0ce4a98eb4e895d495cbe5e9e58bb39000c401127bfc6",
+        "size": 439756
+      },
+      "builds": {},
+      "install": [
+        {
+          "from": "steadyscope.dll",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "Smooth mouse aiming through snipers and optics in GTA VI on VODKA. First public release.\n\n- Slows the mouse to match the scope's zoom, so the picture moves about as fast in a scope as without one.\n- Spreads each mouse step over a few frames, without losing movement.\n- Follows the real frame rate, with frame generation on or off.\n- **F12** turns it on and off, with a short message at the top right.\n\n## Install\n\nClose the game, unzip, and copy `steadyscope.dll` into VODKA's `mods` folder, usually `%LOCALAPPDATA%\\VODKA\\mods`.\n\nNeeds GTA VI **1.0.2.1** and VODKA with `NativeAim = 1` (the default). For single player.\n\n## Good to know\n\n- Hold the right mouse button to aim. With toggle aim or another aim key, low-zoom optics are not slowed.\n- The mod is made to leave controllers alone, but this was not tested in game with a controller.\n- The DLL is not signed, so an antivirus may warn about it.\n\nSHA-256 of the zip: `eb01b709555fa8f701a0ce4a98eb4e895d495cbe5e9e58bb39000c401127bfc6`\n\n\n"
+      }
+    }
+  ]
+}
