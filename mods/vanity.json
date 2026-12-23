@@ -86,6 +86,34 @@
       "changelog": {
         "en": "## What's New\r\n\r\n- Fixed typing V opening the in-game map while editing a license plate.\r\n- Preserved existing vehicle-exit protection when typing F.\r\n- Normal gameplay controls resume when the editor closes.\r\n- No additional background processing.\r\n- All 50 states and 51 plate designs remain included.\r\n\r\n## Download\r\n\r\n**Players: Download VanIty-v0.4.1.zip from the Assets section below.**\r\n\r\nDo not download the Source code archives. Those are intended for developers.\r\n\r\n## Installation\r\n\r\n1. Completely exit VODKA.\r\n2. Extract the ZIP into your VODKA installation directory.\r\n3. Replace existing VanIty files when prompted.\r\n4. Keep your existing VanIty.ini to preserve saved plates.\r\n5. Launch"
       }
+    },
+    {
+      "version": "0.4.0",
+      "released": "2026-12-23",
+      "asset": {
+        "url": "https://github.com/properrrr/VanIty/releases/download/v0.4.0/VanIty-v0.4.0.zip",
+        "sha256": "689c87391366861bd2123c764718ad11ce544ece38947b7f5dfa5a086c88fd5c",
+        "size": 6960746
+      },
+      "builds": {
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "plugins/VanIty.asi",
+          "to": "{exe}/plugins/"
+        },
+        {
+          "from": "plugins/VanIty/**",
+          "to": "{exe}/plugins/VanIty/"
+        }
+      ],
+      "keep_on_update": [
+        "{exe}/plugins/VanIty.ini"
+      ],
+      "changelog": {
+        "en": "## 📥 Download\r\n\r\n**Players: Download `VanIty-v0.4.0.zip` from the Assets section below.**\r\n\r\nDo not download the Source code archives. Those are intended for developers only.\r\n\r\n## ✨ What's New\r\n\r\n- All 50 US states with 51 realistic license plate designs.\r\n- Massachusetts Standard and 250th Anniversary plates.\r\n- Native lettering with Auto, Dark and White color options.\r\n- Automatic restoration of saved plates, including parked vehicles.\r\n- Improved state and plate design selection.\r\n- Keyboard navigation and smooth mouse-wheel scrolling.\r\n- Updated VanIty branding.\r\n- Performance optimizations to minimize FPS impact.\r\n- Existing saved plates and settings preserved.\r\n\r\n## 🎮 Controls\r\n\r\n| Ke"
+      }
     }
   ]
 }

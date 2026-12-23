@@ -219,6 +219,29 @@
       "changelog": {
         "en": "**Getting a lot for free is quick now, and Set Priority no longer brings up a purchase question by mistake.** When you took a lot for free in the ViceGarage app, the mod searched all of the game's memory first. That took many seconds, used up a lot of your PC's memory, and cars were not put out in your lots meanwhile. It now looks where the game keeps what it needs, stops as soon as it has it, and the mod goes on working meanwhile.\n\nIn the realty app, Set Priority on a lot you own could open the game's own purchase question when the game was slow for a moment. Nothing was bought even if you confirmed. That is fixed. Buying a lot still asks you to confirm, as it should.\n\nTested in the game on"
       }
+    },
+    {
+      "version": "0.4.4",
+      "released": "2026-12-23",
+      "asset": {
+        "url": "https://github.com/vicegarage/vicegarage/releases/download/v0.4.4/ViceGarage-0.4.4.zip",
+        "sha256": "642843c8a109632a3eb68940facdfe4b3dbc6ab635f49d44407c6c63d2db244a",
+        "size": 843355
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "ViceGarage.asi",
+          "to": "{exe}/plugins/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "**Your cars are no longer missing from a lot that is close to one of your homes.** The game only fills one garage at a time with its cars. Each lot is near the home it goes on sale with, and that home has a garage of its own. When the game heard of its own garage first, the lot stayed empty. Now it fills the one nearest to you, and a garage without cars never keeps a lot empty. Thanks to amjadrifaii for finding the cause ([#7](https://github.com/vicegarage/vicegarage/pull/7)).\n\n**The Y Parking Lot is right beside your 4th home.** The cars in the lot and the cars in that home's garage are not out at the same time. They swap as you walk from one to the other.\n\n**The map tells you about your lo"
+      }
     }
   ]
 }

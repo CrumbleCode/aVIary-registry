@@ -237,6 +237,35 @@
       "changelog": {
         "en": "# VI Ultimate Radio 1.1.3\n\n**by vzlslvt**\n\nOne station on the radio wheel in **6/VI** — **VZLSLVT RADIO** — for Yandex Music, Spotify, Apple Music, Deezer, Tidal, VK Music, Twitch, browsers and local players.\n\n**1.1.3** fixes body deformation on damaged cars, adds an autofix for collision damage and makes the bass flex stronger and more responsive. It replaces **1.1.2** and includes everything from it.\n\n> **Setup is done in the F8 menu** (gamepad: **LB + D-pad Up**). The mod needs tuning for your music taste: start with **Threshold**, **Strength**, **Fast buzz**, **Deform %** and **Bass boost** in **F8 → Bass** — every row shows its default and what Higher / Lower changes.\n\n## What's new in "
       }
+    },
+    {
+      "version": "1.1.4",
+      "released": "2026-12-23",
+      "asset": {
+        "url": "https://github.com/jecknaguib-pixel/VI_Ultimate_Radio/releases/download/v1.1.4/VI_Ultimate_Radio-1.1.4.zip",
+        "sha256": "d0b484023473210fcb3f40e8db800d7d375a981f6e0bd012aae9ea5d73a33c92",
+        "size": 5969539
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "VI_Ultimate_Radio-1.1.4/plugins/**",
+          "to": "{exe}/plugins/"
+        },
+        {
+          "from": "VI_Ultimate_Radio-1.1.4/scripts/**",
+          "to": "{exe}/scripts/"
+        }
+      ],
+      "keep_on_update": [
+        "{exe}/plugins/vi_ultimate_radio.toml"
+      ],
+      "changelog": {
+        "en": "# VI Ultimate Radio 1.1.4\n\n**by vzlslvt**\n\nOne station on the radio wheel in **6/VI** - **VZLSLVT RADIO** - for Yandex Music, Spotify, Apple Music, Deezer, Tidal, VK Music, Twitch, browsers, local players, custom players and any running app.\n\n**1.1.4** adds any running program as a source, fixes the player's volume after a crash and at playback start, fixes the remaining body deformation glitches (bonnet flying off, rear quarter glass breaking, doors and glass on damaged cars), restores FPS and makes the F8 hints fit. It replaces **1.1.3** and includes everything from it.\n\n> **Setup is done in the F8 menu** (gamepad: **LB + D-pad Up**). The mod needs tuning for your music taste: start with *"
+      }
     }
   ]
 }

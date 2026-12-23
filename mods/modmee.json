@@ -521,6 +521,34 @@
       "changelog": {
         "en": "## More characters and clothes come in, and your look stays on\n\nThe importers for characters and clothes read many more files. Modmee opens your FurrVI Studio looks and projects, and saves imports as files for the Studio. Hair and make-up from the game's shops stay on over a look, the face sliders work on newer LMB and Vodka versions, and many of the problems you reported are fixed. Most changes have a switch in `modmee.ini`: `0` brings back what 0.41.2 did.\n\n**Tried in the game** on Vodka with VISE 0.9.5: the start and F5, Lucia and Jason with their looks, a face slider and an eye colour that stay when F5 closes, someone else's whole look on each of them, Lucia's own look back, make-up and "
       }
+    },
+    {
+      "version": "0.42.1",
+      "released": "2026-12-23",
+      "asset": {
+        "url": "https://github.com/Modmee/modmee-character-editor/releases/download/v0.42.1/ModmeeCharacterEditor-0.42.1-Universal.zip",
+        "sha256": "c24c67a69dd70e7d0075187e2a4aa98da625bbd96588b8032551afeddde9d19b",
+        "size": 20400821
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "payload/editor/plugins/**",
+          "to": "{exe}/plugins/"
+        },
+        {
+          "from": "payload/editor/plugins/modmee_core/modmee_garment.exe",
+          "to": "{exe}/plugins/modmee_core/",
+          "program": true
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "## Own colours for imported clothes (experimental)\n\nThis version is about the clothes you import from your own files. In 0.42.0 many of them came out black or in one wrong colour, their sleeves hung beside the arms, and skin showed through. 0.42.1 gives them the colours and patterns of their file and lets them follow the body.\n\nOn Lucia we saw that in the game, with two jackets and shorts. **Backpacks and other bags, and Jason's tops and shoes, may still come out black.** In our last game test a backpack did, and a jacket on Jason. This version has a fix for that, but we have not tried the fix in the game yet.\n\n**Clothes you imported with 0.42.0 or older stay black, or in one colour, until y"
+      }
     }
   ]
 }
