@@ -1,0 +1,52 @@
+{
+  "schema": 1,
+  "id": "horizon",
+  "name": "Horizon tuning",
+  "author": "RoCk3T-L",
+  "homepage": "https://github.com/RoCk3T-L/horizon",
+  "license": "GPL-3.0",
+  "kind": "mod",
+  "category": [
+    "vehicles"
+  ],
+  "summary": {
+    "en": "Live vehicle tuning menu: power, top speed, handling, stance and engine sound, saved per car model.",
+    "nl": "Live tuningmenu voor voertuigen: vermogen, topsnelheid, wegligging, stance en motorgeluid, bewaard per automodel."
+  },
+  "description": {},
+  "how_to_use": {
+    "en": "Get into a vehicle and press F4. Page Down / Page Up switch sections.",
+    "nl": "Stap in een voertuig en druk op F4. Page Down / Page Up wisselen van onderdeel."
+  },
+  "images": [],
+  "claims": {
+    "files": [],
+    "hotkeys": [
+      "F4"
+    ]
+  },
+  "requires": [],
+  "conflicts": [],
+  "versions": [
+    {
+      "version": "1.0.0",
+      "released": "2026-12-21",
+      "asset": {
+        "url": "https://github.com/RoCk3T-L/horizon/releases/download/v1.0.0/Horizon.asi",
+        "sha256": "8c1e41653aff5e5a1c64c2a46dfabad5c2af6f02a0244af650484d709dfc80e3",
+        "size": 5728768
+      },
+      "builds": {},
+      "install": [
+        {
+          "from": "Horizon.asi",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "GTA VI (1.0.2.1) vehicle tuning menu. See the [README](https://github.com/RoCk3T-L/horizon#readme) for install steps, controls and building.\n\n**In this release**\n- Live tuning for engine, drivetrain, tyres, suspension, brakes and gearing\n- Tyre width and ride height use the game's own mod items, ordered by the size they measured: narrower to wider, lower to higher, with stock fixed as the first entry\n- A ride height change re-seats the car on the ground right away, so the body and wheels line up without driving\n- Menu in seven languages\n"
+      }
+    }
+  ]
+}

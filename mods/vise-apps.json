@@ -39,8 +39,8 @@
       "released": "2026-12-16",
       "asset": {
         "url": "https://github.com/bagelshootingvertigo/vise-apps/releases/download/v0.2.0/vise-apps-0.2.0.zip",
-        "sha256": "976edb94acfe803f74469459c6e9df18f42d042497ccb30c1aee6dd259ce79bc",
-        "size": 249493
+        "sha256": "239d4912ddb58b279d3cd79aacb10146695461269cea0147137e20a062eb92c0",
+        "size": 249060
       },
       "builds": {
         "larpcity": "untested",

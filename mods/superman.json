@@ -66,6 +66,35 @@
       "changelog": {
         "en": "Single player only. If you have an older version, delete it first (see Remove in the README), then install this one.\r\n\r\n**Fixed**\r\n- \"The mod is off: scripts/superman_pose has to be in the mods folder that ViceHook.dll is in\", shown in 1.0.1 although the mod was installed right.\r\n- The mod no longer turns itself off because of where ViceHook is. If its menu can't load, it stays on and tells you which folder to use, or that ViceHook is missing.\r\n\r\n**You need** both of these, installed and working:\r\n- [VISE](https://github.com/letilav0/VISE/releases) 0.9.1 or newer. 0.9.7 is best: Windows Defender can stop a file of older ones (`vise-luau.asi`).\r\n- [ViceHook](https://github.com/0x000NULL/vicehook), with its `ViceLua.asi` or `ViceMenu.asi`. The `ViceHook.dll` that comes with VISE is not enough.\r\n\r\n**Install:** close the game, download `SUPERMAN-v1.0.2-by-DannyMZ.zip` below, unpack it and copy `packages` and `mods` into the `VODKA` folder inside your game folder.\r\n\r\n**larp-more-better 0.8.1:** use its `bin` folder (the one with `larp.exe`) instead. One player said the mod did not work there with 1.0.1. If it doesn't for you, please open an issue with a screenshot and your `ViceHook.log`.\r\n\r\nSHA-256 of the zip: `2E9D20D8E705A8C7E507345284B0F0FA5CDA9ACEEE4305CC2EA039F8EC1F7674`"
       }
+    },
+    {
+      "version": "1.0.1",
+      "released": "2026-12-22",
+      "asset": {
+        "url": "https://github.com/iDannyMZ/Superman-GTA6/releases/download/v1.0.1/SUPERMAN-v1.0.1-by-DannyMZ.zip",
+        "sha256": "54f675f0c32d5dfe222cd8209fdacea06ee168f751ac28c6e7a5e2baaf9c0bc3",
+        "size": 9283614
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "packages/**",
+          "to": "{exe}/packages/"
+        },
+        {
+          "from": "mods/**",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [
+        "{mods}/superman_settings.ini"
+      ],
+      "changelog": {
+        "en": "Single player only. If you have 1.0.0, delete it first (see Remove in the README), then install this one.\r\n\r\n**Fixed**\r\n- \"The mod is off: mods/scripts/superman_pose/crosshair.png is missing\", shown although the file was there. The mod looked in the wrong folder when ViceHook was in another mods folder, or when only VISE's own `ViceHook.dll` was found.\r\n- If ViceHook is not installed, or the script folder is in the wrong place, the message now says exactly that.\r\n\r\n**New**\r\n- Works with VISE 0.9.1 or newer. 0.9.7 is best: Windows Defender can stop a file of older ones (`vise-luau.asi`).\r\n- Made ready for larp-more-better 0.8.1. This has not been tried in the game yet, so please report how it"
+      }
     }
   ]
 }

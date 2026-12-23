@@ -209,6 +209,37 @@
       "changelog": {
         "en": "## New\n\n- Playlists up to 2,000 songs, from 200. Songs you already have are skipped, so a long playlist can go on where it stopped. When YouTube refuses more for now, ViceWave stops and says so instead of failing song after song.\n\n## Fixed\n\n- Headphones from the phone app floated above her head when you play as the woman. She was given the men's pair.\n- Setup said yt-dlp and FFmpeg were installed while the game couldn't find them. Both look in the same places now, and the game says which one is missing.\n- The menu cut pasted links and folder paths to 40 characters. The whole one you copied is used now.\n\n**Needs:** game version 1.0.2.1, ViceHook 0.29.2 or newer, and Kerosene 0.14.5-alpha or n"
       }
+    },
+    {
+      "version": "2.0.4",
+      "released": "2026-12-23",
+      "asset": {
+        "url": "https://github.com/Yannam-Builds/spotify-radio-kerosene/releases/download/v2.0.4/ViceWave-2.0.4-win64.zip",
+        "sha256": "955943504033777f7d21f1b9a22983c772ee33ab635ecba107178dc9ab03b7f4",
+        "size": 21939134
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "ViceWave-2.0.4/files/SpotifyRadio.asi",
+          "to": "{mods}/"
+        },
+        {
+          "from": "ViceWave-2.0.4/files/server-library.mjs",
+          "to": "{mods}/"
+        },
+        {
+          "from": "ViceWave-2.0.4/files/data/custom-index.lsix",
+          "to": "{mods}/Kerosene/addons/local.pranav.spotify-radio/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "## New\n\n- **Search YouTube on the in-game phone** and play a song without saving it first. Songs, videos, albums, artists and playlists.\n- **Two ways to type**: your own keyboard, or a keyboard on the phone's screen for the arrow keys or a controller.\n- **Similar songs** play after a searched song.\n- **Skip Talking in Videos** leaves out the parts of a music video that aren't music, using [SponsorBlock](https://sponsor.ajay.app).\n- **Save all** saves a whole album or playlist from the phone, shows how far it is, and goes on where it stopped after a restart.\n\n## Fixed\n\n- Music could suddenly get loud when a phone call started. It gets quieter for calls and talks now, and comes back up after.\n"
+      }
     }
   ]
 }

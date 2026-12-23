@@ -18,7 +18,9 @@
     "en": "Play music in the Spotify app, then pick the station in a car. Hold d-pad left and press B or X to skip.",
     "nl": "Speel muziek in de Spotify-app en kies de zender in een auto. Hou d-pad links en druk op B of X om te wisselen."
   },
-  "images": [],
+  "images": [
+    "https://raw.githubusercontent.com/Ho-Lee-Shit/Crime-City-Game-6-Spotify-Radio/main/docs/images/showcase.png"
+  ],
   "claims": {
     "files": [
       "{mods}/vi_radio.asi"
@@ -78,6 +80,31 @@
       ],
       "changelog": {
         "en": "Crime City Game 6 Spotify Radio v0.4.1\n\nThis is a small follow-up to v0.4.0. It makes vi_radio.log quiet by default. The Spotify station, station label, car audio, loudness matching, song text, album art, controller handling and dance behavior are unchanged.\n\nWhat changed:\n- Routine start-up diagnostics are now opt-in. Set verbose_log = true in vi_radio.toml to write the full station-wheel dump, hook and texture details, raw memory dumps, update polling results, and periodic audio and beat statistics to vi_radio.log.\n- The default log keeps the start-up summary, errors, panics, failed hooks, playback and controller state changes, and unload diagnostics.\n- The diagnostic Spotify volume lookup"
+      }
+    },
+    {
+      "version": "0.5.0",
+      "released": "2026-12-23",
+      "asset": {
+        "url": "https://github.com/Ho-Lee-Shit/Crime-City-Game-6-Spotify-Radio/releases/download/0.5.0/vi_radio.zip",
+        "sha256": "348b9a1aa61d32737f0f851e84522d1b1e7d381269933819c5b8c7e3185c79da",
+        "size": 485725
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "vi_radio.asi",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [
+        "{mods}/vi_radio.toml"
+      ],
+      "changelog": {
+        "en": "# Crime City Game 6 Spotify Radio + Spotify APP MOD — v0.5.0\n\nVersion 0.5.0 is the first merged release combining the Ho-Lee-Shit Crime City Game 6 Spotify Radio fork and [LimPack's Spotify APP MOD v1.3.0](https://github.com/LimPack1/Spotify-app-mod-GTVI). The package combines the in-phone Spotify app with the radio's station-label and icon fix, and leaves LimPack's audio path in place.\n\n## Highlights\n\n- **Spotify inside the game's phone:** cover, title, artist, progress, play/pause, previous/next, shuffle, repeat, queue and volume.\n- **Your Spotify library and search:** liked songs, playlists, track lists and search after a one-time PKCE link with your own developer Client ID. Likes can be "
       }
     }
   ]

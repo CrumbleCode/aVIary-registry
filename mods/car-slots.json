@@ -42,8 +42,8 @@
         "size": 357349
       },
       "builds": {
-        "vodka": "untested",
-        "larpcity": "untested"
+        "larpcity": "untested",
+        "vodka": "untested"
       },
       "install": [
         {
@@ -54,6 +54,29 @@
       "keep_on_update": [],
       "changelog": {
         "en": "Car Slots v0.8.1 :\r\n\r\n- Car trunk are now available\r\n\r\nTested only with Vodka 0.9.0"
+      }
+    },
+    {
+      "version": "0.6.1",
+      "released": "2026-12-22",
+      "asset": {
+        "url": "https://github.com/Megavigore33/CarSlots/releases/download/v0.6.1/Car-Slots-0.6.1.zip",
+        "sha256": "3447864be1325a2dfd90c2bb0b8a4a9571065e8e77858c7e3b0cf088f8c44de8",
+        "size": 294649
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "GarageLibre.asi",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "Initial public release - Car Slots v0.6.1 :\r\n- New application in the phone\r\n- Save / Unsave vehicles with any modifications (100 slots)\r\n- Call (spawn) / Recall (Despawn) vehicles\r\n- 13 languages available\r\n- \"Immersive registration\" option : if enabled, you'll have to pay the price of registration of the vehicle with your money.\r\n\r\nTested only with Vodka 0.8.1 & 0.9.0"
       }
     }
   ]

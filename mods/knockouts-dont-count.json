@@ -1,0 +1,61 @@
+{
+  "schema": 1,
+  "id": "knockouts-dont-count",
+  "name": "Knockouts Don't Count",
+  "author": "81hp",
+  "homepage": "https://github.com/81hp/knockouts-dont-count",
+  "license": "MIT",
+  "kind": "mod",
+  "category": [
+    "gameplay"
+  ],
+  "summary": {
+    "en": "Knocking someone out no longer lowers your Criminal Profile, as long as they stay alive.",
+    "nl": "Iemand knock-out slaan verlaagt je Criminal Profile niet meer, zolang die persoon blijft leven."
+  },
+  "description": {},
+  "how_to_use": {
+    "en": "Works by itself once VISE is on. Hits, wounds, kills and car hits still count as normal.",
+    "nl": "Werkt vanzelf zodra VISE aan staat. Slaan, verwonden, doden en aanrijden tellen nog gewoon mee."
+  },
+  "images": [],
+  "claims": {
+    "files": [],
+    "hotkeys": []
+  },
+  "requires": [
+    {
+      "id": "vise",
+      "min": "0.7.0"
+    }
+  ],
+  "conflicts": [],
+  "versions": [
+    {
+      "version": "1.0.0",
+      "released": "2026-12-23",
+      "asset": {
+        "url": "https://github.com/81hp/knockouts-dont-count/releases/download/v1.0.0/knockouts-dont-count-1.0.0.zip",
+        "sha256": "d0666ae17ac3ccb20258534e3c93435d1159107598786efde4181bff62378da9",
+        "size": 111532
+      },
+      "builds": {},
+      "install": [
+        {
+          "from": "bin/plugins/knockouts-dont-count.asi",
+          "to": "{exe}/plugins/"
+        },
+        {
+          "from": "bin/plugins/knockouts-dont-count.ini",
+          "to": "{exe}/plugins/"
+        }
+      ],
+      "keep_on_update": [
+        "{exe}/plugins/knockouts-dont-count.ini"
+      ],
+      "changelog": {
+        "en": "First public release. See the README for requirements, installation and what has been tested. SHA-256 of the ZIP: d0666ae17ac3ccb20258534e3c93435d1159107598786efde4181bff62378da9"
+      }
+    }
+  ]
+}

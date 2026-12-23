@@ -150,6 +150,29 @@
       "changelog": {
         "en": "### Added\n\n- Player → Heal & armor fills your health and body armor. It also works during missions.\n- Player → Invisible hides your character. It is only visual, people still notice you.\n- Player → Movement with Run speed from 1.00x to 3.00x, Super jump and No ragdoll.\n- Player → Abilities with Infinite Focus and Infinite breath next to Infinite stamina.\n- Player → Wanted & police with a Wanted level of 1 to 6 stars, Cops ignore you and Everyone ignores you.\n- Player → Money shows your wallet, bank and stash balance and adds or removes up to $1,000,000 at a time. It uses VISE's own money functions and is saved with your story.\n- Run speed is saved as `run_speed` in `Veyron.ini` together with"
       }
+    },
+    {
+      "version": "0.6.1",
+      "released": "2026-12-23",
+      "asset": {
+        "url": "https://github.com/itzdaimy/Veyron/releases/download/v0.6.1/Veyron-0.6.1-windows-x64.zip",
+        "sha256": "dfe2e76bba2f4026dde987f3d86536f87c915ea46fdf4d98f7a4ebb4fc67f1bf",
+        "size": 475850
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "Veyron.asi",
+          "to": "{exe}/plugins/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "### Added\n\n- Vehicle → Customize → Plate → Type plate puts your own text on the number plate, up to 8 letters, digits and spaces. Typing needs a keyboard. With a controller it puts your saved plate on the vehicle.\n- Vehicle → Customize → Plate → Use on spawned cars gives every car you spawn your plate. Both are saved in `Veyron.ini`.\n\n### Changed\n\n- Veyron now gets its updates from [GTA 6 Mods](https://gta6mods.site/mod/1) instead of GitHub. It still asks before it installs anything, and Settings → Check for updates still turns it off.\n- When an update can't be installed from the menu, the update page has Copy download link instead of Update now.\n- After an update, your previous version is i"
+      }
     }
   ]
 }

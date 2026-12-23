@@ -31,6 +31,29 @@
   "conflicts": [],
   "versions": [
     {
+      "version": "0.2.1",
+      "released": "2026-12-23",
+      "asset": {
+        "url": "https://github.com/Villain-GH/NSFWear/releases/download/v0.2.1/NSFWear-v0.2.1-Windows-Linux.zip",
+        "sha256": "4ffa9d4da184af39305501c74d3ae07df96909151eadd0cade45fa8759d50f37",
+        "size": 271587
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "Windows/mods/nsfwear.dll",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "**NSFWear v0.2.1** — the optional adult add-on for Villain Wear (Windows and Linux/PengVIn)\n\n### Requirements\n- **Villain Wear v0.2.2 / v0.2.3-beta.1** or newer (Windows `villain-wear.dll` / Vodka `winmm.dll` install, or PengVIn): https://github.com/Villain-GH/Villain-Wear/releases\n\n**NSFWear** is an optional, standalone drop-in add-on for **Villain Wear** (supports **Windows** launchers and **PengVIn on Linux**).\n\nVillain Wear ships 100% SFW by default. Dropping NSFWear in registers the adult add-on at startup; deleting it returns Villain Wear to 100% SFW with zero leftover changes. Adults only.\n\n### What's New in v0.2.1\n- **Verified compatible with Villain Wear v0.2.3-beta.1** (C-ABI v1 unchanged).\n- **Fixed 7 blank catalog items (`id == 0`)** that v0.2.0 registered when `ITEMS_DESC` stayed hardcoded at 29 entries after shrinking `LAYERS` to 20.\n- **Fixed legacy penis tone IDs** (`bare_group`) so Barbie Doll preset, hide-under-clothes, and protection handle them properly.\n- **Fixed Vulva / Penis customizer panel UI resync** when switching between Jason and Lucia (`LAST_MODEL` now resets on `!available`, and Penis panel no longer applies stale `ui_value` on the `sync_ui` tick).\n- **Fixed PengVIn startup log version** to report the actual crate version (`0.2.1`) instead of hardcoded `1.0.0`.\n\n### Features\n- **Dedicated NSFW Tab:** 4 categories, 20 bare body layers and 2 quick presets inside Villain Wear's wardrobe studio, including vulva shapes A to D, penis shapes and nipple cards.\n- **Auto-Strip & Redress:** strips overlapping clothing while browsing the NSFW tab and redraws clothing cleanly on exit.\n- **Adult-Only Gating:** restricted to adult character models; non-adult and unknown models are refused automatically.\n- **Material & Skin Integration:** automatic skin-tone texture matching and map-19 vulva dark-tint neutralization.\n- **Extra Adult Animations:** additional adult animations in Villain Wear's animation player and wheel.\n- **Areola, Vulva Lips & Penis Tone Customizers:** live texture customizers with 10 shared tones.\n\n### Installation\n**Windows:**\n1. Close the game and extract `NSFWear-v0.2.1-Windows-Linux.zip`.\n2. Copy `Windows/mods/nsfwear.dll` into the same folder as Villain Wear: your launcher's `mods` folder beside `villain-wear.dll`, or the Vodka `bin` folder beside `winmm.dll` on an older install.\n3. Launch the game. Villain Wear loads `nsfwear.dll` automatically.\n- **Uninstall:** delete `nsfwear.dll`.\n\n**PengVIn (Linux):**\n1. Close the title and extract `NSFWear-v0.2.1-Windows-Linux.zip`.\n2. Copy the `Linux (PengVIn)/mods/NSFWear/` folder (`mod.toml` + `libnsfwear.so`) into your PengVIn mods folder (`~/.local/share/PengVIn/saves/mods`).\n3. Launch PengVIn. The Launcher switches NSFWear on and Villain Wear detects it automatically.\n- **Uninstall:** delete the `NSFWear/` folder, or switch it off in the PengVIn Launcher's **Mods** tab.\n\n**To go SFW for a while:** turn off **NSFW content** in Villain Wear's Settings.\n\n### Known Limits\n- Lip colour paints on Vulva Shape A only for now; shapes B to D keep stock lips.\n\n### Checksums (SHA-256)\n```text\n4ffa9d4da184af39305501c74d3ae07df96909151eadd0cade45fa8759d50f37  NSFWear-v0.2.1-Windows-Linux.zip\n48702ed15761e17554289c67e6c54d4a414537fcc312003917b1a8ff6c409ea1  nsfwear.dll\ne34a29123e0d64aefa05e051611f45d1cd58003968d180f03f5816f57fe2d144  libnsfwear.so\n```\n\n### Credits & License\n- **Author:** Villain ([Villain-GH](https://github.com/Villain-GH))\n- **Source:** https://github.com/Villain-GH/NSFWear\n- **License:** GNU General Public License v3.0 or later (`GPL-3.0-or-later`)"
+      }
+    },
+    {
       "version": "0.2.0",
       "released": "2026-12-19",
       "asset": {

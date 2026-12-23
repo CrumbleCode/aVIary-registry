@@ -1,0 +1,55 @@
+{
+  "schema": 1,
+  "id": "increased-stash-bag-size-vise",
+  "name": "Increased Stash Bag Size (VISE)",
+  "author": "PPDzero-QA",
+  "homepage": "https://github.com/PPDzero-QA/IncreasedStashBagSize-VISE",
+  "license": "MIT",
+  "kind": "mod",
+  "category": [
+    "gameplay"
+  ],
+  "summary": {
+    "en": "Stash bags hold much more loot. Loot values and drop rates stay the same.",
+    "nl": "Stash bags kunnen veel meer buit dragen. De waarde en kans op buit blijven gelijk."
+  },
+  "description": {},
+  "how_to_use": {
+    "en": "Always on, no menu. Remove the older ViceHook version (IncreasedStashBagSize.asi) if you have it.",
+    "nl": "Altijd aan, geen menu. Verwijder de oudere ViceHook-versie (IncreasedStashBagSize.asi) als je die hebt."
+  },
+  "images": [],
+  "claims": {
+    "files": [],
+    "hotkeys": []
+  },
+  "requires": [
+    {
+      "id": "vise",
+      "min": "0.6.0"
+    }
+  ],
+  "conflicts": [],
+  "versions": [
+    {
+      "version": "1.0",
+      "released": "2026-12-23",
+      "asset": {
+        "url": "https://github.com/PPDzero-QA/IncreasedStashBagSize-VISE/releases/download/v1.0/IncreasedStashBagSize-VISE.zip",
+        "sha256": "6a117e405840713cf3307e8329bc7e07fb47cbc8a75e64497bdf26176daece48",
+        "size": 79180
+      },
+      "builds": {},
+      "install": [
+        {
+          "from": "00_IncreasedStashBagSize.asi",
+          "to": "{exe}/plugins/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "Increased Stash Bag Size for VISE (GTA VI 1.0.2.1)\r\n\r\n- Native VISE plugin; the original ViceHook version cannot hook under VISE\r\n- Same behaviour: loot counts as the smallest volume, values unchanged\r\n- Works together with ExtendedShops (keep the 00_ prefix in the file name)\r\n\r\nInstall: copy 00_IncreasedStashBagSize.asi into plugins/ next to the runner .exe.\r\nCheck vise.log for \"IncreasedStashBagSize: installed\".\r\n\r\nTested: VISE 0.9.8, ExtendedShops 1.2.1, game 1.0.2.1.\r\nOriginal mod: https://github.com/Peron4TheWin/IncreasedStashBagSize"
+      }
+    }
+  ]
+}

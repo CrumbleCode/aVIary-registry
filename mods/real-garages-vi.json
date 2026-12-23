@@ -87,6 +87,52 @@
       "changelog": {
         "en": "**One download, and the phone app behaves.** Real Garages VI now brings everything the Sunshine app needs, so you no longer have to install phone-kit first.\r\n\r\n- **No more double presses.** On some keyboard setups one press counted twice: the list skipped rows, Buy confirmed itself, and Cancel reopened the sheet (#4). One press is now one step.\r\n- **The phone recovers from a crash.** If Jason loses the phone in a wreck with the app open, it no longer gets stuck.\r\n- **Your own keys work.** The app and Rafi's menu follow what you've bound in the game, including R for Back.\r\n- **Works beside phone-kit.** Keep it if other apps of yours use it. The two share nothing.\r\n\r\nYour save, lots and vehicles carry over.\r\n\r\n**Updating:** close the game, then copy both the `scripts` and `plugins` folders from the zip over the old ones, and say yes to replacing files. Keep your own `real-garages-vi.ini` if you changed it. This also switches off the old Sunshine app in phone-kit's folder, so you don't see two.\r\n\r\n**New in `plugins`:** `rgvi-phone.asi` and the `rgvi-phone` folder. Without them there's no app on the phone.\r\n\r\nTested with a keyboard and a standard XInput controller. If your buttons don't work in the app, please open an issue and attach your `vise.log`.\r\n\r\nFor GTA VI 1.0.2.1, with VISE 0.6.0 or later. VISE 0.9.8 or later puts Marv in the phone's own Messages.\r\n\r\n**Credits:** the phone app is built on [phone-kit](https://github.com/dazacode/phone-kit) by **@dazacode**. This mod ships its own changed copy, so please report phone problems here, not there. Reading buttons through the game's own menu actions follows Swoy's pull request to phone-kit. If you'd like to make a phone app of your own, start with phone-kit.\r\n"
       }
+    },
+    {
+      "version": "0.17.1",
+      "released": "2026-12-23",
+      "asset": {
+        "url": "https://github.com/korpsicle/real-garages-vi/releases/download/v0.17.1/real-garages-vi-0.17.1.zip",
+        "sha256": "82e925a47ad2e8bf20add065c35a50f0e0b9e2870ff3bd46e86578159aad865a",
+        "size": 1449916
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "plugins/*.asi",
+          "to": "{exe}/plugins/"
+        },
+        {
+          "from": "plugins/real-garages-vi.ini",
+          "to": "{exe}/plugins/"
+        },
+        {
+          "from": "plugins/rgvi-phone/rgvi-phone-host.exe",
+          "to": "{exe}/plugins/rgvi-phone/",
+          "program": true
+        },
+        {
+          "from": "scripts/*.luau",
+          "to": "{exe}/scripts/"
+        },
+        {
+          "from": "scripts/lib/**",
+          "to": "{exe}/scripts/lib/"
+        },
+        {
+          "from": "scripts/real_garages_phone/**",
+          "to": "{exe}/scripts/real_garages_phone/"
+        }
+      ],
+      "keep_on_update": [
+        "{exe}/plugins/real-garages-vi.ini"
+      ],
+      "changelog": {
+        "en": "0.17.1: Lights on at Rafi's\n\nRafi's shop now looks and works more like the game's own, and his menu always shows up.\n\n- The camera moves to whatever part you're browsing\n- Rev the engine while you're looking at engine and transmission parts, with the hood open where there is one\n- Browsing lights turns it to night with your lights on, roof lights included, so you can see tints and colors\n- Hold B to leave from any page\n- The menu uses the game's own font and button icons\n- Visits before daylight are lit\n- Fixed: Rafi's shop opening with no menu and no way out, with VISE 0.9.0 or later, frame generation on and no plugin like Kerosene\n- Fixed: a visit to Rafi could cost you gains in the fitnes"
+      }
     }
   ]
 }

@@ -211,6 +211,31 @@
       "changelog": {
         "en": "## What's new\n- **Added:** Mandy moves with her own animations: standing, walking, running, stairs, heels, moods, wading and sneaking. You can turn them off with **Mandy's Animations**.\n- **Added:** exercise now shows on Mandy's body. As Lucia trains, Mandy gets abs, muscle and a firmer shape. Without training, her body does not change. You can turn it off with **Training Shows**.\n- **Added:** four more of Mandy's hairstyles in the salon and the mirror: **Curly Bun & Framing**, **Straight Side Ponytail**, **Wavy High Ponytail** and **Messy Ponytail & Bangs**. They are free, and count as long hair.\n- **Added:** Mandy's own make-up, **\"Mandy Default\"**, in the salon and the mirror. Her own lip"
       }
+    },
+    {
+      "version": "1.4.1",
+      "released": "2026-12-23",
+      "asset": {
+        "url": "https://github.com/Chaneklaus/Mandys-ReLove/releases/download/v1.4.1/mandy-love.asi",
+        "sha256": "4bf6ff44ef0a8a1ee6fc55f394c2af21233a33c5060c92484caafb40db19f6a4",
+        "size": 1709056
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "mandy-love.asi",
+          "to": "{exe}/plugins/"
+        }
+      ],
+      "keep_on_update": [
+        "{exe}/plugins/protagonist-swap.ini"
+      ],
+      "changelog": {
+        "en": "## What's new\nA small hotfix.\n- **Fixed:** a compatibility problem with other mods while Lucia is Mandy. Thanks to **frankjsl1998** for the report!\n- **Fixed:** dirt from a story scene could stay on Mandy after a shower or a change of clothes, even with the 1.4.0 repair. Load your save once, then take a shower. Thanks to **iRiddler** for the report!\n\nNothing else changed since 1.4.0.\n\n## Installation\n1. Back up your saves and close the game.\n2. Download **[Mandys-ReLove-1.4.1.zip](https://github.com/Chaneklaus/Mandys-ReLove/releases/download/v1.4.1/Mandys-ReLove-1.4.1.zip)** below.\n3. Copy the `plugins` and `scripts` folders from the zip into your VODKA folder, replacing the old files.\n\nIf y"
+      }
     }
   ]
 }

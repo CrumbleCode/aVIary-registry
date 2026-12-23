@@ -1,0 +1,61 @@
+{
+  "schema": 1,
+  "id": "gtavi-discord-rpc",
+  "name": "Discord Rich Presence (VISE plugin)",
+  "author": "inerthel-agi",
+  "homepage": "https://git.gtahub.st/inerthel-agi/gtavi-discord-rpc",
+  "license": "MIT",
+  "kind": "mod",
+  "category": [
+    "tools"
+  ],
+  "summary": {
+    "en": "Shows on your Discord profile what you do in the game: character, vehicle, wanted level, area and time.",
+    "nl": "Toont op je Discord-profiel wat je in het spel doet: personage, voertuig, wanted level, gebied en tijd."
+  },
+  "description": {},
+  "how_to_use": {
+    "en": "Start Discord, then the game. Settings are in the VISE menu and in plugins/discord-rpc.ini.",
+    "nl": "Start Discord en daarna het spel. Instellingen staan in het VISE-menu en in plugins/discord-rpc.ini."
+  },
+  "images": [],
+  "claims": {
+    "files": [],
+    "hotkeys": []
+  },
+  "requires": [
+    {
+      "id": "vise",
+      "min": "0.9.7"
+    }
+  ],
+  "conflicts": [],
+  "versions": [
+    {
+      "version": "1.2.0",
+      "released": "2026-12-22",
+      "asset": {
+        "url": "https://git.gtahub.st/inerthel-agi/gtavi-discord-rpc/releases/download/v1.2.0/discord-rpc.zip",
+        "sha256": "6c427aafffa7f04ec199f7cbb72ee950e631bb9e781f1e74dca3be2e64e460b4",
+        "size": 1556054
+      },
+      "builds": {},
+      "install": [
+        {
+          "from": "plugins/**",
+          "to": "{exe}/plugins/"
+        },
+        {
+          "from": "scripts/**",
+          "to": "{exe}/scripts/"
+        }
+      ],
+      "keep_on_update": [
+        "{exe}/plugins/discord-rpc.ini"
+      ],
+      "changelog": {
+        "en": "Discord Rich Presence for GTA VI `1.0.2.1` (VISE `0.9.7` / VODKA).\r\n\r\n- **Install**: extract `discord-rpc.zip` into the VODKA folder, then start the game.\r\n- **Settings**: `F4` > Extensions & Custom Menus > Discord Rich Presence, or `DiscordRPC-Settings.cmd` outside the game.\r\n- **Update**: skip `plugins\\discord-rpc.ini` when extracting, or it replaces your settings."
+      }
+    }
+  ]
+}

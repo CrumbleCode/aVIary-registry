@@ -442,6 +442,33 @@
       "changelog": {
         "en": "**All new sounds, a steady grip on falling planes, and opening the menu never makes you fly.**\n\n- **New sounds** for landings, walls, punches, cars, glass, blasts, take-off and flight, mixed from real recordings. Most have several takes, so they don't sound the same every time. The recordings are public domain (CC0) and listed in [SOURCES.txt](https://github.com/Dev-gu/Riptide/blob/main/src/sounds/SOURCES.txt).\n- **Falling planes and helicopters:** when you hold on to one that has blown up, you no longer shake or slide off it. It still falls by the game's own physics, and the camera stays steady.\n- **Hold on until it hits:** you now stay on a falling plane until it really hits the ground, a "
       }
+    },
+    {
+      "version": "1.22.1",
+      "released": "2026-12-23",
+      "asset": {
+        "url": "https://github.com/Dev-gu/Riptide/releases/download/v1.22.1/Riptide-1.22.1-darner.zip",
+        "sha256": "333657b864678f0df134f041c2c2e965082e870f38d8cc614aec4ae4f254a9d7",
+        "size": 21010096
+      },
+      "builds": {
+        "darner": "untested",
+        "larpcity": "untested"
+      },
+      "install": [
+        {
+          "from": "mods/Riptide.asi",
+          "to": "{mods}/"
+        },
+        {
+          "from": "mods/Riptide/**",
+          "to": "{mods}/Riptide/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "**You no longer end up inside a jet, and there's a new option: nobody pushes you off when you grab them.**\n\n- **Fixed: landing on a jet** could put you inside it, with a broken pose. You now hold on to the outside.\n- **Fixed: airliners** that blew up could count as crashed while still high in the air. You now stay on until it really hits.\n- **New: Unbreakable Grab**, off by default, in Player > Superhuman > Fighting. It works with the game's own grab: hold R, or the right trigger.\n  - Nobody pushes you off. Keep holding to choke them right away, let go to drop them.\n  - Left click or X during the choke slams them and holds them down.\n  - It works on police and in fights with several people. "
+      }
     }
   ]
 }

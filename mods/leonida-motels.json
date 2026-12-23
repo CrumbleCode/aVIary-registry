@@ -1,0 +1,57 @@
+{
+  "schema": 1,
+  "id": "leonida-motels",
+  "name": "Leonida Motels",
+  "author": "sjackp",
+  "homepage": "https://github.com/sjackp/leonida-motels",
+  "license": "All rights reserved; using it and linking to it is allowed",
+  "kind": "mod",
+  "category": [
+    "gameplay"
+  ],
+  "summary": {
+    "en": "Rent 13 motel rooms at four motels, with a working bed and wardrobe, and the Starlet Motel restored.",
+    "nl": "Huur 13 motelkamers in vier motels, met een werkend bed en kleerkast, en het Starlet Motel hersteld."
+  },
+  "description": {},
+  "how_to_use": {
+    "en": "Each motel has a Motel icon on the map. Walk up to a room door and choose Rent Room; the room is yours for 24 game hours. Lie down on the bed to sleep. Add Checking Out to keep room 06 at the Starlet as a safehouse.",
+    "nl": "Elk motel heeft een Motel-icoon op de kaart. Loop naar een kamerdeur en kies Rent Room; de kamer is 24 speluren van jou. Ga op het bed liggen om te slapen. Neem Checking Out erbij om kamer 06 in het Starlet als safehouse te houden."
+  },
+  "images": [
+    "https://raw.githubusercontent.com/sjackp/leonida-motels/main/images/starlet-dusk.jpg",
+    "https://raw.githubusercontent.com/sjackp/leonida-motels/main/images/grid-day.jpg",
+    "https://raw.githubusercontent.com/sjackp/leonida-motels/main/images/grid-rooms.jpg",
+    "https://raw.githubusercontent.com/sjackp/leonida-motels/main/images/grid-night.jpg"
+  ],
+  "claims": {
+    "files": [
+      "{mods}/Motels.dll"
+    ],
+    "hotkeys": []
+  },
+  "requires": [],
+  "conflicts": [],
+  "versions": [
+    {
+      "version": "0.7.3",
+      "released": "2026-12-22",
+      "asset": {
+        "url": "https://github.com/sjackp/leonida-motels/releases/download/v0.7.3/Leonida-Motels-v0.7.3.zip",
+        "sha256": "47a687239d550134602fffe5004730cafeeeb1f519940ca8eefd90177cab4a9c",
+        "size": 255559
+      },
+      "builds": {},
+      "install": [
+        {
+          "from": "Motels.dll",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "- Fixed a conflict with ViceHook and with Kerosene’s Wardrobe Anywhere. Motels now only hooks the game’s script function while you’re in a motel room, and puts the original code back when you leave.\n- Fixed the motel wardrobe prompt not showing up if you’d used Wardrobe Anywhere first.\n\n**Known issue:** Wardrobe Anywhere won’t open while you’re inside a motel room.\n\n**Tested on:** Vodka 0.9.0, on its own and with ViceHook 0.29.2 and Kerosene 0.14.5-alpha.\n"
+      }
+    }
+  ]
+}

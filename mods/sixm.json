@@ -2,8 +2,8 @@
   "schema": 1,
   "id": "sixm",
   "name": "FasterMP (SixM)",
-  "author": "traidy2222",
-  "homepage": "https://github.com/traidy2222/FasterMP",
+  "author": "FasterMP",
+  "homepage": "https://git.gtahub.st/FasterMP/FasterMP",
   "license": "GPL-3.0",
   "kind": "mod",
   "category": [
@@ -18,13 +18,16 @@
     "nl": "Online spelen met anderen: speel alleen op servers van mensen die je vertrouwt, en maak een back-up van je verhaal-saves."
   },
   "how_to_use": {
-    "en": "Start the game and open the SixM menu to join a server. Hosting needs the separate SixM server from the author's page.",
-    "nl": "Start het spel en open het SixM-menu om een server te joinen. Zelf hosten kan met de aparte SixM-server van de pagina van de maker."
+    "en": "Start the game with mods on, go to free roam and press F8 to choose a server (F9 opens the console). FasterMP keeps itself up to date. Hosting a server needs the separate FasterMP server from fastermp.app.",
+    "nl": "Start het spel met mods aan, ga naar free roam en druk op F8 om een server te kiezen (F9 opent de console). FasterMP houdt zichzelf up-to-date. Zelf een server hosten kan met de aparte FasterMP-server van fastermp.app."
   },
   "images": [],
   "claims": {
     "files": [],
-    "hotkeys": []
+    "hotkeys": [
+      "F8",
+      "F9"
+    ]
   },
   "requires": [],
   "conflicts": [],
@@ -448,6 +451,30 @@
         "en": "## ⬇️ Which file do I download?\r\n\r\n**Playing (Windows):** download **`SixM-Windows-Launcher.zip`**, unzip it and run the launcher. It installs FasterMP into your game folder and keeps it updated. Then in game, press **F8** to find a server. That's all most people need.\r\n\r\n**Hosting a server:**\r\n- Windows: **`sixm-server-p11.zip`**, unzip and run `start.bat`\r\n- Linux: **`sixm-server-linux-x64.tar.gz`**, or the Docker image `ghcr.io/traidy2222/fastermp-server`\r\n- Guide: [HOSTING.md](https://github.com/traidy2222/FasterMP/blob/main/apps/sixm-server/HOSTING.md)\r\n\r\n**Installing by hand instead of the launcher:** `sixm-mod-p11.zip` has both DLLs (`sixm.dll` and `sixm_host.dll`) and where they go.\r"
       },
       "available": false
+    },
+    {
+      "version": "p11.20261223.1536",
+      "released": "2026-12-23",
+      "asset": {
+        "url": "https://fastermp.app/downloads/sixm-mod-p11.zip",
+        "sha256": "a69724fac250c3a6831d8137439a1fedaac550fd9a140bc5de4de3a814f8cdc6",
+        "size": 17537294
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "sixm.dll",
+          "to": "{mods}/"
+        },
+        {
+          "from": "sixm_host.dll",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": []
     }
   ]
 }

@@ -86,6 +86,50 @@
       "changelog": {
         "en": "**New in 1.1.0: the Freestyle Trick Trainer, a new menu and 18 new tricks.**\n\n**[Watch the 1.1 update on YouTube (52 s)](https://youtu.be/x793h21tYlY)**\n\n**Freestyle Trick Trainer**\n\n- Pick a trick in the menu, fly it, and the mod tells you what to change, for example \"PULL FURTHER: 70 DEGREES WERE MISSING\"\n- Five lessons: Roll, Yaw Spin, Split-S, Power Loop and Rewind. Three clean tries in a row finish a lesson\n- Each lesson has its steps on the screen and a link to a video by [headmazta](https://www.youtube.com/@headmazta)\n- Write your own lessons as small text files\n\n**New menu**\n\n- A new look in beach colors, with new fonts, for the menu, the messages and the lessons\n- The credits show what each project gave to this mod\n\n**18 new tricks, 33 in all**\n\n- Barrel Roll, Immelmann, Grind, Wall Tap, Ceiling Tap, Perch, Backwards Dive, Trippy Spin, Vanny Roll, Blind Loop, Yaw Spin, Rewind, Juicy Flick, Barani, Stall, Wall Ride, Building Dive and Orbit\n- The color of a badge shows how hard the trick is: green, yellow or pink\n- Tricks count right in fast flight and with any camera angle\n\n**Update from 1.0.0**\n\n1. Close the game.\n2. Copy everything in the folder `mods` of the new zip over your old files.\n\nYour settings, tracks, challenges and spots stay.\n\n---\n\n**Fly a real FPV drone through Vice City with your own radio.** Press F3, and a drone starts in front of you. It runs real Betaflight firmware, so your rates, your modes and your OSD work as on your own quad. No radio? A gamepad or the keyboard works too.\n\n**Race**\n\n- Win the game's own drone races in FPV, with gold, silver, bronze and DSQ times in your OSD\n- Auto takeover is on from the start: sit in the race drone, and you have the sticks before the countdown ends\n- Build your own tracks: fly a line once, and the mod places the game's gates along it\n- Race the ghost of your best lap, with lap counter, clock and next gate in the OSD\n- Crash, press R, and continue on a launch pad at the last gate\n\n**Freestyle**\n\n- 33"
       }
+    },
+    {
+      "version": "1.0.0",
+      "released": "2026-12-18",
+      "asset": {
+        "url": "https://github.com/bwcon/vice-city-fpv/releases/download/v1.0.0/ViceCityFPV-1.0.0.zip",
+        "sha256": "3d6d0e07da90673750e9f4b0c82aef99a1b9b65e07eab360acc5d95a55ca1200",
+        "size": 31058733
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "mods/ViceCityFPV.asi",
+          "to": "{mods}/"
+        },
+        {
+          "from": "mods/ViceCityFPV/**",
+          "to": "{mods}/ViceCityFPV/"
+        },
+        {
+          "from": "mods/ViceCityFPV/models/vicerpf.exe",
+          "to": "{mods}/ViceCityFPV/models/",
+          "program": true
+        },
+        {
+          "from": "bin/reshade-shaders/Shaders/ViceCityFPV_Lens.fx",
+          "to": "{exe}/reshade-shaders/Shaders/"
+        },
+        {
+          "from": "bin/reshade-shaders/Textures/ViceCityFPV_Bezel.png",
+          "to": "{exe}/reshade-shaders/Textures/"
+        }
+      ],
+      "keep_on_update": [
+        "{mods}/ViceCityFPV/ViceCityFPV.ini",
+        "{mods}/ViceCityFPV/tracks/tracks.txt",
+        "{mods}/ViceCityFPV/spots/spots.txt"
+      ],
+      "changelog": {
+        "en": "**Fly a real FPV drone through Vice City with your own radio.** Press F3, and a drone starts in front of you. It runs real Betaflight firmware, so your rates, your modes and your OSD work as on your own quad. No radio? A gamepad or the keyboard works too.\n\n**Race**\n\n- Win the game's own drone races in FPV, with gold, silver, bronze and DSQ times in your OSD\n- Auto takeover is on from the start: sit in the race drone, and you have the sticks before the countdown ends\n- Build your own tracks: fly a line once, and the mod places the game's gates along it\n- Race the ghost of your best lap, with lap counter, clock and next gate in the OSD\n- Crash, press R, and continue on a launch pad at the last"
+      }
     }
   ]
 }

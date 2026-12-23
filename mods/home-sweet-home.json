@@ -1,0 +1,65 @@
+{
+  "schema": 1,
+  "id": "home-sweet-home",
+  "name": "Home Sweet Home",
+  "author": "sjackp",
+  "homepage": "https://github.com/sjackp/Home-Sweet-Home",
+  "license": "All rights reserved; using it and linking to it is allowed (0.4.0 and older: MIT)",
+  "kind": "mod",
+  "category": [
+    "gameplay"
+  ],
+  "summary": {
+    "en": "Get your Key Lento house back after the fire: it restores itself when your save loads.",
+    "nl": "Krijg je huis in Key Lento terug na de brand: het herstelt zichzelf als je save laadt."
+  },
+  "description": {},
+  "how_to_use": {
+    "en": "Visit Key Lento after the fire. Ctrl+Shift+F8 toggles the mod near the house. Before you remove it, press Ctrl+Shift+F12, save and close the game, or the safehouse icon may stay on your map (this also turns off Checking Out until the next load).",
+    "nl": "Ga na de brand naar Key Lento. Ctrl+Shift+F8 zet de mod aan of uit bij het huis. Druk voor je hem verwijdert op Ctrl+Shift+F12, sla op en sluit het spel, anders kan het safehouse-icoon op je kaart blijven staan (dit zet Checking Out ook uit tot de volgende keer laden)."
+  },
+  "images": [],
+  "claims": {
+    "files": [
+      "{mods}/HomeSweetHome.dll"
+    ],
+    "hotkeys": [
+      "Ctrl+Shift+F8"
+    ]
+  },
+  "requires": [],
+  "conflicts": [],
+  "versions": [
+    {
+      "version": "0.4.1",
+      "released": "2026-12-22",
+      "asset": {
+        "url": "https://github.com/sjackp/Home-Sweet-Home/releases/download/v0.4.1/HomeSweetHome-v0.4.1.zip",
+        "sha256": "3c35edb3590d472a9971bee641c8e9ce7bf3a65295b7775db76a31b41cb98177",
+        "size": 254624
+      },
+      "builds": {},
+      "install": [
+        {
+          "from": "HomeSweetHome.dll",
+          "to": "{mods}/"
+        },
+        {
+          "from": "HomeSweetHome.ini",
+          "to": "{mods}/"
+        },
+        {
+          "from": "HomeSweetHome.early.ini",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [
+        "{mods}/HomeSweetHome.ini",
+        "{mods}/HomeSweetHome.early.ini"
+      ],
+      "changelog": {
+        "en": "- Fixed Key Lento sometimes staying burned when other mods were installed too. It can now start alongside Checking Out, Glove Compartment and Too Much Baggage. Tested on Vodka 0.9.0, larp-more-better 0.8.1 and LarpCity v1.4-rc.2.\r\n- The off shortcut is now Ctrl+Shift+F12, and the old number shortcuts are gone. Ctrl+Shift+0 and 8 clashed with Brian’s Boatworks & Marina.\r\n- Home Sweet Home is closed source from this version on. Versions up to 0.4.0 stay open source under the MIT license.\r\n- To update from 0.4.0, close the game and replace `HomeSweetHome.dll`.\r\n- **Before you remove it:** Don’t just delete the mod. Load your save, press **Ctrl+Shift+F12**, save, close the game, then delete `HomeSweetHome.dll`. If you skip this, the safehouse icon may stay on your map.\r\n"
+      }
+    }
+  ]
+}

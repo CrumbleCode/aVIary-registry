@@ -63,6 +63,114 @@
       "changelog": {
         "en": "**Fixes**\n\n- **Abilities menu (#5):** Superman, Walk on air / water and Magic carpet now actually lift and fly. The game's own character movement overrode the speed the menu set; they now move the position directly (like No clip). In air mode the stick / W A S D carry you along the camera.\n- **Burn mode and Ghost rider** now show flames on you (or on the wheels in a car); Ghost rider leaves a fire trail.\n- **Light aura** is much brighter. **Fast swim** adds its extra distance to the position (not tested in water yet).\n- **Rainbow paint (#3)** is a smooth fade: 27 vivid shop colours spread round the colour wheel at similar brightness.\n- **Consumables (#4):** the game accepts the request but never adds the item to the inventory, so the menu now says it is not possible on PC yet instead of claiming success (Ammo Pack and Body Armor still work).\n\n**Install:** download `leonida-menu-pc-v0.7-pc.7.zip` and copy everything inside its `scripts` folder into VODKA's `bin\\scripts` folder, replacing the old files. Copy `lib\\leonida` first and `leonida_menu.luau` last.\n"
       }
+    },
+    {
+      "version": "0.7-pc.6",
+      "released": "2026-12-20",
+      "asset": {
+        "url": "https://github.com/tunczzz/leonida-menu-pc/releases/download/v0.7-pc.6/leonida-menu-pc-v0.7-pc.6.zip",
+        "sha256": "057a548729b80c3ddfaffda1a74b0311d65994e073d0cf9ce93f0a05e5e759fb",
+        "size": 1845962
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "scripts/lib/**",
+          "to": "{exe}/scripts/lib/"
+        },
+        {
+          "from": "scripts/leonida_menu.luau",
+          "to": "{exe}/scripts/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "**Fixes**\n\n- **No clip, Superman and Jetpack now work from the keyboard.** The menu mistook a held movement key for typing, so W/A/S/D, E/Q and Shift did nothing while flying.\n- **Flying car has keyboard controls:** E lifts off and climbs (E twice glides down), A / D steer, W / S speed. Vehicle Menu > Driving.\n- All controller-driven features now read the controller in one place.\n\n**Note:** if VISE cannot see your controller (for example a DualSense that VODKA reads directly), the controller buttons for these features still get no input. Use the keyboard controls above.\n\n**Install:** download `leonida-menu-pc-v0.7-pc.6.zip` and copy everything inside its `scripts` folder into VODKA's `bin\\sc"
+      }
+    },
+    {
+      "version": "0.7-pc.5",
+      "released": "2026-12-20",
+      "asset": {
+        "url": "https://github.com/tunczzz/leonida-menu-pc/releases/download/v0.7-pc.5/leonida-menu-pc-v0.7-pc.5.zip",
+        "sha256": "4ea2950ce56c34a13af3c8b7a7eae0f63be1639756b996f48542c1c85f5ce357",
+        "size": 1843250
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "scripts/lib/**",
+          "to": "{exe}/scripts/lib/"
+        },
+        {
+          "from": "scripts/leonida_menu.luau",
+          "to": "{exe}/scripts/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "**Rainbow paint fixed** (reported in #3)\n\n- Rainbow paint no longer settles on one static colour. It now cycles the game shop's named colours, which repaint the whole car together.\n- The first time you switch it on, it walks all the shop colours once (about a minute) to learn what colour each one is. After that, and in later sessions, it goes round in colour order with the greys left out.\n- Rainbow pauses while you hold brake / reverse.\n\n**Install:** download `leonida-menu-pc-v0.7-pc.5.zip` and copy everything inside its `scripts` folder into VODKA's `bin\\scripts` folder, replacing the old files. Copy `lib\\leonida` first and `leonida_menu.luau` last."
+      }
+    },
+    {
+      "version": "0.7-pc.4",
+      "released": "2026-12-20",
+      "asset": {
+        "url": "https://github.com/tunczzz/leonida-menu-pc/releases/download/v0.7-pc.4/leonida-menu-pc-v0.7-pc.4.zip",
+        "sha256": "44b4888410675761c5de076633ddf4ce5c9a79caa414353b2fef550a122c9190",
+        "size": 1842005
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "scripts/lib/**",
+          "to": "{exe}/scripts/lib/"
+        },
+        {
+          "from": "scripts/leonida_menu.luau",
+          "to": "{exe}/scripts/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "**Fixes for #3**\n\n- **Vehicle customization works.** Paint and Customize no longer say \"Nothing for this vehicle\" for everything: parts lists are filled, the named game-shop colours apply, and in Customize a part your car cannot take is skipped (left / right go on to the next one that fits).\n- Paints, rims and engine parts are learned from your car and the cars around you, so those lists grow as you drive. They are kept between sessions.\n- **Money:** the menu now asks for the money display to refresh after adding or removing. The balance itself always changed at once; the game's display can still lag until its next update or a save load.\n- **Teleport to objective** now says what it does on P"
+      }
+    },
+    {
+      "version": "0.7-pc.3",
+      "released": "2026-12-20",
+      "asset": {
+        "url": "https://github.com/tunczzz/leonida-menu-pc/releases/download/v0.7-pc.3/leonida-menu-pc-v0.7-pc.3.zip",
+        "sha256": "397fcae9f2db3cb0beae48495efa805eaecc9ede0e1ea8eae4dc1452efa1e6e0",
+        "size": 1838105
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "scripts/lib/**",
+          "to": "{exe}/scripts/lib/"
+        },
+        {
+          "from": "scripts/leonida_menu.luau",
+          "to": "{exe}/scripts/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "**Changes**\n\n- With the menu open, the game no longer reacts to the menu's buttons (on the keyboard, or with a controller VISE can see): no phone on D-pad Up, no HUD flash on D-pad Down, no camera menu when Down is held, no phone-app shortcut when Up is held.\n- New option in Settings: \"Circle closes the menu\" (off by default). When on, Circle closes the whole menu from any page.\n\n**Install:** download `leonida-menu-pc-v0.7-pc.3.zip` and copy everything inside its `scripts` folder into VODKA's `bin\\scripts` folder, replacing the old files. Copy `lib\\leonida` first and `leonida_menu.luau` last."
+      }
     }
   ]
 }

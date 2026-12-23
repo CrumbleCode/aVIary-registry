@@ -495,6 +495,29 @@
       "changelog": {
         "en": "**Leonida-Map-Tracker 1.37** — édition française de Leonida Interactive Map, par Dimouch-Mod. Version dérivée non officielle de [LeonidaInteractiveMap 1.0.0](https://github.com/dimouch-design/Leonida-Map-Tracker/blob/main/docs/README-upstream.md) (MIT).\n\n> Build du jeu `1794606036` (Xbox Series 1.0.2.1) uniquement. VODKA avec **[VISE](https://github.com/letilav0/VISE) 0.9.1 (conseillé)**, ou ViceHook 0.10.0 / 0.3.3. Testé sur une seule machine. À utiliser à vos risques.\n\n## Nouveau dans la 1.37\n\n- **Progression par quartier** : dans l'onglet 100 %, « Par quartier » range ce qui est sur la carte en 29 quartiers, avec leur pourcentage et ce qu'il reste. Un clic ne montre que ce qui manque dans"
       }
+    },
+    {
+      "version": "1.38",
+      "released": "2026-12-23",
+      "asset": {
+        "url": "https://github.com/dimouch-design/Leonida-Map-Tracker/releases/download/v1.38/Leonida-Map-Tracker-1.38.zip",
+        "sha256": "ce20e5bef56f76c8e5d4cde75984510d8bcd81b3198fc280420764a36ed747da",
+        "size": 4936225
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "Leonida-Map-Tracker-1.38/mods/**",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "**Leonida-Map-Tracker 1.38** — édition française de Leonida Interactive Map, par Dimouch-Mod. Version dérivée non officielle de [LeonidaInteractiveMap 1.0.0](https://github.com/dimouch-design/Leonida-Map-Tracker/blob/main/docs/README-upstream.md) (MIT).\n\n> Build du jeu `1794606036` (Xbox Series 1.0.2.1) uniquement. VODKA avec **[VISE](https://github.com/letilav0/VISE) 0.9.1 (conseillé)**, ou ViceHook 0.10.0 / 0.3.3. Testé sur une seule machine. À utiliser à vos risques.\n\n## Nouveau dans la 1.38\n\n- **Restaurer sa progression depuis le menu** : le mod garde une copie par jour de jeu (les cinq dernières). Dans **Réglages > Synchronisation avec le jeu > Restaurer ma progression**, elles sont lis"
+      }
     }
   ]
 }

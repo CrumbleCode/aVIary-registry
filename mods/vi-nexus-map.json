@@ -1,0 +1,59 @@
+{
+  "schema": 1,
+  "id": "vi-nexus-map",
+  "name": "VI Nexus Map",
+  "author": "VI-Nexus",
+  "homepage": "https://git.gtahub.st/VI-Nexus/VI-Nexus-Map",
+  "license": "GPL-3.0",
+  "kind": "mod",
+  "category": [
+    "gameplay"
+  ],
+  "summary": {
+    "en": "Pins on the game's own map for Strangers & Freaks you haven't done, and for Easter eggs.",
+    "nl": "Pins op de eigen kaart van het spel voor Strangers & Freaks die je nog niet deed, en voor easter eggs."
+  },
+  "description": {},
+  "how_to_use": {
+    "en": "Open the full map: the list on the left ends with Strangers & Freaks and Easter Eggs. Settings with F8.",
+    "nl": "Open de grote kaart: de lijst links eindigt met Strangers & Freaks en Easter Eggs. Instellingen met F8."
+  },
+  "images": [],
+  "claims": {
+    "files": [],
+    "hotkeys": [
+      "F8"
+    ]
+  },
+  "requires": [
+    {
+      "id": "vise",
+      "min": "0.9.5"
+    }
+  ],
+  "conflicts": [],
+  "versions": [
+    {
+      "version": "0.1.0",
+      "released": "2026-12-23",
+      "asset": {
+        "url": "https://git.gtahub.st/VI-Nexus/VI-Nexus-Map/releases/download/v0.1.0/VI-Nexus-Map-0.1.0.zip",
+        "sha256": "9421f446b74ed61da500fdae7e379de8b8362eb030175dd95c0d7b6d4ac134eb",
+        "size": 145631
+      },
+      "builds": {},
+      "install": [
+        {
+          "from": "VI-Nexus-Map-0.1.0/files/scripts/**",
+          "to": "{exe}/scripts/"
+        }
+      ],
+      "keep_on_update": [
+        "{exe}/scripts/lib/vi_nexus_map_settings.luau"
+      ],
+      "changelog": {
+        "en": "The first release.\r\n- **Strangers & Freaks on the map.** See the ones you can do now, or every one you haven't done yet.\r\n- **16 Easter eggs.** Each has a pin and directions. Tick them off as you find them.\r\n- **It follows your save.** What your save has finished goes off the map by itself.\r\n- **Works with VISE, Kerosene, or both.** Change its settings with F8, or in Kerosene under Addons.\r\n- **Known limits.** With VISE, loading a save while you play takes the two rows out of the map's list until you restart the game. The pins stay. The UFO and Kyle's flyer pins are close, not exact."
+      }
+    }
+  ]
+}

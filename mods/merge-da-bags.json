@@ -76,6 +76,29 @@
       "changelog": {
         "en": "Combines your half-empty stash bags with one key. It only moves the loot you already have.\r\n\r\nThe zip contains a VISE and a ViceHook version. Install only one of them, the README inside explains how. The ViceHook version hasn't been tested in the game yet, feedback is welcome.\r\n\r\nSave your game before you use it for the first time.\r\n"
       }
+    },
+    {
+      "version": "1.0.2",
+      "released": "2026-12-23",
+      "asset": {
+        "url": "https://github.com/NaveeleaL/VItamins/releases/download/merge-da-bags-v1.0.2/Merge_Da_Bags_1.0.2.zip",
+        "sha256": "9571a217f9f38b14e41fa14b6ddd7cf91ef8fb46f64828e015bd6e28c22aeee8",
+        "size": 23146
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "VISE/merge_da_bags.luau",
+          "to": "{exe}/scripts/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "- Added Jewelry #2, the more valuable kind (3 %, 33 per bag). It was left alone before because its size wasn't known.\n- VISE: messages are now shown as notices of the game. Before, they were invisible while VISE runs in its frame generation safe mode, so it looked like the mod did nothing.\n\nTo update, replace the old file (VISE) or the merge-da-bags folder (ViceHook). The ViceHook version hasn't been tested in the game yet, feedback is welcome.\r\n"
+      }
     }
   ]
 }

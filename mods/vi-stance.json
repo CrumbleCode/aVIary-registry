@@ -21,7 +21,9 @@
     "en": "Get in a car or on a motorbike and press F6 for the panel, or open the Stance app on the in-game phone.",
     "nl": "Stap in een auto of op een motor en druk op F6 voor het paneel, of open de Stance-app op de telefoon in het spel."
   },
-  "images": [],
+  "images": [
+    "https://raw.githubusercontent.com/embrayage/VI-Stance/main/docs/apex.png"
+  ],
   "claims": {
     "files": [],
     "hotkeys": [
@@ -379,6 +381,41 @@
       "keep_on_update": [],
       "changelog": {
         "en": "## F6 with Frame Generation and Shop access\r\n\r\n**One Windows x64 ZIP** includes VI-Stance, the F6 panel, the optional phone app and all matching pictures.\r\n\r\n### F6\r\n\r\n- Fixes the brief camera lock with no panel on VISE 0.9.1 when Frame Generation safe mode skips the DX12 overlay. VI-Stance can now draw directly in the game's HUD. You don't need to turn Frame Generation off.\r\n- The compact panel sits in the top-right corner and shows the vehicle name instead of its plate. Use the mouse wheel to scroll, or navigate with the keyboard or controller. Hold Ctrl for the camera.\r\n- The new cursor uses one arrow sprite in Game HUD mode. The normal overlay remains available on compatible setups.\r\n\r\n#"
+      }
+    },
+    {
+      "version": "0.8.8-alpha.2",
+      "released": "2026-12-23",
+      "asset": {
+        "url": "https://github.com/embrayage/VI-Stance/releases/download/v0.8.8-alpha.2/VI-Stance-v0.8.8-alpha.2-windows-x64.zip",
+        "sha256": "10047622e3f4147434a0668d5e02e92483e1b493d878605fc2c8f9bf04d95253",
+        "size": 32946339
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "plugins/vi-stance.asi",
+          "to": "{exe}/plugins/"
+        },
+        {
+          "from": "plugins/vi-stance/**",
+          "to": "{exe}/plugins/vi-stance/"
+        },
+        {
+          "from": "scripts/lib/vise_stance_*",
+          "to": "{exe}/scripts/lib/"
+        },
+        {
+          "from": "scripts/lib/vi_stance_*",
+          "to": "{exe}/scripts/lib/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "## Apex F6 mouse and panel size fix\n\n- Fixes the duplicate cursor when Windows already shows its own pointer.\n- Fixes the mouse snapping to the centre when clicking the F6 panel on LMB. Hold **Ctrl** to look around and release it to return to the panel.\n- Restores the **354 x 580 px** preview size, including at 1440p and ultrawide resolutions. The panel only shrinks if the window is too small.\n\nValidated in game on LMB. The single Windows x64 ZIP includes the optional phone app and all matching pictures. Existing profiles, presets and binds remain compatible.\n\n### Installation\n\n1. Close the game. Use build **1.0.2.1** with [official VISE](https://github.com/letilav0/VISE/releases/tag/v0.9.1)"
       }
     }
   ]

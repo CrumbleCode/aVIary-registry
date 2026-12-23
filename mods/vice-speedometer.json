@@ -1,0 +1,57 @@
+{
+  "schema": 1,
+  "id": "vice-speedometer",
+  "name": "Vice Speedometer (Kerosene add-on)",
+  "author": "seguundo",
+  "homepage": "https://github.com/seguundo/velocimetro-vice",
+  "license": "MIT",
+  "kind": "mod",
+  "category": [
+    "vehicles"
+  ],
+  "summary": {
+    "en": "A speedometer with speed, RPM and gear in three styles, for Kerosene.",
+    "nl": "Een snelheidsmeter met snelheid, toerental en versnelling in drie stijlen, voor Kerosene."
+  },
+  "description": {},
+  "how_to_use": {
+    "en": "Get in a vehicle. Change the style in Kerosene > Addons > Vice Speedometer, position and size in Settings > HUD Widgets.",
+    "nl": "Stap in een voertuig. Wijzig de stijl in Kerosene > Addons > Vice Speedometer, positie en grootte in Settings > HUD Widgets."
+  },
+  "images": [
+    "https://raw.githubusercontent.com/seguundo/velocimetro-vice/main/visuais.png"
+  ],
+  "claims": {
+    "files": [],
+    "hotkeys": []
+  },
+  "requires": [
+    {
+      "id": "kerosene",
+      "min": "0.13.5"
+    }
+  ],
+  "conflicts": [],
+  "versions": [
+    {
+      "version": "1.3.1",
+      "released": "2026-12-23",
+      "asset": {
+        "url": "https://github.com/seguundo/velocimetro-vice/releases/download/v1.3.1/VelocimetroVice-1.3.1.zip",
+        "sha256": "adc08b4d7c866f6c78771aa2e688f291a3d817b346973772384ec521543aa939",
+        "size": 253751
+      },
+      "builds": {},
+      "install": [
+        {
+          "from": "VelocimetroVice.asi",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "**Requires [Kerosene](https://github.com/ACDevkit/Kerosene) 0.13.5 or newer.** The mod does nothing without it.\n\n![The three styles: Classic Gauges, 80s Digital and Minimalist](https://raw.githubusercontent.com/seguundo/velocimetro-vice/main/visuais.png)\n\n*Illustration over a simulated scene.*\n\n**New in 1.3.1**\n- No more flickering when the game stutters: the panel now hides on the game's own pause signal.\n- The panel closes while the phone is open.\n- Higher default position, away from phone messages.\n- Fixes: possible freeze when reloading plugins, panel left on screen after Alt+Tab while paused, RPM lost after a few read errors.\n\n**Styles:** Classic Gauges, 80s Digital, Minimalist. Pick one in Addons > Vice Speedometer > Style.\n\n**Install:** close the game and copy `VelocimetroVice.asi` from the zip into `mods`, next to `Kerosene.asi`.\n\nMade for GTA VI 1.0.2.1. Tested on Vodka with Kerosene 0.14.5-alpha.\n\n---\n\n**Português:** precisa do Kerosene 0.13.5 ou mais novo. O painel não pisca mais quando o jogo engasga, fecha com o celular aberto e fica mais alto por padrão. Feche o jogo e copie `VelocimetroVice.asi` para a pasta `mods`, ao lado do `Kerosene.asi`. O visual se escolhe em Complementos > Velocímetro Vice > Visual.\n"
+      }
+    }
+  ]
+}

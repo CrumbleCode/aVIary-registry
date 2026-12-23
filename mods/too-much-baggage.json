@@ -1,0 +1,52 @@
+{
+  "schema": 1,
+  "id": "too-much-baggage",
+  "name": "Too Much Baggage",
+  "author": "sjackp",
+  "homepage": "https://github.com/sjackp/Too-Much-Baggage",
+  "license": "All rights reserved; using it and linking to it is allowed",
+  "kind": "mod",
+  "category": [
+    "characters"
+  ],
+  "summary": {
+    "en": "Choose from 19 stash bags in the game's own wardrobe, with one bag per outfit.",
+    "nl": "Kies uit 19 stash bags in de eigen kleerkast van het spel, met een eigen tas per outfit."
+  },
+  "description": {},
+  "how_to_use": {
+    "en": "At any wardrobe open Accessories and choose Stash Bags. Your character tries each bag on; press Wear to keep one.",
+    "nl": "Open bij een kleerkast Accessories en kies Stash Bags. Je personage past elke tas; druk op Wear om er een te houden."
+  },
+  "images": [],
+  "claims": {
+    "files": [],
+    "hotkeys": []
+  },
+  "requires": [],
+  "conflicts": [],
+  "versions": [
+    {
+      "version": "2.0.2",
+      "released": "2026-12-23",
+      "asset": {
+        "url": "https://github.com/sjackp/Too-Much-Baggage/releases/download/v2.0.2/Too-Much-Baggage-v2.0.2.zip",
+        "sha256": "2b0b5721b5932346657bde9db0999a2580fb9bcafb2be6c672053b33c0a9b60a",
+        "size": 171710
+      },
+      "builds": {},
+      "install": [
+        {
+          "from": "StashBag.dll",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [
+        "{mods}/StashBag.ini"
+      ],
+      "changelog": {
+        "en": "- Compatibility fixes. **Stash Bags** no longer goes missing from the wardrobe when other mods are installed, including Glove Compartment and Brian's Boatworks & Marina.\n- `StashBag.log` now shows when another mod gets in the way.\n\n**To update from 2.0 or 2.0.1:** Close the game and replace `StashBag.dll`. Keep `StashBag.ini`, which holds your saved choices. If you use Glove Compartment or Brian's Boatworks & Marina, update them too: Glove Compartment 2.0.2 and Marina 1.2.4. Coming from 1.9.7 or older? Follow the steps under v2.0.\n\n**Tested on:** Vodka 0.9.0, larp-more-better 0.8.1 and LarpCity v1.4-rc.2, with all three mods together, ViceHook 0.31.0 and VISE 0.9.8.\n"
+      }
+    }
+  ]
+}

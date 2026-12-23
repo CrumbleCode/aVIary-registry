@@ -60,6 +60,122 @@
       "changelog": {
         "en": "## What's New in v3.1.0\r\n\r\n### SimHub UDP Telemetry Exporter\r\n- Native 324-byte **Forza Horizon 5 \"Data Out\"** UDP stream (`127.0.0.1:9999` default, ~62.5 Hz) for **SimHub** ShakeIt Wind, Bass Shakers, and external dashboards.\r\n- Enable in **`F8 → HUD & Speedometer`** (`SimHub UDP Telemetry` & `SimHub UDP Port`).\r\n- Uses real computed lateral slip ratio and slip angle, and silences cleanly (`IsRaceOn = 0`) when paused or on foot.\r\n\r\n### FFB Smoothing\r\n- Added a `dt`-aware temporal low-pass **FFB Smoothing** slider (`0–95%`, default `15%`; `0%` = raw instant) in **`F8 → FFB & Steering`**.\r\n- Applied before directional crash/curb kicks so steering feels smoother without dulling impact feedback.\r\n\r\n### Manual Ignition & Engine Controls\r\n- **Manual Ignition Only** (`F8 → Gearbox & Clutch`): require your bound Starter/Ignition button to crank or restart instead of auto-cranking with the clutch.\r\n- **Keep Engine On Exit** (`F8 → Gearbox & Clutch`): preserves manual engine-off state when stepping out of and back into a vehicle.\r\n- Bound **Starter / Ignition** button now toggles engine off/on on press (with clutch/neutral safety check) while still supporting hold-to-crank.\r\n- Clutchless stall restart is now properly gated to active shifts.\r\n\r\n### Bindings & Input Improvements\r\n- **D-Pad / POV Button Binding**: bind wheel D-pad directions directly (`D-Up`, `D-Right`, `D-Down`, `D-Left`).\r\n- **Auto Reverse Toggle** binding (`F8 → Device Bindings`): toggle between Automatic and Sequential transmission modes with one button.\r\n- **Clear All Bindings** button in `F8 → Device Bindings`.\r\n- **Gamepad Auto-Filter**: skips XInput/Xbox/DualSense/DualShock/Switch Pro/8BitDo controllers during DirectInput wheel detection.\r\n- **Hot-Reconnect & Poll Safety**: device names update dynamically after USB reconnects, and input reads are gated on successful device polls.\r\n\r\n### Camera & Hotkeys\r\n- **Single-Owner View-Mode State Machine**: eliminates competing mode transitions between menus, veh"
       }
+    },
+    {
+      "version": "3.0.0",
+      "released": "2026-12-20",
+      "asset": {
+        "url": "https://github.com/gorys4121/Larp-FFB-mod/releases/download/3.0.0/WheelFFB-v3.0.0.zip",
+        "sha256": "282c05fbb852518724d1604cd9fa47c726732e62b410be64fecda67d939a46e1",
+        "size": 358536
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "WheelFFB.asi",
+          "to": "{mods}/"
+        },
+        {
+          "from": "WheelFFB.ini",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [
+        "{mods}/WheelFFB.ini"
+      ],
+      "changelog": {
+        "en": "### Highlights\r\n- **Realistic Cabin Sound FX Synth** (`44.1 kHz` built-in mixer, zero external files): turn-signal relay tick-tock, GT3 shift chime, synchro gear grind, starter solenoid click, handbrake click & zone gate chimes.\r\n- **Draggable & Resizable HUD (`75%–150%`) + Session Stats Card**: drag the HUD anywhere with the mouse while `F8` is open; tracks `Vmax`, `Peak G`, `Best 0–100`, `Best 1/4 mi`, `Best Drift`, `FFB Clip %`, and `Odometer km`.\r\n- **4 HUD Themes & Modular Toggles**: Obsidian Carbon, Vice Neon, GT3 Pro, and Compact Pill.\r\n- **Sim-Style TC (`OFF / 1–5`) & ABS**: smooth progressive EMA traction control (lateral slip) and deceleration-based ABS with live HUD indicators and"
+      }
+    },
+    {
+      "version": "2.9.0",
+      "released": "2026-12-18",
+      "asset": {
+        "url": "https://github.com/gorys4121/Larp-FFB-mod/releases/download/v2.9.0/WheelFFB-v2.9.0.zip",
+        "sha256": "bb1c5e9934f96cee0f7a9ad1854619ad8b55aa408fec6ce84598c2d5e36f7039",
+        "size": 235996
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "WheelFFB.asi",
+          "to": "{mods}/"
+        },
+        {
+          "from": "WheelFFB.ini",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [
+        "{mods}/WheelFFB.ini"
+      ],
+      "changelog": {
+        "en": "WheelFFB v2.9.0 Changelog\r\nPer-Vehicle First-Person Camera Presets: Automatically recognizes each vehicle model you enter and smoothly adjusts your cockpit FOV, seat forward/back position, and seat height to match your saved preferences for that car.\r\nLive Cockpit Adjustment Keybinds: While seated in First Person, adjust your view on the fly with automatic per-vehicle saving:\r\n[ / ] — Narrow or widen FOV\r\nAlt + Up / Alt + Down — Raise or lower seat height\r\nAlt + Right / Alt + Left — Move seat forward or back\r\n\\ — Reset the current vehicle's FOV and seat position back to your defaults\r\nIn-Game Camera Menu Controls: Added an FP Base FOV (This Car) slider under F8 > Camera & HUD, and updated FP"
+      }
+    },
+    {
+      "version": "2.8.0",
+      "released": "2026-12-17",
+      "asset": {
+        "url": "https://github.com/gorys4121/Larp-FFB-mod/releases/download/v2.8.0/WheelFFB-v2.8.0.zip",
+        "sha256": "e3477a4d7cdad00c8beb8e31a9a557d2fc9a6801276a5583c01c792d7db705fd",
+        "size": 221746
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "WheelFFB.asi",
+          "to": "{mods}/"
+        },
+        {
+          "from": "WheelFFB.ini",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [
+        "{mods}/WheelFFB.ini"
+      ],
+      "changelog": {
+        "en": "analog pedals, button fixes, HBP handbrake axis, FP camera & controller stick fixes and other minor fixes"
+      }
+    },
+    {
+      "version": "2.7.1",
+      "released": "2026-12-16",
+      "asset": {
+        "url": "https://github.com/gorys4121/Larp-FFB-mod/releases/download/2.7.1/WheelFFB-v2.7.1.zip",
+        "sha256": "6d14930a6d4752dd8a097108b62a2e835cb2e5c9b372ac19278c5ae4c70e9de6",
+        "size": 220320
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "WheelFFB.asi",
+          "to": "{mods}/"
+        },
+        {
+          "from": "WheelFFB.ini",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [
+        "{mods}/WheelFFB.ini"
+      ],
+      "changelog": {
+        "en": "Fixed: center steering pull when secondary shifters are connected."
+      }
     }
   ]
 }

@@ -1,0 +1,55 @@
+{
+  "schema": 1,
+  "id": "checking-out",
+  "name": "Checking Out (Starlet safehouse)",
+  "author": "sjackp",
+  "homepage": "https://github.com/sjackp/checking-out",
+  "license": "All rights reserved; using it and linking to it is allowed",
+  "kind": "mod",
+  "category": [
+    "gameplay"
+  ],
+  "summary": {
+    "en": "Gives you room 06 at the Starlet Motel back as a safehouse after Chapter 2 and restores the motel.",
+    "nl": "Geeft je kamer 06 in het Starlet Motel terug als safehouse na hoofdstuk 2 en herstelt het motel."
+  },
+  "description": {},
+  "how_to_use": {
+    "en": "Back up your save first. The motel comes back shortly after your save loads. Before you remove this mod, press Ctrl+Shift+F12 in the game, save and close the game, or the safehouse icon may stay on your map.",
+    "nl": "Maak eerst een back-up van je save. Het motel komt terug kort nadat je save geladen is. Druk voor je deze mod verwijdert in het spel op Ctrl+Shift+F12, sla op en sluit het spel, anders kan het safehouse-icoon op je kaart blijven staan."
+  },
+  "images": [
+    "https://raw.githubusercontent.com/sjackp/checking-out/main/images/cover.jpg",
+    "https://raw.githubusercontent.com/sjackp/checking-out/main/images/grid-starlet.jpg"
+  ],
+  "claims": {
+    "files": [
+      "{mods}/Starlet.dll"
+    ],
+    "hotkeys": []
+  },
+  "requires": [],
+  "conflicts": [],
+  "versions": [
+    {
+      "version": "0.4.1",
+      "released": "2026-12-22",
+      "asset": {
+        "url": "https://github.com/sjackp/checking-out/releases/download/v0.4.1/Checking-Out-v0.4.1.zip",
+        "sha256": "6af9269a541cad0a67c5cfaa36ef417e14cd376d22b481d12bd8a3586ab2c7f5",
+        "size": 241889
+      },
+      "builds": {},
+      "install": [
+        {
+          "from": "Starlet.dll",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "First release. Restores the Starlet Motel after it’s boarded up and gives you room 06 back as a safehouse for Jason and Lucia. The pool, outside lights and reception are back too.\r\n\r\n**Before you install:** Make a copy of your save.\r\n\r\n**Before you remove it:** Don’t just delete the mod. Load your save, press **Ctrl+Shift+F12**, save, close the game, then delete `Starlet.dll`. If you skip this, the safehouse icon may stay on your map.\r\n\r\n**Known issues:** The safehouse icon may stay on your map if you delete the mod without turning it off first. The ATM in the reception may not work.\r\n\r\n**Tested on:** Vodka 0.9.0, larp-more-better 0.8.1 and LarpCity v1.4-rc.2. Other launchers haven’t been tested."
+      }
+    }
+  ]
+}

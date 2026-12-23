@@ -303,6 +303,29 @@
       "changelog": {
         "en": "﻿## Tekila Trainer v1.3.10\n\n### Correções (compatibilidade com JF PC Native Controls e TrueKeys)\n- **Cursor e mouse no Menu Moderno com JF PC Native Controls:** auto-restauração do GWLP_WNDPROC na janela unbk_trainer_menu + SetCursor(IDC_ARROW) imediato ao abrir, impedindo o JF de esconder o cursor ou capturar WM_INPUT e cliques da UI moderna.\n- **Bloqueio de teclado ao digitar (WH_KEYBOARD_LL):** hook de teclado movido para thread dedicada sem locks/GDI, evitando que o timeout de 300ms do Windows (LowLevelHooksTimeout) remova o hook e deixe teclas vazarem para o jogo.\n- Mantida a flag TekilaTrainerOpen no HWND para **TrueKeys 0.6.2+**.\n\n### SHA-256\n``\n96e1c00b90eb31bfbdf348cc7ba5f400d3bc7ad"
       }
+    },
+    {
+      "version": "1.3.12",
+      "released": "2026-12-23",
+      "asset": {
+        "url": "https://github.com/ianjos1993/TekilaTrainerGTAVI/releases/download/v1.3.12/tekila-trainer.dll",
+        "sha256": "44cb647b85f971abdb89d1e3f052196bd3617d0d09ea0b171eaf73123c586be4",
+        "size": 15160832
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "tekila-trainer.dll",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "## Tekila Trainer v1.3.12\n\n### Correção\n- **Menu moderno, Personagem e corpo > Jason & Lucia:** a aba estava vazia. Agora mostra o **Relationship status** e os perfis criminais (reputação) do **Jason** e da **Lucia**, com botões − e +. Cada clique aplica o próximo nível uma única vez e o jogo continua dali, sem travar o valor. As três opções também aparecem na busca.\n\n### SHA-256\n```\n44cb647b85f971abdb89d1e3f052196bd3617d0d09ea0b171eaf73123c586be4  tekila-trainer.dll\n```\n"
+      }
     }
   ]
 }

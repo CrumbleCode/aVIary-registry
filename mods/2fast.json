@@ -1,0 +1,62 @@
+{
+  "schema": 1,
+  "id": "2fast",
+  "name": "2Fast",
+  "author": "Mr2Fast",
+  "homepage": "https://github.com/Mr2Fast/2Fast",
+  "license": "MIT",
+  "kind": "mod",
+  "category": [
+    "trainers"
+  ],
+  "summary": {
+    "en": "Compact mod menu: player, vehicle, teleports and more, in a small panel while the game keeps running.",
+    "nl": "Compact modmenu: speler, voertuig, teleports en meer, in een klein paneel terwijl het spel doorloopt."
+  },
+  "description": {},
+  "how_to_use": {
+    "en": "Load story mode and press Insert. 2Fast can update itself; turn that off in its settings if you update through aVIary.",
+    "nl": "Laad het verhaal en druk op Insert. 2Fast kan zichzelf bijwerken; zet dat uit in de instellingen als je via aVIary bijwerkt."
+  },
+  "images": [
+    "https://raw.githubusercontent.com/Mr2Fast/2Fast/main/assets/branding/2fast.png",
+    "https://raw.githubusercontent.com/Mr2Fast/2Fast/main/assets/screenshots/home.png",
+    "https://raw.githubusercontent.com/Mr2Fast/2Fast/main/assets/screenshots/player.png",
+    "https://raw.githubusercontent.com/Mr2Fast/2Fast/main/assets/screenshots/teleport.png"
+  ],
+  "claims": {
+    "files": [],
+    "hotkeys": [
+      "Insert"
+    ]
+  },
+  "requires": [
+    {
+      "id": "vise",
+      "min": "0.9.5"
+    }
+  ],
+  "conflicts": [],
+  "versions": [
+    {
+      "version": "0.5.1",
+      "released": "2026-12-22",
+      "asset": {
+        "url": "https://github.com/Mr2Fast/2Fast/releases/download/v0.5.1/2Fast-0.5.1-windows-x64.zip",
+        "sha256": "25c190aed1249c8da4690306ad0b19de50816ffb449fc28378606ae9aa808db0",
+        "size": 377608
+      },
+      "builds": {},
+      "install": [
+        {
+          "from": "2Fast.asi",
+          "to": "{exe}/plugins/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "### Changed\n\n- The menu window shows up to 11 rows instead of 4, so the Home page fits on screen without scrolling. The panel grows to fit the page it shows, and long car lists still scroll.\n\n## Install\n\n1. Download `2Fast-0.5.1-windows-x64.zip` and extract it.\n2. Close the game, then copy `2Fast.asi` into your VISE `plugins` folder.\n3. Start the game, story mode or an online session, and press **Insert** to open the menu.\n\nTo update, replace `2Fast.asi` and keep `2Fast.ini`. See the [installation guide](https://github.com/Mr2Fast/2Fast/blob/v0.5.1/documentation/installation.md) for requirements and removal.\n\n## SHA-256\n\n```text\n25c190aed1249c8da4690306ad0b19de50816ffb449fc28378606ae9aa808db0  2Fast-0.5.1-windows-x64.zip\n32fcdf2c7d607953b4028a35c8aaa10b254bbdaa1b0ff2585a51afcbf454c528  2Fast.asi\n```\n"
+      }
+    }
+  ]
+}
