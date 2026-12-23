@@ -64,6 +64,114 @@
       "changelog": {
         "en": "# nModMenu v1.2.1\n\n**nModMenu** is the unofficial single-player mod menu for **Grand Theft Auto VI** on the **Xbox Series / GDK PC build 1.0.2.1**.\n\n## Compatibility\n\n- nModMenu is now compatible with **Larp More Better 0.8.1**.\n\n## Fixed\n\n- **Freecam** and **NoClip** were unavailable when running the game with Larp More Better 0.8.1. Both work again.\n\n## Updating from an older version\n\n1. Close the game completely and back up your story saves and existing `mods` folder.\n2. Extract `nModMenu-v1.2.1.zip` to a temporary folder.\n3. Copy the contents of its `mods` folder into your runtime's existing `mods` folder and replace the existing files, including `ViceHook.dll`.\n\nYour settings, weapon presets and saved vehicles stay as they are.\n\n## New installation\n\n1. Close the game completely and back up your story saves and existing `mods` folder.\n2. Extract the ZIP and copy the contents of its `mods` folder into your runtime's `mods` folder. You should have `mods/nModMenu.dll`, `mods/ViceHook.dll` and the `mods/nModMenu/` resource folder together.\n3. If an old `ModMenu.dll` is still there, remove it so only one menu loads. Keep only one copy of `ViceHook.dll`.\n4. Start the game, load story mode and open the menu with **F2** (or controller **RB + D-Pad Left**).\n\nThe full feature overview is in the [README](https://github.com/33noah3/nModMenu/blob/main/README.md).\n\n## Files\n\n| File | Description |\n| --- | --- |\n| `nModMenu-v1.2.1.zip` | Complete release package (`mods/`, licenses, README, install notes) |\n| `SHA256SUMS.txt` | SHA-256 checksums for the package and bundled DLLs |\n\n**Checksums**\n\n- `nModMenu-v1.2.1.zip` - `440FC854884FC73C166D34D89A4D1F38E5E0C5182B3FE97A6A86710C1BE3FC0C`\n- `mods/nModMenu.dll` - `9463E55CBBAC7BB014F92F6AFFB0DF00763A5F4058D2CE5A0EFADA42F065D3D6`\n- `mods/ViceHook.dll` - `46392D8109BB86EBF2135725B2AD0A5AEFC13C855D362841B74A8F68CBEB6DB0`\n\n## Requirements\n\n- Windows 10 or 11 x64\n- Grand Theft Auto VI Xbox Series / GDK build **1.0.2.1**\n- Compatible Wi"
       }
+    },
+    {
+      "version": "1.3",
+      "released": "2026-12-23",
+      "asset": {
+        "url": "https://github.com/33noah3/nModMenu/releases/download/v1.3/nModMenu-v1.3.zip",
+        "sha256": "78590122fef38621c72eb1df1b42e3ebf0814c6a2c475fadcbed46dcbe13e426",
+        "size": 8582051
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "mods/nModMenu.dll",
+          "to": "{mods}/"
+        },
+        {
+          "from": "mods/nModMenu/**",
+          "to": "{mods}/nModMenu/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "# nModMenu v1.3\n\n**nModMenu** is the unofficial single-player mod menu for **Grand Theft Auto VI** on the **Xbox Series / GDK PC build 1.0.2.1**.\n\n## New\n\n- **No Ragdoll on Top of Vehicles**: stand on a moving vehicle without falling over after a few seconds. Find it under Mods → Player → Movement → On Foot.\n\n## Fixed\n\n- Repaired 231 menu texts with missing or broken characters across 15 languages. Arabic, Thai, Japanese, Korean, Russian and Chinese were affected the most.\n\n## Updating from an older version\n\n1. Close the game completely and back up your story saves and existing `mods` folder.\n2. Extract `nModMenu-v1.3.zip` to a temporary folder.\n3. Copy the contents of its `mods` folder into"
+      }
+    },
+    {
+      "version": "1.2",
+      "released": "2026-12-22",
+      "asset": {
+        "url": "https://github.com/33noah3/nModMenu/releases/download/v1.2/nModMenu-v1.2.zip",
+        "sha256": "f58448614937f7960acb95af7f9b9be043ee8acf61bcc17108a771f76e403897",
+        "size": 8578283
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "mods/nModMenu.dll",
+          "to": "{mods}/"
+        },
+        {
+          "from": "mods/nModMenu/**",
+          "to": "{mods}/nModMenu/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "# nModMenu v1.2\n\n**nModMenu** is the unofficial single-player mod menu for **Grand Theft Auto VI** on the **Xbox Series / GDK PC build 1.0.2.1**.\n\n## New\n\n- **Missions** is a new main menu entry below World. Browse the story missions by chapter, see which mission is active and start one with **Start Mission**. Press Enter twice to confirm.\n- Your story saves are backed up automatically to `mods/nModMenu/story-backups` before every mission start.\n- **Vehicles → Toggles → Invincible Engine** keeps the engine of the vehicle you are in at full health. The body still takes damage.\n\n## Improved\n\n- **Spawner** now shows readable names for objects, people and other models. Search finds these names t"
+      }
+    },
+    {
+      "version": "1.1",
+      "released": "2026-12-22",
+      "asset": {
+        "url": "https://github.com/33noah3/nModMenu/releases/download/v1.1/nModMenu-v1.1.zip",
+        "sha256": "67c9104ea684f8c4768d981d9fb645c7a2f474647d594c7e93c867d29ce09d44",
+        "size": 12124569
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "mods/nModMenu.dll",
+          "to": "{mods}/"
+        },
+        {
+          "from": "mods/nModMenu/**",
+          "to": "{mods}/nModMenu/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "# nModMenu v1.1\n\nA small update for **nModMenu**, the unofficial single-player mod menu for **Grand Theft Auto VI** on the **Xbox Series / GDK PC build 1.0.2.1**.\n\n## Fixed\n\n- **HUD → Hide Minimap** now also hides the blurred background and the small corner icon that stayed on screen.\n- **Player → Model Changer** places new characters on the ground instead of in the air. This also applies to Return to My Character.\n\n## Improved\n\n- **Body Shape → Physique** now works on swapped models. These changes last for the current session only; Jason's and Lucia's saved shape is not touched.\n\n## Known limits\n\n- Body Size has no effect on swapped models.\n- Some models have no body controls, so their Phys"
+      }
+    },
+    {
+      "version": "1.0",
+      "released": "2026-12-22",
+      "asset": {
+        "url": "https://github.com/33noah3/nModMenu/releases/download/v1.0/nModMenu-v1.0.zip",
+        "sha256": "77e6fb165bfa0475f523decb92f89dd5deb74b62c8384e762baf8af56e0bf9af",
+        "size": 12106835
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "mods/nModMenu.dll",
+          "to": "{mods}/"
+        },
+        {
+          "from": "mods/nModMenu/**",
+          "to": "{mods}/nModMenu/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "# nModMenu v1.0\n\nThe first release of **nModMenu**, an unofficial single-player mod menu for **Grand Theft Auto VI** on the **Xbox Series / GDK PC build 1.0.2.1** with a compatible Windows runtime and ViceHook.\n\n## Highlights\n\n- **Player & Look** - health, armour, movement, wanted level, cash, first person, protagonist options, Body Shape and more.\n- **Model Changer** - Play as any of **2,542 character and animal models** (2,234 humans + 308 animals) with dedicated search and clean categories. Return to My Character switches back safely.\n- **Outfits & Clothing** - Expanded catalog with **5,378 clothing IDs** across tops, bottoms, shoes, hats, accessories and new categories. Restore Story Out"
+      }
     }
   ]
 }

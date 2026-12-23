@@ -84,6 +84,29 @@
         "en": "Palmshift 0.1.0 is the first public release in the new numbering series. Development continues toward 1.0.0, the first final build.\n\n## What's included\n\n- Browse 155 vehicles with bundled photos, search by name or ID, and filter by brand, price or category.\n- Save favorites and manage a two-car garage from iFruit.\n- Choose English, Italian, Spanish, French or German.\n\n## Getting started\n\nDownload **Palmshift-0.1.0-win64.zip** and extract the whole archive. For a standalone preview, run `bin/plugins/Palmshift/Palmshift.exe`. The preview uses a simulated balance.\n\nIn-game use requires VISE 0.5.0 and the compatible DILIH 1.4 native-home renderer. The renderer and game files are separate. Read t"
       },
       "available": false
+    },
+    {
+      "version": "2.0.0",
+      "released": "2026-12-23",
+      "asset": {
+        "url": "https://github.com/Piixell/Palmshift/releases/download/v2.0.0/Palmshift-2.0.0-win64.zip",
+        "sha256": "5b8ab23e25a0b87f7bd7830fa27e974a4fed9449c508a3b52292240876b2211c",
+        "size": 18953453
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "bin/scripts/**",
+          "to": "{exe}/scripts/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "Palmshift 2.0 brings the original vehicle garage to your iFruit phone in GTA VI story mode. Browse 155 cars and 9 motorcycles, check which vehicles are active and find the exact car you want to sell, even when you own two of the same model.\n\n**Back up your story saves and `bin/scripts/.data` before using the original garage.** Purchases and sales affect your inventory and BuckMe balance. Autosaves can make changes permanent.\n\n## What's new since 0.1.1\n\n- **Original garage** — Choose Buy and Register to use an available garage space. Once registered, request delivery in Scooter Bros. The two local Palmshift slots remain available separately.\n- **Resale** — Open a parked vehicle and select Res"
+      }
     }
   ]
 }

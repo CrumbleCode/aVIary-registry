@@ -86,6 +86,34 @@
       "changelog": {
         "en": "## GTA VI Load Where Saved 1.0.0\n\nLoad your save **exactly where you saved it**: no random spawn point, no respawn animation, and the weapons you carry stay with you.\n\n**Needs:** GTA VI build **1.0.2.1** on **VODKA**, and **[VISE](https://github.com/letilav0/VISE/releases/latest) 0.9.1 or newer**.\n\n### What it does\n- Story saves (manual, autosave, story save) load at the exact spot they were made, without the respawn animation scene.\n- Carried weapons and items are no longer removed or stowed in the car trunk during a load (no more `(-)` / `(lock)` weapons).\n- Facing, health, weapon in hand, time of day, weather and your vehicle come back as saved.\n- Saves stay normal and work without the mo"
       }
+    },
+    {
+      "version": "1.2.0",
+      "released": "2026-12-23",
+      "asset": {
+        "url": "https://github.com/utachiwana/gta6-load-where-saved/releases/download/v1.2.0/load-where-saved-v1.2.0.zip",
+        "sha256": "9a22e584f37b39c174ec7d709b146b55a8eba7353de7919050759d89f7b88b46",
+        "size": 104192
+      },
+      "builds": {
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "plugins/load-where-saved.asi",
+          "to": "{exe}/plugins/"
+        },
+        {
+          "from": "plugins/load-where-saved.ini",
+          "to": "{exe}/plugins/"
+        }
+      ],
+      "keep_on_update": [
+        "{exe}/plugins/load-where-saved.ini"
+      ],
+      "changelog": {
+        "en": "## GTA VI Load Where Saved 1.2.0\n\n**Save anywhere. Load right there.** Load Where Saved makes loading in GTA VI work the way it does in other games. Same spot, same vehicle, same weapons, same boosts.\n\n**Needs:** GTA VI build **1.0.2.1** on **VODKA**, and **[VISE](https://github.com/letilav0/VISE/releases/latest) 0.9.1 or newer**.\n\n### What's new in 1.2.0\n- **Clothes stay on.** Outfit, mask, glasses and cap are as you left them. The original game resets them on every load. Switch: `restore_outfit`.\n- **Every vehicle in its place.** All vehicles the game keeps around you go back exactly where they stood, facing the same way and in the same condition, not only the last one you used.\n- **No loc"
+      }
     }
   ]
 }

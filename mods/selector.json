@@ -64,6 +64,93 @@
       "changelog": {
         "en": "## WHAT'S NEW IN 1.0.3\r\n✣ No more switching by accident while you reload. If your reload kicks in while you hold, that hold won't change the mode. Let go & hold again once the reload is done\r\n✣ A hold right after a reload finishes doesn't count either, so a reload can't run straight into a mode change\r\n✣ With a full mag (no reload), holding switches just like before"
       }
+    },
+    {
+      "version": "1.0.2",
+      "released": "2026-12-22",
+      "asset": {
+        "url": "https://github.com/eyedeuh/SELECTOR/releases/download/1.0.2/Selector-1.0.2.zip",
+        "sha256": "21cf2633981f37c588746f24cdd607f1449c0acfb953f5791eb1ddd571ab7d92",
+        "size": 693450
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "Selector.asi",
+          "to": "{mods}/"
+        },
+        {
+          "from": "Selector/**",
+          "to": "{mods}/Selector/"
+        }
+      ],
+      "keep_on_update": [
+        "{mods}/Selector/selector.ini"
+      ],
+      "changelog": {
+        "en": "## WHAT'S NEW IN 1.0.2\r\n\r\n✣ New `show_hud` setting: set it to 0 in selector.ini to turn the on screen text off"
+      }
+    },
+    {
+      "version": "1.0.1",
+      "released": "2026-12-22",
+      "asset": {
+        "url": "https://github.com/eyedeuh/SELECTOR/releases/download/1.0.1/Selector-1.0.1.zip",
+        "sha256": "614d03d91f0797f79081ef70bcd04766f4669b2cd92271d3d3beed5b6ed140d5",
+        "size": 691480
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "Selector.asi",
+          "to": "{mods}/"
+        },
+        {
+          "from": "Selector/**",
+          "to": "{mods}/Selector/"
+        }
+      ],
+      "keep_on_update": [
+        "{mods}/Selector/selector.ini"
+      ],
+      "changelog": {
+        "en": "## WHAT'S NEW IN 1.0.1\r\n\r\n✣ Burst & semi now hold the trigger inside the game's own controls, so they no longer depend on your input setup or get undone\r\n✣ If burst or semi can't hold on your setup, a short note under the crosshair tells you, & selector.log says why"
+      }
+    },
+    {
+      "version": "1.0.0",
+      "released": "2026-12-22",
+      "asset": {
+        "url": "https://github.com/eyedeuh/SELECTOR/releases/download/1.0.0/Selector-1.0.0.zip",
+        "sha256": "c1efe151c688781626c8adf2f245ef212200970792c1f04eb795c66851fd9b95",
+        "size": 684249
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "Selector.asi",
+          "to": "{mods}/"
+        },
+        {
+          "from": "Selector/**",
+          "to": "{mods}/Selector/"
+        }
+      ],
+      "keep_on_update": [
+        "{mods}/Selector/selector.ini"
+      ],
+      "changelog": {
+        "en": "First release."
+      }
     }
   ]
 }

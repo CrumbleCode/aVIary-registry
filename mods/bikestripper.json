@@ -56,6 +56,35 @@
       "changelog": {
         "en": "- **No Mirrors** is now on every bike with a mirrors option, not only the bikes with a plate position option. That adds the Ragno, Sovereign 107, FCR, Nimbe, Aphid, Enduro and Blazer 4. Tested on the Ragno and Sovereign 107.\n- **No Plate** is unchanged. It is only on the 12 bikes with a *plate position* option (mostly sport and dirt bikes). Scooters and cruisers only have cosmetic plate options, so they don't get it.\n- The README lists which bikes get which option.\n\n**Install:** put `BikeStripper.dll` and `BikeStripper.ini` from the zip into Vodka's `mods` folder. When updating, replace the DLL; your ini is kept as it is.\n\n**Requires** GTA VI Xbox build 1.0.2.1 running under Vodka. Removing the mod is safe: bikes go back to their stock mirrors and plate.\n"
       }
+    },
+    {
+      "version": "1.0.0",
+      "released": "2026-12-19",
+      "asset": {
+        "url": "https://github.com/admmurph/BikeStripper/releases/download/v1.0.0/BikeStripper-1.0.0.zip",
+        "sha256": "acb9e3751f7b8823bba43ad1e1bc127a69b1af77beba5adebabb5bceffe7e4f9",
+        "size": 113860
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "BikeStripper.dll",
+          "to": "{mods}/"
+        },
+        {
+          "from": "BikeStripper.ini",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [
+        "{mods}/BikeStripper.ini"
+      ],
+      "changelog": {
+        "en": "Superseded by [1.1.0](https://github.com/admmurph/BikeStripper/releases/tag/v1.1.0). In 1.0.0, No Mirrors was only on the 12 bikes with a plate position option; 1.1.0 adds it to the other bikes with a mirrors option (Ragno, Sovereign 107 and more)."
+      }
     }
   ]
 }

@@ -219,6 +219,32 @@
       "changelog": {
         "en": "\r\n### New\r\n\r\n- **Tidy Up** (issue #9). Many homes come lived-in: clothes and shoes on the floor, litter, party leftovers, drugs. That mess belongs to the house itself, which is why it couldn't be picked up (the clothes in House 6, La Perle). In Rearrange House, press **T** (**View** on a controller, **Create** on a PlayStation pad) and it's cleared away, and it stays gone every time you come back. Press it again to bring it back. 11 of the game's home designs have mess to clear; a few small things that are part of the room itself stay.\r\n- **Wake up here** (issue #9). Hold **E** / **D-pad right** at the front door inside one of your homes, or at one of the house's own beds. You then start in "
       }
+    },
+    {
+      "version": "1.19",
+      "released": "2026-12-23",
+      "asset": {
+        "url": "https://github.com/pictoe/vice-living/releases/download/v1.19/ViceLiving.zip",
+        "sha256": "b1ed83e5b5e55fa1f5a4e5a6d88a67ac5701c21b6704469b6f20aa74c4968b99",
+        "size": 213022891
+      },
+      "builds": {
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "mods/ViceLiving.asi",
+          "to": "{mods}/"
+        },
+        {
+          "from": "mods/ViceLiving/**",
+          "to": "{mods}/ViceLiving/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "### New: the economy (issue #12)\n\n- **One statement a day.** At midnight in the game, everything is added up: what your businesses took in, what they cost to run, rent, bills and loan payments. One message shows the total. **Books and Loans**, a new page in the Real Estate and Businesses apps, shows last night line by line and the week before it.\n- **Relaxed, Normal or Hard.** Normal is the default. Relaxed keeps fixed prices, with no bills and no running costs, much as it was before. Hard means less income and higher costs. Change it any time under Economy in Books and Loans.\n- **Prices that move.** Each neighborhood's homes and businesses get cheaper or dearer over time, from 25% under to "
+      }
     }
   ]
 }

@@ -174,6 +174,35 @@
       "changelog": {
         "en": "This release is a **convenient packaged build** of what is in the repo, not the only way to use NativeQuit.\n\n> [!NOTE]\r\n> Prefer not to trust a binary? [Clone the source](https://github.com/0xAuro/NativeQuit), run `cargo build --release --locked`, rename `NativeQuit.dll` -> `NativeQuit.asi`, and copy `NativeQuit.ini.example` beside it.\n\n## Install\n\n* Download `NativeQuit-v0.2.4.zip` from the assets below and extract `NativeQuit.asi` and `NativeQuit.ini` into the host **`plugins/`** folder (alongside other VISE modules).\n\n## Changelog\n\n### Bug Fixes\r\n\r\n* detect hidden and borderless game windows on quit ([#23](https://github.com/0xAuro/NativeQuit/issues/23)) ([7cee6d1](https://github.com/0xAu"
       }
+    },
+    {
+      "version": "0.4.2",
+      "released": "2026-12-23",
+      "asset": {
+        "url": "https://github.com/0xAuro/NativeQuit/releases/download/v0.4.2/NativeQuit-v0.4.2.zip",
+        "sha256": "93f824bfd40ac62a85f7f5f90f7a7b3add2c4756d98fdb4c8cb1026369e07ab6",
+        "size": 234642
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "NativeQuit.asi",
+          "to": "{exe}/plugins/"
+        },
+        {
+          "from": "NativeQuit.ini",
+          "to": "{exe}/plugins/"
+        }
+      ],
+      "keep_on_update": [
+        "{exe}/plugins/NativeQuit.ini"
+      ],
+      "changelog": {
+        "en": "This release is a **convenient packaged build** of what is in the repo, not the only way to use NativeQuit.\n\n> [!NOTE]\n> Prefer not to trust a binary? [Clone the source](https://github.com/0xAuro/NativeQuit), run `cargo build --release --locked`, rename `NativeQuit.dll` -> `NativeQuit.asi`, and copy `NativeQuit.ini.example` beside it.\n\n## Install\n\n* Download `NativeQuit-v0.4.2.zip` from the assets below and extract `NativeQuit.asi` and `NativeQuit.ini` into the host **`plugins/`** folder (alongside other VISE modules).\n\n## Changelog\n\n### Bug Fixes\r\n\r\n* **save:** close pause menu via VISE pause_close API before saving ([#66](https://github.com/0xAuro/NativeQuit/issues/66)) ([f937a5e](https://"
+      }
     }
   ]
 }

@@ -61,6 +61,75 @@
       "changelog": {
         "en": "**Leonida Air has dogfights now.** This is the biggest update so far.\r\n\r\n![A fighter above the clouds, with a bandit overhead](https://raw.githubusercontent.com/ywsav/leonida-air/main/docs/img/shots/15-dogfight-clouds.jpg)\r\n\r\n**Sky Dominion.** Take off in a fighter, meet enemy pilots in the air, win, and land to get paid. Six missions, from Lone Wolf to Five on Five, with wingmen, missiles you can dodge, an explosive cannon, jets that smoke and burn, and a voice on the radio. Jason or Lucia brings a jet of their own.\r\n\r\n**Seek and Destroy.** Hunt weapon convoys, drug shipments and strongholds from a jet or an armed helicopter. One good hit can set off the lot.\r\n\r\n**Medevac, done properly.** One to three casualties who look badly hurt, a medic at the open door, and emergency helicopters.\r\n\r\n**Better pay.** Every job pays about half again as much per minute, and extremely good work on the hard ones passes $10,000 a flight. Bad weather, short notice and five-star flying add more. [Every job ranked by pay](https://github.com/ywsav/leonida-air#what-pays-best).\r\n\r\n**Also new:** fuller and quicker boarding at the big airliners, weather that stays put, wingmen from the moment you take off, and a much faster search for a place to park.\r\n\r\n## To install or update\r\n\r\n1. Close the game.\r\n2. Merge the `scripts` folder from the zip with the one beside `vise.ini`. Don't replace the whole folder.\r\n3. Start the game. Your career and settings are kept.\r\n\r\nYou need game build 1.0.2.1 and VISE 0.9.5 or later. Open the menu with Page Up, or RB + D-pad Left.\r\n\r\nThe mod is still being tested, so back up your save first. If something breaks, close the game, copy `vise.log` before you start it again, and send it with your report. [Everything that changed](https://github.com/ywsav/leonida-air/blob/main/CHANGELOG.md).\r\n\r\n---\r\n\r\nA free, unofficial fan mod for single-player story mode. Not affiliated with or endorsed by Rockstar Games or Take-Two Interactive. Copyright (c) 2026 ywsav, all right"
       }
+    },
+    {
+      "version": "0.8.7",
+      "released": "2026-12-22",
+      "asset": {
+        "url": "https://github.com/ywsav/leonida-air/releases/download/v0.8.7/Leonida-Air-0.8.7.zip",
+        "sha256": "1130622a4e2d2b916244f4f88b1d5ece989477eda6a2325319c8bfc93e080522",
+        "size": 131272
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "scripts/**",
+          "to": "{exe}/scripts/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "0.8.7\r\n\r\nEasier landings, aircraft on the runway where they belong, and better pay.\r\n\r\nNEW\r\n- Landing guide: a small panel shows which way to turn, when you're lined up with the runway, and if you're too high or too low\r\n- Recommended altitude for every job and weather. It's only advice and never costs you pay\r\n- Landing bonuses: about 8% extra for short runways and rooftops, 16% for very short or tight ones. Slam it down and there's none\r\n- Map waypoints to your aircraft and to every stop. Remove them whenever you like\r\n- Escort crew member who flies along and shoots back\r\n- Pilot Terms in the menu explains every pilot word in plain language\r\n\r\nCHANGED\r\n- Every job pays about 1.4 times as m"
+      }
+    },
+    {
+      "version": "0.8.6",
+      "released": "2026-12-22",
+      "asset": {
+        "url": "https://github.com/ywsav/leonida-air/releases/download/v0.8.6/Leonida-Air-0.8.6.zip",
+        "sha256": "a7c4b2550b52094b5d742602fa678e5cee2c44137c1c1ecb91e515bc64da59e4",
+        "size": 113192
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "scripts/**",
+          "to": "{exe}/scripts/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "Leonida Air 0.8.6: a proper crowd at the gate\r\n\r\nBoarding a jumbo should look like boarding a jumbo. This first patch fills the apron around the big airliners and fixes the height reading on the flight card.\r\n\r\nNEW\r\n- Boarding crowds: up to ten extra passengers and two ground crew around big airliners, on top of the people who already board. They walk up in their own time and never hold up your departure. Anyone still outside when the doors close walks off, and they're gone as you start to roll.\r\n- Prefer a quiet apron? Turn it off in Settings > Airliner Boarding Crowds.\r\n\r\nFIXED\r\n- The flight card could stay at 20 ft while you were up in the clouds, seen on the jumbo. Your height is now che"
+      }
+    },
+    {
+      "version": "0.8.5",
+      "released": "2026-12-22",
+      "asset": {
+        "url": "https://github.com/ywsav/leonida-air/releases/download/v0.8.5/Leonida-Air-0.8.5.zip",
+        "sha256": "ad6c32a40a133e8830b6e52afb1e5935ec3b58f3849772f6719b2db446fae260",
+        "size": 110679
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "scripts/**",
+          "to": "{exe}/scripts/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "First public pre-release of Leonida Air, a pilot career for story mode.\r\n\r\nNine kinds of flying contract, visible clients and passengers, delays and diversions, loads that pay by value and risk, eight uniforms, and Jason or Lucia as your co-pilot.\r\n\r\nYou need game build 1.0.2.1 and VISE 0.9.5 or later. Back up your save first.\r\n\r\nIf something breaks, close the game, copy vise.log before you start it again, and open an issue with it."
+      }
     }
   ]
 }

@@ -60,6 +60,31 @@
       "changelog": {
         "en": "## Clearer Criminal Profile `v0.5.0`\n\nDistinct **HD Ice Blue / Emerald Green** Professional icons (`DefineShape3`, full RGBA in-memory vector patching) + unobtrusive **faded reason overlay** for Grand Theft Auto VI `1.0.2.1` (**VODKA** and **LarpMoreBetter / VISE ABI 1.6+**).\n\n![Clearer Criminal Profile HD Icons Lineup](https://raw.githubusercontent.com/Observe-1/gta6-clear-criminal-status/v0.5.0/previews/hd_icons_lineup.png)\n\n### In-Game Example\nLive in GTA VI during a \"Clean Getaway\" notification:\n\n![In-game Clean Getaway popup with Ice Blue Professional icon](https://raw.githubusercontent.com/Observe-1/gta6-clear-criminal-status/main/previews/ingame_clean_getaway.jpg)\n\n### What's New in `v0.5.0`\n- **Bug Fix:** Fixed `vise_plugin_init` returning `invalid_arg` on VISE `0.9.1` when the host passes a zero-initialized `vise_plugin_info_v1` struct (`info->size` is now treated as an output field and populated with `sizeof(vise_plugin_info_v1)`).\n- **Drop-In Default Installation:** Just place `ClearerCriminalProfile.asi` into your runner's `plugins\\` folder—defaults (**HD Ice Blue + circular checkmark badge** + **faded reason overlay**) apply automatically and create `plugins\\ClearerCriminalProfile\\settings.json` on first launch. Only edit `settings.json` if you want to customize.\n- **Public Release Packaging:** Clean ZIP (`ClearerCriminalProfile-v0.5.0.zip`), standalone `.asi`, `settings.example.json`, and `SHA256SUMS.txt`.\n\n### Installation\nDrop **`ClearerCriminalProfile.asi`** into your runner's `plugins\\` folder:\n- **VODKA:** `%LOCALAPPDATA%\\VODKA\\plugins\\`\n- **LarpMoreBetter (LMB 0.8.1+):** `<LarpMoreBetter>\\bin\\plugins\\`\n\nThat's it! Only edit `plugins\\ClearerCriminalProfile\\settings.json` (or copy `settings.example.json`) if you want to change presets (`color_only`, `color_plus_pip`, `emerald_green`, `custom`), colors, badge style, or overlay settings.\n\n### Compatibility\n- **Game Build:** Grand Theft Auto VI `1.0.2.1` (Xbox Series build, `COFF TimeDateStamp 0x6AF78"
       }
+    },
+    {
+      "version": "0.4.0",
+      "released": "2026-12-22",
+      "asset": {
+        "url": "https://github.com/Observe-1/gta6-clear-criminal-status/releases/download/v0.4.0/ClearerCriminalProfile-v0.4.0.zip",
+        "sha256": "954d8f09862dbb4c43b762ae715641c5e45231bc4341b22caae49b43983a7498",
+        "size": 569378
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "ClearerCriminalProfile.asi",
+          "to": "{exe}/plugins/"
+        }
+      ],
+      "keep_on_update": [
+        "{exe}/plugins/ClearerCriminalProfile/settings.json"
+      ],
+      "changelog": {
+        "en": "# Clearer Criminal Profile `v0.4.0`\n\n**Distinct HD Professional icons + faded reason overlay for Grand Theft Auto VI (`1.0.2.1`, VODKA & LarpMoreBetter)**\n\n![Clearer Criminal Profile v0.4 HD Vector Icons Lineup](https://raw.githubusercontent.com/Observe-1/gta6-clear-criminal-status/v0.4.0/previews/hd_icons_lineup.png)\n\n## Highlights\n- **HD `DefineShape3` vector icons** — zero curve simplification, full RGBA alpha, soft drop shadows, glossy crest highlight, sleek fine rims, and a 16-arc circular checkmark badge.\n- **Streamlined presets** — `color_only`, `color_plus_pip` *(default)*, `emerald_green`, and `custom` (`colorblind_okabe_ito` removed).\n- **Faded reason overlay** — displays a small f"
+      }
     }
   ]
 }

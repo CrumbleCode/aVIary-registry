@@ -73,6 +73,29 @@
       "changelog": {
         "en": "**GTA VI RPC is now a game mod.** From v0.4.0 it runs inside the game as one .asi file, `vi_rpc.asi`, instead of a separate app, and it shows where you are: the area and city, the building you're in and the street you're on, next to the in-game time.\r\n\r\n## New\r\n\r\n- **Place names**: \"Exploring Bayside, Vice City\" with \"NE 14th St · 7:42 PM\" under it, or \"In VC Heights Apts, Bayside\" inside. The names are read from the game while it runs.\r\n- **Runs inside the game**: loaded from your runtime's `mods` folder or through an .asi loader such as VISE, so there's nothing to start next to the game.\r\n- **Updates itself**: `auto_update` and `auto_update_rc` in a `vi_rpc.toml` next to it choose how (see"
       }
+    },
+    {
+      "version": "0.4.2",
+      "released": "2026-12-23",
+      "asset": {
+        "url": "https://github.com/c4k3ss/GTA-VI-RPC/releases/download/v0.4.2/vi_rpc.zip",
+        "sha256": "e5f6f35d25f4cd61b82c8431ea2c82e00b0453908a75f135fff22488bb60ade8",
+        "size": 273983
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "vi_rpc.asi",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "**Better logs for when place names turn off** (#2), and your Windows user name kept out of the log.\r\n\r\n- **Place names:** before it reads where you are, the mod checks 10 spots in the game's code. If one doesn't match, place names stay off. The log now says which spot differs and, when another mod has put a jump there (the usual way mods hook the game), which file that jump goes into. Offsets and file names only.\r\n- **Your user name:** folders in `vi_rpc.log` now show `%USERPROFILE%` or `<user>` instead of your Windows user name. Lines an older version already wrote stay as they were, so before you paste a log into an issue, delete `vi_rpc.log` (and `vi_rpc.old.log`), play once and post the "
+      }
     }
   ]
 }

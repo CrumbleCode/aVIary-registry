@@ -209,6 +209,31 @@
       "changelog": {
         "en": "## Heavy Weight 1.1.0\r\n\r\n### Making Gainz: Unified Muscle Gain Logic\r\nLucia now gains three muscle levels through the montage, a scene at a time as the game raises its own:\r\n\r\n| Before the mission | After it |\r\n|---|---|\r\n| Low | Level 5 (+4 the game's own way) |\r\n| Medium | Level 5 (+3 the game's own way) |\r\n| High | Level 6 (+3) |\r\n| Max | Level 7 (+3) |\r\n| Level 5 | Level 8 (+3) |\r\n| Level 8 and up | Level 11 |\r\n\r\nFrom Max or higher, the levels come at about scenes 4, 8 and 16 of the montage. From High, the first one is the game's own step to Max, at about scene 8. If the mission is started again, she goes back to what she had before it.\r\n\r\n### Fixes\r\n- **Kerosene's Lock Current Strength*"
       }
+    },
+    {
+      "version": "1.1.1",
+      "released": "2026-12-23",
+      "asset": {
+        "url": "https://github.com/sweetbellly/heavy-weight-kerosene/releases/download/1.1.1/HeavyWeight-1.1.1.zip",
+        "sha256": "6eb164be1a2f368e6dffca20859ddc2a501b8ca9913bf95cdae70c7cdb90e1c7",
+        "size": 552627
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "mods/**",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [
+        "{mods}/Kerosene/addons/heavy-weight/garments.ini"
+      ],
+      "changelog": {
+        "en": "## Heavy Weight 1.1.1\r\n\r\n### Manual Save Fix\r\n- If you saved from the pause menu and quit without going back to the game, the save kept the levels from the last time you saved to that slot. After loading, the added fat stages or muscle levels could be gone. The levels are now stored at the moment the game saves.\r\n\r\n\r\n## Updating\r\n\r\nClose the game and copy what is in the zip's `mods` folder into your own `mods` folder.\r\n\r\nYour own bodies in `presets` and the levels kept per save stay. `garments.ini` is replaced, so back it up first if you changed clothes settings yourself. It hasn't changed since 1.1.0, so if you have that version you can copy only `HeavyWeight.asi`.\r\n\r\nTested with Kerosene 0"
+      }
     }
   ]
 }
