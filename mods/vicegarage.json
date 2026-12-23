@@ -242,6 +242,29 @@
       "changelog": {
         "en": "**Your cars are no longer missing from a lot that is close to one of your homes.** The game only fills one garage at a time with its cars. Each lot is near the home it goes on sale with, and that home has a garage of its own. When the game heard of its own garage first, the lot stayed empty. Now it fills the one nearest to you, and a garage without cars never keeps a lot empty. Thanks to amjadrifaii for finding the cause ([#7](https://github.com/vicegarage/vicegarage/pull/7)).\n\n**The Y Parking Lot is right beside your 4th home.** The cars in the lot and the cars in that home's garage are not out at the same time. They swap as you walk from one to the other.\n\n**The map tells you about your lo"
       }
+    },
+    {
+      "version": "0.4.5",
+      "released": "2026-12-23",
+      "asset": {
+        "url": "https://github.com/vicegarage/vicegarage/releases/download/v0.4.5/ViceGarage-0.4.5.zip",
+        "sha256": "9313c293fb38bf637a93915cd855bc36da9cad0ead686fb8d31871201bf0ac2d",
+        "size": 844602
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "ViceGarage.asi",
+          "to": "{exe}/plugins/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "**Your lots and cars are safe when the game loads a save early.** On a slow or busy PC, the game could read your save before the mod was ready. It then dropped the lots you own and the cars parked in them, and the next save made that permanent. The lots now go in first of all, before anything else the mod does. We saw this once in about 140 starts.\n\n**The car you drive out of a lot is your current car.** Before, the game often still took the old one for it, above all at Pegassi Tower. The car you had before now gets a space in the same lot, not in another one. Orders in the delivery app work as before. Thanks to Vari_Ares for the report.\n\nTested in the game on copies of a story save. With th"
+      }
     }
   ]
 }

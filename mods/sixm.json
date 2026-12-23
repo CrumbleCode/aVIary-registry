@@ -21,7 +21,12 @@
     "en": "Start the game with mods on, go to free roam and press F8 to choose a server (F9 opens the console). FasterMP keeps itself up to date. Hosting a server needs the separate FasterMP server from fastermp.app.",
     "nl": "Start het spel met mods aan, ga naar free roam en druk op F8 om een server te kiezen (F9 opent de console). FasterMP houdt zichzelf up-to-date. Zelf een server hosten kan met de aparte FasterMP-server van fastermp.app."
   },
-  "images": [],
+  "images": [
+    "https://git.gtahub.st/FasterMP/FasterMP/raw/branch/main/docs/branding/banner.png",
+    "https://git.gtahub.st/FasterMP/FasterMP/raw/branch/main/docs/branding/gallery-1-play.png",
+    "https://git.gtahub.st/FasterMP/FasterMP/raw/branch/main/docs/branding/gallery-2-community.png",
+    "https://git.gtahub.st/FasterMP/FasterMP/raw/branch/main/docs/branding/gallery-3-create.png"
+  ],
   "claims": {
     "files": [],
     "hotkeys": [
