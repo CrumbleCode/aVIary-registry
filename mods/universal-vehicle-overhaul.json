@@ -32,6 +32,26 @@
   "conflicts": [],
   "versions": [
     {
+      "version": "2.3.0",
+      "released": "2026-12-23",
+      "asset": {
+        "url": "https://github.com/ToffifeeMod/Universal-Vehicle-Overhaul/releases/download/v2.3.0/UniversalVehicleOverhaul-2.3.0.zip",
+        "sha256": "35dbdabff1896ca3022818047e7edfce651b39ac64f919226f27cada765a3af4",
+        "size": 230986
+      },
+      "builds": {},
+      "install": [
+        {
+          "from": "UniversalVehicleOverhaul-2.3.0/UniversalVehicleOverhaul.asi",
+          "to": "{exe}/plugins/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "<!-- 2.3.0 -->\n**New**\n\n- **Character Presets** under Pro Builds: 75 more complete setups for 55 vehicles. Most of them are named after characters of the game.\n\n**Changed**\n\n- The presets of 6 standouts now have their special body part too, which was missing before.\n\n**Known**\n\n- Some character presets have no name in the game and are called \"Character Preset\" with a number.\n- A worn standout can show a small price for its own preset instead of showing it as applied.\n- A preset can still be slightly off from its original in a rating.\n\nMade for version 1.0.2.1 of the game, not tested on others. Back up your save first. To update, close the game and replace `UniversalVehicleOverhaul.asi` in `bin/vise/plugins`.\n\n\n**Full Changelog**: https://github.com/ToffifeeMod/Universal-Vehicle-Overhaul/compare/v2.2.1...v2.3.0"
+      }
+    },
+    {
       "version": "2.1.1",
       "released": "2026-12-23",
       "asset": {
