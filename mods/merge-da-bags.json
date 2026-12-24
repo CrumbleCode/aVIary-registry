@@ -99,6 +99,29 @@
       "changelog": {
         "en": "- Added Jewelry #2, the more valuable kind (3 %, 33 per bag). It was left alone before because its size wasn't known.\n- VISE: messages are now shown as notices of the game. Before, they were invisible while VISE runs in its frame generation safe mode, so it looked like the mod did nothing.\n\nTo update, replace the old file (VISE) or the merge-da-bags folder (ViceHook). The ViceHook version hasn't been tested in the game yet, feedback is welcome.\r\n"
       }
+    },
+    {
+      "version": "1.0.3",
+      "released": "2026-12-23",
+      "asset": {
+        "url": "https://github.com/NaveeleaL/VItamins/releases/download/merge-da-bags-v1.0.3/Merge_Da_Bags_1.0.3.zip",
+        "sha256": "9a1093ad379374cb528a913d5cb4a74eab71b07d561dbc7357a4fd7293203260",
+        "size": 23162
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "VISE/merge_da_bags.luau",
+          "to": "{exe}/scripts/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "- Bags are now found in every car you own. Some cars, like the Caracara 4x4, use a different kind of trunk, and the mod only said \"No two bags in the same place\" there.\n- Added three more kinds of Marked Bills, including the ones from ATMs. All of them take 5 %, 20 per bag.\n- Half Brick Cocaine now counts with its real size (6.25 %, 16 per bag) instead of a cautious guess, so more of it fits.\n\nTo update, replace the old file (VISE) or the merge-da-bags folder (ViceHook). The ViceHook version hasn't been tested in the game yet, feedback is welcome.\n"
+      }
     }
   ]
 }

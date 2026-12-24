@@ -321,6 +321,38 @@
       "changelog": {
         "en": "### Highlights\r\n\r\n- Works together with Wardrobe Studio\r\n- NPC styles no longer sold out when another mod adds the same items\r\n- Items of other mods keep their own names\r\n- Restart needed: yes\r\n\r\n### Bugfixes\r\n\r\n**Shops**\r\n- Fixed NPC styles showing \"Currently sold out\" when another mod adds items with the same IDs (Wardrobe Studio)\r\n- Fixed items of other mods getting ExtendedShops names\r\n\r\nFull Changelog: https://github.com/iMex6K/ExtendedShops/compare/v1.2.0...v1.2.1\r\n\r\n<!-- virustotal -->\r\n### VirusTotal\r\n\r\n| File | Engines reporting it | |\r\n|---|---|---|\r\n| `ExtendedShops-Setup-1.2.1.exe` | 2 / 69 | [report](https://www.virustotal.com/gui/file/175d5fe8f8cee699f5eb487388d88791121d1d08e36"
       }
+    },
+    {
+      "version": "1.3.0",
+      "released": "2026-12-23",
+      "asset": {
+        "url": "https://github.com/iMex6K/ExtendedShops/releases/download/v1.3.0/ExtendedShops-1.3.0.zip",
+        "sha256": "e8d62cec274294463e55f9bc1a8611d6abde62c007d1c57a90ad78000c4bc234",
+        "size": 19168927
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "ExtendedShops-1.3.0/bin/plugins/**",
+          "to": "{exe}/plugins/"
+        },
+        {
+          "from": "ExtendedShops-1.3.0/bin/plugins/ExtendedShops/converter/esconvert.exe",
+          "to": "{exe}/plugins/ExtendedShops/converter/",
+          "program": true
+        },
+        {
+          "from": "ExtendedShops-1.3.0/bin/scripts/**",
+          "to": "{exe}/scripts/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "### Highlights\r\n\r\n- NPC clothing in the clothing stores: over 27,800 different pieces\r\n- Play as: over 200 characters of the story, with their face and body\r\n- New mod menu: opens anywhere with Ctrl+M or R3 + D-pad right, in English, German or French\r\n- Shop tiles in a 3 x 3 grid, everything in every shop or only what you pick\r\n- NPC styles with real names, brows and lashes of all NPCs, 32 new two-tone grillz\r\n- NPC styles fitted on demand, less stutter in shops, automatic repair for an invisible Jason or Lucia\r\n\r\nRestart needed: yes\r\n\r\n### Fitting NPC Styles\r\n\r\n- <details><summary>NPC styles are fitted as you need them</summary>\r\n  <sub><i>Fitting adjusts NPC hair, beards, piercings and gri"
+      }
     }
   ]
 }

@@ -18,7 +18,12 @@
     "en": "Circle shifts up, Square shifts down, L1 can be the clutch. F12 opens the menu. On VODKA with a DualSense, set the PlayStation controller input to SDL.",
     "nl": "Cirkel schakelt op, Vierkant schakelt terug, L1 kan de koppeling zijn. F12 opent het menu. Op VODKA met een DualSense: zet de PlayStation-controllerinvoer op SDL."
   },
-  "images": [],
+  "images": [
+    "https://raw.githubusercontent.com/Claus-GS/ViceShift/main/docs/media/chase-cam.webp",
+    "https://raw.githubusercontent.com/Claus-GS/ViceShift/main/docs/media/in-car-bumper.jpg",
+    "https://raw.githubusercontent.com/Claus-GS/ViceShift/main/docs/media/in-car-hood.jpg",
+    "https://raw.githubusercontent.com/Claus-GS/ViceShift/main/docs/media/in-car-seat.jpg"
+  ],
   "claims": {
     "files": [],
     "hotkeys": [
@@ -42,10 +47,10 @@
         "size": 62215
       },
       "builds": {
-        "vodka": "untested",
+        "darner": "untested",
         "larpcity": "untested",
         "victory": "untested",
-        "darner": "untested"
+        "vodka": "untested"
       },
       "install": [
         {

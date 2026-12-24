@@ -92,6 +92,26 @@
       "changelog": {
         "en": "Primeira versão pública do Velocímetro Vice.\n\n**Precisa do [Kerosene](https://github.com/ACDevkit/Kerosene) 0.13.5 ou mais novo.** Sem ele, o mod não funciona.\n\n![Os três visuais: Painel Clássico, Digital Anos 80 e Minimalista](https://raw.githubusercontent.com/seguundo/velocimetro-vice/main/visuais.png)\n\n*Imagem ilustrativa, sobre um cenário simulado.*\n\n**Visuais nesta versão**\n- Painel Clássico\n- Digital Anos 80\n- Minimalista\n\n**Instalar:** feche o jogo e copie `VelocimetroVice.asi`, que está no zip, para a pasta `mods`, ao lado do `Kerosene.asi`. O visual se escolhe em Complementos > Velocímetro Vice > Visual.\n\nTestado no Vodka, com o GTA VI 1.0.2.1 e o Kerosene 0.14.5-alpha.\n\n**English:*"
       }
+    },
+    {
+      "version": "1.4.2",
+      "released": "2026-12-23",
+      "asset": {
+        "url": "https://github.com/seguundo/velocimetro-vice/releases/download/v1.4.2/VelocimetroVice-1.4.2.zip",
+        "sha256": "873d32537efa7077f8dcff5cd84c8adb6f27efad691ed9aaf325bb6d56a862a4",
+        "size": 521937
+      },
+      "builds": {},
+      "install": [
+        {
+          "from": "VelocimetroVice.asi",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "**Requires [Kerosene](https://github.com/ACDevkit/Kerosene) 0.13.5 or newer.** The mod does nothing without it.\n\n![The three styles: Classic Gauges, 80s Digital and Minimalist](https://raw.githubusercontent.com/seguundo/velocimetro-vice/main/visuais.png)\n\n*Illustration over a simulated scene.*\n\n**New in 1.4.2**\n- Four color themes: Vice, Neon Blue, Classic White, Sport Red.\n- Damage light: an engine icon that turns yellow, then red.\n- Shift lights near the rev limit.\n- Panels for bikes (big tachometer), boats (compass) and aircraft (altimeter).\n- Top speed and best 0-100 km/h (0-60 mph) for each vehicle model, kept until you close the game.\n- Startup sweep when you get in.\n- The panel now st"
+      }
     }
   ]
 }

@@ -119,6 +119,35 @@
       "changelog": {
         "en": "First release.\n\n- Up to 31 saved outfits per character instead of 10. You choose the number, from 10 to 31 (20 by default), in `plugins\\saved_outfits.txt`.\n- RENAME opens a box where you type any name you want (24 characters, accents included).\n- Works in the game's own Saved Outfits menu, with your existing save, for Jason and Lucia.\n\n**Back up your save first.** Outfits number 11 and up only exist while the mod is there: if you remove it or lower the number, the game drops them the next time it saves.\n\nTo install: close the game, extract the zip and run `Install.cmd`, or copy the `plugins` folder by hand (see README). Needs GTA VI v1.0.2.1 with VISE and its ViceHook.dll.\n\nTested in game on"
       }
+    },
+    {
+      "version": "1.1.1",
+      "released": "2026-12-24",
+      "asset": {
+        "url": "https://github.com/Vausito/more-saved-outfits-and-rename/releases/download/v1.1.1/More-Saved-Outfits-and-Rename-1.1.1.zip",
+        "sha256": "bae0d66f5ab84b7027e356b6d4db90b383e22dd3ac489054b6fc20648b424a81",
+        "size": 193097
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "More-Saved-Outfits-and-Rename/plugins/saved_outfits.asi",
+          "to": "{exe}/plugins/"
+        },
+        {
+          "from": "More-Saved-Outfits-and-Rename/plugins/saved_outfits.txt",
+          "to": "{exe}/plugins/"
+        }
+      ],
+      "keep_on_update": [
+        "{exe}/plugins/saved_outfits.txt"
+      ],
+      "changelog": {
+        "en": "- **Fixed: outfits 11 and up were hidden with ExtendedShops** (dev builds since December 22, and 1.3.0) and VISE 0.9.5 or newer. They weren't lost, and they show up again after the update.\n- Your outfits, names and settings are kept.\n- Tested in game on LMB 0.8.1 and VODKA 0.8.1 (VISE 0.9.8), and on VODKA with ExtendedShops 1.3.0.\n\n**Known issue:** with ExtendedShops 1.3.0, opening the wardrobe emptied some of my saved outfits. It happens without this mod too, and I've [reported it](https://github.com/iMex6K/ExtendedShops/issues/829).\n\nThanks to WorstPirateYouEverSeen for the report and the logs (#6).\n\nTo update: close the game, extract the zip and run `Install.cmd`, or copy `plugins\\saved_o"
+      }
     }
   ]
 }

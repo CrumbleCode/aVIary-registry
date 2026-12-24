@@ -104,6 +104,31 @@
       "changelog": {
         "en": "## Photo Studio PLUS v0.4.6\n\nEverything that changed since v0.2.0.\n\n### New: settings menu\n- Every setting is now in one panel over photo mode, so you can change things while looking at the scene. Open it with **Page Down**, or hold **R3** and press **View**.\n- D-pad up/down picks a setting, left/right changes it, LB / RB turns the page, X puts the default back, B closes it.\n- While it is open it holds the controller, the keyboard controls and the mouse. Neither the camera nor photo mode's own menu moves behind it. Close it to take the photo.\n- The keyboard key can be changed: **Menu Key** on the last page, or `key` under `[overlay]` in the settings file (for example `key=F4`).\n\n### New: liv"
       }
+    },
+    {
+      "version": "0.4.49",
+      "released": "2026-12-24",
+      "asset": {
+        "url": "https://git.gtahub.st/durg/Photo-Studio-PLUS/releases/download/v0.4.49/PhotoStudioPlus-v0.4.49.zip",
+        "sha256": "d28f2bb35d01f51c6d8e6a2778e4018a1c78d31f5064679eeb6bf3d9098bc55f",
+        "size": 381279
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "PhotoStudioPlus.asi",
+          "to": "{exe}/plugins/"
+        }
+      ],
+      "keep_on_update": [
+        "{exe}/plugins/PhotoStudioPlus.ini"
+      ],
+      "changelog": {
+        "en": "## Photo Studio PLUS v0.4.49\n\nEverything that changed since v0.4.6. Things that have not been confirmed in the game yet say so.\n\n### New: photo mode in cutscenes\n- Photo mode, its lens settings and the Studio camera now work in cutscenes, including ones that lock the camera. Confirmed in two cutscenes.\n- A long exposure slows the cutscene down to match the exposure. The voices are silent while it runs and are back in sync afterwards. Confirmed in one cutscene.\n- Save your game first; other cutscenes are untested.\n\n### New: photo looks\n- The **Look** row on the settings menu's first page gives the picture film-style colours, live and in your photos: Warm Film, Cool Film, Teal and Orange, Gold"
+      }
     }
   ]
 }

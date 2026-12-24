@@ -72,6 +72,26 @@
       "changelog": {
         "en": "First release. Makes 13 motel rooms at four motels rentable, with a working bed and wardrobe in each. Also restores the boarded-up Starlet Motel and unlocks the 3 Sweetbay Inn rooms from the Halifax mission.\r\n\r\n**Rooms you can rent:**\r\n- **Starlet Motel, $95:** rooms 03, 05, 06, 07, 09, 11, 13 and 14\r\n- **Sweetbay Inn, $350:** rooms 105, 111 and 115\r\n- **Big Day Motel, $140:** room 105\r\n- **Easy Inn, $60:** one room\r\n\r\n**Known issues:**\r\n- The Sweetbay Inn rooms are dark at night.\r\n- Showers don’t work.\r\n- TVs don’t work.\r\n- You may see some clipping.\r\n\r\n**Tested on:** Vodka 0.9.0, larp-more-better 0.8.1 and LarpCity v1.4-rc.2. Other launchers haven’t been tested."
       }
+    },
+    {
+      "version": "0.8.0",
+      "released": "2026-12-24",
+      "asset": {
+        "url": "https://github.com/sjackp/leonida-motels/releases/download/v0.8.0/Leonida-Motels-v0.8.0.zip",
+        "sha256": "981a59f82daa270d7e3c24122f5b961b7ec1e59f2d59ddb1c07078afe57a8990",
+        "size": 184562
+      },
+      "builds": {},
+      "install": [
+        {
+          "from": "Motels.dll",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "**New**\n- You can use your phone in bed. Lie down and choose **Phone**.\n- Sleeping now has the game’s own sounds, like at a safehouse.\n- You wake up with the game’s stamina buff, like at a safehouse.\n- Strangers stay out of your room while you’re renting it.\n- The Easy Inn room now has a clean bed and no litter. Set `Tidy=0` in `Motels.ini` if you want it dirty.\n\n**Fixed**\n- The mod sometimes didn’t start when other mods were installed, so there were no motel icons or prompts.\n- The wardrobe and the rested effect could stop working if another mod changed the same part of the game while you were playing.\n- Switching between Jason and Lucia while one of them is in bed no longer leaves the bed "
+      }
     }
   ]
 }

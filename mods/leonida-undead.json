@@ -198,6 +198,33 @@
       "changelog": {
         "en": "## Leonida Undead v1.4.0 — Co-op and a new interface\r\n\r\n<p align=\"center\">\r\n  <img src=\"https://raw.githubusercontent.com/ssyst3mfr/leonida-undead/main/docs/images/menu.png\" alt=\"The new F4 lobby menu\" width=\"100%\">\r\n</p>\r\n\r\n### New\r\n- **Co-op, up to 4 players, peer to peer.** One player creates a lobby and gets an invite code. The others type or paste it (**Ctrl+V**) to join. Everyone sees the same lobby and player list. The host picks the map and presses **Start**, and all players are sent to the zone together.\r\n  - **No server and no third-party service:** no account, no relay, no matchmaking, no STUN. The host's PC runs the game and the others connect straight to it over UDP (port **2742"
       }
+    },
+    {
+      "version": "1.5.0",
+      "released": "2026-12-23",
+      "asset": {
+        "url": "https://github.com/ssyst3mfr/leonida-undead/releases/download/v1.5.0/LeonidaUndead-v1.5.0.zip",
+        "sha256": "e7f5161694869f3a25c426cc1cbcaf2612899eb60742784b54b0aff80032c562",
+        "size": 53697615
+      },
+      "builds": {
+        "darner": "untested",
+        "larpcity": "untested",
+        "victory": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "LeonidaUndead-v1.5.0/mods/**",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [
+        "{mods}/ZombieMode.ini"
+      ],
+      "changelog": {
+        "en": "## Leonida Undead v1.5.0 — New maps, camera intro and damage numbers\r\n\r\n### New\r\n- **Two new maps: Port Area and Zoo.** With Prison and Junkyard, that makes four arenas.\r\n- **Difficulty per map.** Prison, Junkyard and Port Area are **Easy**. The Zoo is **Medium**: zombies appear 14 to 22 m away instead of 20 to 30 m, so you have less time to react. The difficulty is shown in the map list and in the lobby.\r\n- **Camera intro.** No more loading message: the camera dives from the sky to your character, flies around the zone, then comes back to you and the round starts. **Enter**, **Space**, **Esc** or **B** on a gamepad skips it.\r\n- **Damage numbers.** Every hit shows its damage next to the zomb"
+      }
     }
   ]
 }

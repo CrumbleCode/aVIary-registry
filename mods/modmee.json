@@ -549,6 +549,34 @@
       "changelog": {
         "en": "## Own colours for imported clothes (experimental)\n\nThis version is about the clothes you import from your own files. In 0.42.0 many of them came out black or in one wrong colour, their sleeves hung beside the arms, and skin showed through. 0.42.1 gives them the colours and patterns of their file and lets them follow the body.\n\nOn Lucia we saw that in the game, with two jackets and shorts. **Backpacks and other bags, and Jason's tops and shoes, may still come out black.** In our last game test a backpack did, and a jacket on Jason. This version has a fix for that, but we have not tried the fix in the game yet.\n\n**Clothes you imported with 0.42.0 or older stay black, or in one colour, until y"
       }
+    },
+    {
+      "version": "0.42.4",
+      "released": "2026-12-23",
+      "asset": {
+        "url": "https://github.com/Modmee/modmee-character-editor/releases/download/v0.42.4/ModmeeCharacterEditor-0.42.4-Universal.zip",
+        "sha256": "5479b291c6304c83ccdf6ca494a0f4c93e4b8b523895206c65479ded5148742b",
+        "size": 21242995
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "payload/editor/plugins/**",
+          "to": "{exe}/plugins/"
+        },
+        {
+          "from": "payload/editor/plugins/modmee_core/modmee_garment.exe",
+          "to": "{exe}/plugins/modmee_core/",
+          "program": true
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "## The converter is rebuilt, and your eye colour gets more tries\n\nThree things are new in 0.42.4: the program that virus scanners warned about is rebuilt, Modmee asks for your own eye colour again when the game has put its own eyes back, and a look you choose again goes on when F5 closes. Everything else is as in [0.42.3](https://github.com/Modmee/modmee-character-editor/releases/tag/v0.42.3).\n\n### If Windows called Modmee a trojan (#116, #131, #132)\n\n**Most of these warnings name one file, and we believe that is a false alarm.** The file is `modmee_garment.exe`. It turns the clothes and characters you import into files for the game.\n\n- **Why we believe that.** We traced every web address an"
+      }
     }
   ]
 }

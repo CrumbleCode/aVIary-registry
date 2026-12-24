@@ -118,6 +118,35 @@
       "changelog": {
         "en": "Store more than 5 outfits in your vehicle trunk: from 5 to 200 (10 by default), set in `plugins\\trunk_outfits.txt`.\n\n- Works with existing saves; extra outfits are kept after save/load.\n- Everything happens in memory: no game file is modified, no game files in the download.\n- Needs GTA VI v1.0.2.1 with VISE (LMB, VODKA, ...). Tested in game on LMB and VODKA.\n\nExtract the zip and run `Install.cmd`, or copy the `plugins` folder by hand (see README).\n\nSHA-256 of `Extended-Trunk-Outfits-1.0.0.zip`: `56290633834474a002229ca3b0b991bd99596b773d68a23403a7162c281617da`\n"
       }
+    },
+    {
+      "version": "1.1.1",
+      "released": "2026-12-23",
+      "asset": {
+        "url": "https://github.com/Vausito/extended-trunk-outfits/releases/download/v1.1.1/Extended-Trunk-Outfits-1.1.1.zip",
+        "sha256": "ec4531bd06949decf894e160e2970dc572faed5b57fe576090990097ce83e399",
+        "size": 114687
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "Extended-Trunk-Outfits/plugins/trunk_outfits.asi",
+          "to": "{exe}/plugins/"
+        },
+        {
+          "from": "Extended-Trunk-Outfits/plugins/trunk_outfits.txt",
+          "to": "{exe}/plugins/"
+        }
+      ],
+      "keep_on_update": [
+        "{exe}/plugins/trunk_outfits.txt"
+      ],
+      "changelog": {
+        "en": "- **Fixed: Jason's trunk could come back empty, or with things missing, after restarting the game.** The game saves both trunks in one list of 70 lines, empty slots included. Bigger trunks went over it, and Jason is saved after Lucia, so his things were cut. That list now grows when it needs to.\n- What Jason already lost is no longer in your save: put it back in the trunk from his wardrobe.\n- The log now says how many trunk lines were saved for each character.\n- Your settings are kept.\n- Tested in game on LMB and VODKA, with the limits set to 15 outfits and 10 of each accessory.\n\nThanks to **Sir Twerkington** for reporting this, sending logs and testing the fix on VODKA!\n\nTo update: close th"
+      }
     }
   ]
 }

@@ -203,6 +203,35 @@
       "changelog": {
         "en": "This release is a **convenient packaged build** of what is in the repo, not the only way to use NativeQuit.\n\n> [!NOTE]\n> Prefer not to trust a binary? [Clone the source](https://github.com/0xAuro/NativeQuit), run `cargo build --release --locked`, rename `NativeQuit.dll` -> `NativeQuit.asi`, and copy `NativeQuit.ini.example` beside it.\n\n## Install\n\n* Download `NativeQuit-v0.4.2.zip` from the assets below and extract `NativeQuit.asi` and `NativeQuit.ini` into the host **`plugins/`** folder (alongside other VISE modules).\n\n## Changelog\n\n### Bug Fixes\r\n\r\n* **save:** close pause menu via VISE pause_close API before saving ([#66](https://github.com/0xAuro/NativeQuit/issues/66)) ([f937a5e](https://"
       }
+    },
+    {
+      "version": "0.4.4",
+      "released": "2026-12-24",
+      "asset": {
+        "url": "https://github.com/0xAuro/NativeQuit/releases/download/v0.4.4/NativeQuit-v0.4.4.zip",
+        "sha256": "f8de2d3c4414848d439714a1dd3de87df1d97ba53490a144bfcb8160ad0cb75e",
+        "size": 255904
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "NativeQuit.asi",
+          "to": "{exe}/plugins/"
+        },
+        {
+          "from": "NativeQuit.ini",
+          "to": "{exe}/plugins/"
+        }
+      ],
+      "keep_on_update": [
+        "{exe}/plugins/NativeQuit.ini"
+      ],
+      "changelog": {
+        "en": "This release is a **convenient packaged build** of what is in the repo, not the only way to use NativeQuit.\n\n> [!NOTE]\n> Prefer not to trust a binary? [Clone the source](https://github.com/0xAuro/NativeQuit), run `cargo build --release --locked`, rename `NativeQuit.dll` -> `NativeQuit.asi`, and copy `NativeQuit.ini.example` beside it.\n\n## Install\n\n* Download `NativeQuit-v0.4.4.zip` from the assets below and extract `NativeQuit.asi` and `NativeQuit.ini` into the host **`plugins/`** folder (alongside other VISE modules).\n\n## Changelog\n\n### Bug Fixes\r\n\r\n* **ui:** restore proper loading animation on save and quit ([#81](https://github.com/0xAuro/NativeQuit/issues/81)) ([ec38bed](https://github.c"
+      }
     }
   ]
 }

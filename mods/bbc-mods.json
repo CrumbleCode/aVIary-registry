@@ -303,6 +303,40 @@
       "changelog": {
         "en": "## BBC Mods v0.7.80 + BBC Mod Manager v0.3.80\n\n### VISF v0.1.35\n\n- **Strangers** can now find the phone archive from the launch command, `LARP_GAME_DIR`, or the launcher's `game-dir.txt` and `launcher-config.json`. This fixes the case where the switch turned itself off because VISF couldn't find the game folder.\n- **Physics strength** now has two sliders under **Pause → Mod Settings → Intimacy**. Adjust breast and butt movement independently from 0% to 200% in 5% steps. Your existing on and off settings carry over as 100% and 0%.\n- **Wall positions** now use automatic alignment for Wall Seduction. Wall Pinned & Lifted and Wall Pressed From Behind limit added movement to 45% and respect lower"
       }
+    },
+    {
+      "version": "0.7.84",
+      "released": "2026-12-23",
+      "asset": {
+        "url": "https://github.com/fxceless/bbc-mods/releases/download/v0.7.84/bbc-mods-universal-0.7.84.zip",
+        "sha256": "52a0eb723b333c88557d353c8f280d249b0550debfd35929e92522ac9116b7ed",
+        "size": 89799707
+      },
+      "builds": {
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "bin/xinput1_4.dll",
+          "to": "{exe}/"
+        },
+        {
+          "from": "bin/bbc_mods.dll",
+          "to": "{exe}/"
+        },
+        {
+          "from": "bin/mods/*.dll",
+          "to": "{mods}/"
+        },
+        {
+          "from": "mods/**",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "## BBC Mods v0.7.84 + BBC Mod Manager v0.3.84\n\n### VISF v0.1.39\n\nThe full collection now has **196 positions across 25 packs**. All 180 previous positions are included alongside **16 new positions** in three Foot Play packs.\n\n- **Balance** adds 14 positions for Jason and one woman, from **Raised Leg** through **Shoulder Rest**. Use Quick Start on level ground or use a bed.\n- **Table** adds **Table Edge** for the same pair. Use a supported table or kitchen counter.\n- **Together** adds **Kneeling Kiss** for Lucia and one invited female guest.\n\nDuring a compatible scene, use **Next Pack** (**LB + X**) to reach the pack. Hold **LB** and press **D-pad Right** or **D-pad Left** to move between pos"
+      }
     }
   ]
 }

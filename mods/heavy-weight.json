@@ -234,6 +234,31 @@
       "changelog": {
         "en": "## Heavy Weight 1.1.1\r\n\r\n### Manual Save Fix\r\n- If you saved from the pause menu and quit without going back to the game, the save kept the levels from the last time you saved to that slot. After loading, the added fat stages or muscle levels could be gone. The levels are now stored at the moment the game saves.\r\n\r\n\r\n## Updating\r\n\r\nClose the game and copy what is in the zip's `mods` folder into your own `mods` folder.\r\n\r\nYour own bodies in `presets` and the levels kept per save stay. `garments.ini` is replaced, so back it up first if you changed clothes settings yourself. It hasn't changed since 1.1.0, so if you have that version you can copy only `HeavyWeight.asi`.\r\n\r\nTested with Kerosene 0"
       }
+    },
+    {
+      "version": "1.2.0",
+      "released": "2026-12-24",
+      "asset": {
+        "url": "https://github.com/sweetbellly/heavy-weight-kerosene/releases/download/1.2.0/HeavyWeight-1.2.0.zip",
+        "sha256": "e571a87a61588f4aab8b10b61306877cc7585daa75190f19db23930d011e859d",
+        "size": 567507
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "mods/**",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [
+        "{mods}/Kerosene/addons/heavy-weight/garments.ini"
+      ],
+      "changelog": {
+        "en": "## Heavy Weight 1.2.0\r\n\r\nLucia and Jason can now get thinner than the game's thinnest body too. There are 18 fat levels in all.\r\n\r\n### New\r\n- **Four levels below the game's Low:** Low 3, Low 2, Low 1 and Min. A day with a calorie deficit takes one more level, a day with a surplus gives one back. Face and pause menu weight follow.\r\n- **New names around them:** the game's Low is now Low 4. Medium 1, 2 and 3 are still its Medium, High and Max.\r\n- **Edit Min Fat:** shape the thinnest body yourself, as with Max Fat. Both start with a new preset, Underweight.\r\n- **Replace Fat** works below Low 4 as well: the more muscle, the less of the thin body is left.\r\n- **Unlock Weight Gain After Making Gainz"
+      }
     }
   ]
 }

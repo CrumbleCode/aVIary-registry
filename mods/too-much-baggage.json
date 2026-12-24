@@ -91,6 +91,28 @@
       "changelog": {
         "en": "**Stash Bags** is now part of the game’s own wardrobe menu. All 19 bags have their own tiles, and your character tries each one on as you browse.\n\n**To update:** Close the game and delete `StashBag.asi` and the `StashBagUI` folder from your mods folder, then copy in `StashBag.dll`. Keep `StashBag.ini`, which holds your saved choices. If you use Glove Compartment, update it to 2.0 at the same time.\n\n- **Wear** saves your choice for the outfit and **Remove** clears it. A check and the “Wearing” label show what you saved.\n- Fixed the row being skipped or impossible to highlight, and Watches opening in its place.\n- The row now uses the game’s own controls. Older versions read your controller sep"
       }
+    },
+    {
+      "version": "2.0.3",
+      "released": "2026-12-23",
+      "asset": {
+        "url": "https://github.com/sjackp/Too-Much-Baggage/releases/download/v2.0.3/Too-Much-Baggage-v2.0.3.zip",
+        "sha256": "52c7886a41d8c0d5b79f19ee42a4732090f9e1b2737e28dc5cae4ad06855b70a",
+        "size": 172475
+      },
+      "builds": {},
+      "install": [
+        {
+          "from": "StashBag.dll",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [
+        "{mods}/StashBag.ini"
+      ],
+      "changelog": {
+        "en": "- Fixed **Stash Bags** missing from the wardrobe when Leonida Outfitters is installed.\n- If **Stash Bags** still can't be added, `StashBag.log` now says why.\n\n**To update from 2.0, 2.0.1 or 2.0.2:** Close the game and replace `StashBag.dll`. Keep `StashBag.ini`, which holds your saved choices. If you use Glove Compartment with Leonida Outfitters, update it to 2.0.3 too. Coming from 1.9.7 or older? Follow the steps under v2.0.\n\n**Tested on:** I tested 2.0.3 with Leonida Outfitters 2.1.0: its Wardrobe Studio version on Vodka 0.9.0 and its Immersive version on larp-more-better 0.8.1. LarpCity v1.4-rc.2 was last tested with 2.0.2. The Immersive + Pause Menu version of Leonida Outfitters hasn't b"
+      }
     }
   ]
 }

@@ -178,6 +178,31 @@
       "changelog": {
         "en": "## Fixes\n- **Bluetooth haptics are about three times quicker.** Over Bluetooth the pad was asked to hold about a fifth of a second of haptics before playing them, so they came after the sound like an echo. It now holds about 64 ms. The new setting `bt_haptics_buffer` (8 to 255) sets it: lower feels quicker, higher rides out a Bluetooth link that stalls. On a clean link 32 or 16 work too. Thanks to @hiddengecko0451 for finding it (#3).\n\n## New\n- **SteelSeries Sonar.** With Sonar as Windows' output, the speaker now follows the device chosen in Sonar (its Classic mode): on speakers, phone calls and the police radio come from the pad again; on headphones they stay in them. To find that device th"
       }
+    },
+    {
+      "version": "1.2.5",
+      "released": "2026-12-23",
+      "asset": {
+        "url": "https://github.com/StuartVoid/dualsense-ps5-compatibility/releases/download/v1.2.5/dualsense-ps5.dll",
+        "sha256": "52d80dcae046f981bd71b38702bf69239d5713689b70cffef51505bd3c71822e",
+        "size": 837120
+      },
+      "builds": {
+        "darner": "untested",
+        "larpcity": "untested",
+        "victory": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "dualsense-ps5.dll",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "## Fixes\n- **The game's Vibration Strength now scales the pad shakes.** The game multiplies every shake and impact by its Vibration & Haptics Strength before it reaches the motors; the mod's PS5 levels skipped that, so between 1 and 9 shakes stayed at full strength. They now follow the setting, as in the game.\n- **`game_vibration` works on every layer.** Where the layer has no hook of the game's settings to go through, the mod now reads the setting where the game itself keeps it, so 0 silences the haptics there too. Before, it was not read on such layers.\n- **VODKA 0.9.2's rumble levels.** VODKA 0.9.2 places its own copy of the PS5's shake levels on the same game code as the mod. Where VODKA"
+      }
     }
   ]
 }

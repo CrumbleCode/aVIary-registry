@@ -253,6 +253,30 @@
       "changelog": {
         "en": "**Hold the trigger.** Open **F11 → FUN → Insanely Rapid Fire** and fire once. Even a semi-auto pistol keeps firing while you hold the button. The mode includes unlimited ammo and no reload. Switching it off or using **Stop All** restores your usual ammo options.\n\n[Download Mango Menu for Windows x64](https://github.com/Lorkydey/MangoMenu/releases/download/v1.1.0-beta.25/MangoMenu-1.1.0-beta.25-win64.zip)\n\n### Garage and loadouts\n\n- **No Trackers** now covers vehicles spawned through the garage, delivery service and convoys. It checks again after parts load and filters trackers from saved builds. Cars you find in the world keep their usual behavior.\n- **Loadouts** checks secondary weapons aga"
       }
+    },
+    {
+      "version": "1.1.0-beta.26",
+      "released": "2026-12-23",
+      "asset": {
+        "url": "https://github.com/Lorkydey/MangoMenu/releases/download/v1.1.0-beta.26/MangoMenu-1.1.0-beta.26-win64.zip",
+        "sha256": "c2c30da4ad85d89fe75ff81aaf788e6ee541d15518c76c4e3317f27710c04349",
+        "size": 18475139
+      },
+      "builds": {
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "mods/**",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [
+        "{mods}/MangoMenu/settings.ini"
+      ],
+      "changelog": {
+        "en": "Take a car down to the coast, watch the sea pull back and try to outrun a 70 m wave. Open **FUN → Playground** to get started.\n\n## Downloads\n\n**Windows x64** · [Download Mango Menu 1.1.0-beta.26](https://github.com/Lorkydey/MangoMenu/releases/download/v1.1.0-beta.26/MangoMenu-1.1.0-beta.26-win64.zip) · [SHA-256](https://github.com/Lorkydey/MangoMenu/releases/download/v1.1.0-beta.26/MangoMenu-1.1.0-beta.26-win64.zip.sha256)\n\n> [!WARNING]\n> **PS5 jailbreak · VERY EARLY PRE-ALPHA**\n>\n> Only controller input and wave simulation have been tested offline on a PC. No PS5 hardware or firmware has been tested. There is no PS5 game plugin to install yet. Do not copy the Windows DLL or ASI files to a c"
+      }
     }
   ]
 }

@@ -95,6 +95,35 @@
       "changelog": {
         "en": "Single player only. If you have 1.0.0, delete it first (see Remove in the README), then install this one.\r\n\r\n**Fixed**\r\n- \"The mod is off: mods/scripts/superman_pose/crosshair.png is missing\", shown although the file was there. The mod looked in the wrong folder when ViceHook was in another mods folder, or when only VISE's own `ViceHook.dll` was found.\r\n- If ViceHook is not installed, or the script folder is in the wrong place, the message now says exactly that.\r\n\r\n**New**\r\n- Works with VISE 0.9.1 or newer. 0.9.7 is best: Windows Defender can stop a file of older ones (`vise-luau.asi`).\r\n- Made ready for larp-more-better 0.8.1. This has not been tried in the game yet, so please report how it"
       }
+    },
+    {
+      "version": "1.1.0",
+      "released": "2026-12-24",
+      "asset": {
+        "url": "https://github.com/iDannyMZ/Superman-GTA6/releases/download/v1.1.0/SUPERMAN-v1.1.0-by-DannyMZ.zip",
+        "sha256": "adb5a17cb8c303cd3dbad11d9cff2a3c276e0d8d73ca0968e4371ac763727d98",
+        "size": 9643412
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "packages/**",
+          "to": "{exe}/packages/"
+        },
+        {
+          "from": "mods/**",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [
+        "{mods}/superman_settings.ini"
+      ],
+      "changelog": {
+        "en": "The biggest update so far. Flight, combat, the laser, the menu and the way the city reacts have all been rebuilt since 1.0.2.\r\n\r\n## New: cars, planes and helicopters\r\n\r\n- New car key (**5**, on a controller choose a button in the menu). Look at a car, plane or helicopter and press it.\r\n- Choose what it does under **Combat > On a car with a driver**:\r\n  - **Grab the driver**: he pulls the driver out and holds them by the neck\r\n  - **Rip the driver out**: the door comes off and the driver goes flying\r\n  - **Carry the driver gently**: he lifts them out alive, in both arms\r\n  - **Rip out and get in**: the driver flies out and you take the wheel\r\n  - **Get in**: straight into the driver's seat of"
+      }
     }
   ]
 }
