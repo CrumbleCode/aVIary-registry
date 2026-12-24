@@ -646,5 +646,33 @@
   {
     "repo": "Kriicky/NaVIdrome",
     "reason": "Linux-only (PengVIn); aVIary runs on Windows"
+  },
+  {
+    "repo": "gmllt/ViceGauge",
+    "reason": "Linux-only (PengVIn); aVIary runs on Windows"
+  },
+  {
+    "repo": "Atitla/pengvin-custom-radio",
+    "reason": "Linux-only (PengVIn); aVIary runs on Windows"
+  },
+  {
+    "repo": "IamN4m3l3ss/Skyline-Menu",
+    "reason": "Linux-only (PengVIn); aVIary runs on Windows"
+  },
+  {
+    "repo": "SMP-Development/SMP-Launcher",
+    "reason": "a multiplayer launcher, not a mod"
+  },
+  {
+    "repo": "franforloic93-code/Vodka-RDNA-XeFG-x4x6",
+    "reason": "an installer for OptiScaler profiles, not a mod"
+  },
+  {
+    "repo": "kentos-1/Unlock-DE",
+    "reason": "bypasses the licence check of paid content"
+  },
+  {
+    "repo": "Qu34tin/VI-Larp-UED-VVC-Unlocker",
+    "reason": "bypasses the licence check of paid content"
   }
 ]

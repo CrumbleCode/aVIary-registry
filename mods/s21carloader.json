@@ -1,0 +1,55 @@
+{
+  "schema": 1,
+  "id": "s21carloader",
+  "name": "s21carloader",
+  "author": "Parricidium",
+  "homepage": "https://github.com/Parricidium/s21carloader",
+  "license": "None given",
+  "kind": "mod",
+  "category": [
+    "vehicles"
+  ],
+  "summary": {
+    "en": "Loads add-on cars next to the game's own, without replacing any of them.",
+    "nl": "Laadt extra auto's naast die van het spel, zonder er een te vervangen."
+  },
+  "description": {},
+  "how_to_use": {
+    "en": "Install the cars you want (they need this loader). At launch s21build.exe combines them with the game's lists from your own game; that takes about 10 seconds the first time. Spawn a car with a trainer by its Menyoo code.",
+    "nl": "Installeer de auto's die je wilt (ze hebben deze loader nodig). Bij het starten voegt s21build.exe ze samen met de lijsten van je eigen spel; dat duurt de eerste keer ongeveer 10 seconden. Laat een auto verschijnen met een trainer via zijn Menyoo-code."
+  },
+  "images": [
+    "https://raw.githubusercontent.com/Parricidium/s21carloader/main/assets/btn_download.png",
+    "https://raw.githubusercontent.com/Parricidium/s21carloader/main/assets/btn_install_en.png",
+    "https://raw.githubusercontent.com/Parricidium/s21carloader/main/assets/btn_install_fr.png",
+    "https://raw.githubusercontent.com/Parricidium/s21carloader/main/assets/btn_use_en.png"
+  ],
+  "claims": {
+    "files": [],
+    "hotkeys": []
+  },
+  "requires": [],
+  "conflicts": [],
+  "versions": [
+    {
+      "version": "1.3",
+      "released": "2026-12-20",
+      "asset": {
+        "url": "https://github.com/Parricidium/s21carloader/releases/download/s21carloader-v1.3/s21carloader-1.3.zip",
+        "sha256": "68149bd23cf7457a1e4cc2493cce2645cd88a6f922b458051eae51e8cdd7a3a1",
+        "size": 1083041
+      },
+      "builds": {},
+      "install": [
+        {
+          "from": "mods/**",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "**Finds the game folder from any reasonable `s21carloader.ini`.** Extract it over 1.2 (same folders). Your cars and your `.ini` stay as they are.\n\n- `game=` may now be written with quotes, give `game_scarlett_master.exe` itself, or a folder that holds `game\\`.\n- The `.ini` may be saved in any Notepad encoding (UTF-8 with or without BOM, UTF-16), or be named `s21carloader.ini.txt` by a hidden extension; `Game = ...` with spaces works too.\n- When the game is still not found, `mods\\s21carloader\\s21build_sortie.txt` lists every folder that was tried and why it was not the right one.\n- `s21build.exe` no longer needs the Visual C++ runtime (VCRUNTIME140).\n- Nothing else changes: with the same cars, the patches it builds are byte-identical to 1.2's. `s21carloader.dll` is unchanged.\n\n---\n\n**Trouve le dossier du jeu avec n'importe quel `s21carloader.ini` raisonnable.** Extrais-le par-dessus la 1.2 (mêmes dossiers). Tes voitures et ton `.ini` restent tels quels.\n\n- `game=` peut maintenant avoir des guillemets, donner `game_scarlett_master.exe` lui-même, ou un dossier qui contient `game\\`.\n- Le `.ini` peut être enregistré dans n'importe quel encodage du Bloc-notes (UTF-8 avec ou sans BOM, UTF-16), ou s'appeler `s21carloader.ini.txt` à cause d'une extension cachée ; `Game = ...` avec des espaces marche aussi.\n- Si le jeu n'est toujours pas trouvé, `mods\\s21carloader\\s21build_sortie.txt` liste chaque dossier essayé et pourquoi ce n'était pas le bon.\n- `s21build.exe` n'a plus besoin du runtime Visual C++ (VCRUNTIME140).\n- Rien d'autre ne change : avec les mêmes voitures, les patchs construits sont identiques octet pour octet à ceux de la 1.2. `s21carloader.dll` n'a pas changé."
+      }
+    }
+  ]
+}

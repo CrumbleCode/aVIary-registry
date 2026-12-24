@@ -1,0 +1,60 @@
+{
+  "schema": 1,
+  "id": "training-rate",
+  "name": "Training Rate",
+  "author": "huanyu-QAQ",
+  "homepage": "https://github.com/huanyu-QAQ/TrainingRate",
+  "license": "MIT",
+  "kind": "framework",
+  "category": [
+    "gameplay"
+  ],
+  "summary": {
+    "en": "Faster or slower progress for Strength, Cardio and Focus, and optionally no loss of Strength and Cardio.",
+    "nl": "Snellere of tragere vooruitgang voor Strength, Cardio en Focus, en naar keuze geen verlies van Strength en Cardio."
+  },
+  "description": {},
+  "how_to_use": {
+    "en": "Set the multipliers and no_decay in TrainingRate.ini.",
+    "nl": "Stel de vermenigvuldigers en no_decay in TrainingRate.ini in."
+  },
+  "images": [],
+  "claims": {
+    "files": [],
+    "hotkeys": []
+  },
+  "requires": [
+    {
+      "id": "vicehook"
+    }
+  ],
+  "conflicts": [],
+  "versions": [
+    {
+      "version": "1.2.2",
+      "released": "2026-12-20",
+      "asset": {
+        "url": "https://github.com/huanyu-QAQ/TrainingRate/releases/download/v1.2.2/TrainingRate-VODKA-native.zip",
+        "sha256": "962a974b787ba1a53cb676b3500abc4b32bc721ad5ead622ba2910e2c78158a3",
+        "size": 777846
+      },
+      "builds": {},
+      "install": [
+        {
+          "from": "TrainingRate.asi",
+          "to": "{mods}/"
+        },
+        {
+          "from": "TrainingRate.ini",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [
+        "{mods}/TrainingRate.ini"
+      ],
+      "changelog": {
+        "en": "TrainingRate v1.2.2 — GTA VI 1.0.2.1 · VODKA native mod\n\n中文\n训练属性获取倍率 + 力量/有氧不衰退开关。\n下载 TrainingRate-VODKA-native.zip 并解压，把解压出来的全部文件直接放进 VODKA 安装目录下的 mods 子文件夹（例如 D:\\vodka\\mods）。不是 VODKA 根目录（例如 D:\\vodka），也不要在 mods 里多套一层文件夹。放好后 mods 里应该直接能看到 TrainingRate.asi、TrainingRate.ini 和 ViceHook.dll。无需 VISE。仅支持 GTA VI Xbox Series 1.0.2.1，仅单人离线。配置与日志说明见压缩包内 README.txt。\n\nEnglish\nProgress multipliers for Strength, Cardio and Focus, plus an optional Strength/Cardio no-decay toggle.\nDownload TrainingRate-VODKA-native.zip and extract it. Put the extracted files directly into the mods subfolder inside your VODKA installation (for example D:\\vodka\\mods). Not the VODKA root folder (for example D:\\vodka), and do not add another subfolder inside mods. TrainingRate.asi, TrainingRate.ini and ViceHook.dll should be directly visible in mods. No VISE required. GTA VI Xbox Series 1.0.2.1 only; single-player offline only. See README.txt in the archive for configuration and log checks."
+      }
+    }
+  ]
+}

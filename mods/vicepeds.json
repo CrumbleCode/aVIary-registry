@@ -1,0 +1,61 @@
+{
+  "schema": 1,
+  "id": "vicepeds",
+  "name": "VicePeds",
+  "author": "FrosttysBots",
+  "homepage": "https://github.com/FrosttysBots/VicePeds",
+  "license": "MIT",
+  "kind": "mod",
+  "category": [
+    "characters"
+  ],
+  "summary": {
+    "en": "Turn into any of about 1,400 of the game's characters, or your own custom ones, with a live preview.",
+    "nl": "Verander in een van ongeveer 1.400 personages van het spel, of in je eigen personages, met een voorbeeld vooraf."
+  },
+  "description": {},
+  "how_to_use": {
+    "en": "Press F3 for the menu and pick a character. Your own models are made with the VicePeds Importer app from the mod's page.",
+    "nl": "Druk op F3 voor het menu en kies een personage. Eigen modellen maak je met de app VicePeds Importer van de pagina van de mod."
+  },
+  "images": [
+    "https://raw.githubusercontent.com/FrosttysBots/VicePeds/main/docs/images/Spiderman-Preview-Menu.png",
+    "https://raw.githubusercontent.com/FrosttysBots/VicePeds/main/docs/images/Spiderman-In-The-World.png",
+    "https://raw.githubusercontent.com/FrosttysBots/VicePeds/main/docs/images/importer-settings.jpg",
+    "https://raw.githubusercontent.com/FrosttysBots/VicePeds/main/docs/images/importer-start.jpg"
+  ],
+  "claims": {
+    "files": [],
+    "hotkeys": [
+      "F3"
+    ]
+  },
+  "requires": [
+    {
+      "id": "vicehook"
+    }
+  ],
+  "conflicts": [],
+  "versions": [
+    {
+      "version": "1.0.6",
+      "released": "2026-12-21",
+      "asset": {
+        "url": "https://github.com/FrosttysBots/VicePeds/releases/download/v1.0.6/VicePeds-Mod-1.0.6.zip",
+        "sha256": "9e2137afce0e76955024a2094b6d7ac74785e544989dea2881be4fa5b56ff1ec",
+        "size": 2518899
+      },
+      "builds": {},
+      "install": [
+        {
+          "from": "mods/**",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "## Fixed\n\n- **Switching characters as a custom character no longer crashes the game** (issue #6). While you're a custom character (Play as, or a Jason/Lucia pick that isn't built in yet), the character wheel is off. Hold the wheel button (E or Right on the keyboard, right on a controller's d-pad) and you go back to your own character first; the wheel then works as usual. In a vehicle, VicePeds asks you to get out first.\n- **Saves are safe while you're a custom character.** A save made as a custom character can load as the wrong lead, so the game's autosaves and story saves now wait: VicePeds takes you back to your own character, then the game saves (in a vehicle, once you get out). Needs ViceHook 0.9.1 or newer. Saves from the pause menu aren't held: go back to your own character before saving there.\n- **No swap starts while the game is saving**, and a Jason/Lucia pick that had to wait for a save comes back once the save is done.\n- **When the game switches you itself** (a mission start), VicePeds lets go of the character it had hidden: they're shown again, unless the game has put them away itself.\n- **Jason's and Lucia's own clothes no longer show over your character** (issue #4). VicePeds thought some of their clothes were worn by other characters too, and left them alone: Jason's white crew-neck T-shirt, a hoodie of Lucia's, and 30 more. They're hidden now like the rest of their clothes.\n\n## Downloads\n\n| File | What it is |\n| --- | --- |\n| **VicePeds-Mod-1.0.6.zip** | The mod, with the F3 menu. Everyone needs this one |\n| **VicePeds-Importer-1.0.6.zip** | The app that turns your own 3D models into characters |\n| SHA256SUMS.txt | To check that a download is complete |\n\n**Updating:** replace the files from both zips, then open the importer once. Jason and Lucia picks from the F3 menu are built again by themselves at the next start, which takes a minute or two longer. If you put a character in Jason's or Lucia's place with the importer, install it again.\n"
+      }
+    }
+  ]
+}

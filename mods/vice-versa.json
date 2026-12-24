@@ -30,7 +30,9 @@
     ]
   },
   "requires": [],
-  "conflicts": [],
+  "conflicts": [
+    "vice-real-phone"
+  ],
   "versions": [
     {
       "version": "1.0",
