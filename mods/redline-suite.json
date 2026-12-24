@@ -1,0 +1,67 @@
+{
+  "schema": 1,
+  "id": "redline-suite",
+  "name": "Redline",
+  "author": "ywsav",
+  "homepage": "https://github.com/ywsav/redline-suite",
+  "license": "All rights reserved; using it and linking to it is allowed",
+  "kind": "mod",
+  "category": [
+    "vehicles"
+  ],
+  "summary": {
+    "en": "Engine sounds built from real recordings, with turbo whistle, exhaust pops, flames and rev-matched downshifts.",
+    "nl": "Motorgeluiden op basis van echte opnames, met turbofluit, knallen uit de uitlaat, vlammen en tussengas bij terugschakelen."
+  },
+  "description": {},
+  "how_to_use": {
+    "en": "Drive a car: it works by itself. Fit the top exhaust for pops; flutter needs a turbo. Press Insert and open Redline to switch parts on or off.",
+    "nl": "Rij met een auto: het werkt vanzelf. Monteer de bovenste uitlaat voor knallen; flutter heeft een turbo nodig. Druk op Insert en open Redline om onderdelen aan of uit te zetten."
+  },
+  "images": [
+    "https://raw.githubusercontent.com/ywsav/redline-suite/main/images/9-real-numbers.jpg",
+    "https://raw.githubusercontent.com/ywsav/redline-suite/main/images/2-flames-side.jpg",
+    "https://raw.githubusercontent.com/ywsav/redline-suite/main/images/4-engine-bay.jpg",
+    "https://raw.githubusercontent.com/ywsav/redline-suite/main/images/6-g35.jpg"
+  ],
+  "claims": {
+    "files": [],
+    "hotkeys": [
+      "Insert"
+    ]
+  },
+  "requires": [
+    {
+      "id": "vise"
+    }
+  ],
+  "conflicts": [],
+  "versions": [
+    {
+      "version": "1.0.0",
+      "released": "2026-12-24",
+      "asset": {
+        "url": "https://github.com/ywsav/redline-suite/releases/download/v1.0.0/Redline-1.0.0.zip",
+        "sha256": "0669172f96959cd202fc5f83f1f650fc0557d5d1a85b93333edca8a2a7edef28",
+        "size": 439625233
+      },
+      "builds": {},
+      "install": [
+        {
+          "from": "plugins/**",
+          "to": "{exe}/plugins/"
+        },
+        {
+          "from": "scripts/**",
+          "to": "{exe}/scripts/"
+        }
+      ],
+      "keep_on_update": [
+        "{exe}/plugins/Spool.ini"
+      ],
+      "changelog": {
+        "en": "**Your build finally sounds like your build.**\r\n\r\nFirst stable release. Engine sound, turbo, supercharger, exhaust pops, flames and downshifts in one install, tuned against 1,000+ recordings of real vehicles and driven by the parts on your car.\r\n\r\n- 149 engine profiles, plus 8 electric and hybrid profiles\r\n- Pops, launch pops and flames that scale with your engine upgrade\r\n- Turbo spool, blow-off and flutter, plus supercharger whine\r\n- Rev-match blips on downshifts\r\n- A Redline menu with 17 switches (press Insert)\r\n\r\n## Install\r\n1. Download `Redline-1.0.0.zip` below. Not the source code files.\r\n2. Close the game and copy the `scripts` and `plugins` folders into your game runner's folder.\r\n3. Start the game and press **Insert**. If you see **Redline**, it worked.\r\n4. Fit the **top exhaust** on your car to unlock pops and flames.\r\n\r\nNeeds GTA VI 1.0.2.1 in offline story mode and VISE 0.9.x.\r\n\r\n## Join the Discord\r\nHelp, bug reports, car requests and updates: https://discord.gg/Pkmt8JjHfd\r\n\r\nSHA-256: `0669172f96959cd202fc5f83f1f650fc0557d5d1a85b93333edca8a2a7edef28`"
+      }
+    }
+  ]
+}

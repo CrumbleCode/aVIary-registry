@@ -1,0 +1,65 @@
+{
+  "schema": 1,
+  "id": "professional-lock",
+  "name": "Professional Lock",
+  "author": "Ghosty224",
+  "homepage": "https://github.com/Ghosty224/Professional-Lock",
+  "license": "MIT",
+  "kind": "mod",
+  "category": [
+    "gameplay"
+  ],
+  "summary": {
+    "en": "Keeps Jason and Lucia at Professional and hides the Criminal Profile pop-ups and their sound.",
+    "nl": "Houdt Jason en Lucia op Professional en verbergt de Criminal Profile-meldingen en hun geluid."
+  },
+  "description": {},
+  "how_to_use": {
+    "en": "Works by itself. Alt+F8 turns the event filter off or on for this session; the default is in ProfessionalLock.ini.",
+    "nl": "Werkt vanzelf. Alt+F8 zet de gebeurtenisfilter uit of aan voor deze sessie; de standaard staat in ProfessionalLock.ini."
+  },
+  "images": [
+    "https://raw.githubusercontent.com/Ghosty224/Professional-Lock/main/assets/criminal-profile.webp"
+  ],
+  "claims": {
+    "files": [],
+    "hotkeys": [
+      "Alt+F7",
+      "Alt+F8"
+    ]
+  },
+  "requires": [
+    {
+      "id": "vicehook"
+    }
+  ],
+  "conflicts": [],
+  "versions": [
+    {
+      "version": "1.0.1",
+      "released": "2026-12-23",
+      "asset": {
+        "url": "https://github.com/Ghosty224/Professional-Lock/releases/download/v1.0.1/ProfessionalLock-v1.0.1.zip",
+        "sha256": "6266b645c950df5e3604c1cb34da5004fd7897f9088bd9906456bcaa2ce83389",
+        "size": 58761
+      },
+      "builds": {},
+      "install": [
+        {
+          "from": "ProfessionalLock.asi",
+          "to": "{mods}/"
+        },
+        {
+          "from": "ProfessionalLock.ini",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [
+        "{mods}/ProfessionalLock.ini"
+      ],
+      "changelog": {
+        "en": "Professional Lock - Criminal Profile v1.0.1"
+      }
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "schema": 1,
+  "id": "vice-versa",
+  "name": "Vice-Versa",
+  "author": "elmariolo",
+  "homepage": "https://github.com/elmariolo/vice-versa",
+  "license": "GPL-3.0",
+  "kind": "mod",
+  "category": [
+    "gameplay"
+  ],
+  "summary": {
+    "en": "Your real Android phone in the game: notifications and calls as cards, and its screen on the in-game phone.",
+    "nl": "Je echte Android-telefoon in het spel: meldingen en oproepen als kaartjes, en het scherm op de telefoon in het spel."
+  },
+  "description": {},
+  "how_to_use": {
+    "en": "Press F11 to link your phone. Take out the game's phone and hold T to see your Android; Insert gives the mouse to your phone. The Android app is in the mod's folder (Vice-Versa.apk).",
+    "nl": "Druk op F11 om je telefoon te koppelen. Haal de telefoon in het spel boven en houd T ingedrukt om je Android te zien; Insert geeft de muis aan je telefoon. De Android-app staat in de map van de mod (Vice-Versa.apk)."
+  },
+  "images": [
+    "https://raw.githubusercontent.com/elmariolo/vice-versa/main/cover.png"
+  ],
+  "claims": {
+    "files": [],
+    "hotkeys": [
+      "F11",
+      "T",
+      "Insert"
+    ]
+  },
+  "requires": [],
+  "conflicts": [],
+  "versions": [
+    {
+      "version": "1.0",
+      "released": "2026-12-24",
+      "asset": {
+        "url": "https://github.com/elmariolo/vice-versa/releases/download/v1.0/Vice-Versa-v1.0.zip",
+        "sha256": "c4f8c4c937ac4e30e89dfc87bb456fddf31c2875ae3d9f47f34e692f7b171158",
+        "size": 2334205
+      },
+      "builds": {},
+      "install": [
+        {
+          "from": "mods/**",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [
+        "{mods}/Vice-Versa/Vice-Versa.ini"
+      ],
+      "changelog": {
+        "en": "**Vice-Versa 1.0**: the first release. Your real Android phone inside the game, and the game's phone inside your real Android phone.\r\n\r\nBased on [vice-real-phone](https://github.com/bwcon/vice-real-phone) by **bwcon**. Thank you, bwcon!\r\n\r\n### Features\r\n- Notifications of your real Android phone in the game\r\n- See and use your real phone in the game\r\n- **NEW:** see and use the game's phone on your real Android phone\r\n- **NEW:** get the game's calls and notifications on your real Android phone\r\n- No ReShade required: one DLL loaded by the game runner\r\n- In-game menu (F11) to link your phone: QR code, pairing code or USB\r\n- No complicated connections, no firewall ports: everything goes through adb\r\n\r\n### Install\r\n1. Download `Vice-Versa-v1.0.zip` below.\r\n2. Copy its `mods` folder into your game runner's folder (`mods\\Vice-Versa.dll` and `mods\\Vice-Versa\\`).\r\n3. Start the game and press **F11** to link your phone. Vice-Versa installs its app on your phone by itself.\r\n\r\nNeeds Android 11 or later. See the [README](https://github.com/elmariolo/vice-versa#readme) for the details.\r\n\r\nLicensed under GPL-3.0.\r\n"
+      }
+    }
+  ]
+}

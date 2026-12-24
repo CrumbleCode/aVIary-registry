@@ -614,5 +614,13 @@
   {
     "repo": "JaxeMaster/Jaxe",
     "reason": "a runner, compatibility layer or fork of one: aVIary never lists or bundles runners (it is supported as a build in builds.json)"
+  },
+  {
+    "repo": "wildhalfling22/gta6-mod-manager",
+    "reason": "a mod manager, not a mod"
+  },
+  {
+    "repo": "RaulKong878/gta6-real-car-logos-pengvin",
+    "reason": "Linux-only port for PengVIn; aVIary runs on Windows"
   }
 ]

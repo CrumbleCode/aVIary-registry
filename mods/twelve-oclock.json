@@ -1,0 +1,58 @@
+{
+  "schema": 1,
+  "id": "twelve-oclock",
+  "name": "Twelve O'Clock",
+  "author": "ywsav",
+  "homepage": "https://github.com/ywsav/twelve-oclock",
+  "license": "All rights reserved; using it and linking to it is allowed",
+  "kind": "mod",
+  "category": [
+    "vehicles"
+  ],
+  "summary": {
+    "en": "Slow, controlled wheelies on motorbikes, up to 12 o'clock, that you can steer.",
+    "nl": "Trage, gecontroleerde wheelies op motoren, tot 12 uur, die je kunt sturen."
+  },
+  "description": {},
+  "how_to_use": {
+    "en": "On a bike pull the left stick back and press RT (keyboard: W + Ctrl). How far back sets the height. F12 opens the settings.",
+    "nl": "Trek op een motor de linkerstick naar achter en druk op RT (toetsenbord: W + Ctrl). Hoe ver je trekt bepaalt de hoogte. F12 opent de instellingen."
+  },
+  "images": [
+    "https://raw.githubusercontent.com/ywsav/twelve-oclock/main/docs/img/crew-1.jpg"
+  ],
+  "claims": {
+    "files": [],
+    "hotkeys": [
+      "F12"
+    ]
+  },
+  "requires": [
+    {
+      "id": "vise"
+    }
+  ],
+  "conflicts": [],
+  "versions": [
+    {
+      "version": "1.1.0",
+      "released": "2026-12-24",
+      "asset": {
+        "url": "https://github.com/ywsav/twelve-oclock/releases/download/v1.1.0/Twelve-OClock-1.1.0.zip",
+        "sha256": "5e8c94bb87db76670ae2a2af85b3de49ea643836b2cb91d8923415b481acbe46",
+        "size": 39324
+      },
+      "builds": {},
+      "install": [
+        {
+          "from": "scripts/**",
+          "to": "{exe}/scripts/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "**Slow, controlled wheelies for GTA VI story mode, all the way up.**\r\n\r\n- Lift the front from about 2 mph and hold it up to about 78°\r\n- Steer while you're up\r\n- Hold the horn and flick the stick for a quick swerve\r\n- Let go of the stick and the gas and it drops like a real bike\r\n- Call a crew of up to six, who follow you and wheelie along. Nobody loads until you do\r\n- Bring your partner: Jason or Lucia rides next to you on the same bike as yours when they're with you or close by. Only when the story has them free, never during missions\r\n- They ride their own bike or sit on the back of yours, and you can swap mid-ride. On their own bike, you can switch between them mid-ride and the crew stays with you\r\n- Tune it in the game: press F12, or on a bike hold D-pad down, then tap LB / L1\r\n\r\n**On a controller, hold the D-pad first, then tap LB / L1.** On a bike:\r\n\r\n- **Settings:** hold D-pad down, tap LB / L1\r\n- **Call the crew or send them home:** hold D-pad right, tap LB / L1\r\n\r\nOther mods, such as Leonida and drug dealing mods, use the same buttons with LB / L1 first. That order sets off theirs, and this mod won't react.\r\n\r\n**Best played with adaptive triggers.** It was tuned with every trigger effect turned on.\r\n\r\n**To install,** merge the `scripts` folder from the zip with the one beside `vise.ini`. You need game build 1.0.2.1 and [VISE](https://github.com/letilav0/VISE) (tested on 0.9.8). Don't run it with another wheelie mod, such as Better Wheels.\r\n\r\n**Tested in the game** on the Sanchez and quads with a controller. Street bikes, BMXs and keyboard controls haven't been tried in the game yet, so please [say how they feel](https://github.com/ywsav/twelve-oclock/issues).\r\n"
+      }
+    }
+  ]
+}

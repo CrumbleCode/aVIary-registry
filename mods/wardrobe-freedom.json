@@ -1,0 +1,59 @@
+{
+  "schema": 1,
+  "id": "wardrobe-freedom",
+  "name": "Wardrobe Freedom",
+  "author": "RazerCodes",
+  "homepage": "https://github.com/RazerCodes/WardrobeFreedom",
+  "license": "MIT",
+  "kind": "mod",
+  "category": [
+    "characters"
+  ],
+  "summary": {
+    "en": "Take off the upper or lower clothing in the safehouse wardrobe.",
+    "nl": "Doe de kleding boven of onder uit in de kleerkast van het safehouse."
+  },
+  "description": {},
+  "how_to_use": {
+    "en": "Open a safehouse wardrobe. U takes the upper clothing off or on, O the lower (pad: L3 and R3). Not together with Leonida Extras, which has this built in.",
+    "nl": "Open een kleerkast in een safehouse. U doet de kleding boven uit of aan, O die onder (pad: L3 en R3). Niet samen met Leonida Extras, die dit al heeft."
+  },
+  "images": [
+    "https://raw.githubusercontent.com/RazerCodes/WardrobeFreedom/main/assets/Wardrobe-Freedom-Cover.png"
+  ],
+  "claims": {
+    "files": [],
+    "hotkeys": [
+      "U",
+      "O"
+    ]
+  },
+  "requires": [
+    {
+      "id": "vise"
+    }
+  ],
+  "conflicts": [],
+  "versions": [
+    {
+      "version": "1.1.0",
+      "released": "2026-12-23",
+      "asset": {
+        "url": "https://github.com/RazerCodes/WardrobeFreedom/releases/download/v1.1.0/WardrobeFreedom-1.1.0.zip",
+        "sha256": "3cc70cf33bfd702244e3f7df96d1019289b0ef3485f29873fd15bfb6b175ff22",
+        "size": 140844
+      },
+      "builds": {},
+      "install": [
+        {
+          "from": "WardrobeFreedom.asi",
+          "to": "{exe}/plugins/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "Wardrobe Freedom 1.1.0 adds keyboard controls to the original GTA VI Story Mode wardrobe. Press **U** to toggle upper clothing and **O** for lower clothing. **L3** and **R3** continue to work. The native wardrobe footer switches its hints between keyboard and controller. The original Rename action retains priority.\n\nThe gameplay code was tested in the original wardrobe on Better Larp as RC6. Version 1.1.0 changes the plugin version metadata and passes all four offline tests.\n\nRequires Windows x64, GTA VI Story Mode 1.0.2.1, and VISE 0.9.8 or a compatible VISE ABI 1.10 host. Extract the ASI into the runner's VISE plugin folder. MIT licensed."
+      }
+    }
+  ]
+}

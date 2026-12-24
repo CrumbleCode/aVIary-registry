@@ -1,0 +1,61 @@
+{
+  "schema": 1,
+  "id": "free-radio-fm",
+  "name": "Free Radio FM",
+  "author": "corgan2222",
+  "homepage": "https://github.com/corgan2222/pc-free-radio-fm",
+  "license": "GPL-3.0",
+  "kind": "mod",
+  "category": [
+    "music"
+  ],
+  "summary": {
+    "en": "Your own music on the game's radio: SoundCloud, internet radio, MP3, NAS, Jellyfin and DLNA, with a web page and a phone menu.",
+    "nl": "Je eigen muziek op de radio van het spel: SoundCloud, internetradio, MP3, NAS, Jellyfin en DLNA, met een webpagina en een menu op de telefoon."
+  },
+  "description": {},
+  "how_to_use": {
+    "en": "Start the game and press Home: the menu tells you how to add your first music.",
+    "nl": "Start het spel en druk op Home: het menu legt uit hoe je je eerste muziek toevoegt."
+  },
+  "images": [
+    "https://raw.githubusercontent.com/corgan2222/pc-free-radio-fm/main/docs/img/trailer.webp",
+    "https://raw.githubusercontent.com/corgan2222/pc-free-radio-fm/main/docs/img/phone-browse.jpg",
+    "https://raw.githubusercontent.com/corgan2222/pc-free-radio-fm/main/docs/img/phone-stations-worldwide.jpg",
+    "https://raw.githubusercontent.com/corgan2222/pc-free-radio-fm/main/docs/img/overlay.jpg"
+  ],
+  "claims": {
+    "files": [],
+    "hotkeys": [
+      "Home"
+    ]
+  },
+  "requires": [
+    {
+      "id": "vise"
+    }
+  ],
+  "conflicts": [],
+  "versions": [
+    {
+      "version": "0.87",
+      "released": "2026-12-24",
+      "asset": {
+        "url": "https://github.com/corgan2222/pc-free-radio-fm/releases/download/v0.87/FreeRadioFM-0.87.zip",
+        "sha256": "bc11ecbcfd25810e7e3f54b85ebf227bbdac57ed73c4d71f548dc8d37220cb42",
+        "size": 1246451
+      },
+      "builds": {},
+      "install": [
+        {
+          "from": "plugins/**",
+          "to": "{exe}/plugins/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "![Free Radio FM for PC](https://raw.githubusercontent.com/corgan2222/pc-free-radio-fm/v0.87/docs/img/trailer.webp)\n\nThe first release for the PC: my PS5 mod [PS5-Free-Radio-FM](https://github.com/corgan2222/PS5-Free-Radio-FM), ported as a plugin for the VISE loader.\n\n## What it does\n\n- Adds a station of its own to the radio wheel, with the track and its picture. On foot the music keeps playing.\n- Has a menu on the phone in the game, or at the edge of the picture with one key.\n- Plays SoundCloud, internet radio, the stations of the older GTA games, your MP3 files, network shares, Jellyfin and DLNA.\n- Search across all sources, a queue, similar tracks, and sound settings for bass, speed, reverb and fading.\n- Has a web page to set everything up, on the PC or on your own phone.\n\n## Install\n\nYou need [VISE](https://github.com/letilav0/VISE) and GTA VI build 1.0.2.1. Close the game and extract the ZIP into the folder of your runner, the one that contains `vise_core.dll`. **Home** opens the menu in the game. The [README](https://github.com/corgan2222/pc-free-radio-fm#installation) shows every step.\n"
+      }
+    }
+  ]
+}

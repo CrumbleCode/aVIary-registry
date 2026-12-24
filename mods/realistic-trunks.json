@@ -1,0 +1,63 @@
+{
+  "schema": 1,
+  "id": "realistic-trunks",
+  "name": "Realistic Trunks",
+  "author": "Tokochev23",
+  "homepage": "https://github.com/Tokochev23/realistic-trunks",
+  "license": "MIT",
+  "kind": "mod",
+  "category": [
+    "vehicles"
+  ],
+  "summary": {
+    "en": "Trunk space for 178 vehicles, based on their real-life cargo space.",
+    "nl": "Kofferbakruimte voor 178 voertuigen, op basis van hun echte laadruimte."
+  },
+  "description": {},
+  "how_to_use": {
+    "en": "Works by itself. Change the numbers in RealisticTrunks.ini next to the plugin.",
+    "nl": "Werkt vanzelf. Pas de getallen aan in RealisticTrunks.ini naast de plugin."
+  },
+  "images": [
+    "https://raw.githubusercontent.com/Tokochev23/realistic-trunks/main/cover.jpg"
+  ],
+  "claims": {
+    "files": [],
+    "hotkeys": []
+  },
+  "requires": [
+    {
+      "id": "vicehook",
+      "min": "0.31.0"
+    }
+  ],
+  "conflicts": [],
+  "versions": [
+    {
+      "version": "1.0.0",
+      "released": "2026-12-24",
+      "asset": {
+        "url": "https://github.com/Tokochev23/realistic-trunks/releases/download/v1.0.0/RealisticTrunks-1.0.0-overshee.zip",
+        "sha256": "ab10b16a76359e72f661c70aceb4c223ec745adf2b1003ac78fd9318a057a1cb",
+        "size": 811596
+      },
+      "builds": {},
+      "install": [
+        {
+          "from": "game/RealisticTrunks.asi",
+          "to": "{mods}/"
+        },
+        {
+          "from": "game/RealisticTrunks.ini",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [
+        "{mods}/RealisticTrunks.ini"
+      ],
+      "changelog": {
+        "en": "First release. 178 vehicles get their own trunk capacity, up to 25 stash bags.\n\nRequires game build 1.0.2.1 and [ViceHook](https://github.com/0x000NULL/vicehook/releases) 0.31.0 or newer.\n\n- `RealisticTrunks.asi` for manual installs or launchers. Put it in the same folder as `ViceHook.dll`.\n- `RealisticTrunks-1.0.0-vicehook.zip` for ViceHook's installer. Drop it on `install.bat`.\n- `RealisticTrunks-1.0.0-overshee.zip` for Overshee.\n\nBack up your save first. Take the extra bags out of your vehicles and save before disabling or removing the mod, or you risk losing anything over the vanilla limit.\n"
+      }
+    }
+  ]
+}
