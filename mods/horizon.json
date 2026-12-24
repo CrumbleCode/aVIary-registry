@@ -47,6 +47,26 @@
       "changelog": {
         "en": "GTA VI (1.0.2.1) vehicle tuning menu. See the [README](https://github.com/RoCk3T-L/horizon#readme) for install steps, controls and building.\n\n**In this release**\n- Live tuning for engine, drivetrain, tyres, suspension, brakes and gearing\n- Tyre width and ride height use the game's own mod items, ordered by the size they measured: narrower to wider, lower to higher, with stock fixed as the first entry\n- A ride height change re-seats the car on the ground right away, so the body and wheels line up without driving\n- Menu in seven languages\n"
       }
+    },
+    {
+      "version": "1.0.1",
+      "released": "2026-12-23",
+      "asset": {
+        "url": "https://github.com/RoCk3T-L/horizon/releases/download/v1.0.1/Horizon.asi",
+        "sha256": "7d3d9738e8a147d329fa2886bd068abd11a2770db6cfc5812dd99f55a181f813",
+        "size": 5854208
+      },
+      "builds": {},
+      "install": [
+        {
+          "from": "Horizon.asi",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "GTA VI (1.0.2.1) vehicle tuning menu. See the [README](https://github.com/RoCk3T-L/horizon#readme) for install steps, controls and building.\n\n**In this release**\n- Tyre grip split into front and rear rows\n- Damping split into per-axle bump and rebound rows\n- Wheel width split into front and rear rows, ordered by the size they measured\n- Added roll stiffness and suspension stiffness rows\n- Downforce and drag moved into a new Aero section\n- Drive preset shows custom values when they no longer match a preset\n- Anti-roll row removed while its base values are under investigation"
+      }
     }
   ]
 }

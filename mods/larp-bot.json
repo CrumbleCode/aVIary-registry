@@ -229,6 +229,53 @@
       "changelog": {
         "en": "**This is the beta, and it is the one to try.** It has the newest things; the last stable version is still [1.2.0](https://github.com/YeokiNoewChi/larp-bot/releases/tag/v1.2.0), the one that has been played most. This beta replaces 1.5.4 beta.\n\nUnzip into VISE's `scripts` folder. You get `tracker_hack.luau` (Larp Bot 1.6.0 beta), the optional `larp_ram_addon.luau` (Larp RAM Addon 0.49), the optional `living_weather.luau`, the `tracker_hack` folder with its pictures, and a `lib` folder. Game build 1.0.2.1, single-player, VISE 0.6.2.\n\n**The `lib` folder is now needed.** Its files go into VISE's `scripts/lib`. If you update only `tracker_hack.luau`, the app will not load.\n\n**New since 1.5.4 bet"
       }
+    },
+    {
+      "version": "1.8.2",
+      "released": "2026-12-24",
+      "asset": {
+        "url": "https://github.com/YeokiNoewChi/larp-bot/releases/download/v1.8.2/larp-bot-v1.8.2.zip",
+        "sha256": "647aea8a62c39038c06b0d83797a9d1bd5f1554a61e92be4e16aa14cc6bcee6e",
+        "size": 382232
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "tracker_hack.luau",
+          "to": "{exe}/scripts/"
+        },
+        {
+          "from": "larp_ram_addon.luau",
+          "to": "{exe}/scripts/"
+        },
+        {
+          "from": "living_weather.luau",
+          "to": "{exe}/scripts/"
+        },
+        {
+          "from": "tracker_hack/**",
+          "to": "{exe}/scripts/tracker_hack/"
+        },
+        {
+          "from": "lib/**",
+          "to": "{exe}/scripts/lib/"
+        },
+        {
+          "from": "exchange_hud.luau",
+          "to": "{exe}/scripts/"
+        },
+        {
+          "from": "exchange_hud/**",
+          "to": "{exe}/scripts/exchange_hud/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "This is the main release now and the one to install. It replaces 1.8.1 and has everything it had.\n\n**Works with VISE 0.9.8 now**, and still works on 0.6.2.\n\n- **BuckMe the proper way.** On VISE 0.9.7 and newer, `./takeover` moves money with the game's own bank transactions and asks the game for your BuckMe limit. BuckMe fills to exactly your limit and the rest stays in the exchange.\n- **The bot's money row looks like the game's.** It has its own digits now, drawn for this mod, the same size and spacing as BuckMe and cash. Before, most people saw a thinner stand-in font.\n- **The row stays in its place.** With a weapon out, or with wanted stars up, the game moves BuckMe and cash down. The bot'"
+      }
     }
   ]
 }

@@ -255,6 +255,30 @@
       "changelog": {
         "en": "**修复 DirectComposition 透明覆盖层在部分 Windows 11 24H2 / NVIDIA 环境下出现白色块与整屏泛白的问题，并新增可热切换的兼容渲染后端（#11）。** 移除 `WS_EX_NOREDIRECTIONBITMAP` 窗口上非法的 `SetLayeredWindowAttributes` 调用；修复三处 `IDCompositionSurface::BeginDraw` 缺失 `PushAxisAlignedClip` 导致的共享图集越界清屏；改为按目标窗口所在显示器匹配 `IDXGIAdapter1` 创建 D3D11 设备（避免双显卡笔记本跨卡合成），并在 SDR 模式下显式声明 `DXGI_COLOR_SPACE_RGB_FULL_G22_NONE_P709` 以规避自动颜色管理（ACM）导致的画面泛白。同时在 `LeonidaSub.toml` 的 `[render]` 新增 `backend` 选项（支持 `\"dcomp\"`、`\"single_swapchain\"`、`\"layered\"`，保存即热切换无需重启游戏），其中 `\"layered\"` 走经典 Win32 `UpdateLayeredWindow` 路径，彻底绕开 DirectComposition 与 DWM MPO/Flip 管线。\n\n**Fixes white blocks and washed-out transparent overlays under Windows 11 24H2 / NVIDIA environments and adds hot-swa"
       }
+    },
+    {
+      "version": "0.2.9",
+      "released": "2026-12-23",
+      "asset": {
+        "url": "https://github.com/Rakanrkk/LeonidaSub/releases/download/v0.2.9/LeonidaSub-windows-x64.zip",
+        "sha256": "72112e8761ae9a1287f597d44ed9355e3f3ad05641cf84e2d4171e16dc626cf5",
+        "size": 3904853
+      },
+      "builds": {
+        "larpcity": "untested"
+      },
+      "install": [
+        {
+          "from": "LeonidaSub.asi",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [
+        "{mods}/LeonidaSub.toml"
+      ],
+      "changelog": {
+        "en": "**警频自动可听性判断、单发警员回复与附近执勤警员字幕补齐，以及 5 页全量游戏内设置面板（#13）。**\n- **警频接收端可听性判断（默认 `caption_trigger = \"auto\"`）**：直接核验游戏警频车辆/行人接收器归属、玩家所乘车辆与监听距离，无星身处安全屋或安静街道听不见警频时自动保持静默；无星坐进警车或走近可听范围的警车/警员时自动出字幕（支持半句中途接上、离开即隐藏）；通缉及闪星逃脱阶段全量保底不漏。可选 `auto`、`wanted_only`、`always`，并完整兼容旧版 `show_ambient_captions` 配置。\n- **修复警频单发语音漏扫与误报（#13）**：移除对紧邻扫描器的共享全局语音实体（`+0x55C0`）的直接扫描，避免街头路人环境语音进入警频路径或误报 `[M3_MISS]`；改为安全读取游戏警频单发登记表（`g_PoliceScanner + 0x53A8`，记为 `via=OneShot`），放行警员无线电回复并结合容器、声优与录音时长精准消歧。\n- **补齐附近执勤警员头顶字幕**：附近角色语音在 NPC 闲聊库未命中时安全回退查警员字幕库，按活动语音实例与警频严格去重，避免同一台词重复显示。\n- **5 页全量游戏内设置面板（按 `\\` 打开）**：由 3 页扩展为「字幕 / 样式 / 警务 / 高级 / 快捷键」5 页共 39 项，纳入警频触发模式、战术板/事件横幅/保留情报/锚点位置与时效、渲染后端热切换（`dcomp`/`single_swapchain`/`layered`）、失焦隐藏、路人视线与"
+      }
     }
   ]
 }

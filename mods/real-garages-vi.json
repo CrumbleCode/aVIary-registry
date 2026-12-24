@@ -133,6 +133,52 @@
       "changelog": {
         "en": "0.17.1: Lights on at Rafi's\n\nRafi's shop now looks and works more like the game's own, and his menu always shows up.\n\n- The camera moves to whatever part you're browsing\n- Rev the engine while you're looking at engine and transmission parts, with the hood open where there is one\n- Browsing lights turns it to night with your lights on, roof lights included, so you can see tints and colors\n- Hold B to leave from any page\n- The menu uses the game's own font and button icons\n- Visits before daylight are lit\n- Fixed: Rafi's shop opening with no menu and no way out, with VISE 0.9.0 or later, frame generation on and no plugin like Kerosene\n- Fixed: a visit to Rafi could cost you gains in the fitnes"
       }
+    },
+    {
+      "version": "0.17.2",
+      "released": "2026-12-23",
+      "asset": {
+        "url": "https://github.com/korpsicle/real-garages-vi/releases/download/v0.17.2/real-garages-vi-0.17.2.zip",
+        "sha256": "4e2a7e83b6c44828654c0776781248862ae8c387887ad842d30b737b12a96c2a",
+        "size": 1450485
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "plugins/*.asi",
+          "to": "{exe}/plugins/"
+        },
+        {
+          "from": "plugins/real-garages-vi.ini",
+          "to": "{exe}/plugins/"
+        },
+        {
+          "from": "plugins/rgvi-phone/rgvi-phone-host.exe",
+          "to": "{exe}/plugins/rgvi-phone/",
+          "program": true
+        },
+        {
+          "from": "scripts/*.luau",
+          "to": "{exe}/scripts/"
+        },
+        {
+          "from": "scripts/lib/**",
+          "to": "{exe}/scripts/lib/"
+        },
+        {
+          "from": "scripts/real_garages_phone/**",
+          "to": "{exe}/scripts/real_garages_phone/"
+        }
+      ],
+      "keep_on_update": [
+        "{exe}/plugins/real-garages-vi.ini"
+      ],
+      "changelog": {
+        "en": "0.17.2: Back on its wheels\n\nA small fix for vehicles that Sunshine moves for you.\n\n- If the Sunshine app can't start, a notice now says why: VISE is out of date, or files are missing\n- Fixed: a vehicle that was delivered, sent home or put back stayed frozen in place until you got in\n- Fixed: boats weren't anchored after being moved\n\nUpdating: close the game, then copy both the scripts and plugins folders over the old ones. If you've changed real-garages-vi.ini, keep your own.\n"
+      }
     }
   ]
 }

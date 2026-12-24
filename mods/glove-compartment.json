@@ -91,6 +91,28 @@
       "changelog": {
         "en": "**Gloves** is now part of the game’s own wardrobe menu. Pick from nine types, then browse the tiles while your character tries each pair on.\n\n**To update:** Close the game and delete `Gloves.asi` and the `GlovesUI` folder from your mods folder, then copy in `Gloves.dll`. Keep `Gloves.ini`, which holds your saved choices. If you use Too Much Baggage, update it to 2.0 at the same time.\n\n- **Wear** saves your choice for the outfit and **Remove** clears it. A check and the “Wearing” label show what you saved.\n- Fixed the row being skipped or impossible to highlight, and Watches opening in its place.\n- The row now uses the game’s own controls. Older versions read your controller separately, which"
       }
+    },
+    {
+      "version": "2.0.3",
+      "released": "2026-12-23",
+      "asset": {
+        "url": "https://github.com/sjackp/glove-compartment/releases/download/v2.0.3/Glove-Compartment-v2.0.3.zip",
+        "sha256": "2c184541a129deeffc4a947dc787861a0ee82750a9563bbb1a008b0ccf9a3f0b",
+        "size": 190069
+      },
+      "builds": {},
+      "install": [
+        {
+          "from": "Gloves.dll",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [
+        "{mods}/Gloves.ini"
+      ],
+      "changelog": {
+        "en": "- Fixed **Gloves** missing from the wardrobe when Leonida Outfitters is installed.\n- If **Gloves** still can't be added, `Gloves.log` now says why.\n\n**To update from 2.0, 2.0.1 or 2.0.2:** Close the game and replace `Gloves.dll`. Keep `Gloves.ini`, which holds your saved choices. If you use Too Much Baggage with Leonida Outfitters, update it to 2.0.3 too. Coming from 1.2.5 or older? Follow the steps under v2.0.\n\n**Tested on:** I tested 2.0.3 with Leonida Outfitters 2.1.0: its Wardrobe Studio version on Vodka 0.9.0 and its Immersive version on larp-more-better 0.8.1. LarpCity v1.4-rc.2 was last tested with 2.0.2. The Immersive + Pause Menu version of Leonida Outfitters hasn't been tested.\n"
+      }
     }
   ]
 }

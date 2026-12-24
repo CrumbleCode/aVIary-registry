@@ -156,7 +156,8 @@
       "keep_on_update": [],
       "changelog": {
         "en": "## Highlights\n\n- **Button Icons** — See available actions as PlayStation symbols or Xbox and Nintendo letters. **Auto** follows the last controller used. Choose **PC**, **PlayStation** or **Xbox** under **Settings > Appearance > Button Icons** to override it. Victrix Pro BFG Reloaded now supports PS5 mode alongside PS4 mode.\n- **Menu** — Clearer labels, group dividers, separate **Population** and **Chaos** pages, and a logo that matches your theme. Short pages fit up to 15 rows. Long lists scroll near the edges and remember your place when you go back. Each D-pad press moves one step.\n- **Favourites** — Pin up to 32 actions, pages and saved slots with **Q** or **X / Square**. Reorder them wi"
-      }
+      },
+      "available": false
     },
     {
       "version": "0.1.2",
@@ -231,6 +232,31 @@
       "keep_on_update": [],
       "changelog": {
         "en": "## Highlights\r\n\r\n### New in 0.2.1\r\n\r\n- **ESP classification** — Bodyguards now highlight as allies, armed NPCs stand out from unarmed bystanders, wrecked vehicles are marked distinctly from drivable ones, and the ped selected in **NPC Inspector** gets a mint highlight and overhead marker.\r\n- **ESP readability** — Distant and dead targets fade smoothly behind nearby threats so close dangers stay on top. Label pills avoid overlapping one another, relocate important callouts above their box when crowded, and combine vehicle names, status and distance onto a single cleaner pill.\r\n- **ESP loot and beacons** — Loot detection now uses the embedded world catalog with cleaner filtering to cut down fa"
+      }
+    },
+    {
+      "version": "0.2.3",
+      "released": "2026-12-23",
+      "asset": {
+        "url": "https://github.com/mikakod/MKTrainerVI/releases/download/v0.2.3/MKTrainerV0.2.3.zip",
+        "sha256": "50a883906f085bd921ca57cb01ba30210e0ac2da3f594e758dfb0fe0978ac28d",
+        "size": 6006267
+      },
+      "builds": {
+        "darner": "untested",
+        "larpcity": "untested",
+        "victory": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "mktrainervi.dll",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "## Highlights\r\n\r\n### New in 0.2.3\r\n\r\n- **Fitness & Stats** — Training records load again, and Strength, Cardio and Focus edits apply.\r\n- **Focus** — Level 4 now lasts longer than level 1, and later edits stay in step.\r\n\r\n## Fixes\r\n\r\n- **Fitness & Stats** — Training records load again, and Strength, Cardio and Focus edits apply.\r\n- **Focus** — Saves from the earlier Focus edits can keep a short bar until you reload one from before those edits. After that, later Focus changes stay in step.\r\n\r\n## Download\r\n\r\nChoose the `.zip` for guided setup or the standalone `.dll` for manual installation.\r\n\r\n### SHA-256 checksums\r\n\r\n```text\r\n50a883906f085bd921ca57cb01ba30210e0ac2da3f594e758dfb0fe0978ac28d  M"
       }
     }
   ]

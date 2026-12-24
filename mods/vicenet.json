@@ -351,6 +351,38 @@
       "changelog": {
         "en": "# ViceNet changelog\r\n\r\n## 2.2.3\r\n\r\n- **Guns change hands for real** (pull request #85, by shyncf-source).\r\n  - **You give a gun:** it leaves your inventory, and the NPC gets the same model with the same parts and colours. They're told what's on it, but only the parts the game confirmed. You can name a gun you've put away (\"take this Kozlov\"); if you don't have the gun you named, nothing is taken.\r\n  - **An NPC gives you a gun:** it goes into your inventory instead of dropping at your feet. If that fails, they keep it and know they still have it.\r\n  - **Parts come back:** they're kept per person (`given_parts.json`), so a persistent NPC gets them back when they return.\r\n  - **Give All Gun:** "
       }
+    },
+    {
+      "version": "2.2.25",
+      "released": "2026-12-23",
+      "asset": {
+        "url": "https://github.com/trevaun23/ViceNET/releases/download/2.2.25/ViceNet-2.2.25-vise.zip",
+        "sha256": "3efb463ad2e6ca2d5382d32774e335a59c7e3a54784a865db058bebad77431f6",
+        "size": 14701157
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "ViceNet-2.2.25-vise/bin/plugins/ViceNet.asi",
+          "to": "{exe}/plugins/"
+        },
+        {
+          "from": "ViceNet-2.2.25-vise/bin/plugins/ViceNet/**",
+          "to": "{exe}/plugins/ViceNet/",
+          "program": true
+        },
+        {
+          "from": "ViceNet-2.2.25-vise/bin/scripts/lib/vicenet_phone_screen.luau",
+          "to": "{exe}/scripts/lib/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "**ViceNET 2.2.25 - Dynamic Missions, Companion Interactions & Living Businesses**\r\n\r\nThis release consolidates the major features, improvements and fixes introduced between 2.2.4 and 2.2.25.\r\n\r\n**Companion Interactions MADE BY @shyncf-source **\r\n\r\n- New companion interaction menu with item handovers, holding hands and additional animations alongside Greet and Taunt.\r\n- Added support for 40 additional weapon names and expanded food and drink recognition.\r\n- Companions navigate obstacles, walk around obstructions and vault low barriers.\r\n- Companions holding hands maintain physical contact while navigating.\r\n- Improved companion transportation, task management and dismissal behaviour.\r\n- Compa"
+      }
     }
   ]
 }

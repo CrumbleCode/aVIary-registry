@@ -114,6 +114,34 @@
       "changelog": {
         "en": "## 📥 Download\r\n\r\n**Players: Download `VanIty-v0.4.0.zip` from the Assets section below.**\r\n\r\nDo not download the Source code archives. Those are intended for developers only.\r\n\r\n## ✨ What's New\r\n\r\n- All 50 US states with 51 realistic license plate designs.\r\n- Massachusetts Standard and 250th Anniversary plates.\r\n- Native lettering with Auto, Dark and White color options.\r\n- Automatic restoration of saved plates, including parked vehicles.\r\n- Improved state and plate design selection.\r\n- Keyboard navigation and smooth mouse-wheel scrolling.\r\n- Updated VanIty branding.\r\n- Performance optimizations to minimize FPS impact.\r\n- Existing saved plates and settings preserved.\r\n\r\n## 🎮 Controls\r\n\r\n| Ke"
       }
+    },
+    {
+      "version": "0.4.2",
+      "released": "2026-12-23",
+      "asset": {
+        "url": "https://github.com/properrrr/VanIty/releases/download/v0.4.2/VanIty-v0.4.2.zip",
+        "sha256": "bca8d4a79236cbcf1ff83e267b7bf2e8fc9a4ffc4b8c5809401d736433e17554",
+        "size": 6938847
+      },
+      "builds": {
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "plugins/VanIty.asi",
+          "to": "{exe}/plugins/"
+        },
+        {
+          "from": "plugins/VanIty/**",
+          "to": "{exe}/plugins/VanIty/"
+        }
+      ],
+      "keep_on_update": [
+        "{exe}/plugins/VanIty.ini"
+      ],
+      "changelog": {
+        "en": "## VanIty v0.4.2 – Plate Lettering Fix\r\n\r\n### 🛠️ Bug Fixes\r\n\r\n- Fixed an issue where certain vanilla license plate styles would prevent custom lettering colors from applying correctly.\r\n- Fixed white lettering remaining visible on custom plates that require dark lettering.\r\n- Expanded lettering compatibility to cover 17 additional vanilla plate variants.\r\n- Improved consistency across Auto, Dark and White lettering modes.\r\n\r\nPlayers no longer need to visit a mod shop and change their original license plate style to correct lettering colors.\r\n\r\n### 📦 Installation\r\n\r\nExtract the contents of the ZIP into your VODKA root directory, merging the included `plugins` folder.\r\n\r\n**Updating from v0.4.0"
+      }
     }
   ]
 }

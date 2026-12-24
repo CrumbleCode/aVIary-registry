@@ -176,6 +176,28 @@
       "changelog": {
         "en": "### What's New in v1.5.0\n\n- **Full `larp-more-better` (LMB `0.8.1+`) Support:**\n  - Whitelisted LMB `0.8+` `space4` static-view SRV/UAV descriptor tables and `space2` promoted CBVs in `on_create_pipeline_layout`, with exact D3D12 root-signature DWORD accounting (0 DW for static samplers, 1 DW for descriptor tables, 2 DW for Root CBVs).\n  - Added ABI-independent DXIL variant detection (`DM` / `NMB` / `MLUT` / `Noise`) for LMB `0.8.1+` `PS_Composite*` shaders whose `b0`/`b1 space3` flat-table loads use `USER_ZERO` row offsetting and `space4`/`space2` promotions.\n  - Fixed a black-screen bug on `space4`/`space2`-promoted LMB `0.8.1+` pipelines where metadata-only `i64` `ShaderFlags` (`0x0008001"
       }
+    },
+    {
+      "version": "1.6.0",
+      "released": "2026-12-24",
+      "asset": {
+        "url": "https://github.com/sov87/hdr-larp/releases/download/v1.6.0/hdr-larp-v1.6.0.zip",
+        "sha256": "72a3eea22aa485d766c6792d5b139a6088ee60f86907c4208b87d87ded15c36e",
+        "size": 4498228
+      },
+      "builds": {
+        "larpcity": "untested"
+      },
+      "install": [
+        {
+          "from": "larp-hdr.addon64",
+          "to": "{exe}/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "## hdr-larp v1.6.0 — Official RenoDX Shader Library Integration\n\n### Highlights\n- **Official MIT `clshortfuse/renodx` HLSL Shader Library:** Replaced the custom rational/OKLab tone-mapper approximations across all 12 `PS_Composite*` variants and all 4 D3D12 host ABIs (`Classic`, `LMB 0.6.3 ULDC`, `LMB 0.8.1 space4/space2`, `Vodka 0.8+`) with the official [`clshortfuse/renodx`](https://github.com/clshortfuse/renodx) HLSL library (`renodx::tonemap::renodrt`, `renodx::tonemap::aces::RGCAndRRTAndODT`, `renodx::tonemap::dice`, `renodx::tonemap::Neutwo`, `renodx::tonemap::ExponentialRollOff`, `renodx::tonemap::UpgradeToneMap`, `renodx::draw::ApplyPerChannelCorrection`, `renodx::color::grade::UserC"
+      }
     }
   ]
 }

@@ -263,6 +263,50 @@
       "changelog": {
         "en": "### New: the economy (issue #12)\n\n- **One statement a day.** At midnight in the game, everything is added up: what your businesses took in, what they cost to run, rent, bills and loan payments. One message shows the total. **Books and Loans**, a new page in the Real Estate and Businesses apps, shows last night line by line and the week before it.\n- **Relaxed, Normal or Hard.** Normal is the default. Relaxed keeps fixed prices, with no bills and no running costs, much as it was before. Hard means less income and higher costs. Change it any time under Economy in Books and Loans.\n- **Prices that move.** Each neighborhood's homes and businesses get cheaper or dearer over time, from 25% under to "
       }
+    },
+    {
+      "version": "1.20",
+      "released": "2026-12-23",
+      "asset": {
+        "url": "https://github.com/pictoe/vice-living/releases/download/v1.20/ViceLiving.zip",
+        "sha256": "37e4e1ccfe412ce5d9050bd19663955e78d300287bc099e61fe3858f7ecc8764",
+        "size": 213085051
+      },
+      "builds": {
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "mods/ViceLiving.asi",
+          "to": "{mods}/"
+        },
+        {
+          "from": "mods/ViceLiving/**",
+          "to": "{mods}/ViceLiving/",
+          "web": true
+        },
+        {
+          "from": "mods/ViceLiving/phone/ViceLivingPhone.exe",
+          "to": "{mods}/ViceLiving/phone/",
+          "program": true
+        },
+        {
+          "from": "plugins/ViceLivingLink.asi",
+          "to": "{exe}/plugins/"
+        },
+        {
+          "from": "scripts/vice_living_phone.luau",
+          "to": "{exe}/scripts/"
+        },
+        {
+          "from": "scripts/vl_map_homes.png",
+          "to": "{exe}/scripts/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "### New: needs\n\n- **Food, sleep, hygiene and fun.** Jason and Lucia each have four needs that fall slowly while you play them. What's at home fills them up: the fridge and the stove, a bed, a shower or a bath, a workout, a seat, your pets. The prompt shows where you stand, like \"Fridge (Food 15%)\".\n- **No punishment.** Nothing bad happens when a need runs low; you get a message now and then. Keep all four up and you feel great: deliveries for your businesses pay 10% more.\n- **Turn it off** with one button on the first page of the Real Estate app.\n\n### New: house parties\n\n- **Throw a party** from an owned home's page while you're in it, for $250. Up to five guests come in, find a place in the"
+      }
     }
   ]
 }

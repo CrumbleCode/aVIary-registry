@@ -162,6 +162,37 @@
       "changelog": {
         "en": "The grill comes alive, and there are new places to sell your catch.\r\n\r\nWhat's new\r\n- Fire and smoke in the grill: flickering embers, small flames and rising smoke.\r\n- Turn the fish: a button shows over the grill, press Cross / A (E) and the fish turn over, browned and with grill marks. Optional.\r\n- Two new fish buyers: Peterson Fisheries (easy by boat) and Fish Bits Seafood Processing (at the crates on the quay).\r\n- Palmer Fisheries is guarded, they shoot. It pays 25 % more, or 50 % more if you get there unseen and without violence.\r\n- Your cooler is on the map, also when it is in your car.\r\n- New keyboard keys: Page Down (basket), Page Up (eat), Delete (trunk). VODKA uses F5 to F11 itself.\r"
       }
+    },
+    {
+      "version": "1.6.0",
+      "released": "2026-12-23",
+      "asset": {
+        "url": "https://github.com/Patasnijak/fish-basket/releases/download/v1.6.0/FishBasket-1.6.0.zip",
+        "sha256": "fb8c35e0bc932cd7068a6525a81c84e96117742f706353318e9202660f10d663",
+        "size": 293250
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "FishBasket/Patasnijak_FishBasket.luau",
+          "to": "{exe}/scripts/"
+        },
+        {
+          "from": "FishBasket/Patasnijak_FishBasket_*.png",
+          "to": "{exe}/scripts/"
+        },
+        {
+          "from": "FishBasket/plugins/Patasnijak_FishScale.asi",
+          "to": "{exe}/plugins/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "Go diving: harpooned fish no longer sink and get lost.\r\n\r\nWhat's new\r\n- Harpoon fishing: a fish you hit hangs on a rope. Press Cross / A (E) to pull it in with the spear, Circle / B (Q) to let it go. Swim away and it's dragged along. Works under water and from a boat.\r\n- Harpooned fish weigh what their size suggests, and about 1 in 15 is a trophy.\r\n- Find your spears: focus mode (L3 + R3) shows where spears that missed have landed.\r\n- Cooler on the boat: out at sea the cooler stands on the deck of your boat and rides along. On a jetty it no longer lands in the water.\r\n- Look at your catch as long as you like: it's no longer kept by itself after 3 seconds. Cross / A keeps it, Circle / B throw"
+      }
     }
   ]
 }

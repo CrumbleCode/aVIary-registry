@@ -202,6 +202,34 @@
       "changelog": {
         "en": "## Homestead 0.3.0\n\n**Jason or Lucia can now live in a home you own, and you can upgrade your cars in your own workshop.**\n\n![Five yellow workshop tools beside a red car in Foundry Garage](https://git.gtahub.st/seven/homestead/releases/download/v0.3.0/workshop.jpg)\n\n### New\n\n- **Jason or Lucia at home.** Open **My homes**, pick a house and choose **Lives here**. Whoever you aren't playing walks around, sits down and can **Meet Up** from there, when the story leaves them free. This replaces **Partner visits**, so choose who lives where once.\n- **Workshop.** Five garage tools restore your car or sell it wheel kits, rims, engine upgrades, transmissions and boost. The car shows each part before "
       }
+    },
+    {
+      "version": "0.3.1",
+      "released": "2026-12-24",
+      "asset": {
+        "url": "https://git.gtahub.st/seven/homestead/releases/download/v0.3.1/Homestead-0.3.1.zip",
+        "sha256": "ba7f86cdfca5385c19dc78e04f6e791259752b46dbecc1063981bf7abc3e2734",
+        "size": 92370798
+      },
+      "builds": {
+        "larpcity": "untested",
+        "victory": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "homestead.dll",
+          "to": "{mods}/"
+        },
+        {
+          "from": "Homestead/**",
+          "to": "{mods}/Homestead/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "## Homestead 0.3.1\n\n**Steal cars for scrap, keep boats at your dock, throw a party and share your home.**\n\n![A camouflage wrap on a classic coupe in Foundry Garage](https://git.gtahub.st/seven/homestead/releases/download/v0.3.1/wrap.jpg)\n\n### New\n\n- **Steal cars for scrap.** Add a **Shop computer** to a home or garage with a Homestead parking space and pick one of three cars. Find it in the circle on your map, break in, bring it back and scrap it for cash. There are three new cars each morning. Every car counts towards five **Wheelman** levels with better cars and new tools.\n- **Three new workshop tools.** The welding cart sells body parts and restores bodywork, the spray trolley paints your"
+      }
     }
   ]
 }

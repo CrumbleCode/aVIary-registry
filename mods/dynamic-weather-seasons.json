@@ -33,6 +33,31 @@
   "conflicts": [],
   "versions": [
     {
+      "version": "0.9.1",
+      "released": "2026-12-24",
+      "asset": {
+        "url": "https://github.com/kGierek/dynamic-weather-seasons/releases/download/0.9.1/DynamicWeatherSeasons-0.9.1_1.zip",
+        "sha256": "2e8fae713db058fa51a34e7970bd3ca02ea17bd0b6937fe26294a4dc068efef2",
+        "size": 1189072
+      },
+      "builds": {
+        "darner": "untested",
+        "larpcity": "untested",
+        "victory": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "DynamicWeatherSeasons.asi",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "0.9.1\r\nA small update right after 0.9.0, for the rain.\r\n\r\n* Fixed: with Rain distance above 20 m, rain farther away was white and looked like snow\r\n* Fixed: rain farther away fell too slowly next to the rain near you\r\n* New: Rain visibility (low, normal, high, ultra): how well you see the rain, near and far. Low is as the game has it\r\n* New: Rain speed (50% to 150%, 60% by default): how fast the rain falls, near and far. At 100% the rain near you falls as fast as in the game\r\n* Changed: by default rain now falls up to 60 m around you (was 40 m) and snow up to 86 m (was 43 m). If you update from 0.9.0, your own values stay\r\n\r\nAll of this is in the menu under Bubble around you. I personally use higher values: Rain distance 90 m, Snowfall distance 108 m, and more for snow tracks and other settings too. The defaults are lower because I wanted to make sure people with weaker rigs won't run into any issues.\r\n\r\nFor the full list of what is new, please read the 0.9.0 release:\r\nhttps://github.com/kGierek/dynamic-weather-seasons/releases/tag/0.9.0"
+      }
+    },
+    {
       "version": "0.7.0",
       "released": "2026-12-19",
       "asset": {
