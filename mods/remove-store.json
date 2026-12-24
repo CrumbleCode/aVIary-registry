@@ -1,0 +1,52 @@
+{
+  "schema": 1,
+  "id": "remove-store",
+  "name": "Remove Store",
+  "author": "Parkeriscoo",
+  "homepage": "https://github.com/Parkeriscoo/RemoveStore",
+  "license": "None given",
+  "kind": "mod",
+  "category": [
+    "menus"
+  ],
+  "summary": {
+    "en": "Removes the Store button from the pause menu.",
+    "nl": "Haalt de knop Store weg uit het pauzemenu."
+  },
+  "description": {},
+  "how_to_use": {
+    "en": "Works by itself.",
+    "nl": "Werkt vanzelf."
+  },
+  "images": [
+    "https://raw.githubusercontent.com/Parkeriscoo/RemoveStore/main/portwatch/banner.png"
+  ],
+  "claims": {
+    "files": [],
+    "hotkeys": []
+  },
+  "requires": [],
+  "conflicts": [],
+  "versions": [
+    {
+      "version": "release",
+      "released": "2026-12-21",
+      "asset": {
+        "url": "https://github.com/Parkeriscoo/RemoveStore/releases/download/release/RemoveStore.dll",
+        "sha256": "948072143ca6cf400ffe9e4bc9ab34852cfd10d7ccd3d422cd403a33009c7cf4",
+        "size": 184320
+      },
+      "builds": {},
+      "install": [
+        {
+          "from": "RemoveStore.dll",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "Put this inside your mods folder, only tested on VODKA"
+      }
+    }
+  ]
+}

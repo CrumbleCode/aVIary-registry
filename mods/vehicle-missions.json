@@ -1,0 +1,69 @@
+{
+  "schema": 1,
+  "id": "vehicle-missions",
+  "name": "Vehicle Missions",
+  "author": "KingofKFCJamal",
+  "homepage": "https://github.com/KingofKFCJamal/Vehicle-Missions-GTA6",
+  "license": "None given",
+  "kind": "mod",
+  "category": [
+    "gameplay"
+  ],
+  "summary": {
+    "en": "Five vehicle side jobs: Vigilante, Paramedic, Taxi, Bus and Food Delivery, with GPS routes and uncapped levels.",
+    "nl": "Vijf bijbaantjes met voertuigen: Vigilante, Paramedic, Taxi, Bus en Food Delivery, met gps-routes en onbeperkte levels."
+  },
+  "description": {},
+  "how_to_use": {
+    "en": "Get in a matching vehicle to start a service; for police services press the horn, then M. Pay is set in VehicleMissions.Payouts.ini.",
+    "nl": "Stap in een passend voertuig om een dienst te starten; voor politiediensten druk je op de claxon en dan op M. De betaling stel je in VehicleMissions.Payouts.ini in."
+  },
+  "images": [],
+  "claims": {
+    "files": [],
+    "hotkeys": [
+      "M"
+    ]
+  },
+  "requires": [
+    {
+      "id": "vicehook",
+      "min": "0.16.0"
+    }
+  ],
+  "conflicts": [],
+  "versions": [
+    {
+      "version": "1.74",
+      "released": "2026-12-20",
+      "asset": {
+        "url": "https://github.com/KingofKFCJamal/Vehicle-Missions-GTA6/releases/download/v1.74/VehicleMissions-1.74-win64.zip",
+        "sha256": "29db6c7c68956690cdb87ed4d5a2cb9c9ff42d2e3006179ce14cbe204d5cb333",
+        "size": 428013
+      },
+      "builds": {},
+      "install": [
+        {
+          "from": "VehicleMissions.asi",
+          "to": "{mods}/"
+        },
+        {
+          "from": "Defaults/VehicleMissions.ini",
+          "to": "{mods}/"
+        },
+        {
+          "from": "Defaults/VehicleMissions.Payouts.ini",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [
+        "{mods}/VehicleMissions.ini",
+        "{mods}/VehicleMissions.Payouts.ini",
+        "{mods}/VehicleMissions.dat"
+      ],
+      "changelog": {
+        "en": "Download **VehicleMissions-1.74-win64.zip** for ViceHook 0.16.0. Copy VehicleMissions.asi into the active mods folder. Copy both INI files from Defaults beside the plugin if missing. Keep existing settings and VehicleMissions.dat when updating.\n\n- Configure base pay, level multipliers and level completion bonuses independently for Vigilante, Paramedic, Taxi, Food Delivery and Bus.\n- Adjust police nonlethal bonuses, early delivery pay and the time needed to qualify in VehicleMissions.Payouts.ini. Changes apply at the next service start.\n- All five services use the dispatch HUD. Blocked paramedic calls retry nearby placements before redirecting.\n- Firefighter is disabled pending further work.\n\nBoth archives include .portwatch. Build and automated checks passed. Live gameplay testing is pending."
+      }
+    }
+  ]
+}

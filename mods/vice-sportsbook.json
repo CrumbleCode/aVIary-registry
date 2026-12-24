@@ -1,0 +1,59 @@
+{
+  "schema": 1,
+  "id": "vice-sportsbook",
+  "name": "Vice Sportsbook",
+  "author": "LajlaCode",
+  "homepage": "https://github.com/LajlaCode/vice-sportsbook",
+  "license": "MIT",
+  "kind": "mod",
+  "category": [
+    "gameplay"
+  ],
+  "summary": {
+    "en": "A sports betting app on your phone in story mode.",
+    "nl": "Een app om op sport te wedden op je telefoon in het verhaal."
+  },
+  "description": {},
+  "how_to_use": {
+    "en": "Open Sportsbook on the phone. For the win and loss pop-ups, set enable_overlay = true in vise.ini.",
+    "nl": "Open Sportsbook op de telefoon. Voor de meldingen bij winst en verlies: zet enable_overlay = true in vise.ini."
+  },
+  "images": [
+    "https://raw.githubusercontent.com/LajlaCode/vice-sportsbook/main/media/banner.png",
+    "https://raw.githubusercontent.com/LajlaCode/vice-sportsbook/main/media/gallery-1.png",
+    "https://raw.githubusercontent.com/LajlaCode/vice-sportsbook/main/media/gallery-2.png",
+    "https://raw.githubusercontent.com/LajlaCode/vice-sportsbook/main/media/gallery-3.png"
+  ],
+  "claims": {
+    "files": [],
+    "hotkeys": []
+  },
+  "requires": [
+    {
+      "id": "vise"
+    }
+  ],
+  "conflicts": [],
+  "versions": [
+    {
+      "version": "2.1.3",
+      "released": "2026-12-21",
+      "asset": {
+        "url": "https://github.com/LajlaCode/vice-sportsbook/releases/download/v2.1.3/Vice-Sportsbook-2.1.3.zip",
+        "sha256": "d60885a79551379b3dbba0781e8e813e975da2318fd8e80656195f2e1d2465df",
+        "size": 420959
+      },
+      "builds": {},
+      "install": [
+        {
+          "from": "scripts/**",
+          "to": "{exe}/scripts/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "I used F7 for testing,\r\n\r\nThe F7 shortcut is now gone. Open Sportsbook from its tile on the phone; putting the phone away still closes it."
+      }
+    }
+  ]
+}

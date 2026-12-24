@@ -1,0 +1,57 @@
+{
+  "schema": 1,
+  "id": "sea-level",
+  "name": "VI Sea Level",
+  "author": "IkBrian",
+  "homepage": "https://github.com/IkBrian/VI-SeaLevel",
+  "license": "MIT",
+  "kind": "mod",
+  "category": [
+    "gameplay"
+  ],
+  "summary": {
+    "en": "Flood Leonida or drain the sea: raise or lower the sea level, or let the water creep up like a real flood.",
+    "nl": "Zet Leonida onder water of laat de zee leeglopen: verhoog of verlaag het zeeniveau, of laat het water stijgen zoals bij een echte overstroming."
+  },
+  "description": {},
+  "how_to_use": {
+    "en": "Press F8 for the menu (the key can be changed under Settings). Story mode only.",
+    "nl": "Druk op F8 voor het menu (de toets kun je wijzigen onder Settings). Alleen in het verhaal."
+  },
+  "images": [
+    "https://raw.githubusercontent.com/IkBrian/VI-SeaLevel/main/docs/flood-night.png",
+    "https://raw.githubusercontent.com/IkBrian/VI-SeaLevel/main/docs/flood-fog.png",
+    "https://raw.githubusercontent.com/IkBrian/VI-SeaLevel/main/docs/menu.png",
+    "https://raw.githubusercontent.com/IkBrian/VI-SeaLevel/main/docs/menu-settings.png"
+  ],
+  "claims": {
+    "files": [],
+    "hotkeys": [
+      "F8"
+    ]
+  },
+  "requires": [],
+  "conflicts": [],
+  "versions": [
+    {
+      "version": "1.0.0",
+      "released": "2026-12-21",
+      "asset": {
+        "url": "https://github.com/IkBrian/VI-SeaLevel/releases/download/v1.0.0/VI-SeaLevel.dll",
+        "sha256": "df42030b571aec6e90f4da91b2fb4798ed627586d86604dee748a727c2e4513e",
+        "size": 1888256
+      },
+      "builds": {},
+      "install": [
+        {
+          "from": "VI-SeaLevel.dll",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "**Flood Leonida, or drain the sea.** The first release of VI-SeaLevel.\n\n- **Sea level:** from -40 m (drained) to +120 m, in half metres\n- **Real flooding:** the streets around you go under water too, and the flood follows you as you travel\n- **Presets:** Drained, Normal, Wet streets, Flooded, Deep, Rooftops and Atlantis\n- **Rise and fall:** the water moves at the speed you pick, up to 5 m a second, or all at once\n- **Nothing kept:** set Normal or turn the mod off and the sea goes back. Your save is never touched\n\n### Install\n1. Download `VI-SeaLevel.dll` below\n2. With the game closed, drop it in your runner's `mods` folder\n3. Start the game and press **F8** for the menu\n\nNeeds game build 1.0.2.1, story mode. On any other build it stays off. Runs alongside VI Trainer, VI-Presence and VI-CopBlips.\n"
+      }
+    }
+  ]
+}

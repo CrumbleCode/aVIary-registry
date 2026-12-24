@@ -1,0 +1,60 @@
+{
+  "schema": 1,
+  "id": "duomp",
+  "name": "Duomp",
+  "author": "Brody987",
+  "homepage": "https://github.com/Brody987/duomp",
+  "license": "GPL-3.0",
+  "kind": "mod",
+  "category": [
+    "multiplayer"
+  ],
+  "summary": {
+    "en": "Play the story world with a friend: join with a code, no port forwarding. A test version.",
+    "nl": "Speel de wereld van het verhaal met een vriend: meedoen met een code, zonder port forwarding. Een testversie."
+  },
+  "description": {},
+  "how_to_use": {
+    "en": "Copy your story save first. F6 opens the menu: Create game and Copy join code to host, or Join with copied code. F2 marks a spot, F3 twice takes you to your friend. This version never downloads updates itself.",
+    "nl": "Maak eerst een kopie van je save. F6 opent het menu: Create game en Copy join code om te hosten, of Join with copied code om mee te doen. F2 markeert een plek, F3 twee keer brengt je naar je vriend. Deze versie downloadt zelf nooit updates."
+  },
+  "images": [
+    "https://raw.githubusercontent.com/Brody987/duomp/main/images/banner.png"
+  ],
+  "claims": {
+    "files": [],
+    "hotkeys": [
+      "F6",
+      "F2",
+      "F3"
+    ]
+  },
+  "requires": [],
+  "conflicts": [],
+  "versions": [
+    {
+      "version": "0.4.6",
+      "released": "2026-12-23",
+      "asset": {
+        "url": "https://github.com/Brody987/duomp/releases/download/v0.4.6/Duomp-manual.zip",
+        "sha256": "fc4cccc0dbbf8666c8c3a4deb45d2026167d6b2220a0d5cab74c459c19d89fcf",
+        "size": 14626871
+      },
+      "builds": {},
+      "install": [
+        {
+          "from": "Duomp/mods/duomp.dll",
+          "to": "{mods}/"
+        },
+        {
+          "from": "Duomp/mods/duomp/**",
+          "to": "{mods}/duomp/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "This one's mostly fixes from a tester's report on 0.4.5. You both need 0.4.6 for them to work.\n\n**Fixed**\n- Shop doors, sliding doors, garage doors and gates one of you opens are open for both of you now\n- Getting in as a passenger takes one press instead of up to six\n- Pausing as a passenger doesn't leave you behind in a second car or helicopter anymore. You're put back next to the driver\n- People your friend kills are dead for both of you\n- Bodies don't vanish right in front of you\n- The street doesn't empty for your friend while the host is in a menu\n- With a bag in your hand at the back of your friend's car, the enter button doesn't pull you into the car anymore\n- Added guards against a crash from the tester's log. It might be the teleport crash too, but I'm not sure\n\n**New, off by default**\n- You can see the bag, snack or drink your friend is holding. The host adds `share_things=1` to `mods\\duomp\\online.ini` while the game is closed. The eating itself doesn't show yet\n\n**Not tested yet**\n- Getting in with a controller\n- Pausing in a helicopter\n- Putting a bag in the trunk of your friend's car\n- Containers and big gates\n\nI tried the rest on my own PC with a pretend friend, not with a real one yet. If something's off, tell me in the issues.\n\n**Which file?** `DuompLauncher.exe` installs it and keeps it updated. `Duomp.zip` you install by hand and it updates itself after that. `Duomp-manual.zip` never downloads anything. If you already have Duomp it updates when you start the game."
+      }
+    }
+  ]
+}

@@ -1,0 +1,55 @@
+{
+  "schema": 1,
+  "id": "lastfm-scrobbler",
+  "name": "Last.fm Scrobbler",
+  "author": "dumpsabfuck",
+  "homepage": "https://github.com/dumpsabfuck/gta6-lastfm",
+  "license": "MIT",
+  "kind": "mod",
+  "category": [
+    "music"
+  ],
+  "summary": {
+    "en": "Scrobbles the songs you hear on the game's radio to your Last.fm account.",
+    "nl": "Stuurt de liedjes die je op de radio van het spel hoort naar je Last.fm-account."
+  },
+  "description": {},
+  "how_to_use": {
+    "en": "Take out the phone, open the Last.fm app and pick Connect account; approve it in your PC's browser. Then just listen to the radio.",
+    "nl": "Haal de telefoon boven, open de Last.fm-app en kies Connect account; keur het goed in de browser op je pc. Luister daarna gewoon naar de radio."
+  },
+  "images": [
+    "https://raw.githubusercontent.com/dumpsabfuck/gta6-lastfm/main/images/app.png",
+    "https://raw.githubusercontent.com/dumpsabfuck/gta6-lastfm/main/images/app-signed-out.png"
+  ],
+  "claims": {
+    "files": [],
+    "hotkeys": []
+  },
+  "requires": [
+    {
+      "id": "vise",
+      "min": "0.9.5"
+    }
+  ],
+  "conflicts": [],
+  "versions": [
+    {
+      "version": "1.3.0",
+      "released": "2026-12-23",
+      "asset": {
+        "url": "https://github.com/dumpsabfuck/gta6-lastfm/releases/download/v1.3.0/gta6-lastfm.zip",
+        "sha256": "86d7c912f71b0bcdd556754dd24c9779331891d93d7ace919b1c9b7afe9d9b8f",
+        "size": 881445
+      },
+      "builds": {},
+      "install": [
+        {
+          "from": "packages/**",
+          "to": "{exe}/packages/"
+        }
+      ],
+      "keep_on_update": []
+    }
+  ]
+}
