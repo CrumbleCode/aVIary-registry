@@ -156,7 +156,8 @@
       "keep_on_update": [],
       "changelog": {
         "en": "## Highlights\n\n- **Button Icons** — See available actions as PlayStation symbols or Xbox and Nintendo letters. **Auto** follows the last controller used. Choose **PC**, **PlayStation** or **Xbox** under **Settings > Appearance > Button Icons** to override it. Victrix Pro BFG Reloaded now supports PS5 mode alongside PS4 mode.\n- **Menu** — Clearer labels, group dividers, separate **Population** and **Chaos** pages, and a logo that matches your theme. Short pages fit up to 15 rows. Long lists scroll near the edges and remember your place when you go back. Each D-pad press moves one step.\n- **Favourites** — Pin up to 32 actions, pages and saved slots with **Q** or **X / Square**. Reorder them wi"
-      }
+      },
+      "available": false
     },
     {
       "version": "0.1.2",
