@@ -1,0 +1,64 @@
+{
+  "schema": 1,
+  "id": "visf",
+  "name": "VISF (18+)",
+  "author": "fxceless",
+  "homepage": "https://github.com/fxceless/VISF",
+  "license": "GPL-3.0",
+  "kind": "mod",
+  "category": [
+    "gameplay"
+  ],
+  "summary": {
+    "en": "18+: the original VISF by fxceless on its own, a framework for paired animations and intimacy between fictional adults. Also part of BBC Mods.",
+    "nl": "18+: de originele VISF van fxceless op zichzelf, een framework voor gepaarde animaties en intimiteit tussen fictieve volwassenen. Zit ook in BBC Mods."
+  },
+  "description": {
+    "en": "This is VISF alone, with its own loader. BBC Mods by the same author contains VISF as well, plus more mods; install one of the two, not both. VISF-VISE-Port is an unofficial fork by someone else.",
+    "nl": "Dit is VISF alleen, met een eigen loader. BBC Mods van dezelfde maker bevat VISF ook, plus meer mods; installeer een van de twee, niet beide. VISF-VISE-Port is een onofficiële fork van iemand anders."
+  },
+  "how_to_use": {
+    "en": "Adults only. Press Esc and open Mod Settings, Intimacy, then turn on Intimacy Framework. Keys are set in the same tab. On VODKA, end a scene with Backspace. It brings its own loader (xinput1_4.dll), so it does not run together with VISE.",
+    "nl": "Alleen voor volwassenen. Druk op Esc en open Mod Settings, Intimacy, en zet Intimacy Framework aan. De toetsen stel je in op hetzelfde tabblad. Op VODKA beëindig je een scène met Backspace. Hij brengt een eigen loader mee (xinput1_4.dll), dus hij draait niet samen met VISE."
+  },
+  "images": [],
+  "claims": {
+    "files": [],
+    "hotkeys": []
+  },
+  "requires": [],
+  "conflicts": [
+    "bbc-mods",
+    "visf-vise-port"
+  ],
+  "versions": [
+    {
+      "version": "0.1.31-wip",
+      "released": "2026-12-23",
+      "asset": {
+        "url": "https://github.com/fxceless/VISF/releases/download/v0.1.31-wip/VISF-v0.1.31-wip.zip",
+        "sha256": "b60cfdae70a72d5b245e81813bfe20dce5457759f91a0958d1e70b3f47ac3c67",
+        "size": 47889549
+      },
+      "builds": {
+        "vodka": "works",
+        "larpcity": "works"
+      },
+      "install": [
+        {
+          "from": "bin/xinput1_4.dll",
+          "to": "{exe}/"
+        },
+        {
+          "from": "bin/bbc_mods.dll",
+          "to": "{exe}/"
+        },
+        {
+          "from": "mods/**",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": []
+    }
+  ]
+}

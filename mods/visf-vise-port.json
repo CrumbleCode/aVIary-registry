@@ -30,7 +30,8 @@
   },
   "requires": [],
   "conflicts": [
-    "bbc-mods"
+    "bbc-mods",
+    "visf"
   ],
   "versions": [
     {

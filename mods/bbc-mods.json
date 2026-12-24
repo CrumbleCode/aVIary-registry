@@ -30,7 +30,9 @@
     ]
   },
   "requires": [],
-  "conflicts": [],
+  "conflicts": [
+    "visf"
+  ],
   "versions": [
     {
       "version": "0.7.68",
