@@ -27,7 +27,8 @@
   },
   "requires": [],
   "conflicts": [
-    "turkce-yama"
+    "turkce-yama",
+    "radio-volume-control"
   ],
   "versions": [
     {

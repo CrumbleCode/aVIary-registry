@@ -1,0 +1,59 @@
+{
+  "schema": 1,
+  "id": "leonida-news",
+  "name": "Leonida News",
+  "author": "Audacity6L",
+  "homepage": "https://github.com/Audacity6L/Leonida-News",
+  "license": "GPL-3.0",
+  "kind": "mod",
+  "category": [
+    "gameplay"
+  ],
+  "summary": {
+    "en": "Your police chases and shootouts show up as news articles in the News app on the in-game phone.",
+    "nl": "Je achtervolgingen en schietpartijen verschijnen als nieuwsartikels in de News-app op de telefoon in het spel."
+  },
+  "description": {},
+  "how_to_use": {
+    "en": "Play as usual. About 15 to 30 seconds after a chase or shootout the article is in the News app on the phone.",
+    "nl": "Speel zoals gewoonlijk. Ongeveer 15 tot 30 seconden na een achtervolging of schietpartij staat het artikel in de News-app op de telefoon."
+  },
+  "images": [
+    "https://raw.githubusercontent.com/Audacity6L/Leonida-News/main/assets/chase-1.jpg",
+    "https://raw.githubusercontent.com/Audacity6L/Leonida-News/main/assets/chase-2.jpg",
+    "https://raw.githubusercontent.com/Audacity6L/Leonida-News/main/assets/shootout-1.jpg",
+    "https://raw.githubusercontent.com/Audacity6L/Leonida-News/main/assets/shootout-2.jpg"
+  ],
+  "claims": {
+    "files": [],
+    "hotkeys": []
+  },
+  "requires": [
+    {
+      "id": "a6modloader"
+    }
+  ],
+  "conflicts": [],
+  "versions": [
+    {
+      "version": "0.12.0",
+      "released": "2026-12-24",
+      "asset": {
+        "url": "https://github.com/Audacity6L/Leonida-News/releases/download/v0.12.0/leonida-news-0.12.0.zip",
+        "sha256": "e4b218326acf3a2333ff5eb698df6353b5d2924c5ccf4ddadcfc0b6c38395c87",
+        "size": 298048
+      },
+      "builds": {},
+      "install": [
+        {
+          "from": "mods/a6/news/**",
+          "to": "{mods}/a6/news/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "**Updating:** delete `mods\\a6config\\news\\news.txt` (keep a copy if you changed it), or the new articles will not appear.\n\nNew:\n\n- **Unsolved killings:** if somebody dies and the police do not come after you, the article says that nobody knows who did it. Its photo shows the crime scene, taken from an angle without you in it\n- **Attacks:** ten or more dead at once are breaking news, with articles of their own for cars and for an unknown attacker\n- **Shots fired from a car:** the article names the car, the street and the time of the first shot\n- **Stolen cars:** the unnamed owner gives a made-up interview and says when it was taken and whether it was reported. A car that is not stolen is registered to Jason or Lucia\n- **Killed police officers** have articles of their own\n- **Places:** articles name the street and the city or county, with 409 streets built in\n- 232 vehicles with make, model and often the year\n\nFixed:\n\n- A crash when the mod looked for people nearby\n- Short freezes from a slow memory check\n- Dark photos are brightened\n- Articles that made little sense, and jokes in articles about victims. Fewer absurd articles: 15 instead of 40 percent\n\nThe new kinds of articles pass the automatic tests, but not every one has been seen in the game yet.\n\n**What is this?** Leonida News is a single-player mod for GTA VI on PC that makes the news react to what you do. Normally the News app on your in-game phone ignores your crimes. With this mod, a police chase or shootout ends up in the news: a short while later you can open the app and read an article about it, with a photo taken at the scene.\n\n**Install:** unpack the zip into the game folder, so that you get `mods\\a6\\news\\news.dll`, then press Insert or start the game. Needs Audacity6 with `AudacityHook.dll` and `a6modloader.dll`, and game build 1.0.2.1. For new articles, delete `mods\\a6config\\news\\news.txt` first (keep a copy if you changed it).\n\n**Photosensitivity warning:** every photo comes with a short white flash a"
+      }
+    }
+  ]
+}

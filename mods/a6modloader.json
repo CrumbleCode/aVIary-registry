@@ -1,0 +1,56 @@
+{
+  "schema": 1,
+  "id": "a6modloader",
+  "name": "Audacity 6 Modloader",
+  "author": "Audacity6L",
+  "homepage": "https://github.com/Audacity6L/Audacity-6-Modloader",
+  "license": "GPL-3.0",
+  "kind": "mod",
+  "category": [
+    "tools"
+  ],
+  "summary": {
+    "en": "Loads Audacity 6 mod packages from mods\\a6, next to ViceHook.",
+    "nl": "Laadt Audacity 6-modpakketten uit mods\\a6, naast ViceHook."
+  },
+  "description": {},
+  "how_to_use": {
+    "en": "Works by itself. Mods that need it go in mods\\a6; press Insert in the game to reload them.",
+    "nl": "Werkt vanzelf. Mods die het nodig hebben komen in mods\\a6; druk in het spel op Insert om ze opnieuw te laden."
+  },
+  "images": [
+    "https://raw.githubusercontent.com/Audacity6L/Audacity-6-Modloader/main/assets/banner.jpg"
+  ],
+  "claims": {
+    "files": [],
+    "hotkeys": []
+  },
+  "requires": [
+    {
+      "id": "vicehook"
+    }
+  ],
+  "conflicts": [],
+  "versions": [
+    {
+      "version": "1.0.1",
+      "released": "2026-12-23",
+      "asset": {
+        "url": "https://github.com/Audacity6L/Audacity-6-Modloader/releases/download/v1.0.1/a6modloader.dll",
+        "sha256": "d528bc03886612046501aa5e1afaba175fbd290689c3ba6c0071aa0f6c26b587",
+        "size": 502784
+      },
+      "builds": {},
+      "install": [
+        {
+          "from": "a6modloader.dll",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "Fixes for reloading mods with **Insert**.\n\n- A native that fails inside a mod no longer leaves the game locked up (game build `1.0.2.1`).\n- The hook's own protection around natives now comes first, so more mods survive a failed native.\n- Reloaded mods stay in memory until the game exits, so code that is still running cannot crash.\n- One key press reloads once. The log shows how long the reload took.\n- SDK: memory checks no longer stall the game. Mods using them need a rebuild.\n\nCovered by automated tests, not yet tested in the game. Not covered: stack overflows, heap corruption, faults on a mod's own threads, and `.asi` plugins.\n\n**Update:** close the game and replace `mods\\a6modloader.dll`.\n\n**Full Changelog**: https://github.com/Audacity6L/Audacity-6-Modloader/compare/v1.0.0...v1.0.1\n"
+      }
+    }
+  ]
+}

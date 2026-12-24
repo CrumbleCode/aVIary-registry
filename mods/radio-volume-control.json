@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "id": "radio-volume-control",
+  "name": "Radio Volume Control",
+  "author": "SpurgtFuglen",
+  "homepage": "https://github.com/SpurgtFuglen/Radio-Volume-Control",
+  "license": "MIT",
+  "kind": "mod",
+  "category": [
+    "music"
+  ],
+  "summary": {
+    "en": "Turn the car radio up and down without opening a menu, with a small volume pop-up.",
+    "nl": "Zet de autoradio luider of stiller zonder een menu te openen, met een kleine volumemelding."
+  },
+  "description": {},
+  "how_to_use": {
+    "en": "In a car hold Q and press the up or down arrow. Sizes and colours are in radio_style.ini. It is a winmm.dll, so not together with other mods that use that file.",
+    "nl": "Houd in een auto Q ingedrukt en druk op het pijltje omhoog of omlaag. Groottes en kleuren staan in radio_style.ini. Het is een winmm.dll, dus niet samen met andere mods die dat bestand gebruiken."
+  },
+  "images": [
+    "https://raw.githubusercontent.com/SpurgtFuglen/Radio-Volume-Control/main/docs/images/volume-popup.png",
+    "https://raw.githubusercontent.com/SpurgtFuglen/Radio-Volume-Control/main/docs/images/keybind-card.png"
+  ],
+  "claims": {
+    "files": [],
+    "hotkeys": [
+      "Q"
+    ]
+  },
+  "requires": [],
+  "conflicts": [
+    "viceasi",
+    "gta6-tr-yama"
+  ],
+  "versions": [
+    {
+      "version": "1.0.0",
+      "released": "2026-12-16",
+      "asset": {
+        "url": "https://github.com/SpurgtFuglen/Radio-Volume-Control/releases/download/v1.0.0/RadioVolumeControl-v1.0.0.zip",
+        "sha256": "983a47319a786b5c82cc5cb62aa8b9212ffcb6f82edff5a4dc00f447ab5c30c5",
+        "size": 645242
+      },
+      "builds": {},
+      "install": [
+        {
+          "from": "RadioVolumeControl/winmm.dll",
+          "to": "{exe}/"
+        },
+        {
+          "from": "RadioVolumeControl/Oswald-SemiBold.ttf",
+          "to": "{exe}/"
+        },
+        {
+          "from": "RadioVolumeControl/promptfont.ttf",
+          "to": "{exe}/"
+        },
+        {
+          "from": "RadioVolumeControl/radio_style.ini",
+          "to": "{exe}/"
+        }
+      ],
+      "keep_on_update": [
+        "{exe}/radio_style.ini"
+      ],
+      "changelog": {
+        "en": "Separate volume control for the in-car radio, with an on-screen display\r\nstyled to match the game's HUD.\r\n\r\n**Keyboard** — hold `Q`, then `↑` / `↓`\r\n**Controller** — hold `D-Pad Left`, then `Y` / `B`\r\n\r\nThose are the game's own radio-wheel button, so the mod is live only while\r\nthat wheel is on screen — and therefore only while you're in a vehicle.\r\n\r\n### Install\r\n\r\nExtract and copy the four files into the loader's `bin` folder next to\r\n`larp.exe`, usually `%LOCALAPPDATA%\\CNF-Larp-AMD\\bin\\`:\r\n\r\n`winmm.dll`, `Oswald-SemiBold.ttf`, `promptfont.ttf`, `radio_style.ini`\r\n\r\nStart the game as usual. No injector, no administrator rights.\r\nTo uninstall, delete `winmm.dll`.\r\n\r\n### Notes\r\n\r\n- Loads as a `winmm.dll` proxy, forwarding all 181 exports to the real one.\r\n- Overlay renders into the game's D3D12 swap chain, so it works in\r\n  exclusive fullscreen as well as borderless.\r\n- `radio_style.ini` holds every size, colour and timing and reloads within\r\n  half a second — tune it with the game running.\r\n- Built against loader build `amd-4.7.3`. On a different build the mod logs\r\n  a warning and disables itself rather than misbehaving.\r\n\r\nMIT licensed. Bundled fonts are SIL Open Font License. No game files included."
+      }
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "schema": 1,
+  "id": "doloresgotchi",
+  "name": "Doloresgotchi",
+  "author": "KingofKFCJamal",
+  "homepage": "https://github.com/KingofKFCJamal/Doloresgotchi-GTA-6-iFruit-App-for-iFruitStore",
+  "license": "None given",
+  "kind": "mod",
+  "category": [
+    "gameplay"
+  ],
+  "summary": {
+    "en": "A virtual pet app on the in-game phone, with a clock. It comes with its own iFruit Store host.",
+    "nl": "Een virtueel huisdier als app op de telefoon in het spel, met een klok. Het brengt zijn eigen iFruit Store mee."
+  },
+  "description": {},
+  "how_to_use": {
+    "en": "Start VODKA directly, not through Steam. Open iFruit Store on the phone and install or enable Doloresgotchi. It replaces iFruit Store's own file, so do not install both.",
+    "nl": "Start VODKA rechtstreeks, niet via Steam. Open iFruit Store op de telefoon en installeer of zet Doloresgotchi aan. Het vervangt het bestand van iFruit Store, dus installeer ze niet allebei."
+  },
+  "images": [
+    "https://raw.githubusercontent.com/KingofKFCJamal/Doloresgotchi-GTA-6-iFruit-App-for-iFruitStore/master/Doloresgotchi/source/ifruit-store/docs/images/home-screen.jpg"
+  ],
+  "claims": {
+    "files": [],
+    "hotkeys": []
+  },
+  "requires": [
+    {
+      "id": "vicehook"
+    }
+  ],
+  "conflicts": [
+    "ifruit-store"
+  ],
+  "versions": [
+    {
+      "version": "1.0.3",
+      "released": "2026-12-16",
+      "asset": {
+        "url": "https://github.com/KingofKFCJamal/Doloresgotchi-GTA-6-iFruit-App-for-iFruitStore/releases/download/1.0.3/Doloresgotchi-1.0.3-Release.zip",
+        "sha256": "c67cd24e8b29398e327a7afc4e5a9155721cdbe25912a0f4194d4de938841746",
+        "size": 1298911
+      },
+      "builds": {},
+      "install": [
+        {
+          "from": "mods/**",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [
+        "{mods}/ifruit/apps/dolores/dolores-save.json"
+      ],
+      "changelog": {
+        "en": "First release, please DON'T RUN game in Steam overlay with this mod, YOU WILL CRASHED 10/10 TIMES!\r\nRequires ifruitstore.dll and Vicehooks.\r\n"
+      }
+    }
+  ]
+}
