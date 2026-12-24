@@ -63,6 +63,110 @@
       "changelog": {
         "en": "![Real Florida Overhaul](https://raw.githubusercontent.com/ZBGC/Real-Florida-Overhaul/main/docs/whats_new.jpg)\n\n**Two downloads:** `Real-Florida-Overhaul-v2.8.1.zip` is the full pack. `Real-Florida-Overhaul-Lite-v2.8.1.zip` is the same under 500 MB, with flat car badges and without the least important buildings ([what goes in first](https://github.com/ZBGC/Real-Florida-Overhaul/blob/main/docs/LITE.md)). Take one of them, not both.\n\n**Close the game, run `Install.bat`, press Update (or Install), start the game.** Needs VISE 0.9.5 or newer.\n\n- **Real Miami Signs v2.0.1, Real Brands VI v1.9.2, Real South Florida v1.10.3, Real Apps VI v1.5.3.**\n- **Miami Beach, store by store:** Raising Cane's, KFC, Shake Shack on both sides of the corner, CVS, Walgreens, Pizza Hut, Applebee's, Little Caesars, Dollar General, Häagen-Dazs, 7-Eleven with its full sign, Uniqlo and H&M where the old names were still hanging, the Miami Beach Community Health Center, and the welcome sign that says Miami Beach.\n- **Sedano's** in its own red, black and white, and the name on the map to match.\n- **The museum on Washington Avenue** is the Smithsonian, on the plaque and on the doors.\n- **Banks:** Truist in purple outside and inside, with letters that read the right way round. Citibank inside no longer mirrored, with new window lettering. The card machines of all banks lost the last traces of the old logos.\n- **Champs Sports and Fanatics inside:** posters, window pictures, counter and hanging signs. Uniqlo's posters too.\n- **Billboards:** E11EVEN, LIV, Nike, Rolex, Gucci, Goodyear, Honda, 7-Eleven, FPL, TD Bank, USPS, U.S. Sugar and Jackson Health.\n- **Also real now:** Ford dealer, Hilton, Enterprise and Avis at the airport, AmeriGas, the post office, Miami Fire Rescue, Miami Beach Ocean Rescue, Miami-Dade Water and Sewer, Miami-Dade Transit and the Miami Theater, which no longer overlaps the old name.\n- **From far away:** the game shows a simple copy of each block at a distance, and those copies s"
       }
+    },
+    {
+      "version": "2.8.0",
+      "released": "2026-12-24",
+      "asset": {
+        "url": "https://github.com/ZBGC/Real-Florida-Overhaul/releases/download/v2.8.0/Real-Florida-Overhaul-v2.8.0.zip",
+        "sha256": "ce8dd20d490765888d8d308be8aa7f991c897c490144260f9b2ffd0891069f7d",
+        "size": 945360265
+      },
+      "builds": {},
+      "install": [
+        {
+          "from": "bin/mods/**",
+          "to": "{exe}/mods/"
+        },
+        {
+          "from": "bin/scripts/**",
+          "to": "{exe}/scripts/"
+        }
+      ],
+      "keep_on_update": [
+        "{exe}/scripts/lib/real_apps_vi_config.luau"
+      ],
+      "changelog": {
+        "en": "![Real-Florida-Overhaul](https://raw.githubusercontent.com/ZBGC/Real-Florida-Overhaul/main/docs/whats_new.jpg)\r\n\r\n**Close the game, run `Install.bat`, start the game.**\r\n\r\n- **Sawgrass Mills:** the whole outlet mall, with tower signs, more than 100 real store fronts, posters and map boards.\r\n- **Downtown and Miami Beach:** Bayside Marketplace, the Adrienne Arsht Center, Holiday Inn, WeWork, the Cash App tower, BankUnited, Hyatt, Shake Shack, Sedano's, CVS, Verizon, Best Buy, FPL and many more.\r\n- **Inside the buildings:** all banks with their real letters, posters and doors, Burger King, Popeyes, Arby's, the downtown mall, the airport and the hospital.\r\n- **Cars:** Audi rings on the RS3, A7 "
+      }
+    },
+    {
+      "version": "2.7.1",
+      "released": "2026-12-23",
+      "asset": {
+        "url": "https://github.com/ZBGC/Real-Florida-Overhaul/releases/download/v2.7.1/Real-Florida-Overhaul-v2.7.1.zip",
+        "sha256": "65101ad87dd824b14d0e00fcb7e65d97c86f1a5a49828388a28a1d8b77ca5f85",
+        "size": 521098441
+      },
+      "builds": {},
+      "install": [
+        {
+          "from": "bin/mods/**",
+          "to": "{exe}/mods/"
+        },
+        {
+          "from": "bin/scripts/**",
+          "to": "{exe}/scripts/"
+        }
+      ],
+      "keep_on_update": [
+        "{exe}/scripts/lib/real_apps_vi_config.luau"
+      ],
+      "changelog": {
+        "en": "**Updating from 2.7.0 is recommended.** Close the game, run `Install.bat`, start the game.\r\n\r\n- **Fix: all pictures on the first start.** Windows checks every new file the first time the game opens it. With 1,341 pictures that took so long that the first start after installing showed none of them: no logos, jerseys or badges. The installer now opens them once itself, so they are there right away.\r\n- **Fix: Marco Island, Peanut Island and Jupiter Island** still had the game's names, because VISE's name list was full. They are back. To make room, 32 souvenir shirts and caps keep the game's names, and the game's own menus have free places again.\r\n- **The Kaseya Center:** the sign above the entr"
+      }
+    },
+    {
+      "version": "2.7.0",
+      "released": "2026-12-23",
+      "asset": {
+        "url": "https://github.com/ZBGC/Real-Florida-Overhaul/releases/download/v2.7.0/Real-Florida-Overhaul-v2.7.0.zip",
+        "sha256": "e1e5616e44322db662e75249782772e71127c595299da8fd5bf6165cd65ce62c",
+        "size": 505685545
+      },
+      "builds": {},
+      "install": [
+        {
+          "from": "bin/mods/**",
+          "to": "{exe}/mods/"
+        },
+        {
+          "from": "bin/scripts/**",
+          "to": "{exe}/scripts/"
+        }
+      ],
+      "keep_on_update": [
+        "{exe}/scripts/lib/real_apps_vi_config.luau"
+      ],
+      "changelog": {
+        "en": "![Real-Florida-Overhaul](https://raw.githubusercontent.com/ZBGC/Real-Florida-Overhaul/main/docs/whats_new.jpg)\n\n- **Real Miami Signs v1.9.0:** the Brightline, real banks and gas stations (TD Bank, Chase, Truist, Exxon, Shell, Gulf, Mobil), the Kaseya Center and its Nike store, hotels and stores with real raised logos, real firms on trucks and planes, real city signs, Wendy's, Nathan's Famous, 7-Eleven, Checkers, 133 more road signs with real route numbers, more Florida plates, and signs that keep their real names from far away.\n- **Real Brands VI v1.8.3:** this season's Miami Heat jerseys, the official Marlins Retrowave jersey, 415 real item and shop names, and real 3D badges on 31 cars, now"
+      }
+    },
+    {
+      "version": "2.6.0",
+      "released": "2026-12-22",
+      "asset": {
+        "url": "https://github.com/ZBGC/Real-Florida-Overhaul/releases/download/v2.6.0/Real-Florida-Overhaul-v2.6.0.zip",
+        "sha256": "031c6794ca96b850c4658630ebbd0a3c9ea9ff197e6734ebd0fb2aeb1ea6bde4",
+        "size": 99428216
+      },
+      "builds": {},
+      "install": [
+        {
+          "from": "bin/mods/**",
+          "to": "{exe}/mods/"
+        },
+        {
+          "from": "bin/scripts/**",
+          "to": "{exe}/scripts/"
+        }
+      ],
+      "keep_on_update": [
+        "{exe}/scripts/lib/real_apps_vi_config.luau"
+      ],
+      "changelog": {
+        "en": "![What's new in v2.6.0](https://raw.githubusercontent.com/ZBGC/Real-Florida-Overhaul/main/docs/whats_new_v260.jpg)\n\n- **Pollo Tropical:** all six restaurants, with the real logo as raised letters, plus roadside signs, drive-thru signs, cups and bags\n- **Real gas stations, banks and stores** that match the names on the map\n- **Real vehicle names on the map** (Dinka Enduro is now Honda XL250) and real gun names (Desert Eagle .50 AE)\n- **Road signs that fit** inside their own panel\n- **76 more police decals**, City of Homestead included\n- **Billboards keep their real ads from far away**\n\nIncludes Real South Florida v1.9.0, Real Miami Signs v1.8.0, Real Brands VI v1.7.0 and Real Apps VI v1.5.0.\n"
+      }
     }
   ]
 }

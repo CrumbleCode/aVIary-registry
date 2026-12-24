@@ -330,6 +330,34 @@
       "changelog": {
         "en": "GTA6 Custom Radio adds your own **Custom** station to GTA VI's radio wheel (PC, game version 1.0.2.1, VISE).\nPlay your own music (MP3, FLAC, WAV, OGG, MP4 / M4A / AAC, WMA), YouTube / YouTube Music playlists, SoundCloud links, your Plex or Subsonic server, Spotify, Apple Music or TIDAL on it.\n\n### New in 2.0.2\n\n**Fixes and one new setting.** Built for VISE 0.9.8, the newest.\n\n**New**\n\n- **Pause on phone calls** (Playback tab, `pause_on_calls`). On by default, as before. Turn it off to keep Custom and your stations playing through calls. Issue #139, requested by RyanLukeGabrinao.\n\n**Fixes**\n\n- **Custom cut in and out during the Thrillbilly Mud Club race.** With the Genre filter on Any taste, "
       }
+    },
+    {
+      "version": "2.0.3",
+      "released": "2026-12-24",
+      "asset": {
+        "url": "https://github.com/kunaiss/GTA-6-Custom-Radio-Station/releases/download/v2.0.3/GTA6-Custom-Radio.zip",
+        "sha256": "7c0a73a8e2385c1d8e5a1ada1dd7589941e9c5e2bcfee2d08dc5ae87b26049d7",
+        "size": 1929538
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "GTA6-Custom-Radio/plugins/**",
+          "to": "{exe}/plugins/"
+        },
+        {
+          "from": "GTA6-Custom-Radio/plugins/gta6-custom-radio/Soloist.Native.exe",
+          "to": "{exe}/plugins/gta6-custom-radio/",
+          "program": true
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "GTA6 Custom Radio adds your own **Custom** station to GTA VI's radio wheel (PC, game version 1.0.2.1, VISE).\nPlay your own music (MP3, FLAC, WAV, OGG, MP4 / M4A / AAC, WMA), YouTube / YouTube Music playlists, SoundCloud links, your Plex or Subsonic server, Spotify, Apple Music or TIDAL on it.\n\n### New in 2.0.3\n\n**Song covers on the wheel, clubs that play your music, and fixes.** Built for VISE 0.9.10, the newest.\n\n**New**\n\n- **Song cover on the wheel** (Wheel & appearance, `wheel_cover`). A station shows the cover of the song playing on it as its picture on the radio wheel, and keeps the cover of its last song. Stations without a logo of their own (Custom with the CUSTOM artwork) do this by "
+      }
     }
   ]
 }

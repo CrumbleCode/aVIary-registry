@@ -53,6 +53,28 @@
       "changelog": {
         "en": "## Windows host update for iFruit Companion 0.9.4\n\n1. Close GTA and VODKA. Download **ifruit_store.dll** below and replace the file in `VODKA/mods/`.\n2. Save your pages in Home Assistant. Open `mods/ifruit/apps/ha_companion/Setup.cmd` and press Enter to reuse your pairing.\n3. Start VODKA and open Home Assistant on the phone.\n\nThis preview supports independent page layouts, automatic navigation, a Home Assistant tile that follows its app, and minus/plus thermostat controls. The existing Windows Companion 0.9.3 client works with this host.\n\nThe 25 Python and 56 Rust tests passed. In-game verification of switching between different page layouts is pending. This is a host-only update. The SDK and examples are available in [v0.2.0](https://github.com/ScymicX/iFruit-Store/releases/tag/v0.2.0).\r\n"
       }
+    },
+    {
+      "version": "0.2.0",
+      "released": "2026-12-13",
+      "asset": {
+        "url": "https://github.com/ScymicX/iFruit-Store/releases/download/v0.2.0/ifruit_store.dll",
+        "sha256": "f297ff4ad11830706a79c44f7ff924a84d00cf6176fc0a121a577ec727462a3c",
+        "size": 975360
+      },
+      "builds": {},
+      "install": [
+        {
+          "from": "ifruit_store.dll",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [
+        "{mods}/ifruit/"
+      ],
+      "changelog": {
+        "en": "## Build a phone app with an AI chat\r\n\r\nAttach **LLM_CONTEXT.md** to a coding chat and describe the app you want. Start with the prompt at the top. It includes the layout v2 guide, protocol, schema, complete C# and Python examples, tests, validation and packaging tools. For chats that support archives, attach **iFruit-Devkit.zip** instead. Use a clean download and keep credentials private. Review generated code before running it.\r\n\r\n## Downloads for Windows x64 and VODKA\r\n\r\n- **iFruit-Devkit.zip** includes the matching DLL, Home Panel demo, offline Layout Studio and AI guide. Extract it and read START_HERE.md.\r\n- **ifruit_store.dll** is the standalone host with iFruit Store and Now Playing. "
+      }
     }
   ]
 }

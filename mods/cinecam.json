@@ -57,6 +57,26 @@
       "changelog": {
         "en": "<p align=\"center\">\n  <img src=\"https://github.com/etaif725/CineCam/raw/v2.1.0/docs/screenshots/readme/header-xmas.jpg\" alt=\"CineCam 2.1.0\" width=\"100%\">\n</p>\n\n# CineCam 2.1.0\n\nCineCam 2.1.0 is ready for VODKA 0.9.2 with VISE 0.9.8 on GTA VI 1.0.2.1 in story mode. If you run 2.0.0, update.\n\n**New animation engine, updated for VISE 0.9.x, with many bug fixes and quality of life changes.** Cinematic chase now moves like a camera car. A launch drops the lens back. Braking brings it in. A corner turns the lens toward the exit and banks the horizon.\n\n**Pure vanilla control for player input.** Steering, gas, reverse, look, Focus and streaming stay with the game. Flying drone, Dynamic drone and Chopper chase keep CineCam's own shot, because those three are specific experiences.\n\nCineCam is a controller-first console driving camera. Mouse and keyboard stay simulated either way. MKB support may be lacking for the time being. Better MKB support is planned for the future.\n\nOpen **Settings → Camera → Cinematic**. Set **Cinematic Vehicle Crash Frequency** to 0. Set **Idle Camera** to Off. CineCam already covers both of those shots.\n\n## What's new\n\n- Chase, rider, scooter and saved presets keep the CineCam shot in reverse. With a controller, Reverse flip swings that shot to the front, and gas brings it home. A mouse keeps its own angle.\n- Look-behind follows the game's own control, so a keyboard key works as well as R3. Let go and the angle you had before comes back.\n- Preset positions are back where 2.0.0 had them.\n- Street chase rises before a short bridge or ramp so the road ahead stays in view.\n- Look-behind on Flying drone and Dynamic drone holds the car steady.\n- Chopper chase sits on the right of the car at 85 to 115 ft. In a crash the heli stays where it is and zooms in with a slight tilt while the game runs in slow motion.\n- Focus and highlights keep the camera view.\n- The F2 menu comes in English, Spanish, Russian, Ukrainian, French, German and Portuguese.\n\nThe full list"
       }
+    },
+    {
+      "version": "2.0.0",
+      "released": "2026-12-21",
+      "asset": {
+        "url": "https://github.com/etaif725/CineCam/releases/download/v2.0.0/CineCam-2.0.0.zip",
+        "sha256": "3a8a2e80cfbdf1dac53690c9da815f84175fbac6301ea5cb931d5db9aeac6a6d",
+        "size": 6554416
+      },
+      "builds": {},
+      "install": [
+        {
+          "from": "CineCam-2.0.0/src/scripts/**",
+          "to": "{exe}/scripts/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "<p align=\"center\">\n  <img src=\"https://github.com/etaif725/CineCam/raw/v2.0.0/docs/screenshots/readme/header-xmas.jpg\" alt=\"CineCam 2.0, the holiday update\" width=\"100%\">\n</p>\n\n# CineCam 2.0: the holiday update 🎄\n\n**Merry Christmas, everyone.** This is the biggest CineCam release so far. Almost every part of the mod was rebuilt, from the menu to the way the camera reads your car. If you run CineCam (or ViceCam 1.3 and older), update. It's worth it.\n\nViceCam is now **CineCam**. Same mod, new name, and the installer upgrades an old install in place.\n\n![CineCam 2.0 on a rainy Vice City boulevard lit for Christmas](https://github.com/etaif725/CineCam/raw/v2.0.0/docs/screenshots/readme/christmas."
+      }
     }
   ]
 }

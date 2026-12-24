@@ -277,6 +277,30 @@
       "changelog": {
         "en": "Take a car down to the coast, watch the sea pull back and try to outrun a 70 m wave. Open **FUN → Playground** to get started.\n\n## Downloads\n\n**Windows x64** · [Download Mango Menu 1.1.0-beta.26](https://github.com/Lorkydey/MangoMenu/releases/download/v1.1.0-beta.26/MangoMenu-1.1.0-beta.26-win64.zip) · [SHA-256](https://github.com/Lorkydey/MangoMenu/releases/download/v1.1.0-beta.26/MangoMenu-1.1.0-beta.26-win64.zip.sha256)\n\n> [!WARNING]\n> **PS5 jailbreak · VERY EARLY PRE-ALPHA**\n>\n> Only controller input and wave simulation have been tested offline on a PC. No PS5 hardware or firmware has been tested. There is no PS5 game plugin to install yet. Do not copy the Windows DLL or ASI files to a c"
       }
+    },
+    {
+      "version": "1.1.0-beta.27",
+      "released": "2026-12-24",
+      "asset": {
+        "url": "https://github.com/Lorkydey/MangoMenu/releases/download/v1.1.0-beta.27/MangoMenu-1.1.0-beta.27-win64.zip",
+        "sha256": "b706860c9b0e48e6dc9e5c1b72dea4adc65bc7260a92d86aabf6b1d1cedf89df",
+        "size": 19041635
+      },
+      "builds": {
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "mods/**",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [
+        "{mods}/MangoMenu/settings.ini"
+      ],
+      "changelog": {
+        "en": "Hold **L1** and tap **R1** to change your mask. Mango now leaves those buttons alone. The same fix applies to **LB + RB** on Xbox controllers. Thanks for [reporting it](https://github.com/Lorkydey/MangoMenu/issues/30).\n\n[**Download Mango Menu beta 27 for Windows x64**](https://github.com/Lorkydey/MangoMenu/releases/download/v1.1.0-beta.27/MangoMenu-1.1.0-beta.27-win64.zip) · [SHA-256](https://github.com/Lorkydey/MangoMenu/releases/download/v1.1.0-beta.27/MangoMenu-1.1.0-beta.27-win64.zip.sha256)\n\n### Favorites Wheel\n\nThe controller shortcut is off by default. Your saved favorites stay in place.\n\n1. Go to **Settings → Hotkeys → Favorites Wheel** and pick two buttons. Keep **B / Circle** free "
+      }
     }
   ]
 }

@@ -62,6 +62,90 @@
       "changelog": {
         "en": "## What's new\r\n\r\n- The clerk's prompt shows up faster. The mod now spots the clerk while you walk up, so there is usually no wait at the counter.\r\n- When you come back to a clerk you already met, the prompt no longer has to wait again.\r\n\r\n## Install\r\n\r\nClose the game, then extract `Clerk-Shop-0.7.1.zip` into the folder where VISE is installed. For larp-more-better, that is the `bin` folder.\r\n\r\n**Updating?** Replace `clerk_shop.asi` and keep your own `clerk_shop_racks.txt`, so the stores you visited stay remembered.\r\n\r\nNeeds [VISE](https://github.com/letilav0/VISE) and game build 1.0.2.1. Story mode only."
       }
+    },
+    {
+      "version": "0.7.0",
+      "released": "2026-12-22",
+      "asset": {
+        "url": "https://github.com/majiclama97531-creator/clerk-shop/releases/download/v0.7.0/Clerk-Shop-0.7.0.zip",
+        "sha256": "916e2a590e6f36233a508b96c9c305510edd50cd4513def40475df77c3c1be33",
+        "size": 137921
+      },
+      "builds": {},
+      "install": [
+        {
+          "from": "plugins/clerk_shop.asi",
+          "to": "{exe}/plugins/"
+        },
+        {
+          "from": "plugins/clerk_shop_racks.txt",
+          "to": "{exe}/plugins/"
+        },
+        {
+          "from": "scripts/clerk_shop.luau",
+          "to": "{exe}/scripts/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "**New**\r\n- The mod now reads each store's own list of racks when the store loads. The clerk should have everything on your first visit, without walking past the racks first.\r\n\r\n**Fixed**\r\n- Sections that were missing from the clerk's list because you had not been near their rack yet, such as sneakers and eyewear in the thrift store.\r\n\r\nIf the clerk's list is still short in a store, open an issue with the `clerk_shop` lines from `vise.log` and say which store it was.\r\n\r\nNeeds VISE and game build 1.0.2.1. Story mode only.\r\nTo install or update: close the game and extract the zip into the folder where VISE is installed (for larp-more-better, the `bin` folder). When you update, keep your own `cl"
+      }
+    },
+    {
+      "version": "0.6.1",
+      "released": "2026-12-22",
+      "asset": {
+        "url": "https://github.com/majiclama97531-creator/clerk-shop/releases/download/v0.6.1/Clerk-Shop-0.6.1.zip",
+        "sha256": "1408129d4796fbf396a4bf088aed05a7fca99806d0b2656bbe925305a6e3b02f",
+        "size": 131730
+      },
+      "builds": {},
+      "install": [
+        {
+          "from": "plugins/clerk_shop.asi",
+          "to": "{exe}/plugins/"
+        },
+        {
+          "from": "plugins/clerk_shop_racks.txt",
+          "to": "{exe}/plugins/"
+        },
+        {
+          "from": "scripts/clerk_shop.luau",
+          "to": "{exe}/scripts/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "**New**\r\n- Works on larp-more-better.\r\n\r\n**Fixed**\r\n- The backup key is now backslash (`\\`). It was F7, which also switches the first-person camera in some runners.\r\n\r\nNeeds VISE and game build 1.0.2.1. Story mode only.\r\nTo install or update: close the game and extract the zip into the folder where VISE is installed (for larp-more-better, the `bin` folder). When you update, keep your own `clerk_shop_racks.txt` so your visited stores stay remembered."
+      }
+    },
+    {
+      "version": "0.6.0",
+      "released": "2026-12-22",
+      "asset": {
+        "url": "https://github.com/majiclama97531-creator/clerk-shop/releases/download/v0.6.0/Clerk-Shop-0.6.0.zip",
+        "sha256": "4f12d1dfe866f1e4cf0892b544577f1c8f060de90d67e3ac9569ee40d59e5d90",
+        "size": 131696
+      },
+      "builds": {},
+      "install": [
+        {
+          "from": "plugins/clerk_shop.asi",
+          "to": "{exe}/plugins/"
+        },
+        {
+          "from": "plugins/clerk_shop_racks.txt",
+          "to": "{exe}/plugins/"
+        },
+        {
+          "from": "scripts/clerk_shop.luau",
+          "to": "{exe}/scripts/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "First public release.\r\n\r\n- Walk up to the clerk in a clothing or shoe store and see everything it sells in one menu\r\n- With both characters there, you get two prompts, Triangle and Square: one for each character's clothes\r\n- Only sells what that store has on its racks\r\n- F7 as a backup key\r\n\r\nNeeds VISE and game build 1.0.2.1. Story mode only.\r\nTo install: close the game and extract the zip into the folder where VISE is installed."
+      }
     }
   ]
 }

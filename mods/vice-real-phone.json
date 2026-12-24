@@ -70,6 +70,39 @@
       "changelog": {
         "en": "- The cards for calls and messages, and the text while the phone is open, have the same look as the menus and cards of HUD Meters and Mission & Moments Replay.\n- The cards stand below the cards of those mods, and do not cover them.\n\n**Update from 1.0.0:** close the game, and replace `vice-real-phone.addon64` in the folder of your game runner. Your buttons and your paired phone stay as they are.\n"
       }
+    },
+    {
+      "version": "1.0.0",
+      "released": "2026-12-17",
+      "asset": {
+        "url": "https://github.com/bwcon/vice-real-phone/releases/download/v1.0.0/RealPhone-1.0.0.zip",
+        "sha256": "5f5ed195d2fb456aeefba164de19365cdda3f448f35d1748874a8c413d7e5219",
+        "size": 1736218
+      },
+      "builds": {},
+      "install": [
+        {
+          "from": "vice-real-phone.addon64",
+          "to": "{exe}/"
+        },
+        {
+          "from": "vice-phone-link/vice-phone-link.exe",
+          "to": "{exe}/vice-phone-link/",
+          "program": true
+        },
+        {
+          "from": "vice-phone-link/scrcpy-server-v5.1",
+          "to": "{exe}/vice-phone-link/"
+        },
+        {
+          "from": "vice-phone-link/LICENSE-scrcpy.txt",
+          "to": "{exe}/vice-phone-link/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "\nFirst public version.\n\n- The screen of your own Android phone on the phone in the game, over USB or Wi-Fi.\n- Tap, drag and scroll with the mouse. Type with the on-screen keyboard of your phone.\n- A ring sound and a card in the game for calls and messages. Answer, decline or dismiss a call from the game.\n- Choose your own buttons in `vice-real-phone.ini`, also for the gamepad.\n- A hide button for streams and recordings.\n"
+      }
     }
   ]
 }

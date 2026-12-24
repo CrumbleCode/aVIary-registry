@@ -58,6 +58,29 @@
       "changelog": {
         "en": "## Changes\n\n- The radio preloads the next track in the background. When you skip, the current song keeps playing until the next track has audio ready.\n- If a track fails to load or decode, the radio tries another one. RT + X still goes back through playback history.\n- Lowered the default volume heard from outside the car from `0.70` to `0.60`.\n- The examples in `youtube.txt` are ready to edit without removing a comment marker. Replace the sample name and paste the full playlist page URL after the equals sign. Untouched examples and blank lines are ignored.\n\n## Update from v1.0.0\n\nClose the game and replace `plugins/gta6-custom-radio.asi` with the file from the ZIP. Keep your existing `youtube.txt` to preserve your playlists. If you keep your own `radio.ini`, set `outside_volume=0.6` to use the new exterior volume.\n\n[English instructions](https://github.com/dkznnsx/yt-playlist-radio/blob/main/README.md) · [Português](https://github.com/dkznnsx/yt-playlist-radio/blob/main/README.pt-BR.md) · [Español](https://github.com/dkznnsx/yt-playlist-radio/blob/main/README.es.md)"
       }
+    },
+    {
+      "version": "1.0.0",
+      "released": "2026-12-09",
+      "asset": {
+        "url": "https://github.com/dkznnsx/yt-playlist-radio/releases/download/v1.0.0/YT-Playlist-Radio-v1.0.0.zip",
+        "sha256": "c32a61585b89de867f8b3cf76d183701b61913ef2c1b20266c68c974c9d38f7e",
+        "size": 2012426
+      },
+      "builds": {},
+      "install": [
+        {
+          "from": "plugins/**",
+          "to": "{exe}/plugins/"
+        }
+      ],
+      "keep_on_update": [
+        "{exe}/plugins/gta6-custom-radio/radio.ini",
+        "{exe}/plugins/gta6-custom-radio/youtube.txt"
+      ],
+      "changelog": {
+        "en": "Copy the included plugins folder next to the port executable, then put your playlist page links in youtube.txt. Open the repository README for instructions in English, Portuguese and Spanish."
+      }
     }
   ]
 }

@@ -51,6 +51,26 @@
       "changelog": {
         "en": "Fixes a slowdown that could apply twice after reloading the mods in game (Insert key), with \"Slow down time\" at 1.5x and \"Longer sunsets\" at 1.5x, or with some values typed by hand in the settings file. It lasted until the game next changed its own clock speed.\n\n**Update:** with the game closed, replace `mods\\Sundial.asi`. Your settings and menu stay as they are.\n\n**Needs:** GTA VI 1.0.2.1 with VODKA, and ViceHook 0.9.0. Native Settings is optional: it adds a Sundial tab to the game's Settings.\n\n**New install:** with the game closed, copy the zip's `mods` folder next to `vodka.exe`. The [README](https://github.com/JGtm/Sundial#install) explains how to add the menu.\n"
       }
+    },
+    {
+      "version": "0.3.1",
+      "released": "2026-12-23",
+      "asset": {
+        "url": "https://github.com/JGtm/Sundial/releases/download/v0.3.1/Sundial-0.3.1.zip",
+        "sha256": "72c7a3d0321b814207fab9d8b10cfd791a6c9cb173646a046a3d9f5695662de6",
+        "size": 178483
+      },
+      "builds": {},
+      "install": [
+        {
+          "from": "mods/Sundial.asi",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "First public release.\n\nSundial makes sunsets last three times longer in GTA VI story mode. You can also slow down the day, the night or both, or stop the clock.\n\n**Needs:** GTA VI 1.0.2.1 with VODKA, and ViceHook 0.9.0. Native Settings is optional: it adds a Sundial tab to the game's Settings.\n\n**Install:** with the game closed, copy the zip's `mods` folder next to `vodka.exe`. The [README](https://github.com/JGtm/Sundial#install) explains how to add the menu.\n"
+      }
     }
   ]
 }

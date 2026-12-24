@@ -151,6 +151,35 @@
       "changelog": {
         "en": "First release."
       }
+    },
+    {
+      "version": "1.1.0",
+      "released": "2026-12-24",
+      "asset": {
+        "url": "https://github.com/eyedeuh/SELECTOR/releases/download/1.1.0/Selector-1.1.0.zip",
+        "sha256": "e1a451093529c2c2636e0fd67443197eeef658e29b201d46bc5e5abfb69ff08e",
+        "size": 713163
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "Selector.asi",
+          "to": "{mods}/"
+        },
+        {
+          "from": "Selector/**",
+          "to": "{mods}/Selector/"
+        }
+      ],
+      "keep_on_update": [
+        "{mods}/Selector/selector.ini"
+      ],
+      "changelog": {
+        "en": "**WHAT'S NEW IN 1.1.0**\r\n\r\n✣ Pick your own switch key. Set `switch_key` in selector.ini to a key like `B`, `F6` or `MOUSE4` & one press switches modes, no holding. Leave it on `reload` to keep holding reload like before  \r\n✣ Holding reload in a melee fight no longer switches your fire mode, since it's the heavy attack too  \r\n✣ Bursts finish themselves. Tap the trigger quick & you still get the whole burst, not one or two shots  \r\n✣ No more switching fire modes by accident while you walk or shoot. Selector used to mistake a movement key for your reload key  \r\n✣ It never switches with the trigger down, or right after a shot  \r\n✣ Safe mode holds from the first click. A quick tap could sneak a s"
+      }
     }
   ]
 }

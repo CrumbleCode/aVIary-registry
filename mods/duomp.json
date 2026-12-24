@@ -55,6 +55,102 @@
       "changelog": {
         "en": "This one's mostly fixes from a tester's report on 0.4.5. You both need 0.4.6 for them to work.\n\n**Fixed**\n- Shop doors, sliding doors, garage doors and gates one of you opens are open for both of you now\n- Getting in as a passenger takes one press instead of up to six\n- Pausing as a passenger doesn't leave you behind in a second car or helicopter anymore. You're put back next to the driver\n- People your friend kills are dead for both of you\n- Bodies don't vanish right in front of you\n- The street doesn't empty for your friend while the host is in a menu\n- With a bag in your hand at the back of your friend's car, the enter button doesn't pull you into the car anymore\n- Added guards against a crash from the tester's log. It might be the teleport crash too, but I'm not sure\n\n**New, off by default**\n- You can see the bag, snack or drink your friend is holding. The host adds `share_things=1` to `mods\\duomp\\online.ini` while the game is closed. The eating itself doesn't show yet\n\n**Not tested yet**\n- Getting in with a controller\n- Pausing in a helicopter\n- Putting a bag in the trunk of your friend's car\n- Containers and big gates\n\nI tried the rest on my own PC with a pretend friend, not with a real one yet. If something's off, tell me in the issues.\n\n**Which file?** `DuompLauncher.exe` installs it and keeps it updated. `Duomp.zip` you install by hand and it updates itself after that. `Duomp-manual.zip` never downloads anything. If you already have Duomp it updates when you start the game."
       }
+    },
+    {
+      "version": "0.4.5",
+      "released": "2026-12-22",
+      "asset": {
+        "url": "https://github.com/Brody987/duomp/releases/download/v0.4.5/Duomp-manual.zip",
+        "sha256": "4f12a6be7eb9b4da29a85187709f7366a33f57235bd66d5c49ce96bc2b60ce4c",
+        "size": 14567114
+      },
+      "builds": {},
+      "install": [
+        {
+          "from": "Duomp/mods/duomp.dll",
+          "to": "{mods}/"
+        },
+        {
+          "from": "Duomp/mods/duomp/**",
+          "to": "{mods}/duomp/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "**The host decides the settings now**\n\n**Changes**\n\n- The host's F6 settings count for everyone in the game: **No police or attackers**, **PvP** and **Same car paint and tuning**. If the host changes one, it changes for everybody\n- Only the host has to turn PvP on now\n- When you join someone you see \"(host decides)\" next to those. You get your own settings back when you leave\n- The extras in `online.ini`, like `share_songs` and `share_load`, only need to be on for the host. `run_in_menus` still has to be on for each of you before you start the game\n- Your name, how your friend sees you, car lights and updates are still your own\n\n**New, but off**\n\n- **Same car paint and tuning** in F6: your f"
+      }
+    },
+    {
+      "version": "0.4.4",
+      "released": "2026-12-22",
+      "asset": {
+        "url": "https://github.com/Brody987/duomp/releases/download/v0.4.4/Duomp-manual.zip",
+        "sha256": "32f44a1dbd0cc1b6e38d5adeebe8369a41d0e8c65dc38412e63a4ac9ce119e61",
+        "size": 14547089
+      },
+      "builds": {},
+      "install": [
+        {
+          "from": "Duomp/mods/duomp.dll",
+          "to": "{mods}/"
+        },
+        {
+          "from": "Duomp/mods/duomp/**",
+          "to": "{mods}/duomp/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "**The map, the menu and dying don't break everything anymore**\n\nThat was behind most of what people told me: vanishing boats, duplicated cars, wrong colours and getting thrown out of your seat. Thanks for the reports and logs. You both need 0.4.4 for these to work properly.\n\n**Changes**\n\n- Police helicopters and boats are shared, and hits on police count for both of you\n- Boats, helicopters and cars you've used stay visible to your friend when they're empty\n- More of the same traffic and street people for both of you\n- Walking looks smoother, mostly indoors and up close\n- Every punch shows, not just the first one\n\n**Fixes**\n\n- Opening the map or menu doesn't disconnect you from each other or"
+      }
+    },
+    {
+      "version": "0.4.1",
+      "released": "2026-12-22",
+      "asset": {
+        "url": "https://github.com/Brody987/duomp/releases/download/v0.4.1/Duomp-manual.zip",
+        "sha256": "acd08686f7454111e171f3c13282fd04aa81611278910b87b74ea5c15ad62966",
+        "size": 14492613
+      },
+      "builds": {},
+      "install": [
+        {
+          "from": "Duomp/mods/duomp.dll",
+          "to": "{mods}/"
+        },
+        {
+          "from": "Duomp/mods/duomp/**",
+          "to": "{mods}/duomp/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "**You can see each other punch now**\n\n- When your friend punches or kicks someone, you see it. It's always on, no setting needed. You both need 0.4.1\n- If you had `share_swings` in your `online.ini`, you can leave it, it doesn't do anything anymore\n\n**Good to know**\n\n- It shows punches at you or at street people, not swings at thin air\n- It works between the host and the first friend who joined, not players 3 to 6 yet\n- While your friend's punch is showing (about a second), street people's punches don't hurt you\n\n**Heads up**\n\nI haven't seen this one in the actual game yet. If your friend's character keeps fighting when it shouldn't, or you lose health out of nowhere, tell me.\n\nEverything fr"
+      }
+    },
+    {
+      "version": "0.4.0",
+      "released": "2026-12-22",
+      "asset": {
+        "url": "https://github.com/Brody987/duomp/releases/download/v0.4.0/Duomp-manual.zip",
+        "sha256": "1e253ec0873e5f263d6b7dee2ac58ca6281b989707dce4866eed92091caa1a54",
+        "size": 14488815
+      },
+      "builds": {},
+      "install": [
+        {
+          "from": "Duomp/mods/duomp.dll",
+          "to": "{mods}/"
+        },
+        {
+          "from": "Duomp/mods/duomp/**",
+          "to": "{mods}/duomp/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "**Helicopters, planes, bikes, trailers and a lot of crash fixes**\r\n\r\nYou told me boats work now but helicopters crash, so I went through every kind of vehicle I hadn't tested, plus all the crash logs you sent. Thanks for those.\r\n\r\n**Crashes**\r\n\r\n- **Helicopters**: two different crashes from your logs. Parts of a character got deleted or swapped while the game was still using them\r\n- **Random crashes while walking or driving around**: same kind of thing, with something that just happened to a character\r\n- **Boats**: the crash when your friend sits down in one\r\n- My mod and the game take turns properly now, even when a lot is going on. That didn't hold up in 0.3.9\r\n- 13 more crash guards\r\n\r\n**"
+      }
     }
   ]
 }

@@ -49,6 +49,26 @@
       "changelog": {
         "en": "The wheelchair control tab and guide now hide when you open the pause menu or map and return during gameplay. Close the game and replace RollClub.asi beside ViceHook.dll. Parking, paint and handling controls are unchanged.\n\nDownload the **win64 ZIP** for offline story mode. [ViceHook](https://github.com/0x000NULL/vicehook) is installed separately. The source archive built successfully and passed automated tests. In-game menu behavior still needs confirmation."
       }
+    },
+    {
+      "version": "28",
+      "released": "2026-12-20",
+      "asset": {
+        "url": "https://github.com/KingofKFCJamal/Roll-Club-GTA6/releases/download/v28/RollClub-v28-win64.zip",
+        "sha256": "0c7c333a8b99b4b2cee033ba9b2e32720112e3b7f65cef52f632c84bc9ca4c39",
+        "size": 171535
+      },
+      "builds": {},
+      "install": [
+        {
+          "from": "RollClub.asi",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "Download **RollClub-v28-win64.zip** for the Windows x64 plugin. Extract `RollClub.asi` into the `mods` folder beside `ViceHook.dll`, then start story mode or press Insert to reload ViceHook plugins.\r\n\r\nFind the wheelchair outside the lakehouse. Hold **/** while seated for controls. Press **1** to switch between Realistic and Chaotic handling and **4** or **Numpad 4** to cycle through 11 paint options.\r\n\r\nThe movement, parking and paint simulations passed. Physical paint changes were confirmed in-game. Some interactions still require leaving the chair, and full story completion has not been verified."
+      }
     }
   ]
 }

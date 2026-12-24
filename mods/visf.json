@@ -41,8 +41,8 @@
         "size": 47889549
       },
       "builds": {
-        "vodka": "works",
-        "larpcity": "works"
+        "larpcity": "works",
+        "vodka": "works"
       },
       "install": [
         {
@@ -59,6 +59,130 @@
         }
       ],
       "keep_on_update": []
+    },
+    {
+      "version": "0.1.32-wip",
+      "released": "2026-12-24",
+      "asset": {
+        "url": "https://github.com/fxceless/VISF/releases/download/v0.1.32-wip/VISF-v0.1.32-wip.zip",
+        "sha256": "edc5a08e5e583e7ad17162aeb8883f252fdde52664a708faeb1172901e0d3422",
+        "size": 47906862
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "bin/xinput1_4.dll",
+          "to": "{exe}/"
+        },
+        {
+          "from": "bin/bbc_mods.dll",
+          "to": "{exe}/"
+        },
+        {
+          "from": "mods/**",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "### Siren for Lucia\n\nIn free roam as Lucia, open your phone with **Up** or **D-pad Up** and choose **Siren** (the pink bee). Only Lucia gets this app.\n\n- **Dancers** lets you book one of 10 female dancers. Each profile shows the fee ($180–$350). Lucia pays when you choose **Send Home**.\n- **Dates** lets you invite one of 50 women for free. Choose a profile directly, without swiping.\n\nConfirm the invitation with **Send** in **WhatUp!**. Your guest can come to your safehouse, or you can follow the pickup marker. Once she’s nearby, use **Spend Time** or **Quick Start** (**F8** or **LB + D-pad Up**). With two compatible guests, choose **Pair** or **Trio**.\n\nSiren works with the existing animatio"
+      }
+    },
+    {
+      "version": "0.1.30-wip",
+      "released": "2026-12-23",
+      "asset": {
+        "url": "https://github.com/fxceless/VISF/releases/download/v0.1.30-wip/VISF-v0.1.30-wip.zip",
+        "sha256": "c5194c36153543182c0f3ab1b9f8e515c57c7d1e68ebab84bfdebe3d539a7b42",
+        "size": 42283239
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "bin/xinput1_4.dll",
+          "to": "{exe}/"
+        },
+        {
+          "from": "bin/bbc_mods.dll",
+          "to": "{exe}/"
+        },
+        {
+          "from": "mods/**",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "### 18 new trio positions\r\n\r\n- Jason has **18 new positions** with two female guests. Select **Trio** to cycle through all **23 positions** in one list, starting with **Reverse Seat**.\r\n- Use **Next Stage** or **Previous Stage** to move through the list in either direction. On a controller, hold **LB** and press **D-pad Right** or **D-pad Left**. The list wraps at both ends.\r\n- The full collection now includes **180 positions across 22 packs**.\r\n\r\nClose the game before updating. Download **`VISF-v0.1.30-wip.zip`** for standalone installation. For LARP, extract it into the launcher folder. For VODKA, place both DLLs from `bin` beside `vodka.exe` and copy the `mods` folder there. BBC Mod Manag"
+      }
+    },
+    {
+      "version": "0.1.29-wip",
+      "released": "2026-12-23",
+      "asset": {
+        "url": "https://github.com/fxceless/VISF/releases/download/v0.1.29-wip/VISF-v0.1.29-wip.zip",
+        "sha256": "b9f0711a3b941f54e64fc3d2629b1d374c71aa0d2da5d0b6e2eb4ec91eb7e0f5",
+        "size": 33385006
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "bin/xinput1_4.dll",
+          "to": "{exe}/"
+        },
+        {
+          "from": "bin/bbc_mods.dll",
+          "to": "{exe}/"
+        },
+        {
+          "from": "mods/**",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "### Optional NPC approaches\r\n\r\n- **Lucia** can receive offers from men on foot in clubs or on the street. Negotiate a rate or wave them off. No car or dancing is required.\r\n- **Jason** can be approached by women in clubs. Both opening lines get a 15 percentage point bonus when she starts the conversation. Follow-up replies use the usual interest system.\r\n- **Ambient NPC Propositions** starts off. Enable it under **Pause → Mod Settings → Intimacy** in free roam. The feature skips mission and script-owned NPCs and stays inactive if the game layout or mission state cannot be verified.\r\n- Pedestrians use short movement commands. Declining an offer, cancelling, or turning off the setting lets tho"
+      }
+    },
+    {
+      "version": "0.1.28-wip",
+      "released": "2026-12-23",
+      "asset": {
+        "url": "https://github.com/fxceless/VISF/releases/download/v0.1.28-wip/VISF-v0.1.28-wip.zip",
+        "sha256": "ff12a2dc443df416f2065db2765c97907e50e8f886287af483730bee90edf07e",
+        "size": 33378308
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "bin/xinput1_4.dll",
+          "to": "{exe}/"
+        },
+        {
+          "from": "bin/bbc_mods.dll",
+          "to": "{exe}/"
+        },
+        {
+          "from": "mods/**",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "### Lucia trio alignment\n\n- With two male guests, Lucia now adjusts her reach to each guest in **Kneeling Together**, **Kneeling Turn**, and **Low Squat**. The adjustment follows the guest when the two switch sides.\n- With two female guests, **Entwined**, **Three Together**, and **Close Embrace** have revised hand placement, head spacing, and floor contact.\n\nClose the game before updating. Install both DLLs and the updated animation packs together. For LARP, extract the ZIP into the launcher folder. For VODKA, place both DLLs from `bin` beside `vodka.exe` and copy the `mods` folder into the same directory. BBC Mod Manager users can update the universal package through the manager.\n"
+      }
     }
   ]
 }

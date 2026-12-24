@@ -50,6 +50,57 @@
         }
       ],
       "keep_on_update": []
+    },
+    {
+      "version": "1.2.0",
+      "released": "2026-12-22",
+      "asset": {
+        "url": "https://github.com/dumpsabfuck/gta6-lastfm/releases/download/v1.2.0/gta6-lastfm.zip",
+        "sha256": "ad8f0cdcc04552ed2b3c523a5a4f1c31fcd21c11525eeddf4859997fdc42fc17",
+        "size": 877345
+      },
+      "builds": {},
+      "install": [
+        {
+          "from": "packages/**",
+          "to": "{exe}/packages/"
+        }
+      ],
+      "keep_on_update": []
+    },
+    {
+      "version": "1.1.0",
+      "released": "2026-12-21",
+      "asset": {
+        "url": "https://github.com/dumpsabfuck/gta6-lastfm/releases/download/v1.1.0/gta6-lastfm.zip",
+        "sha256": "07eec913ea467abe691b6e624dbc3a3b130530aaa859d55b5be9327430bed515",
+        "size": 515739
+      },
+      "builds": {},
+      "install": [
+        {
+          "from": "packages/**",
+          "to": "{exe}/packages/"
+        }
+      ],
+      "keep_on_update": []
+    },
+    {
+      "version": "1.0.0",
+      "released": "2026-12-21",
+      "asset": {
+        "url": "https://github.com/dumpsabfuck/gta6-lastfm/releases/download/v1.0.0/gta6-lastfm.zip",
+        "sha256": "5844e86c33bece8a738b00d0cebd73da8e909886305aa8a4202ecbf0f9afba96",
+        "size": 510964
+      },
+      "builds": {},
+      "install": [
+        {
+          "from": "packages/**",
+          "to": "{exe}/packages/"
+        }
+      ],
+      "keep_on_update": []
     }
   ]
 }

@@ -54,6 +54,26 @@
       "changelog": {
         "en": "**Updating:** delete `mods\\a6config\\news\\news.txt` (keep a copy if you changed it), or the new articles will not appear.\n\nNew:\n\n- **Unsolved killings:** if somebody dies and the police do not come after you, the article says that nobody knows who did it. Its photo shows the crime scene, taken from an angle without you in it\n- **Attacks:** ten or more dead at once are breaking news, with articles of their own for cars and for an unknown attacker\n- **Shots fired from a car:** the article names the car, the street and the time of the first shot\n- **Stolen cars:** the unnamed owner gives a made-up interview and says when it was taken and whether it was reported. A car that is not stolen is registered to Jason or Lucia\n- **Killed police officers** have articles of their own\n- **Places:** articles name the street and the city or county, with 409 streets built in\n- 232 vehicles with make, model and often the year\n\nFixed:\n\n- A crash when the mod looked for people nearby\n- Short freezes from a slow memory check\n- Dark photos are brightened\n- Articles that made little sense, and jokes in articles about victims. Fewer absurd articles: 15 instead of 40 percent\n\nThe new kinds of articles pass the automatic tests, but not every one has been seen in the game yet.\n\n**What is this?** Leonida News is a single-player mod for GTA VI on PC that makes the news react to what you do. Normally the News app on your in-game phone ignores your crimes. With this mod, a police chase or shootout ends up in the news: a short while later you can open the app and read an article about it, with a photo taken at the scene.\n\n**Install:** unpack the zip into the game folder, so that you get `mods\\a6\\news\\news.dll`, then press Insert or start the game. Needs Audacity6 with `AudacityHook.dll` and `a6modloader.dll`, and game build 1.0.2.1. For new articles, delete `mods\\a6config\\news\\news.txt` first (keep a copy if you changed it).\n\n**Photosensitivity warning:** every photo comes with a short white flash a"
       }
+    },
+    {
+      "version": "0.11.0",
+      "released": "2026-12-23",
+      "asset": {
+        "url": "https://github.com/Audacity6L/Leonida-News/releases/download/v0.11.0/leonida-news-0.11.0.zip",
+        "sha256": "a6cc67f87df22ddc6b4fe8e7e0f176fc32f56d7c916d697f368cf1ea7ec33659",
+        "size": 265515
+      },
+      "builds": {},
+      "install": [
+        {
+          "from": "mods/a6/news/**",
+          "to": "{mods}/a6/news/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "**Leonida News is a single-player mod for GTA VI on PC that makes the news react to what you do.** Normally the News app on your in-game phone ignores your crimes. With this mod, a police chase or shootout ends up in the news: a short while later you can open the app and read an article about it, with a photo taken at the scene.\r\n\r\nFirst regular release. The mod itself is unchanged since 0.10.0.\r\n\r\n- Articles and photos of the scene confirmed in the game (security camera and witness photos; not every scenario has been seen yet)\r\n- Release packages are now built and tested automatically\r\n- README with screenshots and links\r\n\r\n**Install:** unpack the zip into the game folder, so that you get `"
+      }
     }
   ]
 }
