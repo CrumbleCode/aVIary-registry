@@ -18,8 +18,8 @@
     "nl": "De patchprogramma's van de release (Mandy-Areola-Patcher, Pester-UI-Patcher, de preset-installer) worden niet geplaatst; haal ze van de releasepagina als je ze wilt."
   },
   "how_to_use": {
-    "en": "Adults only. Press Esc: every mod has its own tab under Mod Settings, where you switch it on or off. F4 is first person. It brings its own loader (xinput1_4.dll) and does not work together with VISE or Kerosene.",
-    "nl": "Alleen voor volwassenen. Druk op Esc: elke mod heeft een eigen tabblad onder Mod Settings, waar je hem aan- of uitzet. F4 is first person. Hij brengt een eigen loader mee (xinput1_4.dll) en werkt niet samen met VISE of Kerosene."
+    "en": "Adults only. Press Esc: every mod has its own tab under Mod Settings, where you switch it on or off. F4 is first person. It brings its own loader (xinput1_4.dll), so VISE goes off while BBC Mods is on: your VISE and ViceHook mods, Kerosene too, then run on BBCVIHook (Mod Settings, BBCVIHook, Enable BBCVIHook on launch must stay on). Switch BBC Mods off and VISE comes back.",
+    "nl": "Alleen voor volwassenen. Druk op Esc: elke mod heeft een eigen tabblad onder Mod Settings, waar je hem aan- of uitzet. F4 is first person. Hij brengt een eigen loader mee (xinput1_4.dll), dus VISE gaat uit zolang BBC Mods aan staat: je VISE- en ViceHook-mods, ook Kerosene, draaien dan op BBCVIHook (Mod Settings, BBCVIHook, Enable BBCVIHook on launch moet aan blijven). Zet BBC Mods uit en VISE komt terug."
   },
   "images": [],
   "claims": {
@@ -338,7 +338,29 @@
       "keep_on_update": [],
       "changelog": {
         "en": "## BBC Mods v0.7.84 + BBC Mod Manager v0.3.84\n\n### VISF v0.1.39\n\nThe full collection now has **196 positions across 25 packs**. All 180 previous positions are included alongside **16 new positions** in three Foot Play packs.\n\n- **Balance** adds 14 positions for Jason and one woman, from **Raised Leg** through **Shoulder Rest**. Use Quick Start on level ground or use a bed.\n- **Table** adds **Table Edge** for the same pair. Use a supported table or kitchen counter.\n- **Together** adds **Kneeling Kiss** for Lucia and one invited female guest.\n\nDuring a compatible scene, use **Next Pack** (**LB + X**) to reach the pack. Hold **LB** and press **D-pad Right** or **D-pad Left** to move between pos"
-      }
+      },
+      "provides": [
+        {
+          "id": "vise",
+          "version": "0.9.5",
+          "plugins": "{root}/mods/BBCVIHook/plugins/",
+          "moves": [
+            {
+              "from": "{exe}/plugins/",
+              "to": "{root}/mods/BBCVIHook/plugins/"
+            },
+            {
+              "from": "{exe}/scripts/",
+              "to": "{root}/mods/BBCVIHook/scripts/"
+            }
+          ]
+        },
+        {
+          "id": "vicehook",
+          "version": "0.20.0",
+          "plugins": "{root}/mods/BBCVIHook/vice/"
+        }
+      ]
     }
   ]
 }
