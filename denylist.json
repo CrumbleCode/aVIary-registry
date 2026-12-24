@@ -622,5 +622,17 @@
   {
     "repo": "RaulKong878/gta6-real-car-logos-pengvin",
     "reason": "Linux-only port for PengVIn; aVIary runs on Windows"
+  },
+  {
+    "repo": "vilaherba-design/gta6-mod-team",
+    "reason": "a Claude Code plugin for making mods, not a mod"
+  },
+  {
+    "repo": "rairay91/GTA-6-Webshooters-PengVIn",
+    "reason": "Linux-only (PengVIn); aVIary runs on Windows"
+  },
+  {
+    "repo": "Shad0wrend/LocalMember",
+    "reason": "unlocks paid membership features without a membership"
   }
 ]

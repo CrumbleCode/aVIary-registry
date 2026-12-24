@@ -1,0 +1,59 @@
+{
+  "schema": 1,
+  "id": "prone-restored",
+  "name": "Prone Restored",
+  "author": "ItsReaperGirl",
+  "homepage": "https://github.com/ItsReaperGirl/ProneRestored-VI",
+  "license": "GPL-3.0",
+  "kind": "mod",
+  "category": [
+    "gameplay"
+  ],
+  "summary": {
+    "en": "Go prone again, and aim and shoot while lying down.",
+    "nl": "Ga weer plat op de grond liggen, en richt en schiet terwijl je ligt."
+  },
+  "description": {},
+  "how_to_use": {
+    "en": "Hold Crouch to go prone and crawl with the normal movement keys. Crouch or Jump gets you up. While it is on, the game's own Rest is not available.",
+    "nl": "Houd Crouch ingedrukt om te gaan liggen en kruip met de gewone bewegingstoetsen. Crouch of Jump laat je opstaan. Zolang het aan staat, werkt Rest van het spel niet."
+  },
+  "images": [
+    "https://raw.githubusercontent.com/ItsReaperGirl/ProneRestored-VI/main/docs/images/banner.jpg"
+  ],
+  "claims": {
+    "files": [],
+    "hotkeys": []
+  },
+  "requires": [
+    {
+      "id": "vise",
+      "min": "0.9.8"
+    }
+  ],
+  "conflicts": [],
+  "versions": [
+    {
+      "version": "0.1.3",
+      "released": "2026-12-23",
+      "asset": {
+        "url": "https://github.com/ItsReaperGirl/ProneRestored-VI/releases/download/v0.1.3/ProneRestored-0.1.3.zip",
+        "sha256": "01345ef34dd103b0a3606d92dccf63af60c4ede3c38eabb0e06cb60b94175d44",
+        "size": 118016
+      },
+      "builds": {},
+      "install": [
+        {
+          "from": "ProneRestored.asi",
+          "to": "{exe}/plugins/"
+        }
+      ],
+      "keep_on_update": [
+        "{exe}/plugins/ProneRestored.ini"
+      ],
+      "changelog": {
+        "en": "### Added\r\n- Hold crouch to go prone\r\n- The mod switches itself off on any game build other than 1.0.2.1\r\n\r\n### Changed\r\n- The crouch hold prompt says PRONE instead of REST\r\n- The game's Rest isn't available while the mod is on\r\n- Log wording: \"the player\" in place of \"he/him\"\r\n\r\n### Removed\r\n- The Z key and the ProneController setting\r\n\r\n### Fixed\r\n- Typing Z into a text box inside the game no longer makes you go prone\r\n- No longer goes prone while a shop menu is open\r\n\r\n### Thanks\r\n- krystiansatlawa-debug for suggesting hold to go prone in #1\r\n- FluidExtractor for the pull request in #2, and for testing it in the game\r\n\r\nHold to go prone was already planned, with Z as a temporary key until it was ready. Their work showed people wanted it sooner, so it moved up."
+      }
+    }
+  ]
+}

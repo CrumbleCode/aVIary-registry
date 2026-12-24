@@ -1,0 +1,56 @@
+{
+  "schema": 1,
+  "id": "no-more-forced-walk",
+  "name": "No More Forced Walk",
+  "author": "KRTBRT",
+  "homepage": "https://github.com/KRTBRT/NoMoreForcedWalk",
+  "license": "MIT",
+  "kind": "mod",
+  "category": [
+    "gameplay"
+  ],
+  "summary": {
+    "en": "Run and sprint in every place that forces you to walk.",
+    "nl": "Loop en sprint op elke plek waar het spel je laat wandelen."
+  },
+  "description": {},
+  "how_to_use": {
+    "en": "Works by itself. In the VISE menu (Insert), under Extensions & Custom Menus, you can also allow it in scripted mission scenes.",
+    "nl": "Werkt vanzelf. In het VISE-menu (Insert), onder Extensions & Custom Menus, kun je het ook toestaan in gescripte missiescènes."
+  },
+  "images": [
+    "https://raw.githubusercontent.com/KRTBRT/NoMoreForcedWalk/main/images/banner.png"
+  ],
+  "claims": {
+    "files": [],
+    "hotkeys": []
+  },
+  "requires": [
+    {
+      "id": "vise"
+    }
+  ],
+  "conflicts": [],
+  "versions": [
+    {
+      "version": "1.1.0",
+      "released": "2026-12-23",
+      "asset": {
+        "url": "https://github.com/KRTBRT/NoMoreForcedWalk/releases/download/v1.1.0/NoMoreForcedWalk-1.1.0.zip",
+        "sha256": "e1534c2a1785383e37fbf5d35268dcb038852501c0d695103b4d7ed858ed0d48",
+        "size": 77612
+      },
+      "builds": {},
+      "install": [
+        {
+          "from": "plugins/NoMoreForcedWalk.asi",
+          "to": "{exe}/plugins/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "Run and sprint in every place that forces you to walk: hotels, shops, apartments, clubs, restricted areas. Jason and Lucia.\r\n\r\n**New in 1.1.0**\r\n\r\n- It is now a VISE plugin instead of a script. Vodka updates replace the `scripts` folder and leave `plugins` alone, so the mod stays installed.\r\n- Its switches are in VISE's menu, under Extensions & Custom Menus.\r\n\r\n**Install**\r\n\r\nInstall it from Americas Launcher, or put `NoMoreForcedWalk.asi` from the zip in the `plugins` folder next to your runner. Coming from 1.0.0? Delete `scripts/NoMoreForcedWalk.luau` first.\r\n\r\nNeeds VISE 0.5.2 or newer and game build 1.0.2.1.\r\n\r\nMade by KRT BRT."
+      }
+    }
+  ]
+}

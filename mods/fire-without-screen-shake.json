@@ -1,0 +1,63 @@
+{
+  "schema": 1,
+  "id": "fire-without-screen-shake",
+  "name": "Fire Without Screen Shake",
+  "author": "yuroBH",
+  "homepage": "https://github.com/yuroBH/FireWithoutScreenShake",
+  "license": "None given",
+  "kind": "mod",
+  "category": [
+    "weapons"
+  ],
+  "summary": {
+    "en": "No screen shake when you fire, no shaking or growing crosshair, and no bullet spread.",
+    "nl": "Geen schuddend beeld als je schiet, geen schuddend of groeiend vizier en geen kogelspreiding."
+  },
+  "description": {},
+  "how_to_use": {
+    "en": "Works by itself. Hold Space + T in the game for the menu to turn each part on or off.",
+    "nl": "Werkt vanzelf. Houd in het spel Space + T ingedrukt voor het menu om elk onderdeel aan of uit te zetten."
+  },
+  "images": [
+    "https://raw.githubusercontent.com/yuroBH/FireWithoutScreenShake/main/screenshots/banner.jpg",
+    "https://raw.githubusercontent.com/yuroBH/FireWithoutScreenShake/main/screenshots/gallery_en_menu.jpg",
+    "https://raw.githubusercontent.com/yuroBH/FireWithoutScreenShake/main/screenshots/gallery_en_toast.jpg",
+    "https://raw.githubusercontent.com/yuroBH/FireWithoutScreenShake/main/screenshots/gallery_zh_menu.jpg"
+  ],
+  "claims": {
+    "files": [],
+    "hotkeys": [
+      "Space+T"
+    ]
+  },
+  "requires": [],
+  "conflicts": [],
+  "versions": [
+    {
+      "version": "1.0.1",
+      "released": "2026-12-24",
+      "asset": {
+        "url": "https://github.com/yuroBH/FireWithoutScreenShake/releases/download/v1.0.1/FireWithoutScreenShake.zip",
+        "sha256": "3a5c5b04d1e6704fa09488375187f47038101452e80771bacef48f224e7973bd",
+        "size": 105216
+      },
+      "builds": {},
+      "install": [
+        {
+          "from": "FireWithoutScreenShake.dll",
+          "to": "{mods}/"
+        },
+        {
+          "from": "FireWithoutScreenShake.ini",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [
+        "{mods}/FireWithoutScreenShake.ini"
+      ],
+      "changelog": {
+        "en": "- Fixed third-person look-back camera reset when holding right stick\r\n- Camera stabilization is now active for 0.8s after the last shot\r\n"
+      }
+    }
+  ]
+}

@@ -1,0 +1,76 @@
+{
+  "schema": 1,
+  "id": "vcos",
+  "name": "vcOS",
+  "author": "lethaltoast",
+  "homepage": "https://github.com/lethaltoast/vcOS",
+  "license": "None given",
+  "kind": "mod",
+  "category": [
+    "gameplay"
+  ],
+  "summary": {
+    "en": "Watch Dogs style hacking: profile people, drive cars by remote, drain cash and cause chaos.",
+    "nl": "Hacken zoals in Watch Dogs: bekijk het profiel van mensen, bestuur auto's op afstand, haal geld weg en zorg voor chaos."
+  },
+  "description": {},
+  "how_to_use": {
+    "en": "Take out the phone camera (WAiNK) and hold D-pad up to start vcOS. Aim at a person or car: Enter (pad: A), E (X) or Q (Y) runs a hack, Backspace (B) leaves.",
+    "nl": "Haal de camera van de telefoon (WAiNK) boven en houd D-pad omhoog ingedrukt om vcOS te starten. Richt op een persoon of auto: Enter (pad: A), E (X) of Q (Y) voert een hack uit, Backspace (B) stopt."
+  },
+  "images": [
+    "https://raw.githubusercontent.com/lethaltoast/vcOS/main/docs/media/ped-profile-briella.jpg",
+    "https://raw.githubusercontent.com/lethaltoast/vcOS/main/docs/media/ped-profile-emersyn.jpg",
+    "https://raw.githubusercontent.com/lethaltoast/vcOS/main/docs/media/ped-profile-rhiannon.jpg",
+    "https://raw.githubusercontent.com/lethaltoast/vcOS/main/docs/media/ped-profile-bianca.jpg"
+  ],
+  "claims": {
+    "files": [],
+    "hotkeys": [
+      "Enter",
+      "E",
+      "Q"
+    ]
+  },
+  "requires": [
+    {
+      "id": "vise",
+      "min": "0.9.5"
+    }
+  ],
+  "conflicts": [],
+  "versions": [
+    {
+      "version": "1.0.1",
+      "released": "2026-12-23",
+      "asset": {
+        "url": "https://github.com/lethaltoast/vcOS/releases/download/v1.0.1/vcOS-v1.0.1.zip",
+        "sha256": "994db00a4b0fe6b1d8cb479f4c64da36fc40871898c7a7ecb21978a3b1772a21",
+        "size": 948002
+      },
+      "builds": {},
+      "install": [
+        {
+          "from": "payload/plugins/vcos-overlay.asi",
+          "to": "{exe}/plugins/"
+        },
+        {
+          "from": "payload/scripts/vcos.luau",
+          "to": "{exe}/scripts/"
+        },
+        {
+          "from": "payload/scripts/vcos_data/**",
+          "to": "{exe}/mods/vcOS/data/"
+        },
+        {
+          "from": "payload/scripts/vcos_sfx/**",
+          "to": "{exe}/mods/vcOS/sfx/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "## What's New in v1.0.1\n- **10s cooldowns** on Skim Cash / Crypto Drain and Panic / Flee\n- **Skimming cash %** label under the Crypto Drain progress bar\n- **F8 / F9 hotkeys disabled by default** (no longer conflicts with Vodka's FPS counter)\n- **Live FruitBowl sync** for scan filter (All Targets, Peds Only, Vehicles Only) and scan radius via vise.events."
+      }
+    }
+  ]
+}

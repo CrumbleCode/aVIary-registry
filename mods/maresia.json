@@ -1,0 +1,67 @@
+{
+  "schema": 1,
+  "id": "maresia",
+  "name": "Maresia",
+  "author": "sadvoq",
+  "homepage": "https://github.com/sadvoq/maresia",
+  "license": "GPL-3.0",
+  "kind": "mod",
+  "category": [
+    "menus"
+  ],
+  "summary": {
+    "en": "A story mode menu made for the controller, in English and Portuguese. The Windows version is a beta.",
+    "nl": "Een menu voor het verhaal, gemaakt voor de controller, in het Engels en Portugees. De Windows-versie is een bèta."
+  },
+  "description": {},
+  "how_to_use": {
+    "en": "F6 (pad: RB + D-pad right) opens the menu; arrows move, Enter picks, Backspace goes back. F7 is vehicle boost, F8 vehicle jump. Settings are kept in %LOCALAPPDATA%\\Maresia.",
+    "nl": "F6 (pad: RB + D-pad rechts) opent het menu; pijltjes bewegen, Enter kiest, Backspace gaat terug. F7 is een snelheidsboost, F8 laat de auto springen. Instellingen staan in %LOCALAPPDATA%\\Maresia."
+  },
+  "images": [
+    "https://raw.githubusercontent.com/sadvoq/maresia/main/imagens/highlights.png",
+    "https://raw.githubusercontent.com/sadvoq/maresia/main/imagens/getaway.png",
+    "https://raw.githubusercontent.com/sadvoq/maresia/main/imagens/destaques.png"
+  ],
+  "claims": {
+    "files": [],
+    "hotkeys": [
+      "F6",
+      "F7",
+      "F8"
+    ]
+  },
+  "requires": [
+    {
+      "id": "vicehook",
+      "min": "0.28.1"
+    }
+  ],
+  "conflicts": [],
+  "versions": [
+    {
+      "version": "3.0.0",
+      "released": "2026-12-23",
+      "asset": {
+        "url": "https://github.com/sadvoq/maresia/releases/download/v3.0.0/maresia-3.0.0-windows-vicehook.zip",
+        "sha256": "50910f4e6a1ed4dba940518d81a4258353781399b15d074c2dd122f76702c750",
+        "size": 5145645
+      },
+      "builds": {},
+      "install": [
+        {
+          "from": "Maresia.asi",
+          "to": "{mods}/"
+        },
+        {
+          "from": "Maresia/**",
+          "to": "{mods}/Maresia/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "![Maresia 3.0](https://raw.githubusercontent.com/sadvoq/maresia/main/imagens/highlights.png)\r\n\r\n| | |\r\n|---|---|\r\n| Linux, PengVIn 0.3.1 | `maresia-3.0.0-pengvin-linux.zip` |\r\n| Windows, ViceHook 0.28.1+ (beta) | `maresia-3.0.0-windows-vicehook.zip` |\r\n\r\n## English\r\n\r\n- **Movie director:** films your driving with automatic cuts.\r\n- **Graded getaway:** lose the police and get a grade, from D to S.\r\n- **Race yourself:** beat the ghost of your best run.\r\n- **Ready-made scenes:** ten setups in one button, plus your own.\r\n- **Living chase, challenge of the day, stunt retry and crash replay.**\r\n- Free camera, garage, tuning, weapon parts, people, animals and objects.\r\n- Ten animated themes, a Christmas one included. Search, favorites, profiles and shortcuts.\r\n- Spawned cars no longer come with a tracker.\r\n\r\nA big update: it passes its automatic tests, but some new features still need more time in the real game. The Windows build has not been run in the real game yet. For GTA VI 1.0.2.1, story mode. Back up your save first.\r\n\r\n## Português\r\n\r\n- **Diretor de cinema:** filma você dirigindo, com cortes automáticos.\r\n- **Fuga com nota:** despiste a polícia e ganhe uma nota, de D a S.\r\n- **Corrida contra você:** vença o fantasma da sua melhor volta.\r\n- **Cenas prontas:** dez montagens num botão só, e as suas também.\r\n- **Perseguição viva, desafio do dia, dublê e reprise da batida.**\r\n- Câmera livre, garagem, oficina, peças de arma, pessoas, animais e objetos.\r\n- Dez temas animados, com um de Natal. Busca, favoritos, perfis e atalhos.\r\n- Os carros criados não vêm mais com rastreador.\r\n\r\nUma atualização grande: passa nos testes automáticos, mas algumas novidades ainda precisam de mais tempo no jogo de verdade. A versão de Windows ainda não rodou no jogo de verdade. Para o GTA VI 1.0.2.1, modo história. Guarde uma cópia do save antes.\r\n"
+      }
+    }
+  ]
+}

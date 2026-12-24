@@ -1,0 +1,62 @@
+{
+  "schema": 1,
+  "id": "modesty",
+  "name": "Modesty",
+  "author": "KingofKFCJamal",
+  "homepage": "https://github.com/KingofKFCJamal/Modesty-GTA6",
+  "license": "None given",
+  "kind": "mod",
+  "category": [
+    "characters"
+  ],
+  "summary": {
+    "en": "Blurs or covers nudists, club dancers and other female characters in story mode.",
+    "nl": "Vervaagt of bedekt naakte mensen, clubdanseressen en andere vrouwelijke personages in het verhaal."
+  },
+  "description": {},
+  "how_to_use": {
+    "en": "Turn on ViceHook's overlay. Press [ to switch between blur, bars and off. Per group (nudists, women, Lucia) it is set in Modesty.ini.",
+    "nl": "Zet de overlay van ViceHook aan. Druk op [ om te wisselen tussen vervagen, balken en uit. Per groep (naakt, vrouwen, Lucia) stel je het in Modesty.ini in."
+  },
+  "images": [],
+  "claims": {
+    "files": [],
+    "hotkeys": [
+      "["
+    ]
+  },
+  "requires": [
+    {
+      "id": "vicehook"
+    }
+  ],
+  "conflicts": [],
+  "versions": [
+    {
+      "version": "0.22",
+      "released": "2026-12-22",
+      "asset": {
+        "url": "https://github.com/KingofKFCJamal/Modesty-GTA6/releases/download/v0.22/Modesty-v0.22-win64.zip",
+        "sha256": "34ab2516b6ce5bad338633e602232a06f3d4110199621fcb9079c695341740cb",
+        "size": 107696
+      },
+      "builds": {},
+      "install": [
+        {
+          "from": "Modesty.asi",
+          "to": "{mods}/"
+        },
+        {
+          "from": "Modesty.ini",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [
+        "{mods}/Modesty.ini"
+      ],
+      "changelog": {
+        "en": "Windows x64 story mode for ViceHook and game build 1.0.2.1.\n\n- One screen read now samples every mask inside it, so a crowded club refreshes together instead of one person at a time.\n- Up to 128 characters stay tracked. When the list is full, a character the camera sees takes the slot of whoever has been off screen or behind cover the longest.\n- Both Nine1Nine dancer models now follow `State`, with the nudists and the strip club dancers.\n- Nothing is drawn on the pause menu or the map, and blur never falls back to bars.\n\nDownload the release ZIP and copy Modesty.asi and Modesty.ini beside ViceHook.dll. Keep your existing INI when upgrading. `State`, `Women` and `Lucia` each accept `blur`, `bars` or `none`. Press `[` to cycle modes and hold `]` for full cover.\n\nUnit tests pass and this build is running in-game without crashes. Coverage in the largest crowds still needs in-game confirmation.\n"
+      }
+    }
+  ]
+}

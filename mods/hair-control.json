@@ -1,0 +1,67 @@
+{
+  "schema": 1,
+  "id": "hair-control",
+  "name": "Hair Control",
+  "author": "Vausito",
+  "homepage": "https://github.com/Vausito/hair-control",
+  "license": "MIT",
+  "kind": "mod",
+  "category": [
+    "characters"
+  ],
+  "summary": {
+    "en": "Wear Lucia's or Jason's hair loose or tied up, from the item wheel or with one key.",
+    "nl": "Draag het haar van Lucia of Jason los of opgestoken, via het itemwiel of met één toets."
+  },
+  "description": {},
+  "how_to_use": {
+    "en": "Press L on foot, or in the item wheel put the cursor on Outfits and use the prompt. Keys are set in tie_up_hair.txt; Extras Menu can change them in the game.",
+    "nl": "Druk te voet op L, of zet in het itemwiel de cursor op Outfits en gebruik de knop die verschijnt. De toetsen staan in tie_up_hair.txt; Extras Menu kan ze in het spel wijzigen."
+  },
+  "images": [
+    "https://raw.githubusercontent.com/Vausito/hair-control/main/screenshots/cover.png",
+    "https://raw.githubusercontent.com/Vausito/hair-control/main/screenshots/loose-and-tied.jpg",
+    "https://raw.githubusercontent.com/Vausito/hair-control/main/screenshots/wheel-prompt.jpg"
+  ],
+  "claims": {
+    "files": [],
+    "hotkeys": [
+      "L"
+    ]
+  },
+  "requires": [
+    {
+      "id": "vise",
+      "min": "0.9.0"
+    }
+  ],
+  "conflicts": [],
+  "versions": [
+    {
+      "version": "1.0.0",
+      "released": "2026-12-23",
+      "asset": {
+        "url": "https://github.com/Vausito/hair-control/releases/download/v1.0.0/Hair-Control-1.0.0.zip",
+        "sha256": "8d02f1349c4d47f06c1ef588a3964391794550bf3f617d408b93d7d07c998d76",
+        "size": 369959
+      },
+      "builds": {},
+      "install": [
+        {
+          "from": "Hair-Control/plugins/tie_up_hair.asi",
+          "to": "{exe}/plugins/"
+        },
+        {
+          "from": "Hair-Control/plugins/tie_up_hair.txt",
+          "to": "{exe}/plugins/"
+        }
+      ],
+      "keep_on_update": [
+        "{exe}/plugins/tie_up_hair.txt"
+      ],
+      "changelog": {
+        "en": "First release.\n\n- \"Tie Up Hair\" / \"Untie Hair\" prompt in the wheel, on Outfits\n- L does the same anywhere on foot\n- Every button can be changed, keyboard and controller, and the prompt shows it\n- Your choice is kept after changing clothes, sleeping and reloading\n\nTo install: close the game, extract the zip and run `Install.cmd`, or copy the `plugins` folder by hand (see README). Needs GTA VI v1.0.2.1 with VISE and its ViceHook.dll.\n\nTested on LMB with Lucia. Jason and VODKA are not tested yet.\n\nThe zip contains no game files. Source code is in this repository (MIT).\n\nSHA-256 of `Hair-Control-1.0.0.zip`: `8d02f1349c4d47f06c1ef588a3964391794550bf3f617d408b93d7d07c998d76`\n"
+      }
+    }
+  ]
+}

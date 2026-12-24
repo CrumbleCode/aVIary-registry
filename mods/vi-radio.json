@@ -32,7 +32,9 @@
     "hotkeys": []
   },
   "requires": [],
-  "conflicts": [],
+  "conflicts": [
+    "spotify-app-mod"
+  ],
   "versions": [
     {
       "version": "0.3.1",

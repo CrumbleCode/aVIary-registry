@@ -1,0 +1,65 @@
+{
+  "schema": 1,
+  "id": "tide-fm",
+  "name": "Tide FM",
+  "author": "OokouikoO224",
+  "homepage": "https://github.com/OokouikoO224/TideFM",
+  "license": "GPL-3.0",
+  "kind": "mod",
+  "category": [
+    "music"
+  ],
+  "summary": {
+    "en": "Your own local music as a radio station, with song names, artists and album art in the car. Menus in Chinese and English.",
+    "nl": "Je eigen lokale muziek als radiozender, met titels, artiesten en albumhoezen in de auto. Menu's in het Chinees en Engels."
+  },
+  "description": {},
+  "how_to_use": {
+    "en": "Put your songs in plugins/gta6-custom-radio/music. In a car open the radio wheel and pick Custom. Pause and press F7 for the settings. It replaces Custom Radio Station.",
+    "nl": "Zet je liedjes in plugins/gta6-custom-radio/music. Open in een auto het radiowiel en kies Custom. Pauzeer en druk op F7 voor de instellingen. Het vervangt Custom Radio Station."
+  },
+  "images": [
+    "https://raw.githubusercontent.com/OokouikoO224/TideFM/main/docs/images/studio.png",
+    "https://raw.githubusercontent.com/OokouikoO224/TideFM/main/docs/images/presets.png"
+  ],
+  "claims": {
+    "files": [],
+    "hotkeys": [
+      "F7"
+    ]
+  },
+  "requires": [
+    {
+      "id": "vise",
+      "min": "0.9.5"
+    }
+  ],
+  "conflicts": [
+    "custom-radio-station"
+  ],
+  "versions": [
+    {
+      "version": "0.3.3",
+      "released": "2026-12-22",
+      "asset": {
+        "url": "https://github.com/OokouikoO224/TideFM/releases/download/v0.3.3/TideFM-0.3.3-Windows-x64.zip",
+        "sha256": "a20496214e1a4d4758290a6a42915e83ccce8e156d92d7a63144f20645384d67",
+        "size": 22226921
+      },
+      "builds": {},
+      "install": [
+        {
+          "from": "TideFM-0.3.3/Manual/plugins/**",
+          "to": "{exe}/plugins/"
+        }
+      ],
+      "keep_on_update": [
+        "{exe}/plugins/gta6-custom-radio/radio.ini",
+        "{exe}/plugins/gta6-custom-radio/music/"
+      ],
+      "changelog": {
+        "en": "**Windows x64 · GTA VI 1.0.2.1 · Standalone VISE 0.9.5 · Story Mode**\r\n\r\n[简体中文](https://github.com/OokouikoO224/TideFM/blob/v0.3.3/README.md) · [English](https://github.com/OokouikoO224/TideFM/blob/v0.3.3/README.en.md) · [v0.3.2 → v0.3.3](https://github.com/OokouikoO224/TideFM/compare/v0.3.2...v0.3.3)\r\n\r\n### 简体中文\r\n\r\n- **新歌自动提取，旧歌一键补全**　导入时提取 MP3 和 FLAC 中的 JPG、PNG。已有曲库点「一键补全曲库封面」，可随时取消。保留手动封面和原始音频。\r\n- **四个搜索来源**　默认依次查询 Deezer、网易云音乐、TheAudioDB、MusicBrainz（封面来自 Cover Art Archive）。展开「搜索来源」可单独开关或调整顺序。匹配到可靠结果即停止，曲目旁显示来源。找不到时保留台标。\r\n- **升级**　下载下方的 **TideFM-0.3.3-Windows-x64.zip**，退出游戏、Vodka 和旧管理器，解压并运行新版 `TideFM.exe`。使用 v0.3.2 或 v0.3.3 单源测试版的玩家选原来的 `vodka.exe` 即可。插件和 F7 程序未改动，无需重装或重新导入歌曲。\r\n- **游戏内显示**　在「电台设置」选择「每首歌都显示」，勾选「显示封面」并保存。重启游戏后查看播放卡片。轮盘仍显示台标。\r\n- **联网与隐私**　联网补全默认开启。缺图时仅用歌手、歌名和版本检索，部分信息可能来自文件名。音频和完整路径留在本地。关闭联网仍可提取内嵌图。\r\n\r\n### English\r\n\r\n- **Import or backfill** — Extract embedded JPG and PNG artwork from MP3 and FLAC files. Click **Fill missing covers** for existing tracks. Manual covers and audio files are preserved.\r\n- **Search sources** — Choose and reorder Deezer, NetEase Cloud Music, TheAudioDB and MusicBrainz with Cover Art Archive. Lookup stops at the first reliable match. Each track shows the source of its artwork.\r\n- **Upgrade** — Close the game, Vodka and the old manager. Extract the Windows ZIP and run the new **TideFM.exe**. Select the same launcher. The v0.3.2 plugin and F7 helper are unchanged. Keep your existing library.\r\n- **In game** — Choose **Every track** and enable **Show artwork** in **Station settings**. Save and restart the game. The radio wheel keeps the station logo.\r\n- **Privacy** — Online lookup is on by default. Missing covers trigger searches using artist, title and version, sometimes inferred from the filename. Audio and full paths stay local. Turn off lookup for local extraction only.\r\n\r\n### 验证范围 / Testing\r\n\r\n测试版已有玩家实机确认游戏内封面显示正常。多源版已验证 Deezer、网易云音乐、TheAudioDB 联网匹配和自动切换。MusicBrainz 搜索在测试环境返回 HTTP 403，已单独验证 Cover Art Archive 图片下载。\r\n\r\nA p"
+      }
+    }
+  ]
+}

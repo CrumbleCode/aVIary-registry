@@ -29,7 +29,9 @@
     ]
   },
   "requires": [],
-  "conflicts": [],
+  "conflicts": [
+    "gviro-aim"
+  ],
   "versions": [
     {
       "version": "0.2.0",

@@ -1,0 +1,61 @@
+{
+  "schema": 1,
+  "id": "vice-car-sleep",
+  "name": "Car Sleep",
+  "author": "eeoonf",
+  "homepage": "https://github.com/eeoonf/ViceCarSleep",
+  "license": "MIT",
+  "kind": "mod",
+  "category": [
+    "gameplay"
+  ],
+  "summary": {
+    "en": "Rest and sleep on the back seat of your car, and pick when you wake up.",
+    "nl": "Rust en slaap op de achterbank van je auto, en kies wanneer je wakker wordt."
+  },
+  "description": {},
+  "how_to_use": {
+    "en": "Stand by a rear door and press E (pad: A) to get on the back seat. Pick a wake-up time and confirm with E; Backspace (pad: B) gets you out.",
+    "nl": "Ga bij een achterdeur staan en druk op E (pad: A) om op de achterbank te gaan. Kies een tijd om wakker te worden en bevestig met E; Backspace (pad: B) brengt je eruit."
+  },
+  "images": [
+    "https://raw.githubusercontent.com/eeoonf/ViceCarSleep/main/assets/banner.jpg",
+    "https://raw.githubusercontent.com/eeoonf/ViceCarSleep/main/assets/screenshot-dialog.jpg",
+    "https://raw.githubusercontent.com/eeoonf/ViceCarSleep/main/assets/screenshot-prompt.jpg"
+  ],
+  "claims": {
+    "files": [],
+    "hotkeys": [
+      "E"
+    ]
+  },
+  "requires": [
+    {
+      "id": "vicehook",
+      "min": "0.16.0"
+    }
+  ],
+  "conflicts": [],
+  "versions": [
+    {
+      "version": "0.1.0",
+      "released": "2026-12-23",
+      "asset": {
+        "url": "https://github.com/eeoonf/ViceCarSleep/releases/download/v0.1.0/CarSleep-v0.1.0.zip",
+        "sha256": "b9078b9881efe3aed9d13e0ecc9874a96e7fb1c2b159cb5af543e3a5c867a5be",
+        "size": 165542
+      },
+      "builds": {},
+      "install": [
+        {
+          "from": "CarSleep.asi",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "**Full Changelog**: https://github.com/eeoonf/ViceCarSleep/commits/v0.1.0"
+      }
+    }
+  ]
+}

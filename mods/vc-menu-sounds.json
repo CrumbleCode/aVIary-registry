@@ -1,0 +1,66 @@
+{
+  "schema": 1,
+  "id": "vc-menu-sounds",
+  "name": "Vice City Menu Sounds",
+  "author": "SlopCityMods",
+  "homepage": "https://github.com/SlopCityMods/VCMenuSounds",
+  "license": "WTFPL",
+  "kind": "mod",
+  "category": [
+    "gameplay"
+  ],
+  "summary": {
+    "en": "The menu sounds from Vice City in the game's menus.",
+    "nl": "De menugeluiden van Vice City in de menu's van het spel."
+  },
+  "description": {},
+  "how_to_use": {
+    "en": "Works by itself. Put your own sounds in the menu-sounds folder with the same names to change them.",
+    "nl": "Werkt vanzelf. Zet je eigen geluiden met dezelfde namen in de map menu-sounds om ze te wijzigen."
+  },
+  "images": [
+    "https://raw.githubusercontent.com/SlopCityMods/VCMenuSounds/main/banner.png"
+  ],
+  "claims": {
+    "files": [],
+    "hotkeys": []
+  },
+  "requires": [
+    {
+      "id": "vise"
+    }
+  ],
+  "conflicts": [],
+  "versions": [
+    {
+      "version": "1.0",
+      "released": "2026-12-23",
+      "asset": {
+        "url": "https://github.com/SlopCityMods/VCMenuSounds/releases/download/v1.0/VCMenuSounds.zip",
+        "sha256": "bfb09366cbd549a418f0c425375b9c6c283645b2b554ebde39f300df17c04a90",
+        "size": 301685
+      },
+      "builds": {},
+      "install": [
+        {
+          "from": "VCMenuSounds/plugins/MenuSounds.asi",
+          "to": "{exe}/plugins/"
+        },
+        {
+          "from": "VCMenuSounds/menu-sounds/*.wav",
+          "to": "{exe}/menu-sounds/"
+        },
+        {
+          "from": "VCMenuSounds/menu-sounds/menu-sounds.ini",
+          "to": "{exe}/menu-sounds/"
+        }
+      ],
+      "keep_on_update": [
+        "{exe}/menu-sounds/menu-sounds.ini"
+      ],
+      "changelog": {
+        "en": "```\r\n___ ___ __            _______                      __       \r\n |   Y   |__.----.-----|   _   .-----.--.--.-----.--|  .-----.\r\n |.  |   |  |  __|  -__|   1___|  _  |  |  |     |  _  |__ --|\r\n |.  |   |__|____|_____|____   |_____|_____|__|__|_____|_____|\r\n |:  1   |             |:  1   |                              \r\n  \\:.. ./              |::.. . |                              \r\n   `---'               `-------'                              \r\n   ```\r\n                                                              \r\n=================================================\r\n\r\n#### Needs: Vodka with VISE, game build 1.0.2.1. Untested on others.\r\n\r\nThere is no license. For transparency, Claude assisted to make this. WTFLP I guess?\r\n\r\n## How To Use:\r\n\r\n1. Close the game.\r\n2. Extract this zip into the folder that has vodka.exe, so you get:\r\n     plugins\\MenuSounds.asi\r\n     menu-sounds\\hover.wav, click.wav, menu-sounds.ini\r\n3. Start the game.\r\n\r\nYou can use your own sounds and republish, IDGAF!\r\n\r\n- Replace hover.wav and click.wav in menu-sounds\\. Short sounds with no silence at the start work best.\r\n\r\n- Optional: add back.wav, tab.wav, value.wav, open.wav or close.wav to replace those\r\nsounds too (open and close are the pause menu).\r\n  - waypoint-set.wav and waypoint-remove.wav are for setting and canceling a map destination; without them,\r\nclick is used.\r\n\r\nVolumes are in menu-sounds.ini. Changes are picked up while the game runs.\r\n\r\n**PROBLEMS?**\r\n\r\nLook in menu-sounds\\menu-sounds.log.\r\n\r\n**Uninstall/Remove?**\r\n\r\nClose the game, then delete plugins\\MenuSounds.asi and the menu-sounds folder.\r\n"
+      }
+    }
+  ]
+}

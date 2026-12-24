@@ -1,0 +1,57 @@
+{
+  "schema": 1,
+  "id": "individual-accessories",
+  "name": "Individual Accessories",
+  "author": "amatheusrrrf-wq",
+  "homepage": "https://github.com/amatheusrrrf-wq/Individual-Accessories",
+  "license": "None given",
+  "kind": "mod",
+  "category": [
+    "characters"
+  ],
+  "summary": {
+    "en": "Put on or take off hats and glasses one by one, without your partner copying them.",
+    "nl": "Zet hoeden en brillen één voor één op of af, zonder dat je partner ze overneemt."
+  },
+  "description": {},
+  "how_to_use": {
+    "en": "With a controller: open the item wheel, pick the hat or glasses and press A to confirm. Keyboard and mouse are not supported yet.",
+    "nl": "Met een controller: open het itemwiel, kies de hoed of bril en druk op A om te bevestigen. Toetsenbord en muis werken nog niet."
+  },
+  "images": [
+    "https://raw.githubusercontent.com/amatheusrrrf-wq/Individual-Accessories/main/banner.png"
+  ],
+  "claims": {
+    "files": [],
+    "hotkeys": []
+  },
+  "requires": [
+    {
+      "id": "vise",
+      "min": "0.9.1"
+    }
+  ],
+  "conflicts": [],
+  "versions": [
+    {
+      "version": "1.1.0",
+      "released": "2026-12-22",
+      "asset": {
+        "url": "https://github.com/amatheusrrrf-wq/Individual-Accessories/releases/download/v1.1.0/Individual-Accessories-v1.1.0-EN.zip",
+        "sha256": "572353b8a5d23af2d8f95cefe509ea96424f89754f6e4109805d7c1704c40fc5",
+        "size": 107321
+      },
+      "builds": {},
+      "install": [
+        {
+          "from": "RodaHUD.asi",
+          "to": "{exe}/plugins/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "Adds Vodka compatibility for the accessory wheel. Both language downloads include the same fix.\r\n\r\n- **PT-BR tested in-game:** Vodka 0.8.1 (Series S and X) and LMB 0.8.1 (Series X).\r\n- **Requires VISE (VI Script Extender).** Controller only.\r\n\r\nDownload one ZIP: **EN** (Individual / Both) or **PT-BR** (Individual / Dupla). Do not install both.\r\n\r\nOn LMB, use **Mods > Add Mod** and enable VISE. On Vodka, install and enable VISE, then extract `RodaHUD.asi` into the Vodka `plugins` folder, not the native `mods` folder."
+      }
+    }
+  ]
+}

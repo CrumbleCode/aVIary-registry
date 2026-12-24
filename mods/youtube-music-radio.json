@@ -27,7 +27,8 @@
   },
   "requires": [],
   "conflicts": [
-    "vi-radio"
+    "vi-radio",
+    "spotify-app-mod"
   ],
   "versions": [
     {
