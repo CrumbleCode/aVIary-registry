@@ -1,0 +1,65 @@
+{
+  "schema": 1,
+  "id": "auxvi",
+  "name": "AuxVI",
+  "author": "MenfaMAN",
+  "homepage": "https://github.com/MenfaMAN/auxvi",
+  "license": "AGPL-3.0",
+  "kind": "mod",
+  "category": [
+    "music"
+  ],
+  "summary": {
+    "en": "Your Spotify library with covers inside the game's radio menu, while you drive or on foot.",
+    "nl": "Je Spotify-bibliotheek met hoezen in het radiomenu van het spel, tijdens het rijden of te voet."
+  },
+  "description": {
+    "en": "Playlists, albums, podcasts and search open under the radio bar. With nothing set up it plays what the Spotify app on the PC plays. For the library in the game you connect once in its Settings page (Spotify Premium); that step opens the download of Spotify's own player in the browser. Unofficial: see the disclaimer in the repository.",
+    "nl": "Afspeellijsten, albums, podcasts en zoeken openen onder de radiobalk. Zonder instellingen speelt hij wat de Spotify-app op de pc speelt. Voor je bibliotheek in het spel verbind je één keer via de pagina Settings (Spotify Premium); die stap opent de download van Spotify's eigen speler in de browser. Onofficieel: zie de disclaimer in de repository."
+  },
+  "how_to_use": {
+    "en": "Open the Spotify app, get in a car, hold D-pad Left (Left arrow) and go to the Spotify station. Keep it held and move with the right stick (or arrows); A plays, B goes back.",
+    "nl": "Open de Spotify-app, stap in een auto, houd D-pad links (pijltje links) ingedrukt en ga naar het Spotify-station. Blijf ingedrukt houden en beweeg met de rechterstick (of de pijltjes); A speelt af, B gaat terug."
+  },
+  "images": [
+    "https://raw.githubusercontent.com/MenfaMAN/auxvi/main/docs/media/home.jpg",
+    "https://raw.githubusercontent.com/MenfaMAN/auxvi/main/docs/media/playlist.jpg"
+  ],
+  "claims": {
+    "files": [],
+    "hotkeys": []
+  },
+  "requires": [
+    {
+      "id": "vise",
+      "min": "0.9.5"
+    }
+  ],
+  "conflicts": [],
+  "versions": [
+    {
+      "version": "0.6.0",
+      "released": "2026-12-24",
+      "asset": {
+        "url": "https://github.com/MenfaMAN/auxvi/releases/download/v0.6.0/auxvi-0.6.0.zip",
+        "sha256": "87997a2a84f416184a4a3fbf5f7b3bedb6c64a8d23cd87735aa554a7f672f973",
+        "size": 1613472
+      },
+      "builds": {
+        "vodka": "works",
+        "larpcity": "untested",
+        "larp-more-better": "untested",
+        "clancy": "untested"
+      },
+      "install": [
+        {
+          "from": "plugins/**",
+          "to": "{exe}/plugins/"
+        }
+      ],
+      "keep_on_update": [
+        "{exe}/plugins/spotify_radio.ini"
+      ]
+    }
+  ]
+}
