@@ -34,7 +34,8 @@
     }
   ],
   "conflicts": [
-    "tide-fm"
+    "tide-fm",
+    "yt-playlist-radio"
   ],
   "versions": [
     {

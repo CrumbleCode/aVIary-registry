@@ -35,7 +35,8 @@
     }
   ],
   "conflicts": [
-    "custom-radio-station"
+    "custom-radio-station",
+    "yt-playlist-radio"
   ],
   "versions": [
     {

@@ -1,0 +1,63 @@
+{
+  "schema": 1,
+  "id": "yt-playlist-radio",
+  "name": "YT Playlist Radio",
+  "author": "dkznnsx",
+  "homepage": "https://github.com/dkznnsx/yt-playlist-radio",
+  "license": "None given",
+  "kind": "mod",
+  "category": [
+    "music"
+  ],
+  "summary": {
+    "en": "A YouTube or YouTube Music playlist as a station on the radio wheel.",
+    "nl": "Een afspeellijst van YouTube of YouTube Music als zender op het radiowiel."
+  },
+  "description": {},
+  "how_to_use": {
+    "en": "Paste the playlist's /playlist?list= address into plugins/gta6-custom-radio/youtube.txt. In a car pick YT Playlist Radio; the first time it downloads its playback tools. Not together with Custom Radio Station or Tide FM.",
+    "nl": "Plak het /playlist?list=-adres van de afspeellijst in plugins/gta6-custom-radio/youtube.txt. Kies in een auto YT Playlist Radio; de eerste keer downloadt het zijn afspeelprogramma's. Niet samen met Custom Radio Station of Tide FM."
+  },
+  "images": [
+    "https://raw.githubusercontent.com/dkznnsx/yt-playlist-radio/main/docs/images/radio-wheel.png",
+    "https://raw.githubusercontent.com/dkznnsx/yt-playlist-radio/main/plugins/gta6-custom-radio/yt-playlist-radio.jpeg"
+  ],
+  "claims": {
+    "files": [],
+    "hotkeys": []
+  },
+  "requires": [
+    {
+      "id": "vise"
+    }
+  ],
+  "conflicts": [
+    "custom-radio-station",
+    "tide-fm"
+  ],
+  "versions": [
+    {
+      "version": "1.1.0",
+      "released": "2026-12-10",
+      "asset": {
+        "url": "https://github.com/dkznnsx/yt-playlist-radio/releases/download/v1.1.0/YT-Playlist-Radio-v1.1.0.zip",
+        "sha256": "3ed5ecf595bc9a98400a73bec8e25c200791faf3717f945183cea74bfa497436",
+        "size": 2012676
+      },
+      "builds": {},
+      "install": [
+        {
+          "from": "plugins/**",
+          "to": "{exe}/plugins/"
+        }
+      ],
+      "keep_on_update": [
+        "{exe}/plugins/gta6-custom-radio/radio.ini",
+        "{exe}/plugins/gta6-custom-radio/youtube.txt"
+      ],
+      "changelog": {
+        "en": "## Changes\n\n- The radio preloads the next track in the background. When you skip, the current song keeps playing until the next track has audio ready.\n- If a track fails to load or decode, the radio tries another one. RT + X still goes back through playback history.\n- Lowered the default volume heard from outside the car from `0.70` to `0.60`.\n- The examples in `youtube.txt` are ready to edit without removing a comment marker. Replace the sample name and paste the full playlist page URL after the equals sign. Untouched examples and blank lines are ignored.\n\n## Update from v1.0.0\n\nClose the game and replace `plugins/gta6-custom-radio.asi` with the file from the ZIP. Keep your existing `youtube.txt` to preserve your playlists. If you keep your own `radio.ini`, set `outside_volume=0.6` to use the new exterior volume.\n\n[English instructions](https://github.com/dkznnsx/yt-playlist-radio/blob/main/README.md) · [Português](https://github.com/dkznnsx/yt-playlist-radio/blob/main/README.pt-BR.md) · [Español](https://github.com/dkznnsx/yt-playlist-radio/blob/main/README.es.md)"
+      }
+    }
+  ]
+}
