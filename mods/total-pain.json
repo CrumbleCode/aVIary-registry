@@ -1,0 +1,66 @@
+{
+  "schema": 1,
+  "id": "total-pain",
+  "name": "Total Pain",
+  "author": "realityoverlaystudio",
+  "homepage": "https://github.com/realityoverlaystudio/GTA-VI-Total-Pain-MOD",
+  "license": "All rights reserved; using it and linking to it is allowed",
+  "kind": "mod",
+  "category": [
+    "gameplay"
+  ],
+  "summary": {
+    "en": "Slow-motion dives, aiming from the ground, combat rolls and two pistols at once, in the style of Max Payne 3. Beta.",
+    "nl": "Duiken in slow motion, richten vanaf de grond, gevechtsrollen en twee pistolen tegelijk, in de stijl van Max Payne 3. Bèta."
+  },
+  "description": {
+    "en": "Total Pain has its own installer, and its gameplay code is not public (the installer, menu and input code are). aVIary checks the installer and starts it for you; removing it opens the installer again.",
+    "nl": "Total Pain heeft een eigen installer, en de gameplaycode is niet openbaar (de installer-, menu- en invoercode wel). aVIary controleert de installer en start hem voor je; verwijderen opent de installer opnieuw."
+  },
+  "how_to_use": {
+    "en": "In the installer pick your VODKA, LMB or LarpCity folder and press Install. On VODKA, switch on native mods and Total Pain in your profile. Wait for TOTAL PAIN · READY, then move and double-tap Space (A on a controller) to dive. Double-tap Q while moving to roll. F3 opens the menu. Playing as Jason works best.",
+    "nl": "Kies in de installer je VODKA-, LMB- of LarpCity-map en druk op Install. Zet op VODKA native mods en Total Pain aan in je profiel. Wacht op TOTAL PAIN · READY, beweeg dan en tik twee keer op Spatie (A op een controller) om te duiken. Tik twee keer op Q terwijl je beweegt om te rollen. F3 opent het menu. Spelen als Jason werkt het best."
+  },
+  "images": [
+    "https://raw.githubusercontent.com/realityoverlaystudio/GTA-VI-Total-Pain-MOD/main/media/menu-home.png",
+    "https://raw.githubusercontent.com/realityoverlaystudio/GTA-VI-Total-Pain-MOD/main/media/menu-guide.png",
+    "https://raw.githubusercontent.com/realityoverlaystudio/GTA-VI-Total-Pain-MOD/main/media/menu-weapons.png",
+    "https://raw.githubusercontent.com/realityoverlaystudio/GTA-VI-Total-Pain-MOD/main/media/menu-camera.png"
+  ],
+  "claims": {
+    "files": [],
+    "hotkeys": [
+      "F3"
+    ]
+  },
+  "requires": [],
+  "conflicts": [],
+  "versions": [
+    {
+      "version": "r61-beta",
+      "released": "2026-12-22",
+      "asset": {
+        "url": "https://github.com/realityoverlaystudio/GTA-VI-Total-Pain-MOD/releases/download/r61-beta/Total-Pain-R61-Setup.exe",
+        "sha256": "95720c10a04382d5b9f3ae3929eb2d1e2f3d314c9ad8e116c9f116c528a6b105",
+        "size": 99492864
+      },
+      "builds": {
+        "vodka": "works",
+        "larp-more-better": "works",
+        "larpcity": "works"
+      },
+      "install": [],
+      "keep_on_update": [],
+      "installer": {
+        "file": "Total-Pain-R61-Setup.exe",
+        "uninstall_help": {
+          "en": "In the installer, press Uninstall.",
+          "nl": "Druk in de installer op Uninstall."
+        }
+      },
+      "changelog": {
+        "en": "R61 Beta: Focus mode works again (Caps Lock), error -301 on VODKA with VISE fixed, F3 opens the menu."
+      }
+    }
+  ]
+}
