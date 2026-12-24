@@ -54,6 +54,26 @@
       "changelog": {
         "en": "I used F7 for testing,\r\n\r\nThe F7 shortcut is now gone. Open Sportsbook from its tile on the phone; putting the phone away still closes it."
       }
+    },
+    {
+      "version": "2.1.2",
+      "released": "2026-12-20",
+      "asset": {
+        "url": "https://github.com/LajlaCode/vice-sportsbook/releases/download/v2.1.2/Vice-Sportsbook-2.1.2.zip",
+        "sha256": "4525d5e200ce166a605f90bb857c12c81603237f2b6c533f8ab274000c5c6aa1",
+        "size": 421054
+      },
+      "builds": {},
+      "install": [
+        {
+          "from": "scripts/**",
+          "to": "{exe}/scripts/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "## Vice Sportsbook 2.1.2\r\n\r\n### What's new\r\n- **Ctrl** now goes back in the app, like Backspace and B on a controller.\r\n\r\n### Install or update\r\n1. Close the game.\r\n2. Download **Vice-Sportsbook-2.1.2.zip** below.\r\n3. Copy the `scripts` folder into your runner folder (next to `vodka.exe`). Replace the files when asked.\r\n4. Start Story Mode and open **Sportsbook** on your phone.\r\n\r\nRequires GTA VI Story Mode 1.0.2.1, VISE 0.9.x and BuckMe unlocked. See the [README](https://github.com/LajlaCode/vice-sportsbook#readme) for everything else."
+      }
     }
   ]
 }

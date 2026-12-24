@@ -106,6 +106,31 @@
       "changelog": {
         "en": "# Crime City Game 6 Spotify Radio + Spotify APP MOD — v0.5.0\n\nVersion 0.5.0 is the first merged release combining the Ho-Lee-Shit Crime City Game 6 Spotify Radio fork and [LimPack's Spotify APP MOD v1.3.0](https://github.com/LimPack1/Spotify-app-mod-GTVI). The package combines the in-phone Spotify app with the radio's station-label and icon fix, and leaves LimPack's audio path in place.\n\n## Highlights\n\n- **Spotify inside the game's phone:** cover, title, artist, progress, play/pause, previous/next, shuffle, repeat, queue and volume.\n- **Your Spotify library and search:** liked songs, playlists, track lists and search after a one-time PKCE link with your own developer Client ID. Likes can be "
       }
+    },
+    {
+      "version": "0.5.1",
+      "released": "2026-12-24",
+      "asset": {
+        "url": "https://github.com/Ho-Lee-Shit/Crime-City-Game-6-Spotify-Radio/releases/download/v0.5.1/vi_radio.zip",
+        "sha256": "93755d32b4b81fe1b8bcb66c78a654a68c3721b4d654f5e6112c09bd050f7bdc",
+        "size": 490527
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "vi_radio.asi",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [
+        "{mods}/vi_radio.toml"
+      ],
+      "changelog": {
+        "en": "# v0.5.1\n\nSeparate bass boost for car and headphones, a fixed radio wheel icon, and Spotify volume is now restored when the game exits.\n\n## Added\n- Separate bass boost settings for **Car audio** and **Headphones / earbuds** under Phone Settings > Station volume. Each is saved independently: Off, +2, +4, +6, +8, +10 or +12 dB.\n- Stereo low-shelf DSP in `vi_radio`, with exact bypass at Off and soft limiting when active.\n- Native exports `vi_inject_bass_car` and `vi_inject_bass_earbuds`.\n\n## Fixed\n- Car speakers and in-game headphones/earbuds no longer share a bass curve. The car setting applies in vehicles, and the headphones setting applies everywhere else.\n- Bass settings persist in VISE sto"
+      }
     }
   ]
 }

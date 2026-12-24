@@ -54,6 +54,26 @@
       "changelog": {
         "en": "Needs s21carloader 1.2 or later. Menyoo code: 0xFDD573AB679C0CC6 (Menyoo spawns the car by this code, not by its name golfgti). New in this version: a Menyoo script in menyooStuff/scripts/golf_gti.ms that spawns the car and puts you in it.\n\nNécessite s21carloader 1.2 ou plus récent. Code Menyoo : 0xFDD573AB679C0CC6 (Menyoo fait apparaître la voiture par ce code, pas par son nom golfgti). Nouveau dans cette version : un script Menyoo dans menyooStuff/scripts/golf_gti.ms qui fait apparaître la voiture et te met dedans."
       }
+    },
+    {
+      "version": "1.1",
+      "released": "2026-12-20",
+      "asset": {
+        "url": "https://github.com/Parricidium/s21carloader/releases/download/golfgti-v1.1/golfgti-1.1.zip",
+        "sha256": "79fc23f5382b471e64b3e72ece642cd2601b946fe2dca7171f663b6c2fa50846",
+        "size": 9409538
+      },
+      "builds": {},
+      "install": [
+        {
+          "from": "mods/**",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "Needs s21carloader 1.2 or later. Menyoo code: 0xFDD573AB679C0CC6 (Menyoo spawns the car by this code, not by its name golfgti). A newer version with a Menyoo spawn script is available.\n\nNécessite s21carloader 1.2 ou plus récent. Code Menyoo : 0xFDD573AB679C0CC6 (Menyoo fait apparaître la voiture par ce code, pas par son nom golfgti). Une version plus récente avec un script Menyoo est disponible."
+      }
     }
   ]
 }

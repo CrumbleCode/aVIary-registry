@@ -51,6 +51,26 @@
       "changelog": {
         "en": "**If pressing 0 or 6 did nothing in v0.1.1, replace the old script with this version.** Fair Witness now recognizes free roam when VISE reports a false control flag but the active player and gameplay camera agree. Either key can wake the mod after a hot reload.\n\n### Install or update\n\n1. Download **FairWitness-0.1.2.zip** under Assets. The source code archives are for developers.\n2. With the game closed, copy **scripts/FairWitness.luau** into your existing VISE scripts folder. Save any custom settings elsewhere and replace the previous file. Keep one copy.\n3. Start offline story free roam. Tap **0** on the top number row. Look near the bottom of the screen for **Free roam** and a nearby count.\n4. Tap **6** to request in-game police assistance. The reply explains whether help was requested. A call has a 12-second cooldown. A request does not guarantee a police response.\n\n**7** explains or apologizes, **8** asks a witness and **9** cancels. Release U, O, Shift, Ctrl and Alt before using the number keys. VODKA keeps its function keys. Police difficulty settings are unchanged.\n\n### Compatibility and testing\n\nExperimental build for **GTA VI 1.0.2.1 and VISE 0.9.7**. The status display, 911 reply and cooldown were confirmed in a live VODKA session. All 115 automated checks passed. Live police interventions and complaint corrections still need playtesting. The ZIP includes the player guide and test checklist.\n"
       }
+    },
+    {
+      "version": "0.1.1",
+      "released": "2026-12-23",
+      "asset": {
+        "url": "https://github.com/PrometheusOW/FairWitness/releases/download/v0.1.1/FairWitness-0.1.1.zip",
+        "sha256": "92a8fba28d955f761cf638677efd84a25e810aeabba674a192453a93279862f8",
+        "size": 27442
+      },
+      "builds": {},
+      "install": [
+        {
+          "from": "scripts/FairWitness.luau",
+          "to": "{exe}/scripts/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "A stranger swings first. You knock them down. What did the officer actually see?\n\nFair Witness tracks the opening attack, your response and who saw both. Explain yourself to a late patrol, ask a witness to speak, or call for help during a hold-up. The mod also checks chain collisions and remembers past encounters with recurring NPCs. Police difficulty settings are unchanged.\n\n**Experimental release for GTA VI 1.0.2.1 and VISE 0.9.7, offline story free roam.** Tested in a simulated VISE host with 102 passing checks. The running game confirmed the script loaded in standby. Live police outcomes still need playtesting.\n\n### Install\nDownload **FairWitness-0.1.1.zip** below. Copy the included **sc"
+      }
     }
   ]
 }

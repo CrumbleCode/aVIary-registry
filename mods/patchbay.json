@@ -62,6 +62,30 @@
       "changelog": {
         "en": "**Please update if you have 0.65.2:** cars could swing back and forth without end after a hack.\n\n### Fixed\n\n- A car without a driver of its own comes to rest after Accelerate, Swerve or Take the wheel, and stays there\n- A car that cannot get going, because something is in front of it, is left alone after a few seconds\n- The frame around a cash machine or a safe sits around it, not on the ground under it, and that is where you aim\n- Cash machines and safes in plain sight go before a car behind the wall\n- A line that stuck out of its window is shorter\n\n### Install or update\n\nYou need GTA VI story mode, build 1.0.2.1, and [VISE](https://github.com/letilav0/VISE) 0.9.8 or later, installed and working.\n\n1. Download `Patchbay-0.65.3.zip` below and close the game.\n2. Open the zip and drag its two folders, `plugins` and `scripts`, into your VISE folder (the one with `vise.log` in it), onto the ones that are there. If Windows asks, replace the files. Nothing of VISE is replaced.\n3. Start the game and hold `Z`, or press `LB` + d-pad left.\n\n**[All steps with a picture of the folders, and what to do if something does not work](https://github.com/abyssalcurse/Patchbay#install)**. They are in `Patchbay INSTALL.txt` in the zip too. **Single player only.**\n\n| File | |\n|---|---|\n| `Patchbay-0.65.3.zip` | The mod |\n| `Patchbay-Kite-model-0.65.3.zip` | Optional: a far more detailed drone, the same as in 0.65.2. Needs an extra step, see its README |\n\nSomething does not work? Look for the lines with `patchbay` in `vise.log` and open an issue with them.\n"
       }
+    },
+    {
+      "version": "0.65.2",
+      "released": "2026-12-24",
+      "asset": {
+        "url": "https://github.com/abyssalcurse/Patchbay/releases/download/v0.65.2/Patchbay-0.65.2.zip",
+        "sha256": "aca76c731ea28248d9f758f0c8d9aa1b54c65d0ba451b2cc4ca47f57fa0f687a",
+        "size": 2828206
+      },
+      "builds": {},
+      "install": [
+        {
+          "from": "plugins/patchbay-panel.asi",
+          "to": "{exe}/plugins/"
+        },
+        {
+          "from": "scripts/**",
+          "to": "{exe}/scripts/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "**Hack the city.** The first public release of Patchbay, a hacking mod for GTA VI story mode by @abyssalcurse.\n\nTake over cars, siphon bank accounts, look through security cameras, switch off shops' alarms, crack safes, empty cash machines and fly your own drone with a cell jammer. Five minigames, full controller support.\n\n### Downloads\n\n| File | |\n|---|---|\n| `Patchbay-0.65.2.zip` | The mod |\n| `Patchbay-Kite-model-0.65.2.zip` | Optional: a far more detailed drone. Needs an extra step, see its README |\n\n### Install\n\nYou need GTA VI story mode, build 1.0.2.1, and [VISE](https://github.com/letilav0/VISE) 0.9.8 or later. Close the game and unzip `Patchbay-0.65.2.zip` into the folder VISE is in"
+      }
     }
   ]
 }

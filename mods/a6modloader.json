@@ -51,6 +51,26 @@
       "changelog": {
         "en": "Fixes for reloading mods with **Insert**.\n\n- A native that fails inside a mod no longer leaves the game locked up (game build `1.0.2.1`).\n- The hook's own protection around natives now comes first, so more mods survive a failed native.\n- Reloaded mods stay in memory until the game exits, so code that is still running cannot crash.\n- One key press reloads once. The log shows how long the reload took.\n- SDK: memory checks no longer stall the game. Mods using them need a rebuild.\n\nCovered by automated tests, not yet tested in the game. Not covered: stack overflows, heap corruption, faults on a mod's own threads, and `.asi` plugins.\n\n**Update:** close the game and replace `mods\\a6modloader.dll`.\n\n**Full Changelog**: https://github.com/Audacity6L/Audacity-6-Modloader/compare/v1.0.0...v1.0.1\n"
       }
+    },
+    {
+      "version": "1.0.0",
+      "released": "2026-12-11",
+      "asset": {
+        "url": "https://github.com/Audacity6L/Audacity-6-Modloader/releases/download/v1.0.0/a6modloader.dll",
+        "sha256": "c0f7922103b2171acc8ac4773c0f8c67c5b38bdc37a96423269a57192793e514",
+        "size": 498688
+      },
+      "builds": {},
+      "install": [
+        {
+          "from": "a6modloader.dll",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "**Full Changelog**: https://github.com/Audacity6L/Audacity-6-Modloader/commits/v1.0.0"
+      }
     }
   ]
 }

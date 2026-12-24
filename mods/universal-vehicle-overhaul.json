@@ -116,6 +116,26 @@
       "changelog": {
         "en": "**Full Changelog**: https://github.com/ToffifeeMod/Universal-Vehicle-Overhaul/commits/v2.0.0"
       }
+    },
+    {
+      "version": "2.2.1",
+      "released": "2026-12-23",
+      "asset": {
+        "url": "https://github.com/ToffifeeMod/Universal-Vehicle-Overhaul/releases/download/v2.2.1/UniversalVehicleOverhaul-2.2.1.zip",
+        "sha256": "f09c18cf16c3705c7de82d2ebd9453fc880d8159f74f892bd03851dcee6ee353",
+        "size": 230360
+      },
+      "builds": {},
+      "install": [
+        {
+          "from": "UniversalVehicleOverhaul-2.2.1/UniversalVehicleOverhaul.asi",
+          "to": "{exe}/plugins/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "<!-- 2.2.1 -->\n**New**\n\n- **Standout Presets** for the other 277 standouts, so now there are 299 for 146 vehicles. They are under Pro Builds, each with its paint, parts and ratings.\n\n**Changed**\n\n- The plugin now reads the standouts, with their paint and parts, from the game instead of built-in lists.\n- The download and the folder in it have the version in their name. The `.asi` keeps its name and shows its version under Properties, Details.\n\n**Known**\n\n- A worn standout can show a small price for its own preset instead of showing it as applied.\n- A preset can still be slightly off from its original in a rating. One is known to have 0.2 too much strength.\n\nMade for version 1.0.2.1 of the gam"
+      }
     }
   ]
 }

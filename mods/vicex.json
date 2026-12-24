@@ -60,6 +60,34 @@
       "changelog": {
         "en": "ViceX 2.0.0 for **VODKA**, **LarpCity** (larp) and **darner**: one zip for the three.\r\n\r\n**Install:** extract the whole zip, close the game, run `install.bat` and choose your build. Start the game and press **F4**. `update.bat` looks for new versions. The old ViceX launcher isn't needed any more and doesn't offer this version: close it first.\r\n\r\n**New**\r\n- **A new menu** with a sidebar, drawn about 13 times faster. Search, named profiles, and a key of your own for any option (K).\r\n- **383 options**, about 140 of them new. Among them: Wardrobe and outfits, Play as another character, Animations, Training, Items, vehicle Parts and saved vehicles, Engine power, No spread, No recoil, weapon loadouts, Sandbox (Telekinesis, Tornado, Meteor shower and more), Objects, First person, Free camera, Places.\r\n- **`install.bat` and `update.bat`** replace the launcher. They keep your options, save what they replace, and can go back (`install.bat /restore`) or uninstall (`/remove`).\r\n\r\n**Fixed**\r\n- FPS: far less work on the game's thread, with the menu open or closed.\r\n- Cash and bank money are paid the game's own way.\r\n- Options wait during cutscenes; Criminal profile reads its stats in small steps instead of one long stall.\r\n\r\n**Please read:** 2.0 has been tried in VODKA, LarpCity and darner, and it works in all three. The longest session was about 4 hours in VODKA with no crash. Some players say the menu doesn't open in larp 1.4 rc1; that isn't solved. **Back up your saves first**, and tell us what works on [Fluxer](https://fluxer.gg/h3nLqh5s). Story mode only.\r\n\r\nFull list: CHANGELOG.md. The files aren't signed: compare the zip with SHA256SUMS.txt.\r\n\r\n---\r\n\r\nViceX 2.0.0 para **VODKA**, **LarpCity** y **darner**, en un solo zip. Extrae el zip entero, cierra el juego, abre `install.bat` y elige tu build; en el juego pulsa **F4**. Menú nuevo con barra lateral, 383 opciones (unas 140 nuevas), menos carga para el juego, y `update.bat` para actualizar. El launcher antiguo ya no hace fa"
       }
+    },
+    {
+      "version": "2.1.0",
+      "released": "2026-12-24",
+      "asset": {
+        "url": "https://git.gtahub.st/Draco/ViceX/releases/download/v2.1.0/ViceX-2.1.0.zip",
+        "sha256": "a3d6d87fad19db5652c6c2bfcd1f2b6eb30a8e7d4c9842f3383cf6edc52d52fb",
+        "size": 2138573
+      },
+      "builds": {
+        "darner": "untested",
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "mods/vicex.dll",
+          "to": "{mods}/"
+        },
+        {
+          "from": "mods/vicex/**",
+          "to": "{mods}/vicex/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "![ViceX 2.1](https://git.gtahub.st/Draco/ViceX/raw/branch/main/branding/png/banner-2.1.png)\r\n\r\nViceX 2.1.0: your own ViceX, and a safer one. 438 options, 383 in 2.0.0.\r\n\r\n**On Windows, download `ViceX-2.1.0.zip` below, under Assets.** `SHA256SUMS.txt` has the checksums. The \"Source code\" files are only the source.\r\n\r\n**Install or update:** extract the whole zip, close the game, run `install.bat` and choose your build. Your options stay. On 2.0.0 already? Double-click its `update.bat` and it does it for you. Start the game and press **F4**.\r\n\r\n**New**\r\n- **Your saves are copied by themselves** when the game starts and before an option that changes them. `restore-save.bat` puts a copy back.\r\n-"
+      }
     }
   ]
 }

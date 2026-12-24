@@ -75,6 +75,26 @@
       "changelog": {
         "en": "# Better Speedometer v1.0.0\n\nA major upgrade to Better Speedometer for VC (`1.0.2.1`) via Kerosene Add-On ABI v1.1 — 5 redesigned themes, a dedicated Aviation Glass-Cockpit PFD for planes & helicopters, real VC fuel/EV/nitrous telemetry, progressive crash-shattered gear glass, 0–100 / 0–60 launch timer, Kerosene vehicle-index integration, and significant CPU/GPU latency optimizations.\n\n---\n\n## What's New\n\n### 5 Redesigned Themes (Analog & Digital + 9 Accent Colors)\n- **Gran Turismo** — Motorsport broadcast precision with luminous sweep ribbon, 7-LED shift strip, and color-graded power-band bar.\n- **Cyber** — Futuristic diegetic HUD with chamfered corner brackets, hexagonal gear housing, and "
       }
+    },
+    {
+      "version": "1.1.0",
+      "released": "2026-12-24",
+      "asset": {
+        "url": "https://github.com/Yannam-Builds/better-speedometer/releases/download/v1.1.0/BetterSpeedometer-v1.1.0.zip",
+        "sha256": "d3224df0dfa860bb14ac305719e2c6d82a290e4f742edaaf1c52e345ff07129d",
+        "size": 431173
+      },
+      "builds": {},
+      "install": [
+        {
+          "from": "BetterSpeedometer.asi",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "**Ten new designs, and you can take every one of them apart.**\n\n![Riptide](https://raw.githubusercontent.com/Yannam-Builds/better-speedometer/v1.1.0/docs/designs/riptide.png)\n\n## New\n\n- **Ten new designs.** Riptide, Katana and Clearview for cars, Knee Down for motorcycles, Longhaul for trucks, Freewheel for bicycles, Tidewater for boats, Skyline and Spar for planes, Swashplate for helicopters. Each kind of vehicle gets its own, and you can pick any design for any kind.\n- **The looks from 1.0 are all still there**, under **Old**, with new fuel and boost bars.\n- **A page for every part.** Move it in tenths, stretch, turn, slant, recolor or hide it, change the gear's style or the shape of a bar"
+      }
     }
   ]
 }

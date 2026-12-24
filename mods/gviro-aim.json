@@ -51,6 +51,66 @@
       "changelog": {
         "en": "## gVIro Aim (`GyroAim`) v0.3.0\r\n\r\nRemap the 2026 Steam Controller's grips and trackpads, with different actions on foot, driving, and in menus. Remapping by [Sandhu-Saabji](https://github.com/Sandhu-Saabji/gVIro-Aim).\r\n\r\n> **Experimental:** remapping passes its automated tests, but the final version has not been tried on a real Steam Controller yet. Please report what works and what doesn't. Nothing is remapped until you create `GyroRemap.ini`, and gyro aiming works as before.\r\n\r\n### What's New\r\n- **Grip, trackpad and extra-button remapping** for non-Sony SDL3 gyro pads, to Xbox buttons, keyboard keys or mouse buttons. DualShock 4 and DualSense are not supported by this feature.\r\n- **Context-aware rules:** one input can do different things on foot, driving, in the weapon wheel, in the radio wheel and in menus. Hold-to-shift, tap and toggle rules are included.\r\n- **Trackpads** can act as a mouse, a stick, WASD or arrow keys, with jitter filtering, steadier clicks, and per-context mouse sensitivity.\r\n- **Trackpad haptics** for clicks and slides on the 2026 Steam Controller.\r\n- **Gyro follows your remaps:** a grip mapped to `LT` turns on gyro aiming with `l2_hold`.\r\n\r\n### Known Limits\r\n- Steam Input must not be running for the Steam Controller's extra inputs to reach the mod.\r\n- If trackpad haptics can't be reached, clicks use rumble instead, which briefly cuts off the game's own vibration.\r\n- On an unsupported game build, only `any` rules apply.\r\n\r\n### Installation / Updating\r\n1. Download `GyroAim-v0.3.0-win64.zip` and replace `GyroAim.dll` in your layer's `mods\\` folder.\r\n2. For remapping, copy `GyroRemap.ini.example` to `mods\\GyroRemap.ini` and add your rules. The [README](https://github.com/SixEyedVixen/gVIro-Aim#remapping-gyroremapini) has examples.\r\n3. If your VODKA build has built-in gyro aiming (`LARP_DS_GYRO=1`), turn it off so turns don't double up.\r\n\n\n**Full Changelog**: https://github.com/SixEyedVixen/gVIro-Aim/compare/v0.2.0...v0.3.0"
       }
+    },
+    {
+      "version": "0.2.0",
+      "released": "2026-12-20",
+      "asset": {
+        "url": "https://github.com/SixEyedVixen/gVIro-Aim/releases/download/v0.2.0/GyroAim-v0.2.0-win64.zip",
+        "sha256": "93e3b75b03bce511dc211327f30790595044a7d6c41506dd20939c4eec1f6f26",
+        "size": 282130
+      },
+      "builds": {},
+      "install": [
+        {
+          "from": "GyroAim.dll",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "## gVIro Aim (`GyroAim`) v0.2.0\n\nIn-game settings overlay, controller shortcut, update notices, and stability fixes for **VODKA**, **Larp More Better** (`v0.6.3`), and **Tequila** (build `1.0.2.1`).\n\n### Compatibility\n- Verified compatible with **VODKA**, **Larp More Better (`v0.6.3`)**, and **Tequila (`main`)** on build `1.0.2.1` — `look_pull` chains cleanly with `mouselook` / `mousehook`, and `F4` / `RB + D-pad down` have no hotkey conflicts on any of the three layers.\n- Tilt steering uses `XInputGetState` (`xinput1_4.dll` / `xinput9_1_0.dll` / `xinput1_3.dll`), and menu button suppression currently covers keyboard (`WH_KEYBOARD_LL`) and XInput pads.\n\n### What's New\n- **In-game settings ov"
+      }
+    },
+    {
+      "version": "0.1.1",
+      "released": "2026-12-20",
+      "asset": {
+        "url": "https://github.com/SixEyedVixen/gVIro-Aim/releases/download/v0.1.1/GyroAim-v0.1.1-win64.zip",
+        "sha256": "b052e7f13c51447916408e1bb3dac36d5652cf7dc2fda85f9ecfb04d5b5f9fa9",
+        "size": 255943
+      },
+      "builds": {},
+      "install": [
+        {
+          "from": "GyroAim.dll",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "﻿## GyroAim v0.1.1\n\nBug-fix & reliability release for **VODKA** (build `1.0.2.1`).\n\n### What's Fixed\n- **Wait for mapped game image before hooking (`#1` by @kGierek):** Scans `MEM_IMAGE` only (ignoring unmapped file copies in memory), waits 2 s after the image appears, and retries prologue checks until the deadline so `look_pull` hooks reliably without racing VODKA's own hooks. Fixes `#2` (*\"Gyro doesnt work but menu does\"*).\n- **Aim while `F4` menu stays open:** `game::camera_active()` now pauses gyro only while the `GyroAimSettingsMenu` window itself has focus — clicking back into the game lets you aim and tweak settings live immediately.\n- **Live status bar in `F4` menu:** Shows `Hook: OK"
+      }
+    },
+    {
+      "version": "0.1.0",
+      "released": "2026-12-20",
+      "asset": {
+        "url": "https://github.com/SixEyedVixen/gVIro-Aim/releases/download/v0.1.0/GyroAim-v0.1.0-win64.zip",
+        "sha256": "43361e263e3f83e381e3d33c45ed1fc51aa0b6cccb5a64007b64e5067ed3ca81",
+        "size": 252875
+      },
+      "builds": {},
+      "install": [
+        {
+          "from": "GyroAim.dll",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "## GyroAim v0.1.0\n\nStandalone pure-Rust 6-DOF gyro aiming & tilt steering mod (`GyroAim.dll`) for **VODKA** (GTA VI Xbox Series build `1.0.2.1`).\n\nNo custom `vodka.exe` fork or ViceHook required — just drop `GyroAim.dll` into your `mods\\` folder and play.\n\n### Highlights\n- **Broad controller support:**\n  - **DualShock 4** (both revisions + Sony wireless adapter / virtual DS4) over USB & Bluetooth via read-only Windows HID\n  - **DualSense & DualSense Edge** over USB & Bluetooth via read-only Windows HID\n  - **SDL3 motion pads** (Switch Pro, Steam Deck, 8BitDo, etc.) via non-destructive `SDL_GetGamepadSensorData` (skips Sony `0x054C` so PlayStation pads are never double-counted)\n- **Precision "
+      }
     }
   ]
 }

@@ -54,6 +54,28 @@
       "changelog": {
         "en": "### Added\r\n- Hold crouch to go prone\r\n- The mod switches itself off on any game build other than 1.0.2.1\r\n\r\n### Changed\r\n- The crouch hold prompt says PRONE instead of REST\r\n- The game's Rest isn't available while the mod is on\r\n- Log wording: \"the player\" in place of \"he/him\"\r\n\r\n### Removed\r\n- The Z key and the ProneController setting\r\n\r\n### Fixed\r\n- Typing Z into a text box inside the game no longer makes you go prone\r\n- No longer goes prone while a shop menu is open\r\n\r\n### Thanks\r\n- krystiansatlawa-debug for suggesting hold to go prone in #1\r\n- FluidExtractor for the pull request in #2, and for testing it in the game\r\n\r\nHold to go prone was already planned, with Z as a temporary key until it was ready. Their work showed people wanted it sooner, so it moved up."
       }
+    },
+    {
+      "version": "0.1.0",
+      "released": "2026-12-21",
+      "asset": {
+        "url": "https://github.com/ItsReaperGirl/ProneRestored-VI/releases/download/v0.1.0/ProneRestored-0.1.0.zip",
+        "sha256": "06b65a24971872b3542445f488b5c052cbac8a9c54dff5fb3a717dcdf2dcf240",
+        "size": 120207
+      },
+      "builds": {},
+      "install": [
+        {
+          "from": "ProneRestored.asi",
+          "to": "{exe}/plugins/"
+        }
+      ],
+      "keep_on_update": [
+        "{exe}/plugins/ProneRestored.ini"
+      ],
+      "changelog": {
+        "en": "My first public release of my mod"
+      }
     }
   ]
 }

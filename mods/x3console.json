@@ -52,6 +52,26 @@
       "changelog": {
         "en": "- Other programs' hotkeys work while the console is open: ShareX's Ctrl+Shift+C and the like, and\r\n  anything with a Windows key held. Before, the console swallowed them along with the typing.\r\n- Free the mouse can no longer lock you out: `mouse` turns it over from the command line (`mouse on`,\r\n  `mouse off` set it; the old cursor report is now `mouse info`),\r\n  turning it off says how to turn it back on, and after a click on it Enter turns it back.\r\n"
       }
+    },
+    {
+      "version": "0.1.0",
+      "released": "2026-12-21",
+      "asset": {
+        "url": "https://github.com/Alexr03/x3Console/releases/download/v0.1.0/x3Console-v0.1.0.zip",
+        "sha256": "759d666b62d9e64377281465fd3c0be57ab8b5e34a011f28081f4ebf675c5377",
+        "size": 279071
+      },
+      "builds": {},
+      "install": [
+        {
+          "from": "x3Console.dll",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "The first version.\r\n\r\n- F8 drops a console from the top of the game: the game log and every mod's log, live, in their colours.\r\n- A bar of buttons with keys: Game, Mods, Level, Clear, Settings.\r\n- Show or hide each mod's lines; find, level filter, copy and save.\r\n- A command line with completion, argument hints and history.\r\n- Line formats: five presets, or your own, edited in the console with the lines following as you type.\r\n- For other mods: commands, printing, and buttons in the mod's own menu, through one header.\r\n- Optional: drawn inside the game's own frames.\r\n"
+      }
     }
   ]
 }

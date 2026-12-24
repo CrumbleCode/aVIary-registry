@@ -173,6 +173,29 @@
       "changelog": {
         "en": "### Added\n\n- Vehicle → Customize → Plate → Type plate puts your own text on the number plate, up to 8 letters, digits and spaces. Typing needs a keyboard. With a controller it puts your saved plate on the vehicle.\n- Vehicle → Customize → Plate → Use on spawned cars gives every car you spawn your plate. Both are saved in `Veyron.ini`.\n\n### Changed\n\n- Veyron now gets its updates from [GTA 6 Mods](https://gta6mods.site/mod/1) instead of GitHub. It still asks before it installs anything, and Settings → Check for updates still turns it off.\n- When an update can't be installed from the menu, the update page has Copy download link instead of Update now.\n- After an update, your previous version is i"
       }
+    },
+    {
+      "version": "0.7.0",
+      "released": "2026-12-24",
+      "asset": {
+        "url": "https://github.com/itzdaimy/Veyron/releases/download/v0.7.0/Veyron-0.7.0-windows-x64.zip",
+        "sha256": "0518f12813d65655c87ce2502cc14eab0bb33c896cdcbff25c6e395bf0485dd9",
+        "size": 709946
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "Veyron.asi",
+          "to": "{exe}/plugins/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "### Added\n\n- Camera on Home flies a free camera around while your character waits, with four speeds, zoom, tilt, Freeze the world and Go to camera. It works on keyboard and controller.\n- Vehicle → My garage saves up to 50 cars with their paint, parts, stance, plate and dirt. Spawn them again or put a saved look on the same model. Every car is a `.json` file you can share.\n- Vehicle → Customize → Paint changes the colors of your car, with your own mix or the paint it came with.\n- Vehicle → Customize → Parts shows every part that fits your car in seven groups, with Full upgrade and Back to stock.\n- Vehicle → Customize → Stance sets height, camber and wheel width, front and rear, with four pres"
+      }
     }
   ]
 }

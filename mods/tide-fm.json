@@ -61,6 +61,98 @@
       "changelog": {
         "en": "**Windows x64 · GTA VI 1.0.2.1 · Standalone VISE 0.9.5 · Story Mode**\r\n\r\n[简体中文](https://github.com/OokouikoO224/TideFM/blob/v0.3.3/README.md) · [English](https://github.com/OokouikoO224/TideFM/blob/v0.3.3/README.en.md) · [v0.3.2 → v0.3.3](https://github.com/OokouikoO224/TideFM/compare/v0.3.2...v0.3.3)\r\n\r\n### 简体中文\r\n\r\n- **新歌自动提取，旧歌一键补全**　导入时提取 MP3 和 FLAC 中的 JPG、PNG。已有曲库点「一键补全曲库封面」，可随时取消。保留手动封面和原始音频。\r\n- **四个搜索来源**　默认依次查询 Deezer、网易云音乐、TheAudioDB、MusicBrainz（封面来自 Cover Art Archive）。展开「搜索来源」可单独开关或调整顺序。匹配到可靠结果即停止，曲目旁显示来源。找不到时保留台标。\r\n- **升级**　下载下方的 **TideFM-0.3.3-Windows-x64.zip**，退出游戏、Vodka 和旧管理器，解压并运行新版 `TideFM.exe`。使用 v0.3.2 或 v0.3.3 单源测试版的玩家选原来的 `vodka.exe` 即可。插件和 F7 程序未改动，无需重装或重新导入歌曲。\r\n- **游戏内显示**　在「电台设置」选择「每首歌都显示」，勾选「显示封面」并保存。重启游戏后查看播放卡片。轮盘仍显示台标。\r\n- **联网与隐私**　联网补全默认开启。缺图时仅用歌手、歌名和版本检索，部分信息可能来自文件名。音频和完整路径留在本地。关闭联网仍可提取内嵌图。\r\n\r\n### English\r\n\r\n- **Import or backfill** — Extract embedded JPG and PNG artwork from MP3 and FLAC files. Click **Fill missing covers** for existing tracks. Manual covers and audio files are preserved.\r\n- **Search sources** — Choose and reorder Deezer, NetEase Cloud Music, TheAudioDB and MusicBrainz with Cover Art Archive. Lookup stops at the first reliable match. Each track shows the source of its artwork.\r\n- **Upgrade** — Close the game, Vodka and the old manager. Extract the Windows ZIP and run the new **TideFM.exe**. Select the same launcher. The v0.3.2 plugin and F7 helper are unchanged. Keep your existing library.\r\n- **In game** — Choose **Every track** and enable **Show artwork** in **Station settings**. Save and restart the game. The radio wheel keeps the station logo.\r\n- **Privacy** — Online lookup is on by default. Missing covers trigger searches using artist, title and version, sometimes inferred from the filename. Audio and full paths stay local. Turn off lookup for local extraction only.\r\n\r\n### 验证范围 / Testing\r\n\r\n测试版已有玩家实机确认游戏内封面显示正常。多源版已验证 Deezer、网易云音乐、TheAudioDB 联网匹配和自动切换。MusicBrainz 搜索在测试环境返回 HTTP 403，已单独验证 Cover Art Archive 图片下载。\r\n\r\nA p"
       }
+    },
+    {
+      "version": "0.3.2",
+      "released": "2026-12-22",
+      "asset": {
+        "url": "https://github.com/OokouikoO224/TideFM/releases/download/v0.3.2/TideFM-0.3.2-Windows-x64.zip",
+        "sha256": "d77f36f0715e0865df9f17b57428f0baf7ad24801e28fb459d345c1f539fc5eb",
+        "size": 21868090
+      },
+      "builds": {},
+      "install": [
+        {
+          "from": "TideFM-0.3.2/Manual/plugins/**",
+          "to": "{exe}/plugins/"
+        }
+      ],
+      "keep_on_update": [
+        "{exe}/plugins/gta6-custom-radio/radio.ini",
+        "{exe}/plugins/gta6-custom-radio/music/"
+      ],
+      "changelog": {
+        "en": "**Windows x64 · GTA VI 1.0.2.1 · Standalone VISE 0.9.5 · Story Mode**\r\n\r\n[简体中文](https://github.com/OokouikoO224/TideFM/blob/v0.3.2/README.md) · [English](https://github.com/OokouikoO224/TideFM/blob/v0.3.2/README.en.md) · [v0.3.1 → v0.3.2](https://github.com/OokouikoO224/TideFM/compare/v0.3.1...v0.3.2)\r\n\r\n### 简体中文\r\n\r\n- **F7 键鼠修复**　独立面板在单独的前台进程中接收输入，避免游戏同时响应。暂停游戏并看到提示后按 F7 打开，再按一次从任意页面关闭。未提交的编辑会取消。原生暂停侧栏沿用原来的操作方式。\r\n- **切换页面**　使用顶部下拉框，或按 Ctrl + Tab 和 Ctrl + Shift + Tab 在 7 个页面之间切换。建议使用无边框窗口。\r\n- **升级**　下载下方的 **TideFM-0.3.2-Windows-x64.zip**，完整解压。退出游戏和 Vodka，打开新版 TideFM.exe，选择平时使用的 vodka.exe，点「备份并替换插件」。新装点「安装电台」。管理器会安装插件和 tidefm-menu-032.exe，菜单程序由插件自动启动。\r\n- **专辑封面**　在「电台设置」选择「每首歌都显示」并勾选「显示封面」。若卡片"
+      }
+    },
+    {
+      "version": "0.3.1",
+      "released": "2026-12-22",
+      "asset": {
+        "url": "https://github.com/OokouikoO224/TideFM/releases/download/v0.3.1/TideFM-0.3.1-Windows-x64.zip",
+        "sha256": "8ab99eff62eb88ff1bbefb4c7b4258afd8efd6eaa1d8764f134d60ce730ea132",
+        "size": 21607813
+      },
+      "builds": {},
+      "install": [
+        {
+          "from": "TideFM-0.3.1/Manual/plugins/**",
+          "to": "{exe}/plugins/"
+        }
+      ],
+      "keep_on_update": [
+        "{exe}/plugins/gta6-custom-radio/radio.ini",
+        "{exe}/plugins/gta6-custom-radio/music/"
+      ],
+      "changelog": {
+        "en": "**Windows x64** · GTA VI 1.0.2.1 · Standalone VISE 0.9.5 · Story Mode\r\n\r\n[简体中文](https://github.com/OokouikoO224/TideFM/blob/v0.3.1/README.md) · [English](https://github.com/OokouikoO224/TideFM/blob/v0.3.1/README.en.md) · [v0.3.0 → v0.3.1](https://github.com/OokouikoO224/TideFM/compare/v0.3.0...v0.3.1)\r\n\r\n### 简体中文\r\n\r\n- **管理器**　顶部按钮可在简体中文和 English 之间即时切换。试听不中断，保留搜索词和未保存的台名。\r\n- **游戏菜单**　在「播放」页选择第一行「Language / 语言」。独立 F7 面板也有语言按钮。管理器和游戏分别记住选择，首次使用时分别跟随浏览器和 Windows。\r\n- **升级**　从 Assets 下载 **TideFM-0.3.1-Windows-x64.zip**，完整解压，退出游戏和 Vodka。打开新版 `TideFM.exe`，选择原启动器，点「备份并替换插件」。从 v0.2.0 和 v0.3.0 模拟升级均保留了原曲库和设置。\r\n\r\n### English\r\n\r\n- **Manager** — Select **English** at the top of the page. The preview keep"
+      }
+    },
+    {
+      "version": "0.3.0",
+      "released": "2026-12-22",
+      "asset": {
+        "url": "https://github.com/OokouikoO224/TideFM/releases/download/v0.3.0/TideFM-0.3.0-Windows-x64.zip",
+        "sha256": "47d3a9d8f19b11aa3851bbb83f7ec4cb601e25553ad0faf18154b5f3d0bad791",
+        "size": 17835519
+      },
+      "builds": {},
+      "install": [
+        {
+          "from": "TideFM-0.3.0/Manual/plugins/**",
+          "to": "{exe}/plugins/"
+        }
+      ],
+      "keep_on_update": [
+        "{exe}/plugins/gta6-custom-radio/radio.ini",
+        "{exe}/plugins/gta6-custom-radio/music/"
+      ],
+      "changelog": {
+        "en": "**Windows x64 实机测试版** · GTA VI 故事模式 · 目标环境为游戏 1.0.2.1 和独立 VISE 0.9.5\r\n\r\n从下方 **Assets** 下载 **TideFM-0.3.0-Windows-x64.zip**。内含管理器、游戏插件、试音曲和源码，完整解压即可安装。\r\n\r\n### 这次更新了什么\r\n\r\n- **中文菜单**　翻译 7 个标签页和 102 个设置项。独立 F7 面板增加当前歌曲栏和深色配色。\r\n- **播放卡片**　显示歌名、歌手和封面，支持单曲配图与内嵌专辑图。缺少封面时显示台标。\r\n- **我的电台**　自定义台名，选择海岸落日、星际黑胶或深海电波，也可上传 JPG、PNG。\r\n\r\n### 安装与升级\r\n\r\n1. 退出游戏和 Vodka，运行新版 `TideFM.exe`，选中平时使用的 `vodka.exe`。\r\n2. 新安装点「安装电台」。从 v0.2.0 升级点「备份并替换插件」，保留曲库和原设置。\r\n3. 在「电台设置」选「每首歌都显示」，开启「显示封面」并保存。台标需在「预设与自定义」里单独点「保存封面」。\r\n4. 添加试音曲，停止网页试听后进游戏。上车选择 **Custom** 或自定义台名。在暂停菜单中找「潮汐电台设置」，出现提示时可按 **F7**。\r\n\r\n编译、管理器试听、界面布局和模拟升级已验证。车内声音、中文字体和按键焦点尚待游戏实测。\r\n\r\n[上个版本](https://github.com/OokouikoO224/TideFM/releases/tag/v0.2.0) · [查看源码改动](http"
+      }
+    },
+    {
+      "version": "0.2.0",
+      "released": "2026-12-22",
+      "asset": {
+        "url": "https://github.com/OokouikoO224/TideFM/releases/download/v0.2.0/TideFM-0.2.0-Windows-x64.zip",
+        "sha256": "22d10fcdf8aec60cd211343209d01a5db6bef7edd2e3ccb7619980043d71c157",
+        "size": 15504755
+      },
+      "builds": {},
+      "install": [
+        {
+          "from": "TideFM-0.2.0/Manual/plugins/**",
+          "to": "{exe}/plugins/"
+        }
+      ],
+      "keep_on_update": [
+        "{exe}/plugins/gta6-custom-radio/radio.ini",
+        "{exe}/plugins/gta6-custom-radio/music/"
+      ],
+      "changelog": {
+        "en": "**历史版本** · Windows x64 · GTA VI 故事模式 · 独立 VISE\r\n\r\n本版保留中文曲库管理器和英文游戏插件，方便复现早期版本或回退。想使用中文游戏菜单和自定义台标，请选 [v0.3.0](https://github.com/OokouikoO224/TideFM/releases/tag/v0.3.0)。\r\n\r\n### 主要功能\r\n\r\n- 导入、试听和管理本地 MP3、FLAC、PCM WAV 与 OGG Vorbis 文件。\r\n- 为曲目添加封面和同步 LRC 歌词，查看游戏播放日志。\r\n- 内含「海岸试音」，可先用它检查车内播放。\r\n\r\n### 安装或回退\r\n\r\n1. 从下方 **Assets** 下载 **TideFM-0.2.0-Windows-x64.zip**，完整解压。\r\n2. 退出游戏和 Vodka，打开包内的 `TideFM.exe`，选择平时启动游戏的 `vodka.exe`。首次安装点「安装电台」，从新版回退点「备份并替换插件」。\r\n3. 添加歌曲并停止网页试听。上车后选 **Custom**，需要切换音源时保持轮盘打开，按 **Page Down** 选择 **Local Music**。\r\n\r\n目标环境为 GTA VI 1.0.2.1 与 VISE 0.9.5。安装包不含游戏、启动器或 VISE。\r\n\r\n**SHA-256**\r\n\r\n`22d10fcdf8aec60cd211343209d01a5db6bef7edd2e3ccb7619980043d71c157`"
+      }
     }
   ]
 }

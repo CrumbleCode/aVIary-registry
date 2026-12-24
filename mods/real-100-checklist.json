@@ -65,6 +65,62 @@
       "changelog": {
         "en": "## GTA 6 · Настоящие 100 % — чек-лист v2.1.1 (C++ .asi)\n\n**Исправления**\n\n- **Иконки**: атлас уменьшен до 624×104 (сетка 12×2 клетки по 52 px) — в 2.1.0 он был 1196×52, а оверлей VISE не даёт создать canvas шире 1024 px (и больше 1 млн пикселей), из-за чего иконки пропадали. Если `create_canvas` всё же откажет — в лог пишется строка `icons: create_canvas(…) failed`.\n- **Проверка обновлений**: WinHTTP-запрос перебирает режимы прокси (AUTOMATIC_PROXY → NO_PROXY → DEFAULT_PROXY), делает 2 попытки с паузой 2 с; при ошибке в лог пишется `update: не удалось проверить обновления (access=… step=… winerr=… http=…)`, а тост объясняет, что github.com недоступен или превышен лимит запросов GitHub.\n\n**English**\n\n- заголовок окна «GTA 6 · TRUE 100%», названия всех 115 групп (Chapter N, Side missions, оружие / транспорт / животные / коллекции / ограбления / испытания / одежда), события Drunk Jimmy и The Gentrifier, «Ammu-Nation (nearest)»;\n- на свёрнутой карточке — бейджи «Побочная» / «SIDE» и «Глава N» / «Chapter N»; в раскрытой шапке убрано дублирование «Глава 1 · Глава 1».\n\n**Известное ограничение**: описания карточек (описание, где найти, условия появления, предупреждения, подзадачи) в базе есть только на русском — в EN-режиме они остаются русскими.\n\n### Установка\n\n1. Скачайте `gta6-checklist-v2.1.1.zip` из ассетов этого релиза и распакуйте.\n2. Запустите `install.bat`, укажите папку VODKA (по умолчанию `D:\\Games\\vodka`).\n3. Запустите игру через `vodka-launcher.exe --play` и нажмите **F3**.\n\nСовместимость: VISE 0.9.0+, VODKA 0.8.1+. Сохранения и blob `GTA6 Checklist` v8 — без изменений, отметки сохраняются.\n\nПолный список изменений — [CHANGELOG.md](CHANGELOG.md).\n"
       }
+    },
+    {
+      "version": "2.1.0",
+      "released": "2026-12-24",
+      "asset": {
+        "url": "https://github.com/PoiSoNsosal/gta6-checklist/releases/download/v2.1.0/gta6-checklist-v2.1.0.zip",
+        "sha256": "3c8d35ca19f53ddf1fc4460f8414527080002cafb7d4276e717f3860e896b05e",
+        "size": 2991910
+      },
+      "builds": {},
+      "install": [
+        {
+          "from": "gta6-checklist/plugins/checklist.asi",
+          "to": "{exe}/plugins/"
+        },
+        {
+          "from": "gta6-checklist/scripts/sounds/**",
+          "to": "{exe}/scripts/sounds/"
+        },
+        {
+          "from": "gta6-checklist/scripts/save_sync/*.json",
+          "to": "{exe}/scripts/save_sync/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "## GTA 6 · Настоящие 100 % — чек-лист v2.1.0 (C++ .asi)\n\n**Вкладка «Настройки»** (11-я вкладка, шестерёнка) — сюда переехали уведомления и всё новое:\n\n- **Уведомления**: мастер-выключатель + 12 категорий (добавлены «Автоотметка: испытания и спортзалы» и «Новая версия мода (GitHub)»). Панель «Уведомления» из фильтров убрана.\n- **Палитра**: 6 встроенных тем — Фиолетовая (по умолчанию), Синяя, Изумруд, Янтарь, Роза, Бирюза; выбор сохраняется. Своя палитра по-прежнему в `scripts/.data/checklist_theme.ini`.\n- **Синхронизация с сейвом** — кнопка: снимает отметки, которых нет в игре, и ставит засчитанное игрой.\n- **Язык интерфейса**: Русский / English — весь интерфейс, тосты, уведомления и подсказк"
+      }
+    },
+    {
+      "version": "2.0.0",
+      "released": "2026-12-23",
+      "asset": {
+        "url": "https://github.com/PoiSoNsosal/gta6-checklist/releases/download/v2.0.0/gta6-checklist-v2.0.0.zip",
+        "sha256": "df579f13fe783e9ea0bed392d8ec495094d5bfc61cd9deb94d00554723130caf",
+        "size": 2948574
+      },
+      "builds": {},
+      "install": [
+        {
+          "from": "gta6-checklist/plugins/checklist.asi",
+          "to": "{exe}/plugins/"
+        },
+        {
+          "from": "gta6-checklist/scripts/sounds/**",
+          "to": "{exe}/scripts/sounds/"
+        },
+        {
+          "from": "gta6-checklist/scripts/save_sync/*.json",
+          "to": "{exe}/scripts/save_sync/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "**GTA 6 · «Настоящие 100 %» — чек-лист для VISE 0.9.0+** · Windows x64 · [репозиторий](https://github.com/PoiSoNsosal/gta6-checklist)\n\n## Установка\n\n1. Скачайте `gta6-checklist-v2.0.0.zip` из ассетов ниже и распакуйте.\n2. Запустите `install.bat`, укажите папку VODKA (по умолчанию `D:\\Games\\vodka`).\n3. Запустите игру через `vodka-launcher.exe --play` и нажмите в игре **F3**.\n\nТребования: GTA VI билд 1.0.2.1 (одиночная игра), VODKA 0.8.1+, VISE 0.9.0+; Node.js LTS — только для синхронизации с сейвом (необязательно).\n\n## Что нового в 2.0.0\n\nПубличный релиз\n\n**C++-переписывание.** Мод больше не Luau-скрипт, а нативный плагин VISE — `plugins\\checklist.asi` (C++20).\n\n- **Новый интерфейс** (draw-AP"
+      }
     }
   ]
 }

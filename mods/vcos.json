@@ -71,6 +71,38 @@
       "changelog": {
         "en": "## What's New in v1.0.1\n- **10s cooldowns** on Skim Cash / Crypto Drain and Panic / Flee\n- **Skimming cash %** label under the Crypto Drain progress bar\n- **F8 / F9 hotkeys disabled by default** (no longer conflicts with Vodka's FPS counter)\n- **Live FruitBowl sync** for scan filter (All Targets, Peds Only, Vehicles Only) and scan radius via vise.events."
       }
+    },
+    {
+      "version": "1.0.0",
+      "released": "2026-12-22",
+      "asset": {
+        "url": "https://github.com/lethaltoast/vcOS/releases/download/v1.0.0/vcOS-v1.0.0.zip",
+        "sha256": "352c5725cf224deaa137f71155d2dbb75d641ee2f6202a1804c050ee03975d1f",
+        "size": 947195
+      },
+      "builds": {},
+      "install": [
+        {
+          "from": "payload/plugins/vcos-overlay.asi",
+          "to": "{exe}/plugins/"
+        },
+        {
+          "from": "payload/scripts/vcos.luau",
+          "to": "{exe}/scripts/"
+        },
+        {
+          "from": "payload/scripts/vcos_data/**",
+          "to": "{exe}/mods/vcOS/data/"
+        },
+        {
+          "from": "payload/scripts/vcos_sfx/**",
+          "to": "{exe}/mods/vcOS/sfx/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "Initial public release of **vcOS** — Watch Dogs Profiler & Hacking OS for **GTA VI (1.0.2.1 / Vodka / VISE v0.9.5+)**.\n\n### Highlights\n- Frame-gen-safe external Win32 overlay (\u000bcos-overlay.asi) — zero DX12 swapchain hooks so DLSS-G / XeSS-FG / Streamline stay enabled.\n- Native WAiNK scanner integration (DPAD Up hold \u0000.35s, B to exit, auto-hides when paused/minimized/unfocused).\n- Live NPC profiler cards with curated outrageous updates, 4x supersampled emotion icons, and Watch Dogs signal line.\n- Pedestrian hacks: **Shock Phone** (6s stun + scream + clamber recovery), **Skim Cash / Crypto Drain** (6s proximity ring), **Panic / Flee**.\n- Vehicle Link hacks: **RC Drive** (native wheel steering "
+      }
     }
   ]
 }
