@@ -87,6 +87,33 @@
       "changelog": {
         "en": "**AuxVI 0.7.0: hear it on the game's radio, keep it in your Spotify**\n\n**Catch that song.** A good song on one of the game's own stations? Hold D-pad Left and press `X` (or press `/`): it goes to your Spotify Liked Songs, and the game says so on its subtitle line. Only a sure match is saved. If Spotify has nothing that fits, it tells you and saves nothing.\n\n**Your phone's queue plays in the car.** Add a song to the queue in the Spotify app on your phone: it plays next in the game, and a line tells you it was added.\n\n**The set-up program knows every runner the mod was tried on.** `AuxVI-Setup.exe` finds VODKA, LarpCity, larp-more-better, Clancy, Tequila and victory-bogdy by itself and asks wh"
       }
+    },
+    {
+      "version": "0.8.0",
+      "released": "2026-12-24",
+      "asset": {
+        "url": "https://github.com/MenfaMAN/auxvi/releases/download/v0.8.0/auxvi-0.8.0.zip",
+        "sha256": "8a16ca4bbaf375bed9695c046234560a0af2030d42229e4364e2aeb350096b83",
+        "size": 1710159
+      },
+      "builds": {
+        "clancy": "untested",
+        "larp-more-better": "works",
+        "larpcity": "untested",
+        "vodka": "works"
+      },
+      "install": [
+        {
+          "from": "plugins/**",
+          "to": "{exe}/plugins/"
+        }
+      ],
+      "keep_on_update": [
+        "{exe}/plugins/spotify_radio.ini"
+      ],
+      "changelog": {
+        "en": "**AuxVI 0.7.0: hear it on the game's radio, keep it in your Spotify**\n\n**Catch that song.** A good song on one of the game's own stations? Hold D-pad Left and press `X` (or press `/`): it goes to your Spotify Liked Songs, and the game says so on its subtitle line. Only a sure match is saved. If Spotify has nothing that fits, it tells you and saves nothing.\n\n**Your phone's queue plays in the car.** Add a song to the queue in the Spotify app on your phone: it plays next in the game, and a line tells you it was added.\n\n**The set-up program knows every runner the mod was tried on.** `AuxVI-Setup.exe` finds VODKA, LarpCity, larp-more-better, Clancy, Tequila and victory-bogdy by itself and asks wh"
+      }
     }
   ]
 }
