@@ -37,8 +37,8 @@
       "released": "2026-12-24",
       "asset": {
         "url": "https://github.com/GAL1L3OO/gta6-nemesis-mod/releases/download/v1.1.1/Leonida-Nemesis-v1.1.1.zip",
-        "sha256": "ca92ddcc89afee300a9ca6b41e61e15386e8502d8e7c089ce57000289724c988",
-        "size": 459226
+        "sha256": "44623f36b6caa1fc6cecfddc9df80285684c61d20e0ae896cdb3af4c24a92ce8",
+        "size": 459806
       },
       "builds": {
         "larpcity": "untested",
