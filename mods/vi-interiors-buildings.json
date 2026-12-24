@@ -1,0 +1,69 @@
+{
+  "schema": 1,
+  "id": "vi-interiors-buildings",
+  "name": "VI Interiors: the buildings",
+  "author": "PhialsBasement",
+  "homepage": "https://github.com/PhialsBasement/vi-interiors",
+  "license": "GPL-3.0",
+  "kind": "mod",
+  "category": [
+    "gameplay"
+  ],
+  "summary": {
+    "en": "The interiors that VI Interiors shows. Does nothing by itself.",
+    "nl": "De interieurs die VI Interiors toont. Doet niets op zichzelf."
+  },
+  "description": {
+    "en": "Eight interiors by PhialsBasement, from the author's own release. The packs are made with pieces of the game's own furniture and rooms.",
+    "nl": "Acht interieurs van PhialsBasement, uit de eigen release van de maker. De pakketten zijn gemaakt met stukken van het meubilair en de kamers van het spel zelf."
+  },
+  "how_to_use": {
+    "en": "Switch on VI Interiors.",
+    "nl": "Zet VI Interiors aan."
+  },
+  "images": [
+    "https://raw.githubusercontent.com/CrumbleCode/vi-interiors/main/windows/pictures/hotel.jpg",
+    "https://raw.githubusercontent.com/CrumbleCode/vi-interiors/main/windows/pictures/church.jpg",
+    "https://raw.githubusercontent.com/CrumbleCode/vi-interiors/main/windows/pictures/farmhouse.jpg"
+  ],
+  "claims": {
+    "files": [],
+    "hotkeys": []
+  },
+  "requires": [],
+  "conflicts": [],
+  "versions": [
+    {
+      "version": "0.7.1",
+      "released": "2026-12-24",
+      "asset": {
+        "url": "https://github.com/PhialsBasement/vi-interiors/releases/download/v0.7.1/vi-interiors-0.7.1.zip",
+        "sha256": "92875c0a365b1a0ca8954bd8fdda14fb099f2ba93a1ce47ed6a32811467788ec",
+        "size": 23766978
+      },
+      "builds": {
+        "larp-more-better": "works",
+        "victory-bogdy": "works",
+        "vodka": "works"
+      },
+      "install": [
+        {
+          "from": "vi-interiors-0.7.1/game/pack/**",
+          "to": "{mods}/addon-packs/pack/"
+        },
+        {
+          "from": "vi-interiors-0.7.1/mods/addon-packs/interiors/**",
+          "to": "{mods}/addon-packs/interiors/"
+        }
+      ],
+      "keep_on_update": [],
+      "reviewed": {
+        "by": "CrumbleCode",
+        "on": "2026-12-24"
+      },
+      "changelog": {
+        "en": "Fixes two causes of crashes in the packs."
+      }
+    }
+  ]
+}

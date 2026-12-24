@@ -1,0 +1,73 @@
+{
+  "schema": 1,
+  "id": "vi-interiors",
+  "name": "VI Interiors",
+  "author": "CrumbleCode, PhialsBasement",
+  "homepage": "https://github.com/CrumbleCode/vi-interiors",
+  "license": "GPL-3.0",
+  "kind": "mod",
+  "category": [
+    "gameplay"
+  ],
+  "summary": {
+    "en": "Walk into buildings that are closed in the game: a hotel with a working lift, a church, a motel, an asylum and four houses.",
+    "nl": "Loop gebouwen binnen die in het spel dicht zijn: een hotel met een werkende lift, een kerk, een motel, een asylum en vier huizen."
+  },
+  "description": {
+    "en": "Real doors, no loading screen, and a door on the map at every interior. The Windows version of PhialsBasement's mod for Linux. The interiors themselves come with VI Interiors: the buildings, which aVIary adds.",
+    "nl": "Echte deuren, geen laadscherm, en een deur op de kaart bij elk interieur. De Windows-versie van de mod van PhialsBasement voor Linux. De interieurs zelf zitten in VI Interiors: the buildings, die aVIary erbij zet."
+  },
+  "how_to_use": {
+    "en": "Look for the doors on the map, walk up to the building's own door and push it open. In the hotel, press the button beside the lift. Settings are in mods\\addon-packs\\settings.ini after the first start.",
+    "nl": "Zoek de deuren op de kaart, loop naar de eigen deur van het gebouw en duw ze open. Druk in het hotel op de knop naast de lift. De instellingen staan na de eerste start in mods\\addon-packs\\settings.ini."
+  },
+  "images": [
+    "https://raw.githubusercontent.com/CrumbleCode/vi-interiors/main/windows/pictures/hotel.jpg",
+    "https://raw.githubusercontent.com/CrumbleCode/vi-interiors/main/windows/pictures/church.jpg",
+    "https://raw.githubusercontent.com/CrumbleCode/vi-interiors/main/windows/pictures/farmhouse.jpg"
+  ],
+  "claims": {
+    "files": [],
+    "hotkeys": []
+  },
+  "requires": [
+    {
+      "id": "vicehook",
+      "min": "0.19.0"
+    },
+    {
+      "id": "vi-interiors-buildings"
+    }
+  ],
+  "conflicts": [],
+  "versions": [
+    {
+      "version": "0.7.1-win.1",
+      "released": "2026-12-24",
+      "asset": {
+        "url": "https://github.com/CrumbleCode/vi-interiors/releases/download/v0.7.1-win.1/vi-interiors-windows-0.7.1.zip",
+        "sha256": "e25fc17c927d0be5ef2ca118d08d9bcb072b7b0540944c7d65d8ad3002dc078a",
+        "size": 399748
+      },
+      "builds": {
+        "larp-more-better": "works",
+        "victory-bogdy": "works",
+        "vodka": "works"
+      },
+      "install": [
+        {
+          "from": "addon-packs.asi",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [],
+      "reviewed": {
+        "by": "CrumbleCode",
+        "on": "2026-12-24"
+      },
+      "changelog": {
+        "en": "First version for Windows, with upstream's 0.7.1."
+      }
+    }
+  ]
+}
