@@ -225,6 +225,33 @@
       "changelog": {
         "en": "## Leonida Undead v1.5.0 — New maps, camera intro and damage numbers\r\n\r\n### New\r\n- **Two new maps: Port Area and Zoo.** With Prison and Junkyard, that makes four arenas.\r\n- **Difficulty per map.** Prison, Junkyard and Port Area are **Easy**. The Zoo is **Medium**: zombies appear 14 to 22 m away instead of 20 to 30 m, so you have less time to react. The difficulty is shown in the map list and in the lobby.\r\n- **Camera intro.** No more loading message: the camera dives from the sky to your character, flies around the zone, then comes back to you and the round starts. **Enter**, **Space**, **Esc** or **B** on a gamepad skips it.\r\n- **Damage numbers.** Every hit shows its damage next to the zomb"
       }
+    },
+    {
+      "version": "1.6.0",
+      "released": "2026-12-24",
+      "asset": {
+        "url": "https://github.com/ssyst3mfr/leonida-undead/releases/download/v1.6.0/LeonidaUndead-v1.6.0.zip",
+        "sha256": "9d911c4037387be5622fa6b4def7a7491d4df32a1a86aed010e832294d4a70e5",
+        "size": 54561756
+      },
+      "builds": {
+        "darner": "untested",
+        "larpcity": "untested",
+        "victory": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "LeonidaUndead-v1.6.0/mods/**",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [
+        "{mods}/ZombieMode.ini"
+      ],
+      "changelog": {
+        "en": "## Leonida Undead v1.6.0 — Blackout, smarter spawns and the official ViceHook\r\n\r\n### New\r\n- **Blackout, on every map.** Street lights, signs, windows, interiors and car lights all go out. Only the moon, muzzle flashes, fire and your flashlight are left. Turn it on in the F4 menu, right under **Map**; in co-op the host decides. Suggested by GSNotifications (#8).\r\n- **The official ViceHook.** Leonida Undead no longer needs its own modified `ViceHook.dll`: it runs on the official one, by 0x000NULL.\r\n\r\n### Fixed\r\n- **Zombies stuck outside the area, mostly at the Zoo.** The mod now checks that a zombie can really walk to you. It picks spawn points with a path to you first, and a zombie with no pa"
+      }
     }
   ]
 }

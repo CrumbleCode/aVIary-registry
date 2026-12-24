@@ -56,7 +56,8 @@
       ],
       "changelog": {
         "en": "## New in this release\r\n\r\n**Car meets.** Every now and then your phone pings about a car meet and a purple icon shows where it is on the map. They're rare, about one every half hour. Stop next to one of the parked cars and press the prompt to race it, with rep and bets like any other race.\r\n\r\n**Map icons.** Race spots now show as a checkered flag, rivals as red cars and the boss as a gold car. Needs VISE 0.5.2; on older versions you get the old coloured dots.\r\n\r\n## Fixes\r\n\r\n- The route to a race spot no longer disappears before you get there.\r\n- Races you skip or turn down don't leave cars sitting around anymore.\r\n\r\n## Install\r\n\r\nNeeds VISE 0.5.2 or newer. Copy `street_scene.luau`, `street_scene_settings.luau` and the `street_race` folder into VISE's `scripts` folder, replacing the old ones."
-      }
+      },
+      "available": false
     },
     {
       "version": "1.2.0",
@@ -81,7 +82,8 @@
       ],
       "changelog": {
         "en": "Needs VISE 0.5.0 or newer.\r\n\r\n## New in this release\r\n\r\n**Street rep.** Winning races earns rep and losing costs a little. You go from Nobody to Known, Respected and Feared, and rivals get quicker as you climb. At Feared, a boss racer shows up every few wins. Your rep is kept in your story saves.\r\n\r\n**Bets.** At the start line you can put money on the race. Everyone puts it in and the winner takes it all. Boss races are double.\r\n\r\n**Phone app.** Street Scene has its own app on the phone now, with your rep, Call for a Race and the settings.\r\n\r\n**Routes and map.** Race spots show as a yellow \"Street Race\" dot, with a prompt to set a route there. Once the race starts, the route to the finish tu"
-      }
+      },
+      "available": false
     },
     {
       "version": "1.1.1",
@@ -106,7 +108,8 @@
       ],
       "changelog": {
         "en": "Fixed the settings popping up when holding LB+RB or pressing F10. Settings are only on Home now. Replace street_scene_settings.luau with the one from the zip."
-      }
+      },
+      "available": false
     },
     {
       "version": "1.1.0",
@@ -131,7 +134,8 @@
       ],
       "changelog": {
         "en": "Call racers to you from the Home menu, smarter rivals, traffic cleared at the start line. Copy the two files from scripts/ into VISE's scripts folder, replacing the old ones."
-      }
+      },
+      "available": false
     },
     {
       "version": "1.0.0",
@@ -156,7 +160,8 @@
       ],
       "changelog": {
         "en": "First release. Copy the two files from scripts/ into VISE's scripts folder. Needs VISE 0.4.0+."
-      }
+      },
+      "available": false
     }
   ]
 }

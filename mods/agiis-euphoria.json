@@ -229,6 +229,41 @@
       "changelog": {
         "en": "**Brutal, dramatic ragdoll and injury reactions for GTA VI.**\nMade by **Agnar**, with some help from Claude.\n\nPeople you shoot stay down, and walk away hurt if they get up. Fist fights last, a beaten face\nleaves a blood trail, bodies lie still, and missions and cutscenes are left alone.\n\n### Install\n\n1. Close the game. If you're updating, back up `scripts/.data/agiis_euphoria.json`.\n2. Download **Agiis-Euphoria-v7.5.6.zip** below. Copy **both** `scripts` and `plugins`\n   into your game folder. Merge the folders and replace all four matching Agii files.\n3. Start the game and press **F1** or **R1 + L1 + Up**.\n\nYour settings and saves stay. If you use a preset, load it once more to get its new "
       }
+    },
+    {
+      "version": "7.5.7",
+      "released": "2026-12-24",
+      "asset": {
+        "url": "https://github.com/Agnaren/agiis-euphoria/releases/download/v7.5.7/Agiis-Euphoria-v7.5.7.zip",
+        "sha256": "bc2a676d6bba1639e297be8cdcc51cb9cfcef4567e8c79d8f9275afee3361b86",
+        "size": 315624
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "scripts/agiis_euphoria.luau",
+          "to": "{exe}/scripts/"
+        },
+        {
+          "from": "scripts/lib/agiis_euphoria_reactions.luau",
+          "to": "{exe}/scripts/lib/"
+        },
+        {
+          "from": "scripts/lib/agiis_euphoria_compat.luau",
+          "to": "{exe}/scripts/lib/"
+        },
+        {
+          "from": "plugins/AgiisCompatibility.asi",
+          "to": "{exe}/plugins/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "**Brutal, dramatic ragdoll and injury reactions for GTA VI.**\nMade by **Agnar**, with some help from Claude.\n\nHeadshots kill again, and the last punch of a fist fight is the game's own knockout, with its\nyellow hit marker.\n\n### Install\n\n1. Close the game. If you're updating, back up `scripts/.data/agiis_euphoria.json`.\n2. Download **Agiis-Euphoria-v7.5.7.zip** below. Copy **both** `scripts` and `plugins`\n   into your game folder. Merge the folders and replace all four matching Agii files.\n3. Start the game and press **F1** or **R1 + L1 + Up**.\n\nYour settings and saves stay. If you come from 7.5.5 or older and use a preset, load it once more\nto get its new values.\nUse **VISE 0.9.0 or newer** "
+      }
     }
   ]
 }

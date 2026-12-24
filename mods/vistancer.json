@@ -101,6 +101,29 @@
       "changelog": {
         "en": "# VIStancer v1.0.0\n\n**Full real-time Suspension, Wheel Size, and Stance Tuner for Grand Theft Auto VI**  \n**Created by Bepsi**\n\n> **Disclaimer:** VIStancer is an independent mod for Grand Theft Auto VI created by **Bepsi**. It is **not affiliated with, endorsed by, or associated with the original VStancer team**.\n\n## Requirements\n- **VISE Build Profile:** `1.0.2.1`\n- **VODKA** (or compatible Windows x64 runner)\n- **VI Script Extender (VISE) `0.9.7+`** with `enable_overlay = true` in `vise.ini`\n- Windows 10/11 x64 (no extra C++ Redistributable required; static CRT, `KERNEL32.dll`-only import)\n\n## Quick Install\n1. Download **`VIStancer-v1.0.0-windows-x64.zip`** below and extract it.\n2. Double-"
       }
+    },
+    {
+      "version": "1.1.0",
+      "released": "2026-12-24",
+      "asset": {
+        "url": "https://github.com/Bepsiii/VIStancer/releases/download/v1.1.0/VIStancer-v1.1.0-windows-x64.zip",
+        "sha256": "70d44b4d1ef4788c2eb2d9914dd5584451d0abf15c20e928d0f3870e02cd3dab",
+        "size": 232071
+      },
+      "builds": {},
+      "install": [
+        {
+          "from": "plugins/**",
+          "to": "{exe}/plugins/"
+        }
+      ],
+      "keep_on_update": [
+        "{exe}/plugins/VIStancer.ini",
+        "{exe}/plugins/VIStancer/presets.ini"
+      ],
+      "changelog": {
+        "en": "﻿## VIStancer v1.1.0 (by Bepsi)\n\nIndependent GTA VI suspension, wheel size & stance tuner for **VI Script Extender (VISE)** — works with **VODKA** and any other GTA VI runner with VISE installed.\n\n> **Disclaimer:** Independent GTA VI mod created by **Bepsi**. Not affiliated with or endorsed by the original VStancer team.\n\n### What's New & Fixed in v1.1.0\n- **Frame-Generation-Safe External Direct2D / DirectWrite Overlay (`overlay_mode = external`, default):** Draws VIStancer through a transparent click-through layered window (`UpdateLayeredWindow` + software Direct2D + DirectWrite Segoe UI) with zero D3D11/D3D12/DXGI device creation and zero in-process `Present` hooks — letting VISE stay in *"
+      }
     }
   ]
 }

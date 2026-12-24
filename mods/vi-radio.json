@@ -133,6 +133,29 @@
       "changelog": {
         "en": "Everything from the three v0.3.3 release candidates, now as the stable release. **If the station played quieter than the game's own stations, this is the release to get.**\r\n\r\n## What's new since v0.3.2\r\n\r\n**Fixes**\r\n- **Quieter station with the game below 100% in Windows' volume mixer** (#11, #19): the station was turned down twice, so it played quieter than the game's own stations. Now it's turned down once, by the same amount as the game.\r\n- **Quiet station on surround devices** (#11, #19): on 7.1 headsets and speakers (Logitech G733 and G560 among them), Windows turned Spotify down while folding its 8 channels into 2. The mod now takes Spotify's front left and right channels as they are. "
       }
+    },
+    {
+      "version": "0.3.4",
+      "released": "2026-12-24",
+      "asset": {
+        "url": "https://github.com/c4k3ss/GTA-VI-Spotify-Radio/releases/download/v0.3.4/vi_radio.zip",
+        "sha256": "d7e897b31049e2c1ded6d006260303969b81340a73226f81d107f3b99e980caa",
+        "size": 538770
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "vi_radio.asi",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "Everything from the two v0.3.4 release candidates, now as the stable release, plus one small updater change (below). **If Windows Defender flagged the mod when you closed the game, or the music cut out every few seconds, this is the release to get.**\r\n\r\n## What's new since v0.3.3\r\n\r\n**Fixes**\r\n- **No more Windows Defender warning when the game closes** (#30, PR #34): Spotify's volume used to be put back by a small helper program the mod started next to the game, and Windows Defender took that helper for a Trojan. Now the mod does it inside the game, as you close the game window: closing waits about half a second while Spotify is paused and gets its volume back, and no helper is started.\r\n- *"
+      }
     }
   ]
 }

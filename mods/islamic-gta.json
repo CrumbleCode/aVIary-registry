@@ -59,6 +59,29 @@
       "changelog": {
         "en": "﻿# Islamic GTA v1.0.0 (Modest Leonida for GTA VI PC)\n\nFirst official release of **Islamic GTA**, a lightweight, open-source native C++ (\\.asi\\) modesty mod for GTA VI PC (\\1.0.2.1\\).\n\n## Highlights\n- **Full-World Spawn-Range Dressing (\\150–300m\\):** Scans \\CPedPool\\ directly so beaches, clubs, and streets are modestly dressed from afar before you walk close.\n- **78 Varied Gender-Matched Outfits:** 48 full-length Women's sweatshirts/hoodies + high-waist joggers/jeans (zero cropped-waist gaps) + 30 Men's long-sleeve shirts/sweatshirts + full-length pants.\n- **Lucia Executive Bank-Employee Suit & Shower Protection:** Automatically dresses Lucia in a classy formal Bank-Employee outfit (*White Long-Sleeve Satin Blouse + Black Single-Breasted Blazer + Black Wide Creased Suit Pants*) in showers or any revealing scene, and keeps Jason clothed in showers without blocking wardrobe outfits or controls.\n- **Zero-Stutter Performance:** 48-slot heap \\Regions\\ cache + 1-ped-per-16ms budget pacing + one-time asset pre-warming.\n- **100% Open-Source & Safe:** Imports only \\ViceHook.dll\\, \\KERNEL32.dll\\, and \\USER32.dll\\. Zero network imports, zero game file modifications.\n\n## Installation\n- **VISE:** Copy \\IslamicGTA.asi\\ into \\plugins\\IslamicGTA.asi\\.\n- **ViceHook:** Copy \\IslamicGTA.asi\\ into \\mods\\IslamicGTA.asi\\.\n- **Toggle:** Auto-ON at launch; press **\\F3\\** anytime in-game to toggle ON/OFF.\r\n"
       }
+    },
+    {
+      "version": "1.2.0",
+      "released": "2026-12-24",
+      "asset": {
+        "url": "https://github.com/iiMBdr/Islamic-GTA/releases/download/v1.2.0/Islamic-GTA-v1.2.0.zip",
+        "sha256": "e3f893de53e92a230afc36c0cc99a593a1a7350ebadedcacffba1c618198f234",
+        "size": 108953
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "IslamicGTA.asi",
+          "to": "{exe}/plugins/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "Major update fixing outfit variety, location matching, Lucia's outfit, see-through/open tops, and the save-reload nudity glitch!\r\n\r\n## What Changed Since v1.0.0\r\n\r\n### Fixed\r\n- **Save-reload nudity glitch (Safe Equip-First):** Previously, revealing layers could be stripped before confirming the replacement outfit was live on the ped. `v1.2.0` NEVER pre-strips: it checks live asset residency and equips modest clothing *first*, removes revealing layers *only* after confirmed equipped, detects save reloads / player entity swaps / pool drops to re-stream automatically, and caps retries (3 tries + 15s backoff).\r\n- **Uniform black blazer bug:** Ambient female NPCs previously matched `isStoryBody()"
+      }
     }
   ]
 }
