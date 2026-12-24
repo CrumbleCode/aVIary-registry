@@ -1,0 +1,61 @@
+{
+  "schema": 1,
+  "id": "relationship-editor",
+  "name": "Relationship Editor",
+  "author": "noburuboer",
+  "homepage": "https://github.com/noburuboer/gta6-relationship-editor",
+  "license": "MIT",
+  "kind": "mod",
+  "category": [
+    "gameplay"
+  ],
+  "summary": {
+    "en": "Pick Jason and Lucia's relationship level in a menu.",
+    "nl": "Kies het relatieniveau van Jason en Lucia in een menu."
+  },
+  "description": {},
+  "how_to_use": {
+    "en": "Press Insert (pad: LB + D-pad right), go to Extensions & Custom Menus > Relationship Editor and pick a level; it changes when you close the menu. Not together with No Relationship.",
+    "nl": "Druk op Insert (pad: LB + D-pad rechts), ga naar Extensions & Custom Menus > Relationship Editor en kies een niveau; het verandert zodra je het menu sluit. Niet samen met No Relationship."
+  },
+  "images": [
+    "https://raw.githubusercontent.com/noburuboer/gta6-relationship-editor/main/assets/social-preview.png",
+    "https://raw.githubusercontent.com/noburuboer/gta6-relationship-editor/main/assets/hearts/hot.png",
+    "https://raw.githubusercontent.com/noburuboer/gta6-relationship-editor/main/assets/hearts/crazy.png",
+    "https://raw.githubusercontent.com/noburuboer/gta6-relationship-editor/main/assets/hearts/partners.png"
+  ],
+  "claims": {
+    "files": [],
+    "hotkeys": []
+  },
+  "requires": [
+    {
+      "id": "vise"
+    }
+  ],
+  "conflicts": [
+    "no-relationship"
+  ],
+  "versions": [
+    {
+      "version": "1.0.0",
+      "released": "2026-12-20",
+      "asset": {
+        "url": "https://github.com/noburuboer/gta6-relationship-editor/releases/download/v1.0.0/RelationshipEditor-1.0.0.zip",
+        "sha256": "c9be25fe4f7253899404529fe6d5a21ff791cbed449eb92021820e8e64516eca",
+        "size": 10444
+      },
+      "builds": {},
+      "install": [
+        {
+          "from": "scripts/relationship_editor.luau",
+          "to": "{exe}/scripts/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "**Relationship Editor 1.0.0**: pick Jason and Lucia's relationship in the VISE menu and the mod holds it: **Hot Together, Crazy in Love, Partners in Crime, Running on Empty**, or the game's own.\r\n\r\n- Works on every PC port VISE supports: VODKA, VODKA-RDNA, LarpCity / CNF-Larp, Larp-AMD, VIctory-Bogdy, GIMZZY, ReVive, DarlingLucia, Clancy, JustCity, Kestrel-Next and the others. Kelvaroq with VISE for Kelvaroq, Linux (xmem, PengVIn) with `install-linux.sh`.\r\n- The four relationships were measured in the game: Hot Together 86 to 100, Crazy in Love 61 to 85, Partners in Crime 21 to 60, Running on Empty 0 to 20. The value may move inside the picked range; when the game takes it out, the mod brings it back.\r\n- While the story locks the relationship for a scene, the mod waits.\r\n\r\nHow to use it: open **VISE Menu** (Insert or F4), go to **Extensions & Custom Menus** › **Relationship Editor**, then click **Relationship** until the one you want shows. The README has the full guide.\r\n\r\n| File | What it is |\r\n| --- | --- |\r\n| `RelationshipEditor-1.0.0-EasySetup.zip` | Windows: extract it and double-click `Install Relationship Editor.cmd`. It finds your runner, installs or updates VISE (after checking the download's SHA-256) and puts the mod in place. Linux: `install-linux.sh`. |\r\n| `RelationshipEditor-1.0.0.zip` | The script alone, to install by hand next to VISE, with `install-linux.sh`. |\r\n| `SHA256SUMS.txt` | Checksums of the files above. |\r\n\r\nJust want them always Hot Together? Use [No Relationship](https://github.com/noburuboer/gta6-no-relationship).\r\n\r\nBy noburu (Fluxer: noburu#5904)\r\n"
+      }
+    }
+  ]
+}

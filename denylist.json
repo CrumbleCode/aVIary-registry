@@ -634,5 +634,17 @@
   {
     "repo": "Shad0wrend/LocalMember",
     "reason": "unlocks paid membership features without a membership"
+  },
+  {
+    "repo": "properrrr/VItal",
+    "reason": "a mod update checker app, not a mod"
+  },
+  {
+    "repo": "Axedem/pengvin-yandex-radio",
+    "reason": "Linux-only (PengVIn); aVIary runs on Windows"
+  },
+  {
+    "repo": "Kriicky/NaVIdrome",
+    "reason": "Linux-only (PengVIn); aVIary runs on Windows"
   }
 ]

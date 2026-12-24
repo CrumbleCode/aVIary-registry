@@ -1,0 +1,57 @@
+{
+  "schema": 1,
+  "id": "grand-theft-drone",
+  "name": "Grand Theft Drone VI",
+  "author": "LinuxStork",
+  "homepage": "https://github.com/LinuxStork/GrandTheftDroneVI",
+  "license": "GPL-3.0",
+  "kind": "mod",
+  "category": [
+    "vehicles"
+  ],
+  "summary": {
+    "en": "Real FPV drone flying, with your own RC radio or a gamepad.",
+    "nl": "Echt FPV-vliegen met een drone, met je eigen RC-zender of een gamepad."
+  },
+  "description": {},
+  "how_to_use": {
+    "en": "Press F10 to start or stop flying. A gamepad works as is; an RC radio shows up as a controller.",
+    "nl": "Druk op F10 om te beginnen of te stoppen met vliegen. Een gamepad werkt meteen; een RC-zender werkt als controller."
+  },
+  "images": [],
+  "claims": {
+    "files": [],
+    "hotkeys": [
+      "F10"
+    ]
+  },
+  "requires": [
+    {
+      "id": "vicehook",
+      "min": "0.29.2"
+    }
+  ],
+  "conflicts": [],
+  "versions": [
+    {
+      "version": "0.12.1",
+      "released": "2026-12-22",
+      "asset": {
+        "url": "https://github.com/LinuxStork/GrandTheftDroneVI/releases/download/v0.12.1/grand-theft-drone-vi-vodka.zip",
+        "sha256": "b16ba406d48f674e85fc49a0f9d443ee8b8d032f19720aeace2ae0c9eb126c93",
+        "size": 647033
+      },
+      "builds": {},
+      "install": [
+        {
+          "from": "GrandTheftDroneVI.asi",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "\nA few bomber tweaks.\n\n### Fixed\n- **The bomber blew up as soon as it appeared.** Drones started about a metre in the air, so the bomber dropped, hit the ground, and its bomb went off before you had flown.\n  - The bomb now goes live only after the drone has been armed and in the air for a full second without touching anything.\n  - Before that, a hit is only an ordinary crash. Once live, it stays live until it goes off.\n  - A new bomber, or going back to the launch spot, starts with the bomb safe again.\n- **Every drone started too high above the ground.** The start spot was taken from your character's position, which the game gives at the hips, about a metre up.\n  - Drones are now set down on the ground below that spot, resting on their own size.\n  - With no ground within 3 m (on a roof edge, say), they start where they used to.\n\n"
+      }
+    }
+  ]
+}

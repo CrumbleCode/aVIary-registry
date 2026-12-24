@@ -1,0 +1,50 @@
+{
+  "schema": 1,
+  "id": "heli-invert-y",
+  "name": "Heli Invert Y Axis",
+  "author": "Shoyo99",
+  "homepage": "https://github.com/Shoyo99/HeliInvertYAxis",
+  "license": "GPL-3.0",
+  "kind": "mod",
+  "category": [
+    "vehicles"
+  ],
+  "summary": {
+    "en": "Inverts the helicopter pitch controls, without changing other aircraft.",
+    "nl": "Keert de besturing voor- en achterover van helikopters om, zonder andere vliegtuigen te wijzigen."
+  },
+  "description": {},
+  "how_to_use": {
+    "en": "Works by itself. For keyboard input, turn on Keyboard vehicle controls in VODKA.",
+    "nl": "Werkt vanzelf. Voor het toetsenbord: zet Keyboard vehicle controls aan in VODKA."
+  },
+  "images": [],
+  "claims": {
+    "files": [],
+    "hotkeys": []
+  },
+  "requires": [],
+  "conflicts": [],
+  "versions": [
+    {
+      "version": "1.0",
+      "released": "2026-12-20",
+      "asset": {
+        "url": "https://github.com/Shoyo99/HeliInvertYAxis/releases/download/v1.0/HeliInvertYAxis-v1.0.zip",
+        "sha256": "63c080dc7e4faa85b531ea131cca4c715c7e7fa6b3ea75448f47ff06e4746038",
+        "size": 9302
+      },
+      "builds": {},
+      "install": [
+        {
+          "from": "mods/HeliInvertYAxis.dll",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "create"
+      }
+    }
+  ]
+}

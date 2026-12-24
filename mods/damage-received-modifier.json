@@ -1,0 +1,63 @@
+{
+  "schema": 1,
+  "id": "damage-received-modifier",
+  "name": "Damage Received Modifier",
+  "author": "Senescento",
+  "homepage": "https://github.com/Senescento/VI-DamageReceivedModifier",
+  "license": "MIT",
+  "kind": "mod",
+  "category": [
+    "gameplay"
+  ],
+  "summary": {
+    "en": "Change how much damage you take from bullets, melee, crashes, explosions and fire.",
+    "nl": "Wijzig hoeveel schade je krijgt van kogels, slagen, botsingen, ontploffingen en vuur."
+  },
+  "description": {},
+  "how_to_use": {
+    "en": "Set the percentages in DamageReceivedModifier.ini (by default bullets 200%, melee 50%, fire 50%).",
+    "nl": "Stel de percentages in DamageReceivedModifier.ini in (standaard kogels 200%, slagen 50%, vuur 50%)."
+  },
+  "images": [
+    "https://raw.githubusercontent.com/Senescento/VI-DamageReceivedModifier/main/media/banner.jpg"
+  ],
+  "claims": {
+    "files": [],
+    "hotkeys": []
+  },
+  "requires": [
+    {
+      "id": "vicehook",
+      "min": "0.28.1"
+    }
+  ],
+  "conflicts": [],
+  "versions": [
+    {
+      "version": "1.0.0",
+      "released": "2026-12-20",
+      "asset": {
+        "url": "https://github.com/Senescento/VI-DamageReceivedModifier/releases/download/1.0.0/VI-DamageReceivedModifier.1.0.0.zip",
+        "sha256": "aa62ac7615e177e36a3bdd5051624b0329fd590ef485cc4b9224a89d43aa3107",
+        "size": 92529
+      },
+      "builds": {},
+      "install": [
+        {
+          "from": "DamageReceivedModifier.asi",
+          "to": "{mods}/"
+        },
+        {
+          "from": "DamageReceivedModifier.ini",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [
+        "{mods}/DamageReceivedModifier.ini"
+      ],
+      "changelog": {
+        "en": "Initial release. See the README for install and settings."
+      }
+    }
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "schema": 1,
+  "id": "roll-club",
+  "name": "Roll Club",
+  "author": "KingofKFCJamal",
+  "homepage": "https://github.com/KingofKFCJamal/Roll-Club-GTA6",
+  "license": "None given",
+  "kind": "mod",
+  "category": [
+    "vehicles"
+  ],
+  "summary": {
+    "en": "Ride the wheelchair parked outside the lakehouse, with Realistic or Chaotic handling and your own paint.",
+    "nl": "Rijd met de rolstoel die bij het huis aan het meer staat, met realistische of chaotische besturing en je eigen kleur."
+  },
+  "description": {},
+  "how_to_use": {
+    "en": "Go to the lakehouse parking spot and get in the wheelchair. The control tab on screen shows the keys and the paint options.",
+    "nl": "Ga naar de parkeerplaats bij het huis aan het meer en stap in de rolstoel. Het tabblad op het scherm toont de toetsen en de kleuren."
+  },
+  "images": [],
+  "claims": {
+    "files": [],
+    "hotkeys": []
+  },
+  "requires": [
+    {
+      "id": "vicehook"
+    }
+  ],
+  "conflicts": [],
+  "versions": [
+    {
+      "version": "29",
+      "released": "2026-12-20",
+      "asset": {
+        "url": "https://github.com/KingofKFCJamal/Roll-Club-GTA6/releases/download/v29/RollClub-v29-win64.zip",
+        "sha256": "c6c409a9b00e702e00bda60bb6eb541ec15cf19b4ce50c14244e87d539b664a6",
+        "size": 172617
+      },
+      "builds": {},
+      "install": [
+        {
+          "from": "RollClub.asi",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "The wheelchair control tab and guide now hide when you open the pause menu or map and return during gameplay. Close the game and replace RollClub.asi beside ViceHook.dll. Parking, paint and handling controls are unchanged.\n\nDownload the **win64 ZIP** for offline story mode. [ViceHook](https://github.com/0x000NULL/vicehook) is installed separately. The source archive built successfully and passed automated tests. In-game menu behavior still needs confirmation."
+      }
+    }
+  ]
+}

@@ -1,0 +1,57 @@
+{
+  "schema": 1,
+  "id": "x3inferno",
+  "name": "x3Inferno",
+  "author": "Alexr03",
+  "homepage": "https://github.com/Alexr03/x3Inferno",
+  "license": "MIT",
+  "kind": "mod",
+  "category": [
+    "vehicles"
+  ],
+  "summary": {
+    "en": "A crashed plane keeps burning: a line of fire along the wreck and a column of black smoke for minutes.",
+    "nl": "Een neergestort vliegtuig blijft branden: een lijn vuur langs het wrak en een zwarte rookkolom, minutenlang."
+  },
+  "description": {},
+  "how_to_use": {
+    "en": "Works by itself. Press Insert for its menu; settings are kept in x3inferno.ini.",
+    "nl": "Werkt vanzelf. Druk op Insert voor het menu; instellingen staan in x3inferno.ini."
+  },
+  "images": [
+    "https://raw.githubusercontent.com/Alexr03/x3Inferno/main/docs/x3inferno-title.png",
+    "https://raw.githubusercontent.com/Alexr03/x3Inferno/main/docs/x3inferno-menu.png",
+    "https://raw.githubusercontent.com/Alexr03/x3Inferno/main/docs/x3inferno-example-1.png",
+    "https://raw.githubusercontent.com/Alexr03/x3Inferno/main/docs/x3inferno-example-2.png"
+  ],
+  "claims": {
+    "files": [],
+    "hotkeys": [
+      "Insert"
+    ]
+  },
+  "requires": [],
+  "conflicts": [],
+  "versions": [
+    {
+      "version": "0.1.0",
+      "released": "2026-12-20",
+      "asset": {
+        "url": "https://github.com/Alexr03/x3Inferno/releases/download/v0.1.0/x3Inferno-v0.1.0.zip",
+        "sha256": "b323a8fe255c03e7fa81f31d503b0788808c9e7b6c6936b98815258913333d0c",
+        "size": 120228
+      },
+      "builds": {},
+      "install": [
+        {
+          "from": "x3Inferno.dll",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "The first release.\r\n\r\n- A crashed plane's wreck burns: a line of fire along it, on the ground, for three minutes.\r\n- A black smoke column about 260 m tall stands over the fire and outlasts it.\r\n- The game's own plane fireball takes three times as long.\r\n- The explosion's smoke cloud hangs about five times as long and grows as it does.\r\n- The fire, the smoke and the explosion are drawn out to 4 km.\r\n- Helicopters too, with a switch of their own.\r\n- Its own menu on Insert; every length and size is a setting.\r\n"
+      }
+    }
+  ]
+}

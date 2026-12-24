@@ -1,0 +1,55 @@
+{
+  "schema": 1,
+  "id": "indonesian-localization",
+  "name": "Indonesian Localization",
+  "author": "attala28",
+  "homepage": "https://github.com/attala28/ANWindonesia",
+  "license": "MIT",
+  "kind": "mod",
+  "category": [
+    "gameplay"
+  ],
+  "summary": {
+    "en": "The game's texts in Indonesian: menus, buttons, hints and dialogue.",
+    "nl": "De teksten van het spel in het Indonesisch: menu's, knoppen, tips en dialogen."
+  },
+  "description": {},
+  "how_to_use": {
+    "en": "Works by itself once installed.",
+    "nl": "Werkt vanzelf na de installatie."
+  },
+  "images": [
+    "https://raw.githubusercontent.com/attala28/ANWindonesia/main/docs/assets/screenshots/01-menu-senjata-jason.jpg",
+    "https://raw.githubusercontent.com/attala28/ANWindonesia/main/docs/assets/screenshots/02-menu-pause.jpg",
+    "https://raw.githubusercontent.com/attala28/ANWindonesia/main/docs/assets/screenshots/03-peta-misi.jpg",
+    "https://raw.githubusercontent.com/attala28/ANWindonesia/main/docs/assets/screenshots/04-progres-geng.jpg"
+  ],
+  "claims": {
+    "files": [],
+    "hotkeys": []
+  },
+  "requires": [],
+  "conflicts": [],
+  "versions": [
+    {
+      "version": "1.1.2",
+      "released": "2026-12-23",
+      "asset": {
+        "url": "https://github.com/attala28/ANWindonesia/releases/download/v1.1.2/ANWindonesia_v1.1.2.dll",
+        "sha256": "278ec610d687693d361007e0070e847c842c301fbd1b73149f1291edec934de6",
+        "size": 36973568
+      },
+      "builds": {},
+      "install": [
+        {
+          "from": "ANWindonesia_v1.1.2.dll",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "**ANWindonesia v1.1.2 — minor WhatUp update.** Rilis penuh di atas v1.1.1.\n\n## Perubahan\n- **Register chat WhatUp Jason ↔ Lucia → aku/kamu** (sebelumnya gue/lo): 1.070 baris di thread *Jason and Lucia*, *Creepy Photos*, *Old Format Messages*, dan *Jason and Lucia (#2)*. Panggilan sayang \"Lu\" tetap. (Dicek: 2.581 line unik, 0 sisa gue/lo.)\n- **8 editan owner lewat workbook WhatUp** (Line 282545, 283216, 258014, 266480, 267406, 268106, 276783, 286036).\n- **Perbaikan 12 typo ejaan WhatUp** tanpa mengubah makna (mis. ambel→ambil, keabisan→kehabisan, mobinya→mobilnya, Capet→Capek, SIAALAN→SIALAN, Sory→Sori, Kenap→Kenapa, kata ganda \"punya punya\").\n- **Workbook baru:** `whatup_review_table.xlsx` (6.935 baris, 182 thread) + `sync_whatup_review_edits.py`; kolom Ringkasan \"Unlock Pertama (Chapter)\" + \"Misi Unlock\".\n- **Lisensi proyek diganti ke MIT License (open source)**; notice di DLL (`ANWINDONESIA-NOTICE-v5`) ikut diperbarui.\n- README / CHANGELOG / data review owner diperbarui (7.316 override).\n\n## Line yang dimodifikasi (review manusia)\n\n| Bagian | Line dimodifikasi |\n|---|---:|\n| **Prologue** (Chapter 1) | 69 |\n| **Chapter 1** (22 misi) | 159 |\n| **Chapter 2** (15 misi) | 9 |\n| Chapter 3–5, World Interactions, Remaining + lain-lain | 7.148 |\n| **Total** | **7.316** |\n\n> “Line dimodifikasi” = jumlah baris yang punya override manual di `manual_overrides.tsv` (total 7.316).\n\n> **Catatan owner:** Ini side project dan dikerjakan oleh 1 orang. Review manual memang lama prosesnya — dan saat saya review, ternyata tidak banyak yang diganti karena hasil terjemahan AI hampir sempurna.\n\n## Isi rilis\n\n- `ANWindonesia_v1.1.2.dll` — 36.973.568 byte, SHA-256 `278ec610d687693d361007e0070e847c842c301fbd1b73149f1291edec934de6`\n- Source code (zip / tar.gz)\n\n## Cara pasang\n\n1. Tutup game sepenuhnya.\n2. Unduh `ANWindonesia_v1.1.2.dll` di bawah, hapus DLL mod versi lama dari folder `mods`, lalu salin file baru ke folder `mods` di samping `.exe` port/launcher (VODKA sudah teruji).\n3. Jalankan"
+      }
+    }
+  ]
+}
