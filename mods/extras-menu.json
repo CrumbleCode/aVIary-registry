@@ -1,0 +1,60 @@
+{
+  "schema": 1,
+  "id": "extras-menu",
+  "name": "Extras Menu",
+  "author": "Vausito",
+  "homepage": "https://github.com/Vausito/extras-menu",
+  "license": "MIT",
+  "kind": "mod",
+  "category": [
+    "menus"
+  ],
+  "summary": {
+    "en": "An Extras row in the pause menu to change the settings of Vausito's mods in the game.",
+    "nl": "Een rij Extras in het pauzemenu om de instellingen van de mods van Vausito in het spel te wijzigen."
+  },
+  "description": {},
+  "how_to_use": {
+    "en": "Use it with More Saved Outfits and Rename, Extended Trunk Outfits or Hair Control. Pause and open Extras.",
+    "nl": "Gebruik het met More Saved Outfits and Rename, Extended Trunk Outfits of Hair Control. Pauzeer en open Extras."
+  },
+  "images": [
+    "https://raw.githubusercontent.com/Vausito/extras-menu/main/screenshots/cover.png",
+    "https://raw.githubusercontent.com/Vausito/extras-menu/main/screenshots/extras-in-pause-menu.jpg",
+    "https://raw.githubusercontent.com/Vausito/extras-menu/main/screenshots/hair-control-tab.jpg",
+    "https://raw.githubusercontent.com/Vausito/extras-menu/main/screenshots/trunk-tab.jpg"
+  ],
+  "claims": {
+    "files": [],
+    "hotkeys": []
+  },
+  "requires": [
+    {
+      "id": "vise",
+      "min": "0.9.7"
+    }
+  ],
+  "conflicts": [],
+  "versions": [
+    {
+      "version": "1.0.0",
+      "released": "2026-12-23",
+      "asset": {
+        "url": "https://github.com/Vausito/extras-menu/releases/download/v1.0.0/Extras-Menu-1.0.0.zip",
+        "sha256": "06a2c352fa35acc675a753204cae37245ba4c396e7fc46c65d868b9ed69e92df",
+        "size": 162534
+      },
+      "builds": {},
+      "install": [
+        {
+          "from": "Extras-Menu/plugins/extras_menu.asi",
+          "to": "{exe}/plugins/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "First release.\n\n- \"Extras\" row in the pause menu, opening the game's own Settings screen with one tab per mod\n- [More Saved Outfits and Rename](https://github.com/Vausito/more-saved-outfits-and-rename): rename on/off, number of saved outfits\n- [Extended Trunk Outfits](https://github.com/Vausito/extended-trunk-outfits): outfits, and hats, masks and glasses in the trunk\n- [Hair Control](https://github.com/Vausito/hair-control): keys and controller buttons, picked from the list or by pressing them\n\nRestart the game to apply a change. The three mods are not included.\n\nTo install: close the game, extract the zip and run `Install.cmd`, or copy the `plugins` folder by hand (see README). Needs GTA VI v1.0.2.1 with VISE.\n\nTested on LMB 0.8.1 with VISE 0.9.7 and 0.9.8. On VODKA, only an earlier version was tested, before the Hair Control tab was added.\n\nThe zip contains no game files. Source code is in this repository (MIT).\n\nSHA-256 of `Extras-Menu-1.0.0.zip`: `06a2c352fa35acc675a753204cae37245ba4c396e7fc46c65d868b9ed69e92df`\n"
+      }
+    }
+  ]
+}

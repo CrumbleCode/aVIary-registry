@@ -1,0 +1,63 @@
+{
+  "schema": 1,
+  "id": "vice-lights",
+  "name": "Vice Lights",
+  "author": "corgan2222",
+  "homepage": "https://github.com/corgan2222/vice-lights",
+  "license": "MIT",
+  "kind": "mod",
+  "category": [
+    "tools"
+  ],
+  "summary": {
+    "en": "Your PC and room lights react to the game: police lights, ambilight, music, low health. Corsair, OpenRGB, DualSense, Hue, Home Assistant.",
+    "nl": "Je pc en lampen reageren op het spel: zwaailichten, ambilight, muziek, weinig leven. Corsair, OpenRGB, DualSense, Hue, Home Assistant."
+  },
+  "description": {},
+  "how_to_use": {
+    "en": "Press End in the game and choose Open settings: the settings open in your browser (only on this PC, while the game runs).",
+    "nl": "Druk in het spel op End en kies Open settings: de instellingen openen in je browser (alleen op deze pc, terwijl het spel draait)."
+  },
+  "images": [
+    "https://raw.githubusercontent.com/corgan2222/vice-lights/main/docs/media/header.webp",
+    "https://raw.githubusercontent.com/corgan2222/vice-lights/main/docs/media/hardware.webp",
+    "https://raw.githubusercontent.com/corgan2222/vice-lights/main/docs/media/effect-ambilight.webp",
+    "https://raw.githubusercontent.com/corgan2222/vice-lights/main/docs/media/effect-music.webp"
+  ],
+  "claims": {
+    "files": [],
+    "hotkeys": [
+      "End"
+    ]
+  },
+  "requires": [
+    {
+      "id": "vise"
+    }
+  ],
+  "conflicts": [],
+  "versions": [
+    {
+      "version": "0.9.34",
+      "released": "2026-12-23",
+      "asset": {
+        "url": "https://github.com/corgan2222/vice-lights/releases/download/v0.9.34/ViceLights-0.9.34.zip",
+        "sha256": "534291772b8199c4f716e3523842c199c92129e8c5ec66a3eb975ded19ef06b7",
+        "size": 1336754
+      },
+      "builds": {},
+      "install": [
+        {
+          "from": "plugins/**",
+          "to": "{exe}/plugins/"
+        }
+      ],
+      "keep_on_update": [
+        "{exe}/plugins/ViceLights.ini"
+      ],
+      "changelog": {
+        "en": "Vice Lights lights up your PC and your room with GTA VI: police lights, ambilight, music and more on Corsair, OpenRGB, DualSense, Philips Hue and Home Assistant. [Try it in your browser](https://corgan2222.github.io/vice-lights/).\n\n**Install:** give `ViceLights-0.9.34.zip` to your mod manager, or open `ViceLights.exe` and click Install. More in the [README](https://github.com/corgan2222/vice-lights#set-it-up).\n\n## New in 0.9.34\n\n- New: with PS Export Bridge 0.11.0 or newer your PC is a device of its own in Home Assistant, and the dashboard cards made for the PS5 show it as they are: choose \"PC\" as the device. For that the mod also sends the frame rate, the processor's load, the free space, the names of processor and graphics card and how long the PC has been on, and with an NVIDIA card its temperature, clock, power and fan. As before only to your own Home Assistant, and only after your yes.\r\n"
+      }
+    }
+  ]
+}

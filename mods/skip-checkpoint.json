@@ -1,0 +1,66 @@
+{
+  "schema": 1,
+  "id": "skip-checkpoint",
+  "name": "Skip Checkpoint",
+  "author": "ywsav",
+  "homepage": "https://github.com/ywsav/skip-checkpoint",
+  "license": "All rights reserved; using it and linking to it is allowed",
+  "kind": "mod",
+  "category": [
+    "gameplay"
+  ],
+  "summary": {
+    "en": "Skip a mission checkpoint from the pause menu, without failing three times first.",
+    "nl": "Sla een missiecheckpoint over via het pauzemenu, zonder eerst drie keer te falen."
+  },
+  "description": {},
+  "how_to_use": {
+    "en": "Pause during a mission, pick Skip Checkpoint and pick it again within 8 seconds.",
+    "nl": "Pauzeer tijdens een missie, kies Skip Checkpoint en kies het binnen 8 seconden nog eens."
+  },
+  "images": [
+    "https://raw.githubusercontent.com/ywsav/skip-checkpoint/main/docs/banner.png",
+    "https://raw.githubusercontent.com/ywsav/skip-checkpoint/main/docs/gallery/gallery-features.png",
+    "https://raw.githubusercontent.com/ywsav/skip-checkpoint/main/docs/gallery/gallery-how-to-use.png",
+    "https://raw.githubusercontent.com/ywsav/skip-checkpoint/main/docs/gallery/gallery-install.png"
+  ],
+  "claims": {
+    "files": [],
+    "hotkeys": []
+  },
+  "requires": [
+    {
+      "id": "vise",
+      "min": "0.5.0"
+    }
+  ],
+  "conflicts": [],
+  "versions": [
+    {
+      "version": "0.2.1-beta",
+      "released": "2026-12-23",
+      "asset": {
+        "url": "https://github.com/ywsav/skip-checkpoint/releases/download/v0.2.1-beta/SkipCheckpoint.zip",
+        "sha256": "dd2fbf42f0f6ff1f74938e232aedd0cbee6399f663bdeb81b01d052da153319f",
+        "size": 85959
+      },
+      "builds": {},
+      "install": [
+        {
+          "from": "SkipCheckpoint.asi",
+          "to": "{exe}/plugins/"
+        },
+        {
+          "from": "SkipCheckpoint.ini",
+          "to": "{exe}/plugins/"
+        }
+      ],
+      "keep_on_update": [
+        "{exe}/plugins/SkipCheckpoint.ini"
+      ],
+      "changelog": {
+        "en": "**Skip a part of a mission from the pause menu, without failing it several times first.**\r\n\r\nPause during a mission, pick **Skip Checkpoint**, then pick it again within 8 seconds. The game moves you to the next part with its own skip.\r\n\r\n**Install:** close the game, unzip, and put `SkipCheckpoint.asi` and `SkipCheckpoint.ini` in `plugins` (VISE 0.5 or newer) or in the folder ViceHook loads from (ViceHook 0.28.1 or newer). GTA VI 1.0.2.1, offline story mode.\r\n\r\n**This is a beta.** Keep a manual save in a separate slot, and don't try to skip the last part of a mission on a save you care about. Reports are welcome, working or not."
+      }
+    }
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "schema": 1,
+  "id": "outfit-order",
+  "name": "Outfit Order",
+  "author": "JGtm",
+  "homepage": "https://github.com/JGtm/OutfitOrder",
+  "license": "MIT",
+  "kind": "mod",
+  "category": [
+    "characters"
+  ],
+  "summary": {
+    "en": "Trunk outfits keep their place in the item wheel.",
+    "nl": "Outfits uit de kofferbak houden hun plaats in het itemwiel."
+  },
+  "description": {},
+  "how_to_use": {
+    "en": "Works by itself, nothing to set. plugins/outfit_order.log says whether the change is in place.",
+    "nl": "Werkt vanzelf, er is niets in te stellen. plugins/outfit_order.log zegt of de aanpassing actief is."
+  },
+  "images": [
+    "https://raw.githubusercontent.com/JGtm/OutfitOrder/main/docs/order.png"
+  ],
+  "claims": {
+    "files": [],
+    "hotkeys": []
+  },
+  "requires": [
+    {
+      "id": "vise"
+    }
+  ],
+  "conflicts": [],
+  "versions": [
+    {
+      "version": "0.1.0",
+      "released": "2026-12-23",
+      "asset": {
+        "url": "https://github.com/JGtm/OutfitOrder/releases/download/v0.1.0/Outfit-Order-0.1.0.zip",
+        "sha256": "43aba5b49747a1c80cfae69c77ef956991b39d111fbc642df51782987d55eca7",
+        "size": 86299
+      },
+      "builds": {},
+      "install": [
+        {
+          "from": "plugins/outfit_order.asi",
+          "to": "{exe}/plugins/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "First public release.\n\nYour trunk outfits stay where you put them: the outfit you wear no longer jumps to the front of the item wheel.\n\n**Needs:** GTA VI 1.0.2.1 with VODKA, and VISE.\n\n**Install:** with the game closed, copy the zip's `plugins` folder next to `vodka.exe`. There is nothing to set.\n"
+      }
+    }
+  ]
+}

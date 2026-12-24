@@ -1,0 +1,56 @@
+{
+  "schema": 1,
+  "id": "sundial",
+  "name": "Sundial",
+  "author": "JGtm",
+  "homepage": "https://github.com/JGtm/Sundial",
+  "license": "MIT",
+  "kind": "mod",
+  "category": [
+    "gameplay"
+  ],
+  "summary": {
+    "en": "Longer sunsets and slower days in story mode.",
+    "nl": "Langere zonsondergangen en tragere dagen in het verhaal."
+  },
+  "description": {},
+  "how_to_use": {
+    "en": "Works by itself. With Native Settings (VISE edition) you can add its settings page; see the mod's README.",
+    "nl": "Werkt vanzelf. Met Native Settings (VISE-versie) kun je een instellingenpagina toevoegen; zie de README van de mod."
+  },
+  "images": [
+    "https://raw.githubusercontent.com/JGtm/Sundial/main/docs/menu.png"
+  ],
+  "claims": {
+    "files": [],
+    "hotkeys": []
+  },
+  "requires": [
+    {
+      "id": "vicehook"
+    }
+  ],
+  "conflicts": [],
+  "versions": [
+    {
+      "version": "0.3.2",
+      "released": "2026-12-24",
+      "asset": {
+        "url": "https://github.com/JGtm/Sundial/releases/download/v0.3.2/Sundial-0.3.2.zip",
+        "sha256": "9ba0a06c467cd7b97fa4464ed3c71605adfe5ad7d210929f9f9a24ea1d587e1d",
+        "size": 178515
+      },
+      "builds": {},
+      "install": [
+        {
+          "from": "mods/Sundial.asi",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "Fixes a slowdown that could apply twice after reloading the mods in game (Insert key), with \"Slow down time\" at 1.5x and \"Longer sunsets\" at 1.5x, or with some values typed by hand in the settings file. It lasted until the game next changed its own clock speed.\n\n**Update:** with the game closed, replace `mods\\Sundial.asi`. Your settings and menu stay as they are.\n\n**Needs:** GTA VI 1.0.2.1 with VODKA, and ViceHook 0.9.0. Native Settings is optional: it adds a Sundial tab to the game's Settings.\n\n**New install:** with the game closed, copy the zip's `mods` folder next to `vodka.exe`. The [README](https://github.com/JGtm/Sundial#install) explains how to add the menu.\n"
+      }
+    }
+  ]
+}

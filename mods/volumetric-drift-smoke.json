@@ -1,0 +1,68 @@
+{
+  "schema": 1,
+  "id": "volumetric-drift-smoke",
+  "name": "Volumetric Drift Smoke",
+  "author": "robin00795",
+  "homepage": "https://github.com/robin00795/gta6-volumetric-drift-smoke",
+  "license": "None given",
+  "kind": "mod",
+  "category": [
+    "vehicles"
+  ],
+  "summary": {
+    "en": "3D-simulated drift and burnout smoke that curls off the tyres and stays on the track. For LMB with DLSS.",
+    "nl": "3D-gesimuleerde drift- en burnoutrook die van de banden krult en op het circuit blijft hangen. Voor LMB met DLSS."
+  },
+  "description": {},
+  "how_to_use": {
+    "en": "Drift or do a burnout. It hooks LMB's DLSS, so it needs LMB with DLSS Ray Reconstruction; elsewhere the game's own smoke stays. Settings are in fumee_drift.ini.",
+    "nl": "Drift of doe een burnout. Het haakt in op de DLSS van LMB, dus het heeft LMB met DLSS Ray Reconstruction nodig; elders blijft de rook van het spel. Instellingen staan in fumee_drift.ini."
+  },
+  "images": [
+    "https://raw.githubusercontent.com/robin00795/gta6-volumetric-drift-smoke/main/docs/drift-roadster.webp",
+    "https://raw.githubusercontent.com/robin00795/gta6-volumetric-drift-smoke/main/docs/donut-vue-haut.webp",
+    "https://raw.githubusercontent.com/robin00795/gta6-volumetric-drift-smoke/main/docs/moto-burnout.webp"
+  ],
+  "claims": {
+    "files": [],
+    "hotkeys": []
+  },
+  "requires": [
+    {
+      "id": "vise"
+    }
+  ],
+  "conflicts": [],
+  "versions": [
+    {
+      "version": "2.3",
+      "released": "2026-12-23",
+      "asset": {
+        "url": "https://github.com/robin00795/gta6-volumetric-drift-smoke/releases/download/v2.3/Fumee-Drift-Volumetrique-2.3.zip",
+        "sha256": "e9ebc8f941ba7c9fd9d1b0400f55f0051ea153d45a430e7da5c47fbca3791e02",
+        "size": 769398
+      },
+      "builds": {
+        "larp-more-better": "works",
+        "larpcity": "broken",
+        "vodka": "broken"
+      },
+      "install": [
+        {
+          "from": "Fumee-Drift-Volumetrique-2.3/fichiers/fumee_drift.asi",
+          "to": "{exe}/plugins/"
+        },
+        {
+          "from": "Fumee-Drift-Volumetrique-2.3/fichiers/fumee_drift.ini",
+          "to": "{exe}/plugins/"
+        }
+      ],
+      "keep_on_update": [
+        "{exe}/plugins/fumee_drift.ini"
+      ],
+      "changelog": {
+        "en": "Vraie fumée simulée en 3D quand on drifte ou qu'on fait un burnout dans GTA VI (LMB).\r\n\r\n**Prérequis** : LMB 0.8.1+ avec VISE, carte NVIDIA RTX, DLSS + Ray Reconstruction activés dans le jeu. Rien d'autre (pas de ReShade, pas de Visual C++). Vodka 0.8.1 devrait marcher aussi (VISE à installer à part), non essayé.\r\n\r\n**Installation** : télécharge `Fumee-Drift-Volumetrique-2.3.zip`, ferme le jeu, lance `INSTALLER.bat`. Réglages et dépannage dans `LISEZMOI.txt`.\r\n\r\n**Nouveau en 2.3**\r\n- Tourbillon seulement du côté intérieur du virage, plus discret.\r\n- Les voitures les plus proches agissent sur la fumée ; elle contourne les voitures garées.\r\n- Installeur compatible Vodka.\r\n\r\nLa fumée de pneus d'origine du jeu est enlevée (réglable avec `EnleverFumeeOrigine = 0`).\r\n\r\nSHA-256 du zip : `e9ebc8f941ba7c9fd9d1b0400f55f0051ea153d45a430e7da5c47fbca3791e02`\r\n\r\n---\r\nTrue 3D-simulated drift/burnout smoke for GTA VI. Needs LMB 0.8.1+ with VISE, NVIDIA RTX, DLSS + Ray Reconstruction on. Run `INSTALLER.bat` with the game closed."
+      }
+    }
+  ]
+}

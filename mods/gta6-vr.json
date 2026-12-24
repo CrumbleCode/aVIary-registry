@@ -18,7 +18,9 @@
     "en": "Turn frame generation and HDR off, connect the headset with Virtual Desktop before you start the game. With NumLock on, Numpad0 turns VR on or off, Numpad5 recenters, Ctrl+Alt+M opens the VR menu.",
     "nl": "Zet frame generation en HDR uit en verbind de headset met Virtual Desktop voor je het spel start. Met NumLock aan zet Numpad0 VR aan of uit, Numpad5 centreert opnieuw, Ctrl+Alt+M opent het VR-menu."
   },
-  "images": [],
+  "images": [
+    "https://raw.githubusercontent.com/vilaherba-design/gta6-vr/main/docs/launcher.png"
+  ],
   "claims": {
     "files": [],
     "hotkeys": [

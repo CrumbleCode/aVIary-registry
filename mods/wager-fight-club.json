@@ -1,0 +1,58 @@
+{
+  "schema": 1,
+  "id": "wager-fight-club",
+  "name": "Wager Fight Club",
+  "author": "KronosQC21",
+  "homepage": "https://github.com/KronosQC21/KronosWagerFightClub",
+  "license": "MIT",
+  "kind": "mod",
+  "category": [
+    "gameplay"
+  ],
+  "summary": {
+    "en": "An underground fight club: bet your cash, beat five fighters bare-handed, take the title and defend it.",
+    "nl": "Een ondergrondse vechtclub: zet je geld in, versla vijf vechters met blote vuisten, pak de titel en verdedig hem."
+  },
+  "description": {},
+  "how_to_use": {
+    "en": "Go to the fist on the map on foot, with no wanted level, and press E (pad: A) or Page Up.",
+    "nl": "Ga te voet naar de vuist op de kaart, zonder opsporing, en druk op E (pad: A) of Page Up."
+  },
+  "images": [],
+  "claims": {
+    "files": [],
+    "hotkeys": [
+      "E",
+      "PageUp"
+    ]
+  },
+  "requires": [
+    {
+      "id": "vicehook"
+    }
+  ],
+  "conflicts": [],
+  "versions": [
+    {
+      "version": "1.4.0",
+      "released": "2026-12-24",
+      "asset": {
+        "url": "https://github.com/KronosQC21/KronosWagerFightClub/releases/download/v1.4.0/WagerFightClub.zip",
+        "sha256": "d95d4a16d75fe769ace9f96cfe93d723039a6d48e59b89e78fbd5a00e3fab098",
+        "size": 378418
+      },
+      "builds": {},
+      "install": [
+        {
+          "from": "FightClub.asi",
+          "to": "{mods}/"
+        },
+        {
+          "from": "FightClub/**",
+          "to": "{mods}/FightClub/"
+        }
+      ],
+      "keep_on_update": []
+    }
+  ]
+}

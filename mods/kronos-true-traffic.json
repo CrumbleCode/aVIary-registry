@@ -1,0 +1,51 @@
+{
+  "schema": 1,
+  "id": "kronos-true-traffic",
+  "name": "Kronos True Traffic (Kerosene add-on)",
+  "author": "KronosQC21",
+  "homepage": "https://github.com/KronosQC21/Kronos-True-Traffic",
+  "license": "MIT",
+  "kind": "mod",
+  "category": [
+    "vehicles"
+  ],
+  "summary": {
+    "en": "Smarter traffic: drivers yield to sirens, signal, react to crashes and weather; flash your lights to pass.",
+    "nl": "Slimmer verkeer: bestuurders maken plaats voor sirenes, geven richting aan, reageren op ongevallen en weer; knipper met je lichten om in te halen."
+  },
+  "description": {},
+  "how_to_use": {
+    "en": "Flash your headlights (B or D-pad down) and cars ahead move right. Traffic density and speed are in Kerosene.",
+    "nl": "Knipper met je koplampen (B of D-pad omlaag) en auto's voor je gaan naar rechts. Verkeersdrukte en snelheid staan in Kerosene."
+  },
+  "images": [],
+  "claims": {
+    "files": [],
+    "hotkeys": []
+  },
+  "requires": [
+    {
+      "id": "kerosene"
+    }
+  ],
+  "conflicts": [],
+  "versions": [
+    {
+      "version": "Release",
+      "released": "2026-12-23",
+      "asset": {
+        "url": "https://github.com/KronosQC21/Kronos-True-Traffic/releases/download/Release/KronosTrueTraffic.asi",
+        "sha256": "55375e96ed36482ac9382689300bad8e397df0d4d114eff7e7ca3a926ee1f276",
+        "size": 211456
+      },
+      "builds": {},
+      "install": [
+        {
+          "from": "KronosTrueTraffic.asi",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": []
+    }
+  ]
+}
