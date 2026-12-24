@@ -1,0 +1,57 @@
+{
+  "schema": 1,
+  "id": "topper-trainer",
+  "name": "Topper Trainer",
+  "author": "d1ll3x3",
+  "homepage": "https://github.com/d1ll3x3/Topper-Trainer",
+  "license": "MIT",
+  "kind": "mod",
+  "category": [
+    "menus"
+  ],
+  "summary": {
+    "en": "A trainer menu for the player, vehicles, weapons, world and money. A port of gta6master.",
+    "nl": "Een trainermenu voor de speler, voertuigen, wapens, wereld en geld. Een port van gta6master."
+  },
+  "description": {},
+  "how_to_use": {
+    "en": "Press Insert to open the menu; Insert or Esc closes it. Not together with gta6master.",
+    "nl": "Druk op Insert om het menu te openen; Insert of Esc sluit het. Niet samen met gta6master."
+  },
+  "images": [
+    "https://raw.githubusercontent.com/d1ll3x3/Topper-Trainer/main/images/menu-player.png",
+    "https://raw.githubusercontent.com/d1ll3x3/Topper-Trainer/main/images/menu-money.png"
+  ],
+  "claims": {
+    "files": [],
+    "hotkeys": [
+      "Insert"
+    ]
+  },
+  "requires": [],
+  "conflicts": [
+    "gta6master"
+  ],
+  "versions": [
+    {
+      "version": "0.1.0",
+      "released": "2026-12-19",
+      "asset": {
+        "url": "https://github.com/d1ll3x3/Topper-Trainer/releases/download/vodka-v0.1.0/gta6master.dll",
+        "sha256": "197012ec47b17fefce088e7075794d8ae84aa507fdc5f520d7d0f490bf3852f9",
+        "size": 19604651
+      },
+      "builds": {},
+      "install": [
+        {
+          "from": "gta6master.dll",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "Windows trainer for vodka. Put gta6master.dll in vodka's mods folder. Insert opens the menu.\n\nTopper Trainer 0.1.0: port of the gta6master trainer (MIT, oakboat). Money: the wallet holds at most $20,000; BuckMe deposits go to the bank account. Not every option has been tried in-game on every build yet.\n\nSHA-256:\n197012ec47b17fefce088e7075794d8ae84aa507fdc5f520d7d0f490bf3852f9  gta6master-larp-0.1.0.dll\n197012ec47b17fefce088e7075794d8ae84aa507fdc5f520d7d0f490bf3852f9  gta6master-vodka-0.1.0.dll\n77c670f47c831fcf91e1a70ccb3805da8ccebd6b80a5f950f8fe777e07e13b30  libtopper_trainer-pengvin-0.1.0.so"
+      }
+    }
+  ]
+}

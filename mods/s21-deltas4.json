@@ -1,0 +1,59 @@
+{
+  "schema": 1,
+  "id": "s21-deltas4",
+  "name": "Lancia Delta S4 (s21carloader)",
+  "author": "Parricidium",
+  "homepage": "https://github.com/Parricidium/s21carloader",
+  "license": "None given",
+  "kind": "mod",
+  "category": [
+    "vehicles"
+  ],
+  "summary": {
+    "en": "The Lancia Delta S4 rally car as an add-on car.",
+    "nl": "De rallyauto Lancia Delta S4 als extra auto."
+  },
+  "description": {},
+  "how_to_use": {
+    "en": "Turn the car on, start the game and spawn it with a trainer by its Menyoo code (see the mod's page). The first start after a change takes about 10 seconds while s21carloader builds.",
+    "nl": "Zet de auto aan, start het spel en laat hem verschijnen met een trainer via zijn Menyoo-code (zie de pagina van de mod). De eerste start na een wijziging duurt ongeveer 10 seconden terwijl s21carloader bouwt."
+  },
+  "images": [
+    "https://raw.githubusercontent.com/Parricidium/s21carloader/main/assets/btn_download.png",
+    "https://raw.githubusercontent.com/Parricidium/s21carloader/main/assets/btn_install_en.png",
+    "https://raw.githubusercontent.com/Parricidium/s21carloader/main/assets/btn_install_fr.png",
+    "https://raw.githubusercontent.com/Parricidium/s21carloader/main/assets/btn_use_en.png"
+  ],
+  "claims": {
+    "files": [],
+    "hotkeys": []
+  },
+  "requires": [
+    {
+      "id": "s21carloader"
+    }
+  ],
+  "conflicts": [],
+  "versions": [
+    {
+      "version": "1.1",
+      "released": "2026-12-20",
+      "asset": {
+        "url": "https://github.com/Parricidium/s21carloader/releases/download/deltas4-v1.1/deltas4-1.1.zip",
+        "sha256": "aa1c64c73f9cdfb922b5456d3a564acc85caede2734b98892f10460ee5852854",
+        "size": 28668523
+      },
+      "builds": {},
+      "install": [
+        {
+          "from": "mods/**",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "Needs s21carloader 1.2 or later. Menyoo code: 0x1F9A11715763C3BA (Menyoo spawns the car by this code, not by its name deltas4). New in this version: a Menyoo script in menyooStuff/scripts/lancia_delta_s4.ms that spawns the car and puts you in it.\n\nNécessite s21carloader 1.2 ou plus récent. Code Menyoo : 0x1F9A11715763C3BA (Menyoo fait apparaître la voiture par ce code, pas par son nom deltas4). Nouveau dans cette version : un script Menyoo dans menyooStuff/scripts/lancia_delta_s4.ms qui fait apparaître la voiture et te met dedans."
+      }
+    }
+  ]
+}

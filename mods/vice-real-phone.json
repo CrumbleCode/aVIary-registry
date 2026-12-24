@@ -1,0 +1,75 @@
+{
+  "schema": 1,
+  "id": "vice-real-phone",
+  "name": "Real Phone",
+  "author": "bwcon",
+  "homepage": "https://github.com/bwcon/vice-real-phone",
+  "license": "GPL-3.0",
+  "kind": "mod",
+  "category": [
+    "gameplay"
+  ],
+  "summary": {
+    "en": "Your real Android phone on the in-game phone: live screen, control with the mouse, calls and messages.",
+    "nl": "Je echte Android-telefoon op de telefoon in het spel: live beeld, bedienen met de muis, oproepen en berichten."
+  },
+  "description": {},
+  "how_to_use": {
+    "en": "Needs ReShade with full add-on support on the runner. Put adb.exe, AdbWinApi.dll and AdbWinUsbApi.dll from Google's Platform-Tools in the vice-phone-link folder, start vice-phone-link.exe and pair your phone. In the game open the phone and hold T.",
+    "nl": "Heeft ReShade met volledige add-on-ondersteuning op de runner nodig. Zet adb.exe, AdbWinApi.dll en AdbWinUsbApi.dll uit de Platform-Tools van Google in de map vice-phone-link, start vice-phone-link.exe en koppel je telefoon. Open in het spel de telefoon en houd T ingedrukt."
+  },
+  "images": [
+    "https://raw.githubusercontent.com/bwcon/vice-real-phone/main/docs/media/call.jpg",
+    "https://raw.githubusercontent.com/bwcon/vice-real-phone/main/docs/media/3d.jpg",
+    "https://raw.githubusercontent.com/bwcon/vice-real-phone/main/docs/media/pairing.png",
+    "https://raw.githubusercontent.com/bwcon/vice-real-phone/main/docs/media/alerts.png"
+  ],
+  "claims": {
+    "files": [],
+    "hotkeys": [
+      "T",
+      "Insert",
+      "PageUp",
+      "PageDown"
+    ]
+  },
+  "requires": [],
+  "conflicts": [
+    "vice-versa"
+  ],
+  "versions": [
+    {
+      "version": "1.1.0",
+      "released": "2026-12-20",
+      "asset": {
+        "url": "https://github.com/bwcon/vice-real-phone/releases/download/v1.1.0/RealPhone-1.1.0.zip",
+        "sha256": "f40333e722c0b72ceba993ab25ca52fc851db44098e1cb19019e7748a8f7973f",
+        "size": 2002250
+      },
+      "builds": {},
+      "install": [
+        {
+          "from": "vice-real-phone.addon64",
+          "to": "{exe}/"
+        },
+        {
+          "from": "vice-phone-link/vice-phone-link.exe",
+          "to": "{exe}/vice-phone-link/",
+          "program": true
+        },
+        {
+          "from": "vice-phone-link/scrcpy-server-v5.1",
+          "to": "{exe}/vice-phone-link/"
+        },
+        {
+          "from": "vice-phone-link/LICENSE-scrcpy.txt",
+          "to": "{exe}/vice-phone-link/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "- The cards for calls and messages, and the text while the phone is open, have the same look as the menus and cards of HUD Meters and Mission & Moments Replay.\n- The cards stand below the cards of those mods, and do not cover them.\n\n**Update from 1.0.0:** close the game, and replace `vice-real-phone.addon64` in the folder of your game runner. Your buttons and your paired phone stay as they are.\n"
+      }
+    }
+  ]
+}

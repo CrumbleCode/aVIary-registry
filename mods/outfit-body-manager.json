@@ -1,0 +1,62 @@
+{
+  "schema": 1,
+  "id": "outfit-body-manager",
+  "name": "Outfit & Body Manager",
+  "author": "relevant3131",
+  "homepage": "https://github.com/relevant3131/outfit-body-manager",
+  "license": "MIT",
+  "kind": "framework",
+  "category": [
+    "characters"
+  ],
+  "summary": {
+    "en": "Save, wear and share outfits and body types for Jason and Lucia, with face swap, from an in-game menu.",
+    "nl": "Bewaar, draag en deel outfits en lichaamstypes voor Jason en Lucia, met face swap, via een menu in het spel."
+  },
+  "description": {},
+  "how_to_use": {
+    "en": "Press F3 (pad: R3 + D-pad left) to open the menu. The Windows app for sharing looks as codes is in the mod's download, not installed by aVIary.",
+    "nl": "Druk op F3 (pad: R3 + D-pad links) om het menu te openen. De Windows-app om looks als code te delen zit in de download van de mod en wordt niet door aVIary geïnstalleerd."
+  },
+  "images": [
+    "https://raw.githubusercontent.com/relevant3131/outfit-body-manager/main/media/promo/1-hero.png",
+    "https://raw.githubusercontent.com/relevant3131/outfit-body-manager/main/media/promo/2-face-swap.png",
+    "https://raw.githubusercontent.com/relevant3131/outfit-body-manager/main/media/promo/3-body-swap.png",
+    "https://raw.githubusercontent.com/relevant3131/outfit-body-manager/main/media/promo/4-library.png"
+  ],
+  "claims": {
+    "files": [],
+    "hotkeys": [
+      "F3"
+    ]
+  },
+  "requires": [
+    {
+      "id": "vicehook",
+      "min": "0.28.1"
+    }
+  ],
+  "conflicts": [],
+  "versions": [
+    {
+      "version": "1.3.8",
+      "released": "2026-12-23",
+      "asset": {
+        "url": "https://github.com/relevant3131/outfit-body-manager/releases/download/v1.3.8/OutfitBodyManager-1.3.8-portable.zip",
+        "sha256": "b10eb1a813d5b2758268cd6a3d918d293556d92114253d38768a50b16496fcea",
+        "size": 15610447
+      },
+      "builds": {},
+      "install": [
+        {
+          "from": "OutfitBodyManager/OutfitBodyManager.asi",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "**Newer but unstable.** The stable version is 1.3.2.\r\n\r\n**Download `OutfitBodyManager-<version>-Setup.exe`**, close the game and run it. Its first page asks for the mods folder\r\nyour runner loads mods from: everything goes in there. If you don't have [ViceHook](https://github.com/0x000NULL/vicehook)\r\nyet, it offers to download it and put it in that folder for you. In game hold **R3** and press **d-pad Left** (or press **F3**).\r\n(Portable: the `-portable.zip`, then `install.bat`. Already installed? Run `update.bat`. Linux and Steam Deck: the\r\n`-portable.zip`, then `bash install.sh`.)\r\n\r\nNew in 1.3.8:\r\n\r\n- **Works with ViceHook alone**: ready-made outfits, Face Swap, looks, Take Off Everything and Restore Character no\r\n  longer need another mod loaded. The game used to refuse clothes made for other bodies, and after one piece went on it\r\n  refused everything else.\r\n- **Ready-made outfits over a swap** keep your face, body, hair colour and makeup, and a piece that didn't go on is\r\n  named instead of \"0 didn't go on\".\r\n- **Makeup, hairstyles and colours from the Wardrobe** shouldn't put back clothes you took off any more (not confirmed\r\n  in game yet).\r\n- **Hair colour** is back to the 1.3.2 way: a colour you pick goes on the hair and nothing resets it. The sliders still\r\n  only reach a few colours (see known problems).\r\n- **A swap that didn't happen is taken back**, and Restore Character never tells you to save a broken character.\r\n- **Saves wait** while the menu is changing your character.\r\n- **Hairstyle From Someone is gone** from Face & Body. Saves and codes that used it still load.\r\n- **Known problems**: Body Swap can leave the other person's head on for a while before it undoes itself. An autosave\r\n  can still go through while a character is being changed back, so keep a manual save from before a swap. Some\r\n  character codes don't load whole. The hair colour sliders only reach a few colours. Face features stay marked TESTING.\r\n\r\nSomething wrong? Send your **ViceH"
+      }
+    }
+  ]
+}
