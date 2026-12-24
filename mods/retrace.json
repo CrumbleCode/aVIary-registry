@@ -1,0 +1,68 @@
+{
+  "schema": 1,
+  "id": "retrace",
+  "name": "Retrace",
+  "author": "JGtm",
+  "homepage": "https://github.com/JGtm/Retrace",
+  "license": "MIT",
+  "kind": "mod",
+  "category": [
+    "tools"
+  ],
+  "summary": {
+    "en": "See everywhere you have been, drawn on the game's map, and watch it play back.",
+    "nl": "Zie overal waar je geweest bent, getekend op de kaart van het spel, en speel het terug af."
+  },
+  "description": {},
+  "how_to_use": {
+    "en": "Open the pause map and press T (pad: Y) to show your route and play it back; hold it to go faster, hold G (pad: X) to go slower. For the game's font on the map, add overlay_init_delay_ms = 0 to vise.ini.",
+    "nl": "Open de kaart in het pauzemenu en druk op T (pad: Y) om je route te tonen en af te spelen; houd ingedrukt om sneller te gaan, houd G (pad: X) ingedrukt voor trager. Voor het lettertype van het spel op de kaart: zet overlay_init_delay_ms = 0 in vise.ini."
+  },
+  "images": [
+    "https://raw.githubusercontent.com/JGtm/Retrace/main/docs/replay.gif",
+    "https://raw.githubusercontent.com/JGtm/Retrace/main/docs/effects.png"
+  ],
+  "claims": {
+    "files": [],
+    "hotkeys": [
+      "T",
+      "G"
+    ]
+  },
+  "requires": [
+    {
+      "id": "vicehook"
+    },
+    {
+      "id": "vise",
+      "min": "0.9.5"
+    }
+  ],
+  "conflicts": [],
+  "versions": [
+    {
+      "version": "0.10.1",
+      "released": "2026-12-22",
+      "asset": {
+        "url": "https://github.com/JGtm/Retrace/releases/download/v0.10.1/Retrace-0.10.1.zip",
+        "sha256": "0e2d60b120c230137c05e717e9ba88014843010af2533d689c1ec9e74b1e4362",
+        "size": 433224
+      },
+      "builds": {},
+      "install": [
+        {
+          "from": "mods/Retrace.asi",
+          "to": "{mods}/"
+        },
+        {
+          "from": "plugins/RetraceMap.asi",
+          "to": "{exe}/plugins/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "First public release.\n\nRetrace records your route while you play story mode, draws it on the pause menu's map when you press a button, and replays it with a small figure: Jason in blue, Lucia in peach.\n\n**Controls, on the map:** Y (Triangle), or T on the keyboard, shows the route, plays it and pauses it. During the replay, hold Y to speed up, and hold X (Square), or G, to slow down.\n\n**Needs:** GTA VI 1.0.2.1 with VODKA, ViceHook 0.9.0, and VISE 0.9.5 or later.\n\n**Install:** with the game closed, copy the zip's `mods` and `plugins` folders next to `vodka.exe`. The [README](https://github.com/JGtm/Retrace#install) has one more line to add for the game's font.\n"
+      }
+    }
+  ]
+}

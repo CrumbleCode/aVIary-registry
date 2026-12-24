@@ -1,0 +1,56 @@
+{
+  "schema": 1,
+  "id": "gviro-aim",
+  "name": "gVIro Aim",
+  "author": "SixEyedVixen",
+  "homepage": "https://github.com/SixEyedVixen/gVIro-Aim",
+  "license": "GPL-3.0",
+  "kind": "mod",
+  "category": [
+    "tools"
+  ],
+  "summary": {
+    "en": "Gyro aiming and tilt steering with a DualShock 4, DualSense or other motion pad.",
+    "nl": "Richten met de gyroscoop en sturen door te kantelen, met een DualShock 4, DualSense of een andere pad met bewegingssensor."
+  },
+  "description": {},
+  "how_to_use": {
+    "en": "Connect your pad and press F4 (pad: RB + D-pad down) for the settings. Not together with Gyro Aim, which uses the same file.",
+    "nl": "Sluit je pad aan en druk op F4 (pad: RB + D-pad omlaag) voor de instellingen. Niet samen met Gyro Aim, dat hetzelfde bestand gebruikt."
+  },
+  "images": [
+    "https://raw.githubusercontent.com/SixEyedVixen/gVIro-Aim/main/screenshots/overlay.jpg"
+  ],
+  "claims": {
+    "files": [],
+    "hotkeys": [
+      "F4"
+    ]
+  },
+  "requires": [],
+  "conflicts": [
+    "gyro-aim"
+  ],
+  "versions": [
+    {
+      "version": "0.3.0",
+      "released": "2026-12-23",
+      "asset": {
+        "url": "https://github.com/SixEyedVixen/gVIro-Aim/releases/download/v0.3.0/GyroAim-v0.3.0-win64.zip",
+        "sha256": "48be3c7d0c8ca7e6cff5f33ad94ae51a241d32f302a32fcb39b00d0cc633543a",
+        "size": 349161
+      },
+      "builds": {},
+      "install": [
+        {
+          "from": "GyroAim.dll",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "## gVIro Aim (`GyroAim`) v0.3.0\r\n\r\nRemap the 2026 Steam Controller's grips and trackpads, with different actions on foot, driving, and in menus. Remapping by [Sandhu-Saabji](https://github.com/Sandhu-Saabji/gVIro-Aim).\r\n\r\n> **Experimental:** remapping passes its automated tests, but the final version has not been tried on a real Steam Controller yet. Please report what works and what doesn't. Nothing is remapped until you create `GyroRemap.ini`, and gyro aiming works as before.\r\n\r\n### What's New\r\n- **Grip, trackpad and extra-button remapping** for non-Sony SDL3 gyro pads, to Xbox buttons, keyboard keys or mouse buttons. DualShock 4 and DualSense are not supported by this feature.\r\n- **Context-aware rules:** one input can do different things on foot, driving, in the weapon wheel, in the radio wheel and in menus. Hold-to-shift, tap and toggle rules are included.\r\n- **Trackpads** can act as a mouse, a stick, WASD or arrow keys, with jitter filtering, steadier clicks, and per-context mouse sensitivity.\r\n- **Trackpad haptics** for clicks and slides on the 2026 Steam Controller.\r\n- **Gyro follows your remaps:** a grip mapped to `LT` turns on gyro aiming with `l2_hold`.\r\n\r\n### Known Limits\r\n- Steam Input must not be running for the Steam Controller's extra inputs to reach the mod.\r\n- If trackpad haptics can't be reached, clicks use rumble instead, which briefly cuts off the game's own vibration.\r\n- On an unsupported game build, only `any` rules apply.\r\n\r\n### Installation / Updating\r\n1. Download `GyroAim-v0.3.0-win64.zip` and replace `GyroAim.dll` in your layer's `mods\\` folder.\r\n2. For remapping, copy `GyroRemap.ini.example` to `mods\\GyroRemap.ini` and add your rules. The [README](https://github.com/SixEyedVixen/gVIro-Aim#remapping-gyroremapini) has examples.\r\n3. If your VODKA build has built-in gyro aiming (`LARP_DS_GYRO=1`), turn it off so turns don't double up.\r\n\n\n**Full Changelog**: https://github.com/SixEyedVixen/gVIro-Aim/compare/v0.2.0...v0.3.0"
+      }
+    }
+  ]
+}

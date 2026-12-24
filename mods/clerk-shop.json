@@ -1,0 +1,67 @@
+{
+  "schema": 1,
+  "id": "clerk-shop",
+  "name": "Clerk Shop",
+  "author": "majiclama97531-creator",
+  "homepage": "https://github.com/majiclama97531-creator/clerk-shop",
+  "license": "MIT",
+  "kind": "mod",
+  "category": [
+    "gameplay"
+  ],
+  "summary": {
+    "en": "Buy everything a clothing store sells from the clerk, on one list.",
+    "nl": "Koop alles wat een kledingwinkel verkoopt bij de verkoper, op één lijst."
+  },
+  "description": {},
+  "how_to_use": {
+    "en": "Walk up to the clerk in a clothing store and press the prompt. The \\ key opens the list from anywhere in the store.",
+    "nl": "Loop naar de verkoper in een kledingwinkel en druk op de knop die verschijnt. De toets \\ opent de lijst overal in de winkel."
+  },
+  "images": [
+    "https://raw.githubusercontent.com/majiclama97531-creator/clerk-shop/main/images/banner.jpg"
+  ],
+  "claims": {
+    "files": [],
+    "hotkeys": [
+      "\\"
+    ]
+  },
+  "requires": [
+    {
+      "id": "vise",
+      "min": "0.9.5"
+    }
+  ],
+  "conflicts": [],
+  "versions": [
+    {
+      "version": "0.7.1",
+      "released": "2026-12-22",
+      "asset": {
+        "url": "https://github.com/majiclama97531-creator/clerk-shop/releases/download/v0.7.1/Clerk-Shop-0.7.1.zip",
+        "sha256": "b79ddc0314f504d1f95e7b6adaca4fe33a96c5db41a067bcddf4d4be6177b6ef",
+        "size": 138072
+      },
+      "builds": {},
+      "install": [
+        {
+          "from": "plugins/clerk_shop.asi",
+          "to": "{exe}/plugins/"
+        },
+        {
+          "from": "plugins/clerk_shop_racks.txt",
+          "to": "{exe}/plugins/"
+        },
+        {
+          "from": "scripts/clerk_shop.luau",
+          "to": "{exe}/scripts/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "## What's new\r\n\r\n- The clerk's prompt shows up faster. The mod now spots the clerk while you walk up, so there is usually no wait at the counter.\r\n- When you come back to a clerk you already met, the prompt no longer has to wait again.\r\n\r\n## Install\r\n\r\nClose the game, then extract `Clerk-Shop-0.7.1.zip` into the folder where VISE is installed. For larp-more-better, that is the `bin` folder.\r\n\r\n**Updating?** Replace `clerk_shop.asi` and keep your own `clerk_shop_racks.txt`, so the stores you visited stay remembered.\r\n\r\nNeeds [VISE](https://github.com/letilav0/VISE) and game build 1.0.2.1. Story mode only."
+      }
+    }
+  ]
+}

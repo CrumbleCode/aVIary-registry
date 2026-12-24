@@ -1,0 +1,79 @@
+{
+  "schema": 1,
+  "id": "spotify-app-mod",
+  "name": "Spotify App Mod",
+  "author": "LimPack1",
+  "homepage": "https://github.com/LimPack1/Spotify-app-mod-GTVI",
+  "license": "MIT",
+  "kind": "framework",
+  "category": [
+    "music"
+  ],
+  "summary": {
+    "en": "A Spotify app on the in-game phone: your library, search and playlists, with the sound only in the game.",
+    "nl": "Een Spotify-app op de telefoon in het spel: je bibliotheek, zoeken en afspeellijsten, met het geluid alleen in het spel."
+  },
+  "description": {},
+  "how_to_use": {
+    "en": "Open Spotify on the PC first (Premium needed), then start the game and open the Spotify app on the phone. It brings its own VI Radio: do not use it with VI Radio or YouTube Music Radio.",
+    "nl": "Open eerst Spotify op de pc (Premium nodig), start dan het spel en open de Spotify-app op de telefoon. Het brengt zijn eigen VI Radio mee: niet samen met VI Radio of YouTube Music Radio gebruiken."
+  },
+  "images": [
+    "https://raw.githubusercontent.com/LimPack1/Spotify-app-mod-GTVI/main/docs/images/showcase.png",
+    "https://raw.githubusercontent.com/LimPack1/Spotify-app-mod-GTVI/main/docs/images/1-player.png",
+    "https://raw.githubusercontent.com/LimPack1/Spotify-app-mod-GTVI/main/docs/images/2-library.png",
+    "https://raw.githubusercontent.com/LimPack1/Spotify-app-mod-GTVI/main/docs/images/3-search.png"
+  ],
+  "claims": {
+    "files": [],
+    "hotkeys": []
+  },
+  "requires": [
+    {
+      "id": "vise",
+      "min": "0.8.0"
+    }
+  ],
+  "conflicts": [
+    "vi-radio",
+    "youtube-music-radio"
+  ],
+  "versions": [
+    {
+      "version": "1.3.0",
+      "released": "2026-12-23",
+      "asset": {
+        "url": "https://github.com/LimPack1/Spotify-app-mod-GTVI/releases/download/v1.3.0/SpotifyAppMod-v1.3.0-with-VISE-0.9.8.zip",
+        "sha256": "bacaa0267072b0edf60f053f037bb382d6a7244113367d3a3c927ad66008cb0f",
+        "size": 6859535
+      },
+      "builds": {},
+      "install": [
+        {
+          "from": "SpotifyAppMod/mod-files/plugins/spotify_phone.asi",
+          "to": "{exe}/plugins/"
+        },
+        {
+          "from": "SpotifyAppMod/mod-files/plugins/vi_radio.asi",
+          "to": "{exe}/plugins/"
+        },
+        {
+          "from": "SpotifyAppMod/mod-files/plugins/vi_radio.toml",
+          "to": "{exe}/plugins/"
+        },
+        {
+          "from": "SpotifyAppMod/mod-files/scripts/spotify_phone.luau",
+          "to": "{exe}/scripts/"
+        },
+        {
+          "from": "SpotifyAppMod/mod-files/scripts/spotify_phone/**",
+          "to": "{exe}/scripts/spotify_phone/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "## Spotify APP MOD v1.3.0 - like, repeat, queue, and the quiet station fixed\r\n\r\nThanks for the feedback! For **GTA VI Xbox build 1.0.2.1** only. No game file included. Unofficial, not affiliated with Spotify or Rockstar Games.\r\n\r\n**New**\r\n- **Like**: a heart next to the title adds the song to your Liked Songs, or takes it out.\r\n- **Repeat**: the playlist, then the song (a small 1), then off.\r\n- **Move in the song**: select the progress bar, press Enter / A, then Left / Right (10 s each).\r\n- **Queue**: see what plays next (view only: Spotify lets no app jump inside it).\r\n- Settings (gear) > **Station volume**: Normal, +3, +6 or +9 dB. Settings > **Spotify account**: link it again.\r\n- The selection goes round: Left from the shuffle button reaches the gear.\r\n\r\n**Fixed: the Spotify station was too quiet for some players**\r\n- **7.1 / surround outputs** (many gaming headsets): Windows turned the music down before it reached the game.\r\n- **Game turned down in Windows' volume mixer**: the station was turned down twice. Now only once, like the other stations.\r\n- **Spotify's own volume low** (Up / Down in the app, or Spotify's slider): the app now tells you under 80%. Keep it at 100%.\r\n- The 7.1 fix comes from c4k3ss' GTA-VI-Spotify-Radio (thanks!). I don't own a 7.1 device: **please tell us in the comments if it works.** If it is still quiet, send `plugins\\vi_radio.log`.\r\n\r\n**Changed**\r\n- The **F8** key is gone: the app opens from its tile on the phone.\r\n\r\n**Updating from v1.2.0**\r\n1. Close the game and copy `mod-files` over the old files. Your link and settings are kept.\r\n2. **To use the heart, link your account again, once**: gear > Settings > Spotify account, Enter / A, then accept in the browser. Spotify asks for one more permission (changing your Liked Songs). Everything else works without it.\r\n\r\n**Included VISE updated to 0.9.8**: Windows Defender now flags the official VISE 0.9.5 that came with v1.2.0 (`vise-luau.asi`), and removes it: no script mod loads any more. VI"
+      }
+    }
+  ]
+}
