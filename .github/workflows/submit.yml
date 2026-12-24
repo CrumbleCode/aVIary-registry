@@ -11,7 +11,7 @@ permissions:
   issues: write
 
 env:
-  TOOLS_REV: 62218911d5db1675e216c17378b508f733d34d1e
+  TOOLS_REV: 6c7953736d0a487ed645634f55fffee7eee3d571
 
 jobs:
   draft:
