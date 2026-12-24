@@ -2,8 +2,8 @@
   "schema": 1,
   "id": "auto-loot",
   "name": "Auto Loot",
-  "author": "Ilwrath",
-  "homepage": "https://git.gtahub.st/Ilwrath/auto-loot",
+  "author": "AllTooSloppy",
+  "homepage": "https://git.gtahub.st/AllTooSloppy/auto-loot",
   "license": "MIT",
   "kind": "mod",
   "category": [
@@ -31,10 +31,34 @@
   "conflicts": [],
   "versions": [
     {
+      "version": "0.1.1",
+      "released": "2026-12-23",
+      "asset": {
+        "url": "https://git.gtahub.st/AllTooSloppy/auto-loot/releases/download/v0.1.1/AutoLoot-0.1.1.zip",
+        "sha256": "ea792a29bbea45b37b8ffb5fd14d2414c111178a66c5bddc4b2b09ece54b551d",
+        "size": 82606
+      },
+      "builds": {},
+      "install": [
+        {
+          "from": "plugins/AutoLoot.asi",
+          "to": "{exe}/plugins/"
+        },
+        {
+          "from": "scripts/auto_loot.luau",
+          "to": "{exe}/scripts/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "New: it no longer switches itself off during missions.\r\n\r\nWalk over a body and you take what they carry. No button needed. It works on people who are dead, knocked out or badly hurt.\r\n\r\n**Install:** close the game, open `AutoLoot-0.1.1.zip` below, and copy its `plugins` and `scripts` folders into LMB's `bin` folder, or next to `vodka.exe` in Vodka. Updating? Replace the old files. The \"Source code\" files are only for people who want to read or build it.\r\n\r\nNeeds GTA VI 1.0.2.1 and an emulator with [VISE](https://github.com/letilav0/VISE) 0.9.7 or newer. Tested on LMB, not on Vodka yet. Back up your save first.\r\n\r\nSHA-256: `ea792a29bbea45b37b8ffb5fd14d2414c111178a66c5bddc4b2b09ece54b551d`"
+      }
+    },
+    {
       "version": "0.1.0",
       "released": "2026-12-23",
       "asset": {
-        "url": "https://git.gtahub.st/Ilwrath/auto-loot/releases/download/v0.1.0/AutoLoot-0.1.0.zip",
+        "url": "https://git.gtahub.st/AllTooSloppy/auto-loot/releases/download/v0.1.0/AutoLoot-0.1.0.zip",
         "sha256": "8eb26f803cb46cbe9da9013ce98bb465c538bc8e2435a065fb4778b0a63c1e3d",
         "size": 82630
       },
@@ -52,7 +76,8 @@
       "keep_on_update": [],
       "changelog": {
         "en": "Walk over a body and you take what they carry. No button needed. It works on people who are dead, knocked out or badly hurt.\r\n\r\n**Install:** close the game, open `AutoLoot-0.1.0.zip` below, and copy its `plugins` and `scripts` folders into LMB's `bin` folder, or next to `vodka.exe` in Vodka. The \"Source code\" files are only for people who want to read or build it.\r\n\r\nNeeds GTA VI 1.0.2.1 and an emulator with VISE 0.9.7 or newer. Tested on LMB, not on Vodka yet. Back up your save first.\r\n\r\nSHA-256: `8eb26f803cb46cbe9da9013ce98bb465c538bc8e2435a065fb4778b0a63c1e3d`"
-      }
+      },
+      "available": false
     }
   ]
 }

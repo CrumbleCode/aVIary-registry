@@ -3,7 +3,7 @@
   "id": "leonida-nemesis",
   "name": "Leonida Nemesis",
   "author": "gal1l3oo",
-  "homepage": "https://github.com/gal1l3oo/gta6-nemesis-mod",
+  "homepage": "https://github.com/GAL1L3OO/gta6-nemesis-mod",
   "license": "All rights reserved; using it and linking to it is allowed",
   "kind": "mod",
   "category": [
@@ -32,6 +32,37 @@
   ],
   "conflicts": [],
   "versions": [
+    {
+      "version": "1.1.1",
+      "released": "2026-12-24",
+      "asset": {
+        "url": "https://github.com/GAL1L3OO/gta6-nemesis-mod/releases/download/v1.1.1/Leonida-Nemesis-v1.1.1.zip",
+        "sha256": "ca92ddcc89afee300a9ca6b41e61e15386e8502d8e7c089ce57000289724c988",
+        "size": 459226
+      },
+      "builds": {
+        "vodka": "untested",
+        "larpcity": "untested"
+      },
+      "install": [
+        {
+          "from": "nemesis_mod.asi",
+          "to": "{mods}/"
+        },
+        {
+          "from": "nemesis_core.dll",
+          "to": "{mods}/"
+        },
+        {
+          "from": "nemesis_config.ini",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "# Leonida Nemesis v1.1.1 — Universal Compatibility & Illegal Operations Hotfix\n\n**by LucVoid**\n\nThis hotfix resolves the loading failures reported on other PCs and improves Illegal Operation Nemesis Boss detection.\n\n## What's Fixed in v1.1.1\n- **Zero VC++ Redistributable Dependency (Static CRT `/MT`)**: `nemesis_mod.asi` and `nemesis_core.dll` are now compiled with the static MSVC runtime, eliminating `MSVCP140.dll` / `VCRUNTIME140_1.dll` Windows loader errors (`126`/`127`) on PCs without the latest Visual C++ 2022 Redistributable.\n- **Broad ViceHook Compatibility (`0.6.0` – `0.11.0+`)**: Version-gated ViceHook exports (`unloadHandlerRegister`, `mapMarkerAddForEntity`, `mapMarkerRemove`, `blockGameKey`, `giveWeapon`) are now resolved dynamically via `GetProcAddress` with safe fallbacks, so the mod loads cleanly even on older ViceHook builds.\n- **Illegal Operations Boss Detection & 3D Boss Plate**:\n  - Removed the mission-tick blocker and `IS_ENTITY_A_MISSION_ENTITY` restriction that prevented Illegal Operation enemies from being promoted to Nemesis Bosses.\n  - Added a persistent 3D floating Boss Plate (name, rank, bounty, live HP bar, and distance) above active Nemesis Bosses.\n  - Fixed GTA VI `GET_CLOSEST_PED` trailing boolean flags in manual promotion fallback (`F8` -> Sandbox).\n\n## Installation\n1. Extract the ZIP archive.\n2. Copy `nemesis_mod.asi`, `nemesis_core.dll`, and `nemesis_config.ini` into your `vodka-win64\\mods\\` folder (or right-click `INSTALAR_NO_VODKA.ps1` -> **Run with PowerShell**).\n3. Launch GTA VI via **VODKA** with **ViceHook** and press **F8** in-game to open the Nemesis Dossier."
+      }
+    },
     {
       "version": "1.0.0",
       "released": "2026-12-22",

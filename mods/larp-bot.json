@@ -262,6 +262,14 @@
         {
           "from": "lib/**",
           "to": "{exe}/scripts/lib/"
+        },
+        {
+          "from": "exchange_hud.luau",
+          "to": "{exe}/scripts/"
+        },
+        {
+          "from": "exchange_hud/**",
+          "to": "{exe}/scripts/exchange_hud/"
         }
       ],
       "keep_on_update": [],

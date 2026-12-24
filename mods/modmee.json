@@ -571,6 +571,11 @@
           "from": "payload/editor/plugins/modmee_core/modmee_garment.exe",
           "to": "{exe}/plugins/modmee_core/",
           "program": true
+        },
+        {
+          "from": "payload/editor/plugins/modmee_core/modmee_online.exe",
+          "to": "{exe}/plugins/modmee_core/",
+          "program": true
         }
       ],
       "keep_on_update": [],
