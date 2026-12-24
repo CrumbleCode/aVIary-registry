@@ -1,0 +1,58 @@
+{
+  "schema": 1,
+  "id": "remove-honor",
+  "name": "Remove Honor",
+  "author": "Audacity6L",
+  "homepage": "https://github.com/Audacity6L/Remove-Honor",
+  "license": "MIT",
+  "kind": "mod",
+  "category": [
+    "gameplay"
+  ],
+  "summary": {
+    "en": "Turns the honor system off: Jason and Lucia stay Professional, with no honor signs or pop-ups.",
+    "nl": "Zet het eersysteem uit: Jason en Lucia blijven Professional, zonder eertekens of meldingen."
+  },
+  "description": {},
+  "how_to_use": {
+    "en": "Works by itself. Not together with Professional Lock, which does the same.",
+    "nl": "Werkt vanzelf. Niet samen met Professional Lock, dat hetzelfde doet."
+  },
+  "images": [
+    "https://raw.githubusercontent.com/Audacity6L/Remove-Honor/main/assets/banner.png"
+  ],
+  "claims": {
+    "files": [],
+    "hotkeys": []
+  },
+  "requires": [
+    {
+      "id": "a6modloader"
+    }
+  ],
+  "conflicts": [
+    "professional-lock"
+  ],
+  "versions": [
+    {
+      "version": "0.2.0",
+      "released": "2026-12-23",
+      "asset": {
+        "url": "https://github.com/Audacity6L/Remove-Honor/releases/download/v0.2.0/remove-honor-v0.2.0-win64.zip",
+        "sha256": "b17437bbb5b9d8049f391c82f1e5cbefd1925f2caeac9d378efc4087185d4894",
+        "size": 88187
+      },
+      "builds": {},
+      "install": [
+        {
+          "from": "mods/a6/remove_honor/**",
+          "to": "{mods}/a6/remove_honor/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "Completely disables the GTA VI honor system (build 1.0.2.1): keeps Jason and Lucia permanently at Professional (4.0, 0 breaking points) and silences HUD honor signs with a reversible in-memory patch. Extract into your GTA VI folder so you get mods/a6/remove_honor/remove_honor.dll, then start the game or press Insert to hot-reload."
+      }
+    }
+  ]
+}

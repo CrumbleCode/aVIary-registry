@@ -1,0 +1,58 @@
+{
+  "schema": 1,
+  "id": "ifruit-store",
+  "name": "iFruit Store",
+  "author": "ScymicX",
+  "homepage": "https://github.com/ScymicX/iFruit-Store",
+  "license": "GPL-3.0",
+  "kind": "mod",
+  "category": [
+    "tools"
+  ],
+  "summary": {
+    "en": "Native phone apps and a local app store on the in-game phone, with a Now Playing app.",
+    "nl": "Echte telefoonapps en een lokale appwinkel op de telefoon in het spel, met een Now Playing-app."
+  },
+  "description": {},
+  "how_to_use": {
+    "en": "Open the phone and look for iFruit Store and Now Playing. It makes its own folders on first launch.",
+    "nl": "Open de telefoon en zoek iFruit Store en Now Playing. Het maakt zelf zijn mappen aan bij de eerste start."
+  },
+  "images": [
+    "https://raw.githubusercontent.com/ScymicX/iFruit-Store/main/docs/images/store.jpg",
+    "https://raw.githubusercontent.com/ScymicX/iFruit-Store/main/docs/images/home-screen.jpg",
+    "https://raw.githubusercontent.com/ScymicX/iFruit-Store/main/docs/images/living-room.jpg"
+  ],
+  "claims": {
+    "files": [],
+    "hotkeys": []
+  },
+  "requires": [],
+  "conflicts": [
+    "doloresgotchi"
+  ],
+  "versions": [
+    {
+      "version": "0.2.1",
+      "released": "2026-12-16",
+      "asset": {
+        "url": "https://github.com/ScymicX/iFruit-Store/releases/download/v0.2.1/ifruit_store.dll",
+        "sha256": "5560dff51677c35b0720a42a1b386ca409a32cc7e35a431ba313b9d9f4f454d5",
+        "size": 1032704
+      },
+      "builds": {},
+      "install": [
+        {
+          "from": "ifruit_store.dll",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [
+        "{mods}/ifruit/"
+      ],
+      "changelog": {
+        "en": "## Windows host update for iFruit Companion 0.9.4\n\n1. Close GTA and VODKA. Download **ifruit_store.dll** below and replace the file in `VODKA/mods/`.\n2. Save your pages in Home Assistant. Open `mods/ifruit/apps/ha_companion/Setup.cmd` and press Enter to reuse your pairing.\n3. Start VODKA and open Home Assistant on the phone.\n\nThis preview supports independent page layouts, automatic navigation, a Home Assistant tile that follows its app, and minus/plus thermostat controls. The existing Windows Companion 0.9.3 client works with this host.\n\nThe 25 Python and 56 Rust tests passed. In-game verification of switching between different page layouts is pending. This is a host-only update. The SDK and examples are available in [v0.2.0](https://github.com/ScymicX/iFruit-Store/releases/tag/v0.2.0).\r\n"
+      }
+    }
+  ]
+}

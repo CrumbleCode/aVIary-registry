@@ -674,5 +674,25 @@
   {
     "repo": "Qu34tin/VI-Larp-UED-VVC-Unlocker",
     "reason": "bypasses the licence check of paid content"
+  },
+  {
+    "repo": "xel-framework/xel",
+    "reason": "resources for a multiplayer server, not a mod"
+  },
+  {
+    "repo": "liam-mcelhaney122/gta6-modding-sdk",
+    "reason": "a modding SDK, not a mod"
+  },
+  {
+    "repo": "napalen0/brokestar-launcher",
+    "reason": "a multiplayer launcher, not a mod"
+  },
+  {
+    "repo": "JAlquezar/ScarlettServer",
+    "reason": "a server host, not a mod"
+  },
+  {
+    "repo": "Noamb15/gta6-ps5-to-victory",
+    "reason": "a save converter app, not a mod"
   }
 ]

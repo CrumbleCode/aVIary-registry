@@ -33,7 +33,9 @@
       "id": "vicehook"
     }
   ],
-  "conflicts": [],
+  "conflicts": [
+    "remove-honor"
+  ],
   "versions": [
     {
       "version": "1.0.1",
