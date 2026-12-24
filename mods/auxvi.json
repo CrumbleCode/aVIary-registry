@@ -38,6 +38,30 @@
   "conflicts": [],
   "versions": [
     {
+      "version": "0.7.0",
+      "released": "2026-12-24",
+      "asset": {
+        "url": "https://github.com/MenfaMAN/auxvi/releases/download/v0.7.0/auxvi-0.7.0.zip",
+        "sha256": "329a0302aa1f20e69ad3693e3c6616a4184cf97181b935f3ebc0d13a6f255674",
+        "size": 1670882
+      },
+      "builds": {
+        "vodka": "works",
+        "larpcity": "untested",
+        "larp-more-better": "works",
+        "clancy": "untested"
+      },
+      "install": [
+        {
+          "from": "plugins/**",
+          "to": "{exe}/plugins/"
+        }
+      ],
+      "keep_on_update": [
+        "{exe}/plugins/spotify_radio.ini"
+      ]
+    },
+    {
       "version": "0.6.0",
       "released": "2026-12-24",
       "asset": {
