@@ -81,6 +81,34 @@
       "changelog": {
         "en": "## ImpulseTriggersVI v0.2.0\n\nReal wheel-slip haptics for GTA VI on larp / DelusionFix.\n\n### 中文\n- 新增真实车轮滑移遥测：只读读取每个车轮的 omega / 半径 / 纵向滑移\n- 驱动轮 wheelspin 驱动右扳机连续反馈；braking slip / lock-up 驱动左扳机 ABS\n- 保留原版握把震动（`SDL_RumbleGamepad` Hook + GameInput）\n- 默认 `slip_source=wheel`，读取失败自动回退 `body` 车身算法\n- 车轮采样在独立 worker 线程，单次约 7–14 微秒，不阻塞脚本/渲染线程\n- INI 热重载（`output_hz` 除外）\n- Xbox One / Xbox Series，USB 或官方无线适配器；与 PSM、WorldSmith 同时加载无崩溃\n\n### English\n- Real per-wheel slip telemetry: read-only omega / radius / longitudinal slip\n- Driven-wheel wheelspin drives continuous RT feedback; braking slip / lock-up drives LT ABS\n- Preserves original grip rumble (`SDL_RumbleGamepad` hook + GameInput)\n- `slip_source=wheel` "
       }
+    },
+    {
+      "version": "0.3.0",
+      "released": "2026-12-24",
+      "asset": {
+        "url": "https://github.com/okone1995/ImpulseTriggersVI/releases/download/v0.3.0/ImpulseTriggersVI-v0.3.0.zip",
+        "sha256": "d2cf6e56d7347a3a957135ae86f431e9346751080fee88de98161cd3d66d9b29",
+        "size": 223025
+      },
+      "builds": {
+        "larpcity": "untested"
+      },
+      "install": [
+        {
+          "from": "ImpulseTriggersVI.dll",
+          "to": "{mods}/"
+        },
+        {
+          "from": "ImpulseTriggersVI.ini",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [
+        "{mods}/ImpulseTriggersVI.ini"
+      ],
+      "changelog": {
+        "en": "## ImpulseTriggersVI v0.3.0\n\nPause/map LT fix, output mix modes, full hot reload and optional motor coupling for GTA VI on larp / DelusionFix.\n\n### 中文\n- **修复**：行驶中打开地图/暂停菜单缩放地图时，LT 误触发左扳机震动（Issue #1）\n- **新增 `[output] mix_mode`**：`overlay`（默认）/ `native` / `replace` / `off`，支持热重载\n- **配置支持完整热重载**（包括 `output_hz`），并新增 INI 数值范围校验，避免错误配置产生异常震动\n- **新增可选握把/扳机耦合增益**：`trigger_to_grip_gain` / `grip_to_trigger_gain`（默认 `0.0`，仅 `overlay` 生效）\n- 保留真实车轮滑移遥测与 `body` 回退、原版握把震动捕获、GameInput 四马达输出\n- 支持 GTA VI Xbox 构建 **1.0.2.1** / larp / DelusionFix；可与 PSM、WorldSmith 同时使用\n- 安装：把 `ImpulseTriggersVI.dll` 放进 `mods\\`，按需编辑 `ImpulseTriggersVI.ini`\n\n### English\n- **Fixed** spurious LT vibration when zooming the map or p"
+      }
     }
   ]
 }
