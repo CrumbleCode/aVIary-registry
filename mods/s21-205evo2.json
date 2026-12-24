@@ -54,26 +54,6 @@
       "changelog": {
         "en": "Needs s21carloader 1.2 or later. Menyoo code: 0xC096617F4AA27449 (Menyoo spawns the car by this code, not by its name 205evo2). New in this version: a Menyoo script in menyooStuff/scripts/peugeot_205.ms that spawns the car and puts you in it.\n\nNécessite s21carloader 1.2 ou plus récent. Code Menyoo : 0xC096617F4AA27449 (Menyoo fait apparaître la voiture par ce code, pas par son nom 205evo2). Nouveau dans cette version : un script Menyoo dans menyooStuff/scripts/peugeot_205.ms qui fait apparaître la voiture et te met dedans."
       }
-    },
-    {
-      "version": "205evo2-v1.1",
-      "released": "2026-12-20",
-      "asset": {
-        "url": "https://github.com/Parricidium/s21carloader/releases/download/205evo2-v1.1/205evo2-1.1.zip",
-        "sha256": "91070b14921884b1a454fbe75f718e291743ec38315bb784f8f91cfc03cdb63d",
-        "size": 24922484
-      },
-      "builds": {},
-      "install": [
-        {
-          "from": "mods/**",
-          "to": "{mods}/"
-        }
-      ],
-      "keep_on_update": [],
-      "changelog": {
-        "en": "Needs s21carloader 1.2 or later. Menyoo code: 0xC096617F4AA27449 (Menyoo spawns the car by this code, not by its name 205evo2). New in this version: a Menyoo script in menyooStuff/scripts/peugeot_205.ms that spawns the car and puts you in it.\n\nNécessite s21carloader 1.2 ou plus récent. Code Menyoo : 0xC096617F4AA27449 (Menyoo fait apparaître la voiture par ce code, pas par son nom 205evo2). Nouveau dans cette version : un script Menyoo dans menyooStuff/scripts/peugeot_205.ms qui fait apparaître la voiture et te met dedans."
-      }
     }
   ]
 }

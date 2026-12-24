@@ -71,7 +71,7 @@
       },
       "builds": {
         "clancy": "untested",
-        "larp-more-better": "untested",
+        "larp-more-better": "works",
         "larpcity": "untested",
         "vodka": "untested"
       },
