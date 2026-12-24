@@ -694,5 +694,25 @@
   {
     "repo": "Noamb15/gta6-ps5-to-victory",
     "reason": "a save converter app, not a mod"
+  },
+  {
+    "repo": "Luckyyx02/After-Hours-Save-Editor",
+    "reason": "a save editor app, not a mod"
+  },
+  {
+    "repo": "lukemarshburn/xbox-save-sync",
+    "reason": "a save sync tray app, not a mod"
+  },
+  {
+    "repo": "grass-mp/sawgrass",
+    "reason": "a multiplayer launcher, not a mod"
+  },
+  {
+    "repo": "CaullenOmdahl/xmp",
+    "reason": "a packaging specification, not a mod"
+  },
+  {
+    "repo": "skbenni/NextGenM",
+    "reason": "a PS5 homebrew and server, not a PC mod"
   }
 ]
