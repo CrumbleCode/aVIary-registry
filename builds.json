@@ -65,6 +65,7 @@
       ],
       "processes": [
         "vodka.exe",
+        "vodka-znver5.exe",
         "vodka-launcher.exe"
       ],
       "play": {
