@@ -58,6 +58,7 @@ pull request and downloads the archives the pull request changes.
 | `kind` | `mod`, or `framework` for loaders other mods need (VISE, ViceHook) |
 | `summary`, `how_to_use` | short, plain language, `en` required, `nl` welcome |
 | `requires` | ids of helpers it needs, with an optional `min` version |
+| `extensions` | ids of mods that add to this one (more buildings for VI Interiors). aVIary 0.1.14 and newer installs them along with it, each as a mod of its own that the player can switch off or remove. An extension `requires` the mod it belongs to |
 | `claims.files` | files only one enabled mod may own, e.g. `{exe}/xinput1_4.dll` |
 | `versions[].asset` | release download URL (GitHub or git.gtahub.st), `sha256`, `size` |
 | `versions[].install` | `from` glob in the zip -> `to` under `{mods}/` or `{exe}/`; `"program": true` lets a rule place `.exe` files; `"web": true` lets it place the `.js` of a phone app's web page |

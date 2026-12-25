@@ -39,6 +39,9 @@
     }
   ],
   "conflicts": [],
+  "extensions": [
+    "vi-interiors-homes-2"
+  ],
   "versions": [
     {
       "version": "0.7.1-win.4",
