@@ -1081,6 +1081,11 @@
         {
           "from": "VI-MP-v0.3.9-windows-x64/cs/**",
           "to": "{mods}/VI-MP/cs/"
+        },
+        {
+          "from": "VI-MP-v0.3.9-windows-x64/cs/vimp-cs.exe",
+          "to": "{mods}/cs/",
+          "program": true
         }
       ],
       "keep_on_update": [],

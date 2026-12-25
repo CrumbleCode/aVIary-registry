@@ -98,6 +98,29 @@
       "changelog": {
         "en": "## NSFWear v0.1.0\n\nOptional NSFW add-on for Villain Wear (27 bare body layers, 2 presets, strip rules, adult gate, adult animations, and vulva material fix).\n\n### Windows (VODKA / Tequila / LARP / Jaxe)\n1. Download **`nsfwear.dll`** below.\n2. Drop **`nsfwear.dll`** into the **same folder** as `villain-wear.dll` (your launcher's `mods\\` folder, or `bin\\` if using an older `winmm.dll` install).\n3. Right-click `nsfwear.dll` -> **Properties -> Unblock** (if blocked by Windows).\n4. In-game, open Villain Wear -> **Settings** -> enable **NSFW / Adult**, then use the **Add-on** tab.\n\n### Linux (PengVIn)\n1. Download **`NSFWear.zip`** below and drop `libnsfwear.so` into your PengVIn `mods/` folder."
       }
+    },
+    {
+      "version": "0.2.2",
+      "released": "2026-12-24",
+      "asset": {
+        "url": "https://github.com/Villain-GH/NSFWear/releases/download/v0.2.2/nsfwear.dll",
+        "sha256": "d4a29724ec53d22120e42928ef8bd2cd1260f1ff553c6e9185eab55779317b83",
+        "size": 174080
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "nsfwear.dll",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "## NSFWear v0.2.2\n\nThe optional adult add-on for **[Villain Wear](https://github.com/Villain-GH/Villain-Wear/releases/latest)**, for **Windows** and **Linux**. Adults only.\n\n### Changed since v0.2.1\n- **Linux:** the mod now comes in its own archive, with one `NSFWear` folder in it, so the mod list can install it.\n- **Windows:** the download is now just `nsfwear.dll`. No need to update if you already have v0.2.1.\n\nThere are no new features in this version, and it was not tried in the game separately.\n\n### Needs\nVillain Wear v0.2.2 or newer.\n\n### Install\n- **Windows:** close the game and put `ns"
+      }
     }
   ]
 }

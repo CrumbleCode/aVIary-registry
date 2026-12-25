@@ -582,6 +582,34 @@
       "changelog": {
         "en": "## The converter is rebuilt, and your eye colour gets more tries\n\nThree things are new in 0.42.4: the program that virus scanners warned about is rebuilt, Modmee asks for your own eye colour again when the game has put its own eyes back, and a look you choose again goes on when F5 closes. Everything else is as in [0.42.3](https://github.com/Modmee/modmee-character-editor/releases/tag/v0.42.3).\n\n### If Windows called Modmee a trojan (#116, #131, #132)\n\n**Most of these warnings name one file, and we believe that is a false alarm.** The file is `modmee_garment.exe`. It turns the clothes and characters you import into files for the game.\n\n- **Why we believe that.** We traced every web address an"
       }
+    },
+    {
+      "version": "0.42.7",
+      "released": "2026-12-25",
+      "asset": {
+        "url": "https://github.com/Modmee/modmee-character-editor/releases/download/v0.42.7/ModmeeCharacterEditor-0.42.7-Universal.zip",
+        "sha256": "7654b96d65889da805b17e10ae5a103f6bc6a19eafb371a83de3d701642ca25b",
+        "size": 5642032
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "payload/editor/plugins/**",
+          "to": "{exe}/plugins/"
+        },
+        {
+          "from": "payload/editor/plugins/modmee_core/modmee_garment.exe",
+          "to": "{exe}/plugins/modmee_core/",
+          "program": true
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "## Your look stays on, and many repairs\n\n**Download [ModmeeCharacterEditor-0.42.7-Universal.zip](https://github.com/Modmee/modmee-character-editor/releases/download/v0.42.7/ModmeeCharacterEditor-0.42.7-Universal.zip). That is the mod, and all you need.** The other file on this page, `Optional-Modmee-character-tools-0.42.7.zip`, is an extra for importing whole characters. It does not contain the mod.\n\n0.42.7 repairs many of the things you reported. What we saw right in the game is on, and so are smaller repairs that we could only test without the game. Ten changes that touch your clothes, your "
+      }
     }
   ]
 }

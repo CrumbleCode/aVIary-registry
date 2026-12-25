@@ -245,6 +245,10 @@
           "to": "{mods}/"
         },
         {
+          "from": "HudMeters.manifest.ini",
+          "to": "{mods}/"
+        },
+        {
           "from": "HudMeters/icons-default/**",
           "to": "{mods}/HudMeters/icons-default/"
         },
