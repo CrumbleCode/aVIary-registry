@@ -14,14 +14,16 @@
     "nl": "Je eigen muziekbestanden als radiozenders, tot 32."
   },
   "description": {
-    "en": "Each folder you put in stations becomes a station on the radio wheel. Plays mp3, flac, wav, ogg, m4a, aac, wma and opus, shows title, artist and album art. Local files only, nothing is streamed.",
-    "nl": "Elke map die je in stations zet wordt een zender op het radiowiel. Speelt mp3, flac, wav, ogg, m4a, aac, wma en opus af, en toont titel, artiest en hoes. Alleen lokale bestanden, er wordt niets gestreamd."
+    "en": "Each folder you put in stations becomes a station on the radio wheel. Plays mp3, flac, wav, ogg, m4a, aac, wma and opus, shows title, artist and album art. The mod can also play streaming links, but only with yt-dlp.exe, which aVIary does not install: use the author's own installer for that.",
+    "nl": "Elke map die je in stations zet wordt een zender op het radiowiel. Speelt mp3, flac, wav, ogg, m4a, aac, wma en opus af, en toont titel, artiest en hoes. De mod kan ook streaminglinks afspelen, maar alleen met yt-dlp.exe, en dat installeert aVIary niet: gebruik daarvoor de installer van de maker."
   },
   "how_to_use": {
     "en": "Make a folder stations in the mods folder, put one subfolder of music per station in it, and start the game. Pick the stations on the radio wheel.",
     "nl": "Maak een map stations in de mods-map, zet er per zender een submap met muziek in en start het spel. Kies de zenders op het radiowiel."
   },
-  "images": [],
+  "images": [
+    "https://raw.githubusercontent.com/hech765/GTA6-Local-Radio-Mod/main/assets/screenshot.jpg"
+  ],
   "claims": {
     "files": [],
     "hotkeys": []
@@ -34,14 +36,14 @@
       "released": "2026-12-24",
       "asset": {
         "url": "https://github.com/hech765/GTA6-Local-Radio-Mod/releases/download/v1.0.0/GTA6-Local-Radio.zip",
-        "sha256": "532977a34b7013ef616bec5c8d50d3d080543764d091e1c0c9bd6ba3af3d4ba4",
-        "size": 958168
+        "sha256": "d4673bd715db0012c4a7aad3cd5b8bf63ac8ae54550abf65687bf110130667bb",
+        "size": 1185468
       },
       "builds": {
-        "vodka": "untested",
-        "larpcity": "untested",
         "larp-more-better": "untested",
-        "victory": "untested"
+        "larpcity": "untested",
+        "victory": "untested",
+        "vodka": "untested"
       },
       "install": [
         {
@@ -51,7 +53,7 @@
       ],
       "keep_on_update": [],
       "changelog": {
-        "en": "Lightweight, zero-dependency, multi-station local music radio mod for GTA VI (Xbox Series v1.0.2.1).\n\n### Supported Runners\nWorks across all compatible \\larp\\-based PC runners for GTA VI Xbox Series v1.0.2.1:\n- **VODKA** (\\mods/\\)\n- **Larp / Larp More Better (LMB)** (\\mods/\\)\n- **LarpCity** (\\mods/\\)\n- **VIctory / Vesper / YOTIKZ / Foxhound / Darner / OceanDrive** (\\mods/\\)\n- **VISE** (\\plugins/\\)\n\n### Features\n- **Multi-station wheel support:** Every subfolder under \\stations/\\ becomes its own radio station (up to 32 stations)\n- **Wide audio format support:** MP3, FLAC, WAV, OGG, M4A, AAC,…"
+        "en": "Lightweight, multi-station custom radio mod for GTA VI (Xbox Series v1.0.2.1) supporting both **local audio files** and **zero-server streaming links** (Spotify, Apple Music, YouTube / YouTube Music, Deezer & Tidal).\n\n### Supported Runners\nWorks across all compatible \\larp\\-based PC runners for GTA VI Xbox Series v1.0.2.1:\n- **VODKA** (\\mods/\\)\n- **Larp / Larp More Better (LMB)** (\\mods/\\)\n- **LarpCity** (\\mods/\\)\n- **VIctory / Vesper / YOTIKZ / Foxhound / Darner / OceanDrive** (\\mods/\\)\n- **VISE** (\\plugins/\\)\n\n### Features\n- **Zero-server streaming links (\\links.txt\\):** Paste Spotify,…"
       }
     }
   ]

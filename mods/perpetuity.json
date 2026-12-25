@@ -21,7 +21,9 @@
     "en": "Load a story save. In free roam press F3 (controller: hold R3 and tap D-pad down). Back up your saves first: this is an alpha.",
     "nl": "Laad een save. Druk in vrij spel op F3 (controller: hou R3 in en tik D-pad omlaag). Maak eerst een back-up van je saves: dit is een alfa."
   },
-  "images": [],
+  "images": [
+    "https://raw.githubusercontent.com/wShimp/Perpetuity/main/assets/perpetuity.png"
+  ],
   "claims": {
     "files": [],
     "hotkeys": [
@@ -45,8 +47,8 @@
         "size": 4370519
       },
       "builds": {
-        "vodka": "untested",
-        "larp-more-better": "untested"
+        "larp-more-better": "untested",
+        "vodka": "untested"
       },
       "install": [
         {
@@ -59,9 +61,6 @@
         }
       ],
       "keep_on_update": [],
-      "changelog": {
-        "en": "If you just want John Dog’s hitman contracts, open **F3 → Options → Gameplay** and turn on **Contracts only**. You’ll still get the letters, clues, targets, guards and payouts. The rest of the mod quiets down. Your crew, territory and history stay saved, and switching it off brings back your previous settings.\n\n### Pick what happens in your game\n\nThere are 14 individual switches. Highlight one to see what it does. Each Story Mode save slot remembers its own choices.\n\n- **Want gangs to fight each other but leave your crew alone?** Turn off **Raids on your crew**.\n- **Want to stop turf wars altogether?** Turn off **Gang wars**. Scheduled attacks are canceled. A fight already in progress plays out.\n- **Want to take out a boss without taking the site?** Turn off **Site takeovers**. The family can replace the boss. Wars can still change who owns the site.\n- **Want fewer interruptions?** You can switch off drive-bys, revenge attacks, funerals or the news feed separately.\n\nYou can also turn off contracts, operations, site income, leadership challenges, street encounters, questioning and bystander records. If you leave everything alone, your game keeps its current settings.\n\nFinish an active battle or leave the site to settle a pending takeover before turning on **Contracts only**. That preset cancels scheduled raids.\n\n### Check for updates in game\n\nAfter installing 0.5.16, select **F3 → Options → Check for updates** to compare versions and preview the release notes. It checks GitHub only when you ask. If there’s an update, close GTA and your runner and run the installer again."
-      },
       "ini": [
         {
           "file": "{exe}/vise.ini",
@@ -81,7 +80,198 @@
           "key": "max_storage_bytes",
           "value": "1048576"
         }
-      ]
+      ],
+      "changelog": {
+        "en": "If you just want John Dog’s hitman contracts, open **F3 → Options → Gameplay** and turn on **Contracts only**. You’ll still get the letters, clues, targets, guards and payouts. The rest of the mod quiets down. Your crew, territory and history stay saved, and switching it off brings back your previous settings.\n\n### Pick what happens in your game\n\nThere are 14 individual switches. Highlight one to see what it does. Each Story Mode save slot remembers its own choices.\n\n- **Want gangs to fight each other but leave your crew alone?** Turn off **Raids on your crew**.\n- **Want to stop turf wars altogether?** Turn off **Gang wars**. Scheduled attacks are canceled. A fight already in progress plays out.\n- **Want to take out a boss without taking the site?** Turn off **Site takeovers**. The family can replace the boss. Wars can still change who owns the site.\n- **Want fewer interruptions?** You can switch off drive-bys, revenge attacks, funerals or the news feed separately.\n\nYou can also turn off contracts, operations, site income, leadership challenges, street encounters, questioning and bystander records. If you leave everything alone, your game keeps its current settings.\n\nFinish an active battle or leave the site to settle a pending takeover before turning on **Contracts only**. That preset cancels scheduled raids.\n\n### Check for updates in game\n\nAfter installing 0.5.16, select **F3 → Options → Check for updates** to compare versions and preview the release notes. It checks GitHub only when you ask. If there’s an update, close GTA and your runner and run the installer again."
+      }
+    },
+    {
+      "version": "0.5.15-alpha",
+      "released": "2026-12-23",
+      "asset": {
+        "url": "https://github.com/wShimp/Perpetuity/releases/download/v0.5.15-alpha/Perpetuity-0.5.15-Alpha-Windows.zip",
+        "sha256": "e46cac13bd9fa9a0c777ac4c04105c1f7900d811b3ec9c16290442f45ebd961d",
+        "size": 4347561
+      },
+      "builds": {
+        "larp-more-better": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "Files/Perpetuity/plugins/InPerpetuity.asi",
+          "to": "{exe}/plugins/"
+        },
+        {
+          "from": "Files/Perpetuity/scripts/**",
+          "to": "{exe}/scripts/"
+        }
+      ],
+      "keep_on_update": [],
+      "ini": [
+        {
+          "file": "{exe}/vise.ini",
+          "section": "vise",
+          "key": "enable_overlay",
+          "value": "true"
+        },
+        {
+          "file": "{exe}/vise.ini",
+          "section": "vise",
+          "key": "game_tick",
+          "value": "frame"
+        },
+        {
+          "file": "{exe}/vise.ini",
+          "section": "luau",
+          "key": "max_storage_bytes",
+          "value": "1048576"
+        }
+      ],
+      "changelog": {
+        "en": "**Already have Setup 0.5.14?** Click **Check for updates** and approve the installer restart. Older installers need the [current EXE](https://github.com/wShimp/Perpetuity/releases/download/v0.5.15-alpha/Install-Perpetuity.exe) once.\n\n### Perpetuity only (VISE detected)\n\nIf VISE already works on your runner and you trust the loader, you can install or update Perpetuity without replacing `xinput1_4.dll`. This is useful if Setup couldn't verify a custom loader.\n\n1. Close the game and select your runner in Setup.\n2. Choose **Perpetuity only (VISE detected)** from the VISE dropdown. If you're in the loader warning, cancel it first.\n3. Click Install, Update or Verify / repair. Choose this option a"
+      }
+    },
+    {
+      "version": "0.5.14-alpha",
+      "released": "2026-12-23",
+      "asset": {
+        "url": "https://github.com/wShimp/Perpetuity/releases/download/v0.5.14-alpha/Perpetuity-0.5.14-Alpha-Windows.zip",
+        "sha256": "c974f107d7b5f038c83a3961d72303cc8a5f9ded4236850e55c76162fd5159eb",
+        "size": 4346433
+      },
+      "builds": {
+        "larp-more-better": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "Files/Perpetuity/plugins/InPerpetuity.asi",
+          "to": "{exe}/plugins/"
+        },
+        {
+          "from": "Files/Perpetuity/scripts/**",
+          "to": "{exe}/scripts/"
+        }
+      ],
+      "keep_on_update": [],
+      "ini": [
+        {
+          "file": "{exe}/vise.ini",
+          "section": "vise",
+          "key": "enable_overlay",
+          "value": "true"
+        },
+        {
+          "file": "{exe}/vise.ini",
+          "section": "vise",
+          "key": "game_tick",
+          "value": "frame"
+        },
+        {
+          "file": "{exe}/vise.ini",
+          "section": "luau",
+          "key": "max_storage_bytes",
+          "value": "1048576"
+        }
+      ],
+      "changelog": {
+        "en": "**[Download Install-Perpetuity.exe](https://github.com/wShimp/Perpetuity/releases/download/v0.5.14-alpha/Install-Perpetuity.exe)** and replace your old copy, even if you just grabbed 0.5.13.\n\nEarlier installers update the mod but skip the EXE itself. That means you can have the latest mod and still be running old installer checks. **0.5.14 Alpha adds self-updating to Setup.** No gameplay changes this time.\n\n### Next time\n\nClose the game and runner, open the same EXE and click **Check for updates**. If a newer installer is available, Setup asks before downloading and restarting. It remembers your runner and VISE choice. Installing the mod is still a separate step.\n\nUsing the [offline ZIP](htt"
+      }
+    },
+    {
+      "version": "0.5.13-alpha",
+      "released": "2026-12-23",
+      "asset": {
+        "url": "https://github.com/wShimp/Perpetuity/releases/download/v0.5.13-alpha/Perpetuity-0.5.13-Alpha-Windows.zip",
+        "sha256": "c4019584e1ccbb577bb14e519336a39a4b4fc031152bd7f4f200d0a3cc1baa54",
+        "size": 4343927
+      },
+      "builds": {
+        "larp-more-better": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "Files/Perpetuity/plugins/InPerpetuity.asi",
+          "to": "{exe}/plugins/"
+        },
+        {
+          "from": "Files/Perpetuity/scripts/**",
+          "to": "{exe}/scripts/"
+        }
+      ],
+      "keep_on_update": [],
+      "ini": [
+        {
+          "file": "{exe}/vise.ini",
+          "section": "vise",
+          "key": "enable_overlay",
+          "value": "true"
+        },
+        {
+          "file": "{exe}/vise.ini",
+          "section": "vise",
+          "key": "game_tick",
+          "value": "frame"
+        },
+        {
+          "file": "{exe}/vise.ini",
+          "section": "luau",
+          "key": "max_storage_bytes",
+          "value": "1048576"
+        }
+      ],
+      "changelog": {
+        "en": "**[Get the new installer once](https://github.com/wShimp/Perpetuity/releases/download/v0.5.13-alpha/Install-Perpetuity.exe)** to use the VISE options. Older updaters can fetch mod files, but their own loader checks stay the same.\n\n### What changed\n\nSome Vodka and other runner installs with official VISE builds were getting an “another loader” warning for `xinput1_4.dll`. Setup now recognizes more official file sets and can check newer releases directly with GitHub.\n\n- **Latest** automatically downloads the official [VISE Windows runner bundle](https://github.com/letilav0/VISE/releases/latest), checks its SHA-256 against GitHub and reads only the 12 required components. This is the standalone"
+      }
+    },
+    {
+      "version": "0.5.12-alpha",
+      "released": "2026-12-22",
+      "asset": {
+        "url": "https://github.com/wShimp/Perpetuity/releases/download/v0.5.12-alpha/Perpetuity-0.5.12-Alpha-Windows.zip",
+        "sha256": "86093264834634e11ab167676d177285708a0670b2ae11199d2e55b2dd845824",
+        "size": 4339210
+      },
+      "builds": {
+        "larp-more-better": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "Files/Perpetuity/plugins/InPerpetuity.asi",
+          "to": "{exe}/plugins/"
+        },
+        {
+          "from": "Files/Perpetuity/scripts/**",
+          "to": "{exe}/scripts/"
+        }
+      ],
+      "keep_on_update": [],
+      "ini": [
+        {
+          "file": "{exe}/vise.ini",
+          "section": "vise",
+          "key": "enable_overlay",
+          "value": "true"
+        },
+        {
+          "file": "{exe}/vise.ini",
+          "section": "vise",
+          "key": "game_tick",
+          "value": "frame"
+        },
+        {
+          "file": "{exe}/vise.ini",
+          "section": "luau",
+          "key": "max_storage_bytes",
+          "value": "1048576"
+        }
+      ],
+      "changelog": {
+        "en": "**Windows x64 • Story Mode • Game build 1.0.2.1 • Alpha**\n\n### Fixed a startup issue that could leave the menu unresponsive\n\nThanks to **rayy_k on Discord** for tracking down the cause, finding the fix and confirming it worked in game.\n\nOn some setups, the log stayed at `Waiting for free roam` even while you were driving around. Perpetuity was using an interaction check to tell whether you had control of your character. A false result kept resetting the two-second startup timer, so the campaign never loaded and the menu could not open.\n\n- Removed that check from startup and from combat target detection. It could also prevent Perpetuity from reading who an NPC was aiming at or fighting in mel"
+      }
     }
   ]
 }

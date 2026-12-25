@@ -22,7 +22,12 @@
     "en": "Start the game and accept the licence once, then press F4 (or B). The launch screen offers a short setup for the displays. Back up your saves: this is an alpha.",
     "nl": "Start het spel en aanvaard één keer de licentie, druk dan op F4 (of B). Het startscherm biedt een korte setup voor de displays. Maak een back-up van je saves: dit is een alfa."
   },
-  "images": [],
+  "images": [
+    "https://raw.githubusercontent.com/BattleOnTheRock/VINCO/main/docs/images/hud-speedometer.webp",
+    "https://raw.githubusercontent.com/BattleOnTheRock/VINCO/main/docs/images/route-arrows-night.webp",
+    "https://raw.githubusercontent.com/BattleOnTheRock/VINCO/main/docs/images/route-arrows-day.webp",
+    "https://raw.githubusercontent.com/BattleOnTheRock/VINCO/main/docs/images/1.0/prison-yard.webp"
+  ],
   "claims": {
     "files": [
       "{mods}/VINCOHook.dll"

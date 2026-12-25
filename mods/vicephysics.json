@@ -1,0 +1,64 @@
+{
+  "schema": 1,
+  "id": "vicephysics",
+  "name": "VicePhysics",
+  "author": "Everest3111",
+  "homepage": "https://github.com/Everest3111/VicePhysics",
+  "license": "MIT",
+  "kind": "mod",
+  "category": [
+    "characters"
+  ],
+  "summary": {
+    "en": "Tails, ears and hair of VicePeds characters move by themselves.",
+    "nl": "Staarten, oren en haar van VicePeds-personages bewegen vanzelf."
+  },
+  "description": {
+    "en": "Gives characters you add with VicePeds a tail, ears and hair that swing as you move, and a clear first-person view. Made for furry avatars; other models can need preparation first. Has no character models in it.",
+    "nl": "Geeft personages die je met VicePeds toevoegt een staart, oren en haar die meebewegen, en een vrij zicht in first person. Gemaakt voor furry-avatars; andere modellen hebben soms eerst voorbereiding nodig. Er zitten geen personagemodellen in."
+  },
+  "how_to_use": {
+    "en": "Put your character in the game with VicePeds first, then just move. With Kerosene the settings are under Addons, VicePhysics.",
+    "nl": "Zet eerst je personage in het spel met VicePeds en beweeg gewoon. Met Kerosene staan de instellingen bij Addons, VicePhysics."
+  },
+  "images": [
+    "https://raw.githubusercontent.com/Everest3111/VicePhysics/main/docs/preview.gif"
+  ],
+  "claims": {
+    "files": [],
+    "hotkeys": []
+  },
+  "requires": [
+    {
+      "id": "vicepeds"
+    },
+    {
+      "id": "vicehook"
+    }
+  ],
+  "conflicts": [],
+  "versions": [
+    {
+      "version": "0.14.0",
+      "released": "2026-12-24",
+      "asset": {
+        "url": "https://github.com/Everest3111/VicePhysics/releases/download/v0.14.0/VicePhysics-0.14.0.zip",
+        "sha256": "608c09470d1d91aaaa2c6bce7b311c157a4fb0f2231f71c606b65ee9aa9f8d86",
+        "size": 156988
+      },
+      "builds": {
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "VicePhysics.asi",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "**Install:** close the game, unzip, and put `VicePhysics.asi` into the `mods` folder next to `ViceHook.dll`. Updating is the same: copy it over the old one, your settings stay. [More](https://github.com/Everest3111/VicePhysics#install)\n\nA character needs the right joints before anything on it moves: see [Will it work with my character?](https://github.com/Everest3111/VicePhysics#will-it-work-with-my-character)\n\n**New since 0.13.1**\n- **Hide Tail on Boats** and **Hide Tail on Bikes:** two new switches, both off by default.\n- **First person with the phone is smarter.** It only comes while you…"
+      }
+    }
+  ]
+}

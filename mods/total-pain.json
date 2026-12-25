@@ -45,9 +45,9 @@
         "size": 99492864
       },
       "builds": {
-        "vodka": "works",
         "larp-more-better": "works",
-        "larpcity": "works"
+        "larpcity": "works",
+        "vodka": "works"
       },
       "install": [],
       "keep_on_update": [],
@@ -60,6 +60,33 @@
       },
       "changelog": {
         "en": "R61 Beta: Focus mode works again (Caps Lock), error -301 on VODKA with VISE fixed, F3 opens the menu."
+      },
+      "available": false
+    },
+    {
+      "version": "r61-beta-de66f732",
+      "released": "2026-12-25",
+      "asset": {
+        "url": "https://github.com/realityoverlaystudio/GTA-VI-Total-Pain-MOD/releases/download/r61-beta-de66f732/Total-Pain-R61-Setup.exe",
+        "sha256": "de66f7325a41ca1a94e4e8a2b74446995048100fc296d98b4c32e74aa325061e",
+        "size": 99672576
+      },
+      "builds": {
+        "larp-more-better": "untested",
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [],
+      "keep_on_update": [],
+      "installer": {
+        "file": "Total-Pain-R61-Setup.exe",
+        "uninstall_help": {
+          "en": "In the installer, press Uninstall.",
+          "nl": "Druk in de installer op Uninstall."
+        }
+      },
+      "changelog": {
+        "en": "![Total Pain R61 Beta by Reality Overlay](https://github.com/realityoverlaystudio/GTA-VI-Total-Pain-MOD/raw/main/media/total-pain-wide.webp)\r\n\r\n**R61 Beta · Dec 25 · VIctory Suspect Update · Expect some jank.**\r\n\r\n**Already playing?** Close the game and open Setup. Choose **Update available** if offered, or download the latest **Total-Pain-R61-Setup.exe** from GitHub. Select the same folder and click **Update** to keep your settings.\r\n\r\n## New in this build\r\n\r\n- VIctory Suspect (NVIDIA only) now works with Total Pain. Select the main VIctorySuspect folder in Setup. Each runner version has its own folder, so run Setup again after a Suspect update.\r\n- Setup now accepts a blank Game Folder in A"
       }
     }
   ]

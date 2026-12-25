@@ -1,0 +1,63 @@
+{
+  "schema": 1,
+  "id": "engine-drivetrain-swaps",
+  "name": "Engine n' Drivetrain Swaps",
+  "author": "Tokochev23",
+  "homepage": "https://github.com/Tokochev23/engine-n-drivetrain-swaps",
+  "license": "MIT",
+  "kind": "mod",
+  "category": [
+    "vehicles"
+  ],
+  "summary": {
+    "en": "Swap engines and drive types in the workshop.",
+    "nl": "Wissel motoren en aandrijvingen in de garage."
+  },
+  "description": {
+    "en": "Adds Engine Swap and Drive Type to the Performance tab: 23 engines with the power, gears and sound of their own car, and front, rear, four or all-wheel drive. Works on 150 cars, trucks and vans, not on motorcycles.",
+    "nl": "Voegt Engine Swap en Drive Type toe aan het tabblad Performance: 23 motoren met het vermogen, de versnellingen en het geluid van hun eigen auto, en voorwiel-, achterwiel- of vierwielaandrijving. Werkt op 150 auto's, trucks en busjes, niet op motoren."
+  },
+  "how_to_use": {
+    "en": "Go to a workshop and open Performance. Before you remove the mod, put your cars back on Stock Engine and Stock Drive Type and save.",
+    "nl": "Ga naar een garage en open Performance. Zet je auto's terug op Stock Engine en Stock Drive Type en sla op voor je de mod verwijdert."
+  },
+  "images": [
+    "https://raw.githubusercontent.com/Tokochev23/engine-n-drivetrain-swaps/main/cover.jpg"
+  ],
+  "claims": {
+    "files": [],
+    "hotkeys": []
+  },
+  "requires": [
+    {
+      "id": "vicehook",
+      "min": "0.31.0"
+    }
+  ],
+  "conflicts": [],
+  "versions": [
+    {
+      "version": "1.0.0",
+      "released": "2026-12-25",
+      "asset": {
+        "url": "https://github.com/Tokochev23/engine-n-drivetrain-swaps/releases/download/v1.0.0/EngineDrivetrainSwaps.asi",
+        "sha256": "cb9638e4ac94a31a2b3e7e93445ce8766e858044167844ea10096486fb4f104f",
+        "size": 236032
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "EngineDrivetrainSwaps.asi",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "First release. Adds two pages to the Performance tab in workshops: Engine Swap, with 23 engines from other cars, and Drive Type, with front, rear, four and all-wheel drive.\n\nRequires game build 1.0.2.1 and [ViceHook](https://github.com/0x000NULL/vicehook/releases) 0.31.0 or newer.\n\n- `EngineDrivetrainSwaps.asi` for manual installs or launchers. Put it in the same folder as `ViceHook.dll`.\n- `EngineDrivetrainSwaps-1.0.0-vicehook.zip` for ViceHook's installer. Drop it on `install.bat`.\n- `EngineDrivetrainSwaps-1.0.0-overshee.zip` for Overshee.\n\nBack up your save first, and restart the game…"
+      }
+    }
+  ]
+}

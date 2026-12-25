@@ -188,6 +188,32 @@
       "changelog": {
         "en": "- **Maintenance bump:** refreshed installer metadata and checksums to stay in sync with Real Florida Overhaul v2.9.6.\r\n"
       }
+    },
+    {
+      "version": "1.6.3",
+      "released": "2026-12-25",
+      "asset": {
+        "url": "https://github.com/ZBGC/Real-Apps-VI/releases/download/v1.6.3/Real-Apps-VI-v1.6.3.zip",
+        "sha256": "913e0b6c09155dbbfa79678e01da12aba333df3dc494b9cdb8e62fa1566ca3b1",
+        "size": 3927319
+      },
+      "builds": {},
+      "install": [
+        {
+          "from": "bin/scripts/**",
+          "to": "{exe}/scripts/"
+        },
+        {
+          "from": "bin/mods/**",
+          "to": "{exe}/mods/"
+        }
+      ],
+      "keep_on_update": [
+        "{exe}/scripts/lib/real_apps_vi_config.luau"
+      ],
+      "changelog": {
+        "en": "## What's New in v1.6.3\n\n- **Maintenance bump:** refreshed installer metadata and checksums to stay in sync with Real Florida Overhaul v2.9.7.\n\n### Install\n1. Close GTA VI, VODKA, and Tequila.\n2. Extract the zip and double-click **`Install.bat`** (click **Install** or **Update**).\n3. Start the game. Requires **VISE 0.9.5+** (**VISE 0.9.11+** recommended for parallel texture pool loading and expanded text-label caps).\n"
+      }
     }
   ]
 }

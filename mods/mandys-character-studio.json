@@ -1,0 +1,76 @@
+{
+  "schema": 1,
+  "id": "mandys-character-studio",
+  "name": "Mandy's Character Studio",
+  "author": "ALter-114514",
+  "homepage": "https://github.com/ALter-114514/MandysCharacterStudio",
+  "license": "GPL-3.0",
+  "kind": "mod",
+  "category": [
+    "characters"
+  ],
+  "summary": {
+    "en": "Play as Mandy, Lucia, Vicki or Bailey, with 300 outfits to choose from.",
+    "nl": "Speel als Mandy, Lucia, Vicki of Bailey, met keuze uit 300 outfits."
+  },
+  "description": {
+    "en": "Switch the model of the lead character in a panel, put on complete outfits and keep your own sets, without a restart. Has 30 slots for custom models. Based on Mandy Love: use only one of the Mandy mods, and no other mod that swaps the lead characters.",
+    "nl": "Wissel het model van je hoofdpersonage in een paneel, trek complete outfits aan en bewaar je eigen sets, zonder herstart. Heeft 30 plaatsen voor eigen modellen. Gebaseerd op Mandy Love: gebruik maar één van de Mandy-mods, en geen andere mod die de hoofdpersonages wisselt."
+  },
+  "how_to_use": {
+    "en": "Press = to open or close the panel. Back up your saves first.",
+    "nl": "Druk op = om het paneel te openen of te sluiten. Maak eerst een back-up van je saves."
+  },
+  "images": [
+    "https://raw.githubusercontent.com/ALter-114514/MandysCharacterStudio/main/assets/media/cover-panel.jpg",
+    "https://raw.githubusercontent.com/ALter-114514/MandysCharacterStudio/main/assets/media/03-mod-outfit-catalog.jpg",
+    "https://raw.githubusercontent.com/ALter-114514/MandysCharacterStudio/main/assets/media/05-model-switch-panel.jpg",
+    "https://raw.githubusercontent.com/ALter-114514/MandysCharacterStudio/main/assets/media/04-mod-outfit-live-result.jpg"
+  ],
+  "claims": {
+    "files": [],
+    "hotkeys": [
+      "="
+    ]
+  },
+  "requires": [
+    {
+      "id": "vise"
+    }
+  ],
+  "conflicts": [
+    "mandy-love",
+    "mandys-relove",
+    "protagonist-swap",
+    "vicky-love",
+    "recast"
+  ],
+  "versions": [
+    {
+      "version": "0.1.60",
+      "released": "2026-12-25",
+      "asset": {
+        "url": "https://github.com/ALter-114514/MandysCharacterStudio/releases/download/v0.1.60/MandysCharacterStudio-v0.1.60.zip",
+        "sha256": "c69e023b9eb77ade70fbafa105d6c7519ab3372fff831e9a8c759718c13d2379",
+        "size": 19609687
+      },
+      "builds": {
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "bin/MandyLovePlusPlus/mandy-love.dll",
+          "to": "{mods}/"
+        },
+        {
+          "from": "scripts/mandy_live_preview.luau",
+          "to": "{exe}/scripts/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "# Mandy's Character Studio v0.1.60\n\nFast, validated hot clothing switching and safe multi-record complete-model switching for GTA VI Xbox 1.0.2.1 on VODKA / VISE.\n\n## What's new\n\n- Switch Mandy, Vicki, Bailey, and saved custom complete-body models live without restoring a still-live borrowed record.\n- Ignore the native composer's persistent shared base layer during outfit validation, fixing valid clothing toggles that previously retried indefinitely.\n- Pre-compose the next clothing-toggle target while the wardrobe panel is open.\n- Use normalized garment-set validation for native looks,…"
+      }
+    }
+  ]
+}

@@ -196,6 +196,29 @@
       "changelog": {
         "en": "## Local-Interactive 5.0.0\n\n**The giga map update.** Open the map in the game and everything there is to find is right there, with photos, names and routes.\n\n> 🎄 **Merry Christmas, everyone!** I finished this version remotely, away from my PC, so a bug or two may have slipped through. If something is wrong, or you simply have an idea, please write in the [issues](https://github.com/Kindeeer/Local-Interactive/issues). I am waiting for your feedback. Have fun, and happy holidays! ~ Kindeeer\n\n### The places are on the game's own map\n\n![The places on the game's own map](https://raw.githubusercontent.com/Kindeeer/Local-Interactive/v5.0.0/assets/gallery-12-game-map.png)\n\n- **Icons on the map you o"
       }
+    },
+    {
+      "version": "5.1.0",
+      "released": "2026-12-25",
+      "asset": {
+        "url": "https://github.com/Kindeeer/Local-Interactive/releases/download/v5.1.0/local-interactive-5.1.0.zip",
+        "sha256": "d188996303db1870697eed9cc379cff2e0a798f4cdace6e95cdf3505d9f166dd",
+        "size": 24136343
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "mods/**",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "## Local-Interactive 5.1.0\n\n**Your own buttons, marking right on the game's map, and a download of almost half the size.**\n\n### Your own keys and buttons\n\n![Your own keys and buttons](https://raw.githubusercontent.com/Kindeeer/Local-Interactive/v5.1.0/assets/gallery-19-keybinds.png)\n\n- **Settings → Keybinds** has a page for the keyboard and mouse and one for the controller. It sees by itself whether yours is an Xbox or a PlayStation one.\n- **Sorted by where they work**: menu and lists, the map in the menu, the map in the game, on-screen typing. One button can do different things in different…"
+      }
     }
   ]
 }

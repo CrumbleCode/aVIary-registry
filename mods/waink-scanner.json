@@ -1,0 +1,69 @@
+{
+  "schema": 1,
+  "id": "waink-scanner",
+  "name": "WAiNK Scanner & Scooter Bros Stats",
+  "author": "Says24",
+  "homepage": "https://github.com/Says24/WainkScanner",
+  "license": "MIT",
+  "kind": "mod",
+  "category": [
+    "vehicles"
+  ],
+  "summary": {
+    "en": "All vehicle stats at once in the WAiNK app, Pay 'n' Spray and Scooter Bros.",
+    "nl": "Alle voertuiggegevens meteen in de WAiNK-app, Pay 'n' Spray en Scooter Bros."
+  },
+  "description": {
+    "en": "Shows all stat pages as soon as you scan a vehicle, compares it with your last one, and lets you use WAiNK from inside a car. Pay 'n' Spray and the Scooter Bros app show the stats of your stored vehicles too. Uses the game's own screens.",
+    "nl": "Toont alle pagina's met gegevens zodra je een voertuig scant, vergelijkt het met je vorige en laat je WAiNK in een auto gebruiken. Ook Pay 'n' Spray en de Scooter Bros-app tonen de gegevens van je gestalde voertuigen. Gebruikt de schermen van het spel zelf."
+  },
+  "how_to_use": {
+    "en": "Scan a vehicle with WAiNK on the phone; in a car press D-pad up + RB. Settings are in the VISE menu (F4) under WAiNK Scanner.",
+    "nl": "Scan een voertuig met WAiNK op de telefoon; in een auto druk je D-pad omhoog + RB. Instellingen staan in het VISE-menu (F4) bij WAiNK Scanner."
+  },
+  "images": [
+    "https://raw.githubusercontent.com/Says24/WainkScanner/main/docs/images/scan-in-vehicle.jpg",
+    "https://raw.githubusercontent.com/Says24/WainkScanner/main/docs/images/scan-first-person.jpg",
+    "https://raw.githubusercontent.com/Says24/WainkScanner/main/docs/images/pay-n-spray-stored.jpg",
+    "https://raw.githubusercontent.com/Says24/WainkScanner/main/docs/images/scooter-bros-specs.jpg"
+  ],
+  "claims": {
+    "files": [],
+    "hotkeys": []
+  },
+  "requires": [
+    {
+      "id": "vise",
+      "min": "0.9.7"
+    }
+  ],
+  "conflicts": [],
+  "versions": [
+    {
+      "version": "1.1.0",
+      "released": "2026-12-25",
+      "asset": {
+        "url": "https://github.com/Says24/WainkScanner/releases/download/v1.1.0/WainkScanner-v1.1.0.zip",
+        "sha256": "990deadbc97bf2bd6f371b3dad9e44c04722e8703185804208603689df2b7c2d",
+        "size": 164003
+      },
+      "builds": {
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "plugins/WainkScanner.asi",
+          "to": "{exe}/plugins/"
+        },
+        {
+          "from": "scripts/**",
+          "to": "{exe}/scripts/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "﻿## What's New in v1.1.0\n\n- **Scooter Bros phone app stats panel:** Displays the native bottom-right vehicle stats panel and green/red comparison against your last active vehicle while browsing your garage or ordering delivery (`R3` / `C` flips between performance stats and vehicle specs: type, era, seats, storage, and specialist profile). Automatically hides on empty slots, Pause Menu, and Photo Mode, and stays stable across language and save reloads.\n- **Automatic Vehicle Type caching:** Automatically captures and caches the exact vehicle class **Type** (SUV, Pickup, Muscle, Lowrider, etc.)…"
+      }
+    }
+  ]
+}

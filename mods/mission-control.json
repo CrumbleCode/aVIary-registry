@@ -19,18 +19,17 @@
     "nl": "Een Kerosene-addon in bèta: sla een missie of checkpoint over, sla één of alle tussenfilmpjes over en speel afgewerkte missies opnieuw. Je saves worden gekopieerd voor je iets overslaat, want dat kan niet ongedaan gemaakt worden."
   },
   "how_to_use": {
-    "en": "Open Kerosene and go to Addons. For a replay, save by hand first and load that save when you are done; do not save during a replay.",
-    "nl": "Open Kerosene en ga naar Addons. Sla voor een replay eerst zelf op en laad die save als je klaar bent; sla niet op tijdens een replay."
+    "en": "Press End (controller: RB + D-pad down) for its own menu, or use its page in Kerosene if you have that. Skipping a mission cannot be undone; your saves are copied first.",
+    "nl": "Druk op End (controller: RB + D-pad omlaag) voor het eigen menu, of gebruik de pagina in Kerosene als je dat hebt. Een missie overslaan kan je niet ongedaan maken; je saves worden eerst gekopieerd."
   },
   "images": [],
   "claims": {
     "files": [],
-    "hotkeys": []
+    "hotkeys": [
+      "End"
+    ]
   },
   "requires": [
-    {
-      "id": "kerosene"
-    },
     {
       "id": "vicehook",
       "min": "0.9.1"
@@ -59,6 +58,29 @@
       "keep_on_update": [],
       "changelog": {
         "en": "The first public version of Mission Control, a Kerosene addon for story missions.\r\n\r\n- **Skip missions.** Skip one you haven't started, or the one you're in. It counts as complete.\r\n- **Skip checkpoints and cutscenes.** One at a time, or every cutscene automatically.\r\n- **Replay finished missions.** You're taken close to the start, your other missions are hidden, and autosaves are held until you load your save.\r\n- **Your saves are copied first,** before every mission skip and replay.\r\n\r\n**Install:** close the game, extract the zip and copy `MissionControl.asi` next to `Kerosene.asi`. Then…"
+      }
+    },
+    {
+      "version": "0.2.3",
+      "released": "2026-12-25",
+      "asset": {
+        "url": "https://git.gtahub.st/VI-Nexus/Mission-Control/releases/download/v0.2.3/MissionControl.asi",
+        "sha256": "7be7141c9a9561c6e9db1f9ec634841b743b1f6c3d0850e4a07f4b6e5f2adb6a",
+        "size": 611840
+      },
+      "builds": {
+        "larp-more-better": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "MissionControl.asi",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "**Now works without Kerosene.** Use Mission Control in Kerosene's menu, or with a menu of its own. It still needs ViceHook, which Kerosene and VISE bring.\r\n\r\n- **A menu of its own.** Press End, or RB + d-pad down on a controller. You can change the key in Settings.\r\n- **An installer.** It finds your ports, and you pick Kerosene's menu or its own.\r\n- **Updates.** Open the installer to see if there's a newer version, and press **Update** to get it for all your ports. This works from this version on.\r\n- **Fast Cutscene Skip.** A new setting that skips at once in more places. It can skip some…"
       }
     }
   ]

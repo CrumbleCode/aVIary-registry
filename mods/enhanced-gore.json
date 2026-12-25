@@ -1,0 +1,66 @@
+{
+  "schema": 1,
+  "id": "enhanced-gore",
+  "name": "Enhanced Gore",
+  "author": "ChuangHoward902",
+  "homepage": "https://github.com/ChuangHoward902/gta6-enhanced-gore",
+  "license": "PolyForm-Noncommercial-1.0.0",
+  "kind": "mod",
+  "category": [
+    "gameplay"
+  ],
+  "summary": {
+    "en": "Much heavier gore: wounds, organs and lost limbs. For adults.",
+    "nl": "Veel zwaarder bloedvergieten: wonden, organen en verloren ledematen. Voor volwassenen."
+  },
+  "description": {
+    "en": "Very graphic. Bodies dent where they are hit, open up and lose limbs, and pieces stay on the ground. Has its own menu and works beside Kerosene and ViceMenu. Needs the original ViceHook.",
+    "nl": "Heel expliciet. Lichamen deuken in waar ze geraakt worden, gaan open en verliezen ledematen, en stukken blijven op de grond liggen. Heeft een eigen menu en werkt naast Kerosene en ViceMenu. Vraagt de originele ViceHook."
+  },
+  "how_to_use": {
+    "en": "Press Delete (controller: RB + D-pad down) for the menu. Settings are also in mods\\EnhancedGore.ini.",
+    "nl": "Druk op Delete (controller: RB + D-pad omlaag) voor het menu. Instellingen staan ook in mods\\EnhancedGore.ini."
+  },
+  "images": [
+    "https://raw.githubusercontent.com/ChuangHoward902/gta6-enhanced-gore/main/pictures/menu.jpg"
+  ],
+  "claims": {
+    "files": [],
+    "hotkeys": [
+      "Delete"
+    ]
+  },
+  "requires": [
+    {
+      "id": "vicehook",
+      "min": "0.29.2"
+    }
+  ],
+  "conflicts": [],
+  "versions": [
+    {
+      "version": "1.4.0",
+      "released": "2026-12-25",
+      "asset": {
+        "url": "https://github.com/ChuangHoward902/gta6-enhanced-gore/releases/download/v1.4.0/EnhancedGore-1.4.0.zip",
+        "sha256": "982fa3678d242d7d8c5106a6524d20f1e0424e6ed81066a49c3120a682e27e2a",
+        "size": 467840
+      },
+      "builds": {
+        "larp-more-better": "untested",
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "mods/EnhancedGore.asi",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "**Fast cars tear limbs off, and no more stomping with a blade in your hand.**\r\n\r\n- Vehicles take arms and legs off whoever they hit at 60 km/h or more, yours and other people's. The faster, the more. The speed can be changed from 30 to 200 km/h, and there is a switch\r\n- With a knife, a machete, a hammer or another one-handed tool in your hand, you strike whoever lies on the ground instead of stomping on them. There is a switch for this as well\r\n- Stabs into somebody already dead open the belly, too\r\n- Some people never got any wounds, whatever hit them. They get them now\r\n\r\n**Installation:**…"
+      }
+    }
+  ]
+}

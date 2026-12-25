@@ -307,6 +307,50 @@
       "changelog": {
         "en": "### New: needs\n\n- **Food, sleep, hygiene and fun.** Jason and Lucia each have four needs that fall slowly while you play them. What's at home fills them up: the fridge and the stove, a bed, a shower or a bath, a workout, a seat, your pets. The prompt shows where you stand, like \"Fridge (Food 15%)\".\n- **No punishment.** Nothing bad happens when a need runs low; you get a message now and then. Keep all four up and you feel great: deliveries for your businesses pay 10% more.\n- **Turn it off** with one button on the first page of the Real Estate app.\n\n### New: house parties\n\n- **Throw a party** from an owned home's page while you're in it, for $250. Up to five guests come in, find a place in the"
       }
+    },
+    {
+      "version": "1.21",
+      "released": "2026-12-25",
+      "asset": {
+        "url": "https://github.com/pictoe/vice-living/releases/download/v1.21/ViceLiving.zip",
+        "sha256": "45a115cfc8a5ef2c41d99f03b93acfba7a0bb0b401a544adfd70d4c84cee29a8",
+        "size": 236964267
+      },
+      "builds": {
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "mods/ViceLiving.asi",
+          "to": "{mods}/"
+        },
+        {
+          "from": "mods/ViceLiving/**",
+          "to": "{mods}/ViceLiving/",
+          "web": true
+        },
+        {
+          "from": "mods/ViceLiving/phone/ViceLivingPhone.exe",
+          "to": "{mods}/ViceLiving/phone/",
+          "program": true
+        },
+        {
+          "from": "plugins/ViceLivingLink.asi",
+          "to": "{exe}/plugins/"
+        },
+        {
+          "from": "scripts/vice_living_phone.luau",
+          "to": "{exe}/scripts/"
+        },
+        {
+          "from": "scripts/vl_map_homes.png",
+          "to": "{exe}/scripts/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "### New: Originals, clothes no store has\n\n- **Nine pieces to start with** in the Boutique, five for Jason and four for Lucia: varsity jackets, high tops, a polo, jeans and a tee. They are items of their own: nothing in the game is replaced to get them. Buy them on the phone, put them on and take them off there or at home. They stay on when you load, switch characters or reload the mod.\n- **Make your own clothes.** Drop a folder with a small text file and your PNG pictures into `ViceLiving\\clothes` and the piece is in the shop. MAKE-YOUR-OWN-CLOTHES.md shows how.\n- **A fitting room.** \"Try It On\" puts a piece on you right where you stand: left and right for the next one, up and down for anoth"
+      }
     }
   ]
 }

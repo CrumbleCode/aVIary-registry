@@ -21,7 +21,9 @@
     "en": "Play free roam. Ctrl+F7 switches between friendly and original speech. Replaces LoveNPC: remove LoveNPC.asi first.",
     "nl": "Speel in vrij spel. Ctrl+F7 wisselt tussen vriendelijke en originele spraak. Vervangt LoveNPC: verwijder eerst LoveNPC.asi."
   },
-  "images": [],
+  "images": [
+    "https://raw.githubusercontent.com/GrandBirdWatch/npc-insults-to-compliments/main/thankyou!.jpg"
+  ],
   "claims": {
     "files": [],
     "hotkeys": [
@@ -55,6 +57,28 @@
       "keep_on_update": [],
       "changelog": {
         "en": "**路人不骂你，改夸你**\n\n> **“好漂亮的车！你真有品味！”**\n>\n> ——刚被你从驾驶座上拽下来的车主\n\n自由活动时，路人和司机的骂声会换成同一声线的夸奖、道谢或表白。覆盖 402 条声线、677 类反应。任务和过场中暂停替换，NPC 的行为保持原样。\n\n下载 **[NPC-Insults-to-Compliments-0.2.1-Windows-x64.zip](https://github.com/GrandBirdWatch/npc-insults-to-compliments/releases/download/v0.2.1/NPC-Insults-to-Compliments-0.2.1-Windows-x64.zip)**，完整解压，退出游戏和 VODKA，运行 **Install NPC Insults to Compliments.cmd**。本版沿用 LoveNPC 0.2.0 的语音规则，安装器可备份并迁移旧版。手动安装时，请先移出 `LoveNPC.asi`。\n\n**Ctrl + F7** 切换友好语音和原声，**Ctrl + F8** 开关调试日志。\n\n## English\n\n> **“Nice car. You’ve got great taste.”**\n>\n> — The guy you just pulled out of it\n\nIn…"
+      }
+    },
+    {
+      "version": "0.2.4",
+      "released": "2026-12-25",
+      "asset": {
+        "url": "https://github.com/GrandBirdWatch/npc-insults-to-compliments/releases/download/v0.2.4/NPC-Insults-to-Compliments-0.2.4-Windows-x64.zip",
+        "sha256": "b3e724f10f51c49475967c9b5725f93ef254f22554ce8f21b5a0ef4fcc9c51f1",
+        "size": 278467
+      },
+      "builds": {
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "NPC-Insults-to-Compliments-0.2.4/plugins/NPCInsultsToCompliments.asi",
+          "to": "{exe}/plugins/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "# NPC Insults to Compliments v0.2.4\n\n- 路人和司机按当前操控角色选称呼。男角色可以听到 papi，女角色可以听到 mami，sweetie 男女通用。切换角色时自动更新，暂时无法识别时只选中性回复。\n- 402 条声线新增 314 条通用录音，共 2,735 条候选。每条声线都能避开最近 3 句，原有 677 类触发范围保持不变。\n- 保持游戏运行，解压 **NPC-Insults-to-Compliments-0.2.4-Windows-x64.zip**，运行 **Install NPC Insults to Compliments.cmd**。其他模组空闲时按 F4 → 扩展与自定义菜单 → 重新加载可用插件。查看 `vise.log` 中的 `0.2.4 ready` 与 `player=` 记录。\n\n## English\n\n- Pedestrians and drivers follow your current character. “Papi” is for men, “mami” is for women and “sweetie” works for both. Character switches update automatically. Only neutral replies play while the character is unavailable.\n- Added 314 neutral recordings for a total of 2,735 across 402 voices. Each voic"
       }
     }
   ]

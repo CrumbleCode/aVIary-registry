@@ -1,9 +1,9 @@
 {
   "schema": 1,
   "id": "superman",
-  "name": "Superman",
+  "name": "SuperGTA",
   "author": "iDannyMZ",
-  "homepage": "https://github.com/iDannyMZ/Superman-GTA6",
+  "homepage": "https://github.com/iDannyMZ/SuperGTA",
   "license": "None given",
   "kind": "mod",
   "category": [
@@ -15,8 +15,8 @@
   },
   "description": {},
   "how_to_use": {
-    "en": "Start the game: the menu opens by itself. Choose Powers to become Superman. Settings are in superman_settings.ini.",
-    "nl": "Start het spel: het menu opent vanzelf. Kies Powers om Superman te worden. Instellingen staan in superman_settings.ini."
+    "en": "The menu opens by itself the first time; after that press M (controller: RB + D-pad up). Choose Powers, or press P. Double-tap Space to take off. All keys can be changed in the menu.",
+    "nl": "Het menu opent de eerste keer vanzelf; daarna druk je op M (controller: RB + D-pad omhoog). Kies Powers of druk op P. Tik twee keer op spatie om op te stijgen. Alle toetsen kan je in het menu aanpassen."
   },
   "images": [
     "https://raw.githubusercontent.com/iDannyMZ/Superman-GTA6/main/screenshots/flying.png",
@@ -25,15 +25,15 @@
   ],
   "claims": {
     "files": [],
-    "hotkeys": []
+    "hotkeys": [
+      "M",
+      "P"
+    ]
   },
   "requires": [
     {
       "id": "vise",
-      "min": "0.9.5"
-    },
-    {
-      "id": "vicehook"
+      "min": "0.9.10"
     }
   ],
   "conflicts": [],
@@ -42,7 +42,7 @@
       "version": "1.0.2",
       "released": "2026-12-22",
       "asset": {
-        "url": "https://github.com/iDannyMZ/Superman-GTA6/releases/download/v1.0.2/SUPERMAN-v1.0.2-by-DannyMZ.zip",
+        "url": "https://github.com/iDannyMZ/SuperGTA/releases/download/v1.0.2/SUPERMAN-v1.0.2-by-DannyMZ.zip",
         "sha256": "2e9d20d8e705a8c7e507345284b0f0fa5cda9aceee4305cc2ea039f8ec1f7674",
         "size": 9284756
       },
@@ -71,7 +71,7 @@
       "version": "1.0.1",
       "released": "2026-12-22",
       "asset": {
-        "url": "https://github.com/iDannyMZ/Superman-GTA6/releases/download/v1.0.1/SUPERMAN-v1.0.1-by-DannyMZ.zip",
+        "url": "https://github.com/iDannyMZ/SuperGTA/releases/download/v1.0.1/SUPERMAN-v1.0.1-by-DannyMZ.zip",
         "sha256": "54f675f0c32d5dfe222cd8209fdacea06ee168f751ac28c6e7a5e2baaf9c0bc3",
         "size": 9283614
       },
@@ -100,7 +100,7 @@
       "version": "1.1.0",
       "released": "2026-12-24",
       "asset": {
-        "url": "https://github.com/iDannyMZ/Superman-GTA6/releases/download/v1.1.0/SUPERMAN-v1.1.0-by-DannyMZ.zip",
+        "url": "https://github.com/iDannyMZ/SuperGTA/releases/download/v1.1.0/SUPERMAN-v1.1.0-by-DannyMZ.zip",
         "sha256": "adb5a17cb8c303cd3dbad11d9cff2a3c276e0d8d73ca0968e4371ac763727d98",
         "size": 9643412
       },
@@ -123,6 +123,35 @@
       ],
       "changelog": {
         "en": "The biggest update so far. Flight, combat, the laser, the menu and the way the city reacts have all been rebuilt since 1.0.2.\r\n\r\n## New: cars, planes and helicopters\r\n\r\n- New car key (**5**, on a controller choose a button in the menu). Look at a car, plane or helicopter and press it.\r\n- Choose what it does under **Combat > On a car with a driver**:\r\n  - **Grab the driver**: he pulls the driver out and holds them by the neck\r\n  - **Rip the driver out**: the door comes off and the driver goes flying\r\n  - **Carry the driver gently**: he lifts them out alive, in both arms\r\n  - **Rip out and get in**: the driver flies out and you take the wheel\r\n  - **Get in**: straight into the driver's seat of"
+      }
+    },
+    {
+      "version": "1.2.0",
+      "released": "2026-12-25",
+      "asset": {
+        "url": "https://github.com/iDannyMZ/SuperGTA/releases/download/v1.2.0/SuperGTA-v1.2.0-by-DannyMZ.zip",
+        "sha256": "bddd4aba53263b5bdbef59e8053484d39c94d91d1bb38385a0cea502e7018470",
+        "size": 29482860
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "packages/**",
+          "to": "{exe}/packages/"
+        },
+        {
+          "from": "mods/**",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [
+        "{mods}/superman_settings.ini"
+      ],
+      "changelog": {
+        "en": "The mod has a new name: **SuperGTA** (it was \"Superman by DannyMZ\"). Same mod, same settings. This update makes it much easier to install, brings the whole police and the military after you, and smooths out flight, the laser and the punches.\r\n\r\n## New: one installer, and only VISE\r\n\r\n- **ViceHook is no longer needed.** Everything runs on VISE now.\r\n- Unpack the zip and double click **INSTALL.cmd**. It finds your game, installs VISE if you have none or an old one, takes the old version of this mod out, puts this one in and checks every file.\r\n- **REMOVE.cmd** takes the mod out again. Your…"
       }
     }
   ]

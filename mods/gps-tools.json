@@ -1,0 +1,78 @@
+{
+  "schema": 1,
+  "id": "gps-tools",
+  "name": "GPS Tools",
+  "author": "Broekmans",
+  "homepage": "https://github.com/Broekmans/GPS-Tools",
+  "license": "MIT",
+  "kind": "mod",
+  "category": [
+    "gameplay",
+    "vehicles"
+  ],
+  "summary": {
+    "en": "Trips with several stops, smoother routes and a route line on the road.",
+    "nl": "Ritten met meerdere stops, vloeiendere routes en een routelijn op de weg."
+  },
+  "description": {
+    "en": "Click on the map to plan a trip with up to 8 stops, save routes, and choose routes with fewer corners or more highway. Your route avoids the red search areas of the police. Only your own waypoint changes; missions keep the game's route.",
+    "nl": "Klik op de kaart om een rit met tot 8 stops te plannen, bewaar routes en kies routes met minder bochten of meer snelweg. Je route mijdt de rode zoekgebieden van de politie. Alleen je eigen bestemming verandert; missies houden de route van het spel."
+  },
+  "how_to_use": {
+    "en": "Set waypoints on the map; every next click adds a stop. F11 switches between GPS Tools and the game's own route.",
+    "nl": "Zet bestemmingen op de kaart; elke volgende klik voegt een stop toe. F11 wisselt tussen GPS Tools en de route van het spel."
+  },
+  "images": [
+    "https://raw.githubusercontent.com/Broekmans/GPS-Tools/main/docs/images/banner.jpg",
+    "https://raw.githubusercontent.com/Broekmans/GPS-Tools/main/docs/images/map.jpg",
+    "https://raw.githubusercontent.com/Broekmans/GPS-Tools/main/docs/images/drive.jpg",
+    "https://raw.githubusercontent.com/Broekmans/GPS-Tools/main/docs/images/compare.jpg"
+  ],
+  "claims": {
+    "files": [],
+    "hotkeys": [
+      "F11"
+    ]
+  },
+  "requires": [
+    {
+      "id": "vise",
+      "min": "0.9.8"
+    }
+  ],
+  "conflicts": [],
+  "versions": [
+    {
+      "version": "1.0.2",
+      "released": "2026-12-25",
+      "asset": {
+        "url": "https://github.com/Broekmans/GPS-Tools/releases/download/v1.0.2/GPS-Tools-1.0.2.zip",
+        "sha256": "51225ca560fb89ef6ab0d0dbba54f6f26d479f9383afdcbfae1444305697c758",
+        "size": 268761
+      },
+      "builds": {
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "plugins/GpsTools.asi",
+          "to": "{exe}/plugins/"
+        },
+        {
+          "from": "plugins/GpsTools.ini",
+          "to": "{exe}/plugins/"
+        },
+        {
+          "from": "scripts/gps_tools_ui.luau",
+          "to": "{exe}/scripts/"
+        }
+      ],
+      "keep_on_update": [
+        "{exe}/plugins/GpsTools.ini"
+      ],
+      "changelog": {
+        "en": "Your route now also goes round the red circle where the police search for you while you still have stars. Before, it only avoided the red area that stays after a chase.\n\n- If you are inside the circle yourself, the route keeps the part inside as short as it can.\n- The setting is the same: **Avoid red wanted areas**, on by default.\n\n**Updating:** you can keep your own `GpsTools.ini`. Your settings and saved routes stay as they are.\n\n**Install:** close the game, then copy the `plugins` and `scripts` folders from the zip into the launcher's version folder. Needs game build 1.0.2.1 and VISE…"
+      }
+    }
+  ]
+}

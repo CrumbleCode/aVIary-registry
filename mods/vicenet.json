@@ -21,7 +21,10 @@
     "en": "Start the game, open http://localhost:8080 for the setup, then press F3 in the game and type (or hold N to talk).",
     "nl": "Start het spel, open http://localhost:8080 om in te stellen en druk dan in het spel op F3 en typ (of hou N ingedrukt om te praten)."
   },
-  "images": [],
+  "images": [
+    "https://raw.githubusercontent.com/trevaun23/ViceNET/main/assets/cover.png",
+    "https://raw.githubusercontent.com/trevaun23/ViceNET/main/assets/companions.png"
+  ],
   "claims": {
     "files": [],
     "hotkeys": [
@@ -414,6 +417,38 @@
       "keep_on_update": [],
       "changelog": {
         "en": "## 2.2.32\n\n- Merged PR #103 (companion menu Give... / Take..., the bag on the player's back) with 2.2.31. The one clash: a companion let go while riding in your car still keeps their seat (2.2.28), and the bag they carry for you is now kept for them in either case.\n\n## 2.2.31\n\n- Merged PR #102 (companion menu: hand-overs in talk, held items, guns named) with 2.2.26-2.2.30; ViceNet's new walking code also keeps what's in a companion's hand.\n- Jobs: IntelEngine no longer rolls dice on top of its 40-minute gap (a 1-in-3 roll per try stretched it to hours), and the log now says why a job is held b"
+      }
+    },
+    {
+      "version": "2.2.40",
+      "released": "2026-12-25",
+      "asset": {
+        "url": "https://github.com/trevaun23/ViceNET/releases/download/2.2.40/ViceNet-2.2.40-vise.zip",
+        "sha256": "6695332b475684efa976dee17757b0856abaf41aa71aa52812dba9836ff550ce",
+        "size": 15324651
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "ViceNet-2.2.40-vise/bin/plugins/ViceNet.asi",
+          "to": "{exe}/plugins/"
+        },
+        {
+          "from": "ViceNet-2.2.40-vise/bin/plugins/ViceNet/**",
+          "to": "{exe}/plugins/ViceNet/",
+          "program": true
+        },
+        {
+          "from": "ViceNet-2.2.40-vise/bin/scripts/lib/vicenet_phone_screen.luau",
+          "to": "{exe}/scripts/lib/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "# ViceNet changelog\r\n\r\n## 2.2.40\r\n\r\n**Replies to you were held up for minutes (a 2.2.39 regression).** The \"ask you for help in person\" check added in 2.2.39 rebuilt the whole contact list from a copy of every person in your save, once per contact, for every rule of every action, for each person you spoke to. With a big save one reply took minutes: in the 2.2.39 log, \"hey\" to Enrique waited from 08:07:54 to 08:10:04, and \"hello\" to Rafael was never answered. It now checks only the person in front of you, and the person store is read in place. The same check on a test save of 1,500 people went…"
       }
     }
   ]

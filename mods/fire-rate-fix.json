@@ -55,6 +55,28 @@
       "changelog": {
         "en": "* Fixed: pistols no longer lose shots at low FPS when you click fast\r\n* Fixed: the mod now also works in slow motion"
       }
+    },
+    {
+      "version": "0.1.5",
+      "released": "2026-12-24",
+      "asset": {
+        "url": "https://github.com/kGierek/fire-rate-fix/releases/download/0.1.5/FireRateFix-0.1.5.zip",
+        "sha256": "730fc1d17b10e57f0e0c23ca9640a21bdbdb16c95864f4c2431f3f9730c15512",
+        "size": 438287
+      },
+      "builds": {
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "FireRateFix.asi",
+          "to": "{exe}/plugins/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "Your guns fire at their real speed at any FPS.\r\n\r\n## The bug\r\n\r\nEvery automatic gun has a fixed time between two shots. For the BZI Vatra it is 63.2 ms, which is 15.8 rounds a second. The game checks that timer only once per frame, so a gun can fire only on a frame.\r\n\r\nAt 20 FPS a frame takes 50 ms. After a shot, the Vatra is not ready on the next frame (50 ms) and fires on the one after it (100 ms), 36.8 ms late. The game even works out how late it was, but then throws that away and starts the timer from zero. So every shot is late again: always 100 ms instead of 63.2 ms, 10 rounds a second instead of 15.8.\r\n\r\nIt happens at every frame rate where the time between shots is not a whole number"
+      }
     }
   ]
 }

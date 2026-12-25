@@ -63,6 +63,30 @@
       "changelog": {
         "en": "First public release.\n\nRetrace records your route while you play story mode, draws it on the pause menu's map when you press a button, and replays it with a small figure: Jason in blue, Lucia in peach.\n\n**Controls, on the map:** Y (Triangle), or T on the keyboard, shows the route, plays it and pauses it. During the replay, hold Y to speed up, and hold X (Square), or G, to slow down.\n\n**Needs:** GTA VI 1.0.2.1 with VODKA, ViceHook 0.9.0, and VISE 0.9.5 or later.\n\n**Install:** with the game closed, copy the zip's `mods` and `plugins` folders next to `vodka.exe`. The [README](https://github.com/JGtm/Retrace#install) has one more line to add for the game's font.\n"
       }
+    },
+    {
+      "version": "0.10.2",
+      "released": "2026-12-25",
+      "asset": {
+        "url": "https://github.com/JGtm/Retrace/releases/download/v0.10.2/Retrace-0.10.2.zip",
+        "sha256": "ec8a335c35d971fcc5cecf03dadc3e7e77022a470728205f72e9549eb7767e4e",
+        "size": 435565
+      },
+      "builds": {},
+      "install": [
+        {
+          "from": "mods/Retrace.asi",
+          "to": "{mods}/"
+        },
+        {
+          "from": "plugins/RetraceMap.asi",
+          "to": "{exe}/plugins/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "Fixes the map with VODKA 0.9: with 0.10.1, the route was recorded but nothing showed on the map. If that was your case, your route is still there.\n\n- The map now finds the game wherever VODKA 0.9 puts it in memory. VODKA 0.8 works as before.\n- The route is read next to `Retrace.asi`, so it also shows when the recorder is in `plugins`.\n\n**Update:** with the game closed, copy the zip's `mods` and `plugins` folders next to `vodka.exe` and replace the files. Your route (`Retrace.trk`) is kept.\n\n**Needs:** GTA VI 1.0.2.1 with VODKA, ViceHook 0.9.0, and VISE 0.9.5 or later.\n\n**New here?** The [README](https://github.com/JGtm/Retrace#install) has the full install, with one more line to add for the "
+      }
     }
   ]
 }

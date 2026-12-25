@@ -110,6 +110,30 @@
       "changelog": {
         "en": "**If you use Vice Patch, please update:** Patchbay 0.69.0 pushed its \"Mods\" and \"Exit game\" out of the pause menu and left a second, dead \"Settings\" there.\n\n### Fixed\n\n- Patchbay, Mods and Exit game stand side by side in the pause menu\n- On a PlayStation controller the page for keys and buttons says `L1` in its last line too, not `LB`\n\n### New\n\n- **`Patchbay SETUP.cmd`** installs, updates and uninstalls the mod with a double click. By hand works as before\n\n### Install or update\n\nYou need GTA VI story mode, build 1.0.2.1, and [VISE](https://github.com/letilav0/VISE) 0.9.8 or later, installed and working.\n\n1. Download `Patchbay-0.69.1.zip` below and close the game.\n2. Right-click the zip, choo"
       }
+    },
+    {
+      "version": "0.69.0",
+      "released": "2026-12-24",
+      "asset": {
+        "url": "https://github.com/abyssalcurse/Patchbay/releases/download/v0.69.0/Patchbay-0.69.0.zip",
+        "sha256": "9b8229e1dc80671c04daf3af9995042496abb3c0c2d980786e6fff79c4a65271",
+        "size": 2935642
+      },
+      "builds": {},
+      "install": [
+        {
+          "from": "plugins/patchbay-panel.asi",
+          "to": "{exe}/plugins/"
+        },
+        {
+          "from": "scripts/**",
+          "to": "{exe}/scripts/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "A new phone app, PS5 and PS4 controllers, and your own keys and buttons.\n\n**Updating? Copy both folders, `scripts` and `plugins`, with the game closed.** Two files in `scripts\\lib` and the plugin are new, and the app has new controls.\n\n### New\n\n- **The app has a live radar.** It shows the cars and people around you, police and guards in red. Pick a hack, set how far it reaches, send it out and watch it spread through the street\n- **PS5 and PS4 controllers:** DualSense, DualSense Edge and DualShock 4, by cable or Bluetooth, sticks and triggers included. The screen shows their own signs and names\n- **Change any key or button** right in the pause menu: pick Patchbay there. The same page is in t"
+      }
     }
   ]
 }

@@ -18,7 +18,9 @@
     "en": "Start Discord, then the game. Settings are in the VISE menu and in plugins/discord-rpc.ini.",
     "nl": "Start Discord en daarna het spel. Instellingen staan in het VISE-menu en in plugins/discord-rpc.ini."
   },
-  "images": [],
+  "images": [
+    "https://git.gtahub.st/inerthel-agi/gtavi-discord-rpc/raw/branch/main/docs/readme-banner.jpg"
+  ],
   "claims": {
     "files": [],
     "hotkeys": []
@@ -55,6 +57,32 @@
       ],
       "changelog": {
         "en": "Discord Rich Presence for GTA VI `1.0.2.1` (VISE `0.9.7` / VODKA).\r\n\r\n- **Install**: extract `discord-rpc.zip` into the VODKA folder, then start the game.\r\n- **Settings**: `F4` > Extensions & Custom Menus > Discord Rich Presence, or `DiscordRPC-Settings.cmd` outside the game.\r\n- **Update**: skip `plugins\\discord-rpc.ini` when extracting, or it replaces your settings."
+      }
+    },
+    {
+      "version": "1.3.0",
+      "released": "2026-12-25",
+      "asset": {
+        "url": "https://git.gtahub.st/inerthel-agi/gtavi-discord-rpc/releases/download/v1.3.0/discord-rpc.zip",
+        "sha256": "649e75e2af6e20665f8334d16c7a59816ee921e18a6921e5af347329dfd1c25b",
+        "size": 1566589
+      },
+      "builds": {},
+      "install": [
+        {
+          "from": "plugins/**",
+          "to": "{exe}/plugins/"
+        },
+        {
+          "from": "scripts/**",
+          "to": "{exe}/scripts/"
+        }
+      ],
+      "keep_on_update": [
+        "{exe}/plugins/discord-rpc.ini"
+      ],
+      "changelog": {
+        "en": "Discord Rich Presence for GTA VI `1.0.2.1`, for any launcher that loads VISE `0.9.7` or later: VODKA, Vodka Continued, TEQUILA, Larp More Better and others. Tested in the game with VODKA and Vodka Continued.\r\n\r\n**New**\r\n- **Character played**: Discord shows the name and icon of the character you play, including with a swap mod such as Protagonist Swap. 64 story characters are recognised: Nicole, Mandy, Cal, Brian, Raul, Boobie Ike, Bae-Luxe, Roxy...\r\n- **Two Discord accounts**: run Discord and Discord Canary at the same time, and both accounts show the status.\r\n- **Account switch**: the status follows when you change accounts in Discord.\r\n- The character icon is now on by default.\r\n\r\n**Fixed"
       }
     }
   ]

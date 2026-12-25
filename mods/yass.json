@@ -1,0 +1,65 @@
+{
+  "schema": 1,
+  "id": "yass",
+  "name": "YASS: Yet Another Simple Speedo",
+  "author": "Vinxai",
+  "homepage": "https://github.com/Vinxai/YetAnotherSimpleSpeedo",
+  "license": "MIT",
+  "kind": "mod",
+  "category": [
+    "vehicles"
+  ],
+  "summary": {
+    "en": "A clean speedometer with revs, gear, fuel and warning lamps.",
+    "nl": "Een strakke snelheidsmeter met toeren, versnelling, brandstof en waarschuwingslampjes."
+  },
+  "description": {
+    "en": "Sits at the bottom right and moves aside when the game needs the space. Shows fuel or battery, nitrous, lights, indicators, engine damage and wheel slip, and fits boats and aircraft. Two styles, and almost every part can be switched off.",
+    "nl": "Staat rechtsonder en schuift opzij als het spel de plek nodig heeft. Toont brandstof of batterij, nitro, lichten, richtingaanwijzers, motorschade en wielslip, en past zich aan voor boten en vliegtuigen. Twee stijlen, en bijna elk onderdeel kan uit."
+  },
+  "how_to_use": {
+    "en": "Get in a vehicle. Change the style and the parts in the VISE menu.",
+    "nl": "Stap in een voertuig. De stijl en de onderdelen pas je aan in het VISE-menu."
+  },
+  "images": [
+    "https://raw.githubusercontent.com/Vinxai/YetAnotherSimpleSpeedo/main/docs/images/driving.png",
+    "https://raw.githubusercontent.com/Vinxai/YetAnotherSimpleSpeedo/main/docs/images/electric.png",
+    "https://raw.githubusercontent.com/Vinxai/YetAnotherSimpleSpeedo/main/docs/images/boat.png",
+    "https://raw.githubusercontent.com/Vinxai/YetAnotherSimpleSpeedo/main/docs/images/menu.png"
+  ],
+  "claims": {
+    "files": [],
+    "hotkeys": []
+  },
+  "requires": [
+    {
+      "id": "vise",
+      "min": "0.9.0"
+    }
+  ],
+  "conflicts": [],
+  "versions": [
+    {
+      "version": "5.1.3",
+      "released": "2026-12-25",
+      "asset": {
+        "url": "https://github.com/Vinxai/YetAnotherSimpleSpeedo/releases/download/v5.1.3/YASS-5.1.3.zip",
+        "sha256": "2bb0f7b069fd6fcdf07cc27ea5f5dddff304d6b21ab9ec476800bb61d31433a4",
+        "size": 314911
+      },
+      "builds": {
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "plugins/yass.asi",
+          "to": "{exe}/plugins/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "## Fixed\n\n- **The engine light goes off after a repair at a gas station.** A gas station leaves some damage, which the game counts as fine, but the light stayed yellow. It now turns yellow and red at the same damage as the game's own messages.\n\nNothing else changed.\n\n## Install or update\n\nNeeds game build 1.0.2.1 and VISE 0.9.0 or newer. Close the game, then copy the `plugins` folder from the zip into the folder where VISE is installed. Your settings are kept."
+      }
+    }
+  ]
+}

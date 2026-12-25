@@ -1,0 +1,70 @@
+{
+  "schema": 1,
+  "id": "police-ecology-optimize",
+  "name": "Police Ecology Optimize",
+  "author": "Frost-Flash",
+  "homepage": "https://github.com/Frost-Flash/PoliceEcologyOptimize",
+  "license": "MIT",
+  "kind": "mod",
+  "category": [
+    "gameplay"
+  ],
+  "summary": {
+    "en": "Police that respond to crimes of other people, chase them and arrest them.",
+    "nl": "Politie die reageert op misdaden van anderen, hen achtervolgt en arresteert."
+  },
+  "description": {
+    "en": "People report gunfire, fights and carjackings by others. Chases grow from 1 to 5 stars, unarmed suspects are cuffed and driven off, and a VCPD app on your phone sends police to a place. Steps back during missions and cutscenes. Five plugins, each with its own settings file.",
+    "nl": "Mensen melden schietpartijen, gevechten en autodiefstallen van anderen. Achtervolgingen groeien van 1 tot 5 sterren, ongewapende verdachten worden geboeid en weggereden, en een VCPD-app op je telefoon stuurt politie naar een plek. Staat stil tijdens missies en tussenfilmpjes. Vijf plugins, elk met een eigen instellingenbestand."
+  },
+  "how_to_use": {
+    "en": "Play free roam. Open the VCPD app on the in-game phone to call police. Settings are in the .ini files in the plugins folder.",
+    "nl": "Speel in vrij spel. Open de VCPD-app op de telefoon in het spel om politie te sturen. Instellingen staan in de .ini-bestanden in de map plugins."
+  },
+  "images": [
+    "https://raw.githubusercontent.com/Frost-Flash/PoliceEcologyOptimize/main/png/NPC%20arrest.jpg",
+    "https://raw.githubusercontent.com/Frost-Flash/PoliceEcologyOptimize/main/png/NPC%20chasing.jpg",
+    "https://raw.githubusercontent.com/Frost-Flash/PoliceEcologyOptimize/main/png/NPC%20wanted%20star%20and%20circle.jpg"
+  ],
+  "claims": {
+    "files": [],
+    "hotkeys": []
+  },
+  "requires": [
+    {
+      "id": "vise",
+      "min": "0.9.5"
+    }
+  ],
+  "conflicts": [],
+  "versions": [
+    {
+      "version": "1.54",
+      "released": "2026-12-25",
+      "asset": {
+        "url": "https://github.com/Frost-Flash/PoliceEcologyOptimize/releases/download/1.54/PEO1.54_VISE.Ver.zip",
+        "sha256": "05af8598d8026ecec97b3b6e5d357a364a6d6ad8f135431bb7f6dc1e292e8e1b",
+        "size": 2610821
+      },
+      "builds": {
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "PEO1.54_VISE.Ver/放入VODKA根目录/plugins/**",
+          "to": "{exe}/plugins/"
+        }
+      ],
+      "keep_on_update": [
+        "{exe}/plugins/ArrestNPC.ini",
+        "{exe}/plugins/callVCPD.ini",
+        "{exe}/plugins/NpcCrimeReport.ini",
+        "{exe}/plugins/PoliceAiFix.ini",
+        "{exe}/plugins/PursuitDispatch.ini"
+      ],
+      "changelog": {
+        "en": "1.添加ENG翻译\r\n2.bug修复与优化"
+      }
+    }
+  ]
+}

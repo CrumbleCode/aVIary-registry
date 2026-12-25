@@ -610,6 +610,34 @@
       "changelog": {
         "en": "## Your look stays on, and many repairs\n\n**Download [ModmeeCharacterEditor-0.42.7-Universal.zip](https://github.com/Modmee/modmee-character-editor/releases/download/v0.42.7/ModmeeCharacterEditor-0.42.7-Universal.zip). That is the mod, and all you need.** The other file on this page, `Optional-Modmee-character-tools-0.42.7.zip`, is an extra for importing whole characters. It does not contain the mod.\n\n0.42.7 repairs many of the things you reported. What we saw right in the game is on, and so are smaller repairs that we could only test without the game. Ten changes that touch your clothes, your "
       }
+    },
+    {
+      "version": "0.42.9",
+      "released": "2026-12-25",
+      "asset": {
+        "url": "https://github.com/Modmee/modmee-character-editor/releases/download/v0.42.9/ModmeeCharacterEditor-0.42.9-Universal.zip",
+        "sha256": "dd6764f0f4148251affe0bf8245923e4a545bc8cbbbbcb4ee457eb58ed65b4de",
+        "size": 5718117
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "payload/editor/plugins/**",
+          "to": "{exe}/plugins/"
+        },
+        {
+          "from": "payload/editor/plugins/modmee_core/modmee_garment.exe",
+          "to": "{exe}/plugins/modmee_core/",
+          "program": true
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "## Guns in the hands of imported characters\n\n**Download [ModmeeCharacterEditor-0.42.9-Universal.zip](https://github.com/Modmee/modmee-character-editor/releases/download/v0.42.9/ModmeeCharacterEditor-0.42.9-Universal.zip). That is the mod, and all you need.** The other file on this page, `Optional-Modmee-character-tools-0.42.9.zip`, is an extra for importing whole characters. It does not contain the mod.\n\n0.42.9 is a small release, most of all for people who play as a character they imported themselves. Everything new in it is on.\n\n### What you notice first\n\n- **Guns in the hand.** When you played as an imported character, the gun in its hand could not be seen, nor the one on its back. Now bo"
+      }
     }
   ]
 }

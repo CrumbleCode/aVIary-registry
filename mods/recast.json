@@ -64,6 +64,32 @@
       "changelog": {
         "en": "Play the GTA VI story as any of its characters: 84 women for Lucia's place and 224 men for Jason's. Each one is picked in the mod's menu and dressed for each scene.\n\n## Read this first\n\n> [!WARNING]\n> **DO NOT USE MANDY'S RELOVE AND RECAST TOGETHER. USE ONLY ONE. REMOVE THE FILES OF MANDY'S RELOVE BEFORE YOU INSTALL RECAST.**\n\n**Many of its functions have not been tested on most of the characters**. Some may look wrong, and the game may crash. **Back up your saves before you try it.**\n\nIf something fails, please open an issue here with the character's name, what you were doing, a screenshot…"
       }
+    },
+    {
+      "version": "1.0.0",
+      "released": "2026-12-23",
+      "asset": {
+        "url": "https://github.com/Chaneklaus/ReCast/releases/download/v1.0.0/ReCast-1.0.0.zip",
+        "sha256": "f6189e769a924b78e279456e8a72be607db64fe971daafc0afc2965533056b22",
+        "size": 26431120
+      },
+      "builds": {
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "plugins/recast.asi",
+          "to": "{exe}/plugins/"
+        },
+        {
+          "from": "scripts/**",
+          "to": "{exe}/scripts/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "Play the GTA VI story as any of its characters: 84 women for Lucia's place and 224 men for Jason's. Each one is picked in the mod's menu and dressed for each scene.\n\n## Read this first\n\n> [!WARNING]\n> **DO NOT USE MANDY'S RELOVE AND RECAST TOGETHER. USE ONLY ONE. REMOVE THE FILES OF MANDY'S RELOVE BEFORE YOU INSTALL RECAST.**\n\nThis is the first public version, and **many of its functions have not been tested on most of the characters**. Some may look wrong, and the game may crash. **Back up your saves before you try it.**\n\nIf something fails, please open an issue here with the character's name, what you were doing, a screenshot and the file `protagonist-swap.log`, which is in the `plugins` f"
+      }
     }
   ]
 }

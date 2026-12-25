@@ -22,7 +22,11 @@
     "en": "Press F6 (controller: hold both stick clicks) and pick a mod.",
     "nl": "Druk op F6 (controller: hou beide sticks ingeklikt) en kies een mod."
   },
-  "images": [],
+  "images": [
+    "https://raw.githubusercontent.com/nfmous/OneBind/main/docs/images/1-open-the-list.png",
+    "https://raw.githubusercontent.com/nfmous/OneBind/main/docs/images/2-pick-a-mod.png",
+    "https://raw.githubusercontent.com/nfmous/OneBind/main/docs/images/3-back-to-the-list.png"
+  ],
   "claims": {
     "files": [],
     "hotkeys": [
@@ -61,6 +65,32 @@
       "keep_on_update": [],
       "changelog": {
         "en": "**One key for every mod menu.** Press F6 and OneBind lists every installed VISE mod that has a menu of its own. Pick one and it opens. Back out of it and the list is there again, ready for the next one.\n\n- Finds mods by itself. They need no support for OneBind, and no mod file is changed.\n- The list works with keyboard, mouse or controller (hold both stick clicks to open it).\n- Once a mod's menu is open, every key except F6 goes to that mod.\n\n### Install\n\n1. Close the game.\n2. Open the `bin` folder that has `vise_core.dll` in it.\n3. Copy the `plugins` and `scripts` folders from…"
+      }
+    },
+    {
+      "version": "1.1.1",
+      "released": "2026-12-25",
+      "asset": {
+        "url": "https://github.com/nfmous/OneBind/releases/download/v1.1.1/OneBind1.1.1.zip",
+        "sha256": "fa4a837d440ea695f56bc1c02449487a43f86935d1d547eced793bbe5c4a8aa6",
+        "size": 710639
+      },
+      "builds": {
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "plugins/**",
+          "to": "{exe}/plugins/"
+        },
+        {
+          "from": "scripts/**",
+          "to": "{exe}/scripts/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "### New\n\n- **Customize menu.** Press C in the list, or pick **Customize** at the bottom of it. Changes show at once: nine fonts, font size, file names and letter icons on or off, eight themes or your own colors, panel opacity and round corners.\n- **Update check.** When the game starts, OneBind looks on GitHub for a newer version. If there is one, a message at the right of the screen says so for about ten seconds. Nothing is downloaded, and you can turn it off in Customize.\n\n### Update from 1.0\n\n1. Close the game.\n2. Open the `bin` folder that has `vise_core.dll` in it.\n3. Copy the `plugins` and `scripts` folders from `OneBind1.1.1.zip` into it and replace the old files.\n\nYour settings are ke"
       }
     }
   ]

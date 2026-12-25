@@ -1,0 +1,62 @@
+{
+  "schema": 1,
+  "id": "barber-unlocked",
+  "name": "Barber Unlocked",
+  "author": "berkeflz-real",
+  "homepage": "https://github.com/berkeflz-real/barber-unlocked",
+  "license": "GPL-3.0",
+  "kind": "mod",
+  "category": [
+    "characters"
+  ],
+  "summary": {
+    "en": "Every barber sells every style, and Jason can be clean-shaven.",
+    "nl": "Elke kapper verkoopt elke stijl, en Jason kan gladgeschoren zijn."
+  },
+  "description": {
+    "en": "All barbers sell all of Jason's or Lucia's styles and make-up, and nail salons sell every nail style. The Smart Stubble tile becomes Shaves and takes Jason's beard off. Changes the same shop code as ExtendedShops: use only one of the two.",
+    "nl": "Alle kappers verkopen alle stijlen en make-up van Jason of Lucia, en nagelsalons verkopen elke nagelstijl. De tegel Smart Stubble wordt Shaves en haalt Jasons baard weg. Verandert dezelfde winkelcode als ExtendedShops: gebruik er maar één van de twee."
+  },
+  "how_to_use": {
+    "en": "Visit a barber or nail salon. For a clean shave choose the Smart Stubble tile on the Standard tab of the beard menu.",
+    "nl": "Ga naar een kapper of nagelsalon. Kies voor een gladde scheerbeurt de tegel Smart Stubble op het tabblad Standard van het baardmenu."
+  },
+  "images": [],
+  "claims": {
+    "files": [],
+    "hotkeys": []
+  },
+  "requires": [
+    {
+      "id": "vise",
+      "min": "0.9.8"
+    }
+  ],
+  "conflicts": [
+    "extendedshops"
+  ],
+  "versions": [
+    {
+      "version": "1.0.0",
+      "released": "2026-12-25",
+      "asset": {
+        "url": "https://github.com/berkeflz-real/barber-unlocked/releases/download/v1.0.0/Barber-Unlocked-1.0.0.zip",
+        "sha256": "db6981f325a402ae32ddc1e3dd281b13fbb8eac1ed4e1f46e62da2b8570d07ad",
+        "size": 60409
+      },
+      "builds": {
+        "victory-bogdy": "untested"
+      },
+      "install": [
+        {
+          "from": "plugins/barber_unlocked.asi",
+          "to": "{exe}/plugins/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "First release.\r\n\r\n- Every barber sells every style: signature styles, hair colors and Lucia's make-up included.\r\n- Every nail salon sells all the nail styles that nail salons have.\r\n- Jason can be clean-shaven: in the barber's beard menu, on the **Standard** tab, *Smart Stubble* becomes **Shaves**.\r\n\r\n**Install:** close the game and copy `plugins/barber_unlocked.asi` from the zip into VISE's `plugins` folder.\r\n\r\n**Needs:** GTA VI 1.0.2.1 (Xbox Series build) and VISE. Tested with VISE 0.9.8 on VIctory Bogdy 3.1.0. Do not use it together with ExtendedShops.\r\n\r\nBuilt on ExtendedShops 1.1.2 by…"
+      }
+    }
+  ]
+}

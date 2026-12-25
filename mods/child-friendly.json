@@ -64,6 +64,70 @@
       "changelog": {
         "en": "> ## ⚠️ Read this first\r\n>\r\n> **This version has not been tested in the game yet.** The switches for Snapmatic, the radio and weapons have only been checked outside the game. [0.5.0](https://git.gtahub.st/AllTooSloppy/child-friendly-mod/releases/tag/v0.5.0) is the last version that was tried in the game.\r\n>\r\n> **The mod is fresh and experimental, and it needs testing.**\r\n>\r\n> - **Ideally, only play it on a save with 100% completion.** It switches the missions off, so you can't progress the story with it.\r\n> - **Use a copy of your save, never your only one.** Drug items can disappear from a…"
       }
+    },
+    {
+      "version": "0.7.0",
+      "released": "2026-12-25",
+      "asset": {
+        "url": "https://git.gtahub.st/AllTooSloppy/child-friendly-mod/releases/download/v0.7.0/ChildFriendlyMod-0.7.0.zip",
+        "sha256": "c2acf56f37eb8a8dfbfe42722644be8d1bae7eadacb7aaeed09a9ffcf4a4d1fc",
+        "size": 82218
+      },
+      "builds": {
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "plugins/ChildFriendly.asi",
+          "to": "{exe}/plugins/"
+        },
+        {
+          "from": "plugins/ChildFriendly.ini",
+          "to": "{exe}/plugins/"
+        },
+        {
+          "from": "scripts/child_friendly.luau",
+          "to": "{exe}/scripts/"
+        }
+      ],
+      "keep_on_update": [
+        "{exe}/plugins/ChildFriendly.ini"
+      ],
+      "changelog": {
+        "en": "> ## ⚠️ Read this first\r\n>\r\n> **This version has not been tested in the game yet.** The switches for the radio and weapons have only been checked outside the game. [0.5.0](https://git.gtahub.st/AllTooSloppy/child-friendly-mod/releases/tag/v0.5.0) is the last version that was tried in the game.\r\n>\r\n> **The mod is fresh and experimental, and it needs testing.**\r\n>\r\n> - **Ideally, only play it on a save with 100% completion.** It switches the missions off, so you can't progress the story with it.\r\n> - **Use a copy of your save, never your only one.** Drug items can disappear from a save for good.\r\n> - **Something unsuitable can still slip through.** Play it yourself before you hand over the con"
+      }
+    },
+    {
+      "version": "0.6.0",
+      "released": "2026-12-25",
+      "asset": {
+        "url": "https://git.gtahub.st/AllTooSloppy/child-friendly-mod/releases/download/v0.6.0/ChildFriendlyMod-0.6.0.zip",
+        "sha256": "1ef500040a0b583199f7e55e4156a83e378c28a6ffbf0a1979e46249f795e084",
+        "size": 81817
+      },
+      "builds": {
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "plugins/ChildFriendly.asi",
+          "to": "{exe}/plugins/"
+        },
+        {
+          "from": "plugins/ChildFriendly.ini",
+          "to": "{exe}/plugins/"
+        },
+        {
+          "from": "scripts/child_friendly.luau",
+          "to": "{exe}/scripts/"
+        }
+      ],
+      "keep_on_update": [
+        "{exe}/plugins/ChildFriendly.ini"
+      ],
+      "changelog": {
+        "en": "> ## ⚠️ Read this first\r\n>\r\n> **This version has not been tested in the game yet.** The new switch has only been checked outside the game. [0.5.0](https://git.gtahub.st/AllTooSloppy/child-friendly-mod/releases/tag/v0.5.0) is the last version that was tried in the game.\r\n>\r\n> **The mod is fresh and experimental, and it needs testing.**\r\n>\r\n> - **Ideally, only play it on a save with 100% completion.** It switches the missions off, so you can't progress the story with it.\r\n> - **Use a copy of your save, never your only one.** Drug items can disappear from a save for good.\r\n> - **Something unsuitable can still slip through.** Play it yourself before you hand over the controller.\r\n\r\n**New: switch"
+      }
     }
   ]
 }
