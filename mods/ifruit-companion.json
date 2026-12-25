@@ -79,6 +79,28 @@
       "changelog": {
         "en": "Unified iFruit Companion release for stock Vodka with matching relay and Android installer."
       }
+    },
+    {
+      "version": "0.5.2",
+      "released": "2026-12-25",
+      "asset": {
+        "url": "https://github.com/iggut/gta6-ifruit-companion/releases/download/v0.5.2/ifruit-companion-vodka-vise.zip",
+        "sha256": "e289ae65fb19216f270182a72aa89fe810d5a4df7c2c0e4f226b81c4f36089b1",
+        "size": 4541744
+      },
+      "builds": {
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "plugins/ifruit-companion.asi",
+          "to": "{exe}/plugins/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "Fix scrolling when dragging or flicking a list and show VISE phone app menus on Android and in the browser."
+      }
     }
   ]
 }
