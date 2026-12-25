@@ -1,0 +1,70 @@
+{
+  "schema": 1,
+  "id": "vice-wheelie",
+  "name": "Vice Wheelie",
+  "author": "Claus-GS",
+  "homepage": "https://github.com/Claus-GS/ViceWheelie",
+  "license": "MIT",
+  "kind": "mod",
+  "category": [
+    "vehicles"
+  ],
+  "summary": {
+    "en": "Balance wheelies and stoppies, bunny hop and kickstart on bikes and quads.",
+    "nl": "Balanceer wheelies en stoppies, doe een bunny hop en kickstart op motoren en quads."
+  },
+  "description": {
+    "en": "A dial beside the bike shows a needle and a green spot: keep the wheelie at the angle it asks with throttle, brake and stick, through the game's own physics. It gets harder the longer it lasts. Works with Vice Shift.",
+    "nl": "Een meter naast de motor toont een naald en een groene zone: hou de wheelie op de juiste hoek met gas, rem en stick, via de eigen fysica van het spel. Hoe langer, hoe moeilijker. Werkt samen met Vice Shift."
+  },
+  "how_to_use": {
+    "en": "On a bike, lift the front wheel and keep the needle on the green spot. Keyboard: Z and T lean the rider, B hops. Menu: F11 (controller: hold R1 and D-pad down). A DualSense under VODKA needs VODKA's PlayStation controller input set to SDL.",
+    "nl": "Til op een motor het voorwiel op en hou de naald op de groene zone. Toetsenbord: Z en T laten de rijder leunen, B springt. Menu: F11 (controller: hou R1 in en D-pad omlaag). Een DualSense onder VODKA vraagt VODKA's PlayStation-controllerinvoer op SDL."
+  },
+  "images": [],
+  "claims": {
+    "files": [],
+    "hotkeys": [
+      "F11",
+      "Z",
+      "T",
+      "B"
+    ]
+  },
+  "requires": [
+    {
+      "id": "vicehook",
+      "min": "0.24.0"
+    }
+  ],
+  "conflicts": [],
+  "versions": [
+    {
+      "version": "1.5.2",
+      "released": "2026-12-24",
+      "asset": {
+        "url": "https://github.com/Claus-GS/ViceWheelie/releases/download/v1.5.2/ViceWheelie-1.5.2.zip",
+        "sha256": "09c5fc28429882cbd22f1347ffbd24d6a6e49e5d95c89d70450f4591a152203e",
+        "size": 81808
+      },
+      "builds": {
+        "vodka": "untested",
+        "larpcity": "untested"
+      },
+      "install": [
+        {
+          "from": "asi/ViceWheelie.asi",
+          "to": "{mods}/"
+        },
+        {
+          "from": "scripts/vice-wheelie/**",
+          "to": "{mods}/scripts/vice-wheelie/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "- Before its kick a bike can be walked backwards: hold the brake (or its key) and the rider pushes it back with his feet,\n  the game's own way. Let go and the engine is off as before, and no kick is spent. It used to be stuck where it was,\n  after a fall for one, until it was kicked over. (1.5.1, never out, pushed the bike itself: the brake held it.)\n\n\n**Install:** close the game, then `install.bat -Mod ViceWheelie-1.5.2.zip` from ViceHook's folder.\nOr by hand: `asi\\ViceWheelie.asi` and `scripts\\vice-wheelie` into the mods folder (the one\nwith `ViceHook.dll`). Needs ViceHook 0.24.0 or newer…"
+      }
+    }
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "schema": 1,
+  "id": "npc-insults-to-compliments",
+  "name": "NPC Insults to Compliments",
+  "author": "GrandBirdWatch",
+  "homepage": "https://github.com/GrandBirdWatch/npc-insults-to-compliments",
+  "license": "GPL-3.0",
+  "kind": "mod",
+  "category": [
+    "gameplay"
+  ],
+  "summary": {
+    "en": "People in the street pay you compliments instead of insults.",
+    "nl": "Mensen op straat geven je complimenten in plaats van beledigingen."
+  },
+  "description": {
+    "en": "Insults and road rage from people in the street become compliments, thanks and the odd declaration of love. Everyday greetings stay as they are. Some lines still play unchanged.",
+    "nl": "Beledigingen en verkeersagressie van voorbijgangers worden complimenten, bedankjes en af en toe een liefdesverklaring. Gewone begroetingen blijven zoals ze zijn. Sommige zinnen klinken nog onveranderd."
+  },
+  "how_to_use": {
+    "en": "Play free roam. Ctrl+F7 switches between friendly and original speech. Replaces LoveNPC: remove LoveNPC.asi first.",
+    "nl": "Speel in vrij spel. Ctrl+F7 wisselt tussen vriendelijke en originele spraak. Vervangt LoveNPC: verwijder eerst LoveNPC.asi."
+  },
+  "images": [],
+  "claims": {
+    "files": [],
+    "hotkeys": [
+      "Ctrl+F7"
+    ]
+  },
+  "requires": [
+    {
+      "id": "vise"
+    }
+  ],
+  "conflicts": [],
+  "versions": [
+    {
+      "version": "0.2.1",
+      "released": "2026-12-25",
+      "asset": {
+        "url": "https://github.com/GrandBirdWatch/npc-insults-to-compliments/releases/download/v0.2.1/NPC-Insults-to-Compliments-0.2.1-Windows-x64.zip",
+        "sha256": "b1cbba65b7508d5c67e859bd39261f38918d1d33f17ba3a1e901b8dc48e83473",
+        "size": 265246
+      },
+      "builds": {
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "NPC-Insults-to-Compliments-0.2.1/plugins/NPCInsultsToCompliments.asi",
+          "to": "{exe}/plugins/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "**路人不骂你，改夸你**\n\n> **“好漂亮的车！你真有品味！”**\n>\n> ——刚被你从驾驶座上拽下来的车主\n\n自由活动时，路人和司机的骂声会换成同一声线的夸奖、道谢或表白。覆盖 402 条声线、677 类反应。任务和过场中暂停替换，NPC 的行为保持原样。\n\n下载 **[NPC-Insults-to-Compliments-0.2.1-Windows-x64.zip](https://github.com/GrandBirdWatch/npc-insults-to-compliments/releases/download/v0.2.1/NPC-Insults-to-Compliments-0.2.1-Windows-x64.zip)**，完整解压，退出游戏和 VODKA，运行 **Install NPC Insults to Compliments.cmd**。本版沿用 LoveNPC 0.2.0 的语音规则，安装器可备份并迁移旧版。手动安装时，请先移出 `LoveNPC.asi`。\n\n**Ctrl + F7** 切换友好语音和原声，**Ctrl + F8** 开关调试日志。\n\n## English\n\n> **“Nice car. You’ve got great taste.”**\n>\n> — The guy you just pulled out of it\n\nIn…"
+      }
+    }
+  ]
+}

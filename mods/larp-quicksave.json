@@ -1,0 +1,66 @@
+{
+  "schema": 1,
+  "id": "larp-quicksave",
+  "name": "Quicksave",
+  "author": "SavageCore",
+  "homepage": "https://github.com/SavageCore/larp-quicksave",
+  "license": "GPL-3.0",
+  "kind": "mod",
+  "category": [
+    "tools"
+  ],
+  "summary": {
+    "en": "F5 quick save and F6 quick load, without the pause menu.",
+    "nl": "F5 om snel op te slaan en F6 om snel te laden, zonder pauzemenu."
+  },
+  "description": {
+    "en": "A small native mod for larp-based runners. F5 saves into the current slot and F6 loads it back, with the game's own messages. Keys can be changed in quicksave.ini.",
+    "nl": "Een kleine native mod voor runners op basis van larp. F5 slaat op in de huidige slot en F6 laadt die terug, met de eigen meldingen van het spel. De toetsen pas je aan in quicksave.ini."
+  },
+  "how_to_use": {
+    "en": "In story mode press F5 to save and F6 to load. Messages show as the game's own notices; problems go to mods\\quicksave.log.",
+    "nl": "Druk in de verhaalmodus op F5 om op te slaan en F6 om te laden. Meldingen verschijnen als meldingen van het spel; problemen staan in mods\\quicksave.log."
+  },
+  "images": [],
+  "claims": {
+    "files": [],
+    "hotkeys": [
+      "F5",
+      "F6"
+    ]
+  },
+  "requires": [],
+  "conflicts": [],
+  "versions": [
+    {
+      "version": "0.2.1",
+      "released": "2026-12-25",
+      "asset": {
+        "url": "https://github.com/SavageCore/larp-quicksave/releases/download/v0.2.1/larp-quicksave-v0.2.1-windows-x64.zip",
+        "sha256": "41e83be2867ed41f6c7ac71499fce6dd25b6d5aaa804eb8874d5f5f896f8f95d",
+        "size": 34614
+      },
+      "builds": {
+        "vodka": "untested",
+        "larpcity": "untested",
+        "larp-more-better": "untested"
+      },
+      "install": [
+        {
+          "from": "mods/quicksave.dll",
+          "to": "{mods}/"
+        },
+        {
+          "from": "mods/quicksave.ini",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [
+        "{mods}/quicksave.ini"
+      ],
+      "changelog": {
+        "en": "Standalone native mod that adds quick save and quick load keys to the supported build. F5 saves the current game into the current slot, F6 loads it back, both without opening the pause menu. Messages appear as the title's own HUD toasts and are also written to `quicksave.log`.\n\n## Install\n\n1. Download the release zip below.\n2. Copy `mods/quicksave.dll` and `mods/quicksave.ini` into your runner's `mods` folder (`<runner>\\mods\\`), for example beside `vodka.exe`.\n3. Start the game. Press F5 in gameplay to save and F6 to load.\n\n`mods/quicksave.ini` holds the key bindings and timing settings;…"
+      }
+    }
+  ]
+}

@@ -1,0 +1,71 @@
+{
+  "schema": 1,
+  "id": "vinco",
+  "name": "VINCØ",
+  "author": "BattleOnTheRock",
+  "homepage": "https://github.com/BattleOnTheRock/VINCO",
+  "license": "PolyForm-Noncommercial-1.0.0",
+  "kind": "framework",
+  "category": [
+    "menus",
+    "gameplay"
+  ],
+  "summary": {
+    "en": "A mod menu with its own hook and about 70 built-in mods: jobs, cases, a pet, a crew, photo mode, a minimap and more.",
+    "nl": "Een modmenu met een eigen hook en ongeveer 70 ingebouwde mods: banen, zaken, een huisdier, een crew, fotomodus, een minimap en meer."
+  },
+  "description": {
+    "en": "VINCØ 1.0 Preview Alpha replaces ViceHook with its own hook (VINCOHook): plugins made for ViceHook do not run beside it, and it stays off when another ViceHook.dll is in the mods folder. Lua mods written for ViceHook's vh functions keep working. Free to use, not for sale (PolyForm Noncommercial). Story mode on 1.0.2.1 only.",
+    "nl": "VINCØ 1.0 Preview Alpha vervangt ViceHook door een eigen hook (VINCOHook): plugins voor ViceHook draaien er niet naast, en het blijft uit als er nog een ViceHook.dll in de mods-map staat. Lua-mods voor ViceHook's vh-functies blijven werken. Gratis, niet te koop (PolyForm Noncommercial). Alleen verhaalmodus op 1.0.2.1."
+  },
+  "how_to_use": {
+    "en": "Start the game and accept the licence once, then press F4 (or B). The launch screen offers a short setup for the displays. Back up your saves: this is an alpha.",
+    "nl": "Start het spel en aanvaard één keer de licentie, druk dan op F4 (of B). Het startscherm biedt een korte setup voor de displays. Maak een back-up van je saves: dit is een alfa."
+  },
+  "images": [],
+  "claims": {
+    "files": [
+      "{mods}/VINCOHook.dll"
+    ],
+    "hotkeys": [
+      "F4",
+      "B"
+    ]
+  },
+  "requires": [],
+  "conflicts": [
+    "vicehook"
+  ],
+  "versions": [
+    {
+      "version": "1.0.0",
+      "released": "2026-12-24",
+      "asset": {
+        "url": "https://github.com/BattleOnTheRock/VINCO/releases/download/v1.0.0/VINCO-1.0.0-win64.zip",
+        "sha256": "727c7210c730c2b41a3626a514c8b87fdbf5d9284b0be81f1d87043f7ff08cd1",
+        "size": 331176823
+      },
+      "builds": {
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "mods/VINCOHook.dll",
+          "to": "{mods}/"
+        },
+        {
+          "from": "mods/VINCO/**",
+          "to": "{mods}/VINCO/"
+        },
+        {
+          "from": "mods/scripts/**",
+          "to": "{mods}/scripts/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "VINCØ 1.0 Preview Alpha: hook, loader, drawing, Lua host, 3D part and much of the menu written anew. Not finished: much of it has only run in an automatic test in the game. Older versions (0.3.4 to 0.10.0) are superseded."
+      }
+    }
+  ]
+}

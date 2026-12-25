@@ -1,0 +1,61 @@
+{
+  "schema": 1,
+  "id": "bikestash",
+  "name": "BikeStash",
+  "author": "matstar862",
+  "homepage": "https://github.com/matstar862/BikeStash",
+  "license": "MIT",
+  "kind": "mod",
+  "category": [
+    "vehicles"
+  ],
+  "summary": {
+    "en": "Stash bags on motorbikes, as you can in a car.",
+    "nl": "Berg tassen op in motoren, zoals in een auto."
+  },
+  "description": {
+    "en": "Motorbikes get storage for bags, the way cars have it. This is the 2-bag version; the download also has a 10-bag one. No menu and no extra keys.",
+    "nl": "Motoren krijgen opbergruimte voor tassen, zoals auto's. Dit is de versie met 2 tassen; de download heeft ook een versie met 10. Geen menu en geen extra toetsen."
+  },
+  "how_to_use": {
+    "en": "At a motorbike press Y (controller) to open the storage, then X to stow a bag or open the bag list.",
+    "nl": "Druk bij een motor op Y (controller) om de opslag te openen, en dan op X om een tas op te bergen of de lijst te openen."
+  },
+  "images": [],
+  "claims": {
+    "files": [],
+    "hotkeys": []
+  },
+  "requires": [
+    {
+      "id": "vicehook",
+      "min": "0.27.0"
+    }
+  ],
+  "conflicts": [],
+  "versions": [
+    {
+      "version": "0.9.25",
+      "released": "2026-12-25",
+      "asset": {
+        "url": "https://github.com/matstar862/BikeStash/releases/download/v0.9.25/BikeStash-0.9.25.zip",
+        "sha256": "5da3250368c86ecbcd90e6feabd3b328c516105cb2911abeba2928b0508adc87",
+        "size": 384181
+      },
+      "builds": {
+        "vodka": "untested",
+        "victory-suspect": "untested"
+      },
+      "install": [
+        {
+          "from": "2 bags/BikeStash.asi",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "Bug fix. Please use this instead of 0.9.24.\n\n- In 0.9.24, a bag could wrongly appear in your own bike if you put it in, went back to an older save and played on from there. That no longer happens.\n- Speed is about the same as 0.9.23.\n- **Updating?** Take the bags out of your own bikes first. Bags left in them may be lost.\n- One download with both versions: 2 bags or 10 bags. Install one.\n- Needs game build 1.0.2.1 and ViceHook 0.27.0 or newer."
+      }
+    }
+  ]
+}

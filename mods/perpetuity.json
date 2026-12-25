@@ -1,0 +1,87 @@
+{
+  "schema": 1,
+  "id": "perpetuity",
+  "name": "Perpetuity",
+  "author": "wShimp",
+  "homepage": "https://github.com/wShimp/Perpetuity",
+  "license": "MIT",
+  "kind": "mod",
+  "category": [
+    "gameplay"
+  ],
+  "summary": {
+    "en": "Persistent rival gangs, 38 bases to capture, raids on your crew and 50 hitman contracts for John Dog.",
+    "nl": "Blijvende rivaliserende bendes, 38 basissen om te veroveren, aanvallen op je crew en 50 huurmoordcontracten voor John Dog."
+  },
+  "description": {
+    "en": "An alpha gang-war campaign for story mode. Rivals remember you, bosses get replaced, sites change hands in wars and your crew can be raided. Each save slot keeps its own campaign and settings: 14 switches, or Contracts only for just the hitman jobs.",
+    "nl": "Een bendeoorlog-campagne in alfa voor het verhaal. Rivalen onthouden je, bazen worden vervangen, plekken wisselen van eigenaar en je crew kan aangevallen worden. Elke save heeft zijn eigen campagne en instellingen: 14 schakelaars, of alleen de huurmoordcontracten."
+  },
+  "how_to_use": {
+    "en": "Load a story save. In free roam press F3 (controller: hold R3 and tap D-pad down). Back up your saves first: this is an alpha.",
+    "nl": "Laad een save. Druk in vrij spel op F3 (controller: hou R3 in en tik D-pad omlaag). Maak eerst een back-up van je saves: dit is een alfa."
+  },
+  "images": [],
+  "claims": {
+    "files": [],
+    "hotkeys": [
+      "F3"
+    ]
+  },
+  "requires": [
+    {
+      "id": "vise",
+      "min": "0.9.7"
+    }
+  ],
+  "conflicts": [],
+  "versions": [
+    {
+      "version": "0.5.16-alpha",
+      "released": "2026-12-24",
+      "asset": {
+        "url": "https://github.com/wShimp/Perpetuity/releases/download/v0.5.16-alpha/Perpetuity-0.5.16-Alpha-Windows.zip",
+        "sha256": "bcad1b313df85c0b39102858d4ee651dac066ef58024578fedcf0044767a5502",
+        "size": 4370519
+      },
+      "builds": {
+        "vodka": "untested",
+        "larp-more-better": "untested"
+      },
+      "install": [
+        {
+          "from": "Files/Perpetuity/plugins/InPerpetuity.asi",
+          "to": "{exe}/plugins/"
+        },
+        {
+          "from": "Files/Perpetuity/scripts/**",
+          "to": "{exe}/scripts/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "If you just want John Dog’s hitman contracts, open **F3 → Options → Gameplay** and turn on **Contracts only**. You’ll still get the letters, clues, targets, guards and payouts. The rest of the mod quiets down. Your crew, territory and history stay saved, and switching it off brings back your previous settings.\n\n### Pick what happens in your game\n\nThere are 14 individual switches. Highlight one to see what it does. Each Story Mode save slot remembers its own choices.\n\n- **Want gangs to fight each other but leave your crew alone?** Turn off **Raids on your crew**.\n- **Want to stop turf wars altogether?** Turn off **Gang wars**. Scheduled attacks are canceled. A fight already in progress plays out.\n- **Want to take out a boss without taking the site?** Turn off **Site takeovers**. The family can replace the boss. Wars can still change who owns the site.\n- **Want fewer interruptions?** You can switch off drive-bys, revenge attacks, funerals or the news feed separately.\n\nYou can also turn off contracts, operations, site income, leadership challenges, street encounters, questioning and bystander records. If you leave everything alone, your game keeps its current settings.\n\nFinish an active battle or leave the site to settle a pending takeover before turning on **Contracts only**. That preset cancels scheduled raids.\n\n### Check for updates in game\n\nAfter installing 0.5.16, select **F3 → Options → Check for updates** to compare versions and preview the release notes. It checks GitHub only when you ask. If there’s an update, close GTA and your runner and run the installer again."
+      },
+      "ini": [
+        {
+          "file": "{exe}/vise.ini",
+          "section": "vise",
+          "key": "enable_overlay",
+          "value": "true"
+        },
+        {
+          "file": "{exe}/vise.ini",
+          "section": "vise",
+          "key": "game_tick",
+          "value": "frame"
+        },
+        {
+          "file": "{exe}/vise.ini",
+          "section": "luau",
+          "key": "max_storage_bytes",
+          "value": "1048576"
+        }
+      ]
+    }
+  ]
+}

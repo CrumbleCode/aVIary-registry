@@ -1,0 +1,67 @@
+{
+  "schema": 1,
+  "id": "vicam",
+  "name": "VICam",
+  "author": "corderoooooo",
+  "homepage": "https://github.com/corderoooooo/VICam",
+  "license": "GPL-3.0",
+  "kind": "mod",
+  "category": [
+    "camera"
+  ],
+  "summary": {
+    "en": "A bodycam-style first person on top of VODKA's first person.",
+    "nl": "Een first person in bodycamstijl bovenop de first person van VODKA."
+  },
+  "description": {
+    "en": "Formerly First Person Plus. Makes VODKA's first person (F7) wider and lets the camera move with your steps, with a menu for field of view and camera movement.",
+    "nl": "Vroeger First Person Plus. Maakt de first person van VODKA (F7) breder en laat de camera meebewegen met je stappen, met een menu voor beeldhoek en camerabeweging."
+  },
+  "how_to_use": {
+    "en": "Load your game and press F7 for VODKA's first person. U opens the menu. Restart the game after changing the mod; do not reload ViceHook plugins while playing.",
+    "nl": "Laad je spel en druk op F7 voor de first person van VODKA. U opent het menu. Herstart het spel na een wijziging; herlaad geen ViceHook-plugins tijdens het spelen."
+  },
+  "images": [],
+  "claims": {
+    "files": [],
+    "hotkeys": [
+      "U"
+    ]
+  },
+  "requires": [
+    {
+      "id": "vicehook"
+    }
+  ],
+  "conflicts": [],
+  "versions": [
+    {
+      "version": "2.1",
+      "released": "2026-12-24",
+      "asset": {
+        "url": "https://github.com/corderoooooo/VICam/releases/download/2.1/VICam-v2.1.zip",
+        "sha256": "48b8afea76fd19d2bfc9795b64ed997b8af0ee7edfdf2bd9ed9d4ec43e674ce7",
+        "size": 43598
+      },
+      "builds": {
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "FirstPersonPlus.asi",
+          "to": "{mods}/"
+        },
+        {
+          "from": "FirstPersonPlus.ini",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [
+        "{mods}/FirstPersonPlus.ini"
+      ],
+      "changelog": {
+        "en": "<img width=\"286\" height=\"374\" alt=\"cat-clapping-ai-cat-clapping\" src=\"https://github.com/user-attachments/assets/9ac91c76-eb6f-40aa-aef6-6787c45fffaf\" />"
+      }
+    }
+  ]
+}
