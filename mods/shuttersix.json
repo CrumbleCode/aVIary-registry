@@ -1,0 +1,66 @@
+{
+  "schema": 1,
+  "id": "shuttersix",
+  "name": "ShutterSix",
+  "author": "t12lve",
+  "homepage": "https://github.com/t12lve/ShutterSix",
+  "license": "GPL-3.0",
+  "kind": "mod",
+  "category": [
+    "camera"
+  ],
+  "summary": {
+    "en": "A free camera and photo studio with lights, camera paths and RAW capture.",
+    "nl": "Een vrije camera en fotostudio met lampen, camerapaden en RAW-opnames."
+  },
+  "description": {
+    "en": "Fly the camera anywhere, in photo mode and in cutscenes too, build camera paths, place studio lights and save photos as PNG, TIFF or EXR with a depth map. Built on ViceCam: use only one of the two. aVIary installs the camera itself; the colour looks and the ReShade effects come with the author's own installer.",
+    "nl": "Vlieg de camera overal heen, ook in de fotomodus en tussenfilmpjes, maak camerapaden, plaats studiolampen en bewaar foto's als PNG, TIFF of EXR met een dieptekaart. Gebouwd op ViceCam: gebruik er maar één van de twee. aVIary installeert de camera zelf; de kleurstijlen en de ReShade-effecten zitten in de installer van de maker."
+  },
+  "how_to_use": {
+    "en": "Press End (or Ctrl+Shift+P) for the free camera and Insert (controller: LB + RB + Y) for the menu. F12 takes a photo. All keys can be changed in the Keys tab.",
+    "nl": "Druk op End (of Ctrl+Shift+P) voor de vrije camera en op Insert (controller: LB + RB + Y) voor het menu. F12 maakt een foto. Alle toetsen kan je aanpassen in het tabblad Keys."
+  },
+  "images": [
+    "https://raw.githubusercontent.com/t12lve/ShutterSix/main/assets/banner.png",
+    "https://raw.githubusercontent.com/t12lve/ShutterSix/main/docs/media/feat-box-duo.jpg",
+    "https://raw.githubusercontent.com/t12lve/ShutterSix/main/docs/media/feat-box-lamp.jpg",
+    "https://raw.githubusercontent.com/t12lve/ShutterSix/main/docs/media/feat-box-colours.jpg"
+  ],
+  "claims": {
+    "files": [],
+    "hotkeys": [
+      "End",
+      "Insert",
+      "F12"
+    ]
+  },
+  "requires": [],
+  "conflicts": [],
+  "versions": [
+    {
+      "version": "0.10.0",
+      "released": "2026-12-25",
+      "asset": {
+        "url": "https://github.com/t12lve/ShutterSix/releases/download/v0.10.0/ShutterSix-v0.10.0-Core.zip",
+        "sha256": "d4785dbd23f40b8043d4cc501ed1a1844876bc31fc9b27c00ba22d4e8c2413a6",
+        "size": 4916878
+      },
+      "builds": {
+        "darner": "untested",
+        "tequila": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "ShutterSix.asi",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "## ShutterSix v0.10.0 — Zero-Flicker Real-Object Stage, 8 Task Tabs, Look at Camera & Optical DoF Calibration\n\nWatch the official film: **[This Isn't a Photo. | GTA VI Photo Mode Mod](https://www.youtube.com/watch?v=px36TSlTWew)** · ShutterSIX MCP Demo: **[youtu.be/ETZ5jntNiRg](https://youtu.be/ETZ5jntNiRg)**  \nInteractive Showcase & Guide: **[t12lve.github.io/ShutterSix](https://t12lve.github.io/ShutterSix/)** (EN) · **[t12lve.github.io/ShutterSix/fr](https://t12lve.github.io/ShutterSix/fr/)** (FR)\n\n---\n\n### Zero-Flicker Physical Stage & Real Shadows\n- **Every Stage shape is now built from…"
+      }
+    }
+  ]
+}

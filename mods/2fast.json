@@ -76,7 +76,8 @@
       "keep_on_update": [],
       "changelog": {
         "en": "{\"value\" => \"### Added\\n\\n- Works in FasterMP-style online sessions: Home shows live session status next to Online, the Online page lists the roster, ESP and the aimbot include online players, and `vise.log` announces when a session is detected.\\n- Aimbot with options for enable, aim bone, smoothing, range, target filter, only-while-aiming, prediction and auto-fire.\\n- Advanced aimbot lock selection: lock priority (Nearest, Crosshair, Weakest), an aim cone that gates candidates around the camera, and a line-of-sight check that fails open. The aimbot now runs from the plugin tick and also considers online players from the FasterMP roster.\\n- Esp page: online player markers with index tags, di"
-      }
+      },
+      "available": false
     },
     {
       "version": "0.6.0",

@@ -142,6 +142,34 @@
       "changelog": {
         "en": "## VanIty v0.4.2 – Plate Lettering Fix\r\n\r\n### 🛠️ Bug Fixes\r\n\r\n- Fixed an issue where certain vanilla license plate styles would prevent custom lettering colors from applying correctly.\r\n- Fixed white lettering remaining visible on custom plates that require dark lettering.\r\n- Expanded lettering compatibility to cover 17 additional vanilla plate variants.\r\n- Improved consistency across Auto, Dark and White lettering modes.\r\n\r\nPlayers no longer need to visit a mod shop and change their original license plate style to correct lettering colors.\r\n\r\n### 📦 Installation\r\n\r\nExtract the contents of the ZIP into your VODKA root directory, merging the included `plugins` folder.\r\n\r\n**Updating from v0.4.0"
       }
+    },
+    {
+      "version": "0.4.3",
+      "released": "2026-12-25",
+      "asset": {
+        "url": "https://github.com/properrrr/VanIty/releases/download/v0.4.3/VanIty-v0.4.3.zip",
+        "sha256": "9b7053ca29a1954c7a710f241837884276a60765f00b320cd9c70d46a8ca6099",
+        "size": 6932674
+      },
+      "builds": {
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "plugins/VanIty.asi",
+          "to": "{exe}/plugins/"
+        },
+        {
+          "from": "plugins/VanIty/**",
+          "to": "{exe}/plugins/VanIty/"
+        }
+      ],
+      "keep_on_update": [
+        "{exe}/plugins/VanIty.ini"
+      ],
+      "changelog": {
+        "en": "## VanIty v0.4.3 – Performance & Lettering Improvements\r\n\r\n### 🚀 Performance Improvements\r\n\r\n- Reduced CPU overhead during license plate rendering.\r\n- Eliminated redundant memory queries when rendering customized plates.\r\n- Optimized vehicle tracking to skip unused vehicle slots.\r\n- Preserved parked vehicle restoration and existing plate persistence.\r\n\r\n### 🛠️ Bug Fixes\r\n\r\n- Fixed an issue where certain specialty vanilla plates could cause custom lettering to appear white, incorrect or nearly invisible.\r\n- Improved lettering compatibility with plates such as UVC Black.\r\n- Improved consistency across Auto, Dark and White lettering modes.\r\n- Preserved the vehicle's original vanilla plate selec"
+      }
     }
   ]
 }

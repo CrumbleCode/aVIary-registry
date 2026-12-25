@@ -193,6 +193,32 @@
       "changelog": {
         "en": "- **Real Miami Signs v2.1.1, Real Brands VI v1.11.1, Real South Florida v1.10.5, Real iPhone v1.1.1, Real Apps VI v1.6.2.**\r\n- **Tesla Supercharger stations:** public EV charging kiosks around Miami now carry the red Supercharger arch, official Tesla T and wordmark, 250kW side decals, handle badge, and dark-mode Supercharger screen.\r\n- **Miami Seaquarium monument signs:** both coastal rock entrance signs now read Miami Seaquarium in 3D lettering alongside the wave and fish sculpture.\r\n- **Nike store polish:** replaced the giant glowing entrance arrow with a 3D glowing Nike Swoosh, converted the rotunda sky ceiling to a Nike Swoosh starburst, removed leftover Eris marks from the curved LED ri"
       }
+    },
+    {
+      "version": "2.9.7",
+      "released": "2026-12-25",
+      "asset": {
+        "url": "https://github.com/ZBGC/Real-Florida-Overhaul/releases/download/v2.9.7/Real-Florida-Overhaul-v2.9.7.zip",
+        "sha256": "2d6c7b59d4dd6e1638a2119601078a7027fabd449da6d5de70ba75e910c95d84",
+        "size": 1555287172
+      },
+      "builds": {},
+      "install": [
+        {
+          "from": "bin/mods/**",
+          "to": "{exe}/mods/"
+        },
+        {
+          "from": "bin/scripts/**",
+          "to": "{exe}/scripts/"
+        }
+      ],
+      "keep_on_update": [
+        "{exe}/scripts/lib/real_apps_vi_config.luau"
+      ],
+      "changelog": {
+        "en": "## What's New in v2.9.7\n\n- **Real Miami Signs v2.1.2, Real Brands VI v1.11.2, Real South Florida v1.10.6, Real iPhone v1.1.2, Real Apps VI v1.6.3.**\n- **Real Miami gyms (3D signs, interiors & names):**\n  - Swapped exterior Brickell flagship 3D storefront (`dn_32c_structure_01_zenith.zdr`), interior backlit lobby wall (`dn32c_gym_1_gfa_branding.zdr`), and luxury hotel gym lobby (`nb15b_hot1b_gym_lobby_branding.zdr`) to the official **Equinox** logo.\n  - Rebranded 10 interior gym posters, class flyers, plaques, and wall murals with official **Equinox**, **Crunch Fitness**, **Planet Fitness**, **LA Fitness**, and **YouFit** branding while keeping locker-room rules and background photography int"
+      }
     }
   ]
 }

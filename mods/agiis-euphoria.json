@@ -264,6 +264,41 @@
       "changelog": {
         "en": "**Brutal, dramatic ragdoll and injury reactions for GTA VI.**\nMade by **Agnar**, with some help from Claude.\n\nHeadshots kill again, and the last punch of a fist fight is the game's own knockout, with its\nyellow hit marker.\n\n### Install\n\n1. Close the game. If you're updating, back up `scripts/.data/agiis_euphoria.json`.\n2. Download **Agiis-Euphoria-v7.5.7.zip** below. Copy **both** `scripts` and `plugins`\n   into your game folder. Merge the folders and replace all four matching Agii files.\n3. Start the game and press **F1** or **R1 + L1 + Up**.\n\nYour settings and saves stay. If you come from 7.5.5 or older and use a preset, load it once more\nto get its new values.\nUse **VISE 0.9.0 or newer** "
       }
+    },
+    {
+      "version": "7.6.0",
+      "released": "2026-12-25",
+      "asset": {
+        "url": "https://github.com/Agnaren/agiis-euphoria/releases/download/v7.6.0/Agiis-Euphoria-v7.6.0.zip",
+        "sha256": "cb1d1e9d9dbbdb83ad3c27500209b408c0baa2caa9fdeb1bac212d6a6938e506",
+        "size": 327825
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "scripts/agiis_euphoria.luau",
+          "to": "{exe}/scripts/"
+        },
+        {
+          "from": "scripts/lib/agiis_euphoria_reactions.luau",
+          "to": "{exe}/scripts/lib/"
+        },
+        {
+          "from": "scripts/lib/agiis_euphoria_compat.luau",
+          "to": "{exe}/scripts/lib/"
+        },
+        {
+          "from": "plugins/AgiisCompatibility.asi",
+          "to": "{exe}/plugins/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "**Brutal, dramatic ragdoll and injury reactions for GTA VI.**\nMade by **Agnar**, with some help from Claude.\n\n**Rubber bullets don't kill any more.** The mod doesn't make people invincible any more either, and\nit leaves your partner alone.\n\n### Install\n\n1. Close the game. If you're updating, back up `scripts/.data/agiis_euphoria.json`.\n2. Download **Agiis-Euphoria-v7.6.0.zip** below. Copy **both** `scripts` and `plugins`\n   into your game folder. Merge the folders and replace all four matching Agii files.\n3. Start the game and press **F1**. On a controller, hold **R1** and press **D-pad Up**.\n\nF1 does nothing? See [what to check](https://github.com/Agnaren/agiis-euphoria#if-f1-does-nothing)."
+      }
     }
   ]
 }

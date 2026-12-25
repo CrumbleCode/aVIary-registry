@@ -60,7 +60,8 @@
       },
       "changelog": {
         "en": "R61 Beta: Focus mode works again (Caps Lock), error -301 on VODKA with VISE fixed, F3 opens the menu."
-      }
+      },
+      "available": false
     },
     {
       "version": "r61-beta-de66f732",
