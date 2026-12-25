@@ -10,12 +10,12 @@
     "gameplay"
   ],
   "summary": {
-    "en": "Walk into 37 buildings that are closed in the game: a hotel with a working lift, a church, a motel, an asylum and 33 houses with people in them.",
-    "nl": "Loop 37 gebouwen binnen die in het spel dicht zijn: een hotel met een werkende lift, een kerk, een motel, een asylum en 33 huizen met mensen erin."
+    "en": "Walk into 37 buildings that are closed in the game: a hotel with a working lift, a church, a motel, an asylum and 33 houses, with people in them.",
+    "nl": "Loop 37 gebouwen binnen die in het spel dicht zijn: een hotel met een werkende lift, een kerk, een motel, een asylum en 33 huizen, met mensen erin."
   },
   "description": {
-    "en": "Real doors, no loading screen, and a door on the map at every interior. In the houses people cook, eat, watch television and sleep at night. The Windows version of PhialsBasement's mod for Linux, with 29 homes of its own. The download holds nothing of the game: at the first start the mod makes the interiors out of your own game's files.",
-    "nl": "Echte deuren, geen laadscherm, en een deur op de kaart bij elk interieur. In de huizen koken en eten mensen, kijken ze tv en slapen ze 's nachts. De Windows-versie van de mod van PhialsBasement voor Linux, met 29 eigen huizen erbij. In de download zit niets van het spel: bij de eerste start maakt de mod de interieurs uit de bestanden van je eigen spel."
+    "en": "Real doors, no loading screen, and a door on the map at every interior. In the houses people cook, eat, watch television and sleep at night; the hotel has guests on every floor. The Windows version of PhialsBasement's mod for Linux, with 29 homes of its own. The download holds nothing of the game: at the first start the mod makes the interiors out of your own game's files.",
+    "nl": "Echte deuren, geen laadscherm, en een deur op de kaart bij elk interieur. In de huizen koken en eten mensen, kijken ze tv en slapen ze 's nachts; het hotel heeft gasten op elke verdieping. De Windows-versie van de mod van PhialsBasement voor Linux, met 29 eigen huizen erbij. In de download zit niets van het spel: bij de eerste start maakt de mod de interieurs uit de bestanden van je eigen spel."
   },
   "how_to_use": {
     "en": "Start the game, load your save and wait until the mod says that the interiors are ready, within a few minutes. Then start the game again. Look for the doors on the map, walk up to the building's own door and push it open. In the hotel, press the button beside the lift. The settings are in addon-packs\\settings.ini, in the plugins folder with VISE and else in mods.",
@@ -40,6 +40,39 @@
   ],
   "conflicts": [],
   "versions": [
+    {
+      "version": "0.7.1-win.4",
+      "released": "2026-12-25",
+      "asset": {
+        "url": "https://github.com/CrumbleCode/vi-interiors-win/releases/download/v0.7.1-win.4/vi-interiors-windows-0.7.1.zip",
+        "sha256": "a7cae95b2981a03bdb8e2c8fd8de0e79c54d145672c7181f88c332907c277fc8",
+        "size": 8927871
+      },
+      "builds": {
+        "larp-more-better": "works",
+        "victory-bogdy": "works",
+        "vodka": "works"
+      },
+      "install": [
+        {
+          "from": "addon-packs.asi",
+          "to": "{mods}/"
+        },
+        {
+          "from": "addon-packs/recipes/**",
+          "to": "{mods}/addon-packs/recipes/"
+        }
+      ],
+      "keep_on_update": [],
+      "reviewed": {
+        "by": "CrumbleCode",
+        "on": "2026-12-25"
+      },
+      "changelog": {
+        "en": "People in the hotel, on every floor, and in the motel and the church. Nobody stands behind a door any more.",
+        "nl": "Mensen in het hotel, op elke verdieping, en in het motel en de kerk. Niemand staat nog achter een deur."
+      }
+    },
     {
       "version": "0.7.1-win.3",
       "released": "2026-12-25",
