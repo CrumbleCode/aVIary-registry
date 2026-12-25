@@ -77,6 +77,26 @@
       "changelog": {
         "en": "<p align=\"center\">\n  <img src=\"https://github.com/etaif725/CineCam/raw/v2.0.0/docs/screenshots/readme/header-xmas.jpg\" alt=\"CineCam 2.0, the holiday update\" width=\"100%\">\n</p>\n\n# CineCam 2.0: the holiday update 🎄\n\n**Merry Christmas, everyone.** This is the biggest CineCam release so far. Almost every part of the mod was rebuilt, from the menu to the way the camera reads your car. If you run CineCam (or ViceCam 1.3 and older), update. It's worth it.\n\nViceCam is now **CineCam**. Same mod, new name, and the installer upgrades an old install in place.\n\n![CineCam 2.0 on a rainy Vice City boulevard lit for Christmas](https://github.com/etaif725/CineCam/raw/v2.0.0/docs/screenshots/readme/christmas."
       }
+    },
+    {
+      "version": "2.1.1",
+      "released": "2026-12-24",
+      "asset": {
+        "url": "https://github.com/etaif725/CineCam/releases/download/v2.1.1/CineCam-2.1.1.zip",
+        "sha256": "1968f83467b320344c1b50d46be0e190193059ce9347d1a7ebc0903ba59952da",
+        "size": 22617849
+      },
+      "builds": {},
+      "install": [
+        {
+          "from": "CineCam-2.1.1/src/scripts/**",
+          "to": "{exe}/scripts/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "<p align=\"center\">\n  <img src=\"https://github.com/etaif725/CineCam/raw/v2.1.1/docs/screenshots/readme/header-xmas.jpg\" alt=\"CineCam 2.1.1\" width=\"100%\">\n</p>\n\n# CineCam 2.1.1\n\nCineCam 2.1.1 is ready for VISE 0.9.8 on GTA VI 1.0.2.1 in story mode. If you run 2.1.0, update.\n\nThe installer is a window. It looks for VISE, shows the folder it found, and asks language, input, start mode and camera. Controller is the default. Setup then shares those answers and the choices you made. CineCam collects no telemetry, hardware info, or IDs. Those shares are for analytics and for understanding the community, usage, and player feedback. The data is anonymous and goes only to HungryBamba, the official deve"
+      }
     }
   ]
 }

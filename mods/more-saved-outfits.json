@@ -148,6 +148,35 @@
       "changelog": {
         "en": "- **Fixed: outfits 11 and up were hidden with ExtendedShops** (dev builds since December 22, and 1.3.0) and VISE 0.9.5 or newer. They weren't lost, and they show up again after the update.\n- Your outfits, names and settings are kept.\n- Tested in game on LMB 0.8.1 and VODKA 0.8.1 (VISE 0.9.8), and on VODKA with ExtendedShops 1.3.0.\n\n**Known issue:** with ExtendedShops 1.3.0, opening the wardrobe emptied some of my saved outfits. It happens without this mod too, and I've [reported it](https://github.com/iMex6K/ExtendedShops/issues/829).\n\nThanks to WorstPirateYouEverSeen for the report and the logs (#6).\n\nTo update: close the game, extract the zip and run `Install.cmd`, or copy `plugins\\saved_o"
       }
+    },
+    {
+      "version": "1.2.0",
+      "released": "2026-12-24",
+      "asset": {
+        "url": "https://github.com/Vausito/more-saved-outfits-and-rename/releases/download/v1.2.0/More-Saved-Outfits-and-Rename-1.2.0.zip",
+        "sha256": "2571c76aa6b74246adf9c183c5281f23a5a551541b72ef2d13e48de4b443921d",
+        "size": 195128
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "More-Saved-Outfits-and-Rename/plugins/saved_outfits.asi",
+          "to": "{exe}/plugins/"
+        },
+        {
+          "from": "More-Saved-Outfits-and-Rename/plugins/saved_outfits.txt",
+          "to": "{exe}/plugins/"
+        }
+      ],
+      "keep_on_update": [
+        "{exe}/plugins/saved_outfits.txt"
+      ],
+      "changelog": {
+        "en": "- **New: the RENAME window works with a controller.** A / Cross saves, B / Circle cancels. The window still shows the keyboard keys only.\n- **Fixed: on some setups you couldn't save more than 10 outfits.** `saved_outfits.log` said \"script not found\". This happened with larp 1.4.\n- **Fixed: on some setups RENAME only gave the game's own list of names.** The window now opens there too. It can start empty: type the new name and save.\n- Fixed: pressing Enter in RENAME without changing anything could still change the outfit's name or number.\n- Your outfits, names and settings are kept.\n- Tested in game on LMB 0.8.1, VODKA 0.8.1 and larp 1.4.\n\nThanks to **JGtm** for the controller support and the "
+      }
     }
   ]
 }

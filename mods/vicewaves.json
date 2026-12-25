@@ -224,6 +224,44 @@
       "changelog": {
         "en": "# ViceWaves v0.7.2 — Correção Definitiva das Capas na Roda de Rádio\n\n> **Para atualizar sem perder suas músicas:** feche o GTA VI (`vodka.exe`) e dê duplo clique em **`Atualizar_ViceWaves.bat`** (na pasta do jogo, ao lado de `vodka.exe`).\n> **Primeira instalação:** baixe `ViceWaves-v0.7.2-windows-x64.zip`, extraia e rode `Instalar_ViceWaves.bat`.\n\n---\n\n## O que mudou (desde a v0.7.1)\n\n- **Capas sempre corretas em todos os modos da roda (`Q`):** corrigido o bug em que as capas das rádios modificadas desapareciam (exibindo capas originais do jogo / erro `out_of_memory`) ao alternar entre **4 Estações**, **Todas (Modificadas)**, **Original** e **Ao Vivo**.\n- **Atualização *in-place* em 16 vagas"
       }
+    },
+    {
+      "version": "0.8.1",
+      "released": "2026-12-24",
+      "asset": {
+        "url": "https://github.com/felizardoneto23-dev/ViceWaves-GTA6/releases/download/v0.8.1/ViceWaves-v0.8.1-windows-x64.zip",
+        "sha256": "370c0b558c4eb1a5974faf000cebb9c62f898a55d26c65584538994d0f31b31a",
+        "size": 17217049
+      },
+      "builds": {
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "ViceWaves-v0.8.1-windows-x64/dist/plugins/vicewaves_audio.asi",
+          "to": "{exe}/plugins/"
+        },
+        {
+          "from": "ViceWaves-v0.8.1-windows-x64/luau/vicewaves.luau",
+          "to": "{exe}/scripts/"
+        },
+        {
+          "from": "ViceWaves-v0.8.1-windows-x64/luau/vicewaves_club_dancers.luau",
+          "to": "{exe}/scripts/"
+        },
+        {
+          "from": "ViceWaves-v0.8.1-windows-x64/luau/lib/vicewaves_bridge.luau",
+          "to": "{exe}/scripts/lib/"
+        },
+        {
+          "from": "ViceWaves-v0.8.1-windows-x64/stations/**",
+          "to": "{exe}/scripts/vicewaves_stations/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "## ViceWaves v0.8.1 — Agora também no LMB (LarpMoreBetter)\r\n\r\n### Novidade\r\n- **Funciona no LMB:** rádio, roda de estações, painel `F3` e som dos carros. É o mesmo mod do VODKA, com as mesmas músicas.\r\n- **O instalador acha o LMB sozinho** e coloca tudo na pasta certa (`bin`). Se você tem VODKA e LMB, ele pergunta em qual instalar.\r\n- **Arrastar e soltar:** se ele não achar o jogo, arraste a pasta do VODKA ou do LMB para cima do `Instalar_ViceWaves.bat`.\r\n- **Painel `F3` no LMB:** o instalador já faz o ajuste que ele precisa. Sem o ajuste, o rádio toca mas o painel não aparece.\r\n\r\n### Como instalar no LMB\r\n1. Abra o `larp-launcher.exe`, entre em **Mods** e instale o **VISE**.\r\n2. Feche o jog"
+      }
     }
   ]
 }

@@ -230,6 +230,34 @@
       "changelog": {
         "en": "## Homestead 0.3.1\n\n**Steal cars for scrap, keep boats at your dock, throw a party and share your home.**\n\n![A camouflage wrap on a classic coupe in Foundry Garage](https://git.gtahub.st/seven/homestead/releases/download/v0.3.1/wrap.jpg)\n\n### New\n\n- **Steal cars for scrap.** Add a **Shop computer** to a home or garage with a Homestead parking space and pick one of three cars. Find it in the circle on your map, break in, bring it back and scrap it for cash. There are three new cars each morning. Every car counts towards five **Wheelman** levels with better cars and new tools.\n- **Three new workshop tools.** The welding cart sells body parts and restores bodywork, the spray trolley paints your"
       }
+    },
+    {
+      "version": "0.4.0",
+      "released": "2026-12-24",
+      "asset": {
+        "url": "https://git.gtahub.st/seven/homestead/releases/download/v0.4.0/Homestead-0.4.0.zip",
+        "sha256": "0e594e0d3994f602b3f96b449f3374a27eb8366aa0c17a531710585a7f5b9f3a",
+        "size": 92889524
+      },
+      "builds": {
+        "larpcity": "untested",
+        "victory": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "homestead.dll",
+          "to": "{mods}/"
+        },
+        {
+          "from": "Homestead/**",
+          "to": "{mods}/Homestead/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "## Homestead 0.4.0\n\n**The Homestead UI has been completely revamped and is accessible with the H key in game. No more app, no more pause menu.**\n\n![The Vehicles page with a pickup being dragged from Belville House to Star Island Mansion](https://git.gtahub.st/seven/homestead/releases/download/v0.4.0/vehicles.jpg)\n\n### New\n\n- **One menu.** Press **H** anywhere on foot in free roam. It has what you can do where you stand, your properties and those for sale, your cars and boats, and settings, in the game's own look. At a place you own, H and then Enter starts furnishing. **The phone app and the row in the pause menu are gone.** Parties, homes and cars are all under H.\n- **Quick wheel.** Hold **"
+      }
     }
   ]
 }

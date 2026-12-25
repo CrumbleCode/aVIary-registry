@@ -183,6 +183,37 @@
       "changelog": {
         "en": "### Lucia trio alignment\n\n- With two male guests, Lucia now adjusts her reach to each guest in **Kneeling Together**, **Kneeling Turn**, and **Low Squat**. The adjustment follows the guest when the two switch sides.\n- With two female guests, **Entwined**, **Three Together**, and **Close Embrace** have revised hand placement, head spacing, and floor contact.\n\nClose the game before updating. Install both DLLs and the updated animation packs together. For LARP, extract the ZIP into the launcher folder. For VODKA, place both DLLs from `bin` beside `vodka.exe` and copy the `mods` folder into the same directory. BBC Mod Manager users can update the universal package through the manager.\n"
       }
+    },
+    {
+      "version": "0.1.33-wip",
+      "released": "2026-12-25",
+      "asset": {
+        "url": "https://github.com/fxceless/VISF/releases/download/v0.1.33-wip/VISF-v0.1.33-wip.zip",
+        "sha256": "f541dfd34f0be774779f26480ca414f59a67b4867c5d19b6248b4cf79caa7e61",
+        "size": 47907796
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "bin/xinput1_4.dll",
+          "to": "{exe}/"
+        },
+        {
+          "from": "bin/bbc_mods.dll",
+          "to": "{exe}/"
+        },
+        {
+          "from": "mods/**",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "### Lucia’s phone\n\nLucia can put her phone away and reopen it normally. Previously, closing the phone could leave her stuck holding an invisible phone, even if she hadn’t opened Siren. The reporter confirmed both cases in [issue #149](https://github.com/fxceless/bbc-mods/issues/149#issuecomment-8050289557).\n\nClosing the phone cancels pending screen changes and keeps invitations you’ve already sent.\n\nClose the game before updating. Download **`VISF-v0.1.33-wip.zip`** for standalone installation. For LARP, extract it into the launcher folder. For VODKA, place both DLLs from `bin` beside `vodka.exe` and copy the `mods` folder there. BBC Mod Manager users can update the universal package through"
+      }
     }
   ]
 }

@@ -326,6 +326,29 @@
       "changelog": {
         "en": "## Tekila Trainer v1.3.12\n\n### Correção\n- **Menu moderno, Personagem e corpo > Jason & Lucia:** a aba estava vazia. Agora mostra o **Relationship status** e os perfis criminais (reputação) do **Jason** e da **Lucia**, com botões − e +. Cada clique aplica o próximo nível uma única vez e o jogo continua dali, sem travar o valor. As três opções também aparecem na busca.\n\n### SHA-256\n```\n44cb647b85f971abdb89d1e3f052196bd3617d0d09ea0b171eaf73123c586be4  tekila-trainer.dll\n```\n"
       }
+    },
+    {
+      "version": "1.3.13",
+      "released": "2026-12-24",
+      "asset": {
+        "url": "https://github.com/ianjos1993/TekilaTrainerGTAVI/releases/download/v1.3.13/tekila-trainer.dll",
+        "sha256": "dfeaae63cffa2f14577f4cc6e8edd409e74aa18ad7af7540dde9dc57b06b72d8",
+        "size": 15171072
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "tekila-trainer.dll",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "## Novidades (v1.3.13)\n\n- **Telemetria ao vivo para Discord Rich Presence:** grava `%LOCALAPPDATA%\\Tekila Trainer\\live-status.json` a cada 3 segundos com personagem ativo (Jason/Lucia), nível de procurado, veículo e posição, limpando o arquivo ao encerrar o jogo.\n- **Compatibilidade Linux / Wine / Proton:** detecção de Wine/Proton com fallback de fonte `Segoe UI` e `ANTIALIASED_QUALITY` para renderização limpa no FreeType, além de isolamento reforçado de teclado/mouse na UI moderna.\n\n## Checksum (SHA-256)\n\n```\ndfeaae63cffa2f14577f4cc6e8edd409e74aa18ad7af7540dde9dc57b06b72d8  tekila-trainer.dll\n```\n"
+      }
     }
   ]
 }

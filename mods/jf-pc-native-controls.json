@@ -170,6 +170,30 @@
       "changelog": {
         "en": "- Steering with `A` / `D` while the phone is out or you're in a call no longer turns the camera (issue #44). This started in 1.3.3.\n- The middle finger on foot works again, on `B` and on a controller: hold right mouse (LT) on someone, then press `B` (RB). Before, neither did anything.\n- Turn signals: `,` for left and `.` for right. Press the same key again to turn them off, or both together for the hazard lights. They stay on until you turn them off. Before, no key worked them. You can change both keys in the F2 menu.\n- New experiment, off until you turn it on in F2 > LAB: a **speed limiter and cruise control** for cars, motorcycles and boats. Scroll to set how fast you can go, from 0 to 100"
       }
+    },
+    {
+      "version": "1.4.1",
+      "released": "2026-12-24",
+      "asset": {
+        "url": "https://git.gtahub.st/jfmmm/jf-pc-native-controls/releases/download/v1.4.1/jf-pc-native-controls-1.4.1.zip",
+        "sha256": "24ff61fa66874871efb774f2b37483037c29416763f09fd488edafcaecbef222",
+        "size": 2067238
+      },
+      "builds": {
+        "larp-more-better": "untested",
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "mods/native_input.dll",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "- Fixed the speed limiter and cruise control: below 100%, `W` did nothing (issues #51 and #59). Thanks to themirx00, kreezy and CristianS.\n- Holding `W` + `S` while stopped now does a steady burnout at any limit above 0%. Thanks to themirx00.\n"
+      }
     }
   ]
 }

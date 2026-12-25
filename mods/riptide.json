@@ -496,6 +496,33 @@
       "changelog": {
         "en": "**Hotfix: no more waiting between attacks, and fast hits on planes land when you do.**\n\n- **Shorter pauses in the air:** after a throw, a swat, Burst Through or Hammer you're flying again in about half a second. It was 1.2 to 2.5 seconds.\n- **Shorter pauses on foot:** the next punch, or walking off, comes sooner after every hit, Ground Smash, Thunderclap and Dash Punch. You can also walk off sooner after a ground slam.\n- **Pressing early counts:** press the next flying move while the last one is ending, and it starts as soon as you're free.\n- **Fixed:** using Hammer, Burst Through or Swing while boosting could blow up a plane before you reached it. You brake harder now, and the hit waits unt"
       }
+    },
+    {
+      "version": "1.26.1",
+      "released": "2026-12-25",
+      "asset": {
+        "url": "https://github.com/Dev-gu/Riptide/releases/download/v1.26.1/Riptide-1.26.1-darner.zip",
+        "sha256": "39eff5ed9c5ec46f60a7afefff06aee027f2aec0749647477f02761261b07198",
+        "size": 22128864
+      },
+      "builds": {
+        "darner": "untested",
+        "larpcity": "untested"
+      },
+      "install": [
+        {
+          "from": "mods/Riptide.asi",
+          "to": "{mods}/"
+        },
+        {
+          "from": "mods/Riptide/**",
+          "to": "{mods}/Riptide/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "**Hulk Mode made new, two more finishers in flight, and one switch for all of Superhuman.**\n\n## Hulk Mode\nPlayer > Hulk Mode turns you into the monster from the story, without the hat, with moves custom made for him:\n- **X (X or left click):** heavy hits, a different one each time. Hold it to keep going. Out of reach he charges.\n- **A (Space):** the super jump, high and a long way forward. He lands hard enough to throw everything round him, and buildings stop him.\n- **Y (Y) and B (B):** two finishers. One whips somebody into the ground by the ankle, the other crushes their head.\n- **D-pad down (Z):** ground pound. In the air he slams straight down.\n- **D-pad right (T):** picks up the person "
+      }
     }
   ]
 }

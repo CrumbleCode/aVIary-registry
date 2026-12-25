@@ -123,6 +123,28 @@
       "changelog": {
         "en": "**Windows x64** · Story Mode · VISE GameUI\r\n\r\nDownload **PumpDump.asi** below and place it in the `plugins` folder next to `vodka.exe`. [Installation guide](https://github.com/cursssed/PumpDump/blob/caecdd6afde1fda14500e9dbefebcb0cbbfe11fa/README.md#installation)\r\n\r\n## Contributors\r\n\r\n[@cursssed](https://github.com/cursssed) · Codex\r\n\r\n## Commits\r\n\r\n[Compare v0.7.0 → v0.7.1](https://github.com/cursssed/PumpDump/compare/v0.7.0...v0.7.1)\r\n\r\n| Commit | Change | Author & co-authors |\r\n| --- | --- | --- |\r\n| [`caecdd6`](https://github.com/cursssed/PumpDump/commit/caecdd6afde1fda14500e9dbefebcb0cbbfe11fa) | Merge Pump &amp; Dump 0.7.1 | Codex |\r\n| [`2828d0e`](https://github.com/cursssed/PumpDump/c"
       }
+    },
+    {
+      "version": "0.7.2",
+      "released": "2026-12-24",
+      "asset": {
+        "url": "https://github.com/cursssed/PumpDump/releases/download/v0.7.2/PumpDump.asi",
+        "sha256": "04efb422ebd37496e9386605af39e785ef9f6610ab7f482855e2c5f36f83f985",
+        "size": 7880704
+      },
+      "builds": {
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "PumpDump.asi",
+          "to": "{exe}/plugins/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "**Windows x64** · Story Mode · VISE GameUI\r\n\r\nDownload **PumpDump.asi** below and place it in the `plugins` folder next to `vodka.exe`. [Installation guide](https://github.com/cursssed/PumpDump/blob/edf6e50b735021f30944dac3afbaa8f904bbb2e7/README.md#installation)\r\n\r\n## Contributors\r\n\r\n[@cursssed](https://github.com/cursssed)\r\n\r\n## Commits\r\n\r\n[Compare v0.7.1 → v0.7.2](https://github.com/cursssed/PumpDump/compare/v0.7.1...v0.7.2)\r\n\r\n| Commit | Change | Author & co-authors |\r\n| --- | --- | --- |\r\n| [`edf6e50`](https://github.com/cursssed/PumpDump/commit/edf6e50b735021f30944dac3afbaa8f904bbb2e7) | Merge Pump &amp; Dump 0.7.2 | [@cursssed](https://github.com/cursssed) |\r\n| [`a2207fd`](https://git"
+      }
     }
   ]
 }

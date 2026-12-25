@@ -52,7 +52,8 @@
       "keep_on_update": [],
       "changelog": {
         "en": "## Fixes\n- **Pause menu and settings haptics on every other item over Bluetooth.** The mod stopped sending haptics to the pad between sounds and started again for the next one, and the pad lost every other short tick doing that. It now keeps sending silence between sounds, so every item ticks, as on a PS5. USB already worked this way.\n\n## Logging\n- `log_haptics=1` now also logs dropped haptic frames and the reports the layer sends to the pad, which helps with bug reports. It is off by default.\n\n## Install\nReplace `dualsense-ps5.dll` in your `mods` folder. Your `dualsense-ps5.ini` can stay. You"
-      }
+      },
+      "available": false
     },
     {
       "version": "1.2.2",
@@ -77,7 +78,8 @@
       "keep_on_update": [],
       "changelog": {
         "en": "## New\n- **The speaker follows Windows' output.** While Windows plays on headphones, phone calls and the police radio stay in your headphones and the pad's speaker is silent. Switch Windows to speakers or a television and they come from the pad again, without a restart. Headphones are told by the device's type or by its name (\"Headphones\", \"Headset\"), since some sound cards call their headphone output speakers.\n\n## Fixes\n- **Haptics and the speaker come back after a slow Bluetooth spell.** When the Bluetooth link was too slow, the pad went back to its own rumble until the game restarted. The link is now counted again every 10 seconds, and haptics and the speaker return once it is fast enough"
-      }
+      },
+      "available": false
     },
     {
       "version": "1.0.3",
@@ -102,7 +104,8 @@
       "keep_on_update": [],
       "changelog": {
         "en": "## Fixes\n- **Haptics broke after the first rumble (1.0.2).** 1.0.2 could not hook the layer's reports to the pad, because that part of the layer's executable is read-only, so its fix never ran. The log said `layer's DualSense reports: not seen: ... could not be written`. 1.0.3 makes that one entry writable, then read-only again. With 1.0.3 the log should say `layer's DualSense reports: seen`.\n- **Pause menu haptics on every other item, and haptics lost after driving.** A DualSense either rumbles or plays haptics, never both, and switching between the two lost haptics. While haptics stream, the pad now stays in haptics mode: the mod plays the layer's rumble in the haptics, a low hum on the le"
-      }
+      },
+      "available": false
     },
     {
       "version": "1.0.2",
@@ -127,7 +130,8 @@
       "keep_on_update": [],
       "changelog": {
         "en": "## Fixes\n- **Adaptive triggers, the R2 bump and the speaker could stop working (1.0.1).** 1.0.1 sent a report of its own to the pad once a second while haptics played. That made the pad drop the trigger effects and the speaker route. The report is gone.\n- **Haptics muted in a car, and after it.** Instead of that report, the mod clears the two vibration bits and the motors from the layer's own DualSense reports, but only while haptics sound. Trigger effects and the light bar in those reports go through as the layer sent them. When haptics start, the mod sends the layer's last report again without those bits, so the pad leaves rumble mode. When they stop, it sends that report as it was, so nor"
-      }
+      },
+      "available": false
     },
     {
       "version": "1.0.1",
@@ -152,7 +156,8 @@
       "keep_on_update": [],
       "changelog": {
         "en": "## Fixes\n- **USB: haptics stopped in a car and never came back.** A layer's rumble report puts the DualSense in rumble mode, which mutes haptics. The mod now switches the pad back to haptics whenever they start sounding, and keeps doing so once a second while they play. This works over USB and Bluetooth, and adaptive triggers and the light bar are left alone.\n- **No more checking for the controller every 2 seconds.** The mod looks once at start, then only when Windows reports that a device was connected or disconnected. A controller you connect or turn off is noticed instantly.\n\n## For layer authors\nThe exports `dualsense_ps5_bt_streaming` and `dualsense_ps5_bt_playing` are now `dualsense_ps"
-      }
+      },
+      "available": false
     },
     {
       "version": "1.2.3",
@@ -177,7 +182,8 @@
       "keep_on_update": [],
       "changelog": {
         "en": "## Fixes\n- **Bluetooth haptics are about three times quicker.** Over Bluetooth the pad was asked to hold about a fifth of a second of haptics before playing them, so they came after the sound like an echo. It now holds about 64 ms. The new setting `bt_haptics_buffer` (8 to 255) sets it: lower feels quicker, higher rides out a Bluetooth link that stalls. On a clean link 32 or 16 work too. Thanks to @hiddengecko0451 for finding it (#3).\n\n## New\n- **SteelSeries Sonar.** With Sonar as Windows' output, the speaker now follows the device chosen in Sonar (its Classic mode): on speakers, phone calls and the police radio come from the pad again; on headphones they stay in them. To find that device th"
-      }
+      },
+      "available": false
     },
     {
       "version": "1.2.5",
@@ -202,7 +208,8 @@
       "keep_on_update": [],
       "changelog": {
         "en": "## Fixes\n- **The game's Vibration Strength now scales the pad shakes.** The game multiplies every shake and impact by its Vibration & Haptics Strength before it reaches the motors; the mod's PS5 levels skipped that, so between 1 and 9 shakes stayed at full strength. They now follow the setting, as in the game.\n- **`game_vibration` works on every layer.** Where the layer has no hook of the game's settings to go through, the mod now reads the setting where the game itself keeps it, so 0 silences the haptics there too. Before, it was not read on such layers.\n- **VODKA 0.9.2's rumble levels.** VODKA 0.9.2 places its own copy of the PS5's shake levels on the same game code as the mod. Where VODKA"
-      }
+      },
+      "available": false
     }
   ]
 }

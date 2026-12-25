@@ -151,6 +151,30 @@
       "changelog": {
         "en": "**Helicopters, planes, bikes, trailers and a lot of crash fixes**\r\n\r\nYou told me boats work now but helicopters crash, so I went through every kind of vehicle I hadn't tested, plus all the crash logs you sent. Thanks for those.\r\n\r\n**Crashes**\r\n\r\n- **Helicopters**: two different crashes from your logs. Parts of a character got deleted or swapped while the game was still using them\r\n- **Random crashes while walking or driving around**: same kind of thing, with something that just happened to a character\r\n- **Boats**: the crash when your friend sits down in one\r\n- My mod and the game take turns properly now, even when a lot is going on. That didn't hold up in 0.3.9\r\n- 13 more crash guards\r\n\r\n**"
       }
+    },
+    {
+      "version": "0.4.8",
+      "released": "2026-12-24",
+      "asset": {
+        "url": "https://github.com/Brody987/duomp/releases/download/v0.4.8/Duomp-manual.zip",
+        "sha256": "cd847d1aedf1c382ad775f93bca65901383435c6d5dce1ae4c4093e386e8745a",
+        "size": 15610104
+      },
+      "builds": {},
+      "install": [
+        {
+          "from": "Duomp/mods/duomp.dll",
+          "to": "{mods}/"
+        },
+        {
+          "from": "Duomp/mods/duomp/**",
+          "to": "{mods}/duomp/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "The big one here is playing with 3 to 6 people. Everything two players share is now shared between all of you.\n\n**I've only tried the new stuff with pretend players so far, not real friends**, so expect bugs. Copy your story save first. Everyone needs 0.4.8 for the new things. People on 0.3.6 to 0.4.7 can still join, but they get it the old way.\n\n**3 to 6 players**\n- Animations, guns, reloads, punches, clothes, damage, cars, stars and police are shared between all of you, not just the host and the first friend\n- Everybody sees everybody in their seat, in cars with 4, 6 or more seats. No more name tags sitting in cars\n- If the driver leaves the game, the car stays for whoever is still in it. "
+      }
     }
   ]
 }

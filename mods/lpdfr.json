@@ -21,7 +21,9 @@
     "en": "Wait for dispatch and press T (LT + D-pad down) to answer a call.",
     "nl": "Wacht op een melding en druk op T (LT + D-pad omlaag) om hem aan te nemen."
   },
-  "images": [],
+  "images": [
+    "https://raw.githubusercontent.com/LPDFRMOD/LPDFR/master/docs/ui/mdt.png"
+  ],
   "claims": {
     "files": [],
     "hotkeys": [
@@ -148,6 +150,29 @@
       "keep_on_update": [],
       "changelog": {
         "en": "## LPDFR 0.9.5\n\nThe biggest update so far.\n\n### Calls you investigate\n- **78 stories across 35 calls.** Talk to everyone there, look them over, search the scene and have dispatch ring the caller back. What you've been told and found goes in your **case notes**, and can give you grounds for an arrest or a citation.\n\n### Traffic stops\n- **Loudspeaker.** Tell a driver to **move to a safer place**, **pull a little further ahead** or **stop right there**, from your police car or on foot, in the menu or by voice.\n- A driver you've cited or warned takes a moment before pulling out.\n\n### Backup, EMS, tow and the rest\n- Units **drive to you off the road**, between the trees, and leave the same way. I"
+      }
+    },
+    {
+      "version": "0.9.7",
+      "released": "2026-12-24",
+      "asset": {
+        "url": "https://github.com/LPDFRMOD/LPDFR/releases/download/v0.9.7/LPDFR-0.9.7.zip",
+        "sha256": "a7d9d40cb0d82bc34e0ebba73806c6f279d9c06faabeb30454c5589065a87f3c",
+        "size": 1951131
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "LPDFR.asi",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "## LPDFR 0.9.7\n\nEverything new since 0.9.5: 0.9.6 was never put out as a download, so it's all in here.\n\n**Most of what's new was made by [DignityDC](https://github.com/DignityDC).**\n\n### Career\n- **Ranks, certifications, commendations and transfers.** People can also report you: too many complaints and there's a hearing.\n\n### Repeat criminals and BOLOs\n- People you arrest, cite or lose are **kept on file** and can turn up again. Those who got away get a **BOLO**.\n\n### A busier Leonida\n- **Other units work their own calls** on the radio. Some turn into a call for help or a pursuit you can join.\n- **24 new calls**, 59 in all.\n- **Fires:** close the road, move people back and call the fire dep"
       }
     }
   ]

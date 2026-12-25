@@ -83,6 +83,30 @@
       "changelog": {
         "en": "Download **Swipe-Better-Relationship-1.4.1-beta.zip** below. Installation steps are in the README.\r\n\r\n- Five new languages: French, German, Italian, Polish and Russian\r\n- One package for all languages: the app detects the language of the game\r\n- Language option inside the app, in the Profile tab\r\n- Fixed: with newer VISE versions and frame generation on, the app could close right after opening\r\n- Fixed: a match could lock the phone and the controls\r\n- When VISE cannot draw the date buttons, the choices appear as a game notification\r\n\r\nRequires GTA VI 1.0.2.1 and VISE 0.7.1 or newer (not included). Beta: back up your save first."
       }
+    },
+    {
+      "version": "1.5.4-beta",
+      "released": "2026-12-24",
+      "asset": {
+        "url": "https://git.gtahub.st/luskinhamod/swipe-better-relationship/releases/download/v1.5.4-beta/Swipe-Better-Relationship-1.5.4-beta.zip",
+        "sha256": "d896e36fe337db2d436d6f922649f01768a0428e0a117c6bda19da1b6a006aa1",
+        "size": 12699677
+      },
+      "builds": {},
+      "install": [
+        {
+          "from": "plugins/**",
+          "to": "{exe}/plugins/"
+        },
+        {
+          "from": "scripts/**",
+          "to": "{exe}/scripts/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "Download **Swipe-Better-Relationship-1.5.4-beta.zip** below. Installation steps are in the README.\r\n\r\n### New\r\n- With the phone in your hand, the End key opens Swipe inside the phone, even if the icon is missing.\r\n- If the icon is not on the phone, the game now tells you what to do.\r\n- If a file of the mod is missing, a message appears on the screen. Before, nothing happened.\r\n\r\n### Fixed\r\n- With newer VISE versions and frame generation on, the date buttons did not stay on the screen.\r\n- A date could cancel when the person took too long to load.\r\n- Crash fixes in both plugins.\r\n\r\n**Updating:** close the game, copy the `plugins` and `scripts` folders again and replace all files. Your matches "
+      }
     }
   ]
 }

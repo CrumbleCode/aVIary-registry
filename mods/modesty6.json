@@ -171,6 +171,29 @@
       "changelog": {
         "en": "Download **Modesty6Manager.exe**, run it, click **Install**. It updates itself.\n(Modesty6.asi is the bare mod, for manual installs into your layer's mods folder.)\n"
       }
+    },
+    {
+      "version": "6.17.1",
+      "released": "2026-12-24",
+      "asset": {
+        "url": "https://github.com/Omar-Raslan-16006931/Modesty6/releases/download/v6.17.1/Modesty6.asi",
+        "sha256": "3db19246dcf1aa2ba07b0c1d6a8b8c3dcc44040fdd799601816e69c4f7c86e08",
+        "size": 778752
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "Modesty6.asi",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "Download **Modesty6Manager.exe**, run it, click **Install**. It updates itself.\n(Modesty6.asi is the bare mod, for manual installs into your layer's mods folder.)\n"
+      }
     }
   ]
 }

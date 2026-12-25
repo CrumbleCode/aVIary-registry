@@ -124,6 +124,29 @@
       "changelog": {
         "en": "﻿## VIStancer v1.1.0 (by Bepsi)\n\nIndependent GTA VI suspension, wheel size & stance tuner for **VI Script Extender (VISE)** — works with **VODKA** and any other GTA VI runner with VISE installed.\n\n> **Disclaimer:** Independent GTA VI mod created by **Bepsi**. Not affiliated with or endorsed by the original VStancer team.\n\n### What's New & Fixed in v1.1.0\n- **Frame-Generation-Safe External Direct2D / DirectWrite Overlay (`overlay_mode = external`, default):** Draws VIStancer through a transparent click-through layered window (`UpdateLayeredWindow` + software Direct2D + DirectWrite Segoe UI) with zero D3D11/D3D12/DXGI device creation and zero in-process `Present` hooks — letting VISE stay in *"
       }
+    },
+    {
+      "version": "1.3.0",
+      "released": "2026-12-24",
+      "asset": {
+        "url": "https://github.com/Bepsiii/VIStancer/releases/download/v1.3.0/VIStancer-v1.3.0-windows-x64.zip",
+        "sha256": "248c89ef1641d83c2cc68cb5438039d90f7d1bb2699361e5aef5c1e6acc08fb8",
+        "size": 245458
+      },
+      "builds": {},
+      "install": [
+        {
+          "from": "plugins/**",
+          "to": "{exe}/plugins/"
+        }
+      ],
+      "keep_on_update": [
+        "{exe}/plugins/VIStancer.ini",
+        "{exe}/plugins/VIStancer/presets.ini"
+      ],
+      "changelog": {
+        "en": "## VIStancer v1.3.0 (GTA VI 1.0.2.1 / VISE)\n\n**Created by Bepsi** — independent GTA VI mod, not affiliated with or endorsed by the original VStancer team.\n\n### Highlights\n- **Customizable Controller Menu Bind (`SETTINGS` tab & `VIStancer.ini`):**\n  - **Quick Preset Cycling (`Left` / `Right`):** Cycle through 12 presets (`LB+Down`, `LB+Up`, `LB+Left`, `LB+Right`, `RB+Down`, `RB+Up`, `RB+Left`, `RB+Right`, `LB+RB`, `L3+R3`, `Back+Down`, or `Disabled`).\n  - **Live Controller Capture (`Enter` / `A`):** Hold and release **any single button or multi-button combo** on your Xbox (XInput) or PlayStation / Switch (SDL3) controller to bind it live in-game (`Esc` cancels, `R` / `X` resets to `LB+Down`)."
+      }
     }
   ]
 }
