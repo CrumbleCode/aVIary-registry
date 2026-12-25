@@ -1,0 +1,65 @@
+{
+  "schema": 1,
+  "id": "mission-control",
+  "name": "Mission Control",
+  "author": "VI-Nexus",
+  "homepage": "https://git.gtahub.st/VI-Nexus/Mission-Control",
+  "license": "GPL-3.0",
+  "kind": "mod",
+  "category": [
+    "gameplay",
+    "menus"
+  ],
+  "summary": {
+    "en": "Skip or replay story missions, checkpoints and cutscenes.",
+    "nl": "Sla verhaalmissies, checkpoints en tussenfilmpjes over of speel ze opnieuw."
+  },
+  "description": {
+    "en": "A Kerosene addon in beta: skip a mission or checkpoint, skip one or every cutscene, and replay finished missions. Your saves are copied before a skip, which cannot be undone.",
+    "nl": "Een Kerosene-addon in bèta: sla een missie of checkpoint over, sla één of alle tussenfilmpjes over en speel afgewerkte missies opnieuw. Je saves worden gekopieerd voor je iets overslaat, want dat kan niet ongedaan gemaakt worden."
+  },
+  "how_to_use": {
+    "en": "Open Kerosene and go to Addons. For a replay, save by hand first and load that save when you are done; do not save during a replay.",
+    "nl": "Open Kerosene en ga naar Addons. Sla voor een replay eerst zelf op en laad die save als je klaar bent; sla niet op tijdens een replay."
+  },
+  "images": [],
+  "claims": {
+    "files": [],
+    "hotkeys": []
+  },
+  "requires": [
+    {
+      "id": "kerosene"
+    },
+    {
+      "id": "vicehook",
+      "min": "0.9.1"
+    }
+  ],
+  "conflicts": [],
+  "versions": [
+    {
+      "version": "0.1.9",
+      "released": "2026-12-25",
+      "asset": {
+        "url": "https://git.gtahub.st/VI-Nexus/Mission-Control/releases/download/v0.1.9/MissionControl-0.1.9.zip",
+        "sha256": "4457d57ddfbee314bc33b66fea0a6f2a504d693a5a7150001b8b17011019cfcb",
+        "size": 285318
+      },
+      "builds": {
+        "larp-more-better": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "MissionControl.asi",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "The first public version of Mission Control, a Kerosene addon for story missions.\r\n\r\n- **Skip missions.** Skip one you haven't started, or the one you're in. It counts as complete.\r\n- **Skip checkpoints and cutscenes.** One at a time, or every cutscene automatically.\r\n- **Replay finished missions.** You're taken close to the start, your other missions are hidden, and autosaves are held until you load your save.\r\n- **Your saves are copied first,** before every mission skip and replay.\r\n\r\n**Install:** close the game, extract the zip and copy `MissionControl.asi` next to `Kerosene.asi`. Then…"
+      }
+    }
+  ]
+}

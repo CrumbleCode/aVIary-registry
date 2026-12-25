@@ -1,0 +1,69 @@
+{
+  "schema": 1,
+  "id": "recast",
+  "name": "ReCast",
+  "author": "Chaneklaus",
+  "homepage": "https://github.com/Chaneklaus/ReCast",
+  "license": "GPL-3.0",
+  "kind": "mod",
+  "category": [
+    "characters"
+  ],
+  "summary": {
+    "en": "Play the story as any of its characters.",
+    "nl": "Speel het verhaal als eender welk personage."
+  },
+  "description": {
+    "en": "Pick a character from the story in a menu and play as them in Jason's or Lucia's place. Early version. Takes the place of Mandy's ReLove: use only one of the two.",
+    "nl": "Kies een personage uit het verhaal in een menu en speel als dat personage in de plaats van Jason of Lucia. Vroege versie. Vervangt Mandy's ReLove: gebruik er maar één van de twee."
+  },
+  "how_to_use": {
+    "en": "Press F3 (controller: hold LB and press D-pad left). The game almost stops while the menu is open. Back up your saves first.",
+    "nl": "Druk op F3 (controller: hou LB in en druk D-pad links). Het spel staat bijna stil zolang het menu open is. Maak eerst een back-up van je saves."
+  },
+  "images": [],
+  "claims": {
+    "files": [],
+    "hotkeys": [
+      "F3"
+    ]
+  },
+  "requires": [
+    {
+      "id": "vise",
+      "min": "0.9.8"
+    }
+  ],
+  "conflicts": [
+    "mandys-relove",
+    "mandy-love"
+  ],
+  "versions": [
+    {
+      "version": "1.0.1",
+      "released": "2026-12-24",
+      "asset": {
+        "url": "https://github.com/Chaneklaus/ReCast/releases/download/v1.0.1/ReCast-1.0.1.zip",
+        "sha256": "f6189e769a924b78e279456e8a72be607db64fe971daafc0afc2965533056b22",
+        "size": 26431120
+      },
+      "builds": {
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "plugins/recast.asi",
+          "to": "{exe}/plugins/"
+        },
+        {
+          "from": "scripts/**",
+          "to": "{exe}/scripts/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "Play the GTA VI story as any of its characters: 84 women for Lucia's place and 224 men for Jason's. Each one is picked in the mod's menu and dressed for each scene.\n\n## Read this first\n\n> [!WARNING]\n> **DO NOT USE MANDY'S RELOVE AND RECAST TOGETHER. USE ONLY ONE. REMOVE THE FILES OF MANDY'S RELOVE BEFORE YOU INSTALL RECAST.**\n\n**Many of its functions have not been tested on most of the characters**. Some may look wrong, and the game may crash. **Back up your saves before you try it.**\n\nIf something fails, please open an issue here with the character's name, what you were doing, a screenshot…"
+      }
+    }
+  ]
+}

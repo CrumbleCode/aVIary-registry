@@ -1,0 +1,75 @@
+{
+  "schema": 1,
+  "id": "haya-vi",
+  "name": "Haya VI",
+  "author": "natandiasm",
+  "homepage": "https://github.com/natandiasm/Haya-VI",
+  "license": "GPL-3.0",
+  "kind": "mod",
+  "category": [
+    "characters"
+  ],
+  "summary": {
+    "en": "Play the story without the nudity.",
+    "nl": "Speel het verhaal zonder naaktheid."
+  },
+  "description": {
+    "en": "Covers nudity with blur and turns cutscenes black while someone unclothed is close to the camera, with a key to show the scene anyway. Uses Kerosene for its menu. Do not use it together with Modesty.",
+    "nl": "Bedekt naaktheid met een waas en maakt tussenfilmpjes zwart zolang iemand zonder kleren dicht bij de camera is, met een toets om de scène toch te tonen. Gebruikt Kerosene voor zijn menu. Niet samen gebruiken met Modesty."
+  },
+  "how_to_use": {
+    "en": "Start the game: it works by itself. Settings are in Kerosene's menu. aVIary sets in_frame=1 under [overlay] in ViceHook.ini when that file exists; without it the blur is a grey panel.",
+    "nl": "Start het spel: het werkt vanzelf. De instellingen staan in het menu van Kerosene. aVIary zet in_frame=1 onder [overlay] in ViceHook.ini als dat bestand bestaat; zonder dat is de waas een grijs vlak."
+  },
+  "images": [],
+  "claims": {
+    "files": [],
+    "hotkeys": []
+  },
+  "requires": [
+    {
+      "id": "vicehook",
+      "min": "0.32.0"
+    },
+    {
+      "id": "kerosene",
+      "min": "0.13.5"
+    }
+  ],
+  "conflicts": [
+    "modesty",
+    "modesty6"
+  ],
+  "versions": [
+    {
+      "version": "0.3.1",
+      "released": "2026-12-25",
+      "asset": {
+        "url": "https://github.com/natandiasm/Haya-VI/releases/download/v0.3.1/HayaVI-0.3.1.zip",
+        "sha256": "152631b9025073102ad776d83c80437cece3ba8a08f7f44f1f1ffd3c299f6a34",
+        "size": 137014
+      },
+      "builds": {
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "HayaVI-0.3.1/HayaVI.asi",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "**Full Changelog**: https://github.com/natandiasm/Haya-VI/compare/v0.3.0...v0.3.1"
+      },
+      "ini": [
+        {
+          "file": "{mods}/ViceHook.ini",
+          "section": "overlay",
+          "key": "in_frame",
+          "value": "1"
+        }
+      ]
+    }
+  ]
+}

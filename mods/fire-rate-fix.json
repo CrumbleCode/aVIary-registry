@@ -1,0 +1,60 @@
+{
+  "schema": 1,
+  "id": "fire-rate-fix",
+  "name": "Fire Rate Fix",
+  "author": "kGierek",
+  "homepage": "https://github.com/kGierek/fire-rate-fix",
+  "license": "GPL-3.0",
+  "kind": "mod",
+  "category": [
+    "gameplay"
+  ],
+  "summary": {
+    "en": "Guns fire at their real speed at any frame rate.",
+    "nl": "Wapens vuren op hun echte snelheid bij elke framerate."
+  },
+  "description": {
+    "en": "Below 60 fps automatic guns, pistols and pump shotguns fire slower than they should. This fix gives them their real rate of fire. Tested with VISE 0.9.8 at 20 to 59 fps.",
+    "nl": "Onder 60 fps vuren automatische wapens, pistolen en pompgeweren trager dan ze zouden moeten. Deze fix geeft ze hun echte vuursnelheid. Getest met VISE 0.9.8 bij 20 tot 59 fps."
+  },
+  "how_to_use": {
+    "en": "Nothing to do: it works as soon as the game runs. If something is off, FireRateFix.log is next to the plugin.",
+    "nl": "Niets te doen: het werkt zodra het spel draait. Gaat er iets mis, dan staat FireRateFix.log naast de plugin."
+  },
+  "images": [],
+  "claims": {
+    "files": [],
+    "hotkeys": []
+  },
+  "requires": [
+    {
+      "id": "vise",
+      "min": "0.9.8"
+    }
+  ],
+  "conflicts": [],
+  "versions": [
+    {
+      "version": "1.0.0",
+      "released": "2026-12-25",
+      "asset": {
+        "url": "https://github.com/kGierek/fire-rate-fix/releases/download/1.0.0/FireRateFix-1.0.0.zip",
+        "sha256": "7222537ec6b18a6c0e800e80c10039d17b3dbc5f24bf4ca49a7603239c628a95",
+        "size": 439749
+      },
+      "builds": {
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "FireRateFix.asi",
+          "to": "{exe}/plugins/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "* Fixed: pistols no longer lose shots at low FPS when you click fast\r\n* Fixed: the mod now also works in slow motion"
+      }
+    }
+  ]
+}

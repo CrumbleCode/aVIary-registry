@@ -1,0 +1,60 @@
+{
+  "schema": 1,
+  "id": "better-atms",
+  "name": "Better ATMs",
+  "author": "Chadwick2332",
+  "homepage": "https://github.com/clock-worked/better-atms",
+  "license": "MIT",
+  "kind": "mod",
+  "category": [
+    "gameplay"
+  ],
+  "summary": {
+    "en": "A faster ATM screen: pick the exact amount in a few presses.",
+    "nl": "Een sneller geldautomaatscherm: kies het exacte bedrag in een paar drukken."
+  },
+  "description": {
+    "en": "Same machine, same look, but you choose the exact amount to take out or put in with a few presses. A VISE package; ViceHook is not needed.",
+    "nl": "Dezelfde automaat, dezelfde look, maar je kiest het exacte bedrag om af te halen of te storten met een paar drukken. Een VISE-pakket; ViceHook is niet nodig."
+  },
+  "how_to_use": {
+    "en": "Use an ATM in the game as usual.",
+    "nl": "Gebruik een geldautomaat in het spel zoals gewoonlijk."
+  },
+  "images": [],
+  "claims": {
+    "files": [],
+    "hotkeys": []
+  },
+  "requires": [
+    {
+      "id": "vise",
+      "min": "0.9.7"
+    }
+  ],
+  "conflicts": [],
+  "versions": [
+    {
+      "version": "1.0.2",
+      "released": "2026-12-24",
+      "asset": {
+        "url": "https://github.com/clock-worked/better-atms/releases/download/v1.0.2/Better-ATMs-1.0.2.zip",
+        "sha256": "20a737dc87a3988a4d699cf4530484081b5f47ff9045f6f1019c239632a5f42d",
+        "size": 139664
+      },
+      "builds": {
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "packages/atm_mod/**",
+          "to": "{exe}/packages/atm_mod/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "Extract the zip into the folder with your launcher's `.exe` (VODKA: the folder with `vodka.exe`; LMB: the `bin` folder). Needs GTA VI build 1.0.2.1 and [VISE 0.9.7 or newer](https://github.com/letilav0/VISE/releases/latest). Full steps are in the [README](https://github.com/clock-worked/better-atms#install).\n\n**Updating from 1.0.1:** close the game, delete `packages/atm_mod`, then extract the new version.\n**Updating from 1.0.0:** remove the old files first, see [Install](https://github.com/clock-worked/better-atms#install).\n\n## Fixed\n- The Transactions page showed \"Unknown $0\" instead of your…"
+      }
+    }
+  ]
+}

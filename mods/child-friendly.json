@@ -1,0 +1,69 @@
+{
+  "schema": 1,
+  "id": "child-friendly",
+  "name": "Child Friendly",
+  "author": "AllTooSloppy",
+  "homepage": "https://git.gtahub.st/AllTooSloppy/child-friendly-mod",
+  "license": "MIT",
+  "kind": "mod",
+  "category": [
+    "gameplay"
+  ],
+  "summary": {
+    "en": "A calm free roam for kids: no missions, guns, blood, nudity or drugs.",
+    "nl": "Een rustig vrij spel voor kinderen: geen missies, wapens, bloed, naaktheid of drugs."
+  },
+  "description": {
+    "en": "Experimental and in need of testing. Turns free roam into a calm world for children. Works best on a 100% save.",
+    "nl": "Experimenteel, moet nog getest worden. Maakt van vrij spel een rustige wereld voor kinderen. Werkt het best op een save met 100%."
+  },
+  "how_to_use": {
+    "en": "Load a save (best one at 100%) and play free roam. Settings are in plugins\\ChildFriendly.ini.",
+    "nl": "Laad een save (best een op 100%) en speel in vrij spel. Instellingen staan in plugins\\ChildFriendly.ini."
+  },
+  "images": [],
+  "claims": {
+    "files": [],
+    "hotkeys": []
+  },
+  "requires": [
+    {
+      "id": "vise"
+    }
+  ],
+  "conflicts": [],
+  "versions": [
+    {
+      "version": "0.8.0",
+      "released": "2026-12-25",
+      "asset": {
+        "url": "https://git.gtahub.st/AllTooSloppy/child-friendly-mod/releases/download/v0.8.0/ChildFriendlyMod-0.8.0.zip",
+        "sha256": "d73e571cdb9cfc094a43c118bfc7510eaae0346aa5406837606b59da939c7a0a",
+        "size": 83044
+      },
+      "builds": {
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "plugins/ChildFriendly.asi",
+          "to": "{exe}/plugins/"
+        },
+        {
+          "from": "plugins/ChildFriendly.ini",
+          "to": "{exe}/plugins/"
+        },
+        {
+          "from": "scripts/child_friendly.luau",
+          "to": "{exe}/scripts/"
+        }
+      ],
+      "keep_on_update": [
+        "{exe}/plugins/ChildFriendly.ini"
+      ],
+      "changelog": {
+        "en": "> ## ⚠️ Read this first\r\n>\r\n> **This version has not been tested in the game yet.** The switches for Snapmatic, the radio and weapons have only been checked outside the game. [0.5.0](https://git.gtahub.st/AllTooSloppy/child-friendly-mod/releases/tag/v0.5.0) is the last version that was tried in the game.\r\n>\r\n> **The mod is fresh and experimental, and it needs testing.**\r\n>\r\n> - **Ideally, only play it on a save with 100% completion.** It switches the missions off, so you can't progress the story with it.\r\n> - **Use a copy of your save, never your only one.** Drug items can disappear from a…"
+      }
+    }
+  ]
+}

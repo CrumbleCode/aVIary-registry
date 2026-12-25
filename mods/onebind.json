@@ -1,0 +1,67 @@
+{
+  "schema": 1,
+  "id": "onebind",
+  "name": "OneBind",
+  "author": "nfmous",
+  "homepage": "https://github.com/nfmous/OneBind",
+  "license": "MIT",
+  "kind": "mod",
+  "category": [
+    "menus",
+    "tools"
+  ],
+  "summary": {
+    "en": "One key for every mod menu.",
+    "nl": "Eén toets voor elk modmenu."
+  },
+  "description": {
+    "en": "Press F6 and OneBind lists every installed mod with a menu of its own; open any of them from that list with keyboard, mouse or controller. Mods need no support for it.",
+    "nl": "Druk op F6 en OneBind toont elke geïnstalleerde mod met een eigen menu; open er eender welke vanuit die lijst met toetsenbord, muis of controller. Mods hoeven het niet te ondersteunen."
+  },
+  "how_to_use": {
+    "en": "Press F6 (controller: hold both stick clicks) and pick a mod.",
+    "nl": "Druk op F6 (controller: hou beide sticks ingeklikt) en kies een mod."
+  },
+  "images": [],
+  "claims": {
+    "files": [],
+    "hotkeys": [
+      "F6"
+    ]
+  },
+  "requires": [
+    {
+      "id": "vise",
+      "min": "0.9.8"
+    }
+  ],
+  "conflicts": [],
+  "versions": [
+    {
+      "version": "1.0",
+      "released": "2026-12-25",
+      "asset": {
+        "url": "https://github.com/nfmous/OneBind/releases/download/v1.0/OneBind1.0.zip",
+        "sha256": "659b19be1a194107f46f6d5cc873deea11692f2a7ceb07cdeb402c49aad5e45e",
+        "size": 672577
+      },
+      "builds": {
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "plugins/**",
+          "to": "{exe}/plugins/"
+        },
+        {
+          "from": "scripts/**",
+          "to": "{exe}/scripts/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "**One key for every mod menu.** Press F6 and OneBind lists every installed VISE mod that has a menu of its own. Pick one and it opens. Back out of it and the list is there again, ready for the next one.\n\n- Finds mods by itself. They need no support for OneBind, and no mod file is changed.\n- The list works with keyboard, mouse or controller (hold both stick clicks to open it).\n- Once a mod's menu is open, every key except F6 goes to that mod.\n\n### Install\n\n1. Close the game.\n2. Open the `bin` folder that has `vise_core.dll` in it.\n3. Copy the `plugins` and `scripts` folders from…"
+      }
+    }
+  ]
+}

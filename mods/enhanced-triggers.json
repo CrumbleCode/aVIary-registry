@@ -1,0 +1,62 @@
+{
+  "schema": 1,
+  "id": "enhanced-triggers",
+  "name": "Enhanced Triggers",
+  "author": "kGierek",
+  "homepage": "https://github.com/kGierek/enhanced-triggers",
+  "license": "GPL-3.0",
+  "kind": "mod",
+  "category": [
+    "vehicles",
+    "tools"
+  ],
+  "summary": {
+    "en": "Realistic DualSense adaptive triggers for guns, cars and more.",
+    "nl": "Realistische adaptieve triggers voor de DualSense bij wapens, auto's en meer."
+  },
+  "description": {
+    "en": "Each gun, the gas and brake pedals, starting a car or motorbike and more get their own trigger feel on a DualSense or DualSense Edge, with an in-game menu: 5 colour themes, size and position.",
+    "nl": "Elk wapen, het gas- en rempedaal, het starten van een auto of motor en meer krijgen een eigen gevoel in de triggers van een DualSense of DualSense Edge, met een menu in het spel: 5 kleurthema's, grootte en positie."
+  },
+  "how_to_use": {
+    "en": "Connect a DualSense and start the game. Press F3 (controller: hold R1 and press D-pad down) for the menu.",
+    "nl": "Sluit een DualSense aan en start het spel. Druk op F3 (controller: hou R1 in en druk D-pad omlaag) voor het menu."
+  },
+  "images": [],
+  "claims": {
+    "files": [],
+    "hotkeys": [
+      "F3"
+    ]
+  },
+  "requires": [
+    {
+      "id": "vise"
+    }
+  ],
+  "conflicts": [],
+  "versions": [
+    {
+      "version": "0.2.6",
+      "released": "2026-12-25",
+      "asset": {
+        "url": "https://github.com/kGierek/enhanced-triggers/releases/download/0.2.6/EnhancedTriggers-0.2.6.zip",
+        "sha256": "25b13b9d4c829be98bbae38dc1dcb0233c03bd841ce1a8e735e90c6135033e83",
+        "size": 867098
+      },
+      "builds": {
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "EnhancedTriggers.asi",
+          "to": "{exe}/plugins/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "R2 joins in when Jason and Lucia hold hands, the light bar answers your own siren, and the wanted stars on the controller light up as soon as a crime is reported.\r\n\r\n## New\r\n\r\n- **Hold hands:** while Jason and Lucia hold hands, R2 pushes back softly at the end of its pull, like a hand you squeeze. It can start earlier, be firmer or be off, and there is a heartbeat in R2 if you like (off by default)\r\n- **Your own siren:** turn on the siren of your police car, and the light bar flashes red and blue for a moment. If you like, it goes on for as long as the siren does\r\n- **Wanted stars while a…"
+      }
+    }
+  ]
+}
