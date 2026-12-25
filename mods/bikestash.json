@@ -21,7 +21,12 @@
     "en": "At a motorbike press Y (controller) to open the storage, then X to stow a bag or open the bag list.",
     "nl": "Druk bij een motor op Y (controller) om de opslag te openen, en dan op X om een tas op te bergen of de lijst te openen."
   },
-  "images": [],
+  "images": [
+    "https://raw.githubusercontent.com/matstar862/BikeStash/main/pictures/0-cover.jpg",
+    "https://raw.githubusercontent.com/matstar862/BikeStash/main/pictures/2-10-bags-storage.jpg",
+    "https://raw.githubusercontent.com/matstar862/BikeStash/main/pictures/6-main-2-bags-storage.jpg",
+    "https://raw.githubusercontent.com/matstar862/BikeStash/main/pictures/4-sell-to-fence.jpg"
+  ],
   "claims": {
     "files": [],
     "hotkeys": []
@@ -43,8 +48,8 @@
         "size": 384181
       },
       "builds": {
-        "vodka": "untested",
-        "victory-suspect": "untested"
+        "victory-suspect": "untested",
+        "vodka": "untested"
       },
       "install": [
         {
@@ -55,6 +60,75 @@
       "keep_on_update": [],
       "changelog": {
         "en": "Bug fix. Please use this instead of 0.9.24.\n\n- In 0.9.24, a bag could wrongly appear in your own bike if you put it in, went back to an older save and played on from there. That no longer happens.\n- Speed is about the same as 0.9.23.\n- **Updating?** Take the bags out of your own bikes first. Bags left in them may be lost.\n- One download with both versions: 2 bags or 10 bags. Install one.\n- Needs game build 1.0.2.1 and ViceHook 0.27.0 or newer."
+      }
+    },
+    {
+      "version": "0.9.24",
+      "released": "2026-12-25",
+      "asset": {
+        "url": "https://github.com/matstar862/BikeStash/releases/download/v0.9.24/BikeStash-0.9.24.zip",
+        "sha256": "aac105c26142f810a77aed521a0dc804b2d5daccf51cccf00bdc2a56c2d3bc86",
+        "size": 384307
+      },
+      "builds": {
+        "victory-suspect": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "2 bags/BikeStash.asi",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "A small speed update.\n\n- The mod stops reading your inventory when there are no bags to remember in your own bikes. If you have an old `BikeStash-bags.txt` and play another save, it now takes about 0.04 ms per frame instead of 0.16 ms (my PC, busy street, ViceHook's own meter).\n- With bags in your own bikes it takes about the same as 0.9.23: 0.06 to 0.10 ms per frame in my tests.\n- **Updating?** Take the bags out of your own bikes first. Bags left in them may be lost.\n- One download with both versions: 2 bags or 10 bags. Install one.\n- Needs game build 1.0.2.1 and ViceHook 0.27.0 or newer.\n"
+      }
+    },
+    {
+      "version": "0.9.23",
+      "released": "2026-12-25",
+      "asset": {
+        "url": "https://github.com/matstar862/BikeStash/releases/download/v0.9.23/BikeStash-0.9.23.zip",
+        "sha256": "0441a75b1274af816cb11d24b0ac9377b6754dc252144537e840fac462ed832e",
+        "size": 384149
+      },
+      "builds": {
+        "victory-suspect": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "2 bags/BikeStash.asi",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "Much lighter on your game. In a busy street on my PC, ViceHook's own meter went from about 0.40 ms to 0.01 ms per frame, and the worst single frame from 5.9 ms to 0.13 ms.\n\nThanks to **Ionosphere** on gta6-mods.fr, who measured the slowdown and reported it.\n\n- Finding motorbikes no longer goes through every vehicle around you.\n- Your inventory is only read when you have bags in your own bikes, a little at a time.\n- **Updating?** Take the bags out of your own bikes first. Bags left in them may be lost.\n- One download with both versions: 2 bags or 10 bags. Install one.\n- Needs game build 1.0.2.1 and ViceHook 0.27.0 or newer.\n"
+      }
+    },
+    {
+      "version": "0.9.22",
+      "released": "2026-12-24",
+      "asset": {
+        "url": "https://github.com/matstar862/BikeStash/releases/download/v0.9.22/BikeStash-0.9.22.zip",
+        "sha256": "a0b18ace359f2e71bdb1ec9d91cd3051ac4764d4f610eaeec7c542169a62c2b9",
+        "size": 379362
+      },
+      "builds": {
+        "victory-suspect": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "2 bags/BikeStash.asi",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "First public release. Stash bags on motorbikes in GTA VI story mode, with the game's own menus.\n\n- One download with both versions: 2 bags or 10 bags. Install one.\n- Needs game build 1.0.2.1 and ViceHook 0.27.0 or newer.\n- How to install, and what isn't tested yet: see the front page.\n"
       }
     }
   ]

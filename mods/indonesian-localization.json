@@ -70,6 +70,26 @@
       "changelog": {
         "en": "**ANWindonesia v1.1.1** — rilis penuh perbaikan kecil di atas v1.1.0.\n\n## Perubahan\n- Prompt looting mayat (UI **\"Loot\"**, worklist line 272008 + 4 DUP) dikembalikan ke default English: **Loot** (sebelumnya \"Jarahan\").\n- README / CHANGELOG / data review owner diperbarui (6.239 override).\n\n## Line yang dimodifikasi (review manusia)\n\n| Bagian | Line dimodifikasi |\n|---|---:|\n| **Prologue** (Chapter 1) | 69 |\n| **Chapter 1** (22 misi) | 159 |\n| **Chapter 2** (15 misi) | 9 |\n| Chapter 3–5, World Interactions, Remaining | 6.071 |\n| **Total** | **6.239** |\n\n> “Line dimodifikasi” = jumlah baris yang punya override manual di `manual_overrides.tsv` (total 6.239).\n\n> **Catatan owner:** Ini side projec"
       }
+    },
+    {
+      "version": "1.2.0",
+      "released": "2026-12-25",
+      "asset": {
+        "url": "https://github.com/attala28/ANWindonesia/releases/download/v1.2.0/ANWindonesia_v1.2.0.dll",
+        "sha256": "09c966e8a5bd888ff20cc36d1e9b18f81a99c08281be9723453e330da23d41da",
+        "size": 36973568
+      },
+      "builds": {},
+      "install": [
+        {
+          "from": "ANWindonesia_v1.2.0.dll",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "**ANWindonesia v1.2.0 - UI, judul misi, fix typo, dan Jason ↔ Lucia improvement.** Rilis penuh di atas v1.1.2.\n\n## Perubahan utama\n\n- **Baku UI diterapkan:** **3.596 baris UI murni** dari 3.603 usulan. Tujuh baris yang sudah memiliki koreksi manual dipertahankan apa adanya. Perubahan manual UI lain seperti `Loot`, `Tenangkan`, `WAiNK IT`, `Damage`, dan judul main mission tidak diubah.\n- **Baku Social Media selektif:** **423 baris** diterapkan untuk **Berita/artikel** (256) dan **Iklan sponsor** (167). Lima baris iklan dikecualikan agar nada iklannya tetap santai. Postingan, komentar, forum, akun/handle, dan kategori non-formal lain (**15.454 baris**) tidak diubah.\n- **Judul main mission fina"
+      }
     }
   ]
 }

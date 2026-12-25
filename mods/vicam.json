@@ -21,7 +21,9 @@
     "en": "Load your game and press F7 for VODKA's first person. U opens the menu. Restart the game after changing the mod; do not reload ViceHook plugins while playing.",
     "nl": "Laad je spel en druk op F7 voor de first person van VODKA. U opent het menu. Herstart het spel na een wijziging; herlaad geen ViceHook-plugins tijdens het spelen."
   },
-  "images": [],
+  "images": [
+    "https://raw.githubusercontent.com/corderoooooo/VICam/main/assets/menu.png"
+  ],
   "claims": {
     "files": [],
     "hotkeys": [

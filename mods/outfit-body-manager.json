@@ -137,6 +137,26 @@
       "changelog": {
         "en": "**Download `OutfitBodyManager-<version>-Setup.exe`**, close the game and run it. Its first page asks for the mods folder\nyour runner loads mods from: everything goes in there. If you don't have [ViceHook](https://github.com/0x000NULL/vicehook)\nyet, it offers to download it and put it in that folder for you. In game hold **R3** and press **d-pad Left** (or press **F3**).\n(Portable: the `-portable.zip`, then `install.bat`. Already installed? Run `update.bat`.)\n\nNew in 1.3.4 (a test release):\n\nThis one is for testing. Most of its fixes haven't been tried in game yet, so **keep a separate copy of your game save**\nbefore you try it. If something goes wrong, send your **ViceHook.log** (in your mod"
       }
+    },
+    {
+      "version": "1.4.0",
+      "released": "2026-12-25",
+      "asset": {
+        "url": "https://github.com/relevant3131/outfit-body-manager/releases/download/v1.4.0/OutfitBodyManager-1.4.0-portable.zip",
+        "sha256": "dc6bef84999bdcbd3fef588ce839c3b8f902d056e92b92b063af1a665453b332",
+        "size": 16224569
+      },
+      "builds": {},
+      "install": [
+        {
+          "from": "OutfitBodyManager/OutfitBodyManager.asi",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "**Download `OutfitBodyManager-<version>-Setup.exe`**, close the game and run it. Its first page asks for the mods folder\r\nyour runner loads mods from: everything goes in there. If you don't have [ViceHook](https://github.com/0x000NULL/vicehook)\r\nyet, it offers to download it and put it in that folder for you. In game hold **R3** and press **d-pad Left** (or press **F3**).\r\n(Portable: the `-portable.zip`, then `install.bat`. Already installed? Run `update.bat`. Linux and Steam Deck: the\r\n`-portable.zip`, then `bash install.sh`.)\r\n\r\n## New in 1.4.0: the BIG bug fix and stability update\r\n\r\nHello again everyone, and happy holidays! This update is all about bugs and stability. We went through you"
+      }
     }
   ]
 }

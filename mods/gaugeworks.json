@@ -21,7 +21,12 @@
     "en": "Press F6 for the menu, or click both sticks on a controller. With OneBind installed, open it from OneBind's list.",
     "nl": "Druk op F6 voor het menu, of klik beide sticks in op een controller. Met OneBind open je het vanuit de lijst van OneBind."
   },
-  "images": [],
+  "images": [
+    "https://raw.githubusercontent.com/nfmous/Gaugeworks/main/screenshots/1-drive.png",
+    "https://raw.githubusercontent.com/nfmous/Gaugeworks/main/screenshots/2-engine-off.png",
+    "https://raw.githubusercontent.com/nfmous/Gaugeworks/main/screenshots/3-menu.png",
+    "https://raw.githubusercontent.com/nfmous/Gaugeworks/main/screenshots/rpm-styles.png"
+  ],
   "claims": {
     "files": [],
     "hotkeys": [
@@ -60,6 +65,32 @@
       "keep_on_update": [],
       "changelog": {
         "en": "First release of Gaugeworks, a highly configurable, lightweight speedometer for GTA VI, made for VISE.\n\n**Install:** close the game, then copy the `plugins` and `scripts` folders from `Gaugeworks.zip` into the folder that contains `vise_core.dll`. Press F6 in the game for the settings.\n\nMade and tested with VISE 0.9.8 and game version 1.0.2.1. On other game versions some parts may not work."
+      }
+    },
+    {
+      "version": "1.0.1",
+      "released": "2026-12-25",
+      "asset": {
+        "url": "https://github.com/nfmous/Gaugeworks/releases/download/v1.0.1/Gaugeworks.zip",
+        "sha256": "fa699419d58c7afbefcdfb430256c34f835d7e9ef46cb83e400c1bef63fbfe60",
+        "size": 381045
+      },
+      "builds": {
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "plugins/**",
+          "to": "{exe}/plugins/"
+        },
+        {
+          "from": "scripts/**",
+          "to": "{exe}/scripts/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "Gaugeworks now tells you when there is a newer version.\n\n- When the game starts, it asks GitHub once for the latest version number. If there is a newer one, a message at the right of the screen says so for about 10 seconds.\n- Nothing is downloaded or installed by itself.\n- To turn it off: **General > Check for updates** in the menu.\n\n**Update:** close the game and replace both files with the new ones. Your settings are kept.\n\n**Install:** close the game, then copy the `plugins` and `scripts` folders from `Gaugeworks.zip` into the folder that contains `vise_core.dll`. Press F6 in the game for the settings.\n\nMade and tested with VISE 0.9.8 and game version 1.0.2.1. On other game versions some "
       }
     }
   ]

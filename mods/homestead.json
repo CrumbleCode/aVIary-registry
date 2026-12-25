@@ -258,6 +258,34 @@
       "changelog": {
         "en": "## Homestead 0.4.0\n\n**The Homestead UI has been completely revamped and is accessible with the H key in game. No more app, no more pause menu.**\n\n![The Vehicles page with a pickup being dragged from Belville House to Star Island Mansion](https://git.gtahub.st/seven/homestead/releases/download/v0.4.0/vehicles.jpg)\n\n### New\n\n- **One menu.** Press **H** anywhere on foot in free roam. It has what you can do where you stand, your properties and those for sale, your cars and boats, and settings, in the game's own look. At a place you own, H and then Enter starts furnishing. **The phone app and the row in the pause menu are gone.** Parties, homes and cars are all under H.\n- **Quick wheel.** Hold **"
       }
+    },
+    {
+      "version": "0.4.1",
+      "released": "2026-12-25",
+      "asset": {
+        "url": "https://git.gtahub.st/seven/homestead/releases/download/v0.4.1/Homestead-0.4.1.zip",
+        "sha256": "42a37d1b0aec6cae58681b01769cc501409c94f744cea33852c53e9142cac23d",
+        "size": 95700570
+      },
+      "builds": {
+        "larpcity": "untested",
+        "victory": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "homestead.dll",
+          "to": "{mods}/"
+        },
+        {
+          "from": "Homestead/**",
+          "to": "{mods}/Homestead/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "## Homestead 0.4.1\n\n**Merry Christmas! There's a free holiday pack for your homes, and Jason and Lucia now have a day of their own at home.**\n\n![The Christmas decorations in a showroom: a tree with gifts, a mantel with stockings under a Homestead neon, a glowing reindeer and tree](https://git.gtahub.st/seven/homestead/releases/download/v0.4.1/christmas.jpg)\n\n### New\n\n- **Christmas pack.** 24 decorations for your home and yard: a tree, gifts, stockings, wreaths, snow globes, rugs, a Homestead neon, and a reindeer and tree that light up your yard at night. It's an optional 40 MB download. Get it under **Add-ons** in the new [Homestead.exe](https://git.gtahub.st/seven/homestead-installer/releas"
+      }
     }
   ]
 }

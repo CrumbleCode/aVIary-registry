@@ -232,6 +232,35 @@
       "changelog": {
         "en": "This release is a **convenient packaged build** of what is in the repo, not the only way to use NativeQuit.\n\n> [!NOTE]\n> Prefer not to trust a binary? [Clone the source](https://github.com/0xAuro/NativeQuit), run `cargo build --release --locked`, rename `NativeQuit.dll` -> `NativeQuit.asi`, and copy `NativeQuit.ini.example` beside it.\n\n## Install\n\n* Download `NativeQuit-v0.4.4.zip` from the assets below and extract `NativeQuit.asi` and `NativeQuit.ini` into the host **`plugins/`** folder (alongside other VISE modules).\n\n## Changelog\n\n### Bug Fixes\r\n\r\n* **ui:** restore proper loading animation on save and quit ([#81](https://github.com/0xAuro/NativeQuit/issues/81)) ([ec38bed](https://github.c"
       }
+    },
+    {
+      "version": "0.4.5",
+      "released": "2026-12-25",
+      "asset": {
+        "url": "https://github.com/0xAuro/NativeQuit/releases/download/v0.4.5/NativeQuit-v0.4.5.zip",
+        "sha256": "7f68b2233cac5db6ff4a29329cf606883e4e8179573db4ae783649cb98e07f99",
+        "size": 253370
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "NativeQuit.asi",
+          "to": "{exe}/plugins/"
+        },
+        {
+          "from": "NativeQuit.ini",
+          "to": "{exe}/plugins/"
+        }
+      ],
+      "keep_on_update": [
+        "{exe}/plugins/NativeQuit.ini"
+      ],
+      "changelog": {
+        "en": "This release is a **convenient packaged build** of what is in the repo, not the only way to use NativeQuit.\n\n> [!NOTE]\n> Prefer not to trust a binary? [Clone the source](https://github.com/0xAuro/NativeQuit), run `cargo build --release --locked`, rename `NativeQuit.dll` -> `NativeQuit.asi`, and copy `NativeQuit.ini.example` beside it.\n\n## Install\n\n* Download `NativeQuit-v0.4.5.zip` from the assets below and extract `NativeQuit.asi` and `NativeQuit.ini` into the host **`plugins/`** folder (alongside other VISE modules).\n\n## Changelog\n\n### Bug Fixes\r\n\r\n* **modal:** eliminate open hiccup and ignore overlay windows on clean exit ([#92](https://github.com/0xAuro/NativeQuit/issues/92)) ([1fd6a20]("
+      }
     }
   ]
 }

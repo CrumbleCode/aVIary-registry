@@ -49,7 +49,8 @@
       "keep_on_update": [],
       "changelog": {
         "en": "**Renamed:** Leonida Presence is now **Leonida Joyride**. What it shows is the same as in 0.2.0.\n\n**Install**\nCopy `leonida_joyride.dll` into the `mods` folder beside `vodka.exe` and press Play.\n\n**Updating from 0.2.0 or older:** remove `leonida_presence.dll` first, so you don't run both. If you have your own `leonida_presence.cars.txt` or `leonida_presence.areas.txt`, rename them to `leonida_joyride.cars.txt` and `leonida_joyride.areas.txt`.\n\nGame build 1.0.2.1 only. Tested with VODKA 0.8.1; LarpCity should work but is untested. The place lines are not yet fully tested in the game.\n\nSHA-256: "
-      }
+      },
+      "available": false
     },
     {
       "version": "0.4.0",
@@ -72,7 +73,8 @@
       "keep_on_update": [],
       "changelog": {
         "en": "**Mission names.** While a mission runs, the status shows \"Mission: <its name>\", read from the running game. No list of names is shipped.\n\n**Also new**\n- The app icon is the big picture, with your character small in the corner.\n- The wanted level is shorter: \"★3 · On the run in ...\".\n- No area during a mission.\n- \"Game paused\" on the pause menu, and \"In <area>\" while paused or on the map.\n- Boats read \"Sailing a ...\", strip clubs \"Visiting ...\", and the menu \"In the main menu\".\n\n**Install or update**\nCopy `leonida_joyride.dll` into the `mods` folder beside `vodka.exe`, replacing the old one, and press Play.\n\nGame build 1.0.2.1 only. Tested with VODKA 0.9.0. Mission names have been seen worki"
-      }
+      },
+      "available": false
     }
   ]
 }

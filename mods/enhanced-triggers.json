@@ -57,6 +57,94 @@
       "changelog": {
         "en": "R2 joins in when Jason and Lucia hold hands, the light bar answers your own siren, and the wanted stars on the controller light up as soon as a crime is reported.\r\n\r\n## New\r\n\r\n- **Hold hands:** while Jason and Lucia hold hands, R2 pushes back softly at the end of its pull, like a hand you squeeze. It can start earlier, be firmer or be off, and there is a heartbeat in R2 if you like (off by default)\r\n- **Your own siren:** turn on the siren of your police car, and the light bar flashes red and blue for a moment. If you like, it goes on for as long as the siren does\r\n- **Wanted stars while a…"
       }
+    },
+    {
+      "version": "0.2.5",
+      "released": "2026-12-24",
+      "asset": {
+        "url": "https://github.com/kGierek/enhanced-triggers/releases/download/0.2.5/EnhancedTriggers-0.2.5.zip",
+        "sha256": "d526364ec2babbbd468629635ed4ed258d5392f8c2e91040be5061b317323d0a",
+        "size": 853395
+      },
+      "builds": {
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "EnhancedTriggers.asi",
+          "to": "{exe}/plugins/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "The light bar joins in, down to lightning in sync with the sky on your screen, the triggers follow the car's real engine and brakes, and the menu shows what is new. The README describes every effect and option.\r\n\r\n## New: the light bar\r\n\r\nOn from the start. Each effect has its own colour or can be off, and you choose the brightness and which one goes first.\r\n\r\n| When | What you see |\r\n|---|---|\r\n| Driving | the engine's speed from yellow to red, and a shift light |\r\n| Police chase | red and blue; your wanted stars on the small lights under the touchpad |\r\n| Low health | a slow red pulse; three fading heartbeats when you die |\r\n| Hits | yellow: someone is down but alive; red: killed |\r\n| Crim"
+      }
+    },
+    {
+      "version": "0.2.4",
+      "released": "2026-12-22",
+      "asset": {
+        "url": "https://github.com/kGierek/enhanced-triggers/releases/download/0.2.4/EnhancedTriggers-0.2.4.zip",
+        "sha256": "0d4d419cc245fc2bf3be2cc394e9bf3b435c84765e58644f17f6edd617f5c53a",
+        "size": 657871
+      },
+      "builds": {
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "EnhancedTriggers.asi",
+          "to": "{exe}/plugins/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "## New\r\n\r\n- **Works with VISE:** put `EnhancedTriggers.asi` into VISE's `plugins` folder; its settings and log are kept there too. The same file still works with ViceHook.\r\n\r\n## Install\r\n\r\n- **If you use ViceHook:** copy `EnhancedTriggers.asi` into your mods folder, next to `ViceHook.dll` (VODKA: `%LOCALAPPDATA%\\VODKA\\mods`).\r\n- **If you use VISE:** copy it into `plugins`, next to the game's exe (VODKA: `%LOCALAPPDATA%\\VODKA\\plugins`).\r\n\r\nFull instructions are in the README.\r\n\r\nTested in game with VISE 0.9.5 on VODKA 0.8.1 and with ViceHook 0.3.3 on LarpMoreBetter."
+      }
+    },
+    {
+      "version": "0.2.3",
+      "released": "2026-12-22",
+      "asset": {
+        "url": "https://github.com/kGierek/enhanced-triggers/releases/download/0.2.3/EnhancedTriggers-0.2.3.zip",
+        "sha256": "d8cb625682c065323fa515599566c7e6f139cc3f0932d18c0e9b782e91221bf4",
+        "size": 655750
+      },
+      "builds": {
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "EnhancedTriggers.asi",
+          "to": "{exe}/plugins/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "* Fixed: stutter (unstable frametime) while driving"
+      }
+    },
+    {
+      "version": "0.2.2",
+      "released": "2026-12-21",
+      "asset": {
+        "url": "https://github.com/kGierek/enhanced-triggers/releases/download/0.2.2/EnhancedTriggers-0.2.2.zip",
+        "sha256": "71ab055b64826e6c251c956dd03a549b4e22784b436692b7f77150beadbf96ed",
+        "size": 650474
+      },
+      "builds": {
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "EnhancedTriggers.asi",
+          "to": "{exe}/plugins/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "## New\r\n\r\n## Changed\r\n\r\n- **Every weapon follows the game:** R2 stays free whenever the game says the weapon cannot fire, while it reloads and between shots, as with a shotgun's pump. Fire fast and the resistance is back exactly when the next shot is ready.\r\n- **No ammo:** the small click at the end of R2 comes only when no rounds are left at all, not while you reload. The option is now on or off: its weak setting felt the same. An `EnhancedTriggers.ini` with `weak` keeps the click on.\r\n\r\n## Install\r\n\r\nCopy `EnhancedTriggers.asi` into your mods folder, next to `ViceHook.dll` (VODKA: `%LOCALAPPDATA%\\VODKA\\mods`), and replace the old one. Full instructions are in the README.\r\n\r\nTested in game "
+      }
     }
   ]
 }

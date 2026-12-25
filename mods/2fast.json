@@ -77,6 +77,26 @@
       "changelog": {
         "en": "{\"value\" => \"### Added\\n\\n- Works in FasterMP-style online sessions: Home shows live session status next to Online, the Online page lists the roster, ESP and the aimbot include online players, and `vise.log` announces when a session is detected.\\n- Aimbot with options for enable, aim bone, smoothing, range, target filter, only-while-aiming, prediction and auto-fire.\\n- Advanced aimbot lock selection: lock priority (Nearest, Crosshair, Weakest), an aim cone that gates candidates around the camera, and a line-of-sight check that fails open. The aimbot now runs from the plugin tick and also considers online players from the FasterMP roster.\\n- Esp page: online player markers with index tags, di"
       }
+    },
+    {
+      "version": "0.6.0",
+      "released": "2026-12-25",
+      "asset": {
+        "url": "https://github.com/Mr2Fast/2Fast/releases/download/v0.6.0/2Fast-0.6.0-windows-x64.zip",
+        "sha256": "ff660aca4d596e3b0562b414c5275e9beb456ef7db84b486067bbeb50e7f29f6",
+        "size": 1156103
+      },
+      "builds": {},
+      "install": [
+        {
+          "from": "2Fast.asi",
+          "to": "{exe}/plugins/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "### Added\n\n- Standalone mode: 2Fast no longer needs VISE. `2Fast.dll` hosts the whole menu itself, and the new `2FastLoader.exe` injects it into a running game with a double-click. The loader can also watch a live game and tail the plugin log, and every exit path pauses so you can read what happened.\n- The menu opens by itself the moment 2Fast loads, while the world keeps running. Insert still toggles it shut and open again.\n- Loadout page: hand yourself any weapon or item from the game's own lists, one at a time or all at once.\n- Teleport grew up: 450 landmarks grouped into 12 place categories, plus waypoints, online players and undo.\n- World controls: set the time of day, switch between se"
+      }
     }
   ]
 }

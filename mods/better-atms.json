@@ -21,7 +21,11 @@
     "en": "Use an ATM in the game as usual.",
     "nl": "Gebruik een geldautomaat in het spel zoals gewoonlijk."
   },
-  "images": [],
+  "images": [
+    "https://raw.githubusercontent.com/clock-worked/better-atms/main/docs/images/thumbnail.jpg",
+    "https://raw.githubusercontent.com/clock-worked/better-atms/main/docs/images/before.jpg",
+    "https://raw.githubusercontent.com/clock-worked/better-atms/main/docs/images/after.jpg"
+  ],
   "claims": {
     "files": [],
     "hotkeys": []
@@ -54,6 +58,28 @@
       "keep_on_update": [],
       "changelog": {
         "en": "Extract the zip into the folder with your launcher's `.exe` (VODKA: the folder with `vodka.exe`; LMB: the `bin` folder). Needs GTA VI build 1.0.2.1 and [VISE 0.9.7 or newer](https://github.com/letilav0/VISE/releases/latest). Full steps are in the [README](https://github.com/clock-worked/better-atms#install).\n\n**Updating from 1.0.1:** close the game, delete `packages/atm_mod`, then extract the new version.\n**Updating from 1.0.0:** remove the old files first, see [Install](https://github.com/clock-worked/better-atms#install).\n\n## Fixed\n- The Transactions page showed \"Unknown $0\" instead of your…"
+      }
+    },
+    {
+      "version": "1.0.1",
+      "released": "2026-12-23",
+      "asset": {
+        "url": "https://github.com/clock-worked/better-atms/releases/download/v1.0.1/Better-ATMs-1.0.1.zip",
+        "sha256": "bae0c1354b15560e23ca5ca6c8df56956b5281a3ca7a37b26fb0c4593b6c6788",
+        "size": 138349
+      },
+      "builds": {
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "packages/atm_mod/**",
+          "to": "{exe}/packages/atm_mod/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "Extract the zip into the folder with `vodka.exe` (other runners: the one with `vise_core.dll`). Needs GTA VI build 1.0.2.1 and [VISE 0.9.7 or newer](https://github.com/letilav0/VISE/releases/latest). Full steps are in the [README](https://github.com/clock-worked/better-atms#install).\n\n**Updating from 1.0.0:** remove the old files first, see [Install](https://github.com/clock-worked/better-atms#install).\n\n## What's new\n- The camera is in the right place from your first visit\n- The Deposit page tells you when your account is full, you have no cash, or your account can't be read\n- Easier install: the whole mod is now one folder, `packages/atm_mod`\n\n## Known issue\n- After about 8 seconds at the "
       }
     }
   ]

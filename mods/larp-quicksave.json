@@ -41,9 +41,9 @@
         "size": 34614
       },
       "builds": {
-        "vodka": "untested",
+        "larp-more-better": "untested",
         "larpcity": "untested",
-        "larp-more-better": "untested"
+        "vodka": "untested"
       },
       "install": [
         {
@@ -60,6 +60,36 @@
       ],
       "changelog": {
         "en": "Standalone native mod that adds quick save and quick load keys to the supported build. F5 saves the current game into the current slot, F6 loads it back, both without opening the pause menu. Messages appear as the title's own HUD toasts and are also written to `quicksave.log`.\n\n## Install\n\n1. Download the release zip below.\n2. Copy `mods/quicksave.dll` and `mods/quicksave.ini` into your runner's `mods` folder (`<runner>\\mods\\`), for example beside `vodka.exe`.\n3. Start the game. Press F5 in gameplay to save and F6 to load.\n\n`mods/quicksave.ini` holds the key bindings and timing settings;…"
+      }
+    },
+    {
+      "version": "0.2.0",
+      "released": "2026-12-17",
+      "asset": {
+        "url": "https://github.com/SavageCore/larp-quicksave/releases/download/v0.2.0/larp-quicksave-v0.2.0-windows-x64.zip",
+        "sha256": "7323bc3ee3b8b68a8a3b1be71fb1fe46abc5d4481ef8d0bd04cc724dc02faff7",
+        "size": 34176
+      },
+      "builds": {
+        "larp-more-better": "untested",
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "mods/quicksave.dll",
+          "to": "{mods}/"
+        },
+        {
+          "from": "mods/quicksave.ini",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [
+        "{mods}/quicksave.ini"
+      ],
+      "changelog": {
+        "en": "Standalone native mod that adds quick save and quick load keys to the supported build. F5 saves the current game into the current slot, F6 loads it back, both without opening the pause menu. Messages appear as the title's own HUD toasts and are also written to `quicksave.log`.\n\n## Install\n\n1. Download the release zip below.\n2. Copy `mods/quicksave.dll` and `mods/quicksave.ini` into your runner's `mods` folder (`<runner>\\mods\\`), for example beside `vodka.exe`.\n3. Start the game. Press F5 in gameplay to save and F6 to load.\n\n## Upgrading from 0.1.0\n\n0.2.0 is a standalone DLL, no longer a VISE plugin. Remove the old files first:\n\n- `plugins\\quicksave.asi`\n- `plugins\\quicksave.ini`\n- `scripts\\q"
       }
     }
   ]

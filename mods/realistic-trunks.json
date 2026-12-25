@@ -84,6 +84,32 @@
       "changelog": {
         "en": "This should fix the \"Couldn't hook the game\" error some people got on the right game version.\n\n- The mod no longer gives up when the runner or another mod has already redirected one of the functions it uses.\n- `RealisticTrunks.log` now says what went wrong: wrong game build, or which function is taken.\n\nIf it still doesn't start, open an issue with `RealisticTrunks.log` and `ViceHook.log`. Both are next to `ViceHook.dll`.\n\nRequires game build 1.0.2.1 and [ViceHook](https://github.com/0x000NULL/vicehook/releases) 0.31.0 or newer.\n\n- `RealisticTrunks.asi` for manual installs or launchers. Put it in the same folder as `ViceHook.dll`.\n- `RealisticTrunks-1.0.1-vicehook.zip` for ViceHook's install"
       }
+    },
+    {
+      "version": "1.0.2",
+      "released": "2026-12-25",
+      "asset": {
+        "url": "https://github.com/Tokochev23/realistic-trunks/releases/download/v1.0.2/RealisticTrunks-1.0.2-overshee.zip",
+        "sha256": "f1e3b296d5b9aaa9beeec5c236df1698bbfc98c1c191b0001b01f21f385e6503",
+        "size": 821776
+      },
+      "builds": {},
+      "install": [
+        {
+          "from": "game/RealisticTrunks.asi",
+          "to": "{mods}/"
+        },
+        {
+          "from": "game/RealisticTrunks.ini",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [
+        "{mods}/RealisticTrunks.ini"
+      ],
+      "changelog": {
+        "en": "Adds support for VISE's ViceHook compatibility layer, so you no longer need a separate official `ViceHook.dll` to run Realistic Trunks.\n\n- If `ViceHook.dll` doesn't implement `hookInstall` (such as VISE's compatibility bridge), the mod now automatically falls back to a built-in MinHook backend.\n- Cleanly rolls back or removes hooks on startup failure and plugin unload/reload, waiting briefly for in-flight calls to finish.\n- Logs which ViceHook build/provider was detected on startup.\n- Official ViceHook (`0.31.0+`) still uses `hookInstall` / `hookRemove` directly as before.\n\nIf it still doesn't start, open an issue with `RealisticTrunks.log` and `ViceHook.log` (or `vise.log` if you use VISE)."
+      }
     }
   ]
 }

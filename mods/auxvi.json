@@ -114,6 +114,33 @@
       "changelog": {
         "en": "**YouTube Music on the car radio.** Set **Music from** to YouTube Music in the panel's Settings: the station plays its window, with cover, pause and next. Tried with Edge, not signed in.\n\n**Music on a bicycle.** Press play on a ride with no radio and your character puts on the headphones they own. Tried on a BMX.\n\n**\"Is it working?\"** A new page in Settings: what works, what does not, and what to do about it.\n\n**Mended:** the song's name in the radio menu could stay the one from before."
       }
+    },
+    {
+      "version": "0.8.1",
+      "released": "2026-12-25",
+      "asset": {
+        "url": "https://github.com/MenfaMAN/auxvi/releases/download/v0.8.1/auxvi-0.8.1.zip",
+        "sha256": "74c9e81825f0523ce88e932956eaf0c9e29b37e1d0be932790cfea1f92ca70d8",
+        "size": 1716685
+      },
+      "builds": {
+        "clancy": "untested",
+        "larp-more-better": "untested",
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "plugins/**",
+          "to": "{exe}/plugins/"
+        }
+      ],
+      "keep_on_update": [
+        "{exe}/plugins/spotify_radio.ini"
+      ],
+      "changelog": {
+        "en": "**AuxVI 0.8.1: louder**\n\n**The volume slider in the Spotify app no longer makes the car radio quiet.** With that slider at 50%, the station came out 25 dB too quiet while the game said \"Volume 100\". AuxVI now notices how far the slider is down and makes up for it: within about ten seconds the first time, and from the first sound after that. Found thanks to a comment on gta6-mods.fr.\n\n**Louder as it comes.** **Volume boost** starts at +6 dB instead of +3 dB. If yours stood at +3 dB, this update moves it to +6 dB. Too loud? Set it back in the panel's Settings, or use the volume keys.\n\n**Good to know**\n- With the Spotify app's slider at 0 nothing comes out. Below 20% the station stays quieter t"
+      }
     }
   ]
 }

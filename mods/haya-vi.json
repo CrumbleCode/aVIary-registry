@@ -59,9 +59,6 @@
         }
       ],
       "keep_on_update": [],
-      "changelog": {
-        "en": "**Full Changelog**: https://github.com/natandiasm/Haya-VI/compare/v0.3.0...v0.3.1"
-      },
       "ini": [
         {
           "file": "{mods}/ViceHook.ini",
@@ -69,7 +66,70 @@
           "key": "in_frame",
           "value": "1"
         }
-      ]
+      ],
+      "changelog": {
+        "en": "**Full Changelog**: https://github.com/natandiasm/Haya-VI/compare/v0.3.0...v0.3.1"
+      }
+    },
+    {
+      "version": "0.3.0",
+      "released": "2026-12-25",
+      "asset": {
+        "url": "https://github.com/natandiasm/Haya-VI/releases/download/v0.3.0/HayaVI-0.3.0.zip",
+        "sha256": "bdf298c4d0d1f3301cf06c8debeaccd98c145f5dd6e726abd6a6c6d1710bd947",
+        "size": 136674
+      },
+      "builds": {
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "HayaVI-0.3.0/HayaVI.asi",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [],
+      "ini": [
+        {
+          "file": "{mods}/ViceHook.ini",
+          "section": "overlay",
+          "key": "in_frame",
+          "value": "1"
+        }
+      ],
+      "changelog": {
+        "en": "**Full Changelog**: https://github.com/natandiasm/Haya-VI/commits/v0.3.0"
+      }
+    },
+    {
+      "version": "0.2.0",
+      "released": "2026-12-25",
+      "asset": {
+        "url": "https://github.com/natandiasm/Haya-VI/releases/download/v0.2.0/HayaVI-0.2.0.zip",
+        "sha256": "60d64525530231dc2202a3ae7fdff2637dd0a46ec723edfd1dc7557cf391eade",
+        "size": 131877
+      },
+      "builds": {
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "HayaVI-0.2.0/HayaVI.asi",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [],
+      "ini": [
+        {
+          "file": "{mods}/ViceHook.ini",
+          "section": "overlay",
+          "key": "in_frame",
+          "value": "1"
+        }
+      ],
+      "changelog": {
+        "en": "**Full Changelog**: https://github.com/natandiasm/Haya-VI/commits/v0.2.0"
+      }
     }
   ]
 }

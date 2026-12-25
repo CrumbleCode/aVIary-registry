@@ -21,7 +21,10 @@
     "en": "Start the game, open http://localhost:8080 for the setup, then press F3 in the game and type (or hold N to talk).",
     "nl": "Start het spel, open http://localhost:8080 om in te stellen en druk dan in het spel op F3 en typ (of hou N ingedrukt om te praten)."
   },
-  "images": [],
+  "images": [
+    "https://raw.githubusercontent.com/trevaun23/ViceNET/main/assets/cover.png",
+    "https://raw.githubusercontent.com/trevaun23/ViceNET/main/assets/companions.png"
+  ],
   "claims": {
     "files": [],
     "hotkeys": [

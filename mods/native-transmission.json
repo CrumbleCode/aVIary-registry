@@ -266,6 +266,35 @@
       "changelog": {
         "en": "This release is a **convenient packaged build** of what is in the repo, not the only way to use NativeTransmission.\n\n> [!NOTE]\n> Prefer not to trust a binary? [Clone the source](https://github.com/0xAuro/NativeTransmission), run `cmake -B build -A x64` and `cmake --build build --config Release`, and copy `build\\Release\\NativeTransmission.asi` and `NativeTransmission.ini.example` (renamed to `NativeTransmission.ini`) into `plugins/`.\n\n## Install\n\n* Download `NativeTransmission-v0.6.1.zip` from the assets below and extract `NativeTransmission.asi` and `NativeTransmission.ini` into the host **`plugins/`** folder (alongside other VISE modules).\n\n## Changelog\n\n### Bug Fixes\r\n\r\n* **input:** keep G"
       }
+    },
+    {
+      "version": "0.6.2",
+      "released": "2026-12-25",
+      "asset": {
+        "url": "https://github.com/0xAuro/NativeTransmission/releases/download/v0.6.2/NativeTransmission-v0.6.2.zip",
+        "sha256": "6b23b5c868d6b23f3212d4def8383deea7b549b6d7770ea6b78c76b452a1f775",
+        "size": 528303
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "NativeTransmission.asi",
+          "to": "{exe}/plugins/"
+        },
+        {
+          "from": "NativeTransmission.ini",
+          "to": "{exe}/plugins/"
+        }
+      ],
+      "keep_on_update": [
+        "{exe}/plugins/NativeTransmission.ini"
+      ],
+      "changelog": {
+        "en": "This release is a **convenient packaged build** of what is in the repo, not the only way to use NativeTransmission.\n\n> [!NOTE]\n> Prefer not to trust a binary? [Clone the source](https://github.com/0xAuro/NativeTransmission), run `cmake -B build -A x64` and `cmake --build build --config Release`, and copy `build\\Release\\NativeTransmission.asi` and `NativeTransmission.ini.example` (renamed to `NativeTransmission.ini`) into `plugins/`.\n\n## Install\n\n* Download `NativeTransmission-v0.6.2.zip` from the assets below and extract `NativeTransmission.asi` and `NativeTransmission.ini` into the host **`plugins/`** folder (alongside other VISE modules).\n\n## Changelog\n\n### Bug Fixes\r\n\r\n* **drivetrain:** w"
+      }
     }
   ]
 }

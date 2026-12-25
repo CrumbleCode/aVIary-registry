@@ -147,6 +147,29 @@
       "changelog": {
         "en": "## VIStancer v1.3.0 (GTA VI 1.0.2.1 / VISE)\n\n**Created by Bepsi** — independent GTA VI mod, not affiliated with or endorsed by the original VStancer team.\n\n### Highlights\n- **Customizable Controller Menu Bind (`SETTINGS` tab & `VIStancer.ini`):**\n  - **Quick Preset Cycling (`Left` / `Right`):** Cycle through 12 presets (`LB+Down`, `LB+Up`, `LB+Left`, `LB+Right`, `RB+Down`, `RB+Up`, `RB+Left`, `RB+Right`, `LB+RB`, `L3+R3`, `Back+Down`, or `Disabled`).\n  - **Live Controller Capture (`Enter` / `A`):** Hold and release **any single button or multi-button combo** on your Xbox (XInput) or PlayStation / Switch (SDL3) controller to bind it live in-game (`Esc` cancels, `R` / `X` resets to `LB+Down`)."
       }
+    },
+    {
+      "version": "1.3.1",
+      "released": "2026-12-25",
+      "asset": {
+        "url": "https://github.com/Bepsiii/VIStancer/releases/download/v1.3.1/VIStancer-v1.3.1-windows-x64.zip",
+        "sha256": "ef6d573ec258021d73dc3610e4130bcde6f40ba8fa4c4bcfd2ee2efc7fb42de7",
+        "size": 245749
+      },
+      "builds": {},
+      "install": [
+        {
+          "from": "plugins/**",
+          "to": "{exe}/plugins/"
+        }
+      ],
+      "keep_on_update": [
+        "{exe}/plugins/VIStancer.ini",
+        "{exe}/plugins/VIStancer/presets.ini"
+      ],
+      "changelog": {
+        "en": "## VIStancer v1.3.1 (GTA VI 1.0.2.1 / VISE)\n\n**Created by Bepsi** — independent GTA VI mod, not affiliated with or endorsed by the original VStancer team.\n\n### Fixed\n- **Mod-Shop Off-Road Lift Kit & Wheel Swap Compatibility:** Fixed an issue where VIStancer's 0.50 s drift watchdog could overwrite newly equipped mod-shop Off-Road Lift Kits or wheel/tyre upgrades back to the pre-mod-shop baseline.\n  - Untouched (stock-tuned) vehicles now automatically refresh their baseline when upgraded in a mod shop instead of reverting.\n  - Vehicles with active VIStancer tuning automatically adapt to newly swapped stock tyre/rim dimensions in the mod shop.\n\n### Installation\n1. Download **VIStancer-v1.3.1-wi"
+      }
     }
   ]
 }

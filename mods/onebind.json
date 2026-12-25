@@ -22,7 +22,11 @@
     "en": "Press F6 (controller: hold both stick clicks) and pick a mod.",
     "nl": "Druk op F6 (controller: hou beide sticks ingeklikt) en kies een mod."
   },
-  "images": [],
+  "images": [
+    "https://raw.githubusercontent.com/nfmous/OneBind/main/docs/images/1-open-the-list.png",
+    "https://raw.githubusercontent.com/nfmous/OneBind/main/docs/images/2-pick-a-mod.png",
+    "https://raw.githubusercontent.com/nfmous/OneBind/main/docs/images/3-back-to-the-list.png"
+  ],
   "claims": {
     "files": [],
     "hotkeys": [

@@ -19,7 +19,12 @@
   "how_to_use": {
     "en": "Use stock Vodka with SDL3. Close other phone mods. Start the game, open http://127.0.0.1:18767/ on the PC and scan the QR on a trusted LAN. Return focus to the game. Restart after changing plugins."
   },
-  "images": [],
+  "images": [
+    "https://raw.githubusercontent.com/iggut/gta6-ifruit-companion/main/docs/images/android-setup.png",
+    "https://raw.githubusercontent.com/iggut/gta6-ifruit-companion/main/docs/images/android-home.png",
+    "https://raw.githubusercontent.com/iggut/gta6-ifruit-companion/main/docs/images/android-controls.png",
+    "https://raw.githubusercontent.com/iggut/gta6-ifruit-companion/main/docs/images/vodka-standalone.png"
+  ],
   "claims": {
     "files": [
       "{exe}/plugins/ifruit-companion.asi"
