@@ -541,6 +541,29 @@
       "changelog": {
         "en": "**Leonida-Map-Tracker 1.39** — édition française de Leonida Interactive Map, par Dimouch-Mod. Version dérivée non officielle de [LeonidaInteractiveMap 1.0.0](https://github.com/dimouch-design/Leonida-Map-Tracker/blob/main/docs/README-upstream.md) (MIT).\n\n> Build du jeu `1794606036` (Xbox Series 1.0.2.1) uniquement. VODKA avec **[VISE](https://github.com/letilav0/VISE) 0.9.8 (conseillé)**, ou ViceHook 0.10.0 / 0.3.3. Testé sur une seule machine. À utiliser à vos risques.\n\n## Nouveau dans la 1.39\n\n- **Itinéraire et tournée : un tracé à part, à côté de votre destination** (avec [VISE](https://github.com/letilav0/VISE) 0.9.8 ou plus récent). Le mod posait la destination du jeu sur l'objet visé :"
       }
+    },
+    {
+      "version": "1.40",
+      "released": "2026-12-24",
+      "asset": {
+        "url": "https://github.com/dimouch-design/Leonida-Map-Tracker/releases/download/v1.40/Leonida-Map-Tracker-1.40.zip",
+        "sha256": "e8e8775d63988f9a51446c49164e3249ddf390970c1b759ad234d87c74d3a9d4",
+        "size": 4947697
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "Leonida-Map-Tracker-1.40/mods/**",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "**Leonida-Map-Tracker 1.40** — édition française de Leonida Interactive Map, par Dimouch-Mod. Version dérivée non officielle de [LeonidaInteractiveMap 1.0.0](https://github.com/dimouch-design/Leonida-Map-Tracker/blob/main/docs/README-upstream.md) (MIT).\n\n> Build du jeu `1794606036` (Xbox Series 1.0.2.1) uniquement. VODKA avec **[VISE](https://github.com/letilav0/VISE) 0.9.8 (conseillé)**, ou ViceHook 0.10.0 / 0.3.3. Testé sur une seule machine. À utiliser à vos risques.\n\n## Nouveau dans la 1.40\n\n- **Repères de la mini-carte en double ou qui restaient** (avec VISE) : le jeu pouvait répondre qu'un repère du mod n'existait plus alors qu'il était toujours là. Le mod l'oubliait, en posait un seco"
+      }
     }
   ]
 }

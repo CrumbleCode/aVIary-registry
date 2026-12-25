@@ -131,6 +131,31 @@
       "changelog": {
         "en": "# v0.5.1\n\nSeparate bass boost for car and headphones, a fixed radio wheel icon, and Spotify volume is now restored when the game exits.\n\n## Added\n- Separate bass boost settings for **Car audio** and **Headphones / earbuds** under Phone Settings > Station volume. Each is saved independently: Off, +2, +4, +6, +8, +10 or +12 dB.\n- Stereo low-shelf DSP in `vi_radio`, with exact bypass at Off and soft limiting when active.\n- Native exports `vi_inject_bass_car` and `vi_inject_bass_earbuds`.\n\n## Fixed\n- Car speakers and in-game headphones/earbuds no longer share a bass curve. The car setting applies in vehicles, and the headphones setting applies everywhere else.\n- Bass settings persist in VISE sto"
       }
+    },
+    {
+      "version": "0.6.0",
+      "released": "2026-12-25",
+      "asset": {
+        "url": "https://github.com/Ho-Lee-Shit/Crime-City-Game-6-Spotify-Radio/releases/download/v0.6.0/vi_radio.zip",
+        "sha256": "9d9f088814132428eb70c68be4a4c8ba17d8a99c5a1c46e1c19d855513e8eff5",
+        "size": 514214
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "vi_radio.asi",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [
+        "{mods}/vi_radio.toml"
+      ],
+      "changelog": {
+        "en": "# v0.6.0\n\n## Added\n- **Audio Processing Improvements:** Introduced several changes and improvements to the audio processing system itself. These changes aim to improve overall audio handling, processing behaviour, and reliability.\n- **Experimental Party Mode:** Added a new experimental feature called Party Mode. The goal is to experiment with boosting external audio and detecting when the player is no longer inside the vehicle. This feature is still a work in progress, and its behaviour may be inconsistent. Use at your own risk!\n\n## Fixed\n- **Audio Clipping:** Fixed an issue where audio would begin clipping when using gain settings above 4 dB.\n- **Bass Clipping:** Fixed bass distortion and c"
+      }
     }
   ]
 }

@@ -141,6 +141,43 @@
       "changelog": {
         "en": "First release.\n\nInstall: extract the zip and double-click `Install.cmd` (finds LMB / VODKA installs), or copy `plugins` and `scripts` into your VISE folder by hand (LMB: `bin`). Needs GTA VI v1.0.2.1 and VISE 0.8+ with its Luau runtime. Full instructions in README.txt.\n\nSHA256 of `Mirror-Styles-1.0.0.zip`:\n`b43f3a5a24698911e43297241fd4397f16daf61e004fb4d92742899a191557c5`\n\nThe zip contains no game files. Source code is in this repository (MIT).\n"
       }
+    },
+    {
+      "version": "1.0.3",
+      "released": "2026-12-24",
+      "asset": {
+        "url": "https://github.com/Vausito/mirror-styles/releases/download/v1.0.3/Mirror-Styles-1.0.3.zip",
+        "sha256": "c01299e36a3d94ccdff1b3e86c6b34a03c03d569c45a5bc85ff4001b1083ee36",
+        "size": 148692
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "Mirror-Styles/plugins/mirror.asi",
+          "to": "{exe}/plugins/"
+        },
+        {
+          "from": "Mirror-Styles/plugins/mirror.txt",
+          "to": "{exe}/plugins/"
+        },
+        {
+          "from": "Mirror-Styles/scripts/mirror_tracker.luau",
+          "to": "{exe}/scripts/"
+        },
+        {
+          "from": "Mirror-Styles/scripts/lib/mirror_candidates.luau",
+          "to": "{exe}/scripts/lib/"
+        }
+      ],
+      "keep_on_update": [
+        "{exe}/plugins/mirror.txt"
+      ],
+      "changelog": {
+        "en": "- **Fixed: on some setups the mirror could still refuse longer hairstyles with \"Current hair is too short\".** `mirror.log` said \"hair rule: script not found\". It's the same bug as in Extended Trunk Outfits 1.1.2, found on larp 1.4.\n- If another mod or another game version has changed that script, the log now says so. The mod still leaves it alone in that case.\n- Your saved styles are kept.\n- Tested in game on LMB 0.8.1 and VODKA 0.8.1. I haven't had a report from larp 1.4 yet for this one, so tell me how it goes if you play on it.\n\nTo update: close the game, extract the zip and run `Install.cmd`, or copy `plugins\\mirror.asi` by hand (see README). Needs GTA VI v1.0.2.1 with VISE.\n\nThe zip con"
+      }
     }
   ]
 }

@@ -162,6 +162,32 @@
       "changelog": {
         "en": "**Close the game, run `Install.bat`, press Update (or Install), start the game.** Needs VISE 0.9.5 or newer.\n\n- **New installer:** one window with Install, Update and Uninstall.\n\nPart of the [Real Florida Overhaul](https://github.com/ZBGC/Real-Florida-Overhaul), which has everything in one pack. If you use the Overhaul, you do not need this one.\n"
       }
+    },
+    {
+      "version": "1.6.2",
+      "released": "2026-12-25",
+      "asset": {
+        "url": "https://github.com/ZBGC/Real-Apps-VI/releases/download/v1.6.2/Real-Apps-VI-v1.6.2.zip",
+        "sha256": "b0458d7381b7975a5ff19e0fb2d9b6178ede4ac30045aa8b3c720d71f5efc220",
+        "size": 3878054
+      },
+      "builds": {},
+      "install": [
+        {
+          "from": "bin/scripts/**",
+          "to": "{exe}/scripts/"
+        },
+        {
+          "from": "bin/mods/**",
+          "to": "{exe}/mods/"
+        }
+      ],
+      "keep_on_update": [
+        "{exe}/scripts/lib/real_apps_vi_config.luau"
+      ],
+      "changelog": {
+        "en": "- **Maintenance bump:** refreshed installer metadata and checksums to stay in sync with Real Florida Overhaul v2.9.6.\r\n"
+      }
     }
   ]
 }

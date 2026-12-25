@@ -49,7 +49,8 @@
       "keep_on_update": [],
       "changelog": {
         "en": "<!-- 2.3.0 -->\n**New**\n\n- **Character Presets** under Pro Builds: 75 more complete setups for 55 vehicles. Most of them are named after characters of the game.\n\n**Changed**\n\n- The presets of 6 standouts now have their special body part too, which was missing before.\n\n**Known**\n\n- Some character presets have no name in the game and are called \"Character Preset\" with a number.\n- A worn standout can show a small price for its own preset instead of showing it as applied.\n- A preset can still be slightly off from its original in a rating.\n\nMade for version 1.0.2.1 of the game, not tested on others. Back up your save first. To update, close the game and replace `UniversalVehicleOverhaul.asi` in `bin/vise/plugins`.\n\n\n**Full Changelog**: https://github.com/ToffifeeMod/Universal-Vehicle-Overhaul/compare/v2.2.1...v2.3.0"
-      }
+      },
+      "available": false
     },
     {
       "version": "2.1.1",
@@ -71,7 +72,8 @@
       ],
       "changelog": {
         "en": "**Full Changelog**: https://github.com/ToffifeeMod/Universal-Vehicle-Overhaul/compare/v2.1.0...v2.1.1"
-      }
+      },
+      "available": false
     },
     {
       "version": "2.1.0",
@@ -93,7 +95,8 @@
       ],
       "changelog": {
         "en": "**Full Changelog**: https://github.com/ToffifeeMod/Universal-Vehicle-Overhaul/compare/v2.0.0...v2.1.0"
-      }
+      },
+      "available": false
     },
     {
       "version": "2.0.0",
@@ -115,7 +118,8 @@
       ],
       "changelog": {
         "en": "**Full Changelog**: https://github.com/ToffifeeMod/Universal-Vehicle-Overhaul/commits/v2.0.0"
-      }
+      },
+      "available": false
     },
     {
       "version": "2.2.1",
@@ -135,7 +139,8 @@
       "keep_on_update": [],
       "changelog": {
         "en": "<!-- 2.2.1 -->\n**New**\n\n- **Standout Presets** for the other 277 standouts, so now there are 299 for 146 vehicles. They are under Pro Builds, each with its paint, parts and ratings.\n\n**Changed**\n\n- The plugin now reads the standouts, with their paint and parts, from the game instead of built-in lists.\n- The download and the folder in it have the version in their name. The `.asi` keeps its name and shows its version under Properties, Details.\n\n**Known**\n\n- A worn standout can show a small price for its own preset instead of showing it as applied.\n- A preset can still be slightly off from its original in a rating. One is known to have 0.2 too much strength.\n\nMade for version 1.0.2.1 of the gam"
-      }
+      },
+      "available": false
     }
   ]
 }

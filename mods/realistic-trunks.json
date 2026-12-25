@@ -58,6 +58,32 @@
       "changelog": {
         "en": "First release. 178 vehicles get their own trunk capacity, up to 25 stash bags.\n\nRequires game build 1.0.2.1 and [ViceHook](https://github.com/0x000NULL/vicehook/releases) 0.31.0 or newer.\n\n- `RealisticTrunks.asi` for manual installs or launchers. Put it in the same folder as `ViceHook.dll`.\n- `RealisticTrunks-1.0.0-vicehook.zip` for ViceHook's installer. Drop it on `install.bat`.\n- `RealisticTrunks-1.0.0-overshee.zip` for Overshee.\n\nBack up your save first. Take the extra bags out of your vehicles and save before disabling or removing the mod, or you risk losing anything over the vanilla limit.\n"
       }
+    },
+    {
+      "version": "1.0.1",
+      "released": "2026-12-24",
+      "asset": {
+        "url": "https://github.com/Tokochev23/realistic-trunks/releases/download/v1.0.1/RealisticTrunks-1.0.1-overshee.zip",
+        "sha256": "79853c679301bc9784bb5577d48364e0d8ff6bc850d8b1d3ea45807b4a49c7cc",
+        "size": 813942
+      },
+      "builds": {},
+      "install": [
+        {
+          "from": "game/RealisticTrunks.asi",
+          "to": "{mods}/"
+        },
+        {
+          "from": "game/RealisticTrunks.ini",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [
+        "{mods}/RealisticTrunks.ini"
+      ],
+      "changelog": {
+        "en": "This should fix the \"Couldn't hook the game\" error some people got on the right game version.\n\n- The mod no longer gives up when the runner or another mod has already redirected one of the functions it uses.\n- `RealisticTrunks.log` now says what went wrong: wrong game build, or which function is taken.\n\nIf it still doesn't start, open an issue with `RealisticTrunks.log` and `ViceHook.log`. Both are next to `ViceHook.dll`.\n\nRequires game build 1.0.2.1 and [ViceHook](https://github.com/0x000NULL/vicehook/releases) 0.31.0 or newer.\n\n- `RealisticTrunks.asi` for manual installs or launchers. Put it in the same folder as `ViceHook.dll`.\n- `RealisticTrunks-1.0.1-vicehook.zip` for ViceHook's install"
+      }
     }
   ]
 }

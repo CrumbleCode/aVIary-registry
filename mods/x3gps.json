@@ -154,6 +154,30 @@
       "changelog": {
         "en": "### Added\r\n\r\n- **x3Console.** With [x3Console](https://github.com/Alexr03/x3Console) installed, `gps` in the\r\n  console lists x3GPS's settings, `gps <setting> <value>` sets one and `gps preset smart` picks a\r\n  preset and `gps menu` opens or closes x3GPS's menu; the console's Mods menu has an \"Open the menu\" button for x3GPS. Without x3Console\r\n  nothing changes.\r\n\r\n### Fixed\r\n\r\n- **No tick beside PandaMart v7.** PandaMart hooks the place where the game's scripts call every\r\n  native, so the calls x3GPS ticks from reached it from PandaMart's code, and x3GPS took them for\r\n  PandaMart's own calls and ignored them: no better side, minimap zoom or arrows, and a change of\r\n  settings did nothing"
       }
+    },
+    {
+      "version": "0.3.3",
+      "released": "2026-12-24",
+      "asset": {
+        "url": "https://github.com/Alexr03/x3GPS/releases/download/v0.3.3/x3GPS-v0.3.3.zip",
+        "sha256": "61f3a4a352000dfff1f002a14fe6df6bed276a6003a0ae4440c8804492606c8f",
+        "size": 157205
+      },
+      "builds": {
+        "larpcity": "untested"
+      },
+      "install": [
+        {
+          "from": "x3GPS.dll",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [
+        "{mods}/x3gps.ini"
+      ],
+      "changelog": {
+        "en": "### Added\r\n\r\n- **Arrows on mission routes.** When a mission shows a route on the minimap and you have no waypoint\r\n  of your own, the arrows lie along the mission's route, in a colour of their own (Race pink to start\r\n  with). The route itself stays the game's. Two new menu rows: on or off, and the colour. Which slot\r\n  a mission's route is in was learnt from Route Arrows by SpysyWeeb. Thanks to @AJarland (#16).\r\n\r\n### Fixed\r\n\r\n- **Taxi and RydeMe rides.** x3GPS changed the waypoint's route whoever was driving, so during a\r\n  ride it allowed wrong-way roads, planned trial routes and re-aimed the route at a blip of its\r\n  own. It now leaves the route to the game while you are on foot or a pas"
+      }
     }
   ]
 }

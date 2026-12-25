@@ -173,6 +173,29 @@
       "changelog": {
         "en": "## Local Achievements 4.1.0\n\n**Sharp on 4K screens, and over 400 more photos on the map.**\n\n### What's new\n- **Sharp on 4K screens**: the list, the notices, Nearby and the arrow follow Windows' display scale (150 %, 200 %), so they are no longer blurred.\n- **Over 400 more photos**: loot boxes, encounters, landmarks, Scoop containers, helipads and more. Over 5,900 places have a photo now.\n- **All unlocked**: the tab of locked achievements says so when it is empty, instead of an empty search.\n\n### Install\n1. Unzip `local-achievements-4.1.0.zip` into your emulator's folder, so you have `mods\\local_achievements.dll`.\n2. For the photos, download `local_achievements.pak` and put it beside the DLL "
       }
+    },
+    {
+      "version": "5.0.0",
+      "released": "2026-12-24",
+      "asset": {
+        "url": "https://github.com/Kindeeer/Local-Interactive/releases/download/v5.0.0/local-interactive-5.0.0.zip",
+        "sha256": "a47ecf822c1f8ec42a8e3634842ca20ec583d7597d0f9acd200ef5dcefe91a36",
+        "size": 23443336
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "mods/**",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "## Local-Interactive 5.0.0\n\n**The giga map update.** Open the map in the game and everything there is to find is right there, with photos, names and routes.\n\n> 🎄 **Merry Christmas, everyone!** I finished this version remotely, away from my PC, so a bug or two may have slipped through. If something is wrong, or you simply have an idea, please write in the [issues](https://github.com/Kindeeer/Local-Interactive/issues). I am waiting for your feedback. Have fun, and happy holidays! ~ Kindeeer\n\n### The places are on the game's own map\n\n![The places on the game's own map](https://raw.githubusercontent.com/Kindeeer/Local-Interactive/v5.0.0/assets/gallery-12-game-map.png)\n\n- **Icons on the map you o"
+      }
     }
   ]
 }

@@ -121,6 +121,34 @@
       "changelog": {
         "en": "**GTA 6 · «Настоящие 100 %» — чек-лист для VISE 0.9.0+** · Windows x64 · [репозиторий](https://github.com/PoiSoNsosal/gta6-checklist)\n\n## Установка\n\n1. Скачайте `gta6-checklist-v2.0.0.zip` из ассетов ниже и распакуйте.\n2. Запустите `install.bat`, укажите папку VODKA (по умолчанию `D:\\Games\\vodka`).\n3. Запустите игру через `vodka-launcher.exe --play` и нажмите в игре **F3**.\n\nТребования: GTA VI билд 1.0.2.1 (одиночная игра), VODKA 0.8.1+, VISE 0.9.0+; Node.js LTS — только для синхронизации с сейвом (необязательно).\n\n## Что нового в 2.0.0\n\nПубличный релиз\n\n**C++-переписывание.** Мод больше не Luau-скрипт, а нативный плагин VISE — `plugins\\checklist.asi` (C++20).\n\n- **Новый интерфейс** (draw-AP"
       }
+    },
+    {
+      "version": "2.1.2",
+      "released": "2026-12-24",
+      "asset": {
+        "url": "https://github.com/PoiSoNsosal/gta6-checklist/releases/download/v2.1.2/gta6-checklist-v2.1.2.zip",
+        "sha256": "fd52bd16375206f56157671e1250d28bd87cf573394b4512fcee89547da5f6c7",
+        "size": 3000772
+      },
+      "builds": {},
+      "install": [
+        {
+          "from": "gta6-checklist/plugins/checklist.asi",
+          "to": "{exe}/plugins/"
+        },
+        {
+          "from": "gta6-checklist/scripts/sounds/**",
+          "to": "{exe}/scripts/sounds/"
+        },
+        {
+          "from": "gta6-checklist/scripts/save_sync/*.json",
+          "to": "{exe}/scripts/save_sync/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "## GTA 6 · Настоящие 100 % — чек-лист v2.1.2 (C++ .asi)\n\n**VODKA закрыт 24.12.2026 (DMCA Take-Two) — мод не привязан к VODKA: это плагин VISE, и он ставится на любой раннер с VISE.**\n\n**Другие порты (экспериментально)**\n\n- VISE поддерживает 45+ раннеров: **VIctory-Bogdy** (victory-bogdy), LarpCity, CNF-Larp, Larp-AMD, ReVIctory, VIctory, Vesper, Darner, Clancy, Kestrel-Next, GIMZZY, Linux `PengVIn`/`xmem` и др. (полный список — в [README VISE](https://github.com/letilav0/VISE)).\n- Мод берёт пути к `scripts\\.data`, звукам и теме от `vise_core.dll`, поэтому на другом VISE-раннере ставится так же: поставить VISE → `install.bat` в папку раннера (или вручную: `plugins\\checklist.asi`, `scripts\\sou"
+      }
     }
   ]
 }

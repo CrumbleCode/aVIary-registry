@@ -146,6 +146,34 @@
       "changelog": {
         "en": "First public release.\r\n\r\n- Walk up to the clerk in a clothing or shoe store and see everything it sells in one menu\r\n- With both characters there, you get two prompts, Triangle and Square: one for each character's clothes\r\n- Only sells what that store has on its racks\r\n- F7 as a backup key\r\n\r\nNeeds VISE and game build 1.0.2.1. Story mode only.\r\nTo install: close the game and extract the zip into the folder where VISE is installed."
       }
+    },
+    {
+      "version": "0.7.3",
+      "released": "2026-12-25",
+      "asset": {
+        "url": "https://github.com/majiclama97531-creator/clerk-shop/releases/download/v0.7.3/Clerk-Shop-0.7.3.zip",
+        "sha256": "fb1d37eb3288eeb82971dba8b246cde1d5866e61b4c467a53fc02351fabb39d2",
+        "size": 155225
+      },
+      "builds": {},
+      "install": [
+        {
+          "from": "plugins/clerk_shop.asi",
+          "to": "{exe}/plugins/"
+        },
+        {
+          "from": "plugins/clerk_shop_racks.txt",
+          "to": "{exe}/plugins/"
+        },
+        {
+          "from": "scripts/clerk_shop.luau",
+          "to": "{exe}/scripts/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "## What's new\r\n\r\n- **Works next to [ExtendedShops](https://github.com/iMex6K/ExtendedShops).** Before, Clerk Shop did not start when [ExtendedShops](https://github.com/iMex6K/ExtendedShops) was installed (#1).\r\n- With [ExtendedShops](https://github.com/iMex6K/ExtendedShops) a store holds thousands of clothes, more than the game can load in one menu. So the clerk now shows a **list of the store's sections** first. Pick one and it opens with everything in it, including the clothes [ExtendedShops](https://github.com/iMex6K/ExtendedShops) adds.\r\n- Back out of a section and you are in the store again. Ask the clerk again and the list opens on the next section.\r\n- With both characters in the store"
+      }
     }
   ]
 }

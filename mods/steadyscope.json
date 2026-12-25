@@ -47,6 +47,26 @@
       "changelog": {
         "en": "Smooth mouse aiming through snipers and optics in GTA VI on VODKA. First public release.\n\n- Slows the mouse to match the scope's zoom, so the picture moves about as fast in a scope as without one.\n- Spreads each mouse step over a few frames, without losing movement.\n- Follows the real frame rate, with frame generation on or off.\n- **F12** turns it on and off, with a short message at the top right.\n\n## Install\n\nClose the game, unzip, and copy `steadyscope.dll` into VODKA's `mods` folder, usually `%LOCALAPPDATA%\\VODKA\\mods`.\n\nNeeds GTA VI **1.0.2.1** and VODKA with `NativeAim = 1` (the default). For single player.\n\n## Good to know\n\n- Hold the right mouse button to aim. With toggle aim or another aim key, low-zoom optics are not slowed.\n- The mod is made to leave controllers alone, but this was not tested in game with a controller.\n- The DLL is not signed, so an antivirus may warn about it.\n\nSHA-256 of the zip: `eb01b709555fa8f701a0ce4a98eb4e895d495cbe5e9e58bb39000c401127bfc6`\n\n\n"
       }
+    },
+    {
+      "version": "1.0.1",
+      "released": "2026-12-24",
+      "asset": {
+        "url": "https://github.com/isidrosantiago/steadyscope/releases/download/v1.0.1/steadyscope-1.0.1.zip",
+        "sha256": "79a1c8b9b7d96b9d7c54c366643a9219be40c61759aae4f0f63afa8f38900595",
+        "size": 440214
+      },
+      "builds": {},
+      "install": [
+        {
+          "from": "steadyscope.dll",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "Fixes the Microsoft Defender warning on 1.0.0. How the mod works has not changed.\n\n- Microsoft Defender flagged the 1.0.0 DLL as `Wacatac.B!ml` and could remove it from the `mods` folder. We believe this is a false positive.\n- The DLL now has publisher and version details. Defender on our PC found no threats in this version, but it or another antivirus may still warn, because the DLL is not signed.\n\n## Install or update\n\nClose the game, unzip, and copy `steadyscope.dll` into VODKA's `mods` folder, usually `%LOCALAPPDATA%\\VODKA\\mods`. Replace the old DLL if it is there. Your settings stay.\n\nNeeds GTA VI **1.0.2.1** and VODKA with `NativeAim = 1` (the default). For single player.\n\n## Good to k"
+      }
     }
   ]
 }

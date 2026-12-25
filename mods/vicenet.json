@@ -383,6 +383,38 @@
       "changelog": {
         "en": "**ViceNET 2.2.25 - Dynamic Missions, Companion Interactions & Living Businesses**\r\n\r\nThis release consolidates the major features, improvements and fixes introduced between 2.2.4 and 2.2.25.\r\n\r\n**Companion Interactions MADE BY @shyncf-source **\r\n\r\n- New companion interaction menu with item handovers, holding hands and additional animations alongside Greet and Taunt.\r\n- Added support for 40 additional weapon names and expanded food and drink recognition.\r\n- Companions navigate obstacles, walk around obstructions and vault low barriers.\r\n- Companions holding hands maintain physical contact while navigating.\r\n- Improved companion transportation, task management and dismissal behaviour.\r\n- Compa"
       }
+    },
+    {
+      "version": "2.2.32",
+      "released": "2026-12-24",
+      "asset": {
+        "url": "https://github.com/trevaun23/ViceNET/releases/download/2.2.32/ViceNet-2.2.33-vise.zip",
+        "sha256": "ece62126bc6edc7fcd6f20de8c96044e6baaf9f63c807712f8b0288d799a979c",
+        "size": 14967522
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "ViceNet-2.2.33-vise/bin/plugins/ViceNet.asi",
+          "to": "{exe}/plugins/"
+        },
+        {
+          "from": "ViceNet-2.2.33-vise/bin/plugins/ViceNet/**",
+          "to": "{exe}/plugins/ViceNet/",
+          "program": true
+        },
+        {
+          "from": "ViceNet-2.2.33-vise/bin/scripts/lib/vicenet_phone_screen.luau",
+          "to": "{exe}/scripts/lib/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "## 2.2.32\n\n- Merged PR #103 (companion menu Give... / Take..., the bag on the player's back) with 2.2.31. The one clash: a companion let go while riding in your car still keeps their seat (2.2.28), and the bag they carry for you is now kept for them in either case.\n\n## 2.2.31\n\n- Merged PR #102 (companion menu: hand-overs in talk, held items, guns named) with 2.2.26-2.2.30; ViceNet's new walking code also keeps what's in a companion's hand.\n- Jobs: IntelEngine no longer rolls dice on top of its 40-minute gap (a 1-in-3 roll per try stretched it to hours), and the log now says why a job is held b"
+      }
     }
   ]
 }

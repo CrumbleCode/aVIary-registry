@@ -358,6 +358,34 @@
       "changelog": {
         "en": "GTA6 Custom Radio adds your own **Custom** station to GTA VI's radio wheel (PC, game version 1.0.2.1, VISE).\nPlay your own music (MP3, FLAC, WAV, OGG, MP4 / M4A / AAC, WMA), YouTube / YouTube Music playlists, SoundCloud links, your Plex or Subsonic server, Spotify, Apple Music or TIDAL on it.\n\n### New in 2.0.3\n\n**Song covers on the wheel, clubs that play your music, and fixes.** Built for VISE 0.9.10, the newest.\n\n**New**\n\n- **Song cover on the wheel** (Wheel & appearance, `wheel_cover`). A station shows the cover of the song playing on it as its picture on the radio wheel, and keeps the cover of its last song. Stations without a logo of their own (Custom with the CUSTOM artwork) do this by "
       }
+    },
+    {
+      "version": "2.0.4",
+      "released": "2026-12-24",
+      "asset": {
+        "url": "https://github.com/kunaiss/GTA-6-Custom-Radio-Station/releases/download/v2.0.4/GTA6-Custom-Radio.zip",
+        "sha256": "6820d2230acfd2649d3ee6687d415e18fb4ab9a56b3579170aaf3ed2aa0f1172",
+        "size": 1934366
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "GTA6-Custom-Radio/plugins/**",
+          "to": "{exe}/plugins/"
+        },
+        {
+          "from": "GTA6-Custom-Radio/plugins/gta6-custom-radio/Soloist.Native.exe",
+          "to": "{exe}/plugins/gta6-custom-radio/",
+          "program": true
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "GTA6 Custom Radio adds your own **Custom** station to GTA VI's radio wheel (PC, game version 1.0.2.1, VISE).\nPlay your own music (MP3, FLAC, WAV, OGG, MP4 / M4A / AAC, WMA), YouTube / YouTube Music playlists, SoundCloud links, your Plex or Subsonic server, Spotify, Apple Music or TIDAL on it.\n\n### New in 2.0.4\n\n**Hotfix for YouTube on Linux / Proton.** Built for VISE 0.9.10, the newest.\n\n**Fixes**\n\n- **YouTube links still failed under Wine / Proton** with \"Security validation failure: unexpected name of application's home directory\". yt-dlp's usual exe can't unpack itself there, so on Linux the mod now downloads yt-dlp's ready-unpacked Windows build instead, and renews it every week. Issue #"
+      }
     }
   ]
 }

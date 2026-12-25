@@ -494,6 +494,39 @@
       "changelog": {
         "en": "For the Xbox Series build v1.0.2.1 (PE timestamp 1794606036).\n\n**Install / upgrade:** download `ViceHook-0.31.0-windows-x64.zip`, unzip it and double-click **install.bat** (close the game first). If it asks for a menu, Enter picks Kerosene. On Linux or a Mac, run `sh install.sh` in the unzipped folder. By hand: copy bin/ViceHook.dll, bin/ViceLua.asi, bin/ViceLuau.asi, bin/ViceJS.asi, bin/ViceModSdk.asi and, if you want it, bin/ViceMenu.asi into your layer's mods folder.\n\n**ViceHook keeps copies of your saves.** It copies them once each time it starts and keeps the last 10 in `%LOCALAPPDATA%\\ViceHook\\save-backups`. It only reads the save folder. You put a copy back by hand, with the game clos"
       }
+    },
+    {
+      "version": "0.33.0",
+      "released": "2026-12-25",
+      "asset": {
+        "url": "https://github.com/0x000NULL/vicehook/releases/download/v0.33.0/ViceHook-0.33.0-windows-x64.zip",
+        "sha256": "fe1a0c6b2d06091e6fbbc8fbf82490d1c0173b8677d25c5ce14e82376d687aa3",
+        "size": 17366308
+      },
+      "builds": {
+        "darner": "untested",
+        "larpcity": "untested",
+        "victory": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "bin/ViceHook.dll",
+          "to": "{mods}/"
+        },
+        {
+          "from": "bin/ViceMenu.asi",
+          "to": "{mods}/"
+        },
+        {
+          "from": "bin/ViceLua.asi",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "For the Xbox Series build v1.0.2.1 (PE timestamp 1794606036).\r\n\r\n**Install / upgrade:** download `ViceHook-0.33.0-windows-x64.zip`, unzip it and double-click **install.bat** (close the game first). If it asks for a menu, Enter picks Kerosene. On Linux or a Mac, run `sh install.sh` in the unzipped folder. By hand: copy bin/ViceHook.dll, bin/ViceLua.asi, bin/ViceLuau.asi, bin/ViceJS.asi, bin/ViceModSdk.asi and, if you want it, bin/ViceMenu.asi into your layer's mods folder.\r\n\r\n**The phone's home screen scrolls.** It shows four rows of apps and scrolls to the rest. Before, the lowest rows were cut off when mods added apps. ViceHook changes the layout in memory and replaces no game file. `scroll"
+      }
     }
   ]
 }

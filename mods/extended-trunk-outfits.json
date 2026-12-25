@@ -147,6 +147,35 @@
       "changelog": {
         "en": "- **Fixed: Jason's trunk could come back empty, or with things missing, after restarting the game.** The game saves both trunks in one list of 70 lines, empty slots included. Bigger trunks went over it, and Jason is saved after Lucia, so his things were cut. That list now grows when it needs to.\n- What Jason already lost is no longer in your save: put it back in the trunk from his wardrobe.\n- The log now says how many trunk lines were saved for each character.\n- Your settings are kept.\n- Tested in game on LMB and VODKA, with the limits set to 15 outfits and 10 of each accessory.\n\nThanks to **Sir Twerkington** for reporting this, sending logs and testing the fix on VODKA!\n\nTo update: close th"
       }
+    },
+    {
+      "version": "1.1.2",
+      "released": "2026-12-24",
+      "asset": {
+        "url": "https://github.com/Vausito/extended-trunk-outfits/releases/download/v1.1.2/Extended-Trunk-Outfits-1.1.2.zip",
+        "sha256": "be381e7cc5d232135fe155c618644e1685486489b850f27bde02c2db92580803",
+        "size": 126802
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "Extended-Trunk-Outfits/plugins/trunk_outfits.asi",
+          "to": "{exe}/plugins/"
+        },
+        {
+          "from": "Extended-Trunk-Outfits/plugins/trunk_outfits.txt",
+          "to": "{exe}/plugins/"
+        }
+      ],
+      "keep_on_update": [
+        "{exe}/plugins/trunk_outfits.txt"
+      ],
+      "changelog": {
+        "en": "- **Fixed: on some setups the trunk stayed at 5 outfits, even though the mod was loaded.** `trunk_outfits.log` said \"script not found\". This happened with larp 1.4, which loads the game's script at an address the mod didn't check.\n- If another mod or another game version has changed that script, the log now says so. The mod still leaves it alone in that case.\n- Your settings and everything in your trunks are kept.\n- Tested in game on LMB 0.8.1, VODKA 0.8.1 and larp 1.4.\n\nThanks to **lonk** for the logs and for testing the fix on larp 1.4!\n\nTo update: close the game, extract the zip and run `Install.cmd`, or copy `plugins\\trunk_outfits.asi` by hand (see README). If you copy by hand, replace t"
+      }
     }
   ]
 }

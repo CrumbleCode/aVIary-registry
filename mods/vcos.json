@@ -35,7 +35,7 @@
   "requires": [
     {
       "id": "vise",
-      "min": "0.9.5"
+      "min": "0.9.8"
     }
   ],
   "conflicts": [],
@@ -102,6 +102,38 @@
       "keep_on_update": [],
       "changelog": {
         "en": "Initial public release of **vcOS** — Watch Dogs Profiler & Hacking OS for **GTA VI (1.0.2.1 / Vodka / VISE v0.9.5+)**.\n\n### Highlights\n- Frame-gen-safe external Win32 overlay (\u000bcos-overlay.asi) — zero DX12 swapchain hooks so DLSS-G / XeSS-FG / Streamline stay enabled.\n- Native WAiNK scanner integration (DPAD Up hold \u0000.35s, B to exit, auto-hides when paused/minimized/unfocused).\n- Live NPC profiler cards with curated outrageous updates, 4x supersampled emotion icons, and Watch Dogs signal line.\n- Pedestrian hacks: **Shock Phone** (6s stun + scream + clamber recovery), **Skim Cash / Crypto Drain** (6s proximity ring), **Panic / Flee**.\n- Vehicle Link hacks: **RC Drive** (native wheel steering "
+      }
+    },
+    {
+      "version": "1.0.2",
+      "released": "2026-12-24",
+      "asset": {
+        "url": "https://github.com/lethaltoast/vcOS/releases/download/v1.0.2/vcOS-v1.0.2.zip",
+        "sha256": "e1d55641d59b0a3b3476be3e67e90b033d534aab43607ae96c37bf9d76879220",
+        "size": 949521
+      },
+      "builds": {},
+      "install": [
+        {
+          "from": "payload/plugins/vcos-overlay.asi",
+          "to": "{exe}/plugins/"
+        },
+        {
+          "from": "payload/scripts/vcos.luau",
+          "to": "{exe}/scripts/"
+        },
+        {
+          "from": "payload/scripts/vcos_data/**",
+          "to": "{exe}/mods/vcOS/data/"
+        },
+        {
+          "from": "payload/scripts/vcos_sfx/**",
+          "to": "{exe}/mods/vcOS/sfx/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "## What's New in v1.0.2\n- **Multi-Runner Support & Multi-Select Installer:** Auto-detects **Vodka**, **PengVIn** (Windows/Proton), **VIctory - Bogdy**, and **larp-more-better (LMB / CNF)** — pick one, multiple (1,2,3), All (A), or a custom path (C).\n- **CLI Support:** Added -TargetDirs flag for scripted/PortWatch installs.\n- **Requires VISE v0.9.8+.**"
       }
     }
   ]

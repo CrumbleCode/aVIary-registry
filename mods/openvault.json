@@ -143,6 +143,35 @@
       "changelog": {
         "en": "**Full Changelog**: https://github.com/S3RAPH-1M/OpenVault/compare/build-5...build-6"
       }
+    },
+    {
+      "version": "build-7",
+      "released": "2026-12-25",
+      "asset": {
+        "url": "https://github.com/S3RAPH-1M/OpenVault/releases/download/build-7/OpenVault-0.2.0-build7.zip",
+        "sha256": "794c6c1c710038af5bc321e517e126768560ce83126d8e7fc08acc8c3cad3a15",
+        "size": 187862
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "vault-open.asi",
+          "to": "{exe}/plugins/"
+        },
+        {
+          "from": "vault-open.ini",
+          "to": "{exe}/plugins/"
+        }
+      ],
+      "keep_on_update": [
+        "{exe}/plugins/vault-open.ini"
+      ],
+      "changelog": {
+        "en": "## What's Changed\n* Add a native Linux build for PengVIn by @gw1337x in https://github.com/S3RAPH-1M/OpenVault/pull/2\n\n## New Contributors\n* @gw1337x made their first contribution in https://github.com/S3RAPH-1M/OpenVault/pull/2\n\n**Full Changelog**: https://github.com/S3RAPH-1M/OpenVault/compare/build-6...build-7"
+      }
     }
   ]
 }

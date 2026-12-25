@@ -167,6 +167,32 @@
       "changelog": {
         "en": "![What's new in v2.6.0](https://raw.githubusercontent.com/ZBGC/Real-Florida-Overhaul/main/docs/whats_new_v260.jpg)\n\n- **Pollo Tropical:** all six restaurants, with the real logo as raised letters, plus roadside signs, drive-thru signs, cups and bags\n- **Real gas stations, banks and stores** that match the names on the map\n- **Real vehicle names on the map** (Dinka Enduro is now Honda XL250) and real gun names (Desert Eagle .50 AE)\n- **Road signs that fit** inside their own panel\n- **76 more police decals**, City of Homestead included\n- **Billboards keep their real ads from far away**\n\nIncludes Real South Florida v1.9.0, Real Miami Signs v1.8.0, Real Brands VI v1.7.0 and Real Apps VI v1.5.0.\n"
       }
+    },
+    {
+      "version": "2.9.6",
+      "released": "2026-12-25",
+      "asset": {
+        "url": "https://github.com/ZBGC/Real-Florida-Overhaul/releases/download/v2.9.6/Real-Florida-Overhaul-v2.9.6.zip",
+        "sha256": "bd5cd73df5db373a169ce4f3a9b3486c8a1da88779f9b26d345c11c3a212a4ee",
+        "size": 1519132150
+      },
+      "builds": {},
+      "install": [
+        {
+          "from": "bin/mods/**",
+          "to": "{exe}/mods/"
+        },
+        {
+          "from": "bin/scripts/**",
+          "to": "{exe}/scripts/"
+        }
+      ],
+      "keep_on_update": [
+        "{exe}/scripts/lib/real_apps_vi_config.luau"
+      ],
+      "changelog": {
+        "en": "- **Real Miami Signs v2.1.1, Real Brands VI v1.11.1, Real South Florida v1.10.5, Real iPhone v1.1.1, Real Apps VI v1.6.2.**\r\n- **Tesla Supercharger stations:** public EV charging kiosks around Miami now carry the red Supercharger arch, official Tesla T and wordmark, 250kW side decals, handle badge, and dark-mode Supercharger screen.\r\n- **Miami Seaquarium monument signs:** both coastal rock entrance signs now read Miami Seaquarium in 3D lettering alongside the wave and fish sculpture.\r\n- **Nike store polish:** replaced the giant glowing entrance arrow with a 3D glowing Nike Swoosh, converted the rotunda sky ceiling to a Nike Swoosh starburst, removed leftover Eris marks from the curved LED ri"
+      }
     }
   ]
 }
