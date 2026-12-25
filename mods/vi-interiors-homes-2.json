@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "id": "vi-interiors-homes-2",
-  "name": "VI Interiors: 47 More Homes",
+  "name": "VI Interiors: 46 More Homes",
   "author": "CrumbleCode",
   "homepage": "https://github.com/CrumbleCode/vi-interiors-win/releases/tag/homes-2",
   "license": "GPL-3.0",
@@ -10,12 +10,12 @@
     "gameplay"
   ],
   "summary": {
-    "en": "An addition to VI Interiors: 47 more homes to walk into, with people who live there.",
-    "nl": "Een uitbreiding voor VI Interiors: nog 47 huizen om binnen te lopen, met mensen die er wonen."
+    "en": "An addition to VI Interiors: 46 more homes to walk into, with people who live there.",
+    "nl": "Een uitbreiding voor VI Interiors: nog 46 huizen om binnen te lopen, met mensen die er wonen."
   },
   "description": {
-    "en": "Farmhouses, bungalows with a porch, trailers and houses at the water, in more parts of Leonida. With VI Interiors itself you can enter 84 buildings. The download holds nothing of the game: the mod makes the homes out of your own game's files.",
-    "nl": "Boerderijen, bungalows met een veranda, trailers en huizen aan het water, in meer delen van Leonida. Samen met VI Interiors zelf kun je 84 gebouwen in. In de download zit niets van het spel: de mod maakt de huizen uit de bestanden van je eigen spel."
+    "en": "Farmhouses, bungalows with a porch, trailers and houses at the water, in more parts of Leonida. With VI Interiors itself you can enter 82 buildings. The download holds nothing of the game: the mod makes the homes out of your own game's files.",
+    "nl": "Boerderijen, bungalows met een veranda, trailers en huizen aan het water, in meer delen van Leonida. Samen met VI Interiors zelf kun je 82 gebouwen in. In de download zit niets van het spel: de mod maakt de huizen uit de bestanden van je eigen spel."
   },
   "how_to_use": {
     "en": "Start the game, load your save and wait until the mod says that the interiors are ready, within a few minutes. Then start the game again. Every home has a door on the map.",
@@ -41,12 +41,12 @@
   "conflicts": [],
   "versions": [
     {
-      "version": "1.0.0",
+      "version": "1.1.0",
       "released": "2026-12-25",
       "asset": {
-        "url": "https://github.com/CrumbleCode/vi-interiors-win/releases/download/homes-2/vi-interiors-homes-2.zip",
-        "sha256": "017c2702edbf254580e9d82b38cf52dd6ecdb60a08ccaf16baa399808f1e7e2a",
-        "size": 8044721
+        "url": "https://github.com/CrumbleCode/vi-interiors-win/releases/download/homes-2/vi-interiors-homes-2-1.1.0.zip",
+        "sha256": "5136be292f27322e7c3444002370e8fa6d57aa5079e52c0b8ac6bba4540aeade",
+        "size": 7747899
       },
       "builds": {
         "larp-more-better": "works",
@@ -65,8 +65,8 @@
         "on": "2026-12-25"
       },
       "changelog": {
-        "en": "First version, with 47 homes.",
-        "nl": "Eerste versie, met 47 huizen."
+        "en": "Every home is new inside, in ten looks, with whole kitchens. One home is gone, as its building already had an interior.",
+        "nl": "Elk huis is vernieuwd, in tien stijlen, met volledige keukens. Eén huis is weg, omdat het gebouw al een interieur had."
       }
     }
   ]
