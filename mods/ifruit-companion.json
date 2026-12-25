@@ -1,0 +1,62 @@
+{
+  "schema": 1,
+  "id": "ifruit-companion",
+  "name": "iFruit Companion",
+  "author": "iggut",
+  "homepage": "https://github.com/iggut/gta6-ifruit-companion",
+  "license": "GPL-3.0-or-later",
+  "kind": "mod",
+  "category": [
+    "tools",
+    "camera"
+  ],
+  "summary": {
+    "en": "Use the live iFruit from Android or a browser while playing in third person."
+  },
+  "description": {
+    "en": "Stream the native iFruit to Android or a browser while playing in third person. Single VISE plugin for stock Vodka with built-in QR pairing, touch, gyro aiming and camera controls."
+  },
+  "how_to_use": {
+    "en": "Use stock Vodka with SDL3. Close other phone mods. Start the game, open http://127.0.0.1:18767/ on the PC and scan the QR on a trusted LAN. Return focus to the game. Restart after changing plugins."
+  },
+  "images": [],
+  "claims": {
+    "files": [
+      "{exe}/plugins/ifruit-companion.asi"
+    ],
+    "hotkeys": []
+  },
+  "requires": [
+    {
+      "id": "vise",
+      "min": "0.9.8"
+    }
+  ],
+  "conflicts": [
+    "phone2d"
+  ],
+  "versions": [
+    {
+      "version": "0.5.0",
+      "released": "2026-12-25",
+      "asset": {
+        "url": "https://github.com/iggut/gta6-ifruit-companion/releases/download/v0.5.0/ifruit-companion-vodka-vise.zip",
+        "sha256": "b733ded981415e9db88d216df3a64164aeb10ab1813ae7af722405695048b41e",
+        "size": 4540646
+      },
+      "builds": {
+        "vodka": "works"
+      },
+      "install": [
+        {
+          "from": "plugins/ifruit-companion.asi",
+          "to": "{exe}/plugins/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "Single VISE plugin. Runs on stock Vodka with built-in pairing and streaming."
+      }
+    }
+  ]
+}
