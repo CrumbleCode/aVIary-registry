@@ -10,19 +10,21 @@
     "gameplay"
   ],
   "summary": {
-    "en": "Walk into buildings that are closed in the game: a hotel with a working lift, a church, a motel, an asylum and four houses.",
-    "nl": "Loop gebouwen binnen die in het spel dicht zijn: een hotel met een werkende lift, een kerk, een motel, een asylum en vier huizen."
+    "en": "Walk into 37 buildings that are closed in the game: a hotel with a working lift, a church, a motel, an asylum and 33 houses with people in them.",
+    "nl": "Loop 37 gebouwen binnen die in het spel dicht zijn: een hotel met een werkende lift, een kerk, een motel, een asylum en 33 huizen met mensen erin."
   },
   "description": {
-    "en": "Real doors, no loading screen, and a door on the map at every interior. The Windows version of PhialsBasement's mod for Linux. The download holds nothing of the game: at the first start the mod makes the interiors out of your own game's files.",
-    "nl": "Echte deuren, geen laadscherm, en een deur op de kaart bij elk interieur. De Windows-versie van de mod van PhialsBasement voor Linux. In de download zit niets van het spel: bij de eerste start maakt de mod de interieurs uit de bestanden van je eigen spel."
+    "en": "Real doors, no loading screen, and a door on the map at every interior. In the houses people cook, eat, watch television and sleep at night. The Windows version of PhialsBasement's mod for Linux, with 29 homes of its own. The download holds nothing of the game: at the first start the mod makes the interiors out of your own game's files.",
+    "nl": "Echte deuren, geen laadscherm, en een deur op de kaart bij elk interieur. In de huizen koken en eten mensen, kijken ze tv en slapen ze 's nachts. De Windows-versie van de mod van PhialsBasement voor Linux, met 29 eigen huizen erbij. In de download zit niets van het spel: bij de eerste start maakt de mod de interieurs uit de bestanden van je eigen spel."
   },
   "how_to_use": {
-    "en": "Start the game, load your save and wait until the mod says that the interiors are ready, within a minute. Then start the game again. Look for the doors on the map, walk up to the building's own door and push it open. In the hotel, press the button beside the lift. The settings are in addon-packs\\settings.ini, in the plugins folder with VISE and else in mods.",
-    "nl": "Start het spel, laad je save en wacht tot de mod zegt dat de interieurs klaar zijn, binnen een minuut. Start het spel dan opnieuw. Zoek de deuren op de kaart, loop naar de eigen deur van het gebouw en duw ze open. Druk in het hotel op de knop naast de lift. De instellingen staan in addon-packs\\settings.ini, in de map plugins met VISE en anders in mods."
+    "en": "Start the game, load your save and wait until the mod says that the interiors are ready, within a few minutes. Then start the game again. Look for the doors on the map, walk up to the building's own door and push it open. In the hotel, press the button beside the lift. The settings are in addon-packs\\settings.ini, in the plugins folder with VISE and else in mods.",
+    "nl": "Start het spel, laad je save en wacht tot de mod zegt dat de interieurs klaar zijn, binnen enkele minuten. Start het spel dan opnieuw. Zoek de deuren op de kaart, loop naar de eigen deur van het gebouw en duw ze open. Druk in het hotel op de knop naast de lift. De instellingen staan in addon-packs\\settings.ini, in de map plugins met VISE en anders in mods."
   },
   "images": [
     "https://raw.githubusercontent.com/CrumbleCode/vi-interiors-win/main/windows/pictures/hotel.jpg",
+    "https://raw.githubusercontent.com/CrumbleCode/vi-interiors-win/main/windows/pictures/home_dinner.jpg",
+    "https://raw.githubusercontent.com/CrumbleCode/vi-interiors-win/main/windows/pictures/home_living.jpg",
     "https://raw.githubusercontent.com/CrumbleCode/vi-interiors-win/main/windows/pictures/church.jpg",
     "https://raw.githubusercontent.com/CrumbleCode/vi-interiors-win/main/windows/pictures/farmhouse.jpg"
   ],
@@ -38,6 +40,39 @@
   ],
   "conflicts": [],
   "versions": [
+    {
+      "version": "0.7.1-win.3",
+      "released": "2026-12-25",
+      "asset": {
+        "url": "https://github.com/CrumbleCode/vi-interiors-win/releases/download/v0.7.1-win.3/vi-interiors-windows-0.7.1.zip",
+        "sha256": "d53ea15d9d60d7dd1c7b9312e29880290efbffbfd890238731a345d4caf075ab",
+        "size": 8895709
+      },
+      "builds": {
+        "larp-more-better": "works",
+        "victory-bogdy": "works",
+        "vodka": "works"
+      },
+      "install": [
+        {
+          "from": "addon-packs.asi",
+          "to": "{mods}/"
+        },
+        {
+          "from": "addon-packs/recipes/**",
+          "to": "{mods}/addon-packs/recipes/"
+        }
+      ],
+      "keep_on_update": [],
+      "reviewed": {
+        "by": "CrumbleCode",
+        "on": "2026-12-25"
+      },
+      "changelog": {
+        "en": "29 more houses, people who live in 32 of them, and furniture in three houses that were bare.",
+        "nl": "29 huizen erbij, mensen die in 32 huizen wonen, en meubels in drie huizen die nog kaal waren."
+      }
+    },
     {
       "version": "0.7.1-win.2",
       "released": "2026-12-25",
