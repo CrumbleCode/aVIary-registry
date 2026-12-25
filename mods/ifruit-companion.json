@@ -57,6 +57,28 @@
       "changelog": {
         "en": "Single VISE plugin. Runs on stock Vodka with built-in pairing and streaming."
       }
+    },
+    {
+      "version": "0.5.1",
+      "released": "2026-12-25",
+      "asset": {
+        "url": "https://github.com/iggut/gta6-ifruit-companion/releases/download/v0.5.1/ifruit-companion-vodka-vise.zip",
+        "sha256": "3fd076dc4cffc1b2296771d89a07499f1c0b7a2c64a38b869cd0a5208ebcf422",
+        "size": 4540889
+      },
+      "builds": {
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "plugins/ifruit-companion.asi",
+          "to": "{exe}/plugins/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "Unified iFruit Companion release for stock Vodka with matching relay and Android installer."
+      }
     }
   ]
 }
