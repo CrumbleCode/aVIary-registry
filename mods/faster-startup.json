@@ -1,0 +1,77 @@
+{
+  "schema": 1,
+  "id": "faster-startup",
+  "name": "Faster Startup",
+  "author": "Zlizz3R",
+  "homepage": "https://github.com/Zlizz3R/faster-startup",
+  "license": "MIT",
+  "kind": "mod",
+  "category": [
+    "tools"
+  ],
+  "summary": {
+    "en": "Start playing in about 13 seconds: skips the account screen and the waits.",
+    "nl": "Speel na ongeveer 13 seconden: slaat het accountscherm en het wachten over."
+  },
+  "description": {
+    "en": "Passes the account screen by itself, skips the camera flight and two pauses, and reads shader files once instead of many times. The times are the author's, on a fast PC. Made for VODKA and larp-more-better. Missions, saves and cutscenes stay as they are.",
+    "nl": "Gaat vanzelf voorbij het accountscherm, slaat de cameravlucht en twee pauzes over en leest shaderbestanden één keer in plaats van vele keren. De tijden zijn van de maker, op een snelle pc. Gemaakt voor VODKA en larp-more-better. Missies, saves en tussenfilmpjes blijven zoals ze zijn."
+  },
+  "how_to_use": {
+    "en": "Start the game as always. Lines with [faster-startup] in vise.log show that it works.",
+    "nl": "Start het spel zoals altijd. Regels met [faster-startup] in vise.log tonen dat het werkt."
+  },
+  "images": [
+    "https://raw.githubusercontent.com/Zlizz3R/faster-startup/main/docs/comparison.webp"
+  ],
+  "claims": {
+    "files": [],
+    "hotkeys": []
+  },
+  "requires": [
+    {
+      "id": "vise",
+      "min": "0.9.0"
+    }
+  ],
+  "conflicts": [],
+  "versions": [
+    {
+      "version": "1.1.0",
+      "released": "2026-12-25",
+      "asset": {
+        "url": "https://github.com/Zlizz3R/faster-startup/releases/download/v1.1.0/Faster-Startup-1.1.0.zip",
+        "sha256": "b5c8c6bc79d84bd7812c6f938fc014a24b5bb4eb4e600670fae27a343fa0211f",
+        "size": 296739
+      },
+      "builds": {
+        "larp-more-better": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "plugins/faster-startup.asi",
+          "to": "{exe}/plugins/"
+        },
+        {
+          "from": "plugins/faster-startup.ini",
+          "to": "{exe}/plugins/"
+        },
+        {
+          "from": "mods/faster-startup-early.dll",
+          "to": "{mods}/"
+        },
+        {
+          "from": "mods/xinput1_1.dll",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [
+        "{exe}/plugins/faster-startup.ini"
+      ],
+      "changelog": {
+        "en": "**GTA VI starts three times as fast on VODKA and twice as fast on larp-more-better: you play after 12 to 13 seconds.**\n\n**New in 1.1.0**\n- One download for VODKA and larp-more-better: copy the folders into your launcher's folder, each file only works where it belongs.\n- larp-more-better starts in about 12 seconds instead of 27 (tested with 0.8.1).\n- On VODKA it is as fast as 1.0.1.\n\n**Install:** close the game, unpack `Faster-Startup-1.1.0.zip`, copy the folders `bin`, `mods` and `plugins` into the folder of your launcher (VODKA: `%LOCALAPPDATA%\\VODKA`, larp-more-better: the folder with…"
+      }
+    }
+  ]
+}

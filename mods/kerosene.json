@@ -504,6 +504,49 @@
       "changelog": {
         "en": "**The game's own armour on any vehicle, names for your saved outfits, a keyboard-only menu, and fixes for controllers, Auto Repair and the Wardrobe.** Three pull requests from three contributors are in this one.\r\n\r\n## ✨ Highlights\r\n\r\n### 🛡️ Vehicle Armour\r\n*Vehicle > Mod Shop > Vehicle Armour* (EXP)\r\n\r\n- **The bulletproof parts the game's armoured cars come with, on any vehicle**: Full Armour, or Bulletproof Glass, Tyre Armour, Body Armour and Protected Fuel Tank one at a time. The parts stay on the car when you get out. By [D-E-N-U](https://github.com/D-E-N-U) ([#262](https://github.com/ACDevkit/Kerosene/pull/262)), asked for in [#240](https://github.com/ACDevkit/Kerosene/issues/240)\r\n\r\n###"
       }
+    },
+    {
+      "version": "0.15.0-alpha",
+      "released": "2026-12-25",
+      "asset": {
+        "url": "https://github.com/ACDevkit/Kerosene/releases/download/v0.15.0-alpha/Kerosene-0.15.0-alpha-larp.zip",
+        "sha256": "480609eb6048bfa68319c38ed4b0310e8ff0346d68ae27d82520bc67fb3f90bc",
+        "size": 12251134
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "mods/Kerosene.asi",
+          "to": "{mods}/"
+        },
+        {
+          "from": "mods/Kerosene/*.txt",
+          "to": "{mods}/Kerosene/"
+        },
+        {
+          "from": "mods/Kerosene/banner.png",
+          "to": "{mods}/Kerosene/"
+        },
+        {
+          "from": "mods/Kerosene/locales/**",
+          "to": "{mods}/Kerosene/locales/"
+        },
+        {
+          "from": "mods/Kerosene/themes/**",
+          "to": "{mods}/Kerosene/themes/"
+        },
+        {
+          "from": "mods/Kerosene/xmas/**",
+          "to": "{mods}/Kerosene/xmas/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "**KERO Radio with your own songs, a Handling Tuner, a better Police Siren, your own license plate, a screenshot button, police heat that clears again, and more launchers.** Twenty-one pull requests from twelve contributors are in this one, and addon makers get addon API 1.4.\n\n## ✨ Highlights\n\n### 📻 KERO Radio\n*Vehicle > KERO Radio*\n\n- **Your own songs as a station on the car radio**: drop MP3, WAV, FLAC, M4A, WMA or AAC files in `mods\\Kerosene\\radio`. It has its own icon on the radio wheel. The idea is from [akarakalp](https://github.com/akarakalp)…"
+      }
     }
   ]
 }

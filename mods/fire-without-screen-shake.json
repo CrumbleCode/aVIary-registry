@@ -84,6 +84,32 @@
       "changelog": {
         "en": "Standalone LMB 0.8.1 mod that removes firing screen shake, HUD reticle shake, reticle bloom, and bullet spread.\n\n## Features\n- **Super Accuracy**: no recoil climb, no reticle bloom, no bullet spread\n- **No Screen Shake**: no camera sway, no screen shake, stable FOV\n- **No Reticle Shake**: no HUD reticle sway\n\nThe in-game menu and startup prompt automatically switch between Chinese and English based on the Windows display language.\n\n## Installation\nCopy `FireWithoutScreenShake.dll` and `FireWithoutScreenShake.ini` into the launcher's `mods` directory.\n\nSee `README.md` for full instructions."
       }
+    },
+    {
+      "version": "1.0.2",
+      "released": "2026-12-25",
+      "asset": {
+        "url": "https://github.com/yuroBH/FireWithoutScreenShake/releases/download/v1.0.2/FireWithoutScreenShake-v1.0.2.zip",
+        "sha256": "b9f2fccf3c32fd1eb6572438e60763f35ff3a141e90dad0f9c408d244505f918",
+        "size": 123338
+      },
+      "builds": {},
+      "install": [
+        {
+          "from": "FireWithoutScreenShake.dll",
+          "to": "{mods}/"
+        },
+        {
+          "from": "FireWithoutScreenShake.ini",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [
+        "{mods}/FireWithoutScreenShake.ini"
+      ],
+      "changelog": {
+        "en": "- Generic game image detection for Darner/LMB built-in mods directory\r\n- Adaptive camera kick release after firing\r\n- Added vehicle/turret guard to avoid affecting mounted-gun turn sensitivity\r\n- Updated README for 1.0.2"
+      }
     }
   ]
 }

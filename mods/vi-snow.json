@@ -1,0 +1,58 @@
+{
+  "schema": 1,
+  "id": "vi-snow",
+  "name": "VI-Snow",
+  "author": "IkBrian",
+  "homepage": "https://github.com/IkBrian/VI-Snow",
+  "license": "MIT",
+  "kind": "mod",
+  "category": [
+    "gameplay"
+  ],
+  "summary": {
+    "en": "Let it snow in Leonida with one key.",
+    "nl": "Laat het sneeuwen in Leonida met één toets."
+  },
+  "description": {
+    "en": "Turns on snow that is in the game but never used: roads, grass, roofs and cars turn white and rain falls as snow. Switch it off and everything goes back; nothing goes into your save. Flakes can look dark in shade and at night.",
+    "nl": "Zet sneeuw aan die in het spel zit maar nooit gebruikt wordt: wegen, gras, daken en auto's worden wit en regen valt als sneeuw. Zet het uit en alles gaat terug; er komt niets in je save. Vlokken kunnen donker lijken in de schaduw en 's nachts."
+  },
+  "how_to_use": {
+    "en": "Load into the world and press F11 to turn the snow on or off.",
+    "nl": "Laad de wereld en druk op F11 om de sneeuw aan of uit te zetten."
+  },
+  "images": [],
+  "claims": {
+    "files": [],
+    "hotkeys": [
+      "F11"
+    ]
+  },
+  "requires": [],
+  "conflicts": [],
+  "versions": [
+    {
+      "version": "1.0.0",
+      "released": "2026-12-25",
+      "asset": {
+        "url": "https://github.com/IkBrian/VI-Snow/releases/download/v1.0.0/VI-Snow.dll",
+        "sha256": "b16e8dea438c4a6942564b690fd6e0127a3d2aa8180bdcb5b15a3106ea9d8fcd",
+        "size": 139264
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "VI-Snow.dll",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "**Let it snow in Leonida.** The first release of VI-Snow.\n\n- **Snow on the ground:** roads, grass, roofs, trees and parked cars turn white, Vice City included\n- **Falling snow:** rain and other weather fall as snow\n- **One key:** **F11** turns it on and off, any time\n- **Nothing kept:** turn it off and the game's own values go back. Your save is never touched\n\n### Install\n1. Download `VI-Snow.dll` below\n2. With the game closed, drop it in your runner's `mods` folder\n3. Start the game, load in and press **F11**\n\nNeeds game build 1.0.2.1. On any other build it stays off. Runs alongside VI…"
+      }
+    }
+  ]
+}

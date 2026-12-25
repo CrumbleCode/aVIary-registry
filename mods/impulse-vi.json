@@ -1,0 +1,63 @@
+{
+  "schema": 1,
+  "id": "impulse-vi",
+  "name": "Impulse VI",
+  "author": "Kertadz",
+  "homepage": "https://github.com/Kertadz/Impulse-VI",
+  "license": "MIT",
+  "kind": "mod",
+  "category": [
+    "gameplay"
+  ],
+  "summary": {
+    "en": "Trigger vibration on Xbox and GameSir controllers.",
+    "nl": "Trillende triggers op Xbox- en GameSir-controllers."
+  },
+  "description": {
+    "en": "Turns the game's adaptive trigger effects into separate vibration of LT and RT: the trigger firms up as you squeeze and kicks after the shot. Needs a controller with motors in its triggers. Use only one mod for trigger vibration.",
+    "nl": "Zet de adaptieve triggereffecten van het spel om in aparte trillingen van LT en RT: de trigger wordt steviger als je knijpt en geeft een tik na het schot. Vraagt een controller met motoren in de triggers. Gebruik maar één mod voor triggertrillingen."
+  },
+  "how_to_use": {
+    "en": "Connect the controller, start the game, then aim and fire. Change the strength in mods\\impulse_vi.ini; the mod reads it again while you play.",
+    "nl": "Sluit de controller aan, start het spel, en richt en schiet. Pas de sterkte aan in mods\\impulse_vi.ini; de mod leest die opnieuw terwijl je speelt."
+  },
+  "images": [
+    "https://raw.githubusercontent.com/Kertadz/Impulse-VI/main/docs/images/configurator-en.png"
+  ],
+  "claims": {
+    "files": [],
+    "hotkeys": []
+  },
+  "requires": [],
+  "conflicts": [],
+  "versions": [
+    {
+      "version": "1.1.0",
+      "released": "2026-12-25",
+      "asset": {
+        "url": "https://github.com/Kertadz/Impulse-VI/releases/download/v1.1.0/Impulse-VI-v1.1.0-win64.zip",
+        "sha256": "d76f2f33c51da57cd0a2d254883fea100ea5074c4bde961c1e41534a98689f73",
+        "size": 484353
+      },
+      "builds": {
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "mods/impulse_vi.asi",
+          "to": "{mods}/"
+        },
+        {
+          "from": "mods/impulse_vi.ini",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [
+        "{mods}/impulse_vi.ini"
+      ],
+      "changelog": {
+        "en": "**[Скачать для Windows x64](https://github.com/Kertadz/Impulse-VI/releases/download/v1.1.0/Impulse-VI-v1.1.0-win64.zip)** · [Инструкция на русском](https://github.com/Kertadz/Impulse-VI/blob/main/README.ru.md)\n\n## Что нового в v1.1.0\n\n**Мод управляет только курками LT и RT через SDL3.** Игровая вибрация ручек сохраняет исходную силу и длительность.\n\n- **GameSir G7 Pro.** Мод запрашивает Windows.Gaming.Input (WGI) до запуска ввода SDL3. На проверенном G7 Pro в режиме XInput были доступны только моторы ручек. В режиме WGI сработали оба курка.\n- **Отдача и сопротивление.** При плавном нажатии…"
+      }
+    }
+  ]
+}

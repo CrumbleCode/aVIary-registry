@@ -1,0 +1,66 @@
+{
+  "schema": 1,
+  "id": "grapple-hook-wingsuit",
+  "name": "Grapple Hook & Wingsuit",
+  "author": "VladCorvi",
+  "homepage": "https://github.com/VladCorvi/Grapple_hook_just_cause_why_not",
+  "license": "GPL-3.0",
+  "kind": "mod",
+  "category": [
+    "gameplay"
+  ],
+  "summary": {
+    "en": "A 200 m grappling hook, a wingsuit and tethers between cars and people.",
+    "nl": "Een grijphaak van 200 m, een wingsuit en kabels tussen auto's en mensen."
+  },
+  "description": {
+    "en": "Pull yourself across rooftops and cars, glide on in a wingsuit, take over motorbikes from the air, and tie vehicles, people and walls together. Falls do not hurt while you fly.",
+    "nl": "Trek jezelf over daken en auto's, zweef verder in een wingsuit, neem motoren over vanuit de lucht en bind voertuigen, mensen en muren aan elkaar. Vallen doet geen pijn zolang je vliegt."
+  },
+  "how_to_use": {
+    "en": "Hold R (controller: B) to aim and press Space to fire. Hold Shift in the air for the wingsuit. X lets go, F7 turns the mod on or off.",
+    "nl": "Hou R (controller: B) ingedrukt om te richten en druk op spatie om te schieten. Hou Shift in de lucht ingedrukt voor de wingsuit. X laat los, F7 zet de mod aan of uit."
+  },
+  "images": [
+    "https://raw.githubusercontent.com/VladCorvi/Grapple_hook_just_cause_why_not/main/Woman_using_grapple_hook_banner_96a76412.jpg"
+  ],
+  "claims": {
+    "files": [],
+    "hotkeys": [
+      "R",
+      "X",
+      "F7"
+    ]
+  },
+  "requires": [
+    {
+      "id": "vise",
+      "min": "0.9.10"
+    }
+  ],
+  "conflicts": [],
+  "versions": [
+    {
+      "version": "1.2.10",
+      "released": "2026-12-25",
+      "asset": {
+        "url": "https://github.com/VladCorvi/Grapple_hook_just_cause_why_not/archive/34f33414abae410ca3e45fe1bc15309785be3feb.zip",
+        "sha256": "868011761ce4f824144b8d1932f21c8ce8244ce9e8e208790382b89edef81155",
+        "size": 2473306
+      },
+      "builds": {
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "Grapple_hook_just_cause_why_not-34f33414abae410ca3e45fe1bc15309785be3feb/grapple_hook.luau",
+          "to": "{exe}/scripts/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "First version in aVIary."
+      }
+    }
+  ]
+}
