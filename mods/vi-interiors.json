@@ -3,7 +3,7 @@
   "id": "vi-interiors",
   "name": "VI Interiors",
   "author": "CrumbleCode, PhialsBasement",
-  "homepage": "https://github.com/CrumbleCode/vi-interiors",
+  "homepage": "https://github.com/CrumbleCode/vi-interiors-win",
   "license": "GPL-3.0",
   "kind": "mod",
   "category": [
@@ -14,17 +14,17 @@
     "nl": "Loop gebouwen binnen die in het spel dicht zijn: een hotel met een werkende lift, een kerk, een motel, een asylum en vier huizen."
   },
   "description": {
-    "en": "Real doors, no loading screen, and a door on the map at every interior. The Windows version of PhialsBasement's mod for Linux. The interiors themselves come with VI Interiors: the buildings, which aVIary adds.",
-    "nl": "Echte deuren, geen laadscherm, en een deur op de kaart bij elk interieur. De Windows-versie van de mod van PhialsBasement voor Linux. De interieurs zelf zitten in VI Interiors: the buildings, die aVIary erbij zet."
+    "en": "Real doors, no loading screen, and a door on the map at every interior. The Windows version of PhialsBasement's mod for Linux. The download holds nothing of the game: at the first start the mod makes the interiors out of your own game's files.",
+    "nl": "Echte deuren, geen laadscherm, en een deur op de kaart bij elk interieur. De Windows-versie van de mod van PhialsBasement voor Linux. In de download zit niets van het spel: bij de eerste start maakt de mod de interieurs uit de bestanden van je eigen spel."
   },
   "how_to_use": {
-    "en": "Look for the doors on the map, walk up to the building's own door and push it open. In the hotel, press the button beside the lift. Settings are in mods\\addon-packs\\settings.ini after the first start.",
-    "nl": "Zoek de deuren op de kaart, loop naar de eigen deur van het gebouw en duw ze open. Druk in het hotel op de knop naast de lift. De instellingen staan na de eerste start in mods\\addon-packs\\settings.ini."
+    "en": "Start the game, load your save and wait until the mod says that the interiors are ready, within a minute. Then start the game again. Look for the doors on the map, walk up to the building's own door and push it open. In the hotel, press the button beside the lift. The settings are in addon-packs\\settings.ini, in the plugins folder with VISE and else in mods.",
+    "nl": "Start het spel, laad je save en wacht tot de mod zegt dat de interieurs klaar zijn, binnen een minuut. Start het spel dan opnieuw. Zoek de deuren op de kaart, loop naar de eigen deur van het gebouw en duw ze open. Druk in het hotel op de knop naast de lift. De instellingen staan in addon-packs\\settings.ini, in de map plugins met VISE en anders in mods."
   },
   "images": [
-    "https://raw.githubusercontent.com/CrumbleCode/vi-interiors/main/windows/pictures/hotel.jpg",
-    "https://raw.githubusercontent.com/CrumbleCode/vi-interiors/main/windows/pictures/church.jpg",
-    "https://raw.githubusercontent.com/CrumbleCode/vi-interiors/main/windows/pictures/farmhouse.jpg"
+    "https://raw.githubusercontent.com/CrumbleCode/vi-interiors-win/main/windows/pictures/hotel.jpg",
+    "https://raw.githubusercontent.com/CrumbleCode/vi-interiors-win/main/windows/pictures/church.jpg",
+    "https://raw.githubusercontent.com/CrumbleCode/vi-interiors-win/main/windows/pictures/farmhouse.jpg"
   ],
   "claims": {
     "files": [],
@@ -34,20 +34,17 @@
     {
       "id": "vicehook",
       "min": "0.19.0"
-    },
-    {
-      "id": "vi-interiors-buildings"
     }
   ],
   "conflicts": [],
   "versions": [
     {
-      "version": "0.7.1-win.1",
-      "released": "2026-12-24",
+      "version": "0.7.1-win.2",
+      "released": "2026-12-25",
       "asset": {
-        "url": "https://github.com/CrumbleCode/vi-interiors/releases/download/v0.7.1-win.1/vi-interiors-windows-0.7.1.zip",
-        "sha256": "e25fc17c927d0be5ef2ca118d08d9bcb072b7b0540944c7d65d8ad3002dc078a",
-        "size": 399748
+        "url": "https://github.com/CrumbleCode/vi-interiors-win/releases/download/v0.7.1-win.2/vi-interiors-windows-0.7.1.zip",
+        "sha256": "5be7ae6e1033e595e07a7e2409e4087ebdb8dfe4fcf035aac6b57fde8a836216",
+        "size": 3058526
       },
       "builds": {
         "larp-more-better": "works",
@@ -58,12 +55,16 @@
         {
           "from": "addon-packs.asi",
           "to": "{mods}/"
+        },
+        {
+          "from": "addon-packs/recipes/**",
+          "to": "{mods}/addon-packs/recipes/"
         }
       ],
       "keep_on_update": [],
       "reviewed": {
         "by": "CrumbleCode",
-        "on": "2026-12-24"
+        "on": "2026-12-25"
       },
       "changelog": {
         "en": "First version for Windows, with upstream's 0.7.1."
