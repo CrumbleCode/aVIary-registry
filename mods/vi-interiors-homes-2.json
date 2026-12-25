@@ -1,0 +1,69 @@
+{
+  "schema": 1,
+  "id": "vi-interiors-homes-2",
+  "name": "VI Interiors: 47 More Homes",
+  "author": "CrumbleCode",
+  "homepage": "https://github.com/CrumbleCode/vi-interiors-win/releases/tag/homes-2",
+  "license": "GPL-3.0",
+  "kind": "mod",
+  "category": [
+    "gameplay"
+  ],
+  "summary": {
+    "en": "An addition to VI Interiors: 47 more homes to walk into, with people who live there.",
+    "nl": "Een uitbreiding voor VI Interiors: nog 47 huizen om binnen te lopen, met mensen die er wonen."
+  },
+  "description": {
+    "en": "Farmhouses, bungalows with a porch, trailers and houses at the water, in more parts of Leonida. With VI Interiors itself you can enter 84 buildings. The download holds nothing of the game: the mod makes the homes out of your own game's files.",
+    "nl": "Boerderijen, bungalows met een veranda, trailers en huizen aan het water, in meer delen van Leonida. Samen met VI Interiors zelf kun je 84 gebouwen in. In de download zit niets van het spel: de mod maakt de huizen uit de bestanden van je eigen spel."
+  },
+  "how_to_use": {
+    "en": "Start the game, load your save and wait until the mod says that the interiors are ready, within a few minutes. Then start the game again. Every home has a door on the map.",
+    "nl": "Start het spel, laad je save en wacht tot de mod zegt dat de interieurs klaar zijn, binnen enkele minuten. Start het spel dan opnieuw. Elk huis heeft een deur op de kaart."
+  },
+  "images": [
+    "https://raw.githubusercontent.com/CrumbleCode/vi-interiors-win/main/windows/pictures/homes-2.jpg"
+  ],
+  "claims": {
+    "files": [],
+    "hotkeys": []
+  },
+  "requires": [
+    {
+      "id": "vi-interiors",
+      "min": "0.7.1-win.3"
+    }
+  ],
+  "conflicts": [],
+  "versions": [
+    {
+      "version": "1.0.0",
+      "released": "2026-12-25",
+      "asset": {
+        "url": "https://github.com/CrumbleCode/vi-interiors-win/releases/download/homes-2/vi-interiors-homes-2.zip",
+        "sha256": "017c2702edbf254580e9d82b38cf52dd6ecdb60a08ccaf16baa399808f1e7e2a",
+        "size": 8044721
+      },
+      "builds": {
+        "larp-more-better": "works",
+        "victory-bogdy": "works",
+        "vodka": "works"
+      },
+      "install": [
+        {
+          "from": "addon-packs/recipes/**",
+          "to": "{mods}/addon-packs/recipes/"
+        }
+      ],
+      "keep_on_update": [],
+      "reviewed": {
+        "by": "CrumbleCode",
+        "on": "2026-12-25"
+      },
+      "changelog": {
+        "en": "First version, with 47 homes.",
+        "nl": "Eerste versie, met 47 huizen."
+      }
+    }
+  ]
+}
