@@ -4,7 +4,7 @@
   "name": "Leonida Undead",
   "author": "ssyst3mfr",
   "homepage": "https://github.com/ssyst3mfr/leonida-undead",
-  "license": "MIT",
+  "license": "GPL-3.0",
   "kind": "mod",
   "category": [
     "gameplay"
@@ -14,8 +14,8 @@
     "nl": "Zombiegolven in de verhaalmodus: rondes, een winkel, een mysteriebox en power-ups."
   },
   "description": {
-    "en": "Comes with its own build of ViceHook, so it replaces the ViceHook mod while it is on. English by default; F4 → Language for French. Zombie voices are not included; you can add your own WAV files (see its README).",
-    "nl": "Komt met een eigen versie van ViceHook en vervangt dus de ViceHook-mod zolang hij aan staat. Standaard Engels; F4 → Language voor Frans. Zombiestemmen zitten er niet bij; je kan eigen WAV-bestanden toevoegen (zie de README)."
+    "en": "English by default; F4 → Language for French. Zombie voices are not included; you can add your own WAV files (see its README).",
+    "nl": "Standaard Engels; F4 → Language voor Frans. Zombiestemmen zitten er niet bij; je kan eigen WAV-bestanden toevoegen (zie de README)."
   },
   "how_to_use": {
     "en": "Load your save and press F4 to open the menu. Insert reloads the mode.",
@@ -28,17 +28,18 @@
     "https://raw.githubusercontent.com/ssyst3mfr/leonida-undead/main/docs/images/box-reveal.png"
   ],
   "claims": {
-    "files": [
-      "{mods}/ViceHook.dll"
-    ],
+    "files": [],
     "hotkeys": [
       "F4"
     ]
   },
-  "requires": [],
-  "conflicts": [
-    "vicehook"
+  "requires": [
+    {
+      "id": "vicehook",
+      "min": "0.31.0"
+    }
   ],
+  "conflicts": [],
   "versions": [
     {
       "version": "1.2.0",
@@ -62,7 +63,8 @@
       ],
       "keep_on_update": [
         "{mods}/ZombieMode.ini"
-      ]
+      ],
+      "available": false
     },
     {
       "version": "1.1.0",
@@ -89,7 +91,8 @@
       ],
       "changelog": {
         "en": "## Leonida Undead 1.1.0\r\n\r\n**EN** — The mode is now in **English by default**, with French as an option: F4 → **Language**, or `language=fr` in `ZombieMode.ini`. Settings file now uses English keys (old ones still work).\r\n\r\n**FR** — Le mode est maintenant **en anglais par défaut**, avec le français au choix : F4 → **Language**, ou `language=fr` dans `ZombieMode.ini`. Le fichier de réglages utilise des clés en anglais (les anciennes marchent toujours).\r\n\r\n### Install / Installation\r\n1. Close the game / Ferme le jeu.\r\n2. Copy the contents of `mods` from the zip into the `mods` folder next to `vodka.exe` / Copie le contenu du dossier `mods` du zip dans le dossier `mods` à côté de `vodka.exe`.\r\n"
-      }
+      },
+      "available": false
     },
     {
       "version": "1.0.0",
@@ -116,7 +119,8 @@
       ],
       "changelog": {
         "en": "<img src=\"https://raw.githubusercontent.com/ssyst3mfr/leonida-undead/main/docs/images/rarities.png\" width=\"100%\">\r\n\r\n## Leonida Undead 1.0.0\r\n\r\n**EN** — First release. Zombie waves, special animal rounds, zones, shop, the 3D mystery box (1 500 $, once every 5 rounds) and four power-ups.\r\n\r\n**FR** — Première version. Vagues de zombies, manches spéciales d'animaux, zones, boutique, la boîte mystère en 3D (1 500 $, une fois toutes les 5 manches) et quatre bonus.\r\n\r\n### Install / Installation\r\n1. Close the game / Ferme le jeu.\r\n2. Copy the contents of `mods` from the zip into the `mods` folder next to `vodka.exe` / Copie le contenu du dossier `mods` du zip dans le dossier `mods` à côté de `vodka"
-      }
+      },
+      "available": false
     },
     {
       "version": "1.3.0",
@@ -143,7 +147,8 @@
       ],
       "changelog": {
         "en": "## Leonida Undead v1.3.0\r\n\r\n### What's new\r\n- **Real weapon models in the mystery box, automatically.** On first launch the mod renders the 12 box weapons from **your own installed game**, in the background: no window, low priority, 2 CPU cores, a few minutes. A notification tells you when they are ready, and the next box opening shows them, in the same game, without restarting. Nothing from the game is shipped in this release; the render happens on your PC. Turn it off with `real_models=0` in `ZombieMode.ini`.\r\n- **4 new box weapons**: ES9, Akulus, KZ-59 and M306 (12 in total), each with its own image.\r\n- **Works with any game folder**: the renderer finds your game by itself (launcher setti"
-      }
+      },
+      "available": false
     },
     {
       "version": "1.3.1",
@@ -170,7 +175,8 @@
       ],
       "changelog": {
         "en": "## Leonida Undead v1.3.1\r\n\r\n### Changed\r\n- **Licences in the zip.** The release zip now has a `licenses/` folder with the licence texts of everything shipped in binary form: ViceHook (`LICENSE` and `NOTICE.md`), MinHook, Kerosene and the GTA VI NativeDB. `THIRD-PARTY.md` says where each one is. Thanks to **0x000NULL**, ViceHook's author, for pointing it out (#5).\r\n\r\n- **Works with [VISE](https://github.com/letilav0/VISE).** The mod no longer needs ViceHook functions that VISE's own `ViceHook.dll` doesn't have (font choice, additive light, texture preloading): it uses them when they are there and falls back otherwise. With VISE, copy `ZombieMode.asi`, `ZombieMode.ini` and the `ZombieMode` fol"
-      }
+      },
+      "available": false
     },
     {
       "version": "1.4.0",
@@ -197,7 +203,8 @@
       ],
       "changelog": {
         "en": "## Leonida Undead v1.4.0 — Co-op and a new interface\r\n\r\n<p align=\"center\">\r\n  <img src=\"https://raw.githubusercontent.com/ssyst3mfr/leonida-undead/main/docs/images/menu.png\" alt=\"The new F4 lobby menu\" width=\"100%\">\r\n</p>\r\n\r\n### New\r\n- **Co-op, up to 4 players, peer to peer.** One player creates a lobby and gets an invite code. The others type or paste it (**Ctrl+V**) to join. Everyone sees the same lobby and player list. The host picks the map and presses **Start**, and all players are sent to the zone together.\r\n  - **No server and no third-party service:** no account, no relay, no matchmaking, no STUN. The host's PC runs the game and the others connect straight to it over UDP (port **2742"
-      }
+      },
+      "available": false
     },
     {
       "version": "1.5.0",
@@ -224,7 +231,8 @@
       ],
       "changelog": {
         "en": "## Leonida Undead v1.5.0 — New maps, camera intro and damage numbers\r\n\r\n### New\r\n- **Two new maps: Port Area and Zoo.** With Prison and Junkyard, that makes four arenas.\r\n- **Difficulty per map.** Prison, Junkyard and Port Area are **Easy**. The Zoo is **Medium**: zombies appear 14 to 22 m away instead of 20 to 30 m, so you have less time to react. The difficulty is shown in the map list and in the lobby.\r\n- **Camera intro.** No more loading message: the camera dives from the sky to your character, flies around the zone, then comes back to you and the round starts. **Enter**, **Space**, **Esc** or **B** on a gamepad skips it.\r\n- **Damage numbers.** Every hit shows its damage next to the zomb"
-      }
+      },
+      "available": false
     },
     {
       "version": "1.6.0",
@@ -305,6 +313,33 @@
       ],
       "changelog": {
         "en": "## Leonida Undead v1.7.1 — Support button\r\n\r\n**You want to support me? Buy me a coffee.** A small update: a **SUPPORT ME · BUY ME A COFFEE** line in the F4 menu, just above Close. It opens [ko-fi.com/ssyst3m](https://ko-fi.com/ssyst3m) in your browser. The mod stays free and nothing is locked.\r\n\r\nNothing else changes since [v1.7.0](https://github.com/ssyst3mfr/leonida-undead/releases/tag/v1.7.0). In co-op, v1.7.1 and v1.7.0 use the same network version, so they can play together. The button was tested outside the game.\r\n\r\n### Install / update\r\nClose the game, extract the zip and copy the contents of its `mods` folder into the `mods` folder next to `vodka.exe`, replacing files when asked. You"
+      }
+    },
+    {
+      "version": "1.8.0",
+      "released": "2026-12-26",
+      "asset": {
+        "url": "https://github.com/ssyst3mfr/leonida-undead/releases/download/v1.8.0/LeonidaUndead-v1.8.0.zip",
+        "sha256": "5a0c89def71b42b6e195f6d05594f23d048b971f2dae8710e7908e40d487ec1d",
+        "size": 24703006
+      },
+      "builds": {
+        "darner": "untested",
+        "larpcity": "untested",
+        "victory": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "LeonidaUndead-v1.8.0/mods/**",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [
+        "{mods}/ZombieMode.ini"
+      ],
+      "changelog": {
+        "en": "## Leonida Undead v1.8.0 — The mystery box is in the world\r\n\r\n### The mystery box\r\n- **A real 3D chest, in all four maps.** It stands in the arena, you cannot walk through it, and it has its own marker on the map.\r\n- **You open it on the spot.** Walk up to it and press **E** (right on the D-pad) to pay $1,500. It can no longer be opened from the F4 menu, which now only tells you how far it is or when it comes back.\r\n- **3D weapons.** The weapons cycle above the open chest as real 3D models, then yours stays in the air. Press **E** again to take it: you have 12 seconds, or it is lost.\r\n- **Co-op.** Everyone sees the same box, the same draw and the same weapon. One player at a time; each playe"
       }
     }
   ]

@@ -135,6 +135,38 @@
       "changelog": {
         "en": "## What's New in v1.0.2\n- **Multi-Runner Support & Multi-Select Installer:** Auto-detects **Vodka**, **PengVIn** (Windows/Proton), **VIctory - Bogdy**, and **larp-more-better (LMB / CNF)** — pick one, multiple (1,2,3), All (A), or a custom path (C).\n- **CLI Support:** Added -TargetDirs flag for scripted/PortWatch installs.\n- **Requires VISE v0.9.8+.**"
       }
+    },
+    {
+      "version": "1.0.3",
+      "released": "2026-12-26",
+      "asset": {
+        "url": "https://github.com/lethaltoast/vcOS/releases/download/v1.0.3/vcOS-v1.0.3.zip",
+        "sha256": "d553740b61e3d87c0699c5ce162b157d4567be5510eeaf8cc6bc4a9addf1a9bf",
+        "size": 653344
+      },
+      "builds": {},
+      "install": [
+        {
+          "from": "payload/plugins/vcos-overlay.asi",
+          "to": "{exe}/plugins/"
+        },
+        {
+          "from": "payload/scripts/vcos.luau",
+          "to": "{exe}/scripts/"
+        },
+        {
+          "from": "payload/scripts/vcos_data/**",
+          "to": "{exe}/mods/vcOS/data/"
+        },
+        {
+          "from": "payload/scripts/vcos_sfx/**",
+          "to": "{exe}/mods/vcOS/sfx/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "Natural RC Drive (real top speeds, speed-damped high-speed steering, coasting/reverse turning), vehicle surf crash ragdoll ejection, ZeroDay Contract Target red banner & Blue/Red AOE ring, custom SFX, and simplified README."
+      }
     }
   ]
 }

@@ -110,6 +110,32 @@
       "changelog": {
         "en": "- Generic game image detection for Darner/LMB built-in mods directory\r\n- Adaptive camera kick release after firing\r\n- Added vehicle/turret guard to avoid affecting mounted-gun turn sensitivity\r\n- Updated README for 1.0.2"
       }
+    },
+    {
+      "version": "1.0.4",
+      "released": "2026-12-26",
+      "asset": {
+        "url": "https://github.com/yuroBH/FireWithoutScreenShake/releases/download/v1.0.4/FireWithoutScreenShake-v1.0.4.zip",
+        "sha256": "63811d9151075d0865ed4da280e6b289ac6b377d090a5d6ff4a18ad33291d60c",
+        "size": 127066
+      },
+      "builds": {},
+      "install": [
+        {
+          "from": "FireWithoutScreenShake.dll",
+          "to": "{mods}/"
+        },
+        {
+          "from": "FireWithoutScreenShake.ini",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [
+        "{mods}/FireWithoutScreenShake.ini"
+      ],
+      "changelog": {
+        "en": "Rewrote the implementation logic for Module 2."
+      }
     }
   ]
 }
