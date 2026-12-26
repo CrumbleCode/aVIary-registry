@@ -134,7 +134,8 @@
       "keep_on_update": [],
       "changelog": {
         "en": "## What's New in v1.0.2\n- **Multi-Runner Support & Multi-Select Installer:** Auto-detects **Vodka**, **PengVIn** (Windows/Proton), **VIctory - Bogdy**, and **larp-more-better (LMB / CNF)** — pick one, multiple (1,2,3), All (A), or a custom path (C).\n- **CLI Support:** Added -TargetDirs flag for scripted/PortWatch installs.\n- **Requires VISE v0.9.8+.**"
-      }
+      },
+      "available": false
     },
     {
       "version": "1.0.3",

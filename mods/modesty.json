@@ -82,7 +82,8 @@
       ],
       "changelog": {
         "en": "Fixed Black Bars and wall rendering."
-      }
+      },
+      "available": false
     },
     {
       "version": "0.23.1",
