@@ -1,0 +1,61 @@
+{
+  "schema": 1,
+  "id": "no-star-glare",
+  "name": "No Star Glare",
+  "author": "FeelFried",
+  "homepage": "https://github.com/FeelFried/No-star-glare-GTA6",
+  "license": "None given",
+  "kind": "mod",
+  "category": [
+    "tools"
+  ],
+  "summary": {
+    "en": "Removes the star-shaped glare around lights.",
+    "nl": "Haalt de stervormige schittering rond lichten weg."
+  },
+  "description": {
+    "en": "One small script that turns off the star glare effect. Nothing else changes.",
+    "nl": "Eén klein script dat het stereffect uitzet. Verder verandert er niets."
+  },
+  "how_to_use": {
+    "en": "Always on. Just start the game.",
+    "nl": "Staat altijd aan. Start gewoon het spel."
+  },
+  "images": [],
+  "claims": {
+    "files": [],
+    "hotkeys": []
+  },
+  "requires": [
+    {
+      "id": "vise",
+      "min": "0.9.0"
+    }
+  ],
+  "conflicts": [],
+  "versions": [
+    {
+      "version": "1.0",
+      "released": "2026-12-24",
+      "asset": {
+        "url": "https://github.com/FeelFried/No-star-glare-GTA6/releases/download/1.0/no_star_glare.luau",
+        "sha256": "e6bd587abe8cfb64a0995ac4f12893e02bc6ec8019dd8fd373b327745ac00f40",
+        "size": 3654
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "no_star_glare.luau",
+          "to": "{exe}/scripts/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "requires vise 0.9+\r\n\r\nPut script into your launcher scripts folder."
+      }
+    }
+  ]
+}

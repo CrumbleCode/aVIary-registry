@@ -587,6 +587,10 @@
         {
           "from": "bin/ViceLua.asi",
           "to": "{mods}/"
+        },
+        {
+          "from": "bin/ViceLuau.asi",
+          "to": "{mods}/"
         }
       ],
       "keep_on_update": [],

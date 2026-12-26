@@ -14,8 +14,8 @@
     "nl": "Speelt de muziek van de speler op je pc (Spotify, YouTube en andere) op de autoradio, als Kerosene-addon."
   },
   "description": {
-    "en": "Called Spotify Radio before 1.0. aVIary places SpotifyRadio.asi, and from 1.5 also its library helper and the Game Mixer packet index (fingerprints only, no audio). The author's own setup also swaps the WKTT station icon in a game archive and can install Node.js, yt-dlp and FFmpeg; aVIary does not touch game files or install programs, so the wheel keeps the WKTT icon and YouTube imports need yt-dlp and FFmpeg on your PATH.",
-    "nl": "Heette tot 1.0 Spotify Radio. aVIary plaatst SpotifyRadio.asi, en vanaf 1.5 ook de bibliotheekhulp en de Game Mixer-pakketindex (alleen vingerafdrukken, geen audio). De eigen setup van de maker vervangt ook het WKTT-zendericoon in een spelarchief en kan Node.js, yt-dlp en FFmpeg installeren; aVIary raakt geen spelbestanden aan en installeert geen programma's, dus het wiel houdt het WKTT-icoon en YouTube-imports hebben yt-dlp en FFmpeg op je PATH nodig."
+    "en": "Plays the music of your PC (Spotify, a browser, any music app or your own files) on its own station on the radio wheel, and turns your music app down so you only hear it from the car. aVIary places the add-on; YouTube search and imports need the author's own setup.",
+    "nl": "Speelt de muziek van je pc (Spotify, een browser, een muziekapp of je eigen bestanden) op een eigen zender op het radiowiel, en zet je muziekapp stiller zodat je hem alleen uit de auto hoort. aVIary plaatst de add-on; YouTube zoeken en importeren vraagt de eigen setup van de maker."
   },
   "how_to_use": {
     "en": "Open Kerosene (F5 on larp, F4 on VODKA) and go to Addons > ViceWave (Spotify Radio in older versions) > Enabled.",
@@ -270,6 +270,36 @@
       "keep_on_update": [],
       "changelog": {
         "en": "## New\n\n- **Search YouTube on the in-game phone** and play a song without saving it first. Songs, videos, albums, artists and playlists.\n- **Two ways to type**: your own keyboard, or a keyboard on the phone's screen for the arrow keys or a controller.\n- **Similar songs** play after a searched song.\n- **Skip Talking in Videos** leaves out the parts of a music video that aren't music, using [SponsorBlock](https://sponsor.ajay.app).\n- **Save all** saves a whole album or playlist from the phone, shows how far it is, and goes on where it stopped after a restart.\n\n## Fixed\n\n- Music could suddenly get loud when a phone call started. It gets quieter for calls and talks now, and comes back up after.\n"
+      }
+    },
+    {
+      "version": "2.1.0",
+      "released": "2026-12-26",
+      "asset": {
+        "url": "https://github.com/Yannam-Builds/ViceWave-VI/releases/download/v2.1.0/ViceWave-2.1.0-Kerosene-Workshop.zip",
+        "sha256": "a33904c5989ffea98d4091146eb2df57a6187f82ea6c771f512ffe420ca3f3f9",
+        "size": 1245874
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "SpotifyRadio.asi",
+          "to": "{mods}/"
+        },
+        {
+          "from": "Kerosene/addons/local.pranav.spotify-radio/ViceWaveStation/**",
+          "to": "{mods}/Kerosene/addons/local.pranav.spotify-radio/ViceWaveStation/"
+        }
+      ],
+      "keep_on_update": [
+        "{mods}/Kerosene/addons/local.pranav.spotify-radio/ViceWaveStation/station.ini",
+        "{mods}/Kerosene/addons/local.pranav.spotify-radio/ViceWaveStation/logo.png"
+      ],
+      "changelog": {
+        "en": "## New\n\n- **A station of its own.** Vice Spotify is now an extra station on the radio wheel. WKTT is back, with its own shows and logo.\n- **No spare sound output needed.** Quiet Capture turns your music app down until you can't hear it and plays it from the car instead. Its volume comes back when you pause or quit. After a crash, it comes back the next time you start the game. Thanks to c4k3ss for the idea.\n- **Your own station name and logo.** Run `Change name and logo.bat` in the `ViceWaveStation` folder. The logo has to be a square PNG, 256 to 2048 pixels wide, up to 5 MB.\n- **A much…"
       }
     }
   ]

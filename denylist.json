@@ -289,7 +289,7 @@
   },
   {
     "repo": "joeplenty/menyoo-dx12",
-    "reason": "the core is closed source"
+    "reason": "open source since 4.3, but Windows Defender removes the download as a trojan and its public release build fails (2026-12-26)"
   },
   {
     "repo": "ianjos1993/TekilaPhoneAppsGTAVI",

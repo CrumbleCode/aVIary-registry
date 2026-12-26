@@ -1,0 +1,65 @@
+{
+  "schema": 1,
+  "id": "keep-hat-glasses",
+  "name": "Keep Hat & Glasses",
+  "author": "Yuskay0",
+  "homepage": "https://github.com/Yuskay0/Keep-Hat-And-Glasses-GTA-VI",
+  "license": "MIT",
+  "kind": "mod",
+  "category": [
+    "characters"
+  ],
+  "summary": {
+    "en": "Your hat and glasses stay on in fights and crashes.",
+    "nl": "Je hoed en bril blijven op bij gevechten en crashes."
+  },
+  "description": {
+    "en": "The game knocks hats, caps and glasses off your head. This mod keeps them on; you can switch hats and glasses apart.",
+    "nl": "Het spel slaat hoeden, petten en brillen van je hoofd. Deze mod houdt ze op; hoeden en brillen zet je apart aan of uit."
+  },
+  "how_to_use": {
+    "en": "Always on. To change it, open mods\\keep_hat_glasses.toml.",
+    "nl": "Staat altijd aan. Aanpassen doe je in mods\\keep_hat_glasses.toml."
+  },
+  "images": [
+    "https://raw.githubusercontent.com/Yuskay0/Keep-Hat-And-Glasses-GTA-VI/main/assets/cover.jpg",
+    "https://raw.githubusercontent.com/Yuskay0/Keep-Hat-And-Glasses-GTA-VI/main/assets/screenshot.jpg"
+  ],
+  "claims": {
+    "files": [],
+    "hotkeys": []
+  },
+  "requires": [],
+  "conflicts": [],
+  "versions": [
+    {
+      "version": "1.0.0",
+      "released": "2026-12-25",
+      "asset": {
+        "url": "https://github.com/Yuskay0/Keep-Hat-And-Glasses-GTA-VI/releases/download/v1.0.0/KeepHatAndGlasses_GTA6_v1.0.0.zip",
+        "sha256": "b2e7f88233d05c33772ffee73a536783cf291fd505aa99a9b8c3d99ed8522718",
+        "size": 135891
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "keep_hat_glasses.asi",
+          "to": "{mods}/"
+        },
+        {
+          "from": "keep_hat_glasses.toml",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [
+        "{mods}/keep_hat_glasses.toml"
+      ],
+      "changelog": {
+        "en": "Initial release for GTA VI (PC / Build 1.0.2.1 · VODKA / Larp / VISE). Extract keep_hat_glasses.asi and keep_hat_glasses.toml into C:\\Users\\parla\\AppData\\Local\\VODKA\\mods\\."
+      }
+    }
+  ]
+}

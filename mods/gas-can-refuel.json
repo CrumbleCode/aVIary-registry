@@ -1,0 +1,60 @@
+{
+  "schema": 1,
+  "id": "gas-can-refuel",
+  "name": "VI Gas Can Refuel",
+  "author": "marksam95",
+  "homepage": "https://github.com/marksam95/VI-Gas-Can-Refuel",
+  "license": "None given",
+  "kind": "mod",
+  "category": [
+    "vehicles"
+  ],
+  "summary": {
+    "en": "Fill up any car with a jerry can.",
+    "nl": "Tank elke auto bij met een jerrycan."
+  },
+  "description": {
+    "en": "Walk to the fuel cap and pour. You see the liters in the tank and what is left in the can. Electric cars are skipped.",
+    "nl": "Loop naar de tankdop en giet. Je ziet hoeveel liter er in de tank zit en wat er in de jerrycan overblijft. Elektrische auto's worden overgeslagen."
+  },
+  "how_to_use": {
+    "en": "Hold a jerry can, stand by the fuel cap and use the prompt REFUEL VEHICLE. Use it again to stop.",
+    "nl": "Neem een jerrycan, ga bij de tankdop staan en gebruik de knop REFUEL VEHICLE. Gebruik hem opnieuw om te stoppen."
+  },
+  "images": [],
+  "claims": {
+    "files": [],
+    "hotkeys": []
+  },
+  "requires": [
+    {
+      "id": "vise"
+    }
+  ],
+  "conflicts": [],
+  "versions": [
+    {
+      "version": "0.1.1",
+      "released": "2026-12-26",
+      "asset": {
+        "url": "https://github.com/marksam95/VI-Gas-Can-Refuel/releases/download/0.1.1/VI_GasCanRefuel_v0.1.1.zip",
+        "sha256": "90e604c162d28891b00c03d562cbfef843d4878804ace7c70262240339863897",
+        "size": 155082
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "GasCanRefuel.asi",
+          "to": "{exe}/plugins/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "### v0.1.1\r\n- Added support for plain-text vehicle model names (e.g., `digger = 0.25`) alongside 64-bit hex hashes in `GasCanRefuel_overrides.ini` via native 64-bit MurmurHash3 hashing.\r\n- Moved routine diagnostic and vehicle model logs to the `DEBUG` log level to keep `vise.log` cleaner during normal gameplay."
+      }
+    }
+  ]
+}

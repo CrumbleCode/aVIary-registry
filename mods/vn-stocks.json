@@ -1,0 +1,60 @@
+{
+  "schema": 1,
+  "id": "vn-stocks",
+  "name": "VN Stocks",
+  "author": "econodoo",
+  "homepage": "https://github.com/econodoo/pumpdump_vn",
+  "license": "MIT",
+  "kind": "mod",
+  "category": [
+    "gameplay"
+  ],
+  "summary": {
+    "en": "Trade 25 Vietnamese stocks on your phone, with game money.",
+    "nl": "Handel in 25 Vietnamese aandelen op je telefoon, met geld uit het spel."
+  },
+  "description": {
+    "en": "A stock app with real companies and their closing prices of 25 December 2026; the prices do not change. You pay from your BuckMe account in the game, never with real money.",
+    "nl": "Een beursapp met echte bedrijven en hun slotkoersen van 25 december 2026; de koersen veranderen niet. Je betaalt met je BuckMe-rekening in het spel, nooit met echt geld."
+  },
+  "how_to_use": {
+    "en": "Open VN Stocks on the in-game phone; it can be on the second page. Move money to the app under Wallet first.",
+    "nl": "Open VN Stocks op de telefoon in het spel; de app kan op de tweede pagina staan. Zet eerst geld in de app via Wallet."
+  },
+  "images": [],
+  "claims": {
+    "files": [],
+    "hotkeys": []
+  },
+  "requires": [
+    {
+      "id": "vise",
+      "min": "0.9.5"
+    }
+  ],
+  "conflicts": [],
+  "versions": [
+    {
+      "version": "0.1.3",
+      "released": "2026-12-26",
+      "asset": {
+        "url": "https://github.com/econodoo/pumpdump_vn/releases/download/v0.1.3/VNStocks-v0.1.3-win64.zip",
+        "sha256": "3b76150af69a769d0659741f77fc2f918501d61bd18bc52170dbbccab6ddabc9",
+        "size": 782384
+      },
+      "builds": {
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "VNStocks.asi",
+          "to": "{exe}/plugins/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "Renamed the in-game phone app to VIFC, removed Unicode emoji/glyph rectangles, added CMG (CMC Corporation) with verified Dec 25 2026 closing price and 24-day OHLC candlesticks, and pre-seeded a 00,000 market-crash portfolio (FPT -55.0%, CMG -41.0%, VIC -36.9%, total -35,184 / -47.0%). Download VNStocks.asi below and drop it into the plugins folder next to vodka.exe."
+      }
+    }
+  ]
+}

@@ -1,0 +1,62 @@
+{
+  "schema": 1,
+  "id": "no-mans-sea",
+  "name": "No Man's Sea",
+  "author": "Victorcin",
+  "homepage": "https://github.com/Victorcin/NoMansSea",
+  "license": "MIT",
+  "kind": "mod",
+  "category": [
+    "gameplay"
+  ],
+  "summary": {
+    "en": "Go out to open sea: the edge of the map no longer kills you.",
+    "nl": "Vaar de open zee op: de rand van de kaart doodt je niet meer."
+  },
+  "description": {
+    "en": "The game damages your vehicle and kills you after 60 seconds outside the map. This mod takes that away, on foot, by boat, car or plane. There is only water out there.",
+    "nl": "Het spel beschadigt je voertuig en doodt je na 60 seconden buiten de kaart. Deze mod haalt dat weg, te voet, met boot, auto of vliegtuig. Er is daar alleen water."
+  },
+  "how_to_use": {
+    "en": "Always on. Just head out to sea.",
+    "nl": "Staat altijd aan. Ga gewoon de zee op."
+  },
+  "images": [
+    "https://raw.githubusercontent.com/Victorcin/NoMansSea/main/arte/cartel.png"
+  ],
+  "claims": {
+    "files": [],
+    "hotkeys": []
+  },
+  "requires": [
+    {
+      "id": "vise"
+    }
+  ],
+  "conflicts": [],
+  "versions": [
+    {
+      "version": "1.1.0",
+      "released": "2026-12-26",
+      "asset": {
+        "url": "https://github.com/Victorcin/NoMansSea/releases/download/v1.1.0/NoMansSea-1.1.0.zip",
+        "sha256": "ab187fd72276cf736ea0dd95dd4b3b32ee9aa9e2e9f00ca998a3a3b6fb4ecd5d",
+        "size": 83010
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "asi/NoMansSea.asi",
+          "to": "{exe}/plugins/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "**Español**\n\nUn solo archivo para [ViceHook](https://github.com/0x000NULL/vicehook) (0.31.0 o posterior) y [VISE](https://github.com/letilav0/VISE). Para la versión 1.0.2.1 del juego.\n\n- Alejarte de la costa ya no te mata ni te rompe el vehículo.\n- Compatible con VISE, novedad de esta versión. Si algo no te va, abre una incidencia con tu `NoMansSea.log`.\n- Mensajes y documentos en español y en inglés.\n\n**[Cómo se instala](https://github.com/Victorcin/NoMansSea/blob/main/INSTALACION.md)**\n\n**English**\n\nOne file for both [ViceHook](https://github.com/0x000NULL/vicehook) (0.31.0 or newer) and…"
+      }
+    }
+  ]
+}

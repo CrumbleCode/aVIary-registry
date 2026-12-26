@@ -1,0 +1,66 @@
+{
+  "schema": 1,
+  "id": "vicegarage-boats",
+  "name": "ViceGarageBoats",
+  "author": "vicegarage",
+  "homepage": "https://github.com/vicegarage/ViceGarageBoats",
+  "license": "MIT",
+  "kind": "mod",
+  "category": [
+    "vehicles"
+  ],
+  "summary": {
+    "en": "Buy marinas, and keep, paint and tune your own boats.",
+    "nl": "Koop jachthavens en bewaar, spuit en tune je eigen boten."
+  },
+  "description": {
+    "en": "Four marinas for sale in the realty app, four shops for paint, interiors and performance, a phone app that brings your boat, and 88 fuel pumps on docks. Your marinas are kept in the game's save: if you remove the mod and save, the marinas and the boats in them are gone.",
+    "nl": "Vier jachthavens te koop in de vastgoedapp, vier zaken voor lak, interieur en prestaties, een app die je boot brengt, en 88 brandstofpompen op steigers. Je jachthavens zitten in de save van het spel: verwijder je de mod en sla je op, dan zijn de jachthavens en de boten erin weg."
+  },
+  "how_to_use": {
+    "en": "Back up your saves first. Buy a marina in the realty app on your phone, then register a boat at a Rub 'n' Tug Marine shop.",
+    "nl": "Maak eerst een back-up van je saves. Koop een jachthaven in de vastgoedapp op je telefoon en registreer dan een boot bij een Rub 'n' Tug Marine."
+  },
+  "images": [
+    "https://raw.githubusercontent.com/vicegarage/ViceGarageBoats/main/images/1-title.jpg",
+    "https://raw.githubusercontent.com/vicegarage/ViceGarageBoats/main/images/2-rub-n-tug.jpg",
+    "https://raw.githubusercontent.com/vicegarage/ViceGarageBoats/main/images/10-respray.jpg",
+    "https://raw.githubusercontent.com/vicegarage/ViceGarageBoats/main/images/4-boat-hoes.jpg"
+  ],
+  "claims": {
+    "files": [],
+    "hotkeys": []
+  },
+  "requires": [
+    {
+      "id": "vise",
+      "min": "0.9.5"
+    }
+  ],
+  "conflicts": [],
+  "versions": [
+    {
+      "version": "0.2.0",
+      "released": "2026-12-25",
+      "asset": {
+        "url": "https://github.com/vicegarage/ViceGarageBoats/releases/download/v0.2.0/ViceGarageBoats-0.2.0.zip",
+        "sha256": "0862f10d37594224dcb0b59a254b51821a90795b20e6f4ffa3eb093d46085278",
+        "size": 4946223
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "ViceGarageBoats.asi",
+          "to": "{exe}/plugins/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "**A huge update: Rub 'n' Tug Marine is now a full mod shop, and every boat can be fully customized.** We went through the boats one by one and mapped their paints, colors, fabrics, liveries and parts. Nearly everything the game lets a boat change, you can change. Until now the four shops could register and repair a boat. Now they paint it, fit it out, tune it and buy it from you, with the boat in front of you and every change shown on it before you pay.\n\n![A Tao in a Rub 'n' Tug Marine garage in purple and black glitter paint, with the Cosmetics…"
+      }
+    }
+  ]
+}

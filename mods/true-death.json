@@ -1,0 +1,65 @@
+{
+  "schema": 1,
+  "id": "true-death",
+  "name": "TrueDeath",
+  "author": "EraSoftware",
+  "homepage": "https://github.com/EraSoftware/TrueDeath",
+  "license": "MIT",
+  "kind": "mod",
+  "category": [
+    "gameplay"
+  ],
+  "summary": {
+    "en": "A black screen and silence when you die.",
+    "nl": "Een zwart scherm en stilte als je sterft."
+  },
+  "description": {
+    "en": "Cuts picture and sound the moment you die, then the game goes on with its normal respawn.",
+    "nl": "Kapt beeld en geluid af op het moment dat je sterft; daarna gaat het spel verder zoals altijd."
+  },
+  "how_to_use": {
+    "en": "On from the start. Ctrl+Shift+D turns it off or on.",
+    "nl": "Staat meteen aan. Ctrl+Shift+D zet het uit of aan."
+  },
+  "images": [],
+  "claims": {
+    "files": [],
+    "hotkeys": [
+      "Ctrl+Shift+D",
+      "Ctrl+Shift+H",
+      "Ctrl+Shift+J"
+    ]
+  },
+  "requires": [
+    {
+      "id": "vise",
+      "min": "0.8.0"
+    }
+  ],
+  "conflicts": [],
+  "versions": [
+    {
+      "version": "0.2.0",
+      "released": "2026-12-20",
+      "asset": {
+        "url": "https://github.com/EraSoftware/TrueDeath/releases/download/v0.2.0/TrueDeath-v0.2.0-windows-x64.zip",
+        "sha256": "e95129471fce984e85ad14b23ef329056580861f1d25f400eec19b07ad970268",
+        "size": 70864
+      },
+      "builds": {
+        "larp-more-better": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "plugins/TrueDeath.asi",
+          "to": "{exe}/plugins/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "# TrueDeath: VISE v0.2.0\n\n**A black screen. Silence. Then your normal respawn.**\n\nTrueDeath: VISE hides the game's WASTED screen with solid black and temporarily mutes game audio. The normal death sequence runs underneath; your respawn location, waiting time, and time scale stay the same. Picture and sound return after the player is alive again, with a two-second minimum blackout.\n\nThis is the native **VISE 0.8.0 / ABI 1.8** edition. It does not require Kerosene or ViceHook. The original [TrueDeath v0.1.0 Kerosene edition](https://github.com/EraSoftware/TrueDeath/releases/tag/v0.1.0) remains…"
+      }
+    }
+  ]
+}

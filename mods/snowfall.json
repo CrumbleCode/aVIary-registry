@@ -1,0 +1,63 @@
+{
+  "schema": 1,
+  "id": "snowfall",
+  "name": "Snowfall",
+  "author": "PidgeonLover69",
+  "homepage": "https://github.com/PidgeonLover69/snowfall-mod",
+  "license": "GPL-3.0",
+  "kind": "mod",
+  "category": [
+    "gameplay"
+  ],
+  "summary": {
+    "en": "Snow that builds up on streets, roofs and plants, with falling flakes.",
+    "nl": "Sneeuw die blijft liggen op straten, daken en planten, met vallende vlokken."
+  },
+  "description": {
+    "en": "Choose how much snow, how fast it builds up and melts, and anything from light flakes to a blizzard. Switch it off and it melts away.",
+    "nl": "Kies hoeveel sneeuw, hoe snel ze blijft liggen en smelt, en alles van lichte vlokken tot een sneeuwstorm. Zet het uit en ze smelt weg."
+  },
+  "how_to_use": {
+    "en": "It starts by itself. Press Page Down (controller: hold LB, then D-pad left) for the menu.",
+    "nl": "Het begint vanzelf. Druk op Page Down (controller: hou LB ingedrukt en druk D-pad links) voor het menu."
+  },
+  "images": [],
+  "claims": {
+    "files": [],
+    "hotkeys": [
+      "PageDown"
+    ]
+  },
+  "requires": [
+    {
+      "id": "vicehook",
+      "min": "0.3.2"
+    }
+  ],
+  "conflicts": [],
+  "versions": [
+    {
+      "version": "1.0.2",
+      "released": "2026-12-26",
+      "asset": {
+        "url": "https://github.com/PidgeonLover69/snowfall-mod/releases/download/v1.0.2/Snowfall-Windows-v1.0.2.zip",
+        "sha256": "355f9f6d0e4009645875f3618d56feb0c3f190ba56224e1194607a1f8ce3bd8f",
+        "size": 280015
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "Snowfall.asi",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "**New: works together with Dragon Mode.** Use Snowfall 1.0.2 and [Dragon Mode 1.0.4](https://github.com/PidgeonLover69/dragon-mode/releases/latest) or newer together, not older versions. Snow then also lies on the dragon.\n\n**Fixed:** when another mod had come first and both were loaded late, the mod said that it was loaded too late.\n\nTested together in short runs by day, without frame generation.\n\n**Update:** close the game and copy `Snowfall.asi` over the old one. Your settings stay.\n\n**New here?**\n1. Close the game.\n2. Download `Snowfall-Windows-v1.0.2.zip` below and open it.\n3. Copy…"
+      }
+    }
+  ]
+}

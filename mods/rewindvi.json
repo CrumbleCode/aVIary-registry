@@ -1,0 +1,75 @@
+{
+  "schema": 1,
+  "id": "rewindvi",
+  "name": "RewindVI",
+  "author": "thomasScratch",
+  "homepage": "https://github.com/thomasScratch/RewindVI",
+  "license": "MIT",
+  "kind": "mod",
+  "category": [
+    "gameplay"
+  ],
+  "summary": {
+    "en": "Stop time or slow it down.",
+    "nl": "Zet de tijd stil of vertraag hem."
+  },
+  "description": {
+    "en": "Freeze the world or play in slow motion, and save up to 10 spots to jump back to. Rewinding is in the name but does not work yet: the maker is still building it.",
+    "nl": "Bevries de wereld of speel in slow motion, en bewaar tot 10 plekken om naar terug te springen. Terugspoelen zit in de naam maar werkt nog niet: de maker bouwt er nog aan."
+  },
+  "how_to_use": {
+    "en": "Z stops time, a tap on Alt starts slow motion and the arrow keys change its speed. \\ opens the settings and Delete puts everything back to normal.",
+    "nl": "Z zet de tijd stil, een tik op Alt start slow motion en de pijltjes regelen de snelheid. \\ opent de instellingen en Delete zet alles weer normaal."
+  },
+  "images": [],
+  "claims": {
+    "files": [],
+    "hotkeys": [
+      "Z",
+      "Alt",
+      "\\",
+      "Delete",
+      "T"
+    ]
+  },
+  "requires": [
+    {
+      "id": "vicehook",
+      "min": "0.34.0"
+    }
+  ],
+  "conflicts": [],
+  "versions": [
+    {
+      "version": "1.1.2",
+      "released": "2026-12-25",
+      "asset": {
+        "url": "https://github.com/thomasScratch/RewindVI/releases/download/v1.1.2/RewindVI-1.1.2.zip",
+        "sha256": "dc08a0f9b7a14c2b42f8972272495b561eae49001e4e7ae56a167077f6c9d637",
+        "size": 256219
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "RewindVI/RewindVI_INI.asi",
+          "to": "{mods}/"
+        },
+        {
+          "from": "RewindVI/RewindVI.luau",
+          "to": "{mods}/scripts/"
+        },
+        {
+          "from": "RewindVI/lib/**",
+          "to": "{mods}/scripts/lib/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "# RewindVI v1.1.2\n\nRewindVI **1.1.2** brings major upgrades to Time Stop, Slow-Mo, Settings UI, configuration persistence, bookmarks, installation and uninstallation. **Rewind is currently in development and temporarily disabled in the UI** (the rewind modules remain in `src/lib/` for contributors).\n\n**Compatibility:** GTA VI `1.0.2.1` on PC (VODKA, larp, VIctory, darner or any launcher with a `mods` folder), ViceHook `0.28.1` (`ViceHook.dll` + `ViceLuau.asi`), Luau `0.751`.\n\n**Upgrading from 1.0.0:** run `update.bat` or `install.bat` from the 1.1.2 archive. Existing `RewindVI.ini` settings…"
+      }
+    }
+  ]
+}

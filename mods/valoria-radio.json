@@ -1,0 +1,66 @@
+{
+  "schema": 1,
+  "id": "valoria-radio",
+  "name": "Valoria Radio",
+  "author": "Biscuitfr",
+  "homepage": "https://github.com/Biscuitfr/Valoria-Radio",
+  "license": "GPL-3.0",
+  "kind": "mod",
+  "category": [
+    "music"
+  ],
+  "summary": {
+    "en": "12 live stations from 7 countries, such as Skyrock and NRJ.",
+    "nl": "12 live zenders uit 7 landen, zoals Skyrock en NRJ."
+  },
+  "description": {
+    "en": "Plays real radio over the internet on the game's radio wheel, and your own files on Custom. A version of GTA6 Custom Radio, made with its author's permission: use only one of the two.",
+    "nl": "Speelt echte radio via internet op het radiowiel van het spel, en je eigen bestanden op Custom. Een versie van GTA6 Custom Radio, gemaakt met toestemming van de maker: gebruik er maar één van de twee."
+  },
+  "how_to_use": {
+    "en": "Get in a car and pick Skyrock, NRJ, France, Monde or Custom on the radio wheel. Put your own music in plugins\\gta6-custom-radio\\music.",
+    "nl": "Stap in een auto en kies Skyrock, NRJ, France, Monde of Custom op het radiowiel. Zet je eigen muziek in plugins\\gta6-custom-radio\\music."
+  },
+  "images": [],
+  "claims": {
+    "files": [],
+    "hotkeys": []
+  },
+  "requires": [
+    {
+      "id": "vise",
+      "min": "1.0.0"
+    }
+  ],
+  "conflicts": [
+    "custom-radio-station",
+    "tide-fm",
+    "yt-playlist-radio"
+  ],
+  "versions": [
+    {
+      "version": "1.0.0",
+      "released": "2026-12-26",
+      "asset": {
+        "url": "https://github.com/Biscuitfr/Valoria-Radio/releases/download/v1.0.0/Valoria-Radio-v1.0.0-Windows-x64.zip",
+        "sha256": "2232be68f1249c97f5f6d38e2429c680cf2a2670e03f5b96d17096979a969395",
+        "size": 1611350
+      },
+      "builds": {
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "Valoria-Radio-v1.0.0-Windows-x64/plugins/**",
+          "to": "{exe}/plugins/"
+        }
+      ],
+      "keep_on_update": [
+        "{exe}/plugins/gta6-custom-radio/radio.ini"
+      ],
+      "changelog": {
+        "en": "**Download Valoria-Radio-v1.0.0-Windows-x64.zip** under Assets. The separate source archives are for developers.\n\n## Français\n\n12 radios en direct dans la roue de GTA VI, dont Skyrock et NRJ. Les groupes France et Monde se parcourent avec Page suivante et Page précédente. Custom lit tes propres fichiers audio.\n\n1. Ferme le jeu et vérifie que le [pack Windows complet de VISE 1.0.0](https://github.com/letilav0/VISE/releases/tag/v1.0.0) est installé dans VODKA, avec ses deux profils.\n2. Extrais le ZIP Windows hors du jeu. Lance **Install.cmd** et sélectionne **vodka.exe**.\n3. Pour revenir en…"
+      }
+    }
+  ]
+}

@@ -1,0 +1,63 @@
+{
+  "schema": 1,
+  "id": "flamingo-trainer",
+  "name": "Flamingo",
+  "author": "BlackPaw21",
+  "homepage": "https://github.com/BlackPaw21/Flamingo",
+  "license": "MIT",
+  "kind": "mod",
+  "category": [
+    "menus"
+  ],
+  "summary": {
+    "en": "A light trainer: weapons, health, money, police, vehicles and weather.",
+    "nl": "Een lichte trainer: wapens, gezondheid, geld, politie, voertuigen en weer."
+  },
+  "description": {
+    "en": "One small script with its own menu that explains every option. The game waits while the menu is open.",
+    "nl": "Eén klein script met een eigen menu dat elke optie uitlegt. Het spel wacht zolang het menu open is."
+  },
+  "how_to_use": {
+    "en": "Press F12 (controller: LB + D-pad right). Q and E change tabs, Enter chooses.",
+    "nl": "Druk op F12 (controller: LB + D-pad rechts). Q en E wisselen van tabblad, Enter kiest."
+  },
+  "images": [],
+  "claims": {
+    "files": [],
+    "hotkeys": [
+      "F12"
+    ]
+  },
+  "requires": [
+    {
+      "id": "vise",
+      "min": "0.9.10"
+    }
+  ],
+  "conflicts": [],
+  "versions": [
+    {
+      "version": "1.2.0",
+      "released": "2026-12-26",
+      "asset": {
+        "url": "https://github.com/BlackPaw21/Flamingo/releases/download/v1.2.0/flamingo.luau",
+        "sha256": "8c1c20714fee83883650bb86b32ffef7b727aa08f6c91079d487eed47e0f91e9",
+        "size": 47947
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "flamingo.luau",
+          "to": "{exe}/scripts/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "The first version tried from end to end in the running game (build 1.0.2.1), every option except Endless Nitrous.\n\nNew\n\n- **Infinite Focus** on the Player tab: L3 + R3 lasts until you press it again.\n\nFixed\n\n- Game speeds x1.5 and x2 did nothing. They work now. x2 needs 40 frames per second; at 30 it runs like x1.5.\n- After F3 or \"Clear Wanted Level\" the police came back seconds later. Now they leave, and nobody reports you for a minute.\n- God mode did not stop an arrest.\n- An indestructible vehicle still lost wheels, parts and tyres, and got dents.\n- On the keyboard, Space on a saved place…"
+      }
+    }
+  ]
+}

@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "id": "beach-invasion",
+  "name": "Beach Invasion",
+  "author": "Suat-Gta",
+  "homepage": "https://github.com/Suat-Gta/beach-invasion",
+  "license": "None given",
+  "kind": "mod",
+  "category": [
+    "gameplay"
+  ],
+  "summary": {
+    "en": "A giant ship comes in from the sea and attacks the beach.",
+    "nl": "Een reusachtig schip komt uit zee en valt het strand aan."
+  },
+  "description": {
+    "en": "With beams, explosions and aliens that hunt people, and you too if you want. A test version: copy your save first.",
+    "nl": "Met stralen, ontploffingen en aliens die op mensen jagen, en op jou als je dat wil. Een testversie: kopieer eerst je save."
+  },
+  "how_to_use": {
+    "en": "P calls the ship or ends everything, O brings only the aliens. Settings are in Kerosene (F4) under Addons, Beach Invasion.",
+    "nl": "P roept het schip of stopt alles, O brengt alleen de aliens. Instellingen staan in Kerosene (F4) bij Addons, Beach Invasion."
+  },
+  "images": [],
+  "claims": {
+    "files": [],
+    "hotkeys": [
+      "P",
+      "O"
+    ]
+  },
+  "requires": [
+    {
+      "id": "vicehook",
+      "min": "0.27.0"
+    },
+    {
+      "id": "kerosene",
+      "min": "0.13.5-alpha"
+    }
+  ],
+  "conflicts": [],
+  "versions": [
+    {
+      "version": "0.2",
+      "released": "2026-12-25",
+      "asset": {
+        "url": "https://github.com/Suat-Gta/beach-invasion/releases/download/v0.2/BeachInvasion-0.2.zip",
+        "sha256": "99e8c9418a39380871670efbbc0484c9ac47944b78d88080fc5851fbd0997e4a",
+        "size": 845825
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "BeachInvasion.asi",
+          "to": "{mods}/"
+        },
+        {
+          "from": "BeachInvasion/**",
+          "to": "{mods}/BeachInvasion/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "Copy your save first. With the game closed, unzip into the mods folder that has ViceHook.dll. P calls the ship or ends everything, O brings or removes the aliens. Needs ViceHook and Kerosene: see the README."
+      }
+    }
+  ]
+}

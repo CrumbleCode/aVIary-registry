@@ -1,0 +1,65 @@
+{
+  "schema": 1,
+  "id": "hat-mask-glasses",
+  "name": "Wear Hat, Mask & Glasses Together",
+  "author": "Yuskay0",
+  "homepage": "https://github.com/Yuskay0/Wear-Hat-Mask-Glasses-Together-GTA-VI",
+  "license": "MIT",
+  "kind": "mod",
+  "category": [
+    "characters"
+  ],
+  "summary": {
+    "en": "Wear a hat, a mask and glasses at the same time.",
+    "nl": "Draag een hoed, een masker en een bril tegelijk."
+  },
+  "description": {
+    "en": "The game takes one off when you put on the other. This mod lets you combine them, headphones too. Some combinations can clip into each other.",
+    "nl": "Het spel doet het ene af als je het andere opzet. Met deze mod combineer je ze, ook met een koptelefoon. Sommige combinaties kunnen door elkaar steken."
+  },
+  "how_to_use": {
+    "en": "Put on what you like in the wardrobe. To allow or block a combination, open mods\\hat_mask_combo.toml.",
+    "nl": "Zet op wat je wil in de kleerkast. Een combinatie toelaten of blokkeren doe je in mods\\hat_mask_combo.toml."
+  },
+  "images": [
+    "https://raw.githubusercontent.com/Yuskay0/Wear-Hat-Mask-Glasses-Together-GTA-VI/main/assets/cover.jpg",
+    "https://raw.githubusercontent.com/Yuskay0/Wear-Hat-Mask-Glasses-Together-GTA-VI/main/assets/screenshot.jpg"
+  ],
+  "claims": {
+    "files": [],
+    "hotkeys": []
+  },
+  "requires": [],
+  "conflicts": [],
+  "versions": [
+    {
+      "version": "1.0.0",
+      "released": "2026-12-25",
+      "asset": {
+        "url": "https://github.com/Yuskay0/Wear-Hat-Mask-Glasses-Together-GTA-VI/releases/download/v1.0.0/WearHatMaskGlassesTogether_GTA6_v1.0.0.zip",
+        "sha256": "d0a5cfd2811fb0c21ff40bea24aa1788c04acc572e3fe47bdbc36cb90bb7ee53",
+        "size": 137906
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "hat_mask_combo.asi",
+          "to": "{mods}/"
+        },
+        {
+          "from": "hat_mask_combo.toml",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [
+        "{mods}/hat_mask_combo.toml"
+      ],
+      "changelog": {
+        "en": "Initial release for GTA VI (PC / Build 1.0.2.1 · VODKA / Larp / VISE). Works automatically out of the box with no hotkeys required. Extract hat_mask_combo.asi and hat_mask_combo.toml into C:\\Users\\parla\\AppData\\Local\\VODKA\\mods\\."
+      }
+    }
+  ]
+}

@@ -1,0 +1,63 @@
+{
+  "schema": 1,
+  "id": "clutch-no-gun",
+  "name": "Clutch No Gun",
+  "author": "shapowed",
+  "homepage": "https://github.com/shapowed/GTA-6-kerosene-clutch-weapon-fix",
+  "license": "MIT",
+  "kind": "mod",
+  "category": [
+    "vehicles"
+  ],
+  "summary": {
+    "en": "No gun in your hand when you press the clutch.",
+    "nl": "Geen wapen meer in je hand als je de koppeling indrukt."
+  },
+  "description": {
+    "en": "With Kerosene's Drivetrain on Manual the clutch sits on L1, which also takes out your gun. This add-on stops that while you drive.",
+    "nl": "Met de Drivetrain van Kerosene op Manual zit de koppeling op L1, en die haalt ook je wapen boven. Deze add-on houdt dat tegen terwijl je rijdt."
+  },
+  "how_to_use": {
+    "en": "Works by itself. The switch is in Kerosene (F4) under Addons, Clutch No Gun.",
+    "nl": "Werkt vanzelf. De schakelaar staat in Kerosene (F4) bij Addons, Clutch No Gun."
+  },
+  "images": [
+    "https://raw.githubusercontent.com/shapowed/GTA-6-kerosene-clutch-weapon-fix/main/banner.jpg"
+  ],
+  "claims": {
+    "files": [],
+    "hotkeys": []
+  },
+  "requires": [
+    {
+      "id": "kerosene",
+      "min": "0.14.0-alpha"
+    }
+  ],
+  "conflicts": [],
+  "versions": [
+    {
+      "version": "1.0.1",
+      "released": "2026-12-19",
+      "asset": {
+        "url": "https://github.com/shapowed/GTA-6-kerosene-clutch-weapon-fix/releases/download/1.0.1-clutchfix/ClutchNoGun-1.0.1.zip",
+        "sha256": "af5d0c05e6a0ad22efc51735fdb2ee1491267ab5c2a8b058300ee45ab456f203",
+        "size": 124364
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "ClutchNoGun-1.0.1/ClutchNoGun.asi",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "Kerosene add-on that stops the gun, aim and weapon wheel from coming out on L1 while you drive in Manual with the L1 clutch. It only blocks when you're the driver, Kerosene is in Manual and Controller Clutch is set to L1. With the clutch Off or on R1, and in Automatic, as a passenger or on foot, it does nothing. That means you can't use your gun from the driver's seat in Manual with the L1 clutch. It never touches your weapons. Install: drop ClutchNoGun.asi in your mods folder and reload. It has an on/off toggle under Addons in the Kerosene menu.\r\n\r\n1.0.1: now only blocks with the L1 clutch,…"
+      }
+    }
+  ]
+}

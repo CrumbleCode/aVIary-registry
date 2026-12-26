@@ -1058,7 +1058,7 @@
       "provides": [
         {
           "id": "vicehook",
-          "version": "0.20.0",
+          "version": "0.30.0",
           "plugins": "{exe}/plugins/"
         }
       ]

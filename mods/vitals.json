@@ -1,0 +1,66 @@
+{
+  "schema": 1,
+  "id": "vitals",
+  "name": "VItals",
+  "author": "MistaOmega",
+  "homepage": "https://github.com/MistaOmega/VItals",
+  "license": "MIT",
+  "kind": "mod",
+  "category": [
+    "tools"
+  ],
+  "summary": {
+    "en": "A benchmark in the game, with the result in plain words.",
+    "nl": "Een benchmark in het spel, met het resultaat in gewone taal."
+  },
+  "description": {
+    "en": "Flies over the map, shows frame times live and tells you afterwards what slows your PC down.",
+    "nl": "Vliegt over de kaart, toont de frametijden live en zegt daarna wat je pc vertraagt."
+  },
+  "how_to_use": {
+    "en": "Load your game and press F11, or choose VItals in the pause menu.",
+    "nl": "Laad je spel en druk op F11, of kies VItals in het pauzemenu."
+  },
+  "images": [
+    "https://raw.githubusercontent.com/MistaOmega/VItals/main/docs/banner.png",
+    "https://raw.githubusercontent.com/MistaOmega/VItals/main/docs/results.png"
+  ],
+  "claims": {
+    "files": [],
+    "hotkeys": [
+      "F11"
+    ]
+  },
+  "requires": [
+    {
+      "id": "vicehook",
+      "min": "0.28.1"
+    }
+  ],
+  "conflicts": [],
+  "versions": [
+    {
+      "version": "0.3.4",
+      "released": "2026-12-25",
+      "asset": {
+        "url": "https://github.com/MistaOmega/VItals/releases/download/v0.3.4/VItals-0.3.4.zip",
+        "sha256": "7526fea0e3b4dbc452ec3e6a8e474454e875e31aa3a0159a98ac95c2a517419e",
+        "size": 348796
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "mods/VItals.asi",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "VItals is a benchmark mod for GTA VI. It flies a camera over the map, graphs your frame times live, and tells you in plain words how your PC did.\n\n**This is an early version.** It has only been tried on one PC, with Vodka. This build has passed its tests and full runs in a simulator, but hasn't run in the real game yet.\n\n## Install\n\n1. You need GTA VI 1.0.2.1 and [ViceHook](https://github.com/0x000NULL/vicehook) 0.28.1 or newer. 0.31 or newer is best with a gamepad.\n2. Put `VItals.asi` from the zip in the `mods` folder, next to `ViceHook.dll`.\n3. Load your game and press F11.\n\n## What it…"
+      }
+    }
+  ]
+}

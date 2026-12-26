@@ -1,0 +1,65 @@
+{
+  "schema": 1,
+  "id": "saltfront",
+  "name": "Saltfront",
+  "author": "arsenyyt908-byte",
+  "homepage": "https://github.com/arsenyyt908-byte/Saltfront",
+  "license": "None given",
+  "kind": "mod",
+  "category": [
+    "gameplay"
+  ],
+  "summary": {
+    "en": "Coastal storms with rising water.",
+    "nl": "Stormen aan de kust met stijgend water."
+  },
+  "description": {
+    "en": "A squall of 3 minutes or a hurricane of 5, with wind, rain and water that rises later. Lightning can flash. Early version.",
+    "nl": "Een windvlaag van 3 minuten of een orkaan van 5, met wind, regen en water dat later stijgt. De bliksem kan flitsen. Vroege versie."
+  },
+  "how_to_use": {
+    "en": "Go to the coast. F6 starts a squall, F7 the hurricane, F8 a short preview and F9 ends it. Press F9 before you remove the mod.",
+    "nl": "Ga naar de kust. F6 start een windvlaag, F7 de orkaan, F8 een korte proef en F9 stopt het. Druk op F9 voor je de mod verwijdert."
+  },
+  "images": [],
+  "claims": {
+    "files": [],
+    "hotkeys": [
+      "F6",
+      "F7",
+      "F8",
+      "F9"
+    ]
+  },
+  "requires": [
+    {
+      "id": "vise"
+    }
+  ],
+  "conflicts": [],
+  "versions": [
+    {
+      "version": "0.2.0",
+      "released": "2026-12-25",
+      "asset": {
+        "url": "https://github.com/arsenyyt908-byte/Saltfront/releases/download/0.2.0/Saltfront-0.2.0-stable.zip",
+        "sha256": "c874d08dd172b04e34cf059724838273489df6be1df388c6adbd7277dfef7d48",
+        "size": 15972
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "Saltfront.luau",
+          "to": "{exe}/scripts/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "### Что нового\r\n\r\n- Переработана система восстановления погоды.\r\n- Оптимизированы Native-вызовы.\r\n- Доработана система отключения и восстановления фонарей.\r\n- Добавлено меню настроек в стилистике GTA VI.\r\n- Добавлен HUD с информацией о шторме.\r\n- Добавлены новые погодные сценарии: тропический ливень, сильная гроза и туман.\r\n- Добавлена система случайных погодных событий.\r\n- Добавлена настройка силы ветра, высоты волн, уровня воды и продолжительности шторма.\r\n- Добавлено сохранение настроек.\r\n- Переработана структура исходного кода.\r\n- Улучшено логирование ошибок.\r\n\r\n### Управление\r\n\r\n- F6 —…"
+      }
+    }
+  ]
+}

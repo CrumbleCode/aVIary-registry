@@ -1,0 +1,66 @@
+{
+  "schema": 1,
+  "id": "rydeme-partner",
+  "name": "RydeME Partner",
+  "author": "diskondire",
+  "homepage": "https://github.com/diskondire/RydeME-Partner",
+  "license": "MIT",
+  "kind": "mod",
+  "category": [
+    "gameplay",
+    "vehicles"
+  ],
+  "summary": {
+    "en": "Work as a ride-hailing driver, with ratings, levels and picky passengers.",
+    "nl": "Werk als chauffeur via een app, met beoordelingen, levels en kieskeurige passagiers."
+  },
+  "description": {
+    "en": "Accept rides on your phone, pick up riders all over Leonida and build a career. Jason and Lucia each have their own profile. Early version: copy your saves first.",
+    "nl": "Neem ritten aan op je telefoon, pik overal in Leonida mensen op en bouw een carrière op. Jason en Lucia hebben elk hun eigen profiel. Vroege versie: kopieer eerst je saves."
+  },
+  "how_to_use": {
+    "en": "Open RydeME on the in-game phone, choose a driver and go online. A controller is needed to switch tabs (LB and RB).",
+    "nl": "Open RydeME op de telefoon in het spel, kies een chauffeur en ga online. Om van tabblad te wisselen heb je een controller nodig (LB en RB)."
+  },
+  "images": [
+    "https://raw.githubusercontent.com/diskondire/RydeME-Partner/main/docs/rdyme_logo.png",
+    "https://raw.githubusercontent.com/diskondire/RydeME-Partner/main/docs/screenshots/0.4/career.png",
+    "https://raw.githubusercontent.com/diskondire/RydeME-Partner/main/docs/screenshots/0.4/activity.png"
+  ],
+  "claims": {
+    "files": [],
+    "hotkeys": []
+  },
+  "requires": [
+    {
+      "id": "vise",
+      "min": "1.0.0"
+    }
+  ],
+  "conflicts": [],
+  "versions": [
+    {
+      "version": "0.5.6",
+      "released": "2026-12-26",
+      "asset": {
+        "url": "https://github.com/diskondire/RydeME-Partner/releases/download/v0.5.6/RydeME-Partner-0.5.6-Manual.zip",
+        "sha256": "da359ee9567dec219cd8a0d381083c8de69ed246eaa0a46e20f43b65808cd89f",
+        "size": 5832486
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "scripts/**",
+          "to": "{exe}/scripts/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "Windows · GTA VI 1.0.2.1 · Requires the full [VISE 1.0.0 runner](https://github.com/letilav0/VISE/releases/tag/v1.0.0).\n\nClose the game and launcher. Back up scripts, profiles and matching story saves. Check your download against **SHA256SUMS.txt** and choose one installation method.\n\n- **RydeME-Partner-0.5.6.zip** includes the installer, manual files, instructions and optional settings tools. Extract outside the game folder.\n- **RydeME-Partner-0.5.6.py** is the standalone Python installer for upgrades or fresh installs. Select the game folder with F, install with 1 and verify with 2.\n-…"
+      }
+    }
+  ]
+}

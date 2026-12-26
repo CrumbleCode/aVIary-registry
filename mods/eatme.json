@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "id": "eatme",
+  "name": "EatMe",
+  "author": "Vausito",
+  "homepage": "https://github.com/Vausito/eatme",
+  "license": "Vause's own terms",
+  "kind": "mod",
+  "category": [
+    "gameplay"
+  ],
+  "summary": {
+    "en": "Order food on your phone, and keep what you buy in your own fridge.",
+    "nl": "Bestel eten op je telefoon en bewaar wat je koopt in je eigen koelkast."
+  },
+  "description": {
+    "en": "24 places from the game with 176 dishes and drinks. A real courier drives to you and hands you the bag. The fridges in your safehouses show what you bought, and shopping at a store fills them too.",
+    "nl": "24 zaken uit het spel met 176 gerechten en drankjes. Een echte koerier rijdt naar je toe en geeft je de zak. De koelkasten in je schuilplaatsen tonen wat je kocht, en ook boodschappen in een winkel vullen ze."
+  },
+  "how_to_use": {
+    "en": "Open EatMe on the in-game phone; it can be on the second page. Pay the courier when they stand beside you. F6 eats the next thing from your bag.",
+    "nl": "Open EatMe op de telefoon in het spel; de app kan op de tweede pagina staan. Betaal de koerier als die naast je staat. F6 eet het volgende uit je zak."
+  },
+  "images": [
+    "https://raw.githubusercontent.com/Vausito/eatme/main/screenshots/cover.png",
+    "https://raw.githubusercontent.com/Vausito/eatme/main/screenshots/app.jpg",
+    "https://raw.githubusercontent.com/Vausito/eatme/main/screenshots/courier.jpg",
+    "https://raw.githubusercontent.com/Vausito/eatme/main/screenshots/fridge.jpg"
+  ],
+  "claims": {
+    "files": [],
+    "hotkeys": [
+      "F6"
+    ]
+  },
+  "requires": [
+    {
+      "id": "vise",
+      "min": "0.9.8"
+    }
+  ],
+  "conflicts": [],
+  "versions": [
+    {
+      "version": "1.0.0",
+      "released": "2026-12-26",
+      "asset": {
+        "url": "https://github.com/Vausito/eatme/releases/download/v1.0.0/EatMe-1.0.0.zip",
+        "sha256": "fd104aa8344a72f2ee2f93eb3a1793d32f348e72d83e0348c6868aaa399e6a8a",
+        "size": 1353036
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "EatMe/plugins/**",
+          "to": "{exe}/plugins/"
+        },
+        {
+          "from": "EatMe/scripts/**",
+          "to": "{exe}/scripts/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "First release.\n\n- EatMe, a food delivery app on the game's phone: 24 places, 176 dishes and drinks\n- Couriers on scooters or in cars who find you and hand you the bag\n- Groceries, delivered in a box or bought by you in a store\n- The fridges in your safehouses show what you really have at home\n- Settings in the app\n\nTo install: close the game, extract the zip and run `Install.cmd`, or copy the `plugins` and `scripts` folders by hand (see README). Needs GTA VI v1.0.2.1 with the whole VISE package (ViceHook.dll, `plugins/vise-luau.asi` and `scripts/lib`).\n\nWorks on LMB and VODKA, with keyboard…"
+      }
+    }
+  ]
+}

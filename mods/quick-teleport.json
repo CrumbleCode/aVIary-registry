@@ -1,0 +1,63 @@
+{
+  "schema": 1,
+  "id": "quick-teleport",
+  "name": "Quick Teleport",
+  "author": "shapowed",
+  "homepage": "https://github.com/shapowed/GTA-6-quick-teleport",
+  "license": "MIT",
+  "kind": "mod",
+  "category": [
+    "gameplay"
+  ],
+  "summary": {
+    "en": "Save a spot and go back to it with one button, car and all.",
+    "nl": "Bewaar een plek en ga er met één knop naar terug, met auto en al."
+  },
+  "description": {
+    "en": "Handy for trying a jump or a race again. An add-on for Kerosene.",
+    "nl": "Handig om een sprong of race opnieuw te proberen. Een add-on voor Kerosene."
+  },
+  "how_to_use": {
+    "en": "Controller: hold L1 and press D-pad up to save, hold R1 and press D-pad up to go back. For the keyboard, choose keys in Kerosene under Settings, Hotkeys.",
+    "nl": "Controller: hou L1 ingedrukt en druk D-pad omhoog om te bewaren, hou R1 ingedrukt en druk D-pad omhoog om terug te gaan. Voor het toetsenbord kies je toetsen in Kerosene bij Settings, Hotkeys."
+  },
+  "images": [
+    "https://raw.githubusercontent.com/shapowed/GTA-6-quick-teleport/main/banner.jpg"
+  ],
+  "claims": {
+    "files": [],
+    "hotkeys": []
+  },
+  "requires": [
+    {
+      "id": "kerosene",
+      "min": "0.13.5-alpha"
+    }
+  ],
+  "conflicts": [],
+  "versions": [
+    {
+      "version": "1.0.0",
+      "released": "2026-12-19",
+      "asset": {
+        "url": "https://github.com/shapowed/GTA-6-quick-teleport/releases/download/1.0.0/QuickTeleport-1.0.0.zip",
+        "sha256": "e2962825345ec4b576abe034f0f47a237073d828780ee4a3656571a244b42e1d",
+        "size": 116251
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "QuickTeleport.asi",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "Save a spot, then teleport back to it instantly, car and all. Great for resetting drift and stunt runs.\r\n\r\nControls: hold L1 + D-pad up to save, R1 + D-pad up to teleport back. You can change the keybinds or add keyboard keys in the addon's menu (Addons > Quick Teleport).\r\n\r\nInstall: put QuickTeleport.asi next to Kerosene.asi in your mods folder, then restart the game. Needs Kerosene 0.13.5+."
+      }
+    }
+  ]
+}

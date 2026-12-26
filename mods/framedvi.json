@@ -1,0 +1,68 @@
+{
+  "schema": 1,
+  "id": "framedvi",
+  "name": "FramedVI",
+  "author": "jazzuui",
+  "homepage": "https://github.com/jazzuui/FramedVI",
+  "license": "MIT",
+  "kind": "mod",
+  "category": [
+    "gameplay"
+  ],
+  "summary": {
+    "en": "Your own pictures on the phone's home and lock screen.",
+    "nl": "Je eigen foto's op het start- en vergrendelscherm van de telefoon."
+  },
+  "description": {
+    "en": "Use photos from the in-game camera or your own pictures. The lock screen shows the game's time and weather. Put your pictures in the folder Imported Photos in your Windows Pictures folder and they appear as an album.",
+    "nl": "Gebruik foto's van de camera in het spel of je eigen foto's. Het vergrendelscherm toont de tijd en het weer van het spel. Zet je foto's in de map Imported Photos in je Windows-map Afbeeldingen en ze verschijnen als album."
+  },
+  "how_to_use": {
+    "en": "Open a photo in the phone's Gallery and press P (controller: right stick). Choose the part you want and press Space (A).",
+    "nl": "Open een foto in de Gallery van de telefoon en druk op P (controller: rechterstick). Kies het deel dat je wil en druk op spatie (A)."
+  },
+  "images": [
+    "https://raw.githubusercontent.com/jazzuui/FramedVI/main/docs/phone-screens.jpg",
+    "https://raw.githubusercontent.com/jazzuui/FramedVI/main/docs/imported-photos.jpg",
+    "https://raw.githubusercontent.com/jazzuui/FramedVI/main/docs/wallpaper-window.png"
+  ],
+  "claims": {
+    "files": [],
+    "hotkeys": []
+  },
+  "requires": [
+    {
+      "id": "vise",
+      "min": "0.9.5"
+    }
+  ],
+  "conflicts": [],
+  "versions": [
+    {
+      "version": "2.1.0",
+      "released": "2026-12-26",
+      "asset": {
+        "url": "https://github.com/jazzuui/FramedVI/releases/download/v2.1.0/FramedVI-2.1.0.zip",
+        "sha256": "6aa0d650bb00bbf367241e9284ed6f1fcae3c11ab50fedb0eb2e1c4463651c63",
+        "size": 505092
+      },
+      "builds": {
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "FramedVI-2.1.0/plugins/FramedVI.asi",
+          "to": "{exe}/plugins/"
+        },
+        {
+          "from": "FramedVI-2.1.0/scripts/**",
+          "to": "{exe}/scripts/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "FramedVI 2.1.0 for GTA VI (Xbox build 1.0.2.1) played through VODKA with VISE: your camera photos and your own pictures on the phone's home screen and lock screen, and a lock screen with the game's time, the weather and the phone's reminders.\n\n**New: your own pictures.** Put pictures in the folder `Imported Photos` in your Pictures folder (the mod makes it at its first start), and they show up as an album in the phone's Gallery. Open one and press **P** (or click the right stick), and the wallpaper window works on it as on a camera photo. [More about…"
+      }
+    }
+  ]
+}

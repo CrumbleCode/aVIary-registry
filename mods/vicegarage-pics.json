@@ -1,0 +1,66 @@
+{
+  "schema": 1,
+  "id": "vicegarage-pics",
+  "name": "ViceGaragePics",
+  "author": "vicegarage",
+  "homepage": "https://github.com/vicegarage/ViceGaragePics",
+  "license": "MIT",
+  "kind": "mod",
+  "category": [
+    "vehicles"
+  ],
+  "summary": {
+    "en": "A picture of every car you own in the car delivery app.",
+    "nl": "Een foto van elke auto die je hebt in de bezorgapp."
+  },
+  "description": {
+    "en": "The game lists your cars by name only. This mod shows your own car with its paint and parts. It takes a new picture when you change the car, and does not touch your save.",
+    "nl": "Het spel toont je auto's alleen met hun naam. Deze mod toont je eigen auto met lak en onderdelen. Hij maakt een nieuwe foto als je de auto aanpast en raakt je save niet aan."
+  },
+  "how_to_use": {
+    "en": "Load your save and wait a minute for the first pictures. The size is in the ViceGarage app on the phone.",
+    "nl": "Laad je save en wacht een minuut op de eerste foto's. Het formaat stel je in met de ViceGarage-app op de telefoon."
+  },
+  "images": [
+    "https://raw.githubusercontent.com/vicegarage/ViceGaragePics/main/images/banner.jpg",
+    "https://raw.githubusercontent.com/vicegarage/ViceGaragePics/main/images/garage.jpg",
+    "https://raw.githubusercontent.com/vicegarage/ViceGaragePics/main/images/app.jpg",
+    "https://raw.githubusercontent.com/vicegarage/ViceGaragePics/main/images/my-vehicles.jpg"
+  ],
+  "claims": {
+    "files": [],
+    "hotkeys": []
+  },
+  "requires": [
+    {
+      "id": "vise",
+      "min": "0.9.5"
+    }
+  ],
+  "conflicts": [],
+  "versions": [
+    {
+      "version": "0.3.3",
+      "released": "2026-12-25",
+      "asset": {
+        "url": "https://github.com/vicegarage/ViceGaragePics/releases/download/v0.3.3/ViceGaragePics-0.3.3.zip",
+        "sha256": "f3dbd1443698a5e5662e63a258a83d240880da1938e47312dbb91823df78f6c3",
+        "size": 435837
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "ViceGaragePics.asi",
+          "to": "{exe}/plugins/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "**A small update that goes with ViceGarage 0.5.0 and ViceGarageBoats 0.2.0.**\n\n**New: your boat as you made it.** With [ViceGarageBoats](https://github.com/vicegarage/ViceGarageBoats) 0.2.0, a boat's picture in the Boat Hoes app shows the paint, livery, fabrics and parts you bought at Rub 'n' Tug Marine. Change something at the shop and the picture is taken again by itself, once you are outdoors on land.\n\n**Changed: the star of a favorite.** [ViceGarage](https://github.com/vicegarage/vicegarage) 0.5.0 puts your favorite cars first in the delivery app, each with a star. On a row with a picture…"
+      }
+    }
+  ]
+}

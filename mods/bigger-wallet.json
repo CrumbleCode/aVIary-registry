@@ -1,0 +1,67 @@
+{
+  "schema": 1,
+  "id": "bigger-wallet",
+  "name": "Bigger Wallet",
+  "author": "huarata",
+  "homepage": "https://github.com/huarata/BiggerWallet",
+  "license": "MIT",
+  "kind": "mod",
+  "category": [
+    "gameplay"
+  ],
+  "summary": {
+    "en": "Carry more than $20,000 in cash, up to $1,000,000.",
+    "nl": "Draag meer dan $20.000 cash bij je, tot $1.000.000."
+  },
+  "description": {
+    "en": "Raises the cash limit to an amount you type. When you lower it again, the money above the limit goes to your BuckMe account.",
+    "nl": "Verhoogt de limiet voor cash tot een bedrag dat je zelf typt. Verlaag je hem weer, dan gaat het geld boven de limiet naar je BuckMe-rekening."
+  },
+  "how_to_use": {
+    "en": "Press F4 and go to Addons, Bigger Wallet. Type the Cash Limit and switch on Raise Cash Limit.",
+    "nl": "Druk op F4 en ga naar Addons, Bigger Wallet. Typ de Cash Limit en zet Raise Cash Limit aan."
+  },
+  "images": [
+    "https://raw.githubusercontent.com/huarata/BiggerWallet/main/thumbnail.png"
+  ],
+  "claims": {
+    "files": [],
+    "hotkeys": []
+  },
+  "requires": [
+    {
+      "id": "vicehook",
+      "min": "0.27.0"
+    },
+    {
+      "id": "kerosene",
+      "min": "0.13.5-alpha"
+    }
+  ],
+  "conflicts": [],
+  "versions": [
+    {
+      "version": "1.0",
+      "released": "2026-12-24",
+      "asset": {
+        "url": "https://github.com/huarata/BiggerWallet/releases/download/v1.0/BiggerWallet.asi",
+        "sha256": "f8c15a24c49a1996e125ff0b61326242fa75c47232760a0ab3d51aebcc2764c8",
+        "size": 179200
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "BiggerWallet.asi",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "First release.\n\n- Raises the $20,000 pocket cash limit to any amount up to $1,000,000\n- The cash survives a restart; lowering the limit or switching off pays the surplus into BuckMe\n- For game build 1.0.2.1, with ViceHook 0.27.0+ and Kerosene 0.13.5+\n\nOffline story mode only. Make a copy of your save first, and read \"Remove\" in the README before deleting the file."
+      }
+    }
+  ]
+}

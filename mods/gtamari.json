@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "id": "gtamari",
+  "name": "GTAmari",
+  "author": "StackOwOFlow",
+  "homepage": "https://github.com/StackOwOFlow/GTAmari",
+  "license": "MIT",
+  "kind": "mod",
+  "category": [
+    "gameplay"
+  ],
+  "summary": {
+    "en": "Roll a ball that picks up people, cars and everything else.",
+    "nl": "Rol een bal die mensen, auto's en al de rest meeneemt."
+  },
+  "description": {
+    "en": "Start small and grow: people stick from a ball of 1 m, cars from about 3 m, up to a goal of 40 m against the clock.",
+    "nl": "Begin klein en groei: mensen blijven plakken vanaf een bal van 1 m, auto's vanaf ongeveer 3 m, tot een doel van 40 m tegen de klok."
+  },
+  "how_to_use": {
+    "en": "Press Page Down (controller: LB + D-pad down) to start or stop. Walk to roll, sprint to go faster.",
+    "nl": "Druk op Page Down (controller: LB + D-pad omlaag) om te starten of te stoppen. Loop om te rollen, sprint om sneller te gaan."
+  },
+  "images": [
+    "https://raw.githubusercontent.com/StackOwOFlow/GTAmari/main/docs/media/city.webp",
+    "https://raw.githubusercontent.com/StackOwOFlow/GTAmari/main/docs/media/street.webp",
+    "https://raw.githubusercontent.com/StackOwOFlow/GTAmari/main/docs/media/beach.webp",
+    "https://raw.githubusercontent.com/StackOwOFlow/GTAmari/main/docs/media/huge.webp"
+  ],
+  "claims": {
+    "files": [],
+    "hotkeys": [
+      "PageDown"
+    ]
+  },
+  "requires": [
+    {
+      "id": "vicehook",
+      "min": "0.30.0"
+    }
+  ],
+  "conflicts": [],
+  "versions": [
+    {
+      "version": "0.1.1",
+      "released": "2026-12-26",
+      "asset": {
+        "url": "https://github.com/StackOwOFlow/GTAmari/releases/download/v0.1.1/gtamari-0.1.1.zip",
+        "sha256": "bd50d8d73111c118958c10a1482f89e768f49b0a59bc2efab41fc9130c41294b",
+        "size": 7345104
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "scripts/gtamari/**",
+          "to": "{mods}/scripts/gtamari/"
+        },
+        {
+          "from": "asi/GTAmariMap.asi",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "Download **gtamari-0.1.1.zip** and drop it on ViceHook's `install.bat`. The [README](https://github.com/StackOwOFlow/GTAmari#readme) has the steps.\n\n\n- One zip with everything in it, the plugin too: drop it on ViceHook's `install.bat`.\n- Buildings the ball took stay gone when you look back from far away or return later.\n- People who sit, lean or stand in a scene come along with the ball.\n- A new copy the game puts where the ball took an object is hidden for the round.\n- Faster: the walk costs about a third of what it did, and the ball no longer stops while a building is copied. The plugin and…"
+      }
+    }
+  ]
+}

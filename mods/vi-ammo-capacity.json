@@ -1,0 +1,70 @@
+{
+  "schema": 1,
+  "id": "vi-ammo-capacity",
+  "name": "VI Ammo Capacity",
+  "author": "Nereziel",
+  "homepage": "https://github.com/Nereziel/vi-ammo-capacity",
+  "license": "MIT",
+  "kind": "mod",
+  "category": [
+    "gameplay"
+  ],
+  "summary": {
+    "en": "Choose how much ammo of each kind you can carry.",
+    "nl": "Kies hoeveel munitie van elke soort je kan dragen."
+  },
+  "description": {
+    "en": "Sets your own limit for every type of ammo, in one settings file.",
+    "nl": "Stelt je eigen limiet in voor elke soort munitie, in één instellingenbestand."
+  },
+  "how_to_use": {
+    "en": "Change the numbers in plugins\\vi-ammo-capacity.ini and restart the game.",
+    "nl": "Pas de aantallen aan in plugins\\vi-ammo-capacity.ini en herstart het spel."
+  },
+  "images": [
+    "https://raw.githubusercontent.com/Nereziel/vi-ammo-capacity/main/img/header.png",
+    "https://raw.githubusercontent.com/Nereziel/vi-ammo-capacity/main/img/weapon_wheel.png",
+    "https://raw.githubusercontent.com/Nereziel/vi-ammo-capacity/main/img/buy_ammo.png"
+  ],
+  "claims": {
+    "files": [],
+    "hotkeys": []
+  },
+  "requires": [
+    {
+      "id": "vise"
+    }
+  ],
+  "conflicts": [],
+  "versions": [
+    {
+      "version": "1.0.0",
+      "released": "2026-12-26",
+      "asset": {
+        "url": "https://github.com/Nereziel/vi-ammo-capacity/releases/download/v1.0.0/vi-ammo-capacity-windows-x64.zip",
+        "sha256": "b09a3ce07490e35d9800e0407fc1909f402e1858fd556b7c4d0453038e584189",
+        "size": 139947
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "vi-ammo-capacity.asi",
+          "to": "{exe}/plugins/"
+        },
+        {
+          "from": "vi-ammo-capacity.ini",
+          "to": "{exe}/plugins/"
+        }
+      ],
+      "keep_on_update": [
+        "{exe}/plugins/vi-ammo-capacity.ini"
+      ],
+      "changelog": {
+        "en": "**Full Changelog**: https://github.com/Nereziel/vi-ammo-capacity/commits/v1.0.0\r\n\r\n### **Installation**\r\n\r\n1. Make sure VISE is installed.\r\n2. Extract both files into your runner's `plugins/` directory:\r\n   - `vi-ammo-capacity.asi`\r\n   - `vi-ammo-capacity.ini`\r\n3. Customize the ammunition limits in the `.ini` file.\r\n4. Launch the game.\r\n\r\n\r\nhttps://www.virustotal.com/gui/url-analysis/u-36fab58b47611048c6fe70a41b5d24fb7f7400cf6a05801635e5952ce6e02fb4-c7398bd7"
+      }
+    }
+  ]
+}

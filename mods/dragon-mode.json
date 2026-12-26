@@ -1,0 +1,68 @@
+{
+  "schema": 1,
+  "id": "dragon-mode",
+  "name": "Dragon Mode",
+  "author": "PidgeonLover69",
+  "homepage": "https://github.com/PidgeonLover69/dragon-mode",
+  "license": "GPL-3.0",
+  "kind": "mod",
+  "category": [
+    "characters"
+  ],
+  "summary": {
+    "en": "Turn into a dragon: walk, fly and breathe fire.",
+    "nl": "Verander in een draak: loop, vlieg en spuw vuur."
+  },
+  "description": {
+    "en": "Your character becomes a dragon that walks the streets, takes off and burns what is in front of it. Needs about 0.5 GB of free video memory.",
+    "nl": "Je personage wordt een draak die door de straten loopt, opstijgt en verbrandt wat voor hem staat. Vraagt ongeveer 0,5 GB vrij videogeheugen."
+  },
+  "how_to_use": {
+    "en": "Press End (controller: LB + D-pad down) to become the dragon and Delete for the menu.",
+    "nl": "Druk op End (controller: LB + D-pad omlaag) om de draak te worden en op Delete voor het menu."
+  },
+  "images": [],
+  "claims": {
+    "files": [],
+    "hotkeys": [
+      "End",
+      "Delete"
+    ]
+  },
+  "requires": [
+    {
+      "id": "vicehook",
+      "min": "0.3.2"
+    }
+  ],
+  "conflicts": [],
+  "versions": [
+    {
+      "version": "1.0.4",
+      "released": "2026-12-26",
+      "asset": {
+        "url": "https://github.com/PidgeonLover69/dragon-mode/releases/download/v1.0.4/DragonMode-Windows-v1.0.4.zip",
+        "sha256": "33547a8a9f76e9e87f9f736724df7f4332f1e5548367d0cad6b228aa80c95bae",
+        "size": 107362816
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "DragonMode.asi",
+          "to": "{mods}/"
+        },
+        {
+          "from": "DragonMode/**",
+          "to": "{mods}/DragonMode/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "**New: works together with Snowfall.** Use Dragon Mode 1.0.4 and [Snowfall 1.0.2](https://github.com/PidgeonLover69/snowfall-mod/releases/latest) or newer together, not older versions. Snow then also lies on the dragon.\n\n**Fixed:** when another mod had come first and both were loaded late, the mod said that it was loaded too late.\n\nTested together in short runs by day, without frame generation.\n\n**Update:** close the game and copy `DragonMode.asi` and the folder `DragonMode` over the old ones. Your settings stay.\n\n**New here?**\n1. Close the game.\n2. Download `DragonMode-Windows-v1.0.4.zip`…"
+      }
+    }
+  ]
+}

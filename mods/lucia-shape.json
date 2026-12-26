@@ -1,0 +1,69 @@
+{
+  "schema": 1,
+  "id": "lucia-shape",
+  "name": "Lucia Shape",
+  "author": "Baysul",
+  "homepage": "https://github.com/Baysul/vi-body-sliders",
+  "license": "None given",
+  "kind": "mod",
+  "category": [
+    "characters"
+  ],
+  "summary": {
+    "en": "Change Lucia's body shape in the game, or play as Mandy or Vicki.",
+    "nl": "Pas Lucia's lichaamsvorm aan in het spel, of speel als Mandy of Vicki."
+  },
+  "description": {
+    "en": "Presets and settings for each of the three. Use no other mod that swaps the lead characters.",
+    "nl": "Presets en instellingen voor elk van de drie. Gebruik geen andere mod die de hoofdpersonages wisselt."
+  },
+  "how_to_use": {
+    "en": "Play as Lucia, press F4 and go to Extensions & Custom Menus, Lucia Shape. + and - change a preset, Enter on Play as switches.",
+    "nl": "Speel als Lucia, druk op F4 en ga naar Extensions & Custom Menus, Lucia Shape. + en - passen een preset aan, Enter op Play as wisselt."
+  },
+  "images": [
+    "https://raw.githubusercontent.com/Baysul/vi-body-sliders/main/.github/lucia-shape-vicki.png"
+  ],
+  "claims": {
+    "files": [],
+    "hotkeys": []
+  },
+  "requires": [
+    {
+      "id": "vise",
+      "min": "0.4.0"
+    }
+  ],
+  "conflicts": [],
+  "versions": [
+    {
+      "version": "0.1.1",
+      "released": "2026-12-12",
+      "asset": {
+        "url": "https://github.com/Baysul/vi-body-sliders/releases/download/v0.1.1/lucia-shape-v0.1.1-win64.zip",
+        "sha256": "4b6429588b808aeaf92d94709d75d912d4e5b64aebaf6fc8a5dfbc48523feb18",
+        "size": 166581
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "plugins/lucia-shape.asi",
+          "to": "{exe}/plugins/"
+        },
+        {
+          "from": "plugins/lucia-shape/presets.ini",
+          "to": "{exe}/plugins/lucia-shape/"
+        }
+      ],
+      "keep_on_update": [
+        "{exe}/plugins/lucia-shape/presets.ini"
+      ],
+      "changelog": {
+        "en": "Lucia Shape adds in-game body adjustments for Lucia and lets you switch to Mandy or Vicki. Each look keeps its own presets and settings.\n\n**[Download Lucia Shape for Windows x64](https://github.com/Baysul/vi-body-sliders/releases/download/v0.1.1/lucia-shape-v0.1.1-win64.zip)** · [Installation instructions](https://github.com/Baysul/vi-body-sliders/blob/v0.1.1/README.md#installation)\n\nUse [VISE 0.4.0](https://github.com/letilav0/VISE/releases/tag/v0.4.0) with the Xbox Series 1.0.2.1 build in single player. The standard VISE menu supports all adjustments.\n\n- [Optional slider…"
+      }
+    }
+  ]
+}

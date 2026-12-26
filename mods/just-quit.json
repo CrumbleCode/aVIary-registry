@@ -1,0 +1,65 @@
+{
+  "schema": 1,
+  "id": "just-quit",
+  "name": "Just Quit",
+  "author": "clock-worked",
+  "homepage": "https://github.com/clock-worked/just-quit",
+  "license": "The author's own terms",
+  "kind": "mod",
+  "category": [
+    "menus"
+  ],
+  "summary": {
+    "en": "A Quit row in the pause menu.",
+    "nl": "Een rij Quit in het pauzemenu."
+  },
+  "description": {
+    "en": "Closes the game from the pause menu, after a question. NativeQuit does the same: one of the two is enough.",
+    "nl": "Sluit het spel vanuit het pauzemenu, na een vraag. NativeQuit doet hetzelfde: één van de twee is genoeg."
+  },
+  "how_to_use": {
+    "en": "Open the pause menu and choose Quit.",
+    "nl": "Open het pauzemenu en kies Quit."
+  },
+  "images": [
+    "https://raw.githubusercontent.com/clock-worked/just-quit/main/docs/images/thumbnail.jpg",
+    "https://raw.githubusercontent.com/clock-worked/just-quit/main/art/menu.webp",
+    "https://raw.githubusercontent.com/clock-worked/just-quit/main/art/alert.webp"
+  ],
+  "claims": {
+    "files": [],
+    "hotkeys": []
+  },
+  "requires": [
+    {
+      "id": "vise",
+      "min": "0.9.7"
+    }
+  ],
+  "conflicts": [],
+  "versions": [
+    {
+      "version": "1.1.0",
+      "released": "2026-12-26",
+      "asset": {
+        "url": "https://github.com/clock-worked/just-quit/releases/download/v1.1.0/Just-Quit-1.1.0.zip",
+        "sha256": "de8c42e79da77bfb190a0f05956a6cc962a5d77c0c3114a2cd24ce61b6c06e16",
+        "size": 71588
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "plugins/just-quit.asi",
+          "to": "{exe}/plugins/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "Extract the zip into the folder with your launcher's `.exe` (VODKA: the folder with `vodka.exe`; LMB: the `bin` folder). You should now have `plugins/just-quit.asi`. Needs GTA VI build 1.0.2.1 and [VISE](https://github.com/letilav0/VISE/releases/latest), 0.9.9 recommended (0.9.7 or newer works).\n\n**Save before you quit.** Anything since your last save is lost.\n\n## New in 1.1.0\n- The row and question follow the game's language (11 languages). The translations are not checked by native speakers, so corrections are welcome.\n\n## Since 1.0.0\n- Quit stays on the main pause menu (newer VISE moves…"
+      }
+    }
+  ]
+}

@@ -1,0 +1,63 @@
+{
+  "schema": 1,
+  "id": "leonida-properties",
+  "name": "Leonida Properties",
+  "author": "Viztay",
+  "homepage": "https://github.com/Viztay/Leonida-Properties",
+  "license": "GPL-3.0",
+  "kind": "mod",
+  "category": [
+    "gameplay"
+  ],
+  "summary": {
+    "en": "Buy 511 businesses and collect the rent on your bank account. In Spanish.",
+    "nl": "Koop 511 zaken en krijg de huur op je bankrekening. In het Spaans."
+  },
+  "description": {
+    "en": "An app on your phone shows prices, payback time and what each business earned. You get half the price back when you sell. Made for VIctory Suspect; the texts are in Spanish only.",
+    "nl": "Een app op je telefoon toont prijzen, terugverdientijd en wat elke zaak opbracht. Bij verkoop krijg je de helft van de prijs terug. Gemaakt voor VIctory Suspect; de teksten zijn alleen in het Spaans."
+  },
+  "how_to_use": {
+    "en": "Open the app on the in-game phone. En venta lists businesses for sale, Mías shows yours.",
+    "nl": "Open de app op de telefoon in het spel. En venta toont zaken die te koop zijn, Mías toont die van jou."
+  },
+  "images": [
+    "https://raw.githubusercontent.com/Viztay/Leonida-Properties/main/menu-0.4.3.png"
+  ],
+  "claims": {
+    "files": [],
+    "hotkeys": []
+  },
+  "requires": [
+    {
+      "id": "vise",
+      "min": "0.9.5"
+    }
+  ],
+  "conflicts": [],
+  "versions": [
+    {
+      "version": "0.4.3",
+      "released": "2026-12-26",
+      "asset": {
+        "url": "https://github.com/Viztay/Leonida-Properties/releases/download/0.4.3/Leonida-Properties-0.4.3.zip",
+        "sha256": "4e7c33686306a983af737083d2789423dbb722e4a82032daa64d97a1823edd4f",
+        "size": 646158
+      },
+      "builds": {
+        "victory-suspect": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "scripts/**",
+          "to": "{exe}/scripts/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "🏢 Leonida Properties v0.4.3 | Primera versión\r\n\r\nPresentamos Leonida Properties, un mod que amplía la experiencia del modo historia de GTA VI mediante un sistema de inversión inmobiliaria y gestión de negocios directamente desde el móvil del juego.\r\n\r\n✨ Características principales\r\n- 511 negocios disponibles para adquirir.\r\n- Sistema de ingresos pasivos diarios.\r\n- Compra y venta de propiedades.\r\n- Interfaz integrada en el móvil y traducida al español.\r\n- Gestión de ingresos y rentabilidad de cada negocio.\r\n- Localización de establecimientos cercanos.\r\n- Sistema de ocupaciones por bandas.\r\n-…"
+      }
+    }
+  ]
+}
