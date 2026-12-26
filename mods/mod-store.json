@@ -1,0 +1,60 @@
+{
+  "schema": 1,
+  "id": "mod-store",
+  "name": "Mod Store",
+  "author": "black-crow-dev",
+  "homepage": "https://github.com/black-crow-dev/ModStore6",
+  "license": "MIT",
+  "kind": "mod",
+  "category": [
+    "tools",
+    "menus"
+  ],
+  "summary": {
+    "en": "Browse, install and manage the mods of aVIary's list from the game's pause menu."
+  },
+  "description": {
+    "en": "Early version: copy your mods folder and saves first. It downloads mods from aVIary's list into the same mods folder. aVIary doesn't manage those, and they stay when you switch Mod Store off or remove it, so remove them in the store first. It can offer to update itself in the game; update it in aVIary instead, so aVIary keeps track of the file."
+  },
+  "how_to_use": {
+    "en": "Open the pause menu and pick Mod Store, the last row. While the pause menu is open, End opens it too. Changes take effect when you restart the game."
+  },
+  "images": [
+    "https://raw.githubusercontent.com/black-crow-dev/ModStore6/master/images/cover.png",
+    "https://raw.githubusercontent.com/black-crow-dev/ModStore6/master/images/pause-menu.jpg",
+    "https://raw.githubusercontent.com/black-crow-dev/ModStore6/master/images/discover.jpg",
+    "https://raw.githubusercontent.com/black-crow-dev/ModStore6/master/images/mod-page.jpg"
+  ],
+  "claims": {
+    "files": [],
+    "hotkeys": [
+      "End"
+    ]
+  },
+  "requires": [],
+  "conflicts": [],
+  "versions": [
+    {
+      "version": "0.20.0",
+      "released": "2026-12-25",
+      "asset": {
+        "url": "https://github.com/black-crow-dev/ModStore6/releases/download/v0.20.0/ModStore-0.20.0.zip",
+        "sha256": "ea1c3fb155443d19a1c4aff9e64e205664c7382f19c896d79a23a40b6766a868",
+        "size": 589195
+      },
+      "builds": {
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "ModStore.dll",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "Choose what runs your mods, VISE or ViceHook, and change between them in Installed. The store tells you before you install a mod made for the other one. Mods for VISE now go straight into its folders. Fixes turning off mods that are only scripts."
+      }
+    }
+  ]
+}
