@@ -196,6 +196,29 @@
       "changelog": {
         "en": "### Added\n\n- Camera on Home flies a free camera around while your character waits, with four speeds, zoom, tilt, Freeze the world and Go to camera. It works on keyboard and controller.\n- Vehicle → My garage saves up to 50 cars with their paint, parts, stance, plate and dirt. Spawn them again or put a saved look on the same model. Every car is a `.json` file you can share.\n- Vehicle → Customize → Paint changes the colors of your car, with your own mix or the paint it came with.\n- Vehicle → Customize → Parts shows every part that fits your car in seven groups, with Full upgrade and Back to stock.\n- Vehicle → Customize → Stance sets height, camber and wheel width, front and rear, with four pres"
       }
+    },
+    {
+      "version": "0.7.1",
+      "released": "2026-12-25",
+      "asset": {
+        "url": "https://github.com/itzdaimy/Veyron/releases/download/v0.7.1/Veyron-0.7.1-windows-x64.zip",
+        "sha256": "98a770dc23fa817d72578324aadaf6042b8b007fa25bc0834fa5ed979d21ebae",
+        "size": 840344
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "Veyron.asi",
+          "to": "{exe}/plugins/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "### Added\n\n- Player → Outfits saves what Jason or Lucia is wearing, up to 50 outfits, and puts it back on later. Your face, hair and body stay as they are. Undo outfit change goes back to what you wore before. Every outfit is a `.json` file you can share.\n- Player → Bodyguards hires up to 7 people of eight kinds who follow you, ride with you and fight for you. Pick their weapon, make them invincible, heal them, bring them to you or send them away.\n- Player → Movement → Start noclip flies you, or the vehicle you are in, through walls and ground, with four speeds. You take no damage until you have landed.\n- Teleport → Saved locations keeps up to 50 spots of your own and takes you back to exact"
+      }
     }
   ]
 }

@@ -303,6 +303,30 @@
       "changelog": {
         "en": "**全平台正式版：15 国语言界面与战术情报卡、上游 `SPEC.md v1` 语言包与四路英文 SDH 回退、原生 Linux `PengVIn` `.so` 插件、四后端自适应渲染与三端一键/AI Agent 无交互安装。**\n- **15 国语言界面与警频战术情报卡**：新增 `en`、`zh-Hans`、`zh-Hant`、`ja`、`ko`、`ru`、`fr`、`de`、`it`、`pl`、`pt-BR`、`es`、`es-419`、`th`、`tr` 共享词库，覆盖 5 页设置面板、警频战术卡动态状态词、安装器向导与 CLI 提示。非中文语种下街区地名与虚构车名保留英文原名，杜绝混入中文。\n- **上游 `SPEC.md v1` 多语言包与四路英文无障碍字幕（SDH）**：支持双目录布局（`<db_root>/languages/<locale>/{music,radio,npc,police_unified}.sqlite` 与传统路径）；非中文语种遇到缺译频道时自动启用 `subtitle_source_only` 输出纯净英文原文，双语模式下单行去重；残缺包自动补齐基准库缺失行；坏包非致命跳过。\n- **四后端自适应与 `vicehook` 内存纹理后端**：新增 `auto` 与 `vicehook` 渲染后端。Wine/Proton/Gamescope、macOS `Florida Driving Sim` 与 `WinMac` 自动选用基于紧凑包围盒内存纹理的 `vicehook` 后端（仅在文字或样式变化时调用 `setTexturePixels`，移"
       }
+    },
+    {
+      "version": "1.1.1",
+      "released": "2026-12-26",
+      "asset": {
+        "url": "https://github.com/Rakanrkk/LeonidaSub/releases/download/v1.1.1/LeonidaSub-windows-x64.zip",
+        "sha256": "5d4e10afec6e1c74fa6ba118ca59b69cf43b8f084a44b80502d97e2e7e29e1be",
+        "size": 4543426
+      },
+      "builds": {
+        "larpcity": "untested"
+      },
+      "install": [
+        {
+          "from": "LeonidaSub.asi",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [
+        "{mods}/LeonidaSub.toml"
+      ],
+      "changelog": {
+        "en": "### 可自定义的字幕布局\n\n从 v1.0.1 直接升级即可，保留现有配置和字幕库。Linux 原生 PengVIn 插件已移除对 glibc 2.43 的依赖。若 v1.0.1 在 Ubuntu 24.04 无法加载，请按 [Linux 安装指南](https://github.com/Rakanrkk/LeonidaSub/blob/v1.1.1/README.zh-CN.md#linux--steam-deck原生-pengvin-与-wine--proton) 重新安装。\n\n- [#16](https://github.com/Rakanrkk/LeonidaSub/issues/16) 关闭设置后按 **End**，拖动电台、歌词或警频字幕框。松开左键保存，右键点击单个框让它归位。切出游戏会取消未完成的拖动。\n- 按 `\\` 打开设置，在**布局**页用键盘或手柄微调电台和歌词位置、宽度、歌词字号和背景浓度。**警务**页可独立设置警频字幕位置和宽度。重置布局会保留语言、快捷键和字幕库。\n- 未移动过的字幕沿用默认避让区域。路人字幕会避开移动后的字幕框。[布局操作](https://github.com/Rakanrkk/LeonidaSub/blob/v1.1.1/docs/settings.zh-CN.md#布局)\n\n### Custom subtitle layout\n\nUpgrade directly from v1.0.1 to keep your settings and subtitle library. The native Linux PengVIn"
+      }
     }
   ]
 }

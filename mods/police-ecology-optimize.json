@@ -65,6 +65,118 @@
       "changelog": {
         "en": "1.添加ENG翻译\r\n2.bug修复与优化"
       }
+    },
+    {
+      "version": "1.5",
+      "released": "2026-12-22",
+      "asset": {
+        "url": "https://github.com/Frost-Flash/PoliceEcologyOptimize/releases/download/1.5/PEO1.5_VISE.Ver.zip",
+        "sha256": "0edc51569c7ab6b252d1358b96ae8f39705eec7f53ea53653bbf5ac1e63e8599",
+        "size": 2473869
+      },
+      "builds": {
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "PEO1.5_VISE.Ver/放入VODKA根目录/plugins/**",
+          "to": "{exe}/plugins/"
+        }
+      ],
+      "keep_on_update": [
+        "{exe}/plugins/ArrestNPC.ini",
+        "{exe}/plugins/callVCPD.ini",
+        "{exe}/plugins/NpcCrimeReport.ini",
+        "{exe}/plugins/PoliceAiFix.ini",
+        "{exe}/plugins/PursuitDispatch.ini"
+      ],
+      "changelog": {
+        "en": "初次发布"
+      }
+    },
+    {
+      "version": "1.53",
+      "released": "2026-12-25",
+      "asset": {
+        "url": "https://github.com/Frost-Flash/PoliceEcologyOptimize/releases/download/1.53/PEO1.53_VISE.Ver.zip",
+        "sha256": "c9cef1ac8f40685a17322f50060d0a7a8a9a1aff95fab041f567728380a463c9",
+        "size": 2522436
+      },
+      "builds": {
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "PEO1.53_VISE.Ver/放入VODKA根目录/plugins/**",
+          "to": "{exe}/plugins/"
+        }
+      ],
+      "keep_on_update": [
+        "{exe}/plugins/ArrestNPC.ini",
+        "{exe}/plugins/callVCPD.ini",
+        "{exe}/plugins/NpcCrimeReport.ini",
+        "{exe}/plugins/PoliceAiFix.ini",
+        "{exe}/plugins/PursuitDispatch.ini"
+      ],
+      "changelog": {
+        "en": "1.全新NPC通缉圈样式，贴近原生\r\n2.NPC通缉星级实时显示于通缉圈\r\n3.调度电台三档位，自动：原生电台，开：所有电台包括环境电台，关：无电台\r\n4.优化目击者报警系统，现在必须要有可视视线才可报警，避免隔空报警\r\n5.修复潜行击杀出现犯罪上报的问题\r\n6.优化NPC追逐调度，改用原生星级调度，会像追玩家那样请求空中支援与路障\r\n7.VCPD软件添加键位提示\r\n8.优化帧时间以及性能问题\r\n9.优化逮捕动画，成功率更高\r\n10.优化武力判定，现在2星拒不配合也可能导致开枪"
+      }
+    },
+    {
+      "version": "1.52",
+      "released": "2026-12-22",
+      "asset": {
+        "url": "https://github.com/Frost-Flash/PoliceEcologyOptimize/releases/download/1.52/PEO1.52_VISE.Ver.zip",
+        "sha256": "6986558ecdf35460abba291bcab5f9aeba6558aa5fa7b95cf7e94dbb6ada1316",
+        "size": 2482358
+      },
+      "builds": {
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "PEO1.52_VISE.Ver/放入VODKA根目录/plugins/**",
+          "to": "{exe}/plugins/"
+        }
+      ],
+      "keep_on_update": [
+        "{exe}/plugins/ArrestNPC.ini",
+        "{exe}/plugins/callVCPD.ini",
+        "{exe}/plugins/NpcCrimeReport.ini",
+        "{exe}/plugins/PoliceAiFix.ini",
+        "{exe}/plugins/PursuitDispatch.ini"
+      ],
+      "changelog": {
+        "en": "1.全面重构报警app，更加简洁美观\r\n2.大幅优化npc通缉性能问题"
+      }
+    },
+    {
+      "version": "1.51",
+      "released": "2026-12-22",
+      "asset": {
+        "url": "https://github.com/Frost-Flash/PoliceEcologyOptimize/releases/download/1.51/PEO1.51_VISE.Ver.zip",
+        "sha256": "7cdd03a3a53cb31fe6fa321f7e87f09c3b2a649a1b3b3ae07dd19b889c095fa1",
+        "size": 2477191
+      },
+      "builds": {
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "PEO1.51_VISE.Ver/放入VODKA根目录/plugins/**",
+          "to": "{exe}/plugins/"
+        }
+      ],
+      "keep_on_update": [
+        "{exe}/plugins/ArrestNPC.ini",
+        "{exe}/plugins/callVCPD.ini",
+        "{exe}/plugins/NpcCrimeReport.ini",
+        "{exe}/plugins/PoliceAiFix.ini",
+        "{exe}/plugins/PursuitDispatch.ini"
+      ],
+      "changelog": {
+        "en": "1.修复任务屏蔽不生效的问题\r\n\r\n2.修复非主控主角可能被当npc上报的问题"
+      }
     }
   ]
 }

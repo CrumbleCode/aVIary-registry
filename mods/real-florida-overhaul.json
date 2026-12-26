@@ -219,6 +219,32 @@
       "changelog": {
         "en": "## What's New in v2.9.7\n\n- **Real Miami Signs v2.1.2, Real Brands VI v1.11.2, Real South Florida v1.10.6, Real iPhone v1.1.2, Real Apps VI v1.6.3.**\n- **Real Miami gyms (3D signs, interiors & names):**\n  - Swapped exterior Brickell flagship 3D storefront (`dn_32c_structure_01_zenith.zdr`), interior backlit lobby wall (`dn32c_gym_1_gfa_branding.zdr`), and luxury hotel gym lobby (`nb15b_hot1b_gym_lobby_branding.zdr`) to the official **Equinox** logo.\n  - Rebranded 10 interior gym posters, class flyers, plaques, and wall murals with official **Equinox**, **Crunch Fitness**, **Planet Fitness**, **LA Fitness**, and **YouFit** branding while keeping locker-room rules and background photography int"
       }
+    },
+    {
+      "version": "3.0.1",
+      "released": "2026-12-26",
+      "asset": {
+        "url": "https://github.com/ZBGC/Real-Florida-Overhaul/releases/download/v3.0.1/Real-Florida-Overhaul-v3.0.1.zip",
+        "sha256": "5d761fe68dddbd269b6bcc3cdadca7d6345b55af80181992df62831e67419e9b",
+        "size": 1558169841
+      },
+      "builds": {},
+      "install": [
+        {
+          "from": "bin/mods/**",
+          "to": "{exe}/mods/"
+        },
+        {
+          "from": "bin/scripts/**",
+          "to": "{exe}/scripts/"
+        }
+      ],
+      "keep_on_update": [
+        "{exe}/scripts/lib/real_apps_vi_config.luau"
+      ],
+      "changelog": {
+        "en": "## What's New in v3.0.1\n\n- **Real Miami Signs v2.2.1, Real Brands VI v1.12.1, Real South Florida v1.11.1, Real iPhone v1.2.1, Real Apps VI v1.7.1.**\n- **Installer Component Toggles & Persistent Preferences (Fixes #6):**\n  - Added a collapsible **Customize parts** panel right inside `Install.bat` so you can uncheck individual parts (e.g. **Car badges**, **Trucks and license plates**, **Real signs from far away**, **iPhone 18 Pro**, etc.) plus a dedicated **Skip vehicle make/model names (keep gun & clothing names)** option for players running another vehicle overhaul pack.\n  - Choices are saved to `real-florida-prefs.json` and `scripts/lib/user_real_brands_vi.luau` so every future **Update** a"
+      }
     }
   ]
 }

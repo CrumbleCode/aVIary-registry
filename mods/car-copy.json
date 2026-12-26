@@ -18,7 +18,9 @@
     "en": "Open Kerosene and go to Addons > Car Copy. Set the button under Settings > Hotkeys.",
     "nl": "Open Kerosene en ga naar Addons > Car Copy. Stel de knop in onder Settings > Hotkeys."
   },
-  "images": [],
+  "images": [
+    "https://raw.githubusercontent.com/shapowed/GTA-6-Car-Copy/main/banner.jpg"
+  ],
   "claims": {
     "files": [],
     "hotkeys": []

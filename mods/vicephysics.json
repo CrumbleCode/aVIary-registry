@@ -59,6 +59,28 @@
       "changelog": {
         "en": "**Install:** close the game, unzip, and put `VicePhysics.asi` into the `mods` folder next to `ViceHook.dll`. Updating is the same: copy it over the old one, your settings stay. [More](https://github.com/Everest3111/VicePhysics#install)\n\nA character needs the right joints before anything on it moves: see [Will it work with my character?](https://github.com/Everest3111/VicePhysics#will-it-work-with-my-character)\n\n**New since 0.13.1**\n- **Hide Tail on Boats** and **Hide Tail on Bikes:** two new switches, both off by default.\n- **First person with the phone is smarter.** It only comes while you…"
       }
+    },
+    {
+      "version": "0.13.1",
+      "released": "2026-12-24",
+      "asset": {
+        "url": "https://github.com/Everest3111/VicePhysics/releases/download/v0.13.1/VicePhysics-0.13.1.zip",
+        "sha256": "a75e68bbe2a47fb0d49e2e909aaade9cef4e3db7772cdafab2ec1bb525ff6dfc",
+        "size": 142076
+      },
+      "builds": {
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "VicePhysics.asi",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "The first release: moving tails, ears, manes and hair, the hidden head in first person, first person with the phone, hands that reach the mouth when eating and drinking, and the tail hidden in cars, planes and helicopters. Every setting shows its default in the menu.\r\n\r\n**Install:** close the game, unzip, and put `VicePhysics.asi` into the `mods` folder next to `ViceHook.dll`. [More](https://github.com/Everest3111/VicePhysics#install)\r\n\r\nA character needs the right joints before anything on it moves: see [Will it work with my character?](https://github.com/Everest3111/VicePhysics#will-it-work-with-my-character)\r\n\r\n**Known limits**\r\n- Phone calls switch to first person too. 0.13.3-rc1 changes"
+      }
     }
   ]
 }

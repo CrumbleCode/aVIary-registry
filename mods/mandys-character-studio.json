@@ -71,6 +71,58 @@
       "changelog": {
         "en": "# Mandy's Character Studio v0.1.60\n\nFast, validated hot clothing switching and safe multi-record complete-model switching for GTA VI Xbox 1.0.2.1 on VODKA / VISE.\n\n## What's new\n\n- Switch Mandy, Vicki, Bailey, and saved custom complete-body models live without restoring a still-live borrowed record.\n- Ignore the native composer's persistent shared base layer during outfit validation, fixing valid clothing toggles that previously retried indefinitely.\n- Pre-compose the next clothing-toggle target while the wardrobe panel is open.\n- Use normalized garment-set validation for native looks,…"
       }
+    },
+    {
+      "version": "0.1.58",
+      "released": "2026-12-24",
+      "asset": {
+        "url": "https://github.com/ALter-114514/MandysCharacterStudio/releases/download/v0.1.58/MandysCharacterStudio-v0.1.58.zip",
+        "sha256": "8e3729c829aaab6369eda4448b115462d42dad83a4cdfc5693ea2466dab80f0e",
+        "size": 3774109
+      },
+      "builds": {
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "bin/MandyLovePlusPlus/mandy-love.dll",
+          "to": "{mods}/"
+        },
+        {
+          "from": "scripts/mandy_live_preview.luau",
+          "to": "{exe}/scripts/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "## Mandy's Character Studio v0.1.58\r\n\r\n### English\r\n\r\n- Moves model, Outfit and exact-Look residency plus apply retries into a persistent C++20 native worker.\r\n- Verifies the exact selected source Look is loaded before composing cached appearance layers, fixing stalled model switches and unreadable composer addresses.\r\n- Releases a fixed panel-preset lock only after an explicit original-wardrobe Apply is confirmed by the game.\r\n- Retains anatomy-owner resources for Naked and shows a real 0-100% top-centre progress card.\r\n- Protects composed addresses from pool eviction and stale address reuse across pending, retry, wardrobe and native-worker states.\r\n- Keeps bilingual English / Simplified Ch"
+      }
+    },
+    {
+      "version": "0.1.42",
+      "released": "2026-12-24",
+      "asset": {
+        "url": "https://github.com/ALter-114514/MandysCharacterStudio/releases/download/v0.1.42/MandysCharacterStudio-v0.1.42.zip",
+        "sha256": "6034316e56a05bd3659fa77aa4578af8311d90342e8f56c0df41d189ebcca2c8",
+        "size": 3432066
+      },
+      "builds": {
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "bin/MandyLovePlusPlus/mandy-love.dll",
+          "to": "{mods}/"
+        },
+        {
+          "from": "scripts/mandy_live_preview.luau",
+          "to": "{exe}/scripts/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "## Download / 下载\n\n- [MandysCharacterStudio-v0.1.42.zip](https://github.com/ALter-114514/MandysCharacterStudio/releases/download/v0.1.42/MandysCharacterStudio-v0.1.42.zip)\n- [SHA-256 checksum](https://github.com/ALter-114514/MandysCharacterStudio/releases/download/v0.1.42/MandysCharacterStudio-v0.1.42.zip.sha256) - 6034316e56a05bd3659fa77aa4578af8311d90342e8f56c0df41d189ebcca2c8\n\n> Updating from v0.1.3? v0.1.42 includes all 0.1.4-0.1.42 fixes and keeps existing configuration and saves.\n\n---\n\n## English\n\n**Mandy's Character Studio 0.1.42** is the first public release since v0.1.3 and includes all improvements developed and verified in the 0.1.4–0.1.42 series.\n\n### Highlights\n\n- Persistent Engl"
+      }
     }
   ]
 }

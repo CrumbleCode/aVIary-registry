@@ -62,7 +62,8 @@
       "keep_on_update": [],
       "reviewed": {
         "by": "CrumbleCode",
-        "on": "2026-12-26"
+        "on": "2026-12-26",
+        "notes": ""
       },
       "changelog": {
         "en": "All homes made again: no more holes in the door frames or daylight beside the doors, a colour or wallpaper for every room, and three homes with an upper floor.",
@@ -91,11 +92,36 @@
       "keep_on_update": [],
       "reviewed": {
         "by": "CrumbleCode",
-        "on": "2026-12-25"
+        "on": "2026-12-25",
+        "notes": ""
       },
       "changelog": {
         "en": "Every home is new inside, in ten looks, with whole kitchens. One home is gone, as its building already had an interior.",
         "nl": "Elk huis is vernieuwd, in tien stijlen, met volledige keukens. Eén huis is weg, omdat het gebouw al een interieur had."
+      }
+    },
+    {
+      "version": "homes-3",
+      "released": "2026-12-26",
+      "asset": {
+        "url": "https://github.com/CrumbleCode/vi-interiors-win/releases/download/homes-3/vi-interiors-homes-3-1.0.0.zip",
+        "sha256": "7007924e6c11c8b2c524cad69dd57b422553371ed8ef8896526a07552244ced2",
+        "size": 11439384
+      },
+      "builds": {
+        "larp-more-better": "untested",
+        "victory-bogdy": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "addon-packs/recipes/**",
+          "to": "{mods}/addon-packs/recipes/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "**Extension for VI Interiors: 59 more homes to walk into, with 166 people in them**, for [VI Interiors for Windows](https://github.com/CrumbleCode/vi-interiors-win/releases). It is an addition: you need version 0.7.1-win.3 of the mod, or a newer one. With the mod and the [other extension](https://github.com/CrumbleCode/vi-interiors-win/releases/tag/homes-2) you can enter 141 buildings.\n\n![Some of the homes](https://raw.githubusercontent.com/CrumbleCode/vi-interiors-win/homes-3/windows/pictures/homes-3.jpg)\n\n**Twelve of them have an upper floor**, with stairs in the living room and the bedrooms above. The others are bungalows, trailers and houses at the water, all over Leonida. Every room has"
       }
     }
   ]

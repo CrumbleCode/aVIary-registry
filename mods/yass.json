@@ -60,6 +60,94 @@
       "changelog": {
         "en": "## Fixed\n\n- **The engine light goes off after a repair at a gas station.** A gas station leaves some damage, which the game counts as fine, but the light stayed yellow. It now turns yellow and red at the same damage as the game's own messages.\n\nNothing else changed.\n\n## Install or update\n\nNeeds game build 1.0.2.1 and VISE 0.9.0 or newer. Close the game, then copy the `plugins` folder from the zip into the folder where VISE is installed. Your settings are kept."
       }
+    },
+    {
+      "version": "5.1.2",
+      "released": "2026-12-25",
+      "asset": {
+        "url": "https://github.com/Vinxai/YetAnotherSimpleSpeedo/releases/download/v5.1.2/YASS-5.1.2.zip",
+        "sha256": "1a12cfb0329cb921aca7257ba59ee6e38a2a9226df522d10236661cf1c79e3a5",
+        "size": 314900
+      },
+      "builds": {
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "plugins/yass.asi",
+          "to": "{exe}/plugins/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "## Fixed\n\n- **Motorcycles show the right gear.** They showed R when stopped and in 1st, and one gear too low in all others.\n- **Bicycles show no gear.** They showed R all the time.\n- **Your settings are kept when VISE reloads plugins.** With \"Reload Eligible Plugins\" or `enable_plugin_watch`, YASS started with its default settings and did not save changes in `yass.ini`. After reloading it a few times the dial could also lose its pictures.\n\nNothing else changed.\n\n## Install or update\n\nNeeds game build 1.0.2.1 and VISE 0.9.0 or newer. Close the game, then copy the `plugins` folder from the zip into the folder where VISE is installed. Your settings are kept.\n"
+      }
+    },
+    {
+      "version": "5.1.1",
+      "released": "2026-12-23",
+      "asset": {
+        "url": "https://github.com/Vinxai/YetAnotherSimpleSpeedo/releases/download/v5.1.1/YASS-5.1.1.zip",
+        "sha256": "dd76e1238e89b158b4b033bb986d4ab15898c7cb8021c491563632f67bea7433",
+        "size": 312015
+      },
+      "builds": {
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "plugins/yass.asi",
+          "to": "{exe}/plugins/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "## Fixed\n\n- **Works properly with the \"VISE Plugins\" list of VISE 0.9.8.** YASS is in that list in the pause menu, and closing its menu takes you back to the list.\n\nNothing else changed. Older versions of VISE work as before, from 0.9.0 on: there YASS is in the pause menu itself.\n\n## Install or update\n\nNeeds game build 1.0.2.1 and VISE 0.9.0 or newer. Close the game, then copy the `plugins` folder from the zip into the folder where VISE is installed. Your settings are kept.\n"
+      }
+    },
+    {
+      "version": "5.1.0",
+      "released": "2026-12-22",
+      "asset": {
+        "url": "https://github.com/Vinxai/YetAnotherSimpleSpeedo/releases/download/v5.1.0/YASS-5.1.0.zip",
+        "sha256": "aa8e7e509801a3f495b742bee6b68f2e1f08bf1ecd7a6de10e75abb3f59e7fba",
+        "size": 311918
+      },
+      "builds": {
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "plugins/yass.asi",
+          "to": "{exe}/plugins/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "## New\n\n- **YASS is in the game's pause menu.** Pick YASS there to change the settings while the game is paused.\n- **The menu works with a controller,** Xbox or PlayStation: D-pad to pick and change, B / Circle to close.\n- **New look for the menu:** it uses the game's own font, and shows the buttons of what you are using: Xbox, PlayStation or keyboard.\n- **Units: Auto** follows the units in the game's settings. It is the default for new players; if you already have YASS, your choice stays.\n\n## Fixed\n\n- Washed out colours in HDR with VISE 0.9.7.\n\n## Good to know\n\n- The game's font needs VISE 0.9.1 or newer, and can take a few minutes to show after starting the game. Until then the menu uses V"
+      }
+    },
+    {
+      "version": "5.0.1",
+      "released": "2026-12-21",
+      "asset": {
+        "url": "https://github.com/Vinxai/YetAnotherSimpleSpeedo/releases/download/v5.0.1/YASS-5.0.1.zip",
+        "sha256": "4b30384bb25af17b1c82465d779b6b8f4875da45a7584c043efa8db66b30c395",
+        "size": 300170
+      },
+      "builds": {
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "plugins/yass.asi",
+          "to": "{exe}/plugins/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "First release. A speedometer for GTA VI that follows the game's own HUD.\r\n\r\nNeeds game build 1.0.2.1 and VISE 0.9.0 or newer.\r\n\r\nInstall: close the game, download YASS-5.0.1.zip below,\r\nand copy its plugins folder into the game's folder, where VISE is installed.\r\nPress End in the game for the settings."
+      }
     }
   ]
 }

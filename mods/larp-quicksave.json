@@ -91,6 +91,36 @@
       "changelog": {
         "en": "Standalone native mod that adds quick save and quick load keys to the supported build. F5 saves the current game into the current slot, F6 loads it back, both without opening the pause menu. Messages appear as the title's own HUD toasts and are also written to `quicksave.log`.\n\n## Install\n\n1. Download the release zip below.\n2. Copy `mods/quicksave.dll` and `mods/quicksave.ini` into your runner's `mods` folder (`<runner>\\mods\\`), for example beside `vodka.exe`.\n3. Start the game. Press F5 in gameplay to save and F6 to load.\n\n## Upgrading from 0.1.0\n\n0.2.0 is a standalone DLL, no longer a VISE plugin. Remove the old files first:\n\n- `plugins\\quicksave.asi`\n- `plugins\\quicksave.ini`\n- `scripts\\q"
       }
+    },
+    {
+      "version": "0.2.2",
+      "released": "2026-12-25",
+      "asset": {
+        "url": "https://github.com/SavageCore/larp-quicksave/releases/download/v0.2.2/larp-quicksave-v0.2.2-windows-x64.zip",
+        "sha256": "10950176f8fc19e96a065f6bd13f0f7e42523c238fabf56ee7f77261c244a2b4",
+        "size": 34804
+      },
+      "builds": {
+        "larp-more-better": "untested",
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "mods/quicksave.dll",
+          "to": "{mods}/"
+        },
+        {
+          "from": "mods/quicksave.ini",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [
+        "{mods}/quicksave.ini"
+      ],
+      "changelog": {
+        "en": "Standalone native mod that adds quick save and quick load keys to the supported build. F5 saves the current game into the current slot, F6 loads it back, both without opening the pause menu. Messages appear as the title's own HUD toasts and are also written to `quicksave.log`.\n\n## What's changed in v0.2.2\n\n- The instruction-cache flush and memory-protection restore when installing the\n  tick hook are now checked instead of ignored; a cleanup failure restores the\n  original call bytes instead of reporting the hook installed.\n\n## Install\n\n1. Download the release zip below.\n2. Copy `mods/quicksave.dll` and `mods/quicksave.ini` into your runner's `mods` folder (`<runner>\\mods\\`), for example bes"
+      }
     }
   ]
 }

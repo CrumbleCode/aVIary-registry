@@ -184,6 +184,28 @@
       "changelog": {
         "en": "Vice Patch 1.1.1 fixes a case where the mod stayed inactive because another mod had changed the game's code before Vice Patch found it.\n\n## What is fixed\n\nThe mod recognised the game by the first bytes of a function that other mods hook. It now reads the executable's header. When the game was not found, none of the mod's features ran, the update page included.\n\n## Install\n\nIf Vice Patch 1.1.0 works for you, it offers this version when the game starts. If it has not been working, it may not be able to offer the update either: download `VicePatch.zip` and extract it into the launcher's `mods` folder, replacing the old `VicePatch.dll`.\n\n## Thanks\n\nThanks to @notsafeforgit for the report and the"
       }
+    },
+    {
+      "version": "1.2.0",
+      "released": "2026-12-25",
+      "asset": {
+        "url": "https://github.com/HexAbyss/vice-patch/releases/download/v1.2.0/VicePatch.zip",
+        "sha256": "3d9a84e01a0f2ae1c80c0008347a0bd82195710b6e4e8c1576ee4693a3f8093e",
+        "size": 493933
+      },
+      "builds": {
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "VicePatch.dll",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "Vice Patch 1.2.0 works alongside a script extender: the pause menu, the screen filters and the other fixes stay working with it loaded.\n\n## What is new\n\nWith a script extender loaded, \"Mods\" and \"Exit game\" are asked from it, so each shows once, with its own label and icon, next to the rows other mods add. The row text follows the game's language. It is still one DLL in the `mods` folder.\n\n## What is fixed\n\n- With a script extender loaded, one row stayed stuck with the Settings label and opened Settings (#55, #56).\n- The screen filters stayed off when another mod had changed the same part of the game.\n- \"Exit game\" and the updater's \"Close game\" took 10 seconds on some launchers. They now cl"
+      }
     }
   ]
 }

@@ -63,6 +63,36 @@
       "changelog": {
         "en": "> **18+ ONLY.** Explicit sexual content between fictional adults. Do not download it if you are under 18, or where such content is not allowed.\r\n\r\nFirst release of **VISF-VISE-Port**, an unofficial fork of [VISF](https://github.com/fxceless/VISF) by fxceless (`v0.1.25-wip`). It makes VISF work next to VISE and Custom Radio, and adds new options.\r\n\r\n## What's new compared to the original\r\n\r\n- **Works with other mods:** starts next to VISE and Custom Radio, with its own **VISF Settings** page in the pause menu.\r\n- **Options without a dialog:** hold aim on someone and choose from the list, with keyboard or controller.\r\n- **In a parked car:** hold a button to choose the front or back seat. Both stay seated afterwards.\r\n- **On-screen controls** during a scene, with your own keys or buttons.\r\n- **Pester pictures and app icons** on the phone, without changing game files (needs VISE).\r\n- **Health and special ability** are refilled after a scene of 10 seconds or more.\r\n- **Fixed:** clothes, hair and head come back after a scene, and the right stick moves the camera in Game Camera.\r\n- **Adults only:** a check that is always on.\r\n\r\n## Installation\r\n\r\nClose the game first. `VODKA` below is the folder with `vodka.exe`.\r\n\r\n1. **Remove the original VISF DLL** (`bbc_mods.dll`), if you have it. Only one VISF can run. Do not delete `xinput1_4.dll` if you use VISE: VISE has a file with that name.\r\n2. Copy `release\\visf.dll` to `VODKA\\mods\\visf.dll`.\r\n3. Copy `release\\intimacy` into `VODKA\\mods`, so that you have `VODKA\\mods\\intimacy\\packs`, `VODKA\\mods\\intimacy\\pester` and `VODKA\\mods\\intimacy\\apps`. The animations are in `packs`; without them no scene can start.\r\n4. Copy `release\\mods.ini` next to `vodka.exe`. VODKA does not come with this file; it is made for this mod, and without it VISF stays off. **If you already have a `mods.ini`, do not replace it:** add these lines to it. If it already has some of them, change those, because only the first line of each key counts.\r\n\r\n   This f"
       }
+    },
+    {
+      "version": "1.2.0",
+      "released": "2026-12-25",
+      "asset": {
+        "url": "https://git.gtahub.st/froudump/VISF-VISE-Port/releases/download/v1.2.0/VISF-VISE-Port-1.2.0.zip",
+        "sha256": "73aed3884559841137ae9f07e160194925dc70ac9d11e6bf07a02986f7bf50d2",
+        "size": 73923669
+      },
+      "builds": {},
+      "install": [
+        {
+          "from": "mods/visf.dll",
+          "to": "{mods}/"
+        },
+        {
+          "from": "mods/intimacy/**",
+          "to": "{mods}/intimacy/"
+        },
+        {
+          "from": "mods.ini",
+          "to": "{exe}/"
+        }
+      ],
+      "keep_on_update": [
+        "{exe}/mods.ini"
+      ],
+      "changelog": {
+        "en": "# VISF-VISE-Port 1.2.0\r\n\r\n> **18+ ONLY.** Explicit sexual content between fictional adults. Do not download it if you are under 18, or where such content is not allowed.\r\n\r\nAn unofficial fork of [VISF](https://github.com/fxceless/VISF) by fxceless (`v0.1.25-wip`) that starts and works next to VISE and Custom Radio. It is not supported by the author of VISF.\r\n\r\nA small update to 1.1.0: one new **Fluid Effect**, on by default, replaces the two experimental fluid options. Everything else is the same as in [1.1.0](https://git.gtahub.st/froudump/VISF-VISE-Port/releases/tag/v1.1.0).\r\n\r\n**In the zip:** the mod (`visf.dll`), 25 animation packs with 196 positions, the Pester pictures, a ready-to-use "
+      }
     }
   ]
 }

@@ -199,6 +199,33 @@
       "changelog": {
         "en": "fixes from player reports on 1.0.4.\r\n\r\n- **Keys changed in `bhm.luau` work again.** 1.0.4 saved every key to its settings (also by itself), and those always won over the file. Now only keys you change in VISE's menu are saved, and a key you change in the file wins over what the menu had for it.\r\n- **The interact key can be changed.** Yasmani's counter, cutting the alarm and holding the drill without the minigame used a fixed E / Y, and E can open the game's character switch. New setting `key_interact` / `pad_interact`, also in VISE's menu as **Interact**, so every key and controller button of the mod can be remapped in game.\r\n- **Drilling without the minigame** (`drill_minigame = false`) sho"
       }
+    },
+    {
+      "version": "1.0.6",
+      "released": "2026-12-25",
+      "asset": {
+        "url": "https://github.com/SIEMIPIER/Bank-Heist-Mod/releases/download/v1.0.6/BankHeistMod-1.0.6.zip",
+        "sha256": "e523db4987023b9667f659660e7740efe7d58a60a3820fc97fe43089d2d1324f",
+        "size": 804515
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "BankHeistMod-1.0.6/bin/plugins/bhm-alarm-guard.asi",
+          "to": "{exe}/plugins/"
+        },
+        {
+          "from": "BankHeistMod-1.0.6/bin/scripts/**",
+          "to": "{exe}/scripts/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "Fixes from player reports on 1.0.5.\r\n\r\n- **Yasmani's kit after VCIA Takedown, for finished saves too.** The story check counted every chapter 1-4 job (contacts, characters, tasks) as \"before VCIA Takedown\", so one of them left open kept the kit away. Now only the main story counts. If it still waits, `vise.log` names the mission after 5 minutes, and VISE's menu can skip the check.\r\n- **A clean getaway is clean now, and you can save after it.** With the alarm cut and the recordings wiped, the game still kept the robbery on file: leaving the bank brought back a wanted level with your full description (outfit, face, car), or a police call-out with your description stayed open, and saving was gr"
+      }
     }
   ]
 }

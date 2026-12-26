@@ -153,6 +153,35 @@
       "changelog": {
         "en": "The mod has a new name: **SuperGTA** (it was \"Superman by DannyMZ\"). Same mod, same settings. This update makes it much easier to install, brings the whole police and the military after you, and smooths out flight, the laser and the punches.\r\n\r\n## New: one installer, and only VISE\r\n\r\n- **ViceHook is no longer needed.** Everything runs on VISE now.\r\n- Unpack the zip and double click **INSTALL.cmd**. It finds your game, installs VISE if you have none or an old one, takes the old version of this mod out, puts this one in and checks every file.\r\n- **REMOVE.cmd** takes the mod out again. Your…"
       }
+    },
+    {
+      "version": "1.2.2",
+      "released": "2026-12-26",
+      "asset": {
+        "url": "https://github.com/iDannyMZ/SuperGTA/releases/download/v1.2.2/SuperGTA-v1.2.2-by-DannyMZ.zip",
+        "sha256": "94438b19c53e766bfff888bd399eb4ccd68d83ebb7f0ddcded11d824ee83bcbe",
+        "size": 29542817
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "packages/**",
+          "to": "{exe}/packages/"
+        },
+        {
+          "from": "mods/**",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [
+        "{mods}/superman_settings.ini"
+      ],
+      "changelog": {
+        "en": "## Fixed\r\n- Missing flight animations. For some players he only stood or walked in the air and a message said his animations were missing. The mod now loads its animations itself when the mod loader does not, for example because a virus scanner removed one of VISE's files.\r\n- Lock-on and targeting: the marker stays on the target while you look around and fly. It no longer trails behind or stutters.\r\n- Heat vision: one of the two beams was only drawn as a thin line. Both are full beams now.\r\n- Small red lights that stayed in the air after traveling far, and parts of the laser that were never cleaned up.\r\n- PlayStation controllers now work in the mod's menu. The buttons are shown with their Pl"
+      }
     }
   ]
 }

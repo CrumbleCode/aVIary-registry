@@ -58,6 +58,62 @@
       "changelog": {
         "en": "**[Скачать для Windows x64](https://github.com/Kertadz/Impulse-VI/releases/download/v1.1.0/Impulse-VI-v1.1.0-win64.zip)** · [Инструкция на русском](https://github.com/Kertadz/Impulse-VI/blob/main/README.ru.md)\n\n## Что нового в v1.1.0\n\n**Мод управляет только курками LT и RT через SDL3.** Игровая вибрация ручек сохраняет исходную силу и длительность.\n\n- **GameSir G7 Pro.** Мод запрашивает Windows.Gaming.Input (WGI) до запуска ввода SDL3. На проверенном G7 Pro в режиме XInput были доступны только моторы ручек. В режиме WGI сработали оба курка.\n- **Отдача и сопротивление.** При плавном нажатии…"
       }
+    },
+    {
+      "version": "1.2.0",
+      "released": "2026-12-26",
+      "asset": {
+        "url": "https://github.com/Kertadz/Impulse-VI/releases/download/v1.2.0/Impulse-VI-v1.2.0-win64.zip",
+        "sha256": "a73613e4314c179c4acd60edf41a7cb3f777e05dce88205519c3c89b4d3d46ca",
+        "size": 695668
+      },
+      "builds": {
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "mods/impulse_vi.asi",
+          "to": "{mods}/"
+        },
+        {
+          "from": "mods/impulse_vi.ini",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [
+        "{mods}/impulse_vi.ini"
+      ],
+      "changelog": {
+        "en": "**[Скачать для Windows x64](https://github.com/Kertadz/Impulse-VI/releases/download/v1.2.0/Impulse-VI-v1.2.0-win64.zip)** · [Инструкция на русском](https://github.com/Kertadz/Impulse-VI/blob/v1.2.0/README.ru.md)\n\n## Проверка курков без запуска игры\n\n1. Скопируй папку `mods` из архива в папку эмулятора. При обновлении сохрани свой `impulse_vi.ini`.\n2. Запусти `mods\\impulse-vi-configurator.exe`, открой свой INI и настрой силу LT и RT. Проверяй новые значения до сохранения.\n3. Нажми **LT**, **RT** или **Оба**. Каждая кнопка запускает три импульса за 1,2 секунды. Закрой тестовое окно для остановки.\n4. На **GameSir G7 Pro** попробуй **Тест нажатием курка**. Оставь окно активным, отпусти оба курка"
+      }
+    },
+    {
+      "version": "1.0.0",
+      "released": "2026-12-24",
+      "asset": {
+        "url": "https://github.com/Kertadz/Impulse-VI/releases/download/v1.0.0/Impulse-VI-v1.0.0-win64.zip",
+        "sha256": "59122914a73aba9fb03fe9078d4afe694aa1db11781135f17dd4d2856f4ca17a",
+        "size": 306718
+      },
+      "builds": {
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "mods/impulse_vi.asi",
+          "to": "{mods}/"
+        },
+        {
+          "from": "mods/impulse_vi.ini",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [
+        "{mods}/impulse_vi.ini"
+      ],
+      "changelog": {
+        "en": "## Impulse VI v1.0.0\n\nStable release of **Impulse VI** — a Rust Windows x64 ASI mod for **GTA VI / VODKA** (`0.9.1`, build `1.0.2.1`) that translates native DualSense adaptive trigger effects (`L2` / `R2`) into independent Xbox Impulse Trigger (`LT` / `RT`) vibration via `Windows.Gaming.Input`, while preserving the game's original body/grip rumble.\n\n### Highlights\n- **DualSense -> Xbox Trigger Translation:** Supports `Off`, `Feedback`, `Weapon`, `Vibration` (kinds 5 and 9), `MultiFeedback`, and `SlopeFeedback`, with perceptual ERM scaling, crisp zone-entry bite, and shot-by-shot `Weapon` re-arming (`Off -> Weapon` transition epoch tracking).\n- **Body Rumble Preservation:** Hooks `SDL3.dll!SD"
+      }
     }
   ]
 }

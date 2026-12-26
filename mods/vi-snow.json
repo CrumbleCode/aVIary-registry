@@ -21,7 +21,10 @@
     "en": "Load into the world and press F11 to turn the snow on or off.",
     "nl": "Laad de wereld en druk op F11 om de sneeuw aan of uit te zetten."
   },
-  "images": [],
+  "images": [
+    "https://raw.githubusercontent.com/IkBrian/VI-Snow/main/docs/snow-parking.png",
+    "https://raw.githubusercontent.com/IkBrian/VI-Snow/main/docs/snow-park.png"
+  ],
   "claims": {
     "files": [],
     "hotkeys": [

@@ -122,6 +122,29 @@
       "changelog": {
         "en": "- Bags are now found in every car you own. Some cars, like the Caracara 4x4, use a different kind of trunk, and the mod only said \"No two bags in the same place\" there.\n- Added three more kinds of Marked Bills, including the ones from ATMs. All of them take 5 %, 20 per bag.\n- Half Brick Cocaine now counts with its real size (6.25 %, 16 per bag) instead of a cautious guess, so more of it fits.\n\nTo update, replace the old file (VISE) or the merge-da-bags folder (ViceHook). The ViceHook version hasn't been tested in the game yet, feedback is welcome.\n"
       }
+    },
+    {
+      "version": "1.0.4",
+      "released": "2026-12-25",
+      "asset": {
+        "url": "https://github.com/NaveeleaL/VItamins/releases/download/merge-da-bags-v1.0.4/Merge_Da_Bags_1.0.4.zip",
+        "sha256": "3dc3a3ad17c3650c3540c2fed5342a9b6ed7efbda2ac87db6c5f89cd0fcb15c5",
+        "size": 23220
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "VISE/merge_da_bags.luau",
+          "to": "{exe}/scripts/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "## 1.0.4\r\n\r\n- Added Marked Bills #2, the most valuable kind ($3,600 each). They take 10 %, 10 per bag. They were left alone before because their size wasn't known.\r\n\r\n## 1.0.3\r\n\r\n- Bags are now found in every car you own. Some cars, like the Caracara 4x4, use a different kind of trunk, and the mod only said \"No two bags in the same place\" there.\r\n- Added three more kinds of Marked Bills, including the ones from ATMs. All of them take 5 %, 20 per bag.\r\n- Half Brick Cocaine now counts with its real size (6.25 %, 16 per bag) instead of a cautious guess, so more of it fits.\r\n\r\n## 1.0.2\r\n\r\n- Added Jewelry #2, the more valuable kind (3 %, 33 per bag). It was left alone before because its size wasn"
+      }
     }
   ]
 }

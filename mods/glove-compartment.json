@@ -113,6 +113,28 @@
       "changelog": {
         "en": "- Fixed **Gloves** missing from the wardrobe when Leonida Outfitters is installed.\n- If **Gloves** still can't be added, `Gloves.log` now says why.\n\n**To update from 2.0, 2.0.1 or 2.0.2:** Close the game and replace `Gloves.dll`. Keep `Gloves.ini`, which holds your saved choices. If you use Too Much Baggage with Leonida Outfitters, update it to 2.0.3 too. Coming from 1.2.5 or older? Follow the steps under v2.0.\n\n**Tested on:** I tested 2.0.3 with Leonida Outfitters 2.1.0: its Wardrobe Studio version on Vodka 0.9.0 and its Immersive version on larp-more-better 0.8.1. LarpCity v1.4-rc.2 was last tested with 2.0.2. The Immersive + Pause Menu version of Leonida Outfitters hasn't been tested.\n"
       }
+    },
+    {
+      "version": "2.1",
+      "released": "2026-12-26",
+      "asset": {
+        "url": "https://github.com/sjackp/glove-compartment/releases/download/v2.1/Glove-Compartment-v2.1.zip",
+        "sha256": "4bf6514719d06466ed13862d1d53b79fffec79d2bd828b87c8516dad76b19671",
+        "size": 193370
+      },
+      "builds": {},
+      "install": [
+        {
+          "from": "Gloves.dll",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [
+        "{mods}/Gloves.ini"
+      ],
+      "changelog": {
+        "en": "- Glove tiles now show each pair's real colors.\n- Removed the Hand Wraps type, because they looked scuffed. Outfits saved with hand wraps go back to their own gloves.\n\n**To update from any 2.0 version:** Close the game and replace `Gloves.dll`. Keep `Gloves.ini`, which holds your saved choices. If you use Too Much Baggage, update it to 2.1 too. Coming from 1.2.5 or older? Follow the steps under v2.0.\n"
+      }
     }
   ]
 }

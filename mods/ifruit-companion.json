@@ -106,6 +106,28 @@
       "changelog": {
         "en": "Fix scrolling when dragging or flicking a list and show VISE phone app menus on Android and in the browser."
       }
+    },
+    {
+      "version": "0.5.4",
+      "released": "2026-12-26",
+      "asset": {
+        "url": "https://github.com/iggut/gta6-ifruit-companion/releases/download/v0.5.4/ifruit-companion-vodka-vise.zip",
+        "sha256": "9e6c18ff016aff532fd2559fb8dde5507e391c005699c8c05e49e364690f3028",
+        "size": 4542586
+      },
+      "builds": {
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "plugins/ifruit-companion.asi",
+          "to": "{exe}/plugins/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "## PengVIn phone display\n\n0.5.3 could keep showing the home screen while a VISE app was open on the handset. The title’s HUD query kept returning the original target ID. This release observes allocation, attachment, restoration and release through PengVIn’s shared detour API. A new allocation gets its own frame even if it reuses the previous app’s target ID.\n\nDirect touch is blocked while an app owns the display. Reconnecting to an idle page restores its last frame. Closing the app returns the stream and direct touch to the native phone without stowing it.\n\nVISE mirroring needs PengVIn ABI 1.6 and title 1.0.2.1. Native phone streaming still supports ABI 1.4. Some VISE menus read physical inp"
+      }
     }
   ]
 }
