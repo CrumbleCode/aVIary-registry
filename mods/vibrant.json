@@ -162,6 +162,31 @@
       "changelog": {
         "en": "This update focuses on reliability, vehicle compatibility and maintaining custom emergency lighting during normal gameplay.\r\n\r\n### What's New\r\n- Fixed Lowline livery and Kerosene preset compatibility issues for the tested configurations.\r\n- Improved automatic lighting group selection.\r\n- Fixed custom patterns resetting when Alt-Tabbing.\r\n- Improved pattern recovery following vehicle customization.\r\n- Improved transitions between lights-only and pursuit modes.\r\n- Retained pattern preferences when switching compatible vehicles.\r\n- Improved diagnostics and stability.\r\n\r\n### Supported Vehicles\r\n- Bravado Buffalo Police\r\n- Invetero Coquette Police\r\n- Vapid Stanier Police\r\n- Vapid Lowline Police\r\n"
       }
+    },
+    {
+      "version": "0.15.9",
+      "released": "2026-12-25",
+      "asset": {
+        "url": "https://github.com/properrrr/VIbrant/releases/download/v0.15.9/VIbrant-v0.15.9.zip",
+        "sha256": "f5b975e14c42ac0fdb776798eaa8efd566b9a60361344ff6a2e097f1149e7135",
+        "size": 1545272
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "plugins/**",
+          "to": "{exe}/plugins/"
+        }
+      ],
+      "keep_on_update": [
+        "{exe}/plugins/VIbrant.ini"
+      ],
+      "changelog": {
+        "en": "## ⚠️ Important Installation Notes\r\n\r\n**Disable Ray Reconstruction** in VODKA's graphics settings for the best strobe lighting experience. Ray Reconstruction can cause ghosting, abnormal lighting and inconsistent perceived flash speeds. DLSS and Frame Generation can remain enabled.\r\n\r\n**Remove standalone Make Way** before installing VIbrant. Traffic yielding is already integrated.\r\n\r\n## 🚨 What's New\r\n\r\n### Private Lightbar System\r\n- Supported player vehicles now receive their own private lighting data.\r\n- Custom flash patterns can remain active near AI police vehicles.\r\n- Improved isolation to prevent interference with AI emergency lights.\r\n- Reduced reliance on factory pattern fallback.\r\n\r\n"
+      }
     }
   ]
 }

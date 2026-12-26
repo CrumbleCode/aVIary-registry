@@ -1,0 +1,67 @@
+{
+  "schema": 1,
+  "id": "real-iphone",
+  "name": "Real iPhone",
+  "author": "ZBGC",
+  "homepage": "https://github.com/ZBGC/Real-iPhone",
+  "license": "MIT",
+  "kind": "mod",
+  "category": [
+    "gameplay"
+  ],
+  "summary": {
+    "en": "The phone becomes an iPhone 18 Pro, with real app icons.",
+    "nl": "De telefoon wordt een iPhone 18 Pro, met echte app-iconen."
+  },
+  "description": {
+    "en": "Changes the phone in your hand, the wallpapers and the icons. It has the icons of Real Apps VI in it: use only one of the two.",
+    "nl": "Verandert de telefoon in je hand, de achtergronden en de iconen. De iconen van Real Apps VI zitten erin: gebruik er maar één van de twee."
+  },
+  "how_to_use": {
+    "en": "Take out your phone in the game.",
+    "nl": "Haal je telefoon boven in het spel."
+  },
+  "images": [
+    "https://raw.githubusercontent.com/ZBGC/Real-iPhone/main/docs/banner.jpg",
+    "https://raw.githubusercontent.com/ZBGC/Real-iPhone/main/docs/preview.jpg",
+    "https://raw.githubusercontent.com/ZBGC/Real-iPhone/main/docs/whats_new.jpg"
+  ],
+  "claims": {
+    "files": [],
+    "hotkeys": []
+  },
+  "requires": [
+    {
+      "id": "vise",
+      "min": "1.0.0"
+    }
+  ],
+  "conflicts": [
+    "real-apps-vi"
+  ],
+  "versions": [
+    {
+      "version": "1.2.1",
+      "released": "2026-12-26",
+      "asset": {
+        "url": "https://github.com/ZBGC/Real-iPhone/releases/download/v1.2.1/Real-iPhone-v1.2.1.zip",
+        "sha256": "c683df8b9e4714b65303b9eec825d1d6f26676ba4f154cd0000df397e3c8dfcf",
+        "size": 4713046
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "bin/mods/**",
+          "to": "{exe}/mods/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "## What's New in v1.2.1\n\n- **Edge-to-Edge iPhone 18 Pro Screen Overhaul:** tightened the titanium bezel to 2.0 mm, matched the curved glass corners, and stretched the stored display box full-height behind the Dynamic Island pill (`prop_am_smartphone_01a.zft`).\n- **Clean Startup & Upgraded Installer:** removed non-streaming `0x*.zmt` files from `mods/stream/real-iphone/` to eliminate `vise.log` warnings, and added collapsible **Customize parts** toggles to `Install.bat`.\n\n### Install\n1. Close GTA VI, VODKA, and Tequila.\n2. Extract the zip and double-click **`Install.bat`** (click **Install**…"
+      }
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "schema": 1,
+  "id": "yandex-radio",
+  "name": "Yandex Music Radio",
+  "author": "kirKotov",
+  "homepage": "https://github.com/kirKotov/gta-vi-yandex-radio",
+  "license": "MIT",
+  "kind": "mod",
+  "category": [
+    "music"
+  ],
+  "summary": {
+    "en": "Yandex Music on the car radio.",
+    "nl": "Yandex Music op de autoradio."
+  },
+  "description": {
+    "en": "Plays My Wave or your playlists from the Yandex Music app for Windows as a station on the wheel. The app has to be installed and signed in; the mod starts it when it is closed.",
+    "nl": "Speelt Mijn Golf of je afspeellijsten uit de app Yandex Music voor Windows als zender op het wiel. De app moet geïnstalleerd en aangemeld zijn; de mod start hem als hij gesloten is."
+  },
+  "how_to_use": {
+    "en": "Pick Yandex Music on the radio wheel. Choose what plays in the app itself.",
+    "nl": "Kies Yandex Music op het radiowiel. Wat er speelt, kies je in de app zelf."
+  },
+  "images": [
+    "https://raw.githubusercontent.com/kirKotov/gta-vi-yandex-radio/main/docs/media/radio-menu.png",
+    "https://raw.githubusercontent.com/kirKotov/gta-vi-yandex-radio/main/docs/media/now-playing.png"
+  ],
+  "claims": {
+    "files": [],
+    "hotkeys": []
+  },
+  "requires": [],
+  "conflicts": [],
+  "versions": [
+    {
+      "version": "0.3.2",
+      "released": "2026-12-18",
+      "asset": {
+        "url": "https://github.com/kirKotov/gta-vi-yandex-radio/releases/download/v0.3.2/YandexRadio.dll",
+        "sha256": "625dcda3e0f6a722f0f66c92338e1b466fb709fcb1ee4a36fe36911d58d4674e",
+        "size": 965632
+      },
+      "builds": {
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "YandexRadio.dll",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "Слушайте «Мою волну» или свой плейлист через штатное радио автомобиля. При смене станции музыка продолжает играть беззвучно, а на паузе игры останавливается.\n\n### Установка через VODKA\n\n1. Войдите в Яндекс Музыку для Windows.\n2. Скачайте **[YandexRadio.dll](https://github.com/kirKotov/gta-vi-yandex-radio/releases/download/v0.3.2/YandexRadio.dll)** при закрытой игре. В VODKA откройте **Mods → Open folder** и поместите DLL в открывшуюся папку.\n3. Включите **Native mods** и запустите GTA VI. Выберите **Яндекс Музыку** по жёлтой искре в меню радио.\n\nЕсли плеер уже открыт, мод сохранит текущую…"
+      }
+    }
+  ]
+}

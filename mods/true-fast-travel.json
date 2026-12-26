@@ -1,0 +1,63 @@
+{
+  "schema": 1,
+  "id": "true-fast-travel",
+  "name": "TrueFastTravel",
+  "author": "EraSoftware",
+  "homepage": "https://github.com/EraSoftware/TrueFastTravel",
+  "license": "MIT",
+  "kind": "mod",
+  "category": [
+    "gameplay"
+  ],
+  "summary": {
+    "en": "Fast travel between signposts you have found on the map.",
+    "nl": "Reis snel tussen wegwijzers die je op de kaart ontdekt hebt."
+  },
+  "description": {
+    "en": "Adds Travel Points to the map, region by region. You find them first, then choose one on the map to go there, with a loading picture from the game.",
+    "nl": "Zet reispunten op de kaart, streek per streek. Je ontdekt ze eerst en kiest er dan een op de kaart om erheen te gaan, met een laadscherm uit het spel."
+  },
+  "how_to_use": {
+    "en": "Get out of your vehicle, open the map, choose a Travel Point and press the destination button. Then choose Confirm.",
+    "nl": "Stap uit je voertuig, open de kaart, kies een reispunt en druk op de bestemmingsknop. Kies daarna Confirm."
+  },
+  "images": [
+    "https://raw.githubusercontent.com/EraSoftware/TrueFastTravel/main/resources/fast-travel-sign.png"
+  ],
+  "claims": {
+    "files": [],
+    "hotkeys": []
+  },
+  "requires": [
+    {
+      "id": "vise",
+      "min": "0.9.5"
+    }
+  ],
+  "conflicts": [],
+  "versions": [
+    {
+      "version": "0.2.0",
+      "released": "2026-12-23",
+      "asset": {
+        "url": "https://github.com/EraSoftware/TrueFastTravel/releases/download/v0.2.0/TrueFastTravel-0.2.0.zip",
+        "sha256": "d451a2d3eddbd0a97a6bec3b8b722492b1d0ee1c61dc57347b3d0a861b8a9778",
+        "size": 896840
+      },
+      "builds": {
+        "larp-more-better": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "plugins/TrueFastTravel.asi",
+          "to": "{exe}/plugins/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "## What's new in 0.2.0\n\n- Look for the two-arrow signpost and the **Travel Point** category at the same six locations.\n- Highlight a Travel Point to see **Fast Travel** immediately. Select it to open **Confirm / Deny**. You can deny and select the same point again without resetting a waypoint.\n- Ordinary map markers keep their usual destination action. Direct travel preserves an unrelated GPS route.\n\n## How we fixed it\n\n**Missing markers.** The custom category used a visibility key the normal map didn't recognize. We kept the category and gave the signposts a stock visibility parent. Each…"
+      }
+    }
+  ]
+}

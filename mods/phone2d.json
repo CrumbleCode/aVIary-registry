@@ -104,6 +104,30 @@
       "changelog": {
         "en": "Updated for **VISE v0.9.0 (ABI 1.10)** (still compatible with VISE v0.6.2+) with major stability and stutter fixes.\n\n### What's New\n- **VISE v0.9.0 Support:** Uses VISE's new public ABI 1.10 DX12 canvas API to draw the 2D phone screen directly, with automatic fallback for older VISE versions.\n- **No More Phone Open/Close Stutters:** Moved log writing and Phone2D.ini hot-reload checks off the game thread and disabled heavy camera diagnostics unless debug_log = true, eliminating the 45–55 ms hitches when opening or closing the phone.\n- **Safer Startup & Hot-Reload:** Waits for VISE's DX12 overlay to finish initializing before touching D3D12 (prevents NVIDIA boot shader-compile deadlocks) and c"
       }
+    },
+    {
+      "version": "0.6.0",
+      "released": "2026-12-25",
+      "asset": {
+        "url": "https://github.com/lanadelslayo/2DPhone/releases/download/v0.6.0/Phone2D.asi",
+        "sha256": "448d60817fc1f50b01e5dbc48aacf4af9154adfc1263750c92c3b3ff33680998",
+        "size": 419840
+      },
+      "builds": {
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "Phone2D.asi",
+          "to": "{exe}/plugins/"
+        }
+      ],
+      "keep_on_update": [
+        "{exe}/plugins/Phone2D.ini"
+      ],
+      "changelog": {
+        "en": "Smoother in vehicles, settings in the pause menu, and support for **LarpMoreBetter** next to VODKA. This release also includes everything from v0.5.1 to v0.5.6, which were never released.\n\n### What's New\n- **No more camera jump in vehicles:** Opening the phone in a car no longer fades to black or throws the camera around, and closing it no longer dips the view.\n- **Look stays free after closing the phone in a car:** You could get stuck unable to look up or down until you got out. Fixed.\n- **The phone no longer disappears in a car:** The 2D phone could vanish a moment after opening while the phone was still out. Fixed.\n- **Settings in the pause menu:** On VISE v0.9.8+, go to **VISE Plugins → "
+      }
     }
   ]
 }

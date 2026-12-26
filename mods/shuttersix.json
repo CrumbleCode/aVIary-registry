@@ -61,6 +61,102 @@
       "changelog": {
         "en": "## ShutterSix v0.10.0 — Zero-Flicker Real-Object Stage, 8 Task Tabs, Look at Camera & Optical DoF Calibration\n\nWatch the official film: **[This Isn't a Photo. | GTA VI Photo Mode Mod](https://www.youtube.com/watch?v=px36TSlTWew)** · ShutterSIX MCP Demo: **[youtu.be/ETZ5jntNiRg](https://youtu.be/ETZ5jntNiRg)**  \nInteractive Showcase & Guide: **[t12lve.github.io/ShutterSix](https://t12lve.github.io/ShutterSix/)** (EN) · **[t12lve.github.io/ShutterSix/fr](https://t12lve.github.io/ShutterSix/fr/)** (FR)\n\n---\n\n### Zero-Flicker Physical Stage & Real Shadows\n- **Every Stage shape is now built from…"
       }
+    },
+    {
+      "version": "0.9.0",
+      "released": "2026-12-24",
+      "asset": {
+        "url": "https://github.com/t12lve/ShutterSix/releases/download/v0.9.0/ShutterSix-v0.9.0-Core.zip",
+        "sha256": "71f0da73f2f48adb74a801952f2a0299c7ea9d8dfb070045f907145c6e09de24",
+        "size": 4934435
+      },
+      "builds": {
+        "darner": "untested",
+        "tequila": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "ShutterSix.asi",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "**Watch the official film:** [This Isn't a Photo. | GTA VI Photo Mode Mod (YouTube)](https://www.youtube.com/watch?v=px36TSlTWew)\n\n> **Rest in Peace VODKA.**\n> **Mod is tested & working with:** **Tequila** (`v0.6.0`), **Beddie** (`v2.0.0`), **VODKA** (up to `v0.9.2`), and **VISE** (`v0.9.10`) on GTA VI PC (`1.0.2.1`) with ReShade `6.9.1`.\n\n## Build a photo studio inside the game\n\n![Real Box, one light, and a custom LUT for the black walls](https://raw.githubusercontent.com/t12lve/ShutterSix/main/docs/media/feat-box-black.jpg)\n\n**Every function with its own capture:** https://t12lve.github.io/ShutterSix/#studio\n\n### Please update from 0.8.0\n**0.8.0 can crash while the drawer is open.** 0.9.0 "
+      }
+    },
+    {
+      "version": "0.8.0",
+      "released": "2026-12-23",
+      "asset": {
+        "url": "https://github.com/t12lve/ShutterSix/releases/download/v0.8.0/ShutterSix-v0.8.0-Core.zip",
+        "sha256": "bd2b8cce16feb63ec48612d9610ec61c0d69d021560d16dd932a3ccac624ca1c",
+        "size": 4795244
+      },
+      "builds": {
+        "darner": "untested",
+        "tequila": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "ShutterSix.asi",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "## Highlights\n\n### Choose the light: time of day and golden hour\n- **Time & Weather** is now at the top of the `Rig` tab.\n- One click for `Sunrise`, `Noon`, `Golden Hour`, `Sunset`, `Blue Hour` or `Night`. All but `Night` follow the game's own sunrise and sunset, which change with the season.\n- The time slider shows the real clock of the game until you move it.\n\n### Day/night cycle\n- A slider sets the speed, up to 2 game hours per real second. It also runs while the world is frozen, for timelapse shots.\n\n### Nine weathers\n- `Sun`, `Rain`, `Thunder`, `Fog`, `Clouds`, `Overcast`, `Mist`, `Drizzle` and `Hurricane`.\n- `Sun` did nothing before: fixed.\n- The game now gets its own weather back when"
+      }
+    },
+    {
+      "version": "0.7.0",
+      "released": "2026-12-23",
+      "asset": {
+        "url": "https://github.com/t12lve/ShutterSix/releases/download/v0.7.0/ShutterSix-v0.7.0-Core.zip",
+        "sha256": "4b8a678b839213d61bac25f1a30acb2e988004968205f517b5cc5d46024e00a3",
+        "size": 4736214
+      },
+      "builds": {
+        "darner": "untested",
+        "tequila": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "ShutterSix.asi",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "## Highlights\n\n### Native Photo Mode works again under VISE\n- Press **`End`** inside the game's Photo Mode and fly, also during a cutscene. Under VISE, v0.6.1 and earlier only answered `PAUSED BY GAME` there.\n- ShutterSix now also runs its own script hook, chained on top of VISE's. VISE's own ticks stay as a fallback.\n- If that hook cannot attach, the toast says `BLOCKED BY VISE` and the log gives the reason.\n\n### Softer gamepad, adjustable\n- Sticks, triggers and D-pad each have a sensitivity slider in the `Optics` tab. All three start at `0.35`.\n- `RT` / `LT` follow the pressure more gently. D-pad roll and zoom start slowly, then speed up while you hold.\n\n### DJI remote layout\n- The `DJI RC"
+      }
+    },
+    {
+      "version": "0.6.1",
+      "released": "2026-12-23",
+      "asset": {
+        "url": "https://github.com/t12lve/ShutterSix/releases/download/v0.6.1/ShutterSix-v0.6.1-Core.zip",
+        "sha256": "9a80d03875b4b8b9c4d7daa8842e4b459afbb39bbc697723e78b0370307aed00",
+        "size": 4783214
+      },
+      "builds": {
+        "darner": "untested",
+        "tequila": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "ShutterSix.asi",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "## Highlights\n\n### Tilt the camera with the gamepad D-pad\n- With FreeCam active and the drawer closed, hold **`D-pad Left` / `D-pad Right`** to tilt the horizon. It works like `LB` / `RB`, with the same speed (`roll_rate`).\n- `LB` / `RB` still tilt the camera.\n- With the drawer open, the D-pad still navigates the menu.\n\n### Changed behavior\n- `D-pad Left` / `D-pad Right` no longer change the flight speed. Use `+` / `-` on the keyboard, or the speed slider in the drawer.\n- No `ShutterSix.ini` value changes. You can install over v0.6.0.\n\n## Downloads\n\n| File | Description |\n| :--- | :--- |\n| **`ShutterSix-Setup-v0.6.1.exe`** | **Recommended** — Windows installer (auto-detects VODKA `mods\\` / V"
+      }
     }
   ]
 }

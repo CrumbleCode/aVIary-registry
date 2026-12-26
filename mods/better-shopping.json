@@ -1,0 +1,66 @@
+{
+  "schema": 1,
+  "id": "better-shopping",
+  "name": "Better Shopping",
+  "author": "clock-worked",
+  "homepage": "https://github.com/clock-worked/better-shopping",
+  "license": "The author's own terms",
+  "kind": "mod",
+  "category": [
+    "gameplay"
+  ],
+  "summary": {
+    "en": "See which clothes you already own on racks, store cards and the map.",
+    "nl": "Zie welke kleren je al hebt op de rekken, de winkelkaarten en de map."
+  },
+  "description": {
+    "en": "Marks the clothes you own, for Jason and Lucia apart, and shows on the map how much of each store you still miss.",
+    "nl": "Markeert de kleren die je al hebt, apart voor Jason en Lucia, en toont op de kaart hoeveel je in elke winkel nog mist."
+  },
+  "how_to_use": {
+    "en": "Wait about half a minute after loading, then open the map or walk into a clothing store.",
+    "nl": "Wacht na het laden ongeveer een halve minuut, en open dan de kaart of ga een kledingwinkel in."
+  },
+  "images": [
+    "https://raw.githubusercontent.com/clock-worked/better-shopping/main/docs/images/thumbnail.jpg",
+    "https://raw.githubusercontent.com/clock-worked/better-shopping/main/docs/images/racks.jpg",
+    "https://raw.githubusercontent.com/clock-worked/better-shopping/main/docs/images/map.jpg",
+    "https://raw.githubusercontent.com/clock-worked/better-shopping/main/docs/images/card.jpg"
+  ],
+  "claims": {
+    "files": [],
+    "hotkeys": []
+  },
+  "requires": [
+    {
+      "id": "vise",
+      "min": "0.9.10"
+    }
+  ],
+  "conflicts": [],
+  "versions": [
+    {
+      "version": "1.0.0",
+      "released": "2026-12-26",
+      "asset": {
+        "url": "https://github.com/clock-worked/better-shopping/releases/download/v1.0.0/Better-Shopping-1.0.0.zip",
+        "sha256": "d4c8a7dd5ce2ef30d5acecfefac10b2830a5ab7aeb653828719c5376c135739f",
+        "size": 189077
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "packages/better_shopping/**",
+          "to": "{exe}/packages/better_shopping/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "Extract the zip into the folder with your launcher's `.exe` (VODKA: the folder with `vodka.exe`; LMB: the `bin` folder). Needs GTA VI build 1.0.2.1 and [VISE](https://github.com/letilav0/VISE/releases/latest). Full steps are in the [README](https://github.com/clock-worked/better-shopping#install).\n\n## First public release\n- Racks in clothing, shoe and souvenir stores show how much of them you own\n- A checkmark on racks you have completed\n- Finished stores get a checkmark on the map and minimap: one if one character owns everything, two if both do\n- Store cards on the map show Jason's and…"
+      }
+    }
+  ]
+}

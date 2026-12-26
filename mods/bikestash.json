@@ -14,8 +14,8 @@
     "nl": "Berg tassen op in motoren, zoals in een auto."
   },
   "description": {
-    "en": "Motorbikes get storage for bags, the way cars have it. This is the 2-bag version; the download also has a 10-bag one. No menu and no extra keys.",
-    "nl": "Motoren krijgen opbergruimte voor tassen, zoals auto's. Dit is de versie met 2 tassen; de download heeft ook een versie met 10. Geen menu en geen extra toetsen."
+    "en": "Motorbikes get storage for bags, the way cars have it: 2 bags, or 10 if you change the setting. From 0.13 there is one version for both. Did you use the 10-bag version? Set bags = 10 in BikeStash.ini before you start the game, or take the extra bags out first.",
+    "nl": "Motoren krijgen opbergruimte voor tassen, zoals auto's: 2 tassen, of 10 als je de instelling aanpast. Vanaf 0.13 is er één versie voor beide. Gebruikte je de versie met 10 tassen? Zet dan bags = 10 in BikeStash.ini voor je het spel start, of haal eerst de extra tassen eruit."
   },
   "how_to_use": {
     "en": "At a motorbike press Y (controller) to open the storage, then X to stow a bag or open the bag list.",
@@ -129,6 +129,35 @@
       "keep_on_update": [],
       "changelog": {
         "en": "First public release. Stash bags on motorbikes in GTA VI story mode, with the game's own menus.\n\n- One download with both versions: 2 bags or 10 bags. Install one.\n- Needs game build 1.0.2.1 and ViceHook 0.27.0 or newer.\n- How to install, and what isn't tested yet: see the front page.\n"
+      }
+    },
+    {
+      "version": "0.13.2",
+      "released": "2026-12-25",
+      "asset": {
+        "url": "https://github.com/matstar862/BikeStash/releases/download/v0.13.2/BikeStash-0.13.2.zip",
+        "sha256": "11195da85583c11e88b05a95933bad4aa952c070b5e34af214dbbe192d5ae2a8",
+        "size": 206903
+      },
+      "builds": {
+        "victory-suspect": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "BikeStash.asi",
+          "to": "{mods}/"
+        },
+        {
+          "from": "BikeStash.ini",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [
+        "{mods}/BikeStash.ini"
+      ],
+      "changelog": {
+        "en": "One set of files, no more choosing a folder.\n\n- The download has one `BikeStash.asi` and one `BikeStash.ini`. It starts with room for 2 bags; for 10, turn on \"Room for 10 bags\" in the settings or put `bags = 10` in `BikeStash.ini`.\n- Nothing else changed since 0.13.1.\n- **Had the 10-bag version?** The new `BikeStash.ini` says 2. Set it to 10 again BEFORE you start the game, or bags in your own bikes may be lost.\n- Needs game build 1.0.2.1 and ViceHook 0.27.0 or newer. VISE is optional.\n\nEvery version: see CHANGELOG.txt."
       }
     }
   ]

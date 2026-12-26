@@ -1,0 +1,70 @@
+{
+  "schema": 1,
+  "id": "modmee-director",
+  "name": "Modmee Director",
+  "author": "Modmee",
+  "homepage": "https://github.com/Modmee/modmee-director",
+  "license": "GPL-3.0",
+  "kind": "mod",
+  "category": [
+    "camera"
+  ],
+  "summary": {
+    "en": "Record a scene, film it again from any side and save it as a movie.",
+    "nl": "Neem een scène op, film ze opnieuw vanuit elke hoek en bewaar ze als film."
+  },
+  "description": {
+    "en": "Record what happens, set cameras afterwards, change the speed, time of day and weather, cut clips together and save an MP4 with sound, up to 4K. Works better with Modmee for faces and other people. Experimental: make a save first.",
+    "nl": "Neem op wat er gebeurt, zet achteraf camera's neer, verander snelheid, tijd en weer, monteer stukken aan elkaar en bewaar een MP4 met geluid, tot 4K. Werkt beter samen met Modmee voor gezichten en andere mensen. Experimenteel: maak eerst een save."
+  },
+  "how_to_use": {
+    "en": "F11 starts and stops recording, F12 keeps the last 30 seconds and F1 opens the editor.",
+    "nl": "F11 start en stopt de opname, F12 bewaart de laatste 30 seconden en F1 opent de editor."
+  },
+  "images": [
+    "https://raw.githubusercontent.com/Modmee/modmee-director/main/docs/editor.jpg",
+    "https://raw.githubusercontent.com/Modmee/modmee-director/main/docs/recording.jpg",
+    "https://raw.githubusercontent.com/Modmee/modmee-director/main/docs/make-the-film.jpg",
+    "https://raw.githubusercontent.com/Modmee/modmee-director/main/docs/just-crossing.webp"
+  ],
+  "claims": {
+    "files": [],
+    "hotkeys": [
+      "F11",
+      "F12",
+      "F1"
+    ]
+  },
+  "requires": [
+    {
+      "id": "vise",
+      "min": "0.9.5"
+    }
+  ],
+  "conflicts": [],
+  "versions": [
+    {
+      "version": "0.1.1",
+      "released": "2026-12-25",
+      "asset": {
+        "url": "https://github.com/Modmee/modmee-director/releases/download/v0.1.1/ModmeeDirector-0.1.1.zip",
+        "sha256": "4cf83e108925aa736df0f45fa2c41b7c4f481d0f2c0eecbaa487a8637f6425b6",
+        "size": 1026888
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "plugins/modmee_director.asi",
+          "to": "{exe}/plugins/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "## Experimental pre-release\n\nRecord a scene in GTA VI story mode, then move the camera, change the light and cut the action into a film with sound.\n\n## Just Crossing\n\n[![A car flips overhead as Jason walks past a fireball in the parking lot](https://raw.githubusercontent.com/Modmee/modmee-director/v0.1.1/docs/just-crossing.webp)](https://github.com/Modmee/modmee-director/releases/download/v0.1.1/modmee-just-crossing.mp4)\n\n**[Watch Just Crossing with sound · 29 seconds · 1080p MP4 · 18.3 MB](https://github.com/Modmee/modmee-director/releases/download/v0.1.1/modmee-just-crossing.mp4)**\n\nOne…"
+      }
+    }
+  ]
+}

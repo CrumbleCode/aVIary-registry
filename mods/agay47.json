@@ -1,0 +1,63 @@
+{
+  "schema": 1,
+  "id": "agay47",
+  "name": "AGAY47",
+  "author": "anon0x7e",
+  "homepage": "https://github.com/anon0x7e/AGAY47",
+  "license": "None given",
+  "kind": "mod",
+  "category": [
+    "gameplay"
+  ],
+  "summary": {
+    "en": "Turns the KZ-59 rifle into an explosive cannon.",
+    "nl": "Maakt van het geweer KZ-59 een kanon met ontploffende kogels."
+  },
+  "description": {
+    "en": "Every shot explodes where it lands. It uses your real bullets and gives none for free. An early test version: copy your save first, and turn off other cheats for ammo or explosive bullets.",
+    "nl": "Elk schot ontploft waar het inslaat. Gebruikt je echte kogels en geeft er geen gratis. Een vroege testversie: kopieer eerst je save en zet andere cheats voor munitie of ontploffende kogels uit."
+  },
+  "how_to_use": {
+    "en": "Take the normal KZ-59 (not a named variant) and press Page Up to turn the mod on or off. Aim and fire.",
+    "nl": "Neem de gewone KZ-59 (geen variant met een eigen naam) en druk op Page Up om de mod aan of uit te zetten. Richt en schiet."
+  },
+  "images": [],
+  "claims": {
+    "files": [],
+    "hotkeys": [
+      "PageUp"
+    ]
+  },
+  "requires": [
+    {
+      "id": "vicehook",
+      "min": "0.31.0"
+    }
+  ],
+  "conflicts": [],
+  "versions": [
+    {
+      "version": "0.9.3",
+      "released": "2026-12-25",
+      "asset": {
+        "url": "https://github.com/anon0x7e/AGAY47/releases/download/v0.9.3/AGAY47-v0.9.3.zip",
+        "sha256": "2d9c8007f4c6325cc0dd2f442dc44d72b793ffd10e4796283dd3b7de1efa266f",
+        "size": 156404
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "scripts/AGAY47/**",
+          "to": "{mods}/scripts/AGAY47/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "# AGAY47 v0.9.3 — Public Beta\r\n\r\nExperimental explosive rifle mod for VODKA / ViceHook.\r\n- Instant close- and longer-range explosions\r\n- Uses the real KZ-59 ammo counter; no free refills\r\n- Normal reload requests when reserve ammunition is present\r\n- Included demo audio with burst playback protection\r\n\r\n**Install:** Download the named ZIP under Assets and extract the scripts folder into your VODKA mods directory. Requires matching ViceHook/ViceLua 0.31.0+ (or ViceMenu Lua). In offline story mode equip the standard KZ-59, then press Page Up.\r\n\r\nThis is a pre-release. Verify compatibility and…"
+      }
+    }
+  ]
+}

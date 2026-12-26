@@ -265,6 +265,29 @@
       "changelog": {
         "en": "**Your lots and cars are safe when the game loads a save early.** On a slow or busy PC, the game could read your save before the mod was ready. It then dropped the lots you own and the cars parked in them, and the next save made that permanent. The lots now go in first of all, before anything else the mod does. We saw this once in about 140 starts.\n\n**The car you drive out of a lot is your current car.** Before, the game often still took the old one for it, above all at Pegassi Tower. The car you had before now gets a space in the same lot, not in another one. Orders in the delivery app work as before. Thanks to Vari_Ares for the report.\n\nTested in the game on copies of a story save. With th"
       }
+    },
+    {
+      "version": "0.5.0",
+      "released": "2026-12-25",
+      "asset": {
+        "url": "https://github.com/vicegarage/vicegarage/releases/download/v0.5.0/ViceGarage-0.5.0.zip",
+        "sha256": "e7b8f3fafddba09ba19f7ed9d491fba2d82a2ab699ca5e3c6597aa442fb585b3",
+        "size": 882764
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "ViceGarage.asi",
+          "to": "{exe}/plugins/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "**The biggest update so far: favorites in the delivery app, and a Cars tab that moves, backs up and restores your cars.** With many cars, the one you want was somewhere down the list, and where a car was parked was up to the game. Now your favorites are on top, and you put each car where you want it.\n\n![The car delivery app: Add to Favorites in a car's menu, and favorite cars with a star at the top of the stored cars](https://raw.githubusercontent.com/vicegarage/vicegarage/v0.5.0/images/favorites.jpg)\n\n**Favorites.** Open a stored car in the game's car delivery app and choose Add to Favorites. Favorites come first among the stored cars, each with a star, and they are kept in your save. Asked"
+      }
     }
   ]
 }

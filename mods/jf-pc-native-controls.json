@@ -194,6 +194,30 @@
       "changelog": {
         "en": "- Fixed the speed limiter and cruise control: below 100%, `W` did nothing (issues #51 and #59). Thanks to themirx00, kreezy and CristianS.\n- Holding `W` + `S` while stopped now does a steady burnout at any limit above 0%. Thanks to themirx00.\n"
       }
+    },
+    {
+      "version": "1.5.0",
+      "released": "2026-12-25",
+      "asset": {
+        "url": "https://git.gtahub.st/jfmmm/jf-pc-native-controls/releases/download/v1.5.0/jf-pc-native-controls-1.5.0.zip",
+        "sha256": "422496e946a8b4ca5b366dca73556b2bc0cde7f91165663083df1d1d22b31716",
+        "size": 2103957
+      },
+      "builds": {
+        "larp-more-better": "untested",
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "mods/native_input.dll",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "- Button prompts and the F2 menu now show the same pictures of keys and mouse buttons (issue #35). Before, most keys were plain caps with letters. Pictures from Kenney's Input Prompts, initial PR by CFinley. I added it to F2 menu and fixed some small issues.\n- `W`, `S` and the up arrow no longer zoom scopes and binoculars (issues #66 and #71). Now only the scope zoom keys do, the mouse wheel by default. Thanks to CFinley.\n- The binocular zoom prompt now shows the mouse wheel, or the keys you set for zoom. Before, it showed the arrow keys (issue #71).\n- The reset arrow in the F2 menu is now in the middle of its button.\n- The speed limiter (Lab feature) now has a configurable minimum braking p"
+      }
     }
   ]
 }

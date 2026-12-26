@@ -325,6 +325,52 @@
       "changelog": {
         "en": "## Florinida FR 0.8.1\n\nA stability update for 0.8.0 with no new features. Use **FlorinidaFR-Setup-0.8.1.exe** to install or update on Windows x64. **Florinida-FR-0.8.1.zip** is the manual package. Both include the matching HUD and VIbrant FR. Your settings and records are kept.\n\n## Highlights\n\n- **Prisoners** stay in your car for the ride, and a cuffed prisoner who falls is held again once they stand up.\n- **Second arrest.** Freeze and Cuff work on the next person while another prisoner is seated in your car.\n- **EMS** takes time to treat a patient and checks twice that they are up. A store clerk can be treated.\n- **Prisoner transport** keeps going while it is getting closer to the jail, and"
       }
+    },
+    {
+      "version": "1.0.0",
+      "released": "2026-12-26",
+      "asset": {
+        "url": "https://github.com/ItsMK1/florinida-fr/releases/download/v1.0.0/Florinida-FR-1.0.0.zip",
+        "sha256": "aa69c971ef2dd64b1ee9f22d9d7a7856b592841337f48eaa549cc810c2c0ba23",
+        "size": 91211140
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "Florinida FR.dll",
+          "to": "{mods}/"
+        },
+        {
+          "from": "FlorinidaHud.renderer",
+          "to": "{mods}/"
+        },
+        {
+          "from": "VIbrantFR.asi",
+          "to": "{mods}/"
+        },
+        {
+          "from": "Florinida FR.ini",
+          "to": "{mods}/"
+        },
+        {
+          "from": "Florinida FR-station.ini",
+          "to": "{mods}/"
+        },
+        {
+          "from": "Florinida FR-streets.ini",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [
+        "{mods}/Florinida FR.ini",
+        "{mods}/Florinida FR-station.ini"
+      ],
+      "changelog": {
+        "en": "## Florinida FR 1.0.0\n\nFFR now covers all of Leonida, with 17 departments to work for. Use **FlorinidaFR-Setup-1.0.0.exe** to install or update on Windows x64. **Florinida-FR-1.0.0.zip** is the manual package. Both include the matching HUD and VIbrant FR. Your settings and records are kept.\n\n## Highlights\n\n- **17 departments.** City police, four county sheriffs, Highway Patrol and Park Rangers, each with its own officers, uniforms, marked cars and station.\n- **Calls anywhere on the map**, 200 m to 1.25 km from you, with street fights, suspicious people, and hit and run.\n- **Police motorcycles**, with a rider's uniform and motorcycle backup.\n- **MDC on the car's laptop.** Look up the driver a"
+      }
     }
   ]
 }

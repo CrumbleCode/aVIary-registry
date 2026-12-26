@@ -1,0 +1,63 @@
+{
+  "schema": 1,
+  "id": "perfect-aim",
+  "name": "Perfect Aim",
+  "author": "garuspl",
+  "homepage": "https://github.com/garuspl/gta6-perfect-aim",
+  "license": "None given",
+  "kind": "mod",
+  "category": [
+    "gameplay"
+  ],
+  "summary": {
+    "en": "Every bullet lands on the dot: no spread, for you only.",
+    "nl": "Elke kogel raakt de stip: geen spreiding, alleen voor jou."
+  },
+  "description": {
+    "en": "Takes the random spread out of your guns, aiming or firing from the hip, and turns the crosshair into a clean dot. Enemies keep their normal aim.",
+    "nl": "Haalt de willekeurige spreiding uit je wapens, gericht of vanuit de heup, en maakt van het vizier een strakke stip. Vijanden mikken zoals altijd."
+  },
+  "how_to_use": {
+    "en": "On from the start. Switch the aim and the dot in the VISE menu under Extensions & Custom Menus, Perfect Aim.",
+    "nl": "Staat meteen aan. Zet het mikken en de stip aan of uit in het VISE-menu bij Extensions & Custom Menus, Perfect Aim."
+  },
+  "images": [
+    "https://raw.githubusercontent.com/garuspl/gta6-perfect-aim/main/docs/banner.png"
+  ],
+  "claims": {
+    "files": [],
+    "hotkeys": []
+  },
+  "requires": [
+    {
+      "id": "vise",
+      "min": "0.5.0"
+    }
+  ],
+  "conflicts": [],
+  "versions": [
+    {
+      "version": "1.1.0",
+      "released": "2026-12-24",
+      "asset": {
+        "url": "https://github.com/garuspl/gta6-perfect-aim/releases/download/v1.1.0/PerfectAim-v1.1.0.zip",
+        "sha256": "8cf0000d99a64adcc5f0d5b5dd2a1f9df518ece3c564fcd7f31e29799d5ec086",
+        "size": 92755
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "plugins/PerfectAim.asi",
+          "to": "{exe}/plugins/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "- Perfect aim, the dot crosshair and the status badge are now switched in the VISE menu: Extensions & Custom Menus > Perfect Aim. Choices are saved in PerfectAim.ini.\n- The F11, Ctrl+F11 and Alt+F11 hotkeys are gone.\n- The Luau script is no longer needed. If you are updating, delete perfect_aim.luau from VISE's scripts folder. Your old choices aren't carried over.\n- Built with the VISE 0.9.10 SDK. Works with VISE 0.5.0 and newer, and needs its menu (vise-menu.asi).\n- Requires GTA VI build 1.0.2.1."
+      }
+    }
+  ]
+}

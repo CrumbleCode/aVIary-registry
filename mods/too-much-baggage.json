@@ -113,6 +113,28 @@
       "changelog": {
         "en": "- Fixed **Stash Bags** missing from the wardrobe when Leonida Outfitters is installed.\n- If **Stash Bags** still can't be added, `StashBag.log` now says why.\n\n**To update from 2.0, 2.0.1 or 2.0.2:** Close the game and replace `StashBag.dll`. Keep `StashBag.ini`, which holds your saved choices. If you use Glove Compartment with Leonida Outfitters, update it to 2.0.3 too. Coming from 1.9.7 or older? Follow the steps under v2.0.\n\n**Tested on:** I tested 2.0.3 with Leonida Outfitters 2.1.0: its Wardrobe Studio version on Vodka 0.9.0 and its Immersive version on larp-more-better 0.8.1. LarpCity v1.4-rc.2 was last tested with 2.0.2. The Immersive + Pause Menu version of Leonida Outfitters hasn't b"
       }
+    },
+    {
+      "version": "2.1",
+      "released": "2026-12-26",
+      "asset": {
+        "url": "https://github.com/sjackp/Too-Much-Baggage/releases/download/v2.1/Too-Much-Baggage-v2.1.zip",
+        "sha256": "e29e927b6b82d3b8aeaa5a79e33c2fcc04eb3d60f28e42760410edeb74e6031d",
+        "size": 174515
+      },
+      "builds": {},
+      "install": [
+        {
+          "from": "StashBag.dll",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [
+        "{mods}/StashBag.ini"
+      ],
+      "changelog": {
+        "en": "- Stash bag tiles now show each bag's real colors.\n- The camo, monogram, floral and leopard bags show their actual print.\n- Every bag now has a style name, such as Floral or Black & Gray.\n\n**To update from any 2.0 version:** Close the game and replace `StashBag.dll`. Keep `StashBag.ini`, which holds your saved choices. If you use Glove Compartment, update it to 2.1 too. Coming from 1.9.7 or older? Follow the steps under v2.0.\n"
+      }
     }
   ]
 }

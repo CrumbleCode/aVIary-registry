@@ -55,6 +55,28 @@
       "changelog": {
         "en": "**Vice-Versa 1.0**: the first release. Your real Android phone inside the game, and the game's phone inside your real Android phone.\r\n\r\nBased on [vice-real-phone](https://github.com/bwcon/vice-real-phone) by **bwcon**. Thank you, bwcon!\r\n\r\n### Features\r\n- Notifications of your real Android phone in the game\r\n- See and use your real phone in the game\r\n- **NEW:** see and use the game's phone on your real Android phone\r\n- **NEW:** get the game's calls and notifications on your real Android phone\r\n- No ReShade required: one DLL loaded by the game runner\r\n- In-game menu (F11) to link your phone: QR code, pairing code or USB\r\n- No complicated connections, no firewall ports: everything goes through adb\r\n\r\n### Install\r\n1. Download `Vice-Versa-v1.0.zip` below.\r\n2. Copy its `mods` folder into your game runner's folder (`mods\\Vice-Versa.dll` and `mods\\Vice-Versa\\`).\r\n3. Start the game and press **F11** to link your phone. Vice-Versa installs its app on your phone by itself.\r\n\r\nNeeds Android 11 or later. See the [README](https://github.com/elmariolo/vice-versa#readme) for the details.\r\n\r\nLicensed under GPL-3.0.\r\n"
       }
+    },
+    {
+      "version": "1.1",
+      "released": "2026-12-25",
+      "asset": {
+        "url": "https://github.com/elmariolo/vice-versa/releases/download/v1.1/Vice-Versa-v1.1.zip",
+        "sha256": "36cb7cbef0a954dc903d1acfb67b2e880dfc506697d271e43f0d753053862047",
+        "size": 2334887
+      },
+      "builds": {},
+      "install": [
+        {
+          "from": "mods/**",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [
+        "{mods}/Vice-Versa/Vice-Versa.ini"
+      ],
+      "changelog": {
+        "en": "Vice-Versa 1.1: works with more launchers, and with VISE.\r\n\r\nBased on [vice-real-phone](https://github.com/bwcon/vice-real-phone) by bwcon.\r\n\r\nWhat's new\r\nWorks with larp-more-better, with or without VISE (tested), besides Vodka.\r\nWorks together with VISE: Vice-Versa finds the game and puts its phone hooks on top of VISE's, so both work.\r\nThe mouse key is now Home (it was Insert, which VISE uses too).\r\nThe game's phone screen is found even when the launcher makes the game's graphics before Vice-Versa loads.\r\nUpdate from 1.0\r\nDownload Vice-Versa-v1.1.zip below.\r\nReplace mods\\Vice-Versa.dll with the new one.\r\nIn mods\\Vice-Versa\\Vice-Versa.ini, change Mouse=Insert to Mouse=Home, or delete the f"
+      }
     }
   ]
 }

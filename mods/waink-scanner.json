@@ -64,6 +64,32 @@
       "changelog": {
         "en": "﻿## What's New in v1.1.0\n\n- **Scooter Bros phone app stats panel:** Displays the native bottom-right vehicle stats panel and green/red comparison against your last active vehicle while browsing your garage or ordering delivery (`R3` / `C` flips between performance stats and vehicle specs: type, era, seats, storage, and specialist profile). Automatically hides on empty slots, Pause Menu, and Photo Mode, and stays stable across language and save reloads.\n- **Automatic Vehicle Type caching:** Automatically captures and caches the exact vehicle class **Type** (SUV, Pickup, Muscle, Lowrider, etc.)…"
       }
+    },
+    {
+      "version": "1.0.0",
+      "released": "2026-12-23",
+      "asset": {
+        "url": "https://github.com/Says24/WainkScanner/releases/download/v1.0.0/WainkScanner-v1.0.0.zip",
+        "sha256": "640af1f8aec5c820ae4d97fe0694882537944cb0d838b1ce8b2193e0d8e9439a",
+        "size": 150631
+      },
+      "builds": {
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "plugins/WainkScanner.asi",
+          "to": "{exe}/plugins/"
+        },
+        {
+          "from": "scripts/**",
+          "to": "{exe}/scripts/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "## Highlights\n\n- **Instant WAiNK vehicle stats:** Unlocks all 3 native stat pages (`R3`) and the nitrous/boost indicator immediately on scan - no need to sit in the vehicle first. *Whip It Good* discovery progression stays intact.\n- **Comparison against your last active vehicle** (stat bars and bottom ratings).\n- **Use WAiNK inside vehicles:** Unlocks the WAiNK app icon in the phone while seated and adds a quick `D-Pad Up + RB` trigger.\n- **Pay 'n' Spray \"Stored Vehicles\" tab:** Shows stats for the highlighted stored vehicle instead of only the car you drove in.\n\n## Requirements\n\n- **Grand Theft Auto VI** - build `1.0.2.1` (Offline Story Mode)\n- **VISE (VI Script Extender)** - `v0.9.7` or ne"
+      }
     }
   ]
 }

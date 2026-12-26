@@ -1,0 +1,65 @@
+{
+  "schema": 1,
+  "id": "shrike",
+  "name": "Shrike",
+  "author": "chencu5958",
+  "homepage": "https://github.com/chencu5958/Shrike",
+  "license": "GPL-3.0",
+  "kind": "mod",
+  "category": [
+    "gameplay"
+  ],
+  "summary": {
+    "en": "Call 911, and police, fire or an ambulance come and deal with it.",
+    "nl": "Bel 911, en politie, brandweer of een ambulance komt het oplossen."
+  },
+  "description": {
+    "en": "A 911 app and contact on your phone. The units that come fit what is going on, from one patrol car to SWAT, and leave when it is over. A rebuilt version of Help Me!: use only one of the two.",
+    "nl": "Een 911-app en -contact op je telefoon. De eenheden passen bij wat er gebeurt, van één patrouillewagen tot SWAT, en vertrekken als het voorbij is. Een vernieuwde versie van Help Me!: gebruik er maar één van de twee."
+  },
+  "how_to_use": {
+    "en": "Open the 911 app or call 911 on the in-game phone and choose police, fire or ambulance. Settings are in the Shrike app.",
+    "nl": "Open de 911-app of bel 911 op de telefoon in het spel en kies politie, brandweer of ambulance. Instellingen staan in de Shrike-app."
+  },
+  "images": [
+    "https://raw.githubusercontent.com/chencu5958/Shrike/main/packages/shrike/assets/bg-shrike.jpg"
+  ],
+  "claims": {
+    "files": [],
+    "hotkeys": []
+  },
+  "requires": [
+    {
+      "id": "vise",
+      "min": "1.0.0"
+    }
+  ],
+  "conflicts": [
+    "helpme"
+  ],
+  "versions": [
+    {
+      "version": "2.2.0",
+      "released": "2026-12-25",
+      "asset": {
+        "url": "https://github.com/chencu5958/Shrike/releases/download/v2.2.0/Shrike-2.2.0.zip",
+        "sha256": "c27927033fb02606de81449d19b2281d7ae25b1aa941d9f568903954a7d0d858",
+        "size": 300716
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "packages/shrike/**",
+          "to": "{exe}/packages/shrike/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "# Shrike v2.2.0\r\n\r\nRelease 2.2.0 of **Shrike**, an independent fork of https://github.com/keiranross/HelpMe. Bystander-reported bad crashes and carjackings now identify a suspect and officers move in to arrest them, a Crash exempt switch keeps reckless driving from bringing the police to you, and the Settings page is paged. Builds on 2.1.0's per-scene incidents, response director, Coast Guard boats (BETA), suspect pursuit and reworked wanted handling.\r\n\r\n## Highlights\r\n\r\n- **Bystander suspect arrest** — for a bad crash reported by a passer-by, the other driver is named as the suspect when…"
+      }
+    }
+  ]
+}

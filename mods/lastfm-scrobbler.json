@@ -101,6 +101,23 @@
         }
       ],
       "keep_on_update": []
+    },
+    {
+      "version": "1.3.1",
+      "released": "2026-12-26",
+      "asset": {
+        "url": "https://github.com/dumpsabfuck/gta6-lastfm/releases/download/v1.3.1/gta6-lastfm.zip",
+        "sha256": "5175042bc8c4c49e4f266d66c9d3e829670a815c01b7923a756e3132ea20d8ad",
+        "size": 881934
+      },
+      "builds": {},
+      "install": [
+        {
+          "from": "packages/**",
+          "to": "{exe}/packages/"
+        }
+      ],
+      "keep_on_update": []
     }
   ]
 }

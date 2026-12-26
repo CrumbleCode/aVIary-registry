@@ -1,0 +1,73 @@
+{
+  "schema": 1,
+  "id": "more-jacked",
+  "name": "More-Jacked",
+  "author": "1FalseMemory",
+  "homepage": "https://github.com/1FalseMemory/More-Jacked",
+  "license": "GPL-3.0",
+  "kind": "mod",
+  "category": [
+    "characters"
+  ],
+  "summary": {
+    "en": "Strength levels 5 to 10 for Jason and Lucia, and a boombox to carry.",
+    "nl": "Krachtniveaus 5 tot 10 voor Jason en Lucia, en een boombox om te dragen."
+  },
+  "description": {
+    "en": "Makes your character bigger than the game allows, and lets you walk around with a speaker that plays a radio station. You compare and adjust everything in one panel.",
+    "nl": "Maakt je personage groter dan het spel toelaat, en laat je rondlopen met een speaker die een radiozender speelt. Je vergelijkt en regelt alles in één paneel."
+  },
+  "how_to_use": {
+    "en": "Press F8 for the panel. Left and right change a line, hold Space to compare with your normal body.",
+    "nl": "Druk op F8 voor het paneel. Links en rechts passen een regel aan; hou spatie ingedrukt om te vergelijken met je gewone lichaam."
+  },
+  "images": [
+    "https://raw.githubusercontent.com/1FalseMemory/More-Jacked/main/docs/media/hero.jpg"
+  ],
+  "claims": {
+    "files": [],
+    "hotkeys": [
+      "F8"
+    ]
+  },
+  "requires": [
+    {
+      "id": "vise",
+      "min": "0.9.5"
+    }
+  ],
+  "conflicts": [],
+  "versions": [
+    {
+      "version": "1.0.0",
+      "released": "2026-12-23",
+      "asset": {
+        "url": "https://github.com/1FalseMemory/More-Jacked/releases/download/v1.0.0/More-Jacked-1.0.0.zip",
+        "sha256": "001a3416a06469abc84df0fe40798730854d533cc9bb469fe2c8e1bb6dda6b64",
+        "size": 140504
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "More-Jacked-1.0.0/plugins/jacked.asi",
+          "to": "{exe}/plugins/"
+        },
+        {
+          "from": "More-Jacked-1.0.0/scripts/jacked.luau",
+          "to": "{exe}/scripts/"
+        },
+        {
+          "from": "More-Jacked-1.0.0/mods/stream/addon/jacked_arm.zcd",
+          "to": "{exe}/mods/stream/addon/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "![More-Jacked](https://raw.githubusercontent.com/1FalseMemory/More-Jacked/main/docs/logo.jpg)\r\n\r\nThe game says strength stops at level 4. Jason and Lucia disagree.\r\n\r\n- **Six more strength levels**, 5 to 10, earned in the gym. Jason and Lucia train separately and both keep their gains.\r\n- **A boombox to carry**, or a Party Tube, on the shoulder or under the arm. It plays the game's radio and you pick the station.\r\n- **No patience?** Press **F8**, then **8**, and pick any level.\r\n\r\n[Watch More-Jacked: The Movie](https://youtu.be/DFXdt6Gj7-U)\r\n\r\n### Installation\r\n1. Close the game. Download…"
+      }
+    }
+  ]
+}

@@ -1,0 +1,74 @@
+{
+  "schema": 1,
+  "id": "fluid-smoke-dynamics",
+  "name": "Fluid Smoke Dynamics",
+  "author": "itdoesntmatterwhoiam",
+  "homepage": "https://github.com/itdoesntmatterwhoiam/fluid-smoke-dynamics",
+  "license": "None given",
+  "kind": "mod",
+  "category": [
+    "vehicles"
+  ],
+  "summary": {
+    "en": "Tire smoke and dust as a real 3D cloud, lit by headlights and neon.",
+    "nl": "Bandenrook en stof als een echte 3D-wolk, verlicht door koplampen en neon."
+  },
+  "description": {
+    "en": "Smoke rolls off skidding tires, hits walls, fills garages and casts shadows, and wheels throw up dust on dirt. Needs an NVIDIA RTX card with DLSS and Ray Reconstruction on. Based on Volumetric Drift Smoke: use only one of the two.",
+    "nl": "Rook rolt van slippende banden, botst tegen muren, vult garages en geeft schaduw, en op zand gooien de wielen stof op. Vraagt een NVIDIA RTX-kaart met DLSS en Ray Reconstruction aan. Gebaseerd op Volumetric Drift Smoke: gebruik er maar één van de twee."
+  },
+  "how_to_use": {
+    "en": "Drift or do a burnout. The 138 settings, with presets for slower cards, are in the VISE menu.",
+    "nl": "Drift of doe een burn-out. De 138 instellingen, met presets voor tragere kaarten, staan in het VISE-menu."
+  },
+  "images": [
+    "https://raw.githubusercontent.com/itdoesntmatterwhoiam/fluid-smoke-dynamics/main/docs/photos.jpg",
+    "https://raw.githubusercontent.com/itdoesntmatterwhoiam/fluid-smoke-dynamics/main/docs/video.jpg"
+  ],
+  "claims": {
+    "files": [],
+    "hotkeys": []
+  },
+  "requires": [
+    {
+      "id": "vise"
+    }
+  ],
+  "conflicts": [
+    "volumetric-drift-smoke"
+  ],
+  "versions": [
+    {
+      "version": "4.1.3",
+      "released": "2026-12-25",
+      "asset": {
+        "url": "https://github.com/itdoesntmatterwhoiam/fluid-smoke-dynamics/releases/download/v4.1.3/Fluid_Smoke_Dynamics_4.1.3_files_only.zip",
+        "sha256": "c3998e31022ee5cdbe476572eb5091547df06836aaec6336f82054ab42d278a0",
+        "size": 1115465
+      },
+      "builds": {
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "Fluid Smoke Dynamics.asi",
+          "to": "{exe}/plugins/"
+        },
+        {
+          "from": "Fluid Smoke Dynamics Menu.asi",
+          "to": "{exe}/plugins/"
+        },
+        {
+          "from": "Fluid Smoke Dynamics.ini",
+          "to": "{exe}/plugins/"
+        }
+      ],
+      "keep_on_update": [
+        "{exe}/plugins/Fluid Smoke Dynamics.ini"
+      ],
+      "changelog": {
+        "en": "**Built on and for Vodka.** Smoke and dust that behave like the real thing, based on Volumetric Drift Smoke 2.3 by robin00795, with new lighting, ground and weather effects, and a full settings menu in English.\r\n\r\n**What this mod adds**\r\n- Light that shines into the smoke: sun, sky, headlights, flashlights and neon underglow, each in its own color\r\n- Real shadows from the smoke on the road, walls and cars\r\n- Smoke from the tires that really skid, front or rear, once they are hot\r\n- Up to 16 other cars that smoke too, and bikes, trucks and trailers\r\n- Dust from dirt, sand and gravel in the…"
+      }
+    }
+  ]
+}

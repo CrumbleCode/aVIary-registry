@@ -1,0 +1,68 @@
+{
+  "schema": 1,
+  "id": "divine",
+  "name": "DiVIne",
+  "author": "balukaa00",
+  "homepage": "https://github.com/balukaa00/DiVIne",
+  "license": "MIT",
+  "kind": "mod",
+  "category": [
+    "menus"
+  ],
+  "summary": {
+    "en": "A trainer in one file, with search, bullet time and rewind.",
+    "nl": "Een trainer in één bestand, met zoeken, bullet time en terugspoelen."
+  },
+  "description": {
+    "en": "Vehicles, people, weapons, money, clothes and more, with favourites and your own hotkeys. Works on its own and does not go together with ViceHook. Money and mission changes end up in your save: copy it first.",
+    "nl": "Voertuigen, mensen, wapens, geld, kleren en meer, met favorieten en eigen sneltoetsen. Werkt op zichzelf en gaat niet samen met ViceHook. Veranderingen aan geld en missies komen in je save: kopieer die eerst."
+  },
+  "how_to_use": {
+    "en": "Press F3 or Insert (controller: D-pad left + R1). Tab searches everything, hold Z for bullet time and U to rewind.",
+    "nl": "Druk op F3 of Insert (controller: D-pad links + R1). Tab zoekt in alles; hou Z ingedrukt voor bullet time en U om terug te spoelen."
+  },
+  "images": [
+    "https://raw.githubusercontent.com/balukaa00/DiVIne/main/docs/banner.png",
+    "https://raw.githubusercontent.com/balukaa00/DiVIne/main/docs/guns.png",
+    "https://raw.githubusercontent.com/balukaa00/DiVIne/main/docs/paint.png",
+    "https://raw.githubusercontent.com/balukaa00/DiVIne/main/docs/controller.png"
+  ],
+  "claims": {
+    "files": [],
+    "hotkeys": [
+      "F3",
+      "Insert",
+      "F4",
+      "Z",
+      "U"
+    ]
+  },
+  "requires": [],
+  "conflicts": [
+    "vicehook"
+  ],
+  "versions": [
+    {
+      "version": "2.3",
+      "released": "2026-12-24",
+      "asset": {
+        "url": "https://github.com/balukaa00/DiVIne/releases/download/v2.3/DiVIne.asi",
+        "sha256": "eab28d2c0e263815213e1bfb908a296fcede8c4829831cbd396b76b1de7de3a5",
+        "size": 4439552
+      },
+      "builds": {
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "DiVIne.asi",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "**New in 2.3**\n\n- **Items** (Player > Items): 1,627 cards, treasures, magazines, snacks, tools and more, straight into your pockets.\n- **Collectables on the map** (Teleport): the nearest things you haven't found yet, out of 3,139 spots in 34 kinds.\n- **Themes** (Settings > Theme): 14 themes, or make and save your own.\n\n**Install:** put `DiVIne.asi` in the `mods` folder beside `vodka.exe`, replacing the old one. Your settings, favourites and saved things stay.\n\nFor game version **1.0.2.1**, story mode only. The automated tests pass, but the new features haven't been confirmed in the game yet.…"
+      }
+    }
+  ]
+}

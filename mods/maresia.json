@@ -34,7 +34,7 @@
   "requires": [
     {
       "id": "vicehook",
-      "min": "0.28.1"
+      "min": "0.31.0"
     }
   ],
   "conflicts": [],

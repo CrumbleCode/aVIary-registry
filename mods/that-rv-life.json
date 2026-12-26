@@ -1,0 +1,73 @@
+{
+  "schema": 1,
+  "id": "that-rv-life",
+  "name": "That RV Life",
+  "author": "ItsOutlawzs",
+  "homepage": "https://github.com/ItsOutlawzs/That-RV-Life",
+  "license": "MIT",
+  "kind": "mod",
+  "category": [
+    "gameplay",
+    "vehicles"
+  ],
+  "summary": {
+    "en": "Buy an RV, furnish it and live in it.",
+    "nl": "Koop een camper, richt hem in en woon erin."
+  },
+  "description": {
+    "en": "Buy an RV at Lakeland RV Sales, paint it and fill it with more than 400 pieces of furniture. It has a bed, a fridge and a wardrobe, and you can park it anywhere.",
+    "nl": "Koop een camper bij Lakeland RV Sales, spuit hem over en zet er meer dan 400 meubels in. Hij heeft een bed, koelkast en kleerkast, en je parkeert hem waar je wil."
+  },
+  "how_to_use": {
+    "en": "Restart the game once after installing. Then go to Lakeland RV Sales on the map and use the prompt at the front door.",
+    "nl": "Herstart het spel één keer na de installatie. Ga dan naar Lakeland RV Sales op de kaart en gebruik de knop bij de voordeur."
+  },
+  "images": [
+    "https://raw.githubusercontent.com/ItsOutlawzs/That-RV-Life/main/docs/banner.png",
+    "https://raw.githubusercontent.com/ItsOutlawzs/That-RV-Life/main/docs/screenshots/01-showroom.jpg",
+    "https://raw.githubusercontent.com/ItsOutlawzs/That-RV-Life/main/docs/screenshots/03-decorator.jpg",
+    "https://raw.githubusercontent.com/ItsOutlawzs/That-RV-Life/main/docs/screenshots/05-sleep.jpg"
+  ],
+  "claims": {
+    "files": [],
+    "hotkeys": []
+  },
+  "requires": [
+    {
+      "id": "vicehook",
+      "min": "0.16.0"
+    }
+  ],
+  "conflicts": [],
+  "versions": [
+    {
+      "version": "0.9.0",
+      "released": "2026-12-21",
+      "asset": {
+        "url": "https://github.com/ItsOutlawzs/That-RV-Life/releases/download/v0.9.0/That-RV-Life-v0.9.0.zip",
+        "sha256": "e6b9ddae8bc7ab6551d697cd3735fd49d8f2af8d0d8c2808cf452d406f76fce7",
+        "size": 2425749
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "That-RV-Life-v0.9.0/mods/RVSafehouseMoney.asi",
+          "to": "{mods}/"
+        },
+        {
+          "from": "That-RV-Life-v0.9.0/mods/scripts/**",
+          "to": "{mods}/scripts/"
+        }
+      ],
+      "keep_on_update": [
+        "{mods}/scripts/rv-safehouse/rv_defaults.json"
+      ],
+      "changelog": {
+        "en": "That RV Life v0.9.0\r\n\r\nBuy an RV, paint it, furnish it, sleep and eat in it. Offline single-player GTA VI (build 1.0.2.1). Needs ViceHook 0.16.0+ with ViceLua (ViceMenu optional).\r\n\r\nHighlights\r\n\r\nLakeland RV Sales: two RVs, a 3D showroom, a garage, 75% sell-back\r\nPaint your RV in a 3D view, saved per model\r\n400+ furniture items with live placement and a free camera\r\nSleep until dawn, morning, noon or night; fridge food; a 9-slot wardrobe; sit anywhere; a bike rack\r\nFull keyboard and controller support\r\n\r\nInstall: download That-RV-Life-v0.9.0.zip, copy its mods folder over your game's mods…"
+      }
+    }
+  ]
+}

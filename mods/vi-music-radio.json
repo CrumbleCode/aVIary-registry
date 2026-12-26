@@ -1,0 +1,69 @@
+{
+  "schema": 1,
+  "id": "vi-music-radio",
+  "name": "GTA VI Music Radio",
+  "author": "Minami0721",
+  "homepage": "https://github.com/Minami0721/GTA-VI-Music-Radio",
+  "license": "MIT",
+  "kind": "mod",
+  "category": [
+    "music"
+  ],
+  "summary": {
+    "en": "QQ Music, NetEase Cloud Music and Spotify as radio stations.",
+    "nl": "QQ Music, NetEase Cloud Music en Spotify als radiozenders."
+  },
+  "description": {
+    "en": "Plays what the music app on your PC plays, on a station with its own logo and the title of the song. Needs Windows 11.",
+    "nl": "Speelt wat de muziekapp op je pc speelt, op een zender met eigen logo en de titel van het nummer. Vraagt Windows 11."
+  },
+  "how_to_use": {
+    "en": "Start your music app, then pick its station on the radio wheel. Ctrl+F7, F8 and F9 are previous, next and pause.",
+    "nl": "Start je muziekapp en kies de zender op het radiowiel. Ctrl+F7, F8 en F9 zijn vorige, volgende en pauze."
+  },
+  "images": [
+    "https://raw.githubusercontent.com/Minami0721/GTA-VI-Music-Radio/main/docs/images/banner.png",
+    "https://raw.githubusercontent.com/Minami0721/GTA-VI-Music-Radio/main/docs/images/netease-music-radio.png"
+  ],
+  "claims": {
+    "files": [],
+    "hotkeys": [
+      "Ctrl+F7",
+      "Ctrl+F8",
+      "Ctrl+F9"
+    ]
+  },
+  "requires": [],
+  "conflicts": [],
+  "versions": [
+    {
+      "version": "0.1.0",
+      "released": "2026-12-13",
+      "asset": {
+        "url": "https://github.com/Minami0721/GTA-VI-Music-Radio/releases/download/v0.1.0/GTA-VI-Music-Radio-Windows.zip",
+        "sha256": "f7dfe8bf7e4cd0c8bb4ed92668fb7af340a77ada2ea82fbcabcc6d48c4163695",
+        "size": 539446
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "vi_radio.asi",
+          "to": "{mods}/"
+        },
+        {
+          "from": "vi_radio.toml",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [
+        "{mods}/vi_radio.toml"
+      ],
+      "changelog": {
+        "en": "## 简体中文\n\n首次公开发布 QQ 音乐与网易云音乐适配版。支持单电台和双电台、独立的台名与应用图标、可改键的键盘与手柄控制，以及日文假名转写。\n\n下载 **GTA-VI-Music-Radio-Windows.zip**，关闭游戏后把 `vi_radio.asi` 和 `vi_radio.toml` 放进 ASI 加载目录。升级时保留自己的配置文件。需要 Windows 11、Xbox Series 游戏构建 1.0.2.1 和兼容的 ASI 加载器。\n\n## English\n\nFirst public release of the QQ Music and NetEase Cloud Music adaptation. It includes single- or dual-station mode, separate station labels and app icons, configurable keyboard and controller playback shortcuts, and a romaji fallback for Japanese kana.\n\nDownload **GTA-VI-Music-Radio-Windows.zip** and install `vi_radio.asi` and `vi_radio.toml` in your ASI…"
+      }
+    }
+  ]
+}

@@ -81,6 +81,28 @@
       "changelog": {
         "en": "Extract the zip into the folder with `vodka.exe` (other runners: the one with `vise_core.dll`). Needs GTA VI build 1.0.2.1 and [VISE 0.9.7 or newer](https://github.com/letilav0/VISE/releases/latest). Full steps are in the [README](https://github.com/clock-worked/better-atms#install).\n\n**Updating from 1.0.0:** remove the old files first, see [Install](https://github.com/clock-worked/better-atms#install).\n\n## What's new\n- The camera is in the right place from your first visit\n- The Deposit page tells you when your account is full, you have no cash, or your account can't be read\n- Easier install: the whole mod is now one folder, `packages/atm_mod`\n\n## Known issue\n- After about 8 seconds at the "
       }
+    },
+    {
+      "version": "1.1.1",
+      "released": "2026-12-26",
+      "asset": {
+        "url": "https://github.com/clock-worked/better-atms/releases/download/v1.1.1/Better-ATMs-1.1.1.zip",
+        "sha256": "561f6a13486516b8fe35d1ebfed2d6dafb121544388b217b14fcc1826729dad4",
+        "size": 143435
+      },
+      "builds": {
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "packages/atm_mod/**",
+          "to": "{exe}/packages/atm_mod/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "Extract the zip into the folder with your launcher's `.exe` (VODKA: the folder with `vodka.exe`; LMB: the `bin` folder). Needs GTA VI build 1.0.2.1 and [VISE 0.9.7 or newer](https://github.com/letilav0/VISE/releases/latest). Full steps are in the [README](https://github.com/clock-worked/better-atms#install).\n\n**Updating from 1.0.1 or newer:** close the game, delete `packages/atm_mod`, then extract the new version.\n**Updating from 1.0.0:** remove the old files first, see [Install](https://github.com/clock-worked/better-atms#install).\n\n## Fixed in 1.1.1\n- One press of a button no longer counts twice. Left on the Deposit page could move two steps.\n\n## New in 1.1.0\n- Knows 15 kinds of ATM from t"
+      }
     }
   ]
 }

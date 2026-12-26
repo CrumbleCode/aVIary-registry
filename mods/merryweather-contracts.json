@@ -1,0 +1,67 @@
+{
+  "schema": 1,
+  "id": "merryweather-contracts",
+  "name": "Merryweather Contracts",
+  "author": "Dingus",
+  "homepage": "https://git.gtahub.st/Dingus/MerryweatherContractsBeta",
+  "license": "None given",
+  "kind": "mod",
+  "category": [
+    "gameplay"
+  ],
+  "summary": {
+    "en": "Work for Merryweather: clear outposts, recover cases and free hostages.",
+    "nl": "Werk voor Merryweather: ruim buitenposten op, haal koffers terug en bevrijd gijzelaars."
+  },
+  "description": {
+    "en": "Choose contracts in a phone app, for more money as you get richer, and level up for new kinds of work and perks. Early test version.",
+    "nl": "Kies opdrachten in een app op je telefoon, voor meer geld naarmate je rijker wordt, en stijg in level voor nieuw werk en voordelen. Vroege testversie."
+  },
+  "how_to_use": {
+    "en": "Open the Merryweather app on the in-game phone and pick a contract. F8 stops a mission.",
+    "nl": "Open de Merryweather-app op de telefoon in het spel en kies een opdracht. F8 stopt een missie."
+  },
+  "images": [],
+  "claims": {
+    "files": [],
+    "hotkeys": [
+      "F6",
+      "F7",
+      "F8"
+    ]
+  },
+  "requires": [
+    {
+      "id": "vise",
+      "min": "0.9.5"
+    }
+  ],
+  "conflicts": [],
+  "versions": [
+    {
+      "version": "0.1.1-alpha",
+      "released": "2026-12-22",
+      "asset": {
+        "url": "https://git.gtahub.st/Dingus/MerryweatherContractsBeta/releases/download/Merryweather-Contracts-v0.1.1/Merryweather-Contracts-v0.1.1-alpha.zip",
+        "sha256": "115cf6ad3b173255e4766626b1933b321c671dc3aa395bca2b7e34d18766b4f1",
+        "size": 297908
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "scripts/**",
+          "to": "{exe}/scripts/"
+        }
+      ],
+      "keep_on_update": [
+        "{exe}/scripts/.data/mw_dev.json"
+      ],
+      "changelog": {
+        "en": "I am stupid and forgot to make player no wanted during missions fixing it now\r\nAlso bodies disappear on mission end\r\nthey are fixed now"
+      }
+    }
+  ]
+}

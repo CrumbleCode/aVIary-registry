@@ -219,6 +219,29 @@
       "changelog": {
         "en": "## Local-Interactive 5.1.0\n\n**Your own buttons, marking right on the game's map, and a download of almost half the size.**\n\n### Your own keys and buttons\n\n![Your own keys and buttons](https://raw.githubusercontent.com/Kindeeer/Local-Interactive/v5.1.0/assets/gallery-19-keybinds.png)\n\n- **Settings → Keybinds** has a page for the keyboard and mouse and one for the controller. It sees by itself whether yours is an Xbox or a PlayStation one.\n- **Sorted by where they work**: menu and lists, the map in the menu, the map in the game, on-screen typing. One button can do different things in different…"
       }
+    },
+    {
+      "version": "5.1.1",
+      "released": "2026-12-25",
+      "asset": {
+        "url": "https://github.com/Kindeeer/Local-Interactive/releases/download/v5.1.1/local-interactive-5.1.1.zip",
+        "sha256": "167f0ed88bfd9b9b80768a7e0eefbe66080d64e4ec25a3ad4dbcb3dc5f834d0b",
+        "size": 24535741
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "mods/**",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "## Local-Interactive 5.1.1\n\n**A small update: sort places by distance, better photos and more descriptions.**\n\n![Vehicles sorted by distance](https://raw.githubusercontent.com/Kindeeer/Local-Interactive/v5.1.1/assets/gallery-21-sort.png)\n\n- **Sort places by name or by distance**: open a line of the checklist (collectibles, vehicles, weapons, robberies, races and more) and choose the order of its places. With *Distance* the nearest one is first, and every row says how far it is. Thank you for the idea in the issues!\n- **New photos** for ten places, animals and vehicles, most of them in place of ones that were wrong or hard to read. They are inside the mod, so there is no new photo pack to dow"
+      }
     }
   ]
 }

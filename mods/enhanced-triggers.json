@@ -145,6 +145,28 @@
       "changelog": {
         "en": "## New\r\n\r\n## Changed\r\n\r\n- **Every weapon follows the game:** R2 stays free whenever the game says the weapon cannot fire, while it reloads and between shots, as with a shotgun's pump. Fire fast and the resistance is back exactly when the next shot is ready.\r\n- **No ammo:** the small click at the end of R2 comes only when no rounds are left at all, not while you reload. The option is now on or off: its weak setting felt the same. An `EnhancedTriggers.ini` with `weak` keeps the click on.\r\n\r\n## Install\r\n\r\nCopy `EnhancedTriggers.asi` into your mods folder, next to `ViceHook.dll` (VODKA: `%LOCALAPPDATA%\\VODKA\\mods`), and replace the old one. Full instructions are in the README.\r\n\r\nTested in game "
       }
+    },
+    {
+      "version": "0.3.0",
+      "released": "2026-12-26",
+      "asset": {
+        "url": "https://github.com/kGierek/enhanced-triggers/releases/download/0.3.0/EnhancedTriggers-0.3.0.zip",
+        "sha256": "66060899ed44731d3d1a49f9d49265047663bb3769be4e029b6282c2263cf4ca",
+        "size": 1104819
+      },
+      "builds": {
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "EnhancedTriggers.asi",
+          "to": "{exe}/plugins/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "0.3.0\r\n* New: compatibility with mods that change how guns fire, such as Berserk and Selector: R2 shakes at the gun's new fire rate, and stops when a burst or a single shot is over\r\n* New: holding hands: a heartbeat on the light bar (off by default)\r\n* New: haptic feedback over USB, left to your launcher by default. I only added it because it supports snow, and as the base for a separate haptic feedback mod I plan to make later. If you use another haptic feedback mod, leave it at \"launcher's\"\r\n* New: footsteps you can feel, left and right; they crunch in snow and splash in puddles\r\n* New: rain and falling snow on you, on the roof of a car, in an open convertible and on a motorcycle\r\n* New: a"
+      }
     }
   ]
 }

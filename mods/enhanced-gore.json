@@ -14,8 +14,8 @@
     "nl": "Veel zwaarder bloedvergieten: wonden, organen en verloren ledematen. Voor volwassenen."
   },
   "description": {
-    "en": "Very graphic. Bodies dent where they are hit, open up and lose limbs, and pieces stay on the ground. Has its own menu and works beside Kerosene and ViceMenu. Needs the original ViceHook.",
-    "nl": "Heel expliciet. Lichamen deuken in waar ze geraakt worden, gaan open en verliezen ledematen, en stukken blijven op de grond liggen. Heeft een eigen menu en werkt naast Kerosene en ViceMenu. Vraagt de originele ViceHook."
+    "en": "Very graphic. Bodies dent where they are hit, open up and lose limbs, and pieces stay on the ground. Has its own menu and works beside Kerosene and ViceMenu. Works with ViceHook and with VISE.",
+    "nl": "Heel expliciet. Lichamen deuken in waar ze geraakt worden, gaan open en verliezen ledematen, en stukken blijven op de grond liggen. Heeft een eigen menu en werkt naast Kerosene en ViceMenu. Werkt met ViceHook en met VISE."
   },
   "how_to_use": {
     "en": "Press Delete (controller: RB + D-pad down) for the menu. Settings are also in mods\\EnhancedGore.ini.",
@@ -60,6 +60,78 @@
       "keep_on_update": [],
       "changelog": {
         "en": "**Fast cars tear limbs off, and no more stomping with a blade in your hand.**\r\n\r\n- Vehicles take arms and legs off whoever they hit at 60 km/h or more, yours and other people's. The faster, the more. The speed can be changed from 30 to 200 km/h, and there is a switch\r\n- With a knife, a machete, a hammer or another one-handed tool in your hand, you strike whoever lies on the ground instead of stomping on them. There is a switch for this as well\r\n- Stabs into somebody already dead open the belly, too\r\n- Some people never got any wounds, whatever hit them. They get them now\r\n\r\n**Installation:**…"
+      }
+    },
+    {
+      "version": "1.4.1",
+      "released": "2026-12-25",
+      "asset": {
+        "url": "https://github.com/ChuangHoward902/gta6-enhanced-gore/releases/download/v1.4.1/EnhancedGore-1.4.1.zip",
+        "sha256": "a93432e38a2748707e4ba9d9796f1fd686712dab24d402093be5c60c0e883b5a",
+        "size": 468382
+      },
+      "builds": {
+        "larp-more-better": "untested",
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "mods/EnhancedGore.asi",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "**Works on VISE, too.**\r\n\r\n- Tested with [VISE](https://github.com/letilav0/VISE) on LarpMoreBetter: put `EnhancedGore.asi` into the `plugins` folder beside `vise_core.dll`\r\n- On VISE, the sound of limbs coming off can be switched off, and the mod now handles limbs the game takes off by itself, too. 1.4.0 couldn't do either there\r\n- Nothing changes with the original ViceHook: if you use that and have 1.4.0, you don't need this update\r\n\r\n**Installation with ViceHook:** close the game, put `EnhancedGore.asi` into the `mods` folder where `ViceHook.dll` is, start the game and press Delete.\r\n\r\n**Updating?** Replace `EnhancedGore.asi`. Your settings stay. Coming from 1.0, 1.1 or 1.2, install the o"
+      }
+    },
+    {
+      "version": "1.3.1",
+      "released": "2026-12-25",
+      "asset": {
+        "url": "https://github.com/ChuangHoward902/gta6-enhanced-gore/releases/download/v1.3.1/EnhancedGore-1.3.1.zip",
+        "sha256": "5d34eab562603b4e88aa5981b3786dbb9801e9c714970207730433934b2d356a",
+        "size": 457255
+      },
+      "builds": {
+        "larp-more-better": "untested",
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "mods/EnhancedGore.asi",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "**Tested on LarpMoreBetter, and nothing hangs in the air any more.**\r\n\r\n- Tested on LarpMoreBetter 0.8.1. There, the room for up to 1,000 pieces of flesh is now ready at every start\r\n- An arm or a leg on the ground no longer ends up hanging in the air\r\n\r\nLarpMoreBetter writes \"Mod EnhancedGore did not load\" into its log. That is only its first try: ViceHook loads the mod after it.\r\n\r\n**Installation:** close the game, put `EnhancedGore.asi` into the `mods` folder where `ViceHook.dll` is, start the game and press Delete.\r\n\r\n**Updating from 1.3?** Replace `EnhancedGore.asi`. Your settings stay.\r\n\r\n**Coming from 1.0, 1.1 or 1.2?** Those came with a changed Kerosene and a changed ViceHook. Instal"
+      }
+    },
+    {
+      "version": "1.3.0",
+      "released": "2026-12-25",
+      "asset": {
+        "url": "https://github.com/ChuangHoward902/gta6-enhanced-gore/releases/download/v1.3.0/EnhancedGore-1.3.0.zip",
+        "sha256": "13490d832ff6358c1e2834bf86e83f887c02d47ccade4e2248da099f245d5c59",
+        "size": 453954
+      },
+      "builds": {
+        "larp-more-better": "untested",
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "mods/EnhancedGore.asi",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "**One small file now, with a menu of its own.** `EnhancedGore.asi` needs nothing but the original ViceHook and replaces no other mod. It works on LARP, too.\r\n\r\n- One plugin file: Kerosene and ViceHook stay as their authors made them\r\n- A menu of its own: press **Delete** (controller: RB + D-pad Down). No other menu mod is needed\r\n- Works on LARP, too (tested with 1.3.1 for AMD)\r\n- It no longer matters how late the plugin is loaded: \"Restart the game: bodies open then\" is gone\r\n- Heads on the ground no longer blink, look around or talk\r\n- The settings are also in Kerosene (Addons), in ViceMenu (Plugins) and in `EnhancedGore.ini`, whichever you have\r\n- Texts in Traditional Chinese\r\n- A new lic"
       }
     }
   ]

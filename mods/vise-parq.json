@@ -221,6 +221,37 @@
       "changelog": {
         "en": "**Parq 0.3.5-alpha: your bays count as garages for everyone, and the route is the game's own waypoint.**\n\n> [!CAUTION]\n> **Back up your saves before you install this alpha.** Parq changes game behaviour that ends up in your story save: `vise-parq-garage` adds **16 garages of its own** with **20 car slots each**, and the game saves your cars in them.\n\n## What's new\n\n- **Garages for everyone** ([#1](https://github.com/bagelshootingvertigo/vise-parq/issues/1)). `vise-parq-garage` 0.3.1 no longer needs the game's item tables to have exactly the size of the game it was made on. That size differs between players (the add-ons the game is given). On any other size the plugin used to turn itself off,"
       }
+    },
+    {
+      "version": "0.4.4-alpha",
+      "released": "2026-12-25",
+      "asset": {
+        "url": "https://github.com/bagelshootingvertigo/vise-parq/releases/download/v0.4.4-alpha/vise-parq-0.4.4-alpha.zip",
+        "sha256": "571348e38715994178f51a4e3dca8e80ad42ef98db62f3898b5b693887c865db",
+        "size": 11865361
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "bin/packages/**",
+          "to": "{exe}/packages/"
+        },
+        {
+          "from": "bin/plugins/**",
+          "to": "{exe}/plugins/"
+        },
+        {
+          "from": "bin/mods/stream/**",
+          "to": "{exe}/mods/stream/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "**Parq 0.4.4-alpha fixes the app that no longer opens and cars that are no longer stored.**\n\n> [!CAUTION]\n> **Back up your saves before you install this alpha.** Parq changes game behaviour that ends up in your story save: `vise-parq-garage` adds **16 garages of its own** with **20 car slots each**, and the game saves your cars in them.\n\n## Fixed\n\n- **The app opens again, and cars are stored again.** When you walked or drove into a bay with a permanent offer while the app was closed, Parq's script stopped with an error. From then on the app did not open and cars were not stored, until you restarted the game. This was in every version since 0.3.9. In `vise.log` it looks like this:\n\n  ```\n  vi"
+      }
     }
   ]
 }

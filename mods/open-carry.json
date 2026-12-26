@@ -1,0 +1,66 @@
+{
+  "schema": 1,
+  "id": "open-carry",
+  "name": "Open Carry",
+  "author": "inerthel-agi",
+  "homepage": "https://github.com/inerthel-agi/open-carry",
+  "license": "MIT",
+  "kind": "mod",
+  "category": [
+    "gameplay"
+  ],
+  "summary": {
+    "en": "A weapon wheel like in GTA V, with every weapon you own.",
+    "nl": "Een wapenwiel zoals in GTA V, met elk wapen dat je hebt."
+  },
+  "description": {
+    "en": "You no longer need the trunk to switch weapons: all of them are on the wheel, by type.",
+    "nl": "Je hebt de kofferbak niet meer nodig om van wapen te wisselen: ze staan allemaal op het wiel, per soort."
+  },
+  "how_to_use": {
+    "en": "Hold the weapon wheel button as always. The settings are on the Open Carry page of the VISE menu.",
+    "nl": "Hou de knop van het wapenwiel ingedrukt zoals altijd. De instellingen staan op de pagina Open Carry van het VISE-menu."
+  },
+  "images": [
+    "https://raw.githubusercontent.com/inerthel-agi/open-carry/main/docs/banner.jpg",
+    "https://raw.githubusercontent.com/inerthel-agi/open-carry/main/docs/wheel-in-game.jpg",
+    "https://raw.githubusercontent.com/inerthel-agi/open-carry/main/docs/wheel.jpg",
+    "https://raw.githubusercontent.com/inerthel-agi/open-carry/main/docs/wheel-controller.jpg"
+  ],
+  "claims": {
+    "files": [],
+    "hotkeys": []
+  },
+  "requires": [
+    {
+      "id": "vise",
+      "min": "0.9.10"
+    }
+  ],
+  "conflicts": [],
+  "versions": [
+    {
+      "version": "1.0.0",
+      "released": "2026-12-25",
+      "asset": {
+        "url": "https://github.com/inerthel-agi/open-carry/releases/download/v1.0.0/open_carry.asi",
+        "sha256": "4ab741eff67c6ee88861a61cb7b055634464258d38a3fcd2230416506a8f789f",
+        "size": 1868800
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "open_carry.asi",
+          "to": "{exe}/plugins/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "A weapon wheel laid out as in GTA V, for GTA VI story mode, Xbox build 1.0.2.1. It works with any launcher that loads [VISE](https://github.com/letilav0/VISE/releases/tag/v0.9.10), recommended version 0.9.10.\n\n**Install.** Close the game, copy `open_carry.asi` into VISE's `plugins` folder, and start the game again. The [README](https://github.com/inerthel-agi/open-carry/blob/v1.0.0/README.md) has the controls, the settings and the limits.\n\nThe same mod as a Luau script is in the source code below, in `scripts`. Install only one of the two: while the script is there, the plugin stays off.\n\nThe…"
+      }
+    }
+  ]
+}

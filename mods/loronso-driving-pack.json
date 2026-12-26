@@ -1,0 +1,69 @@
+{
+  "schema": 1,
+  "id": "loronso-driving-pack",
+  "name": "AutoIndicators, RadioVolume & RealisticDamage",
+  "author": "LoronsoDev",
+  "homepage": "https://github.com/LoronsoDev/gta6-vise-mods",
+  "license": "MIT",
+  "kind": "mod",
+  "category": [
+    "vehicles"
+  ],
+  "summary": {
+    "en": "Turn signals that follow the GPS, radio volume on the wheel, and cars that crumple more.",
+    "nl": "Richtingaanwijzers die de gps volgen, radiovolume op het wiel, en auto's die harder kreuken."
+  },
+  "description": {
+    "en": "Four small mods in one: AutoIndicators, RadioVolume, RealisticDamage and ImmersiveLights, which keeps your brake lights on while you wait.",
+    "nl": "Vier kleine mods in één: AutoIndicators, RadioVolume, RealisticDamage en ImmersiveLights, dat je remlichten aanhoudt terwijl je wacht."
+  },
+  "how_to_use": {
+    "en": "Hold the radio wheel (Q, or D-pad left) and press up or down (Y or B) for the volume. Ctrl+Shift+I switches the indicators, Ctrl+Shift+D the damage.",
+    "nl": "Hou het radiowiel vast (Q, of D-pad links) en druk op omhoog of omlaag (Y of B) voor het volume. Ctrl+Shift+I schakelt de richtingaanwijzers, Ctrl+Shift+D de schade."
+  },
+  "images": [],
+  "claims": {
+    "files": [],
+    "hotkeys": [
+      "Ctrl+Shift+I",
+      "Ctrl+Shift+D"
+    ]
+  },
+  "requires": [
+    {
+      "id": "vise",
+      "min": "0.8.0"
+    }
+  ],
+  "conflicts": [],
+  "versions": [
+    {
+      "version": "1.2.1",
+      "released": "2026-12-20",
+      "asset": {
+        "url": "https://github.com/LoronsoDev/gta6-vise-mods/releases/download/v1.2.1/LoronsoDev-GTA6-mods-1.2.1.zip",
+        "sha256": "5f21459033fbf646657aa453da10a5f2fb7104d34b90f257b75eb34ef38925c8",
+        "size": 394447
+      },
+      "builds": {
+        "larp-more-better": "untested",
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "plugins/*.asi",
+          "to": "{exe}/plugins/"
+        },
+        {
+          "from": "scripts/radio_volume_ui.luau",
+          "to": "{exe}/scripts/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "### AutoIndicators 1.0.2, RealisticDamage 1.0.2, ImmersiveLights 1.0.1\r\n- Fix: no longer refuses to start when a VISE setup names one of the game functions it uses differently\r\n  (\"… is not 0x… on this build; not starting\" in vise.log). The mods call those functions by\r\n  their id, so the name check is now only a note in the log; the game version check stays.\r\n\r\nRadioVolume is unchanged.\r\n\r\n\r\nInstall: close the game, extract a zip into the VISE folder (the one with `vise_core.dll`), start the game. See the README for details."
+      }
+    }
+  ]
+}

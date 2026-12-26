@@ -1,0 +1,60 @@
+{
+  "schema": 1,
+  "id": "auto-drive-unlocked",
+  "name": "Auto Drive Unlocked",
+  "author": "EraSoftware",
+  "homepage": "https://github.com/EraSoftware/AutoDriveUnlocked",
+  "license": "MIT",
+  "kind": "mod",
+  "category": [
+    "vehicles"
+  ],
+  "summary": {
+    "en": "Let any vehicle drive itself to your waypoint, from any camera.",
+    "nl": "Laat elk voertuig zelf naar je bestemming rijden, met elke camera."
+  },
+  "description": {
+    "en": "Makes the game's own auto-drive work in cars, boats, helicopters and planes, adds a fourth, very fast speed and a way to skip the trip. Drives are recorded to a file on your own PC, to find bugs.",
+    "nl": "Laat de automatische piloot van het spel werken in auto's, boten, helikopters en vliegtuigen, en voegt een vierde, heel hoge snelheid toe en een manier om de rit over te slaan. Ritten worden bewaard in een bestand op je eigen pc, om fouten te vinden."
+  },
+  "how_to_use": {
+    "en": "Set a waypoint in a vehicle and hold the button shown. RT or W goes faster, LT or S slower, Y or F skips the trip.",
+    "nl": "Zet een bestemming in een voertuig en hou de getoonde knop ingedrukt. RT of W gaat sneller, LT of S trager, Y of F slaat de rit over."
+  },
+  "images": [],
+  "claims": {
+    "files": [],
+    "hotkeys": []
+  },
+  "requires": [
+    {
+      "id": "vise"
+    }
+  ],
+  "conflicts": [],
+  "versions": [
+    {
+      "version": "1.0.0",
+      "released": "2026-12-25",
+      "asset": {
+        "url": "https://github.com/EraSoftware/AutoDriveUnlocked/releases/download/v1.0.0/AutoDriveUnlocked-1.0.zip",
+        "sha256": "e0d8890312d98572266735ec550b851cc60f414ce5c498c4da3f539c0148307d",
+        "size": 185946
+      },
+      "builds": {
+        "larp-more-better": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "AutoDriveUnlocked.asi",
+          "to": "{exe}/plugins/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "First public release of **Auto Drive Unlocked**, created by **Polaris** & **Northstar**.\r\n\r\nThis mod lets your vehicle drive itself to your waypoint, from any camera, in land vehicles, boats, helicopters and planes. It adds a fast fourth speed and a trip skip.\r\n\r\n**To install**\r\n1. Download `AutoDriveUnlocked-1.0.0.zip` below and unzip it.\r\n2. Close the game and delete any older copy of the mod.\r\n3. Put `AutoDriveUnlocked.asi` in Larp More Better's `bin\\plugins` folder.\r\n\r\n**You need** game version 1.0.2.1, Larp More Better, and VISE with ViceHook.\r\n\r\n**Before you use it**\r\n- Use it in…"
+      }
+    }
+  ]
+}

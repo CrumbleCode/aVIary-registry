@@ -92,6 +92,32 @@
       "changelog": {
         "en": "### New\n\n- **Customize menu.** Press C in the list, or pick **Customize** at the bottom of it. Changes show at once: nine fonts, font size, file names and letter icons on or off, eight themes or your own colors, panel opacity and round corners.\n- **Update check.** When the game starts, OneBind looks on GitHub for a newer version. If there is one, a message at the right of the screen says so for about ten seconds. Nothing is downloaded, and you can turn it off in Customize.\n\n### Update from 1.0\n\n1. Close the game.\n2. Open the `bin` folder that has `vise_core.dll` in it.\n3. Copy the `plugins` and `scripts` folders from `OneBind1.1.1.zip` into it and replace the old files.\n\nYour settings are ke"
       }
+    },
+    {
+      "version": "1.2",
+      "released": "2026-12-26",
+      "asset": {
+        "url": "https://github.com/nfmous/OneBind/releases/download/v1.2/OneBind1.2.zip",
+        "sha256": "32b6141502b2e43446f0498910cd130b772a39ccaa0a825dfcaccb0e4d0aad5f",
+        "size": 734829
+      },
+      "builds": {
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "plugins/**",
+          "to": "{exe}/plugins/"
+        },
+        {
+          "from": "scripts/**",
+          "to": "{exe}/scripts/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "### New\n\n- **Add a mod menu.** Put menus OneBind does not find in the list yourself, including ones from mods that do not use VISE. Press A in the list, type a name and press the key that opens the menu.\n- **Return after added menus.** OneBind tries to come back when you close a menu you added. It often can't tell if such a menu is open or closed, so if it doesn't return, press F6. You can set a different close key, or turn the return off, for each entry.\n\n### Fixed\n\n- **Long diagonal lines across the screen.** On some setups the small arrows in OneBind were stretched right across the picture.\n- Number pad keys showed as letters, and one you had set for a mod was saved as the wrong key. If y"
+      }
     }
   ]
 }

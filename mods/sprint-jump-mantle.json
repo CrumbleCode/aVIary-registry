@@ -1,0 +1,63 @@
+{
+  "schema": 1,
+  "id": "sprint-jump-mantle",
+  "name": "Sprint, Jump & Mantle Anywhere",
+  "author": "timmyty",
+  "homepage": "https://github.com/timmyty/pegassi-towers-free-movement",
+  "license": "MIT",
+  "kind": "mod",
+  "category": [
+    "gameplay"
+  ],
+  "summary": {
+    "en": "Run, jump, climb and use your weapons where the game stops you.",
+    "nl": "Ren, spring, klim en gebruik je wapens waar het spel je tegenhoudt."
+  },
+  "description": {
+    "en": "Takes away the limits in places such as the Pegassi Towers safehouse. Steps back during missions.",
+    "nl": "Haalt de beperkingen weg op plaatsen zoals de schuilplaats in de Pegassi Towers. Staat stil tijdens missies."
+  },
+  "how_to_use": {
+    "en": "On from the start. Ctrl+F9 turns it off or on.",
+    "nl": "Staat meteen aan. Ctrl+F9 zet het uit of aan."
+  },
+  "images": [],
+  "claims": {
+    "files": [],
+    "hotkeys": [
+      "Ctrl+F9"
+    ]
+  },
+  "requires": [
+    {
+      "id": "vise",
+      "min": "0.8.0"
+    }
+  ],
+  "conflicts": [],
+  "versions": [
+    {
+      "version": "2.1.0",
+      "released": "2026-12-20",
+      "asset": {
+        "url": "https://github.com/timmyty/pegassi-towers-free-movement/releases/download/v2.1.0/SprintJumpMantle-2.1.0.zip",
+        "sha256": "f915ede4404a013bb3721057e84571aa4b8833be9e73ef1d751f33f320a4e081",
+        "size": 143457
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "plugins/SprintJumpMantle.asi",
+          "to": "{exe}/plugins/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "Sprint, jump and mantle beyond Pegassi Towers. SprintJumpMantle unlocks movement, weapon and gear interactions in restricted areas while using the game's original wheels. You must own the items you select.\r\n\r\n## What's new in 2.1.0\r\n\r\n- Expanded swimming support for tested pistols, longarms, the underwater weapon, binoculars, handheld flashlight, body armor and parachute.\r\n- Added tested hat and sunglasses icon/apply support.\r\n- Extended vehicle and aircraft item controls; coverage varies by seat and item.\r\n- Preserved existing 2.x settings. Story mission overrides pause by default.\r\n\r\n##…"
+      }
+    }
+  ]
+}

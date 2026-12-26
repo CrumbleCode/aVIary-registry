@@ -92,6 +92,32 @@
       "changelog": {
         "en": "**Fixed**\n\n- When several notices of the game appeared and pushed each other along, elements jumped far past them. They now stay right beside the notice, also while it moves.\n- An element left a little too far from a notice moves back after one second instead of three.\n\n**Changed**\n\n- The update notice shows a shorter address, without `https://`."
       }
+    },
+    {
+      "version": "1.1.0",
+      "released": "2026-12-25",
+      "asset": {
+        "url": "https://github.com/nfmous/CanvasAPI/releases/download/v1.1.0/CanvasAPI-1.1.0.zip",
+        "sha256": "2eeeeaf17642dc534cb013b79058e6acd5c084d746ae6e094f1e3e000349a997",
+        "size": 343115
+      },
+      "builds": {
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "plugins/**",
+          "to": "{exe}/plugins/"
+        },
+        {
+          "from": "scripts/**",
+          "to": "{exe}/scripts/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "**New**\n\n- When there is a newer version of CanvasAPI, a notice on the right says so for ten seconds at the start. It is looked up on GitHub, once per start.\n- Other mods can use the same notice with one call.\n- \"Check for updates\" in the F11 menu switches it off, for all of them."
+      }
     }
   ]
 }

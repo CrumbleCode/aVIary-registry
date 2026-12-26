@@ -1,0 +1,67 @@
+{
+  "schema": 1,
+  "id": "our-radio",
+  "name": "Our Radio",
+  "author": "Salutatorian",
+  "homepage": "https://github.com/Salutatorian/our-radio",
+  "license": "MIT",
+  "kind": "mod",
+  "category": [
+    "music"
+  ],
+  "summary": {
+    "en": "Two extra radio stations: your own songs, and Spotify for Windows.",
+    "nl": "Twee extra radiozenders: je eigen nummers, en Spotify voor Windows."
+  },
+  "description": {
+    "en": "My Station shuffles the music on your PC, Desktop Music plays what Spotify plays. The sound comes from the car, like the other stations.",
+    "nl": "My Station speelt de muziek op je pc door elkaar, Desktop Music speelt wat Spotify speelt. Het geluid komt uit de auto, zoals bij de andere zenders."
+  },
+  "how_to_use": {
+    "en": "Pick the station on the radio wheel and keep the wheel open: Page Down and Page Up change the song, + and - the volume, Delete pauses Spotify.",
+    "nl": "Kies de zender op het radiowiel en hou het wiel open: Page Down en Page Up wisselen van nummer, + en - regelen het volume, Delete pauzeert Spotify."
+  },
+  "images": [
+    "https://raw.githubusercontent.com/Salutatorian/our-radio/main/docs/radio-wheel.png"
+  ],
+  "claims": {
+    "files": [],
+    "hotkeys": [
+      "PageDown",
+      "PageUp",
+      "Delete"
+    ]
+  },
+  "requires": [
+    {
+      "id": "vicehook",
+      "min": "0.3.2"
+    }
+  ],
+  "conflicts": [],
+  "versions": [
+    {
+      "version": "0.3.0",
+      "released": "2026-12-20",
+      "asset": {
+        "url": "https://github.com/Salutatorian/our-radio/releases/download/v0.3.0/our-radio-v0.3.0-windows-x64.zip",
+        "sha256": "5c0e717559a61c98c0bf210e0b51a0466074eff5199ddb30a863aaa80df5a016",
+        "size": 1520973
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "our-radio.asi",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "**Two stations on one radio wheel.** Play local songs on My Station or tune to Desktop Music for the Spotify desktop app. This update adds per-radio volume, local playback memory, experimental tabletop support and a game build check.\n\n### Install\n\n1. Check for Windows x64, ViceHook and Xbox Series game build **1.0.2.1** (1794606036).\n2. Save and exit the game. Download **our-radio.asi** below or get the ZIP for the same ASI plus guides, license and optional art. Keep one copy of the ASI beside the active ViceHook.dll. Back up previous versions outside plugin folders.\n3. Start a track in…"
+      }
+    }
+  ]
+}

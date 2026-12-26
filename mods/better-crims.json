@@ -1,0 +1,65 @@
+{
+  "schema": 1,
+  "id": "better-crims",
+  "name": "Better Crims",
+  "author": "OHHIM",
+  "homepage": "https://github.com/OHHIM/Better-Crims",
+  "license": "MIT",
+  "kind": "mod",
+  "category": [
+    "gameplay"
+  ],
+  "summary": {
+    "en": "Your partner keeps up: takes guns, changes clothes and robs stores with you.",
+    "nl": "Je partner doet mee: pakt wapens, wisselt kleren en overvalt winkels met je."
+  },
+  "description": {
+    "en": "When you take a gun from the trunk, change clothes, put on a mask or stow a bag, your partner does the same. You can send them to the passenger seat or tell them to rob the store. Also has a first-person view. Every feature is off until you turn it on.",
+    "nl": "Als jij een wapen uit de kofferbak haalt, van kleren wisselt, een masker opzet of een tas wegzet, doet je partner hetzelfde. Je kan hen naar de passagiersstoel sturen of de winkel laten overvallen. Heeft ook een first-personweergave. Alles staat uit tot je het aanzet."
+  },
+  "how_to_use": {
+    "en": "Open the pause menu and choose Better Crims, then turn on what you want. The same settings are in the VISE menu.",
+    "nl": "Open het pauzemenu, kies Better Crims en zet aan wat je wil. Dezelfde instellingen staan in het VISE-menu."
+  },
+  "images": [
+    "https://raw.githubusercontent.com/OHHIM/Better-Crims/main/docs/images/masks.webp",
+    "https://raw.githubusercontent.com/OHHIM/Better-Crims/main/docs/images/bags-in-the-trunk.webp",
+    "https://raw.githubusercontent.com/OHHIM/Better-Crims/main/docs/images/first-person-walking.webp"
+  ],
+  "claims": {
+    "files": [],
+    "hotkeys": []
+  },
+  "requires": [
+    {
+      "id": "vise",
+      "min": "0.9.9"
+    }
+  ],
+  "conflicts": [],
+  "versions": [
+    {
+      "version": "1.12.4",
+      "released": "2026-12-26",
+      "asset": {
+        "url": "https://github.com/OHHIM/Better-Crims/releases/download/v1.12.4/better_crims.asi",
+        "sha256": "b0087c45c0d99d90f61f2fa1fdb912d080b9cce11639945d66af5c08c63de391",
+        "size": 1237504
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "better_crims.asi",
+          "to": "{exe}/plugins/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "A hotfix for Darner. Better Crims now does the same there as in VODKA.\n\nFixed:\n\n- **Darner: PlayStation controllers work.** Before, only keys did, and orders and first person didn't react.\n- The mod's orders no longer cover the game's own ones, like Hand Over, and no longer show up on other pages.\n- First person: the round of R3 while you aim no longer skips a view or changes by itself.\n\nNew:\n\n- **The Crims page.** Hold D-pad right for your partner's menu and press R2 (RT on Xbox). All orders of the mod are on that page now: Triangle (Y) to rob the place, Circle (B) to disable the security,…"
+      }
+    }
+  ]
+}

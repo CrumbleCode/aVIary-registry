@@ -560,6 +560,43 @@
       "changelog": {
         "en": "For the Xbox Series build v1.0.2.1 (PE timestamp 1794606036).\r\n\r\n**Install / upgrade:** download `ViceHook-0.33.2-windows-x64.zip`, unzip it and double-click **install.bat** (close the game first). If it asks for a menu, Enter picks Kerosene. On Linux or a Mac, run `sh install.sh` in the unzipped folder. By hand: copy bin/ViceHook.dll, bin/ViceLua.asi, bin/ViceLuau.asi, bin/ViceJS.asi, bin/ViceModSdk.asi and, if you want it, bin/ViceMenu.asi into your layer's mods folder.\r\n\r\n0.33.1 was tagged but not released: its release build stopped because the installer didn't know 0.33.0's files. Its changes come out with 0.33.2.\r\n\r\n**ViceHook runs on the Coroq launcher.** Coroq loads a script hook that"
       }
+    },
+    {
+      "version": "0.34.0",
+      "released": "2026-12-25",
+      "asset": {
+        "url": "https://github.com/0x000NULL/vicehook/releases/download/v0.34.0/ViceHook-0.34.0-windows-x64.zip",
+        "sha256": "08189f38ab1953d3db2ff893494fdfcc9906bdcde581e91ddd4e817b85391940",
+        "size": 17608638
+      },
+      "builds": {
+        "darner": "untested",
+        "larpcity": "untested",
+        "victory": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "bin/ViceHook.dll",
+          "to": "{mods}/"
+        },
+        {
+          "from": "bin/ViceMenu.asi",
+          "to": "{mods}/"
+        },
+        {
+          "from": "bin/ViceLua.asi",
+          "to": "{mods}/"
+        },
+        {
+          "from": "bin/ViceLuau.asi",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "For the Xbox Series build v1.0.2.1 (PE timestamp 1794606036).\r\n\r\n**Install / upgrade:** download `ViceHook-0.34.0-windows-x64.zip`, unzip it and double-click **install.bat** (close the game first). If it asks for a menu, Enter picks Kerosene. On Linux or a Mac, run `sh install.sh` in the unzipped folder. By hand: copy bin/ViceHook.dll, bin/ViceLua.asi, bin/ViceLuau.asi, bin/ViceJS.asi, bin/ViceModSdk.asi and, if you want it, bin/ViceMenu.asi into your layer's mods folder.\r\n\r\n**A mod's drawing no longer blinks while a spawn waits.** When a mod spawned a ped or a vehicle, everything the mod drew left the screen until the spawn was done. Now its last whole picture stays up. It stands still for "
+      }
     }
   ]
 }

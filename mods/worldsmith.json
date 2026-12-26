@@ -1,0 +1,67 @@
+{
+  "schema": 1,
+  "id": "worldsmith",
+  "name": "WorldSmith",
+  "author": "WorldSmith",
+  "homepage": "https://git.gtahub.st/WorldSmith/WorldSmithTrainerVI",
+  "license": "GPL-3.0",
+  "kind": "mod",
+  "category": [
+    "menus",
+    "characters"
+  ],
+  "summary": {
+    "en": "A big trainer with a character creator, first person and world tools.",
+    "nl": "Een grote trainer met een personagemaker, first person en wereldtools."
+  },
+  "description": {
+    "en": "Swap the lead character, build your own, spawn vehicles and people, and change weather and time. Works on its own, without ViceHook or VISE.",
+    "nl": "Wissel het hoofdpersonage, maak je eigen personage, roep voertuigen en mensen op en verander weer en tijd. Werkt op zichzelf, zonder ViceHook of VISE."
+  },
+  "how_to_use": {
+    "en": "Press F8 (controller: RB + D-pad left) for the menu. F12 switches first person. All keys can be changed under Menu, Keys.",
+    "nl": "Druk op F8 (controller: RB + D-pad links) voor het menu. F12 schakelt first person. Alle toetsen kan je aanpassen bij Menu, Keys."
+  },
+  "images": [
+    "https://git.gtahub.st/WorldSmith/WorldSmithTrainerVI/raw/branch/main/images/banner.png",
+    "https://git.gtahub.st/WorldSmith/WorldSmithTrainerVI/raw/branch/main/images/menu-main.png",
+    "https://git.gtahub.st/WorldSmith/WorldSmithTrainerVI/raw/branch/main/images/menu-player.png",
+    "https://git.gtahub.st/WorldSmith/WorldSmithTrainerVI/raw/branch/main/images/menu-world.png"
+  ],
+  "claims": {
+    "files": [],
+    "hotkeys": [
+      "F8",
+      "F11",
+      "F12"
+    ]
+  },
+  "requires": [],
+  "conflicts": [
+    "worldsmith-prone"
+  ],
+  "versions": [
+    {
+      "version": "2026.12.21",
+      "released": "2026-12-21",
+      "asset": {
+        "url": "https://git.gtahub.st/WorldSmith/WorldSmithTrainerVI/releases/download/v2026.12.21/worldsmith-2026-12-21-94d2fa0.zip",
+        "sha256": "79dad26770ca173e5c49cdb0711c504acfdc8e02ca63868b004bba178b43a507",
+        "size": 18891109
+      },
+      "builds": {
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "worldsmith/worldsmith.asi",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "<p align=\"center\"><img src=\"https://git.gtahub.st/WorldSmith/WorldSmithTrainerVI/raw/branch/main/images/banner.png\" alt=\"WorldSmith trainer\" width=\"100%\"><br><sub>Banner and logo art by <b>Cavs</b></sub></p>\r\n\r\n### ⬇️ [Download worldsmith-2026-12-21-94d2fa0.zip](https://git.gtahub.st/WorldSmith/WorldSmithTrainerVI/releases/download/v2026.12.21/worldsmith-2026-12-21-94d2fa0.zip)\r\n\r\n**Works with:** Darner, VIctory-NVIDIA, Larp, LarpCity, CNF Larp, GIMZZY larp, VODKA, bandaid. **[See all launchers](https://git.gtahub.st/WorldSmith/WorldSmithTrainerVI/wiki/Launchers)**\r\n\r\n💬 **Community: [join…"
+      }
+    }
+  ]
+}

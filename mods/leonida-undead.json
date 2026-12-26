@@ -252,6 +252,33 @@
       "changelog": {
         "en": "## Leonida Undead v1.6.0 — Blackout, smarter spawns and the official ViceHook\r\n\r\n### New\r\n- **Blackout, on every map.** Street lights, signs, windows, interiors and car lights all go out. Only the moon, muzzle flashes, fire and your flashlight are left. Turn it on in the F4 menu, right under **Map**; in co-op the host decides. Suggested by GSNotifications (#8).\r\n- **The official ViceHook.** Leonida Undead no longer needs its own modified `ViceHook.dll`: it runs on the official one, by 0x000NULL.\r\n\r\n### Fixed\r\n- **Zombies stuck outside the area, mostly at the Zoo.** The mod now checks that a zombie can really walk to you. It picks spawn points with a path to you first, and a zombie with no pa"
       }
+    },
+    {
+      "version": "1.7.0",
+      "released": "2026-12-25",
+      "asset": {
+        "url": "https://github.com/ssyst3mfr/leonida-undead/releases/download/v1.7.0/LeonidaUndead-v1.7.0.zip",
+        "sha256": "d5b0b59b1009d10391c968471cb7c11b42dbe0305250131ea300970642ff6d47",
+        "size": 54585052
+      },
+      "builds": {
+        "darner": "untested",
+        "larpcity": "untested",
+        "victory": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "LeonidaUndead-v1.7.0/mods/**",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [
+        "{mods}/ZombieMode.ini"
+      ],
+      "changelog": {
+        "en": "## Leonida Undead v1.7.0 — Rebuilt co-op sync\r\n\r\n### Co-op\r\n- **Players and zombies now walk to their real position.** Before, the other player and the zombies could stay frozen, then teleport. The mod pushed them without giving them the order to walk. Now the game itself makes them walk, run and turn, with its own animations.\r\n- **Smoother on an uneven connection.** Positions are sent twice as often (30 times per second), dated by the PC that sends them, and shown with a short delay (60 to 180 ms) that adapts to your connection.\r\n- **Zombies near you** fight with the game's own combat animations.\r\n\r\n**Everyone must use v1.7.0 in co-op.** It cannot connect to older versions.\r\n\r\nNot synced ye"
+      }
     }
   ]
 }

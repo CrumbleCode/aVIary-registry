@@ -240,6 +240,42 @@
       "changelog": {
         "en": "## Wheel Bridge 0.9.3 beta · The engine\r\n\r\n**Download:** `WheelBridge-0.9.3-beta.zip` below (Windows x64). SHA-256: `2b889472fee2b05c96dac15688e0285a81cf1f1976163226abf494ccc43a6159`\r\n\r\nWheel Bridge now reads your car's real engine from the game: torque, boost, fuel and nitro. You can see it, hear it and feel it, with a wheel or a controller.\r\n\r\n### Highlights\r\n- **Real fuel and nitro.** GTA VI cars have a tank that really empties. Every speedometer now has a fuel gauge, and the nitro bar shows exactly how much is left.\r\n- **Engine you can feel.** Engine vibration follows real torque: light when you cruise, strong on boost, lumpy when the engine struggles. Try 20% (off by default).\r\n- **A sh"
       }
+    },
+    {
+      "version": "0.9.4.1-beta",
+      "released": "2026-12-25",
+      "asset": {
+        "url": "https://github.com/maruyamajin/wheel-bridge/releases/download/0.9.4.1-beta/WheelBridge-0.9.4.1-beta.zip",
+        "sha256": "b65d841d2eb9d11674446d38a6bb6843d0297a85ad8b2c43d3317f0b13f9deb9",
+        "size": 6433069
+      },
+      "builds": {
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "WheelBridge-0.9.4.1-beta/WheelBridge.asi",
+          "to": "{mods}/"
+        },
+        {
+          "from": "WheelBridge-0.9.4.1-beta/WheelBridge.ini",
+          "to": "{mods}/"
+        },
+        {
+          "from": "WheelBridge-0.9.4.1-beta/WheelBridge.manifest.ini",
+          "to": "{mods}/"
+        },
+        {
+          "from": "WheelBridge-0.9.4.1-beta/WheelBridge/**",
+          "to": "{mods}/WheelBridge/"
+        }
+      ],
+      "keep_on_update": [
+        "{mods}/WheelBridge.ini"
+      ],
+      "changelog": {
+        "en": "# Wheel Bridge 0.9.4.1 beta · Behind the wheel\r\n\r\nLook down in first person and there are your hands. They hold the rim, turn with your real wheel, let go on a big turn and take hold again.\r\n\r\n## New\r\n- **Driver animation** (experimental, off by default): hands on the wheel, a hand to the gear stick or fingers on the paddles, and feet on the pedals. Your own head stays out of the view. Turn it on under **View > Cabin**.\r\n- **Look around with your wheel's D-pad:** Button mapping > Camera buttons > Wheel D-pad.\r\n- **ABS and traction control** (off by default), Sport or Street. They keep the car steering; they don't make it stop sooner.\r\n- **Center weight** for steering that feels floaty around"
+      }
     }
   ]
 }
