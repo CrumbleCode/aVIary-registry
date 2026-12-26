@@ -45,6 +45,39 @@
   ],
   "versions": [
     {
+      "version": "0.7.1-win.10",
+      "released": "2026-12-26",
+      "asset": {
+        "url": "https://github.com/CrumbleCode/vi-interiors-win/releases/download/v0.7.1-win.10/vi-interiors-windows-0.7.1.zip",
+        "sha256": "b12d6961b572890686a6192db3d625098362990c5f1fa87079baffc0a52e70ab",
+        "size": 9372460
+      },
+      "builds": {
+        "larp-more-better": "works",
+        "victory-bogdy": "works",
+        "vodka": "works"
+      },
+      "install": [
+        {
+          "from": "addon-packs.asi",
+          "to": "{mods}/"
+        },
+        {
+          "from": "addon-packs/recipes/**",
+          "to": "{mods}/addon-packs/recipes/"
+        }
+      ],
+      "keep_on_update": [],
+      "reviewed": {
+        "by": "CrumbleCode",
+        "on": "2026-12-26"
+      },
+      "changelog": {
+        "en": "About 80 of every hundred ordinary homes are locked now. The game says \"Break open\" at the door: hold Shift and W to break in. Shops and the like stay open. Want every home open? Set locked_homes = 0 in mods\\addon-packs\\settings.ini. Also: the message that the buildings are ready can be seen now, and other mods can lock and unlock buildings.",
+        "nl": "Ongeveer 80 van de 100 gewone huizen zitten nu op slot. Het spel zegt \"Break open\" bij de deur: hou Shift en W in om in te breken. Winkels en dergelijke blijven open. Liever alle huizen open? Zet locked_homes = 0 in mods\\addon-packs\\settings.ini. Ook: de melding dat de gebouwen klaar zijn is nu zichtbaar, en andere mods kunnen gebouwen op slot doen en openen."
+      }
+    },
+    {
       "version": "0.7.1-win.9",
       "released": "2026-12-26",
       "asset": {
