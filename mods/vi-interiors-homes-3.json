@@ -1,0 +1,73 @@
+{
+  "schema": 1,
+  "id": "vi-interiors-homes-3",
+  "name": "VI Interiors: 59 More Homes",
+  "author": "CrumbleCode",
+  "homepage": "https://github.com/CrumbleCode/vi-interiors-win/releases/tag/homes-3",
+  "license": "GPL-3.0",
+  "kind": "mod",
+  "category": [
+    "gameplay"
+  ],
+  "summary": {
+    "en": "An addition to VI Interiors: 59 more homes to walk into, twelve of them with an upper floor, with people who live there.",
+    "nl": "Een uitbreiding voor VI Interiors: nog 59 huizen om binnen te lopen, twaalf met een bovenverdieping, met mensen die er wonen."
+  },
+  "description": {
+    "en": "Houses with stairs, bungalows, trailers and houses at the water, all over Leonida. With VI Interiors itself and its other extension you can enter 141 buildings. The download holds nothing of the game: the mod makes the homes out of your own game's files.",
+    "nl": "Huizen met een trap, bungalows, trailers en huizen aan het water, over heel Leonida. Samen met VI Interiors zelf en de andere uitbreiding kun je 141 gebouwen in. In de download zit niets van het spel: de mod maakt de huizen uit de bestanden van je eigen spel."
+  },
+  "how_to_use": {
+    "en": "Start the game, load your save and wait until the mod says that the interiors are ready, within a few minutes. Then start the game again. Every home has a door on the map.",
+    "nl": "Start het spel, laad je save en wacht tot de mod zegt dat de interieurs klaar zijn, binnen enkele minuten. Start het spel dan opnieuw. Elk huis heeft een deur op de kaart."
+  },
+  "images": [
+    "https://raw.githubusercontent.com/CrumbleCode/vi-interiors-win/main/windows/pictures/homes-3.jpg"
+  ],
+  "claims": {
+    "files": [],
+    "hotkeys": []
+  },
+  "requires": [
+    {
+      "id": "vi-interiors",
+      "min": "0.7.1-win.3"
+    },
+    {
+      "id": "vicehook",
+      "min": "0.19.0"
+    }
+  ],
+  "conflicts": [],
+  "versions": [
+    {
+      "version": "1.0.0",
+      "released": "2026-12-26",
+      "asset": {
+        "url": "https://github.com/CrumbleCode/vi-interiors-win/releases/download/homes-3/vi-interiors-homes-3-1.0.0.zip",
+        "sha256": "7007924e6c11c8b2c524cad69dd57b422553371ed8ef8896526a07552244ced2",
+        "size": 11439384
+      },
+      "builds": {
+        "larp-more-better": "works",
+        "victory-bogdy": "works",
+        "vodka": "works"
+      },
+      "install": [
+        {
+          "from": "addon-packs/recipes/**",
+          "to": "{mods}/addon-packs/recipes/"
+        }
+      ],
+      "keep_on_update": [],
+      "reviewed": {
+        "by": "CrumbleCode",
+        "on": "2026-12-26"
+      },
+      "changelog": {
+        "en": "First version.",
+        "nl": "Eerste versie."
+      }
+    }
+  ]
+}
