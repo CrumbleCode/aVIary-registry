@@ -10,12 +10,12 @@
     "gameplay"
   ],
   "summary": {
-    "en": "An addition to VI Interiors: 20 shops, bars, restaurants, clinics and offices in Key Lento to walk into, with staff and customers.",
-    "nl": "Een uitbreiding voor VI Interiors: 20 winkels, bars, restaurants, praktijken en kantoren in Key Lento om binnen te lopen, met personeel en klanten."
+    "en": "An addition to VI Interiors: 23 buildings with shops, bars, restaurants, clinics and offices in Key Lento to walk into, with staff and customers.",
+    "nl": "Een uitbreiding voor VI Interiors: 23 gebouwen met winkels, bars, restaurants, praktijken en kantoren in Key Lento om binnen te lopen, met personeel en klanten."
   },
   "description": {
-    "en": "The shops are what their signs say: a café, a bar, a rib restaurant, tackle and diving shops, a minimart, an animal hospital, a clinic, a body shop, a fish restaurant, a fortune teller, a community centre and more, most with a counter, a store room or kitchen, an office and a toilet. You cannot buy anything. The download holds nothing of the game: the mod makes the interiors out of your own game's files.",
-    "nl": "De zaken zijn wat er op hun gevel staat: een café, een bar, een ribrestaurant, hengelsport- en duikwinkels, een minimarkt, een dierenkliniek, een praktijk, een garage, een visrestaurant, een waarzegster, een gemeenschapscentrum en meer, de meeste met een toonbank, een magazijn of keuken, een kantoor en een toilet. Je kunt er niets kopen. In de download zit niets van het spel: de mod maakt de interieurs uit de bestanden van je eigen spel."
+    "en": "The shops are what their signs say: a café, a bar, a rib restaurant, tackle and diving shops, a minimart, an animal hospital, a clinic, a body shop, a fish restaurant, a fortune teller, a community centre, a dry cleaner, a locksmith, a shop for boats and more, most with a counter, a store room or kitchen, an office and a toilet. You cannot buy anything. The download holds nothing of the game: the mod makes the interiors out of your own game's files.",
+    "nl": "De zaken zijn wat er op hun gevel staat: een café, een bar, een ribrestaurant, hengelsport- en duikwinkels, een minimarkt, een dierenkliniek, een praktijk, een garage, een visrestaurant, een waarzegster, een gemeenschapscentrum, een stomerij, een slotenmaker, een zaak voor boten en meer, de meeste met een toonbank, een magazijn of keuken, een kantoor en een toilet. Je kunt er niets kopen. In de download zit niets van het spel: de mod maakt de interieurs uit de bestanden van je eigen spel."
   },
   "how_to_use": {
     "en": "Start the game, load your save and wait until the mod says that the interiors are ready, within a few minutes. Then start the game again. Every shop has a door on the map.",
@@ -31,7 +31,7 @@
   "requires": [
     {
       "id": "vi-interiors",
-      "min": "0.7.1-win.7"
+      "min": "0.7.1-win.8"
     },
     {
       "id": "vicehook",
@@ -40,6 +40,35 @@
   ],
   "conflicts": [],
   "versions": [
+    {
+      "version": "1.1.0",
+      "released": "2026-12-26",
+      "asset": {
+        "url": "https://github.com/CrumbleCode/vi-interiors-win/releases/download/shops/vi-interiors-shops-1.1.0.zip",
+        "sha256": "083c8a27609825d83049dff27566647dffa879a546d1466c67ce27887e956f0e",
+        "size": 2503394
+      },
+      "builds": {
+        "larp-more-better": "works",
+        "victory-bogdy": "works",
+        "vodka": "works"
+      },
+      "install": [
+        {
+          "from": "addon-packs/recipes/**",
+          "to": "{mods}/addon-packs/recipes/"
+        }
+      ],
+      "keep_on_update": [],
+      "reviewed": {
+        "by": "CrumbleCode",
+        "on": "2026-12-26"
+      },
+      "changelog": {
+        "en": "Three more buildings: a row of four small shops with their own doors (a builder, a dry cleaner, an insurance office and a locksmith), Hook Haven for tackle, bait and charters, and East Supply for boats.",
+        "nl": "Drie gebouwen erbij: een rij van vier kleine zaken met elk een eigen deur (aannemer, stomerij, verzekeringskantoor en slotenmaker), Hook Haven voor hengelsport, aas en boottochten, en East Supply voor boten."
+      }
+    },
     {
       "version": "1.0.0",
       "released": "2026-12-26",
