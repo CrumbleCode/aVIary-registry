@@ -1,0 +1,48 @@
+{
+  "schema": 1,
+  "id": "home-makeup",
+  "name": "home-makeup",
+  "author": "Kazzran",
+  "homepage": "https://github.com/Kazzran/home-makeup",
+  "license": "MIT",
+  "kind": "mod",
+  "category": [],
+  "summary": {
+    "en": "VISE mod for persistent character makeup, hairstyles and application at home sink",
+    "nl": "TODO: één eenvoudige zin over wat de mod doet."
+  },
+  "description": {},
+  "how_to_use": {
+    "en": "TODO: e.g. In the game, press F4.",
+    "nl": "TODO: bv. Druk in het spel op F4."
+  },
+  "images": [],
+  "claims": {
+    "files": [],
+    "hotkeys": []
+  },
+  "requires": [],
+  "conflicts": [],
+  "versions": [
+    {
+      "version": "1.3.2",
+      "released": "2026-12-23",
+      "asset": {
+        "url": "https://github.com/Kazzran/home-makeup/releases/download/v1.3.2/home-makeup-1.3.2.asi",
+        "sha256": "5ed0ec1995bf674cb94355510b7f85148ef980a750773160f184cd718a5d6cb2",
+        "size": 48128
+      },
+      "builds": {},
+      "install": [
+        {
+          "from": "home-makeup-1.3.2.asi",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "## What's New in v1.3.2\r\n- **All-Mode Magazine Hairstyles Fix:** Setting `hair_styles = all` now properly unlocks Magazine Hairstyles at the Home Mirror (matching `salon_styles = all` for Magazine Makeup)."
+      }
+    }
+  ]
+}
