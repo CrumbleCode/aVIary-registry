@@ -1,0 +1,48 @@
+{
+  "schema": 1,
+  "id": "gta6-vise-mods",
+  "name": "gta6-vise-mods",
+  "author": "LoronsoDev",
+  "homepage": "https://github.com/LoronsoDev/gta6-vise-mods",
+  "license": "MIT",
+  "kind": "mod",
+  "category": [],
+  "summary": {
+    "en": "GTA VI (larp + VISE) mods: AutoIndicators (turn signals that follow the GPS) and RadioVolume (radio volume from the radio wheel)",
+    "nl": "TODO: één eenvoudige zin over wat de mod doet."
+  },
+  "description": {},
+  "how_to_use": {
+    "en": "TODO: e.g. In the game, press F4.",
+    "nl": "TODO: bv. Druk in het spel op F4."
+  },
+  "images": [],
+  "claims": {
+    "files": [],
+    "hotkeys": []
+  },
+  "requires": [],
+  "conflicts": [],
+  "versions": [
+    {
+      "version": "1.2.1",
+      "released": "2026-12-20",
+      "asset": {
+        "url": "https://github.com/LoronsoDev/gta6-vise-mods/releases/download/v1.2.1/LoronsoDev-AutoIndicators-1.0.2.zip",
+        "sha256": "50fecab8ef9039537cdf8cf01bd1fdf8b47e31a836677a191e59865970d77321",
+        "size": 109494
+      },
+      "builds": {},
+      "install": [
+        {
+          "from": "plugins/**",
+          "to": "{exe}/plugins/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "\r\n### AutoIndicators 1.0.2, RealisticDamage 1.0.2, ImmersiveLights 1.0.1\r\n- Fix: no longer refuses to start when a VISE setup names one of the game functions it uses differently\r\n  (\"… is not 0x… on this build; not starting\" in vise.log). The mods call those functions by\r\n  their id, so the name check is now only a note in the log; the game version check stays.\r\n\r\nRadioVolume is unchanged.\r\n\r\n\r\nInstall: close the game, extract a zip into the VISE folder (the one with `vise_core.dll`), start the game. See the README for details.\r\n"
+      }
+    }
+  ]
+}
