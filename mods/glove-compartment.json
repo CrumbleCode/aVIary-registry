@@ -18,7 +18,11 @@
     "en": "At any wardrobe open Accessories, choose Gloves and pick a type. Press Wear to keep a pair, Remove for the outfit's own gloves.",
     "nl": "Open bij een kleerkast Accessories, kies Gloves en een soort. Druk op Wear om een paar te houden, Remove voor de eigen handschoenen van de outfit."
   },
-  "images": [],
+  "images": [
+    "https://raw.githubusercontent.com/sjackp/glove-compartment/main/images/cover.jpg",
+    "https://raw.githubusercontent.com/sjackp/glove-compartment/main/images/types.jpg",
+    "https://raw.githubusercontent.com/sjackp/glove-compartment/main/images/jason-casual.jpg"
+  ],
   "claims": {
     "files": [],
     "hotkeys": []

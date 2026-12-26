@@ -157,6 +157,30 @@
       "changelog": {
         "en": "**No more regular frame spikes while people are near.**\r\n\r\n- Up to 1.4.1, the mod looked at everybody around you at once, five times a second. That was a small spike each time, and you could feel it on PCs where the processor is the limit. Now it looks at a few people in every frame\r\n- It takes less time while you hold a blade, and while fast vehicles are around\r\n- What the game cannot make ready at the moment is no longer tried again without a pause\r\n\r\nThe wounds, limbs and settings themselves are the same as in 1.4.1. Thanks to everybody who reported the spikes.\r\n\r\n**Installation with ViceHook:** close the game, put `EnhancedGore.asi` into the `mods` folder where `ViceHook.dll` is, start t"
       }
+    },
+    {
+      "version": "1.4.3",
+      "released": "2026-12-26",
+      "asset": {
+        "url": "https://github.com/ChuangHoward902/gta6-enhanced-gore/releases/download/v1.4.3/EnhancedGore-1.4.3.zip",
+        "sha256": "96f4ebc2249fc0a6e68698986c9075b497d41326ef44e101211bf02c0e914bb4",
+        "size": 471154
+      },
+      "builds": {
+        "larp-more-better": "untested",
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "mods/EnhancedGore.asi",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "**No more big frame drops on VISE while shooting and driving fast.**\r\n\r\n- With VISE, every shot that hit somebody new, a car or a wall took 50 to 110 ms, and so did a fast vehicle, several times a second. The mod asked for a list of all people each time, and VISE needs that long for one. Now it asks the game itself who was hit\r\n- In my test on VISE (12 people shot, the same scene), the average went from 42 back to 76 FPS, the same as without the mod\r\n- Nothing changes with the original ViceHook, which never had this problem\r\n\r\nThe wounds, limbs and settings themselves are the same as in 1.4.2. Thanks to Feng-hua-A for the detailed report. Tested on one PC (RX 9070 XT) with LarpMoreBetter 0.8"
+      }
     }
   ]
 }

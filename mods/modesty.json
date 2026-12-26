@@ -82,6 +82,33 @@
       ],
       "changelog": {
         "en": "Fixed Black Bars and wall rendering."
+      },
+      "available": false
+    },
+    {
+      "version": "0.23.1",
+      "released": "2026-12-26",
+      "asset": {
+        "url": "https://github.com/KingofKFCJamal/Modesty-GTA6/releases/download/v0.23.1/Modesty-v0.23.1-win64.zip",
+        "sha256": "b20fdda1571cd12121bc6f0c25611a99748645899fce955db19c65d0db1fcd88",
+        "size": 114451
+      },
+      "builds": {},
+      "install": [
+        {
+          "from": "Modesty.asi",
+          "to": "{mods}/"
+        },
+        {
+          "from": "Modesty.ini",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [
+        "{mods}/Modesty.ini"
+      ],
+      "changelog": {
+        "en": "- Bars reach the body's feet and follow the camera, so they cover more downwards.\n- Masks are only drawn for body parts the camera can see, so walls, doors and solid objects no longer get bars across them.\n- Modesty.ini adds Lower for extra downward reach and Debug for mask and bone outlines."
       }
     }
   ]
