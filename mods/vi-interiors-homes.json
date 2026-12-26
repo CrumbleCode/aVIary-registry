@@ -1,0 +1,77 @@
+{
+  "schema": 1,
+  "id": "vi-interiors-homes",
+  "name": "VI Interiors: 141 More Homes",
+  "author": "CrumbleCode",
+  "homepage": "https://github.com/CrumbleCode/vi-interiors-win/releases/tag/homes",
+  "license": "GPL-3.0",
+  "kind": "mod",
+  "category": [
+    "gameplay"
+  ],
+  "summary": {
+    "en": "An addition to VI Interiors: 141 more homes to walk into, 17 of them with an upper floor, with people who live there.",
+    "nl": "Een uitbreiding voor VI Interiors: nog 141 huizen om binnen te lopen, 17 met een bovenverdieping, met mensen die er wonen."
+  },
+  "description": {
+    "en": "Farmhouses, bungalows, trailers, houses on stilts and houses at the water, all over Leonida. It takes the place of 46 More Homes and 59 More Homes and has all their homes, with 36 new ones in Key Lento: aVIary switches those two off, and you can then remove them. The download holds nothing of the game: the mod makes the homes out of your own game's files.",
+    "nl": "Boerderijen, bungalows, trailers, paalwoningen en huizen aan het water, over heel Leonida. Vervangt 46 More Homes en 59 More Homes en bevat al hun huizen, plus 36 nieuwe in Key Lento: aVIary zet die twee uit, en daarna kun je ze verwijderen. In de download zit niets van het spel: de mod maakt de huizen uit de bestanden van je eigen spel."
+  },
+  "how_to_use": {
+    "en": "Start the game, load your save and wait until the mod says that the interiors are ready, within a few minutes. Then start the game again. Every home has a door on the map.",
+    "nl": "Start het spel, laad je save en wacht tot de mod zegt dat de interieurs klaar zijn, binnen enkele minuten. Start het spel dan opnieuw. Elk huis heeft een deur op de kaart."
+  },
+  "images": [
+    "https://raw.githubusercontent.com/CrumbleCode/vi-interiors-win/main/windows/pictures/homes-3.jpg",
+    "https://raw.githubusercontent.com/CrumbleCode/vi-interiors-win/main/windows/pictures/homes-2.jpg"
+  ],
+  "claims": {
+    "files": [],
+    "hotkeys": []
+  },
+  "requires": [
+    {
+      "id": "vi-interiors",
+      "min": "0.7.1-win.7"
+    },
+    {
+      "id": "vicehook",
+      "min": "0.19.0"
+    }
+  ],
+  "conflicts": [
+    "vi-interiors-homes-2",
+    "vi-interiors-homes-3"
+  ],
+  "versions": [
+    {
+      "version": "1.0.0",
+      "released": "2026-12-26",
+      "asset": {
+        "url": "https://github.com/CrumbleCode/vi-interiors-win/releases/download/homes/vi-interiors-homes-1.0.0.zip",
+        "sha256": "aa098d93b8c93cc6f2f4ab1655fbc8045e24ea402724bd8fdff0d1174f08a2a2",
+        "size": 24666102
+      },
+      "builds": {
+        "larp-more-better": "works",
+        "victory-bogdy": "works",
+        "vodka": "works"
+      },
+      "install": [
+        {
+          "from": "addon-packs/recipes/**",
+          "to": "{mods}/addon-packs/recipes/"
+        }
+      ],
+      "keep_on_update": [],
+      "reviewed": {
+        "by": "CrumbleCode",
+        "on": "2026-12-26"
+      },
+      "changelog": {
+        "en": "First version.",
+        "nl": "Eerste versie."
+      }
+    }
+  ]
+}
