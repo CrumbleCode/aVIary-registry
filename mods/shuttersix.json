@@ -181,6 +181,30 @@
       "changelog": {
         "en": "## ShutterSix v0.11.1 — Companion App in the Installer & Installer Fix\n\nWatch the official film: **[This Isn't a Photo. | GTA VI Photo Mode Mod](https://www.youtube.com/watch?v=px36TSlTWew)** · ShutterSIX MCP Demo: **[youtu.be/ETZ5jntNiRg](https://youtu.be/ETZ5jntNiRg)**  \nInteractive Showcase & Guide: **[t12lve.github.io/ShutterSix](https://t12lve.github.io/ShutterSix/)** (EN) · **[t12lve.github.io/ShutterSix/fr](https://t12lve.github.io/ShutterSix/fr/)** (FR)\n\nThis version changes the installers and the texts. The mod itself is the same as in **[v0.11.0](https://github.com/t12lve/ShutterSix/releases/tag/v0.11.0)**: 12 held actions, weapons in the hands (beta), 10 face marks.\n\n---\n\n### Fixe"
       }
+    },
+    {
+      "version": "0.11.2",
+      "released": "2026-12-26",
+      "asset": {
+        "url": "https://github.com/t12lve/ShutterSix/releases/download/v0.11.2/ShutterSix-v0.11.2-Core.zip",
+        "sha256": "e04bca3b1fa09a042f6218805f59d4e76ef98c2ff0fc50c3a963adc6cd11379f",
+        "size": 5021227
+      },
+      "builds": {
+        "darner": "untested",
+        "tequila": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "ShutterSix.asi",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "## ShutterSix v0.11.2 — Light Compatibility Patch (Tequila v0.7.1 Native PC Renderer & Optional Update Check)\n\nWatch the official film: **[This Isn't a Photo. | GTA VI Photo Mode Mod](https://www.youtube.com/watch?v=px36TSlTWew)** · ShutterSIX MCP Demo: **[youtu.be/ETZ5jntNiRg](https://youtu.be/ETZ5jntNiRg)**  \nInteractive Showcase & Guide: **[t12lve.github.io/ShutterSix](https://t12lve.github.io/ShutterSix/)** (EN) · **[t12lve.github.io/ShutterSix/fr](https://t12lve.github.io/ShutterSix/fr/)** (FR)\n\nThis is a **light compatibility patch** on top of **[v0.11.1](https://github.com/t12lve/ShutterSix/releases/tag/v0.11.1)** (Companion App bundled in the Windows installer, 12 held action poses, "
+      }
     }
   ]
 }

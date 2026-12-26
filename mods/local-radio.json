@@ -81,6 +81,31 @@
       "changelog": {
         "en": "﻿## What's New in v1.1.0\n\n### Razor-Sharp HiDPI HUD & VISE In-Frame Rendering\n- **Per-Monitor HiDPI HUD Fix:** The HUD overlay thread now runs PER_MONITOR_AWARE_V2 independently of the runner, rendering 1:1 native pixels on 1440p / 1600p / 4K displays (eliminates Windows DWM bitmap upscaling blur/graininess on VODKA, Larp, and LMB).\n- **VISE In-Frame UI Bridge:** On VISE (enable_overlay = true), the frameless progress and volume bars render directly inside the game frame via \u000bise_luau_set_ui_bridge / \u000bise_luau_dispatch_ui (so Game Bar, ShadowPlay, and OBS Game Capture record them cleanly) with automatic chaining to other VISE plugins.\n- **Zero DLSS / Frame Gen Conflict:** Still uses zero raw"
       }
+    },
+    {
+      "version": "1.2.0",
+      "released": "2026-12-26",
+      "asset": {
+        "url": "https://github.com/hech765/GTA6-Local-Radio-Mod/releases/download/v1.2.0/GTA6-Local-Radio.zip",
+        "sha256": "7cf76c27747a4f2752b660cfef5b4474d02e01f39bd811e1effdc22338ab3cfb",
+        "size": 1257430
+      },
+      "builds": {
+        "larp-more-better": "untested",
+        "larpcity": "untested",
+        "victory": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "local_radio.asi",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "﻿## What's New in v1.2.0\n\n### Zero-Lag Streaming Sync (Kills PyInstaller + 50x Process Spawns)\n- **One-Folder yt-dlp_win.zip (\tools\\yt-dlp\\):** Install-Local-Radio.cmd now downloads and extracts the official one-folder yt-dlp_win.zip once instead of using the single-file PyInstaller .exe — **zero %TEMP%\\_MEI unpacking, zero orphaned temp folders, zero Windows Defender re-scan spikes** on every track, and ~3× faster startup. (Automatically upgrades legacy \tools\\yt-dlp.exe installs when you re-run [1] Install / Update.)\n- **Batched URL Resolution + Native C++ WinHTTP Downloads:** Instead of spawning yt-dlp 50 times for a 50-track playlist, local_radio.asi resolves signed direct HTTPS audio str"
+      }
     }
   ]
 }

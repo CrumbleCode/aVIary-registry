@@ -193,6 +193,37 @@
       "changelog": {
         "en": "Go diving: harpooned fish no longer sink and get lost.\r\n\r\nWhat's new\r\n- Harpoon fishing: a fish you hit hangs on a rope. Press Cross / A (E) to pull it in with the spear, Circle / B (Q) to let it go. Swim away and it's dragged along. Works under water and from a boat.\r\n- Harpooned fish weigh what their size suggests, and about 1 in 15 is a trophy.\r\n- Find your spears: focus mode (L3 + R3) shows where spears that missed have landed.\r\n- Cooler on the boat: out at sea the cooler stands on the deck of your boat and rides along. On a jetty it no longer lands in the water.\r\n- Look at your catch as long as you like: it's no longer kept by itself after 3 seconds. Cross / A keeps it, Circle / B throw"
       }
+    },
+    {
+      "version": "1.6.1",
+      "released": "2026-12-26",
+      "asset": {
+        "url": "https://github.com/Patasnijak/fish-basket/releases/download/v1.6.1/FishBasket-1.6.1.zip",
+        "sha256": "03b0bcb3ede856849cd34acdc548a1b58e51f6d9832e6316dd8582b24bf58f7e",
+        "size": 295764
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "FishBasket/Patasnijak_FishBasket.luau",
+          "to": "{exe}/scripts/"
+        },
+        {
+          "from": "FishBasket/Patasnijak_FishBasket_*.png",
+          "to": "{exe}/scripts/"
+        },
+        {
+          "from": "FishBasket/plugins/Patasnijak_FishScale.asi",
+          "to": "{exe}/plugins/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "The line no longer snaps at once, and you can now see it coming.\r\n\r\nWhat's new\r\n- Fixed: one short, strong pull could snap the fishing line. Now it only snaps when you keep reeling for about 1.5 seconds above the limit, and letting go helps right away. Leading the fish with the rod never counts.\r\n- New: a line tension bar while your lure is in the water. Green = fine, yellow = careful, red = let go.\r\n- Works with the stick, \"hold to reel\", keyboard and mouse.\r\n- Salt Fish and Candy Fish now have their right names.\r\n- The installer finds more runners (Vodka Continued, Tequila, runners with a \"bin\" folder).\r\n\r\nDid you set LINE_SNAP = \"off\" because of this bug? The new file sets it back to \"nor"
+      }
     }
   ]
 }

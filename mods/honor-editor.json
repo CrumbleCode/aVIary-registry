@@ -74,6 +74,29 @@
       "changelog": {
         "en": "**Honor Editor 1.1.0**: works on every PC port VISE supports, not only VODKA.\r\n\r\n**Ports**\r\n- The Easy Setup now knows every runner VISE 0.7 knows: VODKA, VODKA-RDNA, LarpCity / CNF-Larp, Larp-AMD, VIctory-Bogdy, GIMZZY, ReVive, DarlingLucia, Clancy, JustCity, Kestrel-Next, Palmline and the others.\r\n- It looks where the launchers keep their builds: VODKA Launcher, AmericasLauncher, VIctory-Bogdy Launcher, Ignition, XSEmu, VILauncher, ViceLauncher, MiniXS Launcher and LARP Launcher. It also searches your drives three folders deep.\r\n- It skips the launchers' own exes, so it no longer offers a launcher's folder as a runner.\r\n- **Kelvaroq**: the Easy Setup finds a VISE for Kelvaroq script hook a"
       }
+    },
+    {
+      "version": "1.1.1",
+      "released": "2026-12-26",
+      "asset": {
+        "url": "https://github.com/noburuboer/gta6-honor-editor/releases/download/v1.1.1/HonorEditor-1.1.1.zip",
+        "sha256": "8204e7eb5f8e3bdd263470cbd8f5398690ec8fef747d76b120f91fc2cf4082f2",
+        "size": 10934
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "scripts/**",
+          "to": "{exe}/scripts/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "**Honor Editor 1.1.1**: shows you how to hide the game's pop-ups, and the Easy Setup finds more ports.\r\n\r\nThe game still shows a small emoji on the right when you do something bad. It does not change a profile you picked: Honor Editor holds it.\r\n\r\nTo hide it, open this in the game:\r\n\r\n> **Settings › UI › HUD Notifications › Criminal Profile › Off**\r\n\r\n**What's new**\r\n- The Easy Setup knows the runners VISE 1.0.1 supports (60+). New: CoinTosser, LMB, Hustler, Yotikz, ViBox, Dagorhir, Off-Record, GhostX, Sludgemu, JBox and others.\r\n- It also finds a VISE for Kelvaroq hook that you added in **Coroq**.\r\n- When it is done, it shows in color how to hide the pop-ups, on Windows and in `install-linu"
+      }
     }
   ]
 }

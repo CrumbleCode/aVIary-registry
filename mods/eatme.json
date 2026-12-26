@@ -67,6 +67,33 @@
       "changelog": {
         "en": "First release.\n\n- EatMe, a food delivery app on the game's phone: 24 places, 176 dishes and drinks\n- Couriers on scooters or in cars who find you and hand you the bag\n- Groceries, delivered in a box or bought by you in a store\n- The fridges in your safehouses show what you really have at home\n- Settings in the app\n\nTo install: close the game, extract the zip and run `Install.cmd`, or copy the `plugins` and `scripts` folders by hand (see README). Needs GTA VI v1.0.2.1 with the whole VISE package (ViceHook.dll, `plugins/vise-luau.asi` and `scripts/lib`).\n\nWorks on LMB and VODKA, with keyboard…"
       }
+    },
+    {
+      "version": "1.0.1",
+      "released": "2026-12-26",
+      "asset": {
+        "url": "https://github.com/Vausito/eatme/releases/download/v1.0.1/EatMe-1.0.1.zip",
+        "sha256": "5077c56df4c1a80511768ae6b8dfbf6ba415dd10fb54a786e375fd308ee89d17",
+        "size": 1366437
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "EatMe/plugins/**",
+          "to": "{exe}/plugins/"
+        },
+        {
+          "from": "EatMe/scripts/**",
+          "to": "{exe}/scripts/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "Your fridge can run out now.\n\n**Fixed**\n- Food in your safehouses never ran out: you could take the same item forever. What you take is now gone, in the fridge and in the kitchen cupboard (#3)\n- Back (B or circle on a controller) closed the whole phone. It now goes back one page\n- Homestead: its fridge now shows your food. Its free drinks only show when you have nothing at home\n\n**New**\n- Two more price settings: 80% and 200% more than in the shops (#2)\n- In safehouses with a cupboard, chips and bars are in the cupboard and drinks are in the fridge\n\nTo update: close the game, extract the zip and run `Install.cmd` again. Your orders and settings are kept.\n\nPlayed on LMB 0.8.1 with VISE 1.0.0 "
+      }
     }
   ]
 }

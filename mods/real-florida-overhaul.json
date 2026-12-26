@@ -271,6 +271,32 @@
       "changelog": {
         "en": "## What's New in v3.1.0\n\n- **Real Miami Signs v2.3.0, Real Brands VI v1.13.0, Real South Florida v1.11.2, Real iPhone v1.2.2, Real Apps VI v1.7.2.**\n- **Global Far-Distance LOD & SLOD2 Visibility Upgrade (80m to 350m+):**\n  - Rebuilt and verified **48 distant city-block bundles** (**22 SLOD1** + **26 SLOD2**, `farverify ok=48/48`) in `mods/stream/real-miami-far/`, bringing the distant skyline library to **289 `.zdd` bundles**.\n  - Added **28 new baked `far-signs` textures** (`mods/textures/real-miami/far-signs/`) so modded brands stay sharp from highway approach all the way down the block: **Cash App** daytime green `$` (fixing distant purple `buckme`), **7-Eleven** (Key Largo & across Leoni"
       }
+    },
+    {
+      "version": "3.2.0",
+      "released": "2026-12-26",
+      "asset": {
+        "url": "https://github.com/ZBGC/Real-Florida-Overhaul/releases/download/v3.2.0/Real-Florida-Overhaul-v3.2.0.zip",
+        "sha256": "19e2b153f504a4def5b8531102e2f8a886804d4a8519ef83129623af46ca47b4",
+        "size": 1631288611
+      },
+      "builds": {},
+      "install": [
+        {
+          "from": "bin/mods/**",
+          "to": "{exe}/mods/"
+        },
+        {
+          "from": "bin/scripts/**",
+          "to": "{exe}/scripts/"
+        }
+      ],
+      "keep_on_update": [
+        "{exe}/scripts/lib/real_apps_vi_config.luau"
+      ],
+      "changelog": {
+        "en": "## What's New in v3.2.0\n\n- **Real iPhone v1.3.0, Real Apps VI v1.8.0, Real Brands VI v1.14.0, Real Miami Signs v2.3.1, Real South Florida v1.11.3.**\n- **iPhone 18 Pro Screen, Bezel, Square Highlight Ring & Dynamic Island UI Overhaul (Credit: [JustBlan1984](https://github.com/JustBlan1984)):**\n  - Upgraded `prop_am_smartphone_01a.zft` and added rounded full-glass `le_screen_b_smartphone_01a.zdr` closing the screen-to-bezel gap so the display fills the rounded glass cleanly.\n  - Added **46 stock-verified native `.zmt` phone UI layouts** (using GTA VI's 32-bit JOAAT lookup hashes): smaller top status bar (`phone_home_main_onf7cxa.zmt`), white rounded-square selection ring (`phone_app_tile_ysmc4"
+      }
     }
   ]
 }

@@ -149,6 +149,34 @@
       "changelog": {
         "en": "## GTA 6 · Настоящие 100 % — чек-лист v2.1.2 (C++ .asi)\n\n**VODKA закрыт 24.12.2026 (DMCA Take-Two) — мод не привязан к VODKA: это плагин VISE, и он ставится на любой раннер с VISE.**\n\n**Другие порты (экспериментально)**\n\n- VISE поддерживает 45+ раннеров: **VIctory-Bogdy** (victory-bogdy), LarpCity, CNF-Larp, Larp-AMD, ReVIctory, VIctory, Vesper, Darner, Clancy, Kestrel-Next, GIMZZY, Linux `PengVIn`/`xmem` и др. (полный список — в [README VISE](https://github.com/letilav0/VISE)).\n- Мод берёт пути к `scripts\\.data`, звукам и теме от `vise_core.dll`, поэтому на другом VISE-раннере ставится так же: поставить VISE → `install.bat` в папку раннера (или вручную: `plugins\\checklist.asi`, `scripts\\sou"
       }
+    },
+    {
+      "version": "2.1.3",
+      "released": "2026-12-26",
+      "asset": {
+        "url": "https://github.com/PoiSoNsosal/gta6-checklist/releases/download/v2.1.3/gta6-checklist-v2.1.3.zip",
+        "sha256": "8b72c1442a1e223ecb5b217ab0610069e8b590a6383f6d1bd05aea2310b7676c",
+        "size": 3155495
+      },
+      "builds": {},
+      "install": [
+        {
+          "from": "gta6-checklist/plugins/checklist.asi",
+          "to": "{exe}/plugins/"
+        },
+        {
+          "from": "gta6-checklist/scripts/sounds/**",
+          "to": "{exe}/scripts/sounds/"
+        },
+        {
+          "from": "gta6-checklist/scripts/save_sync/*.json",
+          "to": "{exe}/scripts/save_sync/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "## v2.1.3 — English: описания карточек переведены\n\nГлавный баг EN-режима из 2.1.1 исправлен: описания карточек теперь английские.\n\n### Что нового\n- **Переведены все описания базы**: «описание», «где найти», «условия появления», предупреждения и подзадачи — 3552 уникальные строки (~263 тыс. символов).\n- **EN-режим**: карточки (описание, «где найти», предупреждения, подзадачи), тосты-предупреждения («Точка невозврата», «Доступна миссия», «Миссия: …»), подсказки и названия категорий коллектаблов в тостах — по-английски. Если перевода строки нет — показывается русская.\n- **Поиск** в EN-режиме ищет и по английским описаниям.\n- Данные: `CDItem` расширен полями `s_desc_en, s_info_en, s_appear_en, s"
+      }
     }
   ]
 }

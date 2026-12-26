@@ -105,6 +105,29 @@
       "changelog": {
         "en": "**Now works without Kerosene.** Use Mission Control in Kerosene's menu, or with a menu of its own. It still needs ViceHook, which Kerosene and VISE bring.\r\n\r\n- **A menu of its own.** Press End, or RB + d-pad down on a controller. You can change the key in Settings.\r\n- **An installer.** It finds your ports, and you pick Kerosene's menu or its own.\r\n- **Updates.** Open the installer to see if there's a newer version, and press **Update** to get it for all your ports. This works from this version on.\r\n- **Fast Cutscene Skip.** A new setting that skips at once in more places. It can skip some…"
       }
+    },
+    {
+      "version": "0.3.0",
+      "released": "2026-12-26",
+      "asset": {
+        "url": "https://git.gtahub.st/VI-Nexus/Mission-Control/releases/download/v0.3.0/NexusToolkit.asi",
+        "sha256": "89d0e676c421fd1016459daaa94330fa65468e736a70abfb30e5991f427d3b13",
+        "size": 2520576
+      },
+      "builds": {
+        "larp-more-better": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "NexusToolkit.asi",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "**Mission Control is now Nexus Toolkit.** Same project, rebuilt, with a lot more in it. This is a beta.\r\n\r\n- **Missions.** Skip or replay missions, checkpoints and cutscenes, as before.\r\n- **Doors.** Unlock the doors near you, or have them open as you walk up. Two separate switches.\r\n- **Vehicles.** Steal any vehicle, get in the one you look at, change seats, remove trackers, drive on water or through traffic, stop traffic.\r\n- **On Foot.** Double and triple jump, air dash, walk on water, and a spot to go back to.\r\n- **Shops anywhere.** Barber, nails, tattoos, clothes and the mod shop where you stand, free, with every style. Made by D-E-N-U for Kerosene.\r\n- **Bags.** Carry more loot, 1x to 20"
+      }
     }
   ]
 }

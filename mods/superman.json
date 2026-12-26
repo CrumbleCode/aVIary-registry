@@ -182,6 +182,35 @@
       "changelog": {
         "en": "## Fixed\r\n- Flying low and fast over water: the wake behind you was missing with VISE 1.0.0, and boats could be left behind in the sea. The wake is back and nothing is left behind.\r\n- Six stars with the military on: with VISE 1.0.0 the fighter jets had no pilot and fell out of the sky. They attack you again.\r\n\r\n## Fixed in v1.2.3\r\n- Crash: the game could close, and run slowly, while you held a car or bike in the middle of the city. This was in the older versions too.\r\n- PlayStation controllers: the menu now really shows their own button names when you play through VODKA. In v1.2.2 it still showed the Xbox names there.\r\n- Controllers: the menu no longer gets stuck on \"press...\" when you set a"
       }
+    },
+    {
+      "version": "1.2.5",
+      "released": "2026-12-26",
+      "asset": {
+        "url": "https://github.com/iDannyMZ/SuperGTA/releases/download/v1.2.5/SuperGTA-v1.2.5-by-DannyMZ.zip",
+        "sha256": "0188f3ac4c270a2e102115034e9aa7f225f2e762447b2821dcc7cae5722f2cbe",
+        "size": 29543503
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "packages/**",
+          "to": "{exe}/packages/"
+        },
+        {
+          "from": "mods/**",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [
+        "{mods}/superman_settings.ini"
+      ],
+      "changelog": {
+        "en": "## Fixed\r\n- Flying without animations: he could stand or walk in the air, with no message at all. When the game threw his flying animation away a few times in a row, for example right after loading a save, the mod gave up on it. Now it keeps trying until it plays.\r\n- Black screen when entering the game, reported with VODKA 0.9.0 and Tequila: the cause that was reported is removed. I could not test on those two myself, so please tell me if you still get it.\r\n- The installer now finds Tequila and RIRIN. If you pick a folder inside a zip, it tells you to unpack it first.\r\n- If the game can't read the animations at all, or an old ViceHook.dll is in the way, a message now says so.\r\n\r\n## Fixed in "
+      }
     }
   ]
 }

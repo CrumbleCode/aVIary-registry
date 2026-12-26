@@ -18,7 +18,11 @@
     "en": "At any wardrobe open Accessories and choose Stash Bags. Your character tries each bag on; press Wear to keep one.",
     "nl": "Open bij een kleerkast Accessories en kies Stash Bags. Je personage past elke tas; druk op Wear om er een te houden."
   },
-  "images": [],
+  "images": [
+    "https://raw.githubusercontent.com/sjackp/Too-Much-Baggage/main/images/cover.jpg",
+    "https://raw.githubusercontent.com/sjackp/Too-Much-Baggage/main/images/menu.jpg",
+    "https://raw.githubusercontent.com/sjackp/Too-Much-Baggage/main/images/lucia-black-gray.jpg"
+  ],
   "claims": {
     "files": [],
     "hotkeys": []

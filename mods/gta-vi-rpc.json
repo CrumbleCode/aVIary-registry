@@ -96,6 +96,29 @@
       "changelog": {
         "en": "**Better logs for when place names turn off** (#2), and your Windows user name kept out of the log.\r\n\r\n- **Place names:** before it reads where you are, the mod checks 10 spots in the game's code. If one doesn't match, place names stay off. The log now says which spot differs and, when another mod has put a jump there (the usual way mods hook the game), which file that jump goes into. Offsets and file names only.\r\n- **Your user name:** folders in `vi_rpc.log` now show `%USERPROFILE%` or `<user>` instead of your Windows user name. Lines an older version already wrote stay as they were, so before you paste a log into an issue, delete `vi_rpc.log` (and `vi_rpc.old.log`), play once and post the "
       }
+    },
+    {
+      "version": "0.5.0",
+      "released": "2026-12-26",
+      "asset": {
+        "url": "https://github.com/c4k3ss/GTA-VI-RPC/releases/download/v0.5.0/vi_rpc.zip",
+        "sha256": "c224dac5e951b98fbba9bf6702b593011a5dae53115f47972f9ce1d06e66e2fa",
+        "size": 291163
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "vi_rpc.asi",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "**The big presence update:** what you're doing, the vehicle you're in, the radio station you're listening to, Jason or Lucia, your wanted stars, settings for what the presence shows, and the presence in French.\r\n\r\n- **What you're doing:** Exploring, Driving, Riding (motorbikes and scooters), Cycling, Flying, Sailing or Swimming, before the place: \"Driving through Stockyard, Vice City\".\r\n- **The vehicle's name:** maker and model, from the game's own text: \"Riding a Nagasaki SFB 1000 through Decor District\". The mod still ships no game text.\r\n- **The radio station** you're listening to in a vehicle, in the street's place: \"♪ AfroBank FM\". On [GTA VI Spotify Radio](https://github.com/c4k3ss/GTA"
+      }
     }
   ]
 }

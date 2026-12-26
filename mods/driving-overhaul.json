@@ -145,6 +145,29 @@
       "changelog": {
         "en": "## Patch notes\n\n### VISE / telemetry\n- Added a direct vehicle-throttle fallback for VISE installs where the ViceHook `getPadState` bridge is empty.\n- Added startup logging of the bridge and game versions (`bridge 0x... game 0x...`).\n- A missing game base now produces a log line and an in-game notification after 5 seconds instead of silently showing a dead HUD.\n- Added `nativeExists` guards for wheel traction, speed vector, throttle input and camera natives.\n\n### Controls\n- The HUD key is now configurable from F11; default is **F9**.\n- Menu and system keys are rejected while binding, preventing the hood/HUD keys from blocking F11, F12 or menu navigation.\n- Existing `hood_cam_key=189` configs "
       }
+    },
+    {
+      "version": "0.3.0",
+      "released": "2026-12-26",
+      "asset": {
+        "url": "https://github.com/atef1995/gta6-driving-overhaul/releases/download/v0.3.0/DrivingOverhaul-v0.3.0.zip",
+        "sha256": "41fc6f4bfd506c05f843823351648f4c3ccfab7b12cb6c12c485ae8597f45424",
+        "size": 3188851
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "DrivingOverhaul.asi",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "Driving Overhaul 0.3.0\n\nThe HUD is now five picture styles plus the drawn ones, every readout can be placed in game, and the gearbox/assist work from 0.2.x is unchanged.\n\nNew HUD styles\n- M5 dial (dial_m5.png): single BMW M5 speedometer.\n- BMW M5 cluster (dial_cluster.png): wide cluster, speed and tacho needles, fuel needle, fuel and clock in the segment strip.\n- M5 twin (dial_m5.png + dial_tacho.png): the M5 speedo plus a tacho carrying the fuel percentage and the clock. This is now the default style.\n- AMG dial (dial_amg.png): 330 km/h speedo and 0-8 tacho on one picture, gear field drawn inside the tacho, printed fuel bar filled from the tank level.\n- AMG cluster (dial_amg2.png): same dia"
+      }
     }
   ]
 }

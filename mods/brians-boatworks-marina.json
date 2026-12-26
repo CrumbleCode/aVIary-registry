@@ -18,7 +18,12 @@
     "en": "In free roam stop at the boat lift at Brian's Marina, stay at the helm, put your phone away and press Inspect.",
     "nl": "Stop in free roam bij de bootlift van Brian's Marina, blijf aan het roer, berg je telefoon op en druk op Inspect."
   },
-  "images": [],
+  "images": [
+    "https://raw.githubusercontent.com/sjackp/brians-boatworks-marina/main/images/cover.jpg",
+    "https://raw.githubusercontent.com/sjackp/brians-boatworks-marina/main/images/torlan.jpg",
+    "https://raw.githubusercontent.com/sjackp/brians-boatworks-marina/main/images/phone-app.jpg",
+    "https://raw.githubusercontent.com/sjackp/brians-boatworks-marina/main/images/services.jpg"
+  ],
   "claims": {
     "files": [],
     "hotkeys": []

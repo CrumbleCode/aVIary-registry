@@ -292,6 +292,46 @@
       "changelog": {
         "en": "## 更新内容 / What's new\n\n- **网络电台支持独立音量**。默认跟随全局，也可为每个频道单独设置 0%–200%。独立值直接替代全局值，0% 静音但保持连接。本地音乐继续使用全局音量。\n- **直接在游戏内频道列表调节**。打开「网络广播」，高亮任意频道，用左右键或手柄十字键每次调整 5%，支持长按。按 R / 手柄 X 恢复跟随全局，按 Enter / 手柄 A 切台。调节其他频道不会打断当前播放。\n- **RadioManager 支持试听和同步**。编辑收藏时取消勾选「跟随全局音量」，试听时拖动滑块即可听到变化。保存后自动同步至游戏，无需重新载入或重连。频道改名或移动分组后保留音量。\n\n<details>\n<summary>English</summary>\n\n- **Per-station volume** for internet radio. Each station follows global volume by default. Set an override from 0% to 200% to replace the global value. Zero mutes the stream without disconnecting. Local music still uses global volume.\n- **Adjust directly in the station list.** Highlight any station under **Internet radio** and press or hold left/righ"
       }
+    },
+    {
+      "version": "0.7.0",
+      "released": "2026-12-26",
+      "asset": {
+        "url": "https://github.com/Rxdey/radio-subtitles-mod/releases/download/v0.7.0/radio-subtitles-v0.7.0.zip",
+        "sha256": "94ec2f501ed9d05599687bbf14f1c440a133fa40ff9366bb149441e0835041ff",
+        "size": 13383600
+      },
+      "builds": {
+        "larpcity": "untested"
+      },
+      "install": [
+        {
+          "from": "mods/radio-subtitles.asi",
+          "to": "{mods}/"
+        },
+        {
+          "from": "mods/self-radio/*.tsv",
+          "to": "{mods}/self-radio/"
+        },
+        {
+          "from": "mods/self-radio/*.txt",
+          "to": "{mods}/self-radio/"
+        },
+        {
+          "from": "mods/self-radio/*.md",
+          "to": "{mods}/self-radio/"
+        },
+        {
+          "from": "mods/self-radio/*.png",
+          "to": "{mods}/self-radio/"
+        }
+      ],
+      "keep_on_update": [
+        "{mods}/self-radio/config.ini"
+      ],
+      "changelog": {
+        "en": "## 更新内容 / What's new\n\n- **支持第三方收音机播放自电台**。公寓室内外等第三方收音机选择自电台后，可正常播放本地音乐和网络广播，不再播放模板电台声音。外部播放和下车不熄火续播会显示曲名并支持轮盘操作提示，歌词字幕仍只在玩家自己的电台显示。\n- **固定使用游戏原生混音**。移除独立播放器，设置中移除「音频输出」选项，旧配置中的 `AudioMode` 会被自动忽略。自电台统一跟随游戏电台音量；RadioManager 桌面试听不受影响。\n- **字幕大小可分别调节**。新增电台字幕和警用字幕大小，范围 75%–200%，每次 5%，按 `X` 或手柄 `X` 恢复 100%。两类字幕以屏幕中线为分界，电台字幕向下扩展，警用字幕向上扩展，并自动换行或缩小超长文本。\n- **设置菜单拦截按键**。打开设置菜单时会阻止按键（尤其是左右键）冒泡到游戏，避免调整菜单时误操作游戏。\n\n<details>\n<summary>English</summary>\n\n- **Self Radio on third-party radios.** Apartment and other world radios can now play local music and internet streams when Self Radio is selected instead of the template station audio. External radios and playback that continues after leaving a vehicle show"
+      }
     }
   ]
 }

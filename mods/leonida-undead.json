@@ -306,6 +306,33 @@
       "changelog": {
         "en": "## Leonida Undead v1.7.1 — Support button\r\n\r\n**You want to support me? Buy me a coffee.** A small update: a **SUPPORT ME · BUY ME A COFFEE** line in the F4 menu, just above Close. It opens [ko-fi.com/ssyst3m](https://ko-fi.com/ssyst3m) in your browser. The mod stays free and nothing is locked.\r\n\r\nNothing else changes since [v1.7.0](https://github.com/ssyst3mfr/leonida-undead/releases/tag/v1.7.0). In co-op, v1.7.1 and v1.7.0 use the same network version, so they can play together. The button was tested outside the game.\r\n\r\n### Install / update\r\nClose the game, extract the zip and copy the contents of its `mods` folder into the `mods` folder next to `vodka.exe`, replacing files when asked. You"
       }
+    },
+    {
+      "version": "1.8.0",
+      "released": "2026-12-26",
+      "asset": {
+        "url": "https://github.com/ssyst3mfr/leonida-undead/releases/download/v1.8.0/LeonidaUndead-v1.8.0.zip",
+        "sha256": "5a0c89def71b42b6e195f6d05594f23d048b971f2dae8710e7908e40d487ec1d",
+        "size": 24703006
+      },
+      "builds": {
+        "darner": "untested",
+        "larpcity": "untested",
+        "victory": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "LeonidaUndead-v1.8.0/mods/**",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [
+        "{mods}/ZombieMode.ini"
+      ],
+      "changelog": {
+        "en": "## Leonida Undead v1.8.0 — The mystery box is in the world\r\n\r\n### The mystery box\r\n- **A real 3D chest, in all four maps.** It stands in the arena, you cannot walk through it, and it has its own marker on the map.\r\n- **You open it on the spot.** Walk up to it and press **E** (right on the D-pad) to pay $1,500. It can no longer be opened from the F4 menu, which now only tells you how far it is or when it comes back.\r\n- **3D weapons.** The weapons cycle above the open chest as real 3D models, then yours stays in the air. Press **E** again to take it: you have 12 seconds, or it is lost.\r\n- **Co-op.** Everyone sees the same box, the same draw and the same weapon. One player at a time; each playe"
+      }
     }
   ]
 }

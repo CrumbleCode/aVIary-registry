@@ -266,6 +266,32 @@
       "changelog": {
         "en": "## What's New in v1.7.2\n\n- **Synced v3.1.0 Release Alignment:** updated script version headers, `vise.mod.json`, and `Install.bat` to `1.7.2`.\n\n### Install\n1. Close GTA VI, VODKA, and Tequila.\n2. Extract the zip and double-click **`Install.bat`** (click **Install** or **Update**). Use **Customize parts** to toggle individual components or skip vehicle names if running another car pack (remembered automatically on future updates).\n3. Start the game. Built for **VISE v1.0.0+** (4,096 text-label slots, numeric `0x.zdd` overrides, and 2 GiB parallel `.dgtex` loading).\n"
       }
+    },
+    {
+      "version": "1.8.0",
+      "released": "2026-12-26",
+      "asset": {
+        "url": "https://github.com/ZBGC/Real-Apps-VI/releases/download/v1.8.0/Real-Apps-VI-v1.8.0.zip",
+        "sha256": "aef4a559895565cec123b8d1d76b0d60ae8dc218e8afa5c423fe108374fe25da",
+        "size": 3620375
+      },
+      "builds": {},
+      "install": [
+        {
+          "from": "bin/scripts/**",
+          "to": "{exe}/scripts/"
+        },
+        {
+          "from": "bin/mods/**",
+          "to": "{exe}/mods/"
+        }
+      ],
+      "keep_on_update": [
+        "{exe}/scripts/lib/real_apps_vi_config.luau"
+      ],
+      "changelog": {
+        "en": "## What's New in v1.8.0\n\n- **Cleaned Square App Icons, Cash App Bank Swap & Wallpapers (Credit: [JustBlan1984](https://github.com/JustBlan1984)):**\n  - Cleaned outer edges on **36 square app icons** so they sit flush inside the square selection ring with zero rounded-mask border artifacts.\n  - Added **2 new Cash App icons** (`real_apps_vi_cashapp_premium.dgtex` & `_small.dgtex`) turning the purple bank icon into Cash App.\n  - Updated all **8 app wallpapers** to align cleanly with the tighter Dynamic Island top status bar (pairs directly with Real iPhone v1.3.0).\n- **Synced Script Headers:** updated header comments, `VERSION` string, and `vise.mod.json` to `1.8.0`.\n\n### Install\n1. Close GTA V"
+      }
     }
   ]
 }

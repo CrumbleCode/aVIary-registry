@@ -170,6 +170,29 @@
       "changelog": {
         "en": "## VIStancer v1.3.1 (GTA VI 1.0.2.1 / VISE)\n\n**Created by Bepsi** — independent GTA VI mod, not affiliated with or endorsed by the original VStancer team.\n\n### Fixed\n- **Mod-Shop Off-Road Lift Kit & Wheel Swap Compatibility:** Fixed an issue where VIStancer's 0.50 s drift watchdog could overwrite newly equipped mod-shop Off-Road Lift Kits or wheel/tyre upgrades back to the pre-mod-shop baseline.\n  - Untouched (stock-tuned) vehicles now automatically refresh their baseline when upgraded in a mod shop instead of reverting.\n  - Vehicles with active VIStancer tuning automatically adapt to newly swapped stock tyre/rim dimensions in the mod shop.\n\n### Installation\n1. Download **VIStancer-v1.3.1-wi"
       }
+    },
+    {
+      "version": "1.3.2",
+      "released": "2026-12-26",
+      "asset": {
+        "url": "https://github.com/Bepsiii/VIStancer/releases/download/v1.3.2/VIStancer-v1.3.2-windows-x64.zip",
+        "sha256": "d7f7e3abc43ae4967254e27d0a078522559e0b0ca5fc81504aa1e1033ce616f4",
+        "size": 248187
+      },
+      "builds": {},
+      "install": [
+        {
+          "from": "plugins/**",
+          "to": "{exe}/plugins/"
+        }
+      ],
+      "keep_on_update": [
+        "{exe}/plugins/VIStancer.ini",
+        "{exe}/plugins/VIStancer/presets.ini"
+      ],
+      "changelog": {
+        "en": "## VIStancer v1.3.2 (GTA VI 1.0.2.1 / VISE)\n\n**Created by Bepsi** — independent GTA VI mod, not affiliated with or endorsed by the original VStancer team.\n\n### Fixes\n- **VI Persistence 60 Cars & Mod-Sync Fitment Persistence:**\n  - Expanded the 0.50 s drift watchdog to monitor **all** wheel & fitment fields (`tyre_radius`, `rim_radius`, `vis_width`, `track_offset`, `hub_offset`, `camber_rad`, `susp_height`, and `hydraulic_raise`) on every wheel so persistence mods that re-sync LSC mods right after spawn no longer wipe camber, poke, or wheel width.\n  - Added an 8-second post-exit parked-vehicle watcher (polling every 0.50 s) that restores fitment if a persistence mod resets your car upon exiti"
+      }
     }
   ]
 }

@@ -56,6 +56,26 @@
       "changelog": {
         "en": "**No Relationship 1.0.0**: Jason and Lucia stay **Hot Together (4/4)**. Nothing the game counts makes their relationship worse: the mod puts it back the next frame.\r\n\r\n- Works on every PC port VISE supports: VODKA, VODKA-RDNA, LarpCity / CNF-Larp, Larp-AMD, VIctory-Bogdy, GIMZZY, ReVive, DarlingLucia, Clancy, JustCity, Kestrel-Next and the others. Kelvaroq with VISE for Kelvaroq, Linux (xmem, PengVIn) with `install-linux.sh`.\r\n- The four relationships were measured in the game: Hot Together 86 to 100, Crazy in Love 61 to 85, Partners in Crime 21 to 60, Running on Empty 0 to 20. The mod holds the value at 100.\r\n- While the story locks the relationship for a scene, the mod waits.\r\n- Switch it off in **VISE Menu** (Insert or F4) › **Extensions & Custom Menus** › **No Relationship**.\r\n\r\n| File | What it is |\r\n| --- | --- |\r\n| `NoRelationship-1.0.0-EasySetup.zip` | Windows: extract it and double-click `Install No Relationship.cmd`. It finds your runner, installs or updates VISE (after checking the download's SHA-256) and puts the mod in place. Linux: `install-linux.sh`. |\r\n| `NoRelationship-1.0.0.zip` | The script alone, to install by hand next to VISE, with `install-linux.sh`. |\r\n| `SHA256SUMS.txt` | Checksums of the files above. |\r\n\r\nWant to pick the relationship yourself? Use [Relationship Editor](https://github.com/noburuboer/gta6-relationship-editor). Want Jason and Lucia to stay Professional too? [No Honor](https://github.com/noburuboer/gta6-no-honor).\r\n\r\nBy noburu (Fluxer: noburu#5904)\r\n"
       }
+    },
+    {
+      "version": "1.0.1",
+      "released": "2026-12-26",
+      "asset": {
+        "url": "https://github.com/noburuboer/gta6-no-relationship/releases/download/v1.0.1/NoRelationship-1.0.1.zip",
+        "sha256": "b8f9a2e371a0831ed50ef3b6c4ca02fd7023990ddb38645273ae5f9fe91a2452",
+        "size": 10732
+      },
+      "builds": {},
+      "install": [
+        {
+          "from": "scripts/no_relationship.luau",
+          "to": "{exe}/scripts/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "**No Relationship 1.0.1**: shows you how to hide the game's pop-ups, and the Easy Setup finds more ports.\r\n\r\nThe game can still show a small notice on the right when something hurts the relationship. With No Relationship on, it changes nothing: Jason and Lucia stay Hot Together.\r\n\r\nTo hide it, open this in the game:\r\n\r\n> **Settings › UI › HUD Notifications › Relationship › Off**\r\n\r\n**What's new**\r\n- The Easy Setup knows the runners VISE 1.0.1 supports (60+). New: CoinTosser, LMB, Hustler, Yotikz, ViBox, Dagorhir, Off-Record, GhostX, Sludgemu, JBox and others.\r\n- It also finds a VISE for Kelvaroq hook that you added in **Coroq**.\r\n- When it is done, it shows in color how to hide the pop-ups, "
+      }
     }
   ]
 }

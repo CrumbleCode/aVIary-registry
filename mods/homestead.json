@@ -286,6 +286,34 @@
       "changelog": {
         "en": "## Homestead 0.4.1\n\n**Merry Christmas! There's a free holiday pack for your homes, and Jason and Lucia now have a day of their own at home.**\n\n![The Christmas decorations in a showroom: a tree with gifts, a mantel with stockings under a Homestead neon, a glowing reindeer and tree](https://git.gtahub.st/seven/homestead/releases/download/v0.4.1/christmas.jpg)\n\n### New\n\n- **Christmas pack.** 24 decorations for your home and yard: a tree, gifts, stockings, wreaths, snow globes, rugs, a Homestead neon, and a reindeer and tree that light up your yard at night. It's an optional 40 MB download. Get it under **Add-ons** in the new [Homestead.exe](https://git.gtahub.st/seven/homestead-installer/releas"
       }
+    },
+    {
+      "version": "0.5.0",
+      "released": "2026-12-26",
+      "asset": {
+        "url": "https://git.gtahub.st/seven/homestead/releases/download/v0.5.0/Homestead-0.5.0.zip",
+        "sha256": "e2369143fece20406c738ca60e0b7d55b78caedf2902b73a2605deb89f6c60a6",
+        "size": 97267933
+      },
+      "builds": {
+        "larpcity": "untested",
+        "victory": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "homestead.dll",
+          "to": "{mods}/"
+        },
+        {
+          "from": "Homestead/**",
+          "to": "{mods}/Homestead/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "## Homestead 0.5.0\n\n**Three new homes, arcade machines you can play, gun lockers and 17 new animals.**\n\n![Peacock Bay Houseboat on the water, Ocean Beach Condo's block and the Waning Sands Trailer](https://git.gtahub.st/seven/homestead/releases/download/v0.5.0/new-homes.jpg)\n\n### New\n\n- **Peacock Bay Houseboat, $350,000.** Two bedrooms, two showers, fridges on both decks and a TV over the open upper deck, with two parking spaces in the marina's car park.\n- **Ocean Beach Condo, $65,000.** A furnished two-bedroom condo on the top floor, with a parking space behind the block. Here and in 10th Ave Apartment, **H** now also takes out the fitted kitchen, the bathtub, the toilet, the sinks, the coo"
+      }
     }
   ]
 }

@@ -60,6 +60,35 @@
       "changelog": {
         "en": "Initial release for GTA VI (PC / Build 1.0.2.1 · VODKA / Larp / VISE). Works automatically out of the box with no hotkeys required. Extract hat_mask_combo.asi and hat_mask_combo.toml into C:\\Users\\parla\\AppData\\Local\\VODKA\\mods\\."
       }
+    },
+    {
+      "version": "1.3.1",
+      "released": "2026-12-26",
+      "asset": {
+        "url": "https://github.com/Yuskay0/Wear-Hat-Mask-Glasses-Together-GTA-VI/releases/download/v1.3.1/WearHatMaskGlassesTogether_GTA6_v1.3.1.zip",
+        "sha256": "55966cf7005cf2b94c02eac628043d00c9e94bd9fb6ebd62a73706f1b6d2d64d",
+        "size": 138381
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "hat_mask_combo.asi",
+          "to": "{mods}/"
+        },
+        {
+          "from": "hat_mask_combo.toml",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [
+        "{mods}/hat_mask_combo.toml"
+      ],
+      "changelog": {
+        "en": "Fixed mod failing to activate if the game stayed in the main menu or took longer than 2.5 minutes to load:"
+      }
     }
   ]
 }

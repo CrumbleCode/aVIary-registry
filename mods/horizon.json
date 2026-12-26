@@ -67,6 +67,26 @@
       "changelog": {
         "en": "GTA VI (1.0.2.1) vehicle tuning menu. See the [README](https://github.com/RoCk3T-L/horizon#readme) for install steps, controls and building.\n\n**In this release**\n- Tyre grip split into front and rear rows\n- Damping split into per-axle bump and rebound rows\n- Wheel width split into front and rear rows, ordered by the size they measured\n- Added roll stiffness and suspension stiffness rows\n- Downforce and drag moved into a new Aero section\n- Drive preset shows custom values when they no longer match a preset\n- Anti-roll row removed while its base values are under investigation"
       }
+    },
+    {
+      "version": "1.0.2",
+      "released": "2026-12-26",
+      "asset": {
+        "url": "https://github.com/RoCk3T-L/horizon/releases/download/v1.0.2/Horizon.asi",
+        "sha256": "bc9da304247e168e756d799f2efb5dd8bcc78fd6c08370db97a864ecfc0374c3",
+        "size": 6234624
+      },
+      "builds": {},
+      "install": [
+        {
+          "from": "Horizon.asi",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "GTA VI (1.0.2.1) vehicle tuning menu. See the [README](https://github.com/RoCk3T-L/horizon#readme) for install steps, controls and building.\n\n**In this release**\n- Ride height, final drive and tyre width now show in real units (cm, ratio, mm)\n- Added traction bias, low-speed traction loss, suspension travel, centre of mass, wheel mass, ABS bias, shift delay and inertia rows\n- The full menu only shows with a loaded, tunable car; otherwise a short hint is shown\n- Sections regrouped under General; added Tire grip and Transmission groups; removed the Wheels section and the gear chart\n- Ride height split into front and rear rows, with 0 cm centred on the bar; old merged-slot height items migrate "
+      }
     }
   ]
 }

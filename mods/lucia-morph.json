@@ -114,6 +114,32 @@
       "changelog": {
         "en": "**Every NPC now gives Lucia its real body, and a new Outfit Maker lets you build looks piece by piece.** The menu has been redesigned around a live mannequin and works with the mouse.\r\n\r\n## What changed\r\n\r\n**The NPC's real body.** The body profile is read on the exact NPC model once it has settled, then fitted onto Lucia's own profile, so a second donor keeps nothing of the first. Lucia keeps her head and her height (scale 0.942). The look survives the game's outfit changes, clothing shops and a script reload. ViceHook.log reports how many body controls were found, how many differ from Lucia and the scale reached.\r\n\r\n**Outfit Maker.** 21,595 catalogued pieces are grouped into 5,476 items wit"
       }
+    },
+    {
+      "version": "0.9.1",
+      "released": "2026-12-26",
+      "asset": {
+        "url": "https://github.com/ssyst3mfr/lucia-morph/releases/download/v0.9.1/LuciaMorph-v0.9.1.zip",
+        "sha256": "8bf9879f2b504e0f8b55411716c9cf794d72841bf5222cb06406a2bf89133b14",
+        "size": 1786554
+      },
+      "builds": {
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "mods/MorphMenu.asi",
+          "to": "{mods}/"
+        },
+        {
+          "from": "mods/LuciaMorph.png",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "**Lucia Morph can now repair an invisible Lucia.** Some saves made with a character mod that was later removed load her without a head or a body. This version gives her own parts back.\n\n## What changed\n\n**Repair for a broken save.** When the game loads Lucia without a head, and the same broken look is read for six seconds on foot and outside cutscenes, the mod puts back her own head, eyes, teeth, brows, lashes and skin, plus her body if it is missing. Clothes, hair and body parts she still wears are kept. If she has no clothes left, she also gets a basic outfit. The mod checks the result, then asks you to save to a new slot. It never changes a complete look, and it stops after two tries.\n\n**"
+      }
     }
   ]
 }
