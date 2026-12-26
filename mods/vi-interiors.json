@@ -45,6 +45,39 @@
   ],
   "versions": [
     {
+      "version": "0.7.1-win.11",
+      "released": "2026-12-26",
+      "asset": {
+        "url": "https://github.com/CrumbleCode/vi-interiors-win/releases/download/v0.7.1-win.11/vi-interiors-windows-0.7.1.zip",
+        "sha256": "a2b0fcee0381b95bc76f687d4f5e3a5788aeb638dc265dd9bc63d3178ccd0484",
+        "size": 9373024
+      },
+      "builds": {
+        "larp-more-better": "works",
+        "victory-bogdy": "works",
+        "vodka": "works"
+      },
+      "install": [
+        {
+          "from": "addon-packs.asi",
+          "to": "{mods}/"
+        },
+        {
+          "from": "addon-packs/recipes/**",
+          "to": "{mods}/addon-packs/recipes/"
+        }
+      ],
+      "keep_on_update": [],
+      "reviewed": {
+        "by": "CrumbleCode",
+        "on": "2026-12-26"
+      },
+      "changelog": {
+        "en": "A snap gun opens locked homes too, when you have one. For other mods: a building can be locked so that only a snap gun opens it, and the hotel and the asylum can be locked as well.",
+        "nl": "Met een snap gun krijg je gesloten huizen nu ook open, als je er een hebt. Voor andere mods: een gebouw kan zo op slot dat alleen een snap gun het opent, en ook het hotel en het asylum kunnen op slot."
+      }
+    },
+    {
       "version": "0.7.1-win.10",
       "released": "2026-12-26",
       "asset": {
