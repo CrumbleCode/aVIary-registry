@@ -45,6 +45,39 @@
   ],
   "versions": [
     {
+      "version": "0.7.1-win.9",
+      "released": "2026-12-26",
+      "asset": {
+        "url": "https://github.com/CrumbleCode/vi-interiors-win/releases/download/v0.7.1-win.9/vi-interiors-windows-0.7.1.zip",
+        "sha256": "476765ac2499e9ba199093f38b1b2ab37c6c84b8f0c359a2bbfd90dd52786933",
+        "size": 9341699
+      },
+      "builds": {
+        "larp-more-better": "works",
+        "victory-bogdy": "works",
+        "vodka": "works"
+      },
+      "install": [
+        {
+          "from": "addon-packs.asi",
+          "to": "{mods}/"
+        },
+        {
+          "from": "addon-packs/recipes/**",
+          "to": "{mods}/addon-packs/recipes/"
+        }
+      ],
+      "keep_on_update": [],
+      "reviewed": {
+        "by": "CrumbleCode",
+        "on": "2026-12-26"
+      },
+      "changelog": {
+        "en": "For modders: other mods can now ask which interior the player is in and who is there, with a guide to add buildings of your own. The buildings are the same.",
+        "nl": "Voor modders: andere mods kunnen nu opvragen in welk interieur de speler is en wie er is, met een handleiding om zelf gebouwen toe te voegen. De gebouwen zijn dezelfde."
+      }
+    },
+    {
       "version": "0.7.1-win.8",
       "released": "2026-12-26",
       "asset": {
