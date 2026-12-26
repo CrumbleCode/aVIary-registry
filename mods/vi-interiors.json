@@ -14,8 +14,8 @@
     "nl": "Loop 36 gebouwen binnen die in het spel dicht zijn: een hotel met een werkende lift, een kerk, een motel, een asylum en 32 huizen, met mensen erin."
   },
   "description": {
-    "en": "With the extensions 46 More Homes and 59 More Homes you can enter 141 buildings, some with an upper floor. Real doors, no loading screen, and a door on the map at every interior. In the houses people cook, eat, watch television and sleep at night; the hotel has guests on every floor. The Windows version of PhialsBasement's mod for Linux, with 28 homes of its own. The download holds nothing of the game: at the first start the mod makes the interiors out of your own game's files.",
-    "nl": "Met de uitbreidingen 46 More Homes en 59 More Homes kun je 141 gebouwen in, sommige met een bovenverdieping. Echte deuren, geen laadscherm, en een deur op de kaart bij elk interieur. In de huizen koken en eten mensen, kijken ze tv en slapen ze 's nachts; het hotel heeft gasten op elke verdieping. De Windows-versie van de mod van PhialsBasement voor Linux, met 28 eigen huizen erbij. In de download zit niets van het spel: bij de eerste start maakt de mod de interieurs uit de bestanden van je eigen spel."
+    "en": "With the extensions 141 More Homes and Shops you can enter 197 buildings, some with an upper floor. Real doors, no loading screen, and a door on the map at every interior. In the houses people cook, eat, watch television and sleep at night; the hotel has guests on every floor. The Windows version of PhialsBasement's mod for Linux, with 28 homes of its own. The download holds nothing of the game: at the first start the mod makes the interiors out of your own game's files.",
+    "nl": "Met de uitbreidingen 141 More Homes en Shops kun je 197 gebouwen in, sommige met een bovenverdieping. Echte deuren, geen laadscherm, en een deur op de kaart bij elk interieur. In de huizen koken en eten mensen, kijken ze tv en slapen ze 's nachts; het hotel heeft gasten op elke verdieping. De Windows-versie van de mod van PhialsBasement voor Linux, met 28 eigen huizen erbij. In de download zit niets van het spel: bij de eerste start maakt de mod de interieurs uit de bestanden van je eigen spel."
   },
   "how_to_use": {
     "en": "Start the game, load your save and wait until the mod says that the interiors are ready, within a few minutes. Then start the game again. Look for the doors on the map, walk up to the building's own door and push it open. In the hotel, press the button beside the lift. The settings are in addon-packs\\settings.ini, in the plugins folder with VISE and else in mods.",
@@ -40,10 +40,43 @@
   ],
   "conflicts": [],
   "extensions": [
-    "vi-interiors-homes-2",
-    "vi-interiors-homes-3"
+    "vi-interiors-homes",
+    "vi-interiors-shops"
   ],
   "versions": [
+    {
+      "version": "0.7.1-win.7",
+      "released": "2026-12-26",
+      "asset": {
+        "url": "https://github.com/CrumbleCode/vi-interiors-win/releases/download/v0.7.1-win.7/vi-interiors-windows-0.7.1.zip",
+        "sha256": "92d4ba5cfabe50094d4c12d02bcab7307ea8b2b76069f85bf2907cfa0416ba6a",
+        "size": 9334560
+      },
+      "builds": {
+        "larp-more-better": "works",
+        "victory-bogdy": "works",
+        "vodka": "works"
+      },
+      "install": [
+        {
+          "from": "addon-packs.asi",
+          "to": "{mods}/"
+        },
+        {
+          "from": "addon-packs/recipes/**",
+          "to": "{mods}/addon-packs/recipes/"
+        }
+      ],
+      "keep_on_update": [],
+      "reviewed": {
+        "by": "CrumbleCode",
+        "on": "2026-12-26"
+      },
+      "changelog": {
+        "en": "Ready for the first shops: the game's own fake rooms are gone from ours. Floors are flat now (up to 11 cm of difference at some doors before), and nobody walks through furniture any more. New extensions: Shops, and 141 More Homes, which takes the place of the two older ones.",
+        "nl": "Klaar voor de eerste winkels: de nepkamers van het spel zijn weg uit de onze. Vloeren liggen nu vlak (voorheen tot 11 cm verschil bij sommige deuren) en niemand loopt nog door meubels. Nieuwe uitbreidingen: Shops, en 141 More Homes, die de twee oudere vervangt."
+      }
+    },
     {
       "version": "0.7.1-win.6",
       "released": "2026-12-26",

@@ -1,0 +1,73 @@
+{
+  "schema": 1,
+  "id": "vi-interiors-shops",
+  "name": "VI Interiors: Shops",
+  "author": "CrumbleCode",
+  "homepage": "https://github.com/CrumbleCode/vi-interiors-win/releases/tag/shops",
+  "license": "GPL-3.0",
+  "kind": "mod",
+  "category": [
+    "gameplay"
+  ],
+  "summary": {
+    "en": "An addition to VI Interiors: 20 shops, bars, restaurants, clinics and offices in Key Lento to walk into, with staff and customers.",
+    "nl": "Een uitbreiding voor VI Interiors: 20 winkels, bars, restaurants, praktijken en kantoren in Key Lento om binnen te lopen, met personeel en klanten."
+  },
+  "description": {
+    "en": "The shops are what their signs say: a café, a bar, a rib restaurant, tackle and diving shops, a minimart, an animal hospital, a clinic, a body shop, a fish restaurant, a fortune teller, a community centre and more, most with a counter, a store room or kitchen, an office and a toilet. You cannot buy anything. The download holds nothing of the game: the mod makes the interiors out of your own game's files.",
+    "nl": "De zaken zijn wat er op hun gevel staat: een café, een bar, een ribrestaurant, hengelsport- en duikwinkels, een minimarkt, een dierenkliniek, een praktijk, een garage, een visrestaurant, een waarzegster, een gemeenschapscentrum en meer, de meeste met een toonbank, een magazijn of keuken, een kantoor en een toilet. Je kunt er niets kopen. In de download zit niets van het spel: de mod maakt de interieurs uit de bestanden van je eigen spel."
+  },
+  "how_to_use": {
+    "en": "Start the game, load your save and wait until the mod says that the interiors are ready, within a few minutes. Then start the game again. Every shop has a door on the map.",
+    "nl": "Start het spel, laad je save en wacht tot de mod zegt dat de interieurs klaar zijn, binnen enkele minuten. Start het spel dan opnieuw. Elke zaak heeft een deur op de kaart."
+  },
+  "images": [
+    "https://raw.githubusercontent.com/CrumbleCode/vi-interiors-win/main/windows/pictures/shops.jpg"
+  ],
+  "claims": {
+    "files": [],
+    "hotkeys": []
+  },
+  "requires": [
+    {
+      "id": "vi-interiors",
+      "min": "0.7.1-win.7"
+    },
+    {
+      "id": "vicehook",
+      "min": "0.19.0"
+    }
+  ],
+  "conflicts": [],
+  "versions": [
+    {
+      "version": "1.0.0",
+      "released": "2026-12-26",
+      "asset": {
+        "url": "https://github.com/CrumbleCode/vi-interiors-win/releases/download/shops/vi-interiors-shops-1.0.0.zip",
+        "sha256": "6f402da36521508ac4e88f7e1f7c80972c7ce97dc65e986079764aeb34605f02",
+        "size": 2148422
+      },
+      "builds": {
+        "larp-more-better": "works",
+        "victory-bogdy": "works",
+        "vodka": "works"
+      },
+      "install": [
+        {
+          "from": "addon-packs/recipes/**",
+          "to": "{mods}/addon-packs/recipes/"
+        }
+      ],
+      "keep_on_update": [],
+      "reviewed": {
+        "by": "CrumbleCode",
+        "on": "2026-12-26"
+      },
+      "changelog": {
+        "en": "First version.",
+        "nl": "Eerste versie."
+      }
+    }
+  ]
+}
