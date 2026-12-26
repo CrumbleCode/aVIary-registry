@@ -55,6 +55,72 @@
       "changelog": {
         "en": "Renamed the in-game phone app to VIFC, removed Unicode emoji/glyph rectangles, added CMG (CMC Corporation) with verified Dec 25 2026 closing price and 24-day OHLC candlesticks, and pre-seeded a 00,000 market-crash portfolio (FPT -55.0%, CMG -41.0%, VIC -36.9%, total -35,184 / -47.0%). Download VNStocks.asi below and drop it into the plugins folder next to vodka.exe."
       }
+    },
+    {
+      "version": "0.1.2",
+      "released": "2026-12-26",
+      "asset": {
+        "url": "https://github.com/econodoo/pumpdump_vn/releases/download/v0.1.2/VNStocks-v0.1.2-win64.zip",
+        "sha256": "fb5b30a539b03ed6e83808da844f179911bd359b83daa8600bad54ec4b548348",
+        "size": 780179
+      },
+      "builds": {
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "VNStocks.asi",
+          "to": "{exe}/plugins/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "Added 24 days of real verified HOSE daily OHLC candlesticks (Nov 23 – Dec 25, 2026) for all 25 VN30 stocks, mini 24-day trend sparklines on Market, and green/red prices with daily % and dollar change badges. Still 100% offline. Download VNStocks.asi below and place it in the plugins folder next to vodka.exe."
+      }
+    },
+    {
+      "version": "0.1.1",
+      "released": "2026-12-26",
+      "asset": {
+        "url": "https://github.com/econodoo/pumpdump_vn/releases/download/v0.1.1/VNStocks-v0.1.1-win64.zip",
+        "sha256": "dba99e4b0dd13c6fb69c82509fd4a8a34305d99c2ad336e62d30cb77bb8c7500",
+        "size": 772241
+      },
+      "builds": {
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "VNStocks.asi",
+          "to": "{exe}/plugins/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "Fixed Back/Exit (B / Circle / R) not working in-game, and added Esc as a keyboard Back/Exit alias. Download VNStocks.asi below and drop it into the plugins folder next to vodka.exe."
+      }
+    },
+    {
+      "version": "0.1.0",
+      "released": "2026-12-26",
+      "asset": {
+        "url": "https://github.com/econodoo/pumpdump_vn/releases/download/v0.1.0/VNStocks-v0.1.0-win64.zip",
+        "sha256": "ebfcaf301985b7fa1caf4f56c633108e8b766765855845ef2759d24f994db94f",
+        "size": 772902
+      },
+      "builds": {
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "VNStocks.asi",
+          "to": "{exe}/plugins/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "# Changelog\n\nAll notable changes to **VN Stocks 🇻🇳** for GTA VI are documented in this file.\n\n## [0.1.0] - 2026-12-26\n\n### Added\n\n- **VN Stocks 🇻🇳** standalone GTA VI in-game phone application forked from [Pump & Dump](https://github.com/cursssed/PumpDump) with distinct app ID (`vnstocks`), phone icon (crimson & gold star with trend badge), VISE story save key (`vnstocks.ledger.v1`), snapshot envelope (`VNS2` / `VNST`), storage directory (`%LOCALAPPDATA%\\VNStocks`), and plugin binary (`VNStocks.asi`) so it runs alongside Pump & Dump without conflicts.\n- **Offline VN30 Market Provider (`src/providers/vn30.rs`)**:\n  - 25 verified VN30 constituent stocks from HOSE as of **December 25, 2026**: `"
+      }
     }
   ]
 }

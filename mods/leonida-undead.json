@@ -279,6 +279,33 @@
       "changelog": {
         "en": "## Leonida Undead v1.7.0 — Rebuilt co-op sync\r\n\r\n### Co-op\r\n- **Players and zombies now walk to their real position.** Before, the other player and the zombies could stay frozen, then teleport. The mod pushed them without giving them the order to walk. Now the game itself makes them walk, run and turn, with its own animations.\r\n- **Smoother on an uneven connection.** Positions are sent twice as often (30 times per second), dated by the PC that sends them, and shown with a short delay (60 to 180 ms) that adapts to your connection.\r\n- **Zombies near you** fight with the game's own combat animations.\r\n\r\n**Everyone must use v1.7.0 in co-op.** It cannot connect to older versions.\r\n\r\nNot synced ye"
       }
+    },
+    {
+      "version": "1.7.1",
+      "released": "2026-12-26",
+      "asset": {
+        "url": "https://github.com/ssyst3mfr/leonida-undead/releases/download/v1.7.1/LeonidaUndead-v1.7.1.zip",
+        "sha256": "21d59fbda0d086c69c8db2b2745e12ed572cc83b32301baae90fb3eb372692d1",
+        "size": 54585756
+      },
+      "builds": {
+        "darner": "untested",
+        "larpcity": "untested",
+        "victory": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "LeonidaUndead-v1.7.1/mods/**",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [
+        "{mods}/ZombieMode.ini"
+      ],
+      "changelog": {
+        "en": "## Leonida Undead v1.7.1 — Support button\r\n\r\n**You want to support me? Buy me a coffee.** A small update: a **SUPPORT ME · BUY ME A COFFEE** line in the F4 menu, just above Close. It opens [ko-fi.com/ssyst3m](https://ko-fi.com/ssyst3m) in your browser. The mod stays free and nothing is locked.\r\n\r\nNothing else changes since [v1.7.0](https://github.com/ssyst3mfr/leonida-undead/releases/tag/v1.7.0). In co-op, v1.7.1 and v1.7.0 use the same network version, so they can play together. The button was tested outside the game.\r\n\r\n### Install / update\r\nClose the game, extract the zip and copy the contents of its `mods` folder into the `mods` folder next to `vodka.exe`, replacing files when asked. You"
+      }
     }
   ]
 }

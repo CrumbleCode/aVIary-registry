@@ -21,7 +21,12 @@
     "en": "Press F12 (controller: LB + D-pad right). Q and E change tabs, Enter chooses.",
     "nl": "Druk op F12 (controller: LB + D-pad rechts). Q en E wisselen van tabblad, Enter kiest."
   },
-  "images": [],
+  "images": [
+    "https://raw.githubusercontent.com/BlackPaw21/Flamingo/main/docs/player.png",
+    "https://raw.githubusercontent.com/BlackPaw21/Flamingo/main/docs/weapons.png",
+    "https://raw.githubusercontent.com/BlackPaw21/Flamingo/main/docs/vehicle.png",
+    "https://raw.githubusercontent.com/BlackPaw21/Flamingo/main/docs/teleport.png"
+  ],
   "claims": {
     "files": [],
     "hotkeys": [
@@ -57,6 +62,98 @@
       "keep_on_update": [],
       "changelog": {
         "en": "The first version tried from end to end in the running game (build 1.0.2.1), every option except Endless Nitrous.\n\nNew\n\n- **Infinite Focus** on the Player tab: L3 + R3 lasts until you press it again.\n\nFixed\n\n- Game speeds x1.5 and x2 did nothing. They work now. x2 needs 40 frames per second; at 30 it runs like x1.5.\n- After F3 or \"Clear Wanted Level\" the police came back seconds later. Now they leave, and nobody reports you for a minute.\n- God mode did not stop an arrest.\n- An indestructible vehicle still lost wheels, parts and tyres, and got dents.\n- On the keyboard, Space on a saved place…"
+      }
+    },
+    {
+      "version": "1.1.2",
+      "released": "2026-12-25",
+      "asset": {
+        "url": "https://github.com/BlackPaw21/Flamingo/releases/download/v1.1.2/flamingo.luau",
+        "sha256": "2b534502b7e9656afcc1dd0c21f62da785453982d5c121c42768e3ccdf745bc0",
+        "size": 46843
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "flamingo.luau",
+          "to": "{exe}/scripts/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "Fixed, after a first test in the running game\n\n- The explanations on the right were cut off in many rows, most of all in Vehicle and Help. They are shorter now, and Help has more, smaller parts.\n- On the keyboard, Q did nothing, and E could also change the value of the row you left. Leaving the World tab with E could move the clock by an hour.\n- \"Maximum Health\" is gone: it did nothing. \"Maximum Stamina\" ends at 100, the most the game allows.\n- A handgun you have no room for now says \"Two handguns at most\" instead of \"Not given\". The game carries two handguns or small SMGs.\n\nThese fixes have not been tested in the running game in their final form. The README lists what has been tested and wh"
+      }
+    },
+    {
+      "version": "1.1.1",
+      "released": "2026-12-25",
+      "asset": {
+        "url": "https://github.com/BlackPaw21/Flamingo/releases/download/v1.1.1/flamingo.luau",
+        "sha256": "616afb0ff60c8a2a59051c8681d0cd786766832d4c995a06168666b003881a10",
+        "size": 45951
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "flamingo.luau",
+          "to": "{exe}/scripts/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "Fixed\n- The wallet stops at $20,000, the most the game allows in your pocket. Version 1.1.0 could put more in it, and then shops can refuse your cash.\n- \"Set Wallet to $20,000\" replaces \"Wallet + $100,000\". It also repairs a wallet that is too full. What is above $20,000 is taken away, not moved to the bank.\n\nIf a shop does not take your cash: open Flamingo, choose Player, then \"Set Wallet to $20,000\".\n\nThis change has not been tested in the running game yet. Copy your save before you try it.\n\nNeeds VISE 0.9.10 or newer and game build 1.0.2.1. For story mode only, do not use it with multiplayer mods.\nFree and unofficial. Not made, endorsed or supported by Rockstar Games or Take-Two Interacti"
+      }
+    },
+    {
+      "version": "1.1.0",
+      "released": "2026-12-25",
+      "asset": {
+        "url": "https://github.com/BlackPaw21/Flamingo/releases/download/v1.1.0/flamingo.luau",
+        "sha256": "ff645a61afcd3a1193d1e00c86f49c39ae2d6aa1b90280678433bfd1185c649f",
+        "size": 45218
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "flamingo.luau",
+          "to": "{exe}/scripts/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "New\n- Your own vehicle: save it once, spawn it anywhere.\n- Sneaky: people and police do not notice you.\n- Game speed x1.5 and x2.\n- Story mode lock: Flamingo switches itself off when the game says that multiplayer is available, or gives no clear answer.\n  It stays off until you start the game again. It never connects to the internet.\n\nThe new features have not been tested in the running game yet. Copy your save before you try them.\n\nNeeds VISE 0.9.10 or newer and game build 1.0.2.1. For story mode only, do not use it with multiplayer mods.\nFree and unofficial. Not made, endorsed or supported by Rockstar Games or Take-Two Interactive. You use it at your own risk.\n"
+      }
+    },
+    {
+      "version": "1.0.1",
+      "released": "2026-12-25",
+      "asset": {
+        "url": "https://github.com/BlackPaw21/Flamingo/releases/download/v1.0.1/flamingo.luau",
+        "sha256": "00ffcc1c6d63d0346f6bfd18a4c9fbd4b6bc0ee22312afddf142a45a1d5aeb4c",
+        "size": 33709
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "flamingo.luau",
+          "to": "{exe}/scripts/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "- **The game waits while the menu is open.** Time all but stops, and goes on when you close the menu. Game Speed and Weather take effect then.\n- **Escape or Start closes the menu.** The pause menu no longer opens on top of it.\n- **Clearing the wanted level also clears the heat:** your crime record, the witnesses, being recognised, and the car you are in. This goes for F3, the menu and Never Wanted.\n\n**Install or update:** in [Mangrove](https://github.com/BlackPaw21/ManGrove-Release), or put `flamingo.luau` into the `scripts` folder of your runner. It needs [VISE](https://github.com/letilav0/VISE) 0.9.10 or newer.\n\n**These changes are not tested in the running game yet**, only with a simulate"
       }
     }
   ]

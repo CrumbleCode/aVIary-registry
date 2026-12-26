@@ -21,7 +21,9 @@
     "en": "Press End (controller: LB + D-pad down) to become the dragon and Delete for the menu.",
     "nl": "Druk op End (controller: LB + D-pad omlaag) om de draak te worden en op Delete voor het menu."
   },
-  "images": [],
+  "images": [
+    "https://raw.githubusercontent.com/PidgeonLover69/dragon-mode/main/docs/dragon-gliding.jpg"
+  ],
   "claims": {
     "files": [],
     "hotkeys": [
@@ -62,6 +64,114 @@
       "keep_on_update": [],
       "changelog": {
         "en": "**New: works together with Snowfall.** Use Dragon Mode 1.0.4 and [Snowfall 1.0.2](https://github.com/PidgeonLover69/snowfall-mod/releases/latest) or newer together, not older versions. Snow then also lies on the dragon.\n\n**Fixed:** when another mod had come first and both were loaded late, the mod said that it was loaded too late.\n\nTested together in short runs by day, without frame generation.\n\n**Update:** close the game and copy `DragonMode.asi` and the folder `DragonMode` over the old ones. Your settings stay.\n\n**New here?**\n1. Close the game.\n2. Download `DragonMode-Windows-v1.0.4.zip`…"
+      }
+    },
+    {
+      "version": "1.0.3",
+      "released": "2026-12-26",
+      "asset": {
+        "url": "https://github.com/PidgeonLover69/dragon-mode/releases/download/v1.0.3/DragonMode-Windows-v1.0.3.zip",
+        "sha256": "b0d9a5f7271161534f7cdcdb2d28124142476aeaa3e9699b970fa1dd0dd7d231",
+        "size": 107350640
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "DragonMode.asi",
+          "to": "{mods}/"
+        },
+        {
+          "from": "DragonMode/**",
+          "to": "{mods}/DragonMode/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "**Fixed:** at some starts the mod said \"the dragon cannot be drawn on this setup\" although the setup was fine. It had been loaded a moment too late. It now finds its way in then too, also when you load it with Insert while you play.\n\nIf that is not possible, it says so plainly: \"Dragon Mode was loaded too late. Close the game and start it again.\"\n\nThe log now also names the graphics card, its driver, the program and the version of ViceHook, which helps with bug reports.\n\n**Please note:** do not use it together with another mod that draws into the picture itself, such as Snowfall, for now. In a test with early versions of both, the graphics card stopped and the game closed.\n\n**Update:** close"
+      }
+    },
+    {
+      "version": "1.0.2",
+      "released": "2026-12-25",
+      "asset": {
+        "url": "https://github.com/PidgeonLover69/dragon-mode/releases/download/v1.0.2/DragonMode-Windows-v1.0.2.zip",
+        "sha256": "6fbdb67c30343e84dcf3f837e10cbb2b57d27ce4ad639dc27b3af88a82f8a4ab",
+        "size": 107347795
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "DragonMode.asi",
+          "to": "{mods}/"
+        },
+        {
+          "from": "DragonMode/**",
+          "to": "{mods}/DragonMode/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "Two more faults are fixed. If you have an older version, please update.\n\n- **Fixed:** in flight the camera could jump right up to the dragon's body and stay there.\n- **Fixed:** at the change you stood in the air for half a second before the dragon appeared.\n\n**Please note:** do not use it together with another mod that draws into the picture itself, such as Snowfall. In a test with early versions of both, the graphics card stopped and the game closed.\n\n**Update:** close the game and copy `DragonMode.asi` and the folder `DragonMode` over the old ones. Your settings stay.\n\n**New here?**\n1. Close the game.\n2. Download `DragonMode-Windows-v1.0.2.zip` below and open it.\n3. Copy `DragonMode.asi` a"
+      }
+    },
+    {
+      "version": "1.0.1",
+      "released": "2026-12-25",
+      "asset": {
+        "url": "https://github.com/PidgeonLover69/dragon-mode/releases/download/v1.0.1/DragonMode-Windows-v1.0.1.zip",
+        "sha256": "46ac9ad4c5f0635224c10b6deef4d8d1c4d0a76064448913592f48302a6aed17",
+        "size": 107347527
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "DragonMode.asi",
+          "to": "{mods}/"
+        },
+        {
+          "from": "DragonMode/**",
+          "to": "{mods}/DragonMode/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "Two faults of the first version are fixed. If you have 1.0.0, please update.\n\n- **Fixed:** in flight a second dragon could flash up at a wrong place or size for a single picture.\n- **Fixed:** by day the light on the dragon and shadows on the ground flickered.\n\n**Still open:** in flight the camera sometimes jumps close to the dragon's body and stays there for a while. That is next on the list.\n\n**Update:** close the game and copy `DragonMode.asi` and the folder `DragonMode` over the old ones. Your settings stay.\n\n**New here?**\n1. Close the game.\n2. Download `DragonMode-Windows-v1.0.1.zip` below and open it.\n3. Copy `DragonMode.asi` and the folder `DragonMode` into your `mods` folder, next to "
+      }
+    },
+    {
+      "version": "1.0.0",
+      "released": "2026-12-25",
+      "asset": {
+        "url": "https://github.com/PidgeonLover69/dragon-mode/releases/download/v1.0.0/DragonMode-Windows-v1.0.0.zip",
+        "sha256": "25b64ec33f5832c1073f3da4a242587b814e535eaeaea1ad986b2ead7c8a7e61",
+        "size": 107347657
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "DragonMode.asi",
+          "to": "{mods}/"
+        },
+        {
+          "from": "DragonMode/**",
+          "to": "{mods}/DragonMode/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "Turn into a dragon: walk, take off, fly, breathe fire, blow a street empty, and be yourself again whenever you like.\n\n**Install**\n1. Close the game.\n2. Download `DragonMode-Windows-v1.0.0.zip` below and open it.\n3. Copy `DragonMode.asi` and the folder `DragonMode` into your `mods` folder, next to `ViceHook.dll`.\n4. Start the game, go outdoors and press **End**, or **LB** and **D-pad down** together.\n\nThe menu opens with **Delete**, or **LB** and **D-pad right**. Both can be changed in the menu under *Buttons*.\n\nThe full guide is in [INSTALL.md](https://github.com/PidgeonLover69/dragon-mode/blob/main/INSTALL.md), the controls and known faults are in the [README](https://github.com/PidgeonLove"
       }
     }
   ]

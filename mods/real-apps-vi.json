@@ -240,6 +240,32 @@
       "changelog": {
         "en": "## What's New in v1.7.1\n\n- **Synced Script Headers & Persistent User Config:** updated header comments and `VERSION` strings to `1.7.1`, added optional `scripts/lib/user_real_apps_vi.luau` override loading (preserved across updates), and refreshed `Install.bat`.\n\n### Install\n1. Close GTA VI, VODKA, and Tequila.\n2. Extract the zip and double-click **`Install.bat`** (click **Install** or **Update**). Use **Customize parts** to toggle individual components or skip vehicle names if running another car pack (remembered automatically on future updates).\n3. Start the game. Built for **VISE v1.0.0+** (4,096 text-label slots and 2 GiB parallel `.dgtex` loading).\n"
       }
+    },
+    {
+      "version": "1.7.2",
+      "released": "2026-12-26",
+      "asset": {
+        "url": "https://github.com/ZBGC/Real-Apps-VI/releases/download/v1.7.2/Real-Apps-VI-v1.7.2.zip",
+        "sha256": "4c4cf06a78ce7aa1df3d10bb282fcef5c2721f000c9ab5ae329652685fdff4af",
+        "size": 3930444
+      },
+      "builds": {},
+      "install": [
+        {
+          "from": "bin/scripts/**",
+          "to": "{exe}/scripts/"
+        },
+        {
+          "from": "bin/mods/**",
+          "to": "{exe}/mods/"
+        }
+      ],
+      "keep_on_update": [
+        "{exe}/scripts/lib/real_apps_vi_config.luau"
+      ],
+      "changelog": {
+        "en": "## What's New in v1.7.2\n\n- **Synced v3.1.0 Release Alignment:** updated script version headers, `vise.mod.json`, and `Install.bat` to `1.7.2`.\n\n### Install\n1. Close GTA VI, VODKA, and Tequila.\n2. Extract the zip and double-click **`Install.bat`** (click **Install** or **Update**). Use **Customize parts** to toggle individual components or skip vehicle names if running another car pack (remembered automatically on future updates).\n3. Start the game. Built for **VISE v1.0.0+** (4,096 text-label slots, numeric `0x.zdd` overrides, and 2 GiB parallel `.dgtex` loading).\n"
+      }
     }
   ]
 }

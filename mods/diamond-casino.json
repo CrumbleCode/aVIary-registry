@@ -60,6 +60,52 @@
       "changelog": {
         "en": "### Added\n\n- Mines, a new game. Pick 1, 3, 5 or 10 mines, find diamonds on a field of 25 tiles and cash out before you hit a mine.\n- Splitting in Blackjack. Split two cards of the same value once, for a second bet of the same size.\n- Stats with your net result, total bet, biggest win and best Crash cash out, kept in your story save.\n- A jackpot in Slots. Every spin adds 1% of its bet, and three diamonds pay all of it on top of the 100x.\n- Every game remembers your last bet, and Mines the number of mines.\n- A dot on the app icon when there is an update you haven't seen yet.\n- The lobby…"
       }
+    },
+    {
+      "version": "0.3.1",
+      "released": "2026-12-24",
+      "asset": {
+        "url": "https://github.com/itzdaimy/DiamondCasino/releases/download/v0.3.1/DiamondCasino-0.3.1-windows-x64.zip",
+        "sha256": "7704838f86ef7b4938887d9090feef2a3db7574b0fe32bfa0ad8794e79feecf4",
+        "size": 296039
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "DiamondCasino.asi",
+          "to": "{exe}/plugins/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "### Added\n\n- Updates from inside the app. Once per session Diamond Casino asks [GTA 6 Mods](https://gta6mods.site/mod/12) for a newer version, and the next time you open the app it asks whether to update: Update now, Later or Skip this version. Nothing is installed without your OK, and `updates=0` in `plugins/DiamondCasino.ini` turns the check off.\n\n## Install\n\n1. Download `DiamondCasino-0.3.1-windows-x64.zip` and extract it.\n2. Close the game, then copy `DiamondCasino.asi` into your VISE `plugins` folder.\n3. Load story mode, open the phone and choose **Diamond Casino**.\n\nTo update, replace `DiamondCasino.asi`. See the [installation guide](https://github.com/itzdaimy/DiamondCasino/blob/v0.3."
+      }
+    },
+    {
+      "version": "0.3.0",
+      "released": "2026-12-24",
+      "asset": {
+        "url": "https://github.com/itzdaimy/DiamondCasino/releases/download/v0.3.0/DiamondCasino-0.3.0-windows-x64.zip",
+        "sha256": "8726063655224fd2beae2f3840213d69f662463d50d3430044ed159e23156695",
+        "size": 119664
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "DiamondCasino.asi",
+          "to": "{exe}/plugins/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "The first version.\n\n### Added\n\n- Diamond Casino app on the phone's home screen, with a lobby that shows your bank balance.\n- Blackjack with hit, stand and double. Six decks, the dealer stands on all 17s and blackjack pays 3 to 2.\n- Slots with three reels, paying up to 100x your bet.\n- Crash with a live multiplier, cash out and the last four rounds.\n- Bets from $100 to $100,000 from your story mode bank account.\n- Rounds finish by themselves when you put the phone away, and are dropped when you load a save.\n- Keyboard and controller support, with DualSense over USB or Bluetooth.\n\n## Install\n\n1. Download `DiamondCasino-0.3.0-windows-x64.zip` and extract it.\n2. Close the game, then copy `Diamon"
+      }
     }
   ]
 }

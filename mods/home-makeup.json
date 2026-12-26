@@ -1,0 +1,64 @@
+{
+  "schema": 1,
+  "id": "home-makeup",
+  "name": "Home Makeup",
+  "author": "Kazzran",
+  "homepage": "https://github.com/Kazzran/home-makeup",
+  "license": "MIT",
+  "kind": "mod",
+  "category": [
+    "characters"
+  ],
+  "summary": {
+    "en": "Makeup and hairstyles you buy once stay free to use in the mirror at home.",
+    "nl": "Make-up en kapsels die je één keer koopt, gebruik je daarna gratis in de spiegel thuis."
+  },
+  "description": {
+    "en": "For Lucia and Jason. New looks cost three times as much at the salon, because you keep them. Freshening up at a sink no longer washes off the makeup. Your saves are not changed. May clash with big shop mods.",
+    "nl": "Voor Lucia en Jason. Een nieuwe look kost drie keer zoveel in het salon, omdat je hem houdt. Opfrissen aan een wastafel wast de make-up niet meer weg. Je saves worden niet aangepast. Kan botsen met grote winkelmods."
+  },
+  "how_to_use": {
+    "en": "Buy a look at a salon or find it in a magazine, then pick it in the mirror at home. Prices and options are in plugins\\home-makeup.ini.",
+    "nl": "Koop een look in een salon of vind hem in een tijdschrift, en kies hem daarna in de spiegel thuis. Prijzen en opties staan in plugins\\home-makeup.ini."
+  },
+  "images": [
+    "https://raw.githubusercontent.com/Kazzran/home-makeup/main/assets/thumbnail.jpg"
+  ],
+  "claims": {
+    "files": [],
+    "hotkeys": []
+  },
+  "requires": [
+    {
+      "id": "vise",
+      "min": "0.6.2"
+    }
+  ],
+  "conflicts": [
+    "extendedshops"
+  ],
+  "versions": [
+    {
+      "version": "1.3.2",
+      "released": "2026-12-23",
+      "asset": {
+        "url": "https://github.com/Kazzran/home-makeup/releases/download/v1.3.2/home-makeup-1.3.2.asi",
+        "sha256": "5ed0ec1995bf674cb94355510b7f85148ef980a750773160f184cd718a5d6cb2",
+        "size": 48128
+      },
+      "builds": {
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "home-makeup-1.3.2.asi",
+          "to": "{exe}/plugins/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "## What's New in v1.3.2\r\n- **All-Mode Magazine Hairstyles Fix:** Setting `hair_styles = all` now properly unlocks Magazine Hairstyles at the Home Mirror (matching `salon_styles = all` for Magazine Makeup)."
+      }
+    }
+  ]
+}

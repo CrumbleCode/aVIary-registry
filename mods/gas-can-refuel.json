@@ -21,7 +21,9 @@
     "en": "Hold a jerry can, stand by the fuel cap and use the prompt REFUEL VEHICLE. Use it again to stop.",
     "nl": "Neem een jerrycan, ga bij de tankdop staan en gebruik de knop REFUEL VEHICLE. Gebruik hem opnieuw om te stoppen."
   },
-  "images": [],
+  "images": [
+    "https://raw.githubusercontent.com/marksam95/VI-Gas-Can-Refuel/master/.images/banner.png"
+  ],
   "claims": {
     "files": [],
     "hotkeys": []
@@ -54,6 +56,52 @@
       "keep_on_update": [],
       "changelog": {
         "en": "### v0.1.1\r\n- Added support for plain-text vehicle model names (e.g., `digger = 0.25`) alongside 64-bit hex hashes in `GasCanRefuel_overrides.ini` via native 64-bit MurmurHash3 hashing.\r\n- Moved routine diagnostic and vehicle model logs to the `DEBUG` log level to keep `vise.log` cleaner during normal gameplay."
+      }
+    },
+    {
+      "version": "0.1.2",
+      "released": "2026-12-26",
+      "asset": {
+        "url": "https://github.com/marksam95/VI-Gas-Can-Refuel/releases/download/0.1.2/VI_GasCanRefuel_v0.1.2.zip",
+        "sha256": "24e7db6ac132076d623a9c93191faf77b3183bf628b7c05f8c76a63640693278",
+        "size": 159099
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "GasCanRefuel.asi",
+          "to": "{exe}/plugins/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "## v0.1.2\r\n\r\n### Added\r\n- **Alternate Interaction Key (`AlternateKey`)**: Added hot-reloadable setting (enabled by default: `1`) to bind the refuel prompt to the alternate interaction button (`0xC0B37A4C`), preventing accidental vehicle entry when refueling near doors or motorcycles.\r\n- **Hold-to-Refuel Mode (`HoldToRefuel` & `HoldDurationMs`)**: Added optional hold mode (`HoldToRefuel = 1`, `HoldDurationMs = 550`) to start pouring after holding the interaction key and immediately stop upon release.\r\n\r\n### Changed\r\n- **Refuel Prompt & Input Handling**: Refined world interaction prompt initialization and key hold detection to cleanly separate vehicle entry inputs from refueling actions across"
+      }
+    },
+    {
+      "version": "0.1",
+      "released": "2026-12-25",
+      "asset": {
+        "url": "https://github.com/marksam95/VI-Gas-Can-Refuel/releases/download/0.1/VI_GasCanRefuel_v0.1.zip",
+        "sha256": "550490a7ae48f1db5a8d3084aa54accd3d166a9453fbd53626aaf662e073e862",
+        "size": 156885
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "GasCanRefuel.asi",
+          "to": "{exe}/plugins/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "## v0.1\r\n- Initial public release.\r\n- Real-time liter-based refueling from Jerry Can to vehicle tank.\r\n- Automatic fuel cap detection.\r\n- Electric vehicle filtering.\r\n- Input protection during active refueling."
       }
     }
   ]

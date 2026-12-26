@@ -55,6 +55,31 @@
       "changelog": {
         "en": "Lightweight, multi-station custom radio mod for GTA VI (Xbox Series v1.0.2.1) supporting both **local audio files** and **zero-server streaming links** (Spotify, Apple Music, YouTube / YouTube Music, Deezer & Tidal).\n\n### Supported Runners\nWorks across all compatible \\larp\\-based PC runners for GTA VI Xbox Series v1.0.2.1:\n- **VODKA** (\\mods/\\)\n- **Larp / Larp More Better (LMB)** (\\mods/\\)\n- **LarpCity** (\\mods/\\)\n- **VIctory / Vesper / YOTIKZ / Foxhound / Darner / OceanDrive** (\\mods/\\)\n- **VISE** (\\plugins/\\)\n\n### Features\n- **Zero-server streaming links (\\links.txt\\):** Paste Spotify,…"
       }
+    },
+    {
+      "version": "1.1.0",
+      "released": "2026-12-26",
+      "asset": {
+        "url": "https://github.com/hech765/GTA6-Local-Radio-Mod/releases/download/v1.1.0/GTA6-Local-Radio.zip",
+        "sha256": "7c71dbd579addd3d309ad1cd3867eedbe75dd57ac016228c1cfc4c723abe4e2a",
+        "size": 1189898
+      },
+      "builds": {
+        "larp-more-better": "untested",
+        "larpcity": "untested",
+        "victory": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "local_radio.asi",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "﻿## What's New in v1.1.0\n\n### Razor-Sharp HiDPI HUD & VISE In-Frame Rendering\n- **Per-Monitor HiDPI HUD Fix:** The HUD overlay thread now runs PER_MONITOR_AWARE_V2 independently of the runner, rendering 1:1 native pixels on 1440p / 1600p / 4K displays (eliminates Windows DWM bitmap upscaling blur/graininess on VODKA, Larp, and LMB).\n- **VISE In-Frame UI Bridge:** On VISE (enable_overlay = true), the frameless progress and volume bars render directly inside the game frame via \u000bise_luau_set_ui_bridge / \u000bise_luau_dispatch_ui (so Game Bar, ShadowPlay, and OBS Game Capture record them cleanly) with automatic chaining to other VISE plugins.\n- **Zero DLSS / Frame Gen Conflict:** Still uses zero raw"
+      }
     }
   ]
 }

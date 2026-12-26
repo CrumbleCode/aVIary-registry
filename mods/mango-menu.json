@@ -301,6 +301,30 @@
       "changelog": {
         "en": "Hold **L1** and tap **R1** to change your mask. Mango now leaves those buttons alone. The same fix applies to **LB + RB** on Xbox controllers. Thanks for [reporting it](https://github.com/Lorkydey/MangoMenu/issues/30).\n\n[**Download Mango Menu beta 27 for Windows x64**](https://github.com/Lorkydey/MangoMenu/releases/download/v1.1.0-beta.27/MangoMenu-1.1.0-beta.27-win64.zip) · [SHA-256](https://github.com/Lorkydey/MangoMenu/releases/download/v1.1.0-beta.27/MangoMenu-1.1.0-beta.27-win64.zip.sha256)\n\n### Favorites Wheel\n\nThe controller shortcut is off by default. Your saved favorites stay in place.\n\n1. Go to **Settings → Hotkeys → Favorites Wheel** and pick two buttons. Keep **B / Circle** free "
       }
+    },
+    {
+      "version": "1.1.0-beta.28",
+      "released": "2026-12-26",
+      "asset": {
+        "url": "https://github.com/Lorkydey/MangoMenu/releases/download/v1.1.0-beta.28/MangoMenu-1.1.0-beta.28-win64.zip",
+        "sha256": "735646e1d79fbfce7a2fc69de750bf5226545ef937cdafbb09080e86faf0a9d9",
+        "size": 19712358
+      },
+      "builds": {
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "mods/**",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [
+        "{mods}/MangoMenu/settings.ini"
+      ],
+      "changelog": {
+        "en": "## Mango Menu 1.1.0-beta.28\n\n**[Download the Windows x64 ZIP](https://github.com/Lorkydey/MangoMenu/releases/download/v1.1.0-beta.28/MangoMenu-1.1.0-beta.28-win64.zip)** · [Installation](https://github.com/Lorkydey/MangoMenu/blob/v1.1.0-beta.28/INSTALL.md)\n\n### Try a look before you wear it\n\nOpen **Player → Outfit Studio** and highlight a look. Browse clothes, hair, colors, nails and tattoos in the same place. Confirm to wear it or press Back to cancel. The fitting camera checks for walls in tight spaces.\n\nNew **Unlock All** grants keep salon services in Mango so the game won’t mark every choice as applied. This cannot repair a save that already has those flags. Keep a backup before changing"
+      }
     }
   ]
 }

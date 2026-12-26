@@ -64,6 +64,118 @@
       "changelog": {
         "en": "### AutoIndicators 1.0.2, RealisticDamage 1.0.2, ImmersiveLights 1.0.1\r\n- Fix: no longer refuses to start when a VISE setup names one of the game functions it uses differently\r\n  (\"… is not 0x… on this build; not starting\" in vise.log). The mods call those functions by\r\n  their id, so the name check is now only a note in the log; the game version check stays.\r\n\r\nRadioVolume is unchanged.\r\n\r\n\r\nInstall: close the game, extract a zip into the VISE folder (the one with `vise_core.dll`), start the game. See the README for details."
       }
+    },
+    {
+      "version": "1.2.0",
+      "released": "2026-12-20",
+      "asset": {
+        "url": "https://github.com/LoronsoDev/gta6-vise-mods/releases/download/v1.2.0/LoronsoDev-GTA6-mods-1.2.0.zip",
+        "sha256": "61f5da98768e785fc1edb776ef2d0444726a6d75ea3633e62bc5305fe0aec439",
+        "size": 394347
+      },
+      "builds": {
+        "larp-more-better": "untested",
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "plugins/*.asi",
+          "to": "{exe}/plugins/"
+        },
+        {
+          "from": "scripts/radio_volume_ui.luau",
+          "to": "{exe}/scripts/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "\r\n### ImmersiveLights 1.0.0 — new\r\n- Brake lights held while your car stands still with the engine running, as a driver holds the\r\n  brake at a red light.\r\n- `Ctrl+Shift+L` toggles it; settings in `plugins\\ImmersiveLights\\ImmersiveLights.ini` and in\r\n  VISE Menu.\r\n\r\n### RealisticDamage 1.0.1\r\n- Gentler default deformation: your car 2× (was 2.25×), other cars 3× (was 3.5×). Settings you\r\n  already saved are kept.\r\n\r\nThe other mods are unchanged.\r\n\r\n\r\nInstall: close the game, extract a zip into the VISE folder (the one with `vise_core.dll`), start the game. See the README for details.\r\n"
+      }
+    },
+    {
+      "version": "1.1.0",
+      "released": "2026-12-19",
+      "asset": {
+        "url": "https://github.com/LoronsoDev/gta6-vise-mods/releases/download/v1.1.0/LoronsoDev-GTA6-mods-1.1.0.zip",
+        "sha256": "553710aff58037f2a32e29693abbe89d2cb283c8fcee414d8b1e6cab25a5e7f4",
+        "size": 304299
+      },
+      "builds": {
+        "larp-more-better": "untested",
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "plugins/*.asi",
+          "to": "{exe}/plugins/"
+        },
+        {
+          "from": "scripts/radio_volume_ui.luau",
+          "to": "{exe}/scripts/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "\r\n### RealisticDamage 1.0.0 — new\r\n- Softer bodywork: your car crumples about 2.25× and every other car around you about 3.5× as\r\n  much as in the base game (separate settings, 0.5–20×). Each model keeps its own stiffness.\r\n- Bumpers, doors and bonnets can come off; wheels can bend and break off.\r\n- Damaged engines keep failing: under the game's damage warning (70 %) an engine wears down while\r\n  it runs (slower idling, faster at speed; 7 minutes by default), hangs on for a 15 s last gasp,\r\n  then dies the game's way — stopped, no fire, no restart until the car is repaired.\r\n- Mission cars are left alone unless you turn that on.\r\n- `Ctrl+Shift+D` toggles it; settings in `plugins\\RealisticDam"
+      }
+    },
+    {
+      "version": "1.0.1",
+      "released": "2026-12-19",
+      "asset": {
+        "url": "https://github.com/LoronsoDev/gta6-vise-mods/releases/download/v1.0.1/LoronsoDev-GTA6-mods-1.0.1.zip",
+        "sha256": "e2f8a7fc75d09c531d9e80d08e2009fe9764060cdb1f958338662f6e87120122",
+        "size": 200114
+      },
+      "builds": {
+        "larp-more-better": "untested",
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "plugins/*.asi",
+          "to": "{exe}/plugins/"
+        },
+        {
+          "from": "scripts/radio_volume_ui.luau",
+          "to": "{exe}/scripts/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "\r\n### AutoIndicators 1.0.1 / RadioVolume 1.0.1\r\n- Fix: with VISE's hot reload the settings were written into the hidden\r\n  `plugins\\.vise-hot` folder, so editing `plugins\\<mod>\\<mod>.ini` had no effect. Settings now\r\n  always live in `plugins\\AutoIndicators\\AutoIndicators.ini` and\r\n  `plugins\\RadioVolume\\RadioVolume.ini`; settings saved by 1.0.0 are moved there on first start.\r\n\r\n\r\nInstall: close the game, extract a zip into the VISE folder (the one with `vise_core.dll`), start the game. See the README for details.\r\n"
+      }
+    },
+    {
+      "version": "1.0.0",
+      "released": "2026-12-19",
+      "asset": {
+        "url": "https://github.com/LoronsoDev/gta6-vise-mods/releases/download/v1.0.0/LoronsoDev-GTA6-mods-1.0.0.zip",
+        "sha256": "060578f98cd4f14e152ac29f0c2231d21374c0d78400d43cca2b63fe16f19026",
+        "size": 196128
+      },
+      "builds": {
+        "larp-more-better": "untested",
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "plugins/*.asi",
+          "to": "{exe}/plugins/"
+        },
+        {
+          "from": "scripts/radio_volume_ui.luau",
+          "to": "{exe}/scripts/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "Two small quality-of-life mods for **GTA VI 1.0.2.1** on larp-based runners with **[VISE](https://github.com/letilav0/VISE) 0.8.0+** (tested on larp-more-better 0.7.0-hotfix2 + VISE 0.9.0).\n\n| Download | Contents |\n|---|---|\n| `LoronsoDev-GTA6-mods-1.0.0.zip` | both mods |\n| `LoronsoDev-AutoIndicators-1.0.0.zip` | AutoIndicators only |\n| `LoronsoDev-RadioVolume-1.0.0.zip` | RadioVolume only |\n\n**Install:** close the game, extract the zip into the VISE folder (the one with `vise_core.dll`), start the game.\n\n### AutoIndicators 1.0.0\n- Turn signals that follow the GPS route, a few seconds before each turn, exit or fork, off again once you are through.\n- Uses the game's own route data: only junc"
+      }
     }
   ]
 }

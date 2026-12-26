@@ -245,6 +245,32 @@
       "changelog": {
         "en": "## What's New in v3.0.1\n\n- **Real Miami Signs v2.2.1, Real Brands VI v1.12.1, Real South Florida v1.11.1, Real iPhone v1.2.1, Real Apps VI v1.7.1.**\n- **Installer Component Toggles & Persistent Preferences (Fixes #6):**\n  - Added a collapsible **Customize parts** panel right inside `Install.bat` so you can uncheck individual parts (e.g. **Car badges**, **Trucks and license plates**, **Real signs from far away**, **iPhone 18 Pro**, etc.) plus a dedicated **Skip vehicle make/model names (keep gun & clothing names)** option for players running another vehicle overhaul pack.\n  - Choices are saved to `real-florida-prefs.json` and `scripts/lib/user_real_brands_vi.luau` so every future **Update** a"
       }
+    },
+    {
+      "version": "3.1.0",
+      "released": "2026-12-26",
+      "asset": {
+        "url": "https://github.com/ZBGC/Real-Florida-Overhaul/releases/download/v3.1.0/Real-Florida-Overhaul-v3.1.0.zip",
+        "sha256": "fd1da85c1f5b169a01631af36fec6e6d26cae617b136b82b1b639350bc0e9252",
+        "size": 1630779333
+      },
+      "builds": {},
+      "install": [
+        {
+          "from": "bin/mods/**",
+          "to": "{exe}/mods/"
+        },
+        {
+          "from": "bin/scripts/**",
+          "to": "{exe}/scripts/"
+        }
+      ],
+      "keep_on_update": [
+        "{exe}/scripts/lib/real_apps_vi_config.luau"
+      ],
+      "changelog": {
+        "en": "## What's New in v3.1.0\n\n- **Real Miami Signs v2.3.0, Real Brands VI v1.13.0, Real South Florida v1.11.2, Real iPhone v1.2.2, Real Apps VI v1.7.2.**\n- **Global Far-Distance LOD & SLOD2 Visibility Upgrade (80m to 350m+):**\n  - Rebuilt and verified **48 distant city-block bundles** (**22 SLOD1** + **26 SLOD2**, `farverify ok=48/48`) in `mods/stream/real-miami-far/`, bringing the distant skyline library to **289 `.zdd` bundles**.\n  - Added **28 new baked `far-signs` textures** (`mods/textures/real-miami/far-signs/`) so modded brands stay sharp from highway approach all the way down the block: **Cash App** daytime green `$` (fixing distant purple `buckme`), **7-Eleven** (Key Largo & across Leoni"
+      }
     }
   ]
 }

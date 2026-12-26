@@ -88,6 +88,32 @@
       "changelog": {
         "en": "# Redline Automotive Overhaul 1.0.7\r\n\r\n[**Download Redline Manager for Windows x64**](https://github.com/ywsav/redline-suite/releases/download/v1.0.7/Redline-Manager-1.0.0.exe) (optional, unsigned, requires .NET Framework 4.8).\r\n\r\nClose the game and select the runner that created your latest vise.log. For LMB, check the bin folder. The manager checks your Redline files and offers to install, update or repair 1.0.7. It can use a verified ZIP beside the app or download one with your approval. Backups stay separate for each game folder. Uninstall keeps your settings and unrecognized…"
       }
+    },
+    {
+      "version": "1.0.6",
+      "released": "2026-12-26",
+      "asset": {
+        "url": "https://github.com/ywsav/redline-suite/releases/download/v1.0.6/Redline-1.0.6-FULL.zip",
+        "sha256": "8d1e2d82030425886f0169ac794c508a8e561f667df1c978c288e187f5343004",
+        "size": 448792712
+      },
+      "builds": {},
+      "install": [
+        {
+          "from": "plugins/**",
+          "to": "{exe}/plugins/"
+        },
+        {
+          "from": "scripts/**",
+          "to": "{exe}/scripts/"
+        }
+      ],
+      "keep_on_update": [
+        "{exe}/plugins/Spool.ini"
+      ],
+      "changelog": {
+        "en": "**This is an older version. Get [Redline 1.0.7](https://github.com/ywsav/redline-suite/releases/tag/v1.0.7) instead: one full download with every update included.** The notes below are kept for reference.\r\n\r\n# Redline Automotive Overhaul 1.0.6\r\n\r\n[**Download Redline 1.0.6 · Full install**](https://github.com/ywsav/redline-suite/releases/download/v1.0.6/Redline-1.0.6-FULL.zip) (449 MB) for a new install, missing sounds or an uncertain setup. It includes all Redline updates. GTA VI build 1.0.2.1 in offline story mode and VISE 0.9.x are required separately.\r\n\r\n[**Update an existing install**](https://github.com/ywsav/redline-suite/releases/download/v1.0.6/Redline-1.0.6-update-only.zip) (10.4 MB"
+      }
     }
   ]
 }

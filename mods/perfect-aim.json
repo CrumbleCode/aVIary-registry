@@ -58,6 +58,33 @@
       "changelog": {
         "en": "- Perfect aim, the dot crosshair and the status badge are now switched in the VISE menu: Extensions & Custom Menus > Perfect Aim. Choices are saved in PerfectAim.ini.\n- The F11, Ctrl+F11 and Alt+F11 hotkeys are gone.\n- The Luau script is no longer needed. If you are updating, delete perfect_aim.luau from VISE's scripts folder. Your old choices aren't carried over.\n- Built with the VISE 0.9.10 SDK. Works with VISE 0.5.0 and newer, and needs its menu (vise-menu.asi).\n- Requires GTA VI build 1.0.2.1."
       }
+    },
+    {
+      "version": "1.0.0",
+      "released": "2026-12-14",
+      "asset": {
+        "url": "https://github.com/garuspl/gta6-perfect-aim/releases/download/v1.0.0/PerfectAim-v1.0.0.zip",
+        "sha256": "0052dc591ff1c512b8f48772ba22e04283a759c9da7c7c4d8668b0b99e72eb1f",
+        "size": 81531
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "plugins/PerfectAim.asi",
+          "to": "{exe}/plugins/"
+        },
+        {
+          "from": "scripts/perfect_aim.luau",
+          "to": "{exe}/scripts/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "First release.\n\n- Perfect accuracy for the player: hip fire, ADS, single shots and full auto, including the M350.\n- No extra miss chance when you start moving.\n- The game's crosshair becomes a single dot, and the game's hit and kill markers still show on it.\n- F11 toggles perfect aim, Ctrl+F11 the dot crosshair, Alt+F11 the status badge. Choices are saved.\n- Requires GTA VI build 1.0.2.1 and VISE 0.5.0 or newer.\r\n"
+      }
     }
   ]
 }

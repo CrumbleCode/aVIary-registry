@@ -62,6 +62,98 @@
       "changelog": {
         "en": "## What's New in v1.2.1\n\n- **Edge-to-Edge iPhone 18 Pro Screen Overhaul:** tightened the titanium bezel to 2.0 mm, matched the curved glass corners, and stretched the stored display box full-height behind the Dynamic Island pill (`prop_am_smartphone_01a.zft`).\n- **Clean Startup & Upgraded Installer:** removed non-streaming `0x*.zmt` files from `mods/stream/real-iphone/` to eliminate `vise.log` warnings, and added collapsible **Customize parts** toggles to `Install.bat`.\n\n### Install\n1. Close GTA VI, VODKA, and Tequila.\n2. Extract the zip and double-click **`Install.bat`** (click **Install**…"
       }
+    },
+    {
+      "version": "1.2.2",
+      "released": "2026-12-26",
+      "asset": {
+        "url": "https://github.com/ZBGC/Real-iPhone/releases/download/v1.2.2/Real-iPhone-v1.2.2.zip",
+        "sha256": "af44f01ff5716b02e14810e283c0bcae01f6b3031ee815b82526abf92559ec7b",
+        "size": 4713241
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "bin/mods/**",
+          "to": "{exe}/mods/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "## What's New in v1.2.2\n\n- **Synced v3.1.0 Release Alignment:** updated `vise.mod.json` and `Install.bat` to `1.2.2`.\n\n### Install\n1. Close GTA VI, VODKA, and Tequila.\n2. Extract the zip and double-click **`Install.bat`** (click **Install** or **Update**). Use **Customize parts** to toggle individual components or skip vehicle names if running another car pack (remembered automatically on future updates).\n3. Start the game. Built for **VISE v1.0.0+** (4,096 text-label slots, numeric `0x.zdd` overrides, and 2 GiB parallel `.dgtex` loading).\n"
+      }
+    },
+    {
+      "version": "1.2.0",
+      "released": "2026-12-26",
+      "asset": {
+        "url": "https://github.com/ZBGC/Real-iPhone/releases/download/v1.2.0/Real-iPhone-v1.2.0.zip",
+        "sha256": "f616262383c596a93a06d9879d0b9312809354802d005aa6d9649b0dd967f937",
+        "size": 4716669
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "bin/mods/**",
+          "to": "{exe}/mods/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "## What's New in v1.2.0\n\n- **Native iPhone 18 Pro Home Screen UI Overhaul (VISE v1.0.0):**\n  - Added `mods/stream/real-iphone/0xeee9f6b752ffb582.zmt` (`app_tile`): replaces GTA VI's circular app selection ring with a crisp iOS **rounded-square (`UIRectangle`, radius 32)** focus frame, removes the circular drop shadow, and shifts notification badges to the top-right corner of each icon.\n  - Added `mods/stream/real-iphone/0xf1a2138fa194fa06.zmt` (`homescreen_main`): tucks the status bar beside the Dynamic Island and tightens the app grid margins and vertical spacing to match an authentic iPhone screen layout.\n- **One-folder VISE Manager support:** added schema-valid `vise.mod.json` (`vise.mod."
+      }
+    },
+    {
+      "version": "1.1.2",
+      "released": "2026-12-25",
+      "asset": {
+        "url": "https://github.com/ZBGC/Real-iPhone/releases/download/v1.1.2/Real-iPhone-v1.1.2.zip",
+        "sha256": "61e0d41466a0ee4894f1206ffaf5309f60cc8eb8304d5c0c3145f61cf266a012",
+        "size": 4709512
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "bin/mods/**",
+          "to": "{exe}/mods/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "## What's New in v1.1.2\n\n- **Maintenance bump:** refreshed installer metadata and checksums to stay in sync with Real Florida Overhaul v2.9.7.\n\n### Install\n1. Close GTA VI, VODKA, and Tequila.\n2. Extract the zip and double-click **`Install.bat`** (click **Install** or **Update**).\n3. Start the game. Requires **VISE 0.9.5+** (**VISE 0.9.11+** recommended for parallel texture pool loading and expanded text-label caps).\n"
+      }
+    },
+    {
+      "version": "1.1.1",
+      "released": "2026-12-25",
+      "asset": {
+        "url": "https://github.com/ZBGC/Real-iPhone/releases/download/v1.1.1/Real-iPhone-v1.1.1.zip",
+        "sha256": "bc989a388afa4dded583fa3cfbbd4d0db312eabc9d29b8e85a8e16ef5ff95911",
+        "size": 4649061
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "bin/mods/**",
+          "to": "{exe}/mods/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "- **Maintenance bump:** refreshed installer metadata and checksums to stay in sync with Real Florida Overhaul v2.9.6.\r\n"
+      }
     }
   ]
 }

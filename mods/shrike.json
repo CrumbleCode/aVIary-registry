@@ -60,6 +60,75 @@
       "changelog": {
         "en": "# Shrike v2.2.0\r\n\r\nRelease 2.2.0 of **Shrike**, an independent fork of https://github.com/keiranross/HelpMe. Bystander-reported bad crashes and carjackings now identify a suspect and officers move in to arrest them, a Crash exempt switch keeps reckless driving from bringing the police to you, and the Settings page is paged. Builds on 2.1.0's per-scene incidents, response director, Coast Guard boats (BETA), suspect pursuit and reworked wanted handling.\r\n\r\n## Highlights\r\n\r\n- **Bystander suspect arrest** — for a bad crash reported by a passer-by, the other driver is named as the suspect when…"
       }
+    },
+    {
+      "version": "2.3.0-preview",
+      "released": "2026-12-26",
+      "asset": {
+        "url": "https://github.com/chencu5958/Shrike/releases/download/v2.3.0-preview/Shrike-2.3.0.zip",
+        "sha256": "7d9ac18c0db13af2b0ddb0b7b29361487f9e667923c6e820198791cefc8f0748",
+        "size": 308959
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "packages/shrike/**",
+          "to": "{exe}/packages/shrike/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "# Shrike v2.3.0 (Pre-release)\r\n\r\nThird public release of **Shrike**, an independent fork of https://github.com/keiranross/HelpMe, published as a **pre-release**: the core 911 response, scenes, director and VISE 1.0.0 integrations are tested, while the experimental options live on the **Beta** tab (Coast Guard, Tank and the new John Wick mode) and may still change. 2.3.0 raises the minimum to **VISE 1.0.0** and rewrites the wanted, weapon-threat and door handling on VISE 1.0.0's built-in natives.\r\n\r\n## Highlights\r\n\r\n- **VISE 1.0.0 required** — 2.3.0 uses VISE 1.0.0 built-in natives (`VISE::_LAW_*`, `VISE::_WEAPON_INFO_*`, `VISE::_DOOR_*`) and no longer supports VISE 0.9.x.\r\n- **John Wick mode"
+      }
+    },
+    {
+      "version": "2.1.0",
+      "released": "2026-12-25",
+      "asset": {
+        "url": "https://github.com/chencu5958/Shrike/releases/download/v2.1.0/Shrike-2.1.0.zip",
+        "sha256": "1afea2cdf7f64cea9b7b6b2488ec38d67b98a375cae4af515cec2e003b2e70b9",
+        "size": 297604
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "packages/shrike/**",
+          "to": "{exe}/packages/shrike/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "# Shrike v2.1.0\r\n\r\nThird public release of **Shrike**, an independent fork of https://github.com/keiranross/HelpMe. 2.1.0 rebuilds dispatch around per-scene incidents, replaces fixed heat thresholds with a response director, adds Coast Guard boats on a new BETA tab, fixes suspect pursuit and wanted police response, and adds an About page fed from the package manifest.\r\n\r\n## Highlights\r\n\r\n- **Per-scene incidents** — every call is its own scene: a 911 call to you, or a waypoint distraction at a fixed map point. Scenes in different areas run side by side, each with its own lead unit, escalation pool, threat/alert lists, director and panel page, so a fight at a waypoint no longer pulls the offic"
+      }
+    },
+    {
+      "version": "2.0.0",
+      "released": "2026-12-25",
+      "asset": {
+        "url": "https://github.com/chencu5958/Shrike/releases/download/v2.0.0/Shrike-2.0.0.zip",
+        "sha256": "84dfb475e1bb591fcb738da831cff77884f0c1e514ecefb957d686787bc6df1a",
+        "size": 276306
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "packages/shrike/**",
+          "to": "{exe}/packages/shrike/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "# Shrike v2.0.0\r\n\r\nSecond public release of **Shrike**, an independent fork of https://github.com/keiranross/HelpMe. 2.0.0 moves the mod into a VISE one-folder package, splits the single script into modules, and adds map waypoint dispatch, an on-phone Shrike panel, automatic emergency support and a set of police AI fixes.\r\n\r\n## Highlights\r\n\r\n- **Shrike panel on the phone** — a new app with a **Status** page (active units, heat, threats, a paged list of every unit out and a dispatch card) and a **Settings** page (all toggles saved with `vise.storage`, plus **Reset to defaults**). Left/Right switches pages, Up/Down moves or pages, Enter/A toggles or dispatches, R/B closes.\r\n- **Map waypoint di"
+      }
     }
   ]
 }

@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "id": "mission-control",
-  "name": "Mission Control",
+  "name": "Nexus Toolkit (Mission Control)",
   "author": "VI-Nexus",
   "homepage": "https://git.gtahub.st/VI-Nexus/Mission-Control",
   "license": "GPL-3.0",
@@ -11,16 +11,16 @@
     "menus"
   ],
   "summary": {
-    "en": "Skip or replay story missions, checkpoints and cutscenes.",
-    "nl": "Sla verhaalmissies, checkpoints en tussenfilmpjes over of speel ze opnieuw."
+    "en": "Skip or replay missions, open doors, take any vehicle and use the shops anywhere.",
+    "nl": "Sla missies over of speel ze opnieuw, open deuren, neem elk voertuig en gebruik de winkels overal."
   },
   "description": {
-    "en": "A Kerosene addon in beta: skip a mission or checkpoint, skip one or every cutscene, and replay finished missions. Your saves are copied before a skip, which cannot be undone.",
-    "nl": "Een Kerosene-addon in bèta: sla een missie of checkpoint over, sla één of alle tussenfilmpjes over en speel afgewerkte missies opnieuw. Je saves worden gekopieerd voor je iets overslaat, want dat kan niet ongedaan gemaakt worden."
+    "en": "Mission Control's new name, in beta: missions, doors, vehicles, jumps, shops anywhere, bigger bags and water level in one menu. Much of the new part has not been tried in the game yet, says its maker.",
+    "nl": "De nieuwe naam van Mission Control, in bèta: missies, deuren, voertuigen, sprongen, winkels overal, grotere tassen en waterpeil in één menu. Veel van het nieuwe is volgens de maker nog niet in het spel geprobeerd."
   },
   "how_to_use": {
-    "en": "Press End (controller: RB + D-pad down) for its own menu, or use its page in Kerosene if you have that. Skipping a mission cannot be undone; your saves are copied first.",
-    "nl": "Druk op End (controller: RB + D-pad omlaag) voor het eigen menu, of gebruik de pagina in Kerosene als je dat hebt. Een missie overslaan kan je niet ongedaan maken; je saves worden eerst gekopieerd."
+    "en": "Press End (controller: RB + D-pad down) for its own menu, or use its page in Kerosene. Copy your saves before you use the shops: what you wear is saved, and Clothes adds about 90 pieces for good. Skipping a mission cannot be undone.",
+    "nl": "Druk op End (controller: RB + D-pad omlaag) voor het eigen menu, of gebruik de pagina in Kerosene. Kopieer je saves voor je de winkels gebruikt: wat je draagt wordt bewaard, en Kleding voegt zo'n 90 stukken voorgoed toe. Een missie overslaan kan je niet ongedaan maken."
   },
   "images": [],
   "claims": {
@@ -37,6 +37,29 @@
   ],
   "conflicts": [],
   "versions": [
+    {
+      "version": "0.4.0",
+      "released": "2026-12-26",
+      "asset": {
+        "url": "https://git.gtahub.st/VI-Nexus/Mission-Control/releases/download/v0.4.0/NexusToolkit.asi",
+        "sha256": "89d0e676c421fd1016459daaa94330fa65468e736a70abfb30e5991f427d3b13",
+        "size": 2520576
+      },
+      "builds": {
+        "larp-more-better": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "NexusToolkit.asi",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "Mission Control is now Nexus Toolkit. New: doors, vehicles, jumps, shops anywhere, bags up to 20x, water level and packed streets."
+      }
+    },
     {
       "version": "0.1.9",
       "released": "2026-12-25",

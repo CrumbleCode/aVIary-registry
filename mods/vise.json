@@ -1062,6 +1062,70 @@
           "plugins": "{exe}/plugins/"
         }
       ]
+    },
+    {
+      "version": "1.0.1",
+      "released": "2026-12-26",
+      "asset": {
+        "url": "https://github.com/letilav0/VISE/releases/download/v1.0.1/VISE-Runner-Bundle-1.0.1-windows-x64.zip",
+        "sha256": "a9ae6ee1613e7694533bcde234d1968ea126f23f9d5bcb9406055f05698d5cff",
+        "size": 18629430
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "VISE-Runner-Bundle-1.0.1-windows-x64/xinput1_4.dll",
+          "to": "{exe}/"
+        },
+        {
+          "from": "VISE-Runner-Bundle-1.0.1-windows-x64/vise_core.dll",
+          "to": "{exe}/"
+        },
+        {
+          "from": "VISE-Runner-Bundle-1.0.1-windows-x64/ViceHook.dll",
+          "to": "{exe}/"
+        },
+        {
+          "from": "VISE-Runner-Bundle-1.0.1-windows-x64/vise.ini",
+          "to": "{exe}/"
+        },
+        {
+          "from": "VISE-Runner-Bundle-1.0.1-windows-x64/vise-bundle.json",
+          "to": "{exe}/"
+        },
+        {
+          "from": "VISE-Runner-Bundle-1.0.1-windows-x64/plugins/*.asi",
+          "to": "{exe}/plugins/"
+        },
+        {
+          "from": "VISE-Runner-Bundle-1.0.1-windows-x64/profiles/**",
+          "to": "{exe}/profiles/"
+        },
+        {
+          "from": "VISE-Runner-Bundle-1.0.1-windows-x64/scripts/lib/**",
+          "to": "{exe}/scripts/lib/"
+        },
+        {
+          "from": "VISE-Runner-Bundle-1.0.1-windows-x64/plugins/locales/*.json",
+          "to": "{exe}/plugins/locales/"
+        }
+      ],
+      "keep_on_update": [
+        "{exe}/vise.ini"
+      ],
+      "changelog": {
+        "en": "# VISE v1.0.1 Release Notes\n\n| Download | File | Who It's For |\n| :--- | :--- | :--- |\n| **VISE Manager (Recommended)** | `VISE-Manager-1.0.1-windows-x64.zip` | **Windows players** — single ~6.2 MB native Rust + Tauri v2 `VISE-Manager.exe` (zero Python, zero `.NET`, zero `_internal/` folder) with Windows native TLS, 60+ runner auto-detection, 1-click Coroq/Kelvaroq install, SHA-256 verified auto-updates, `vise.website` Mod Hub, and `vise.ini` / preset management |\n| **VISE v1.0.1 for Windows** | `VISE-Runner-Bundle-1.0.1-windows-x64.zip` | **Windows players** (and Wine/Proton / PengVIn) — includes `Install-VISE.cmd`, `Install-VISE.sh`, VISE Core, `ViceHook.dll` (`0.34.0` compat, 315 exports)"
+      },
+      "provides": [
+        {
+          "id": "vicehook",
+          "version": "0.34.0",
+          "plugins": "{exe}/plugins/"
+        }
+      ]
     }
   ]
 }

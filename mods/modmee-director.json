@@ -65,6 +65,29 @@
       "changelog": {
         "en": "## Experimental pre-release\n\nRecord a scene in GTA VI story mode, then move the camera, change the light and cut the action into a film with sound.\n\n## Just Crossing\n\n[![A car flips overhead as Jason walks past a fireball in the parking lot](https://raw.githubusercontent.com/Modmee/modmee-director/v0.1.1/docs/just-crossing.webp)](https://github.com/Modmee/modmee-director/releases/download/v0.1.1/modmee-just-crossing.mp4)\n\n**[Watch Just Crossing with sound · 29 seconds · 1080p MP4 · 18.3 MB](https://github.com/Modmee/modmee-director/releases/download/v0.1.1/modmee-just-crossing.mp4)**\n\nOne…"
       }
+    },
+    {
+      "version": "0.1.0",
+      "released": "2026-12-25",
+      "asset": {
+        "url": "https://github.com/Modmee/modmee-director/releases/download/v0.1.0/ModmeeDirector-0.1.0.zip",
+        "sha256": "5f183a4812fe8ab3d8cc7b130f487405d68be4f80471951ea703de4e4c1d18e6",
+        "size": 1026775
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "plugins/modmee_director.asi",
+          "to": "{exe}/plugins/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "## Experimental pre-release\n\nModmee Director is a movie editor for the story game of GTA VI. Record a scene with **F11**, or keep the last 30 seconds with **F12**. Then press **F1**, go back into the scene, look at it from any side, set your cameras, cut it, give it another time of day or weather, and save it as an MP4 with sound.\n\n![The editor open in the game: the scene in the middle, the takes and the camera points of the film below](https://raw.githubusercontent.com/Modmee/modmee-director/main/docs/editor.jpg)\n\nThe first film we made with it runs on [the page of the project](https://github.com/Modmee/modmee-director#the-first-film).\n\n**[Download ModmeeDirector-0.1.0.zip](https://github.c"
+      }
     }
   ]
 }

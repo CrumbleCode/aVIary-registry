@@ -1,0 +1,68 @@
+{
+  "schema": 1,
+  "id": "traffic-plow",
+  "name": "Traffic Plow",
+  "author": "3150214587",
+  "homepage": "https://github.com/3150214587/gta6-traffic-plow",
+  "license": "MIT",
+  "kind": "mod",
+  "category": [
+    "vehicles"
+  ],
+  "summary": {
+    "en": "Your car throws other cars out of the way, in five strengths.",
+    "nl": "Je auto gooit andere auto's uit de weg, in vijf sterktes."
+  },
+  "description": {
+    "en": "Inspired by the heavy cars of San Andreas. Works on moving and parked cars and leaves your own car's weight, power and grip alone. Alpha: its maker tried it on VIctory Bogdy.",
+    "nl": "Geïnspireerd op de zware auto's van San Andreas. Werkt op rijdende en geparkeerde auto's en laat gewicht, kracht en grip van je eigen auto met rust. Alfa: de maker probeerde het op VIctory Bogdy."
+  },
+  "how_to_use": {
+    "en": "It is on from the start, at strength 3 of 5. Drive into a car with W held. [ and ] change the strength, F2 or \\ switches it on or off. Turn it off before missions.",
+    "nl": "Het staat meteen aan, op sterkte 3 van 5. Rijd tegen een auto met W ingedrukt. [ en ] veranderen de sterkte, F2 of \\ schakelt het aan of uit. Zet het uit voor missies."
+  },
+  "images": [
+    "https://raw.githubusercontent.com/3150214587/gta6-traffic-plow/main/docs/cover.jpg"
+  ],
+  "claims": {
+    "files": [],
+    "hotkeys": [
+      "F2",
+      "\\",
+      "[",
+      "]"
+    ]
+  },
+  "requires": [
+    {
+      "id": "vise",
+      "min": "1.0.0"
+    }
+  ],
+  "conflicts": [],
+  "versions": [
+    {
+      "version": "0.3.1-alpha",
+      "released": "2026-12-26",
+      "asset": {
+        "url": "https://github.com/3150214587/gta6-traffic-plow/releases/download/v0.3.1-alpha/Traffic-Plow-0.3.1-alpha.zip",
+        "sha256": "4b607f3fa40e884d73debbadacda55150b251aea1f2e4a464e15e3bd11bf8813",
+        "size": 7971
+      },
+      "builds": {
+        "victory-bogdy": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "scripts/**",
+          "to": "{exe}/scripts/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "First alpha in aVIary: five strengths, parked cars and speed recovery while you hold W."
+      }
+    }
+  ]
+}

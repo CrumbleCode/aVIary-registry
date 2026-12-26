@@ -1,0 +1,64 @@
+{
+  "schema": 1,
+  "id": "immersive-lights",
+  "name": "ImmersiveLights",
+  "author": "LoronsoDev",
+  "homepage": "https://github.com/LoronsoDev/gta6-vise-mods",
+  "license": "MIT",
+  "kind": "mod",
+  "category": [
+    "vehicles"
+  ],
+  "summary": {
+    "en": "Your brake lights stay on while you stand still.",
+    "nl": "Je remlichten blijven aan terwijl je stilstaat."
+  },
+  "description": {
+    "en": "Only the brake lights of LoronsoDev's driving pack. Take the pack if you also want the turn signals, radio volume and damage.",
+    "nl": "Alleen de remlichten uit het rijpakket van LoronsoDev. Neem het pakket als je ook de richtingaanwijzers, het radiovolume en de schade wil."
+  },
+  "how_to_use": {
+    "en": "It works by itself. Ctrl+Shift+L switches it on or off.",
+    "nl": "Het werkt vanzelf. Ctrl+Shift+L schakelt het aan of uit."
+  },
+  "images": [],
+  "claims": {
+    "files": [],
+    "hotkeys": [
+      "Ctrl+Shift+L"
+    ]
+  },
+  "requires": [
+    {
+      "id": "vise",
+      "min": "0.8.0"
+    }
+  ],
+  "conflicts": [
+    "loronso-driving-pack"
+  ],
+  "versions": [
+    {
+      "version": "1.0.1",
+      "released": "2026-12-20",
+      "asset": {
+        "url": "https://github.com/LoronsoDev/gta6-vise-mods/releases/download/v1.2.1/LoronsoDev-ImmersiveLights-1.0.1.zip",
+        "sha256": "987d4e17551a355604fdd8a03b8ae54a923d9ad16970f6d3ccefc0094cc4567f",
+        "size": 97205
+      },
+      "builds": {
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "plugins/ImmersiveLights.asi",
+          "to": "{exe}/plugins/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "Fix: no longer refuses to start when a VISE setup names a game function differently."
+      }
+    }
+  ]
+}
