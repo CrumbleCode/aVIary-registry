@@ -157,6 +157,30 @@
       "changelog": {
         "en": "## Highlights\n\n### Tilt the camera with the gamepad D-pad\n- With FreeCam active and the drawer closed, hold **`D-pad Left` / `D-pad Right`** to tilt the horizon. It works like `LB` / `RB`, with the same speed (`roll_rate`).\n- `LB` / `RB` still tilt the camera.\n- With the drawer open, the D-pad still navigates the menu.\n\n### Changed behavior\n- `D-pad Left` / `D-pad Right` no longer change the flight speed. Use `+` / `-` on the keyboard, or the speed slider in the drawer.\n- No `ShutterSix.ini` value changes. You can install over v0.6.0.\n\n## Downloads\n\n| File | Description |\n| :--- | :--- |\n| **`ShutterSix-Setup-v0.6.1.exe`** | **Recommended** — Windows installer (auto-detects VODKA `mods\\` / V"
       }
+    },
+    {
+      "version": "0.11.1",
+      "released": "2026-12-26",
+      "asset": {
+        "url": "https://github.com/t12lve/ShutterSix/releases/download/v0.11.1/ShutterSix-v0.11.1-Core.zip",
+        "sha256": "2fd01a0f029401f9b77273e5f8b5779b7baac31b0acbe9a46c9f4e628d354958",
+        "size": 5012377
+      },
+      "builds": {
+        "darner": "untested",
+        "tequila": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "ShutterSix.asi",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "## ShutterSix v0.11.1 — Companion App in the Installer & Installer Fix\n\nWatch the official film: **[This Isn't a Photo. | GTA VI Photo Mode Mod](https://www.youtube.com/watch?v=px36TSlTWew)** · ShutterSIX MCP Demo: **[youtu.be/ETZ5jntNiRg](https://youtu.be/ETZ5jntNiRg)**  \nInteractive Showcase & Guide: **[t12lve.github.io/ShutterSix](https://t12lve.github.io/ShutterSix/)** (EN) · **[t12lve.github.io/ShutterSix/fr](https://t12lve.github.io/ShutterSix/fr/)** (FR)\n\nThis version changes the installers and the texts. The mod itself is the same as in **[v0.11.0](https://github.com/t12lve/ShutterSix/releases/tag/v0.11.0)**: 12 held actions, weapons in the hands (beta), 10 face marks.\n\n---\n\n### Fixe"
+      }
     }
   ]
 }

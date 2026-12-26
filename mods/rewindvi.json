@@ -70,6 +70,37 @@
       "changelog": {
         "en": "# RewindVI v1.1.2\n\nRewindVI **1.1.2** brings major upgrades to Time Stop, Slow-Mo, Settings UI, configuration persistence, bookmarks, installation and uninstallation. **Rewind is currently in development and temporarily disabled in the UI** (the rewind modules remain in `src/lib/` for contributors).\n\n**Compatibility:** GTA VI `1.0.2.1` on PC (VODKA, larp, VIctory, darner or any launcher with a `mods` folder), ViceHook `0.28.1` (`ViceHook.dll` + `ViceLuau.asi`), Luau `0.751`.\n\n**Upgrading from 1.0.0:** run `update.bat` or `install.bat` from the 1.1.2 archive. Existing `RewindVI.ini` settings…"
       }
+    },
+    {
+      "version": "1.0.0",
+      "released": "2026-12-21",
+      "asset": {
+        "url": "https://github.com/thomasScratch/RewindVI/releases/download/v1.0.0/RewindVI-1.0.0.zip",
+        "sha256": "7f2cb833c00dddfbb2a76b133733b66e923da8a4b4fb2b6b9f9f018ad8e5ad4b",
+        "size": 167016
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "RewindVI/RewindVI_INI.asi",
+          "to": "{mods}/"
+        },
+        {
+          "from": "RewindVI/RewindVI.luau",
+          "to": "{mods}/scripts/"
+        },
+        {
+          "from": "RewindVI/lib/**",
+          "to": "{mods}/scripts/lib/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "**Full Changelog**: https://github.com/thomasScratch/RewindVI/commits/v1.0.0"
+      }
     }
   ]
 }

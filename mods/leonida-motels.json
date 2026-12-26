@@ -92,6 +92,26 @@
       "changelog": {
         "en": "**New**\n- You can use your phone in bed. Lie down and choose **Phone**.\n- Sleeping now has the game’s own sounds, like at a safehouse.\n- You wake up with the game’s stamina buff, like at a safehouse.\n- Strangers stay out of your room while you’re renting it.\n- The Easy Inn room now has a clean bed and no litter. Set `Tidy=0` in `Motels.ini` if you want it dirty.\n\n**Fixed**\n- The mod sometimes didn’t start when other mods were installed, so there were no motel icons or prompts.\n- The wardrobe and the rested effect could stop working if another mod changed the same part of the game while you were playing.\n- Switching between Jason and Lucia while one of them is in bed no longer leaves the bed "
       }
+    },
+    {
+      "version": "0.8.1",
+      "released": "2026-12-26",
+      "asset": {
+        "url": "https://github.com/sjackp/leonida-motels/releases/download/v0.8.1/Leonida-Motels-v0.8.1.zip",
+        "sha256": "b96c7df91c795c81417ee27ffb8beff2188f31a7bdff1a676016c8bd255aaaed",
+        "size": 186049
+      },
+      "builds": {},
+      "install": [
+        {
+          "from": "Motels.dll",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "**Fixed**\n- When Jason and Lucia are both in the room, both of them now wake up rested. Before, only the one you were playing did.\n- Picking a wake-up time in the current hour made you sleep for almost a whole day.\n- A night’s sleep could fail to count if the clock had been set back since the last one.\n\n**To update:** Close the game and replace `Motels.dll`. Keep `Motels.ini`, which holds your settings.\n\n**Tested on:** Vodka 0.9.0 and larp-more-better 0.8.1.\n"
+      }
     }
   ]
 }

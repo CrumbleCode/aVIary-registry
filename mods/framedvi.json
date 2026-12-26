@@ -63,6 +63,58 @@
       "changelog": {
         "en": "FramedVI 2.1.0 for GTA VI (Xbox build 1.0.2.1) played through VODKA with VISE: your camera photos and your own pictures on the phone's home screen and lock screen, and a lock screen with the game's time, the weather and the phone's reminders.\n\n**New: your own pictures.** Put pictures in the folder `Imported Photos` in your Pictures folder (the mod makes it at its first start), and they show up as an album in the phone's Gallery. Open one and press **P** (or click the right stick), and the wallpaper window works on it as on a camera photo. [More about…"
       }
+    },
+    {
+      "version": "2.0.3",
+      "released": "2026-12-22",
+      "asset": {
+        "url": "https://github.com/jazzuui/FramedVI/releases/download/v2.0.3/FramedVI-2.0.3.zip",
+        "sha256": "fcfb920a60532c9dbc3e5a2ac3ddef2e36ab078779512d0aead7f97cb821516f",
+        "size": 450935
+      },
+      "builds": {
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "FramedVI-2.0.3/plugins/FramedVI.asi",
+          "to": "{exe}/plugins/"
+        },
+        {
+          "from": "FramedVI-2.0.3/scripts/**",
+          "to": "{exe}/scripts/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "FramedVI 2.0.3 for GTA VI (Xbox build 1.0.2.1) played through VODKA with VISE: your camera photos on the phone's home screen and lock screen, and a lock screen with the game's time, the weather and the phone's reminders. FramedVI was called Phone Wallpaper before 2.0.0; from 2.0.1 its files have the new name too.\n\n**Please note:** FramedVI has been tested with one set of mods, and with a controller simulated through XInput (not yet with a physical one). It may not work with other mods, other versions of VODKA or VISE, or other keyboards and controllers. If something goes wrong, remove it ([Removing it](https://github.com/jazzuui/FramedVI#removing-it)).\n\n**Installing:** close the game, copy t"
+      }
+    },
+    {
+      "version": "2.0.1",
+      "released": "2026-12-22",
+      "asset": {
+        "url": "https://github.com/jazzuui/FramedVI/releases/download/v2.0.1/FramedVI-2.0.1.zip",
+        "sha256": "15b677fbf9fbb839d9ff6a92b4ccbf7bf4c7dd094237eec1532dfa90f5d4f435",
+        "size": 451445
+      },
+      "builds": {
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "FramedVI-2.0.1/plugins/FramedVI.asi",
+          "to": "{exe}/plugins/"
+        },
+        {
+          "from": "FramedVI-2.0.1/scripts/**",
+          "to": "{exe}/scripts/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "FramedVI 2.0.1 for GTA VI (Xbox build 1.0.2.1) played through VODKA with VISE: your camera photos on the phone's home screen and lock screen, and a lock screen with the game's time, the weather and the phone's reminders. FramedVI was called Phone Wallpaper before 2.0.0; from 2.0.1 its files have the new name too.\n\n**Please note:** FramedVI has been tested with one set of mods, and with a controller simulated through XInput (not yet with a physical one). It may not work with other mods, other versions of VODKA or VISE, or other keyboards and controllers. If something goes wrong, remove it ([Removing it](https://github.com/jazzuui/FramedVI#removing-it)).\n\n**Installing:** close the game, copy t"
+      }
     }
   ]
 }

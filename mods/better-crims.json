@@ -60,6 +60,98 @@
       "changelog": {
         "en": "A hotfix for Darner. Better Crims now does the same there as in VODKA.\n\nFixed:\n\n- **Darner: PlayStation controllers work.** Before, only keys did, and orders and first person didn't react.\n- The mod's orders no longer cover the game's own ones, like Hand Over, and no longer show up on other pages.\n- First person: the round of R3 while you aim no longer skips a view or changes by itself.\n\nNew:\n\n- **The Crims page.** Hold D-pad right for your partner's menu and press R2 (RT on Xbox). All orders of the mod are on that page now: Triangle (Y) to rob the place, Circle (B) to disable the security,…"
       }
+    },
+    {
+      "version": "1.10.0",
+      "released": "2026-12-26",
+      "asset": {
+        "url": "https://github.com/OHHIM/Better-Crims/releases/download/v1.10.0/better_crims.asi",
+        "sha256": "5f533b6f9c012dcbe462244a86f68a60f5073d66e3c0ee46d1e29550dc887c2b",
+        "size": 1153024
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "better_crims.asi",
+          "to": "{exe}/plugins/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "Your partner can now rob a store for you, and all settings are on a page in the pause menu.\n\nNew since 1.8.7:\n\n- **Rob the place.** In a store, hold D-pad right to open your partner's menu and press R2 (RT on Xbox). They smash the display cases and empty them into their stash bag until nothing is left, and hand you the bag when it is full. In a store without display cases they empty the tills. Press the button again, or give another order, to stop them.\n- **Rush.** Hold L2 (LT) and look at them while they rob, then press R2 (RT). They take more at a time, but lose one grab in five. With a gun in your hand this needs another button, because R2 shoots.\n- **Pause menu page.** Better Crims has i"
+      }
+    },
+    {
+      "version": "1.8.7",
+      "released": "2026-12-25",
+      "asset": {
+        "url": "https://github.com/OHHIM/Better-Crims/releases/download/v1.8.7/better_crims.asi",
+        "sha256": "203c47c076e21d2b5b9428e614170bf92451189a6dc86ba5a3e0da756ce05a3f",
+        "size": 547328
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "better_crims.asi",
+          "to": "{exe}/plugins/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "New: tell your partner where to sit. Turn on \"Send partner to the passenger seat\" in the mod's menu, hold D-pad right to open your partner's menu, and press L2 (LT on Xbox).\n\n- On foot, they go to the passenger seat of the last car you used and wait there for you.\n- At the wheel, they move over. You Drive sends them back.\n- Already sitting in a passenger seat, they get out.\n\nIt isn't there while you're in a vehicle yourself, or in missions and cutscenes.\n\nTo update, close the game and replace `better_crims.asi` in your launcher's `plugins` folder. Your settings are kept. Needs GTA VI 1.0.2.1 and VISE 0.9.9.\n\nSHA-256: `203c47c076e21d2b5b9428e614170bf92451189a6dc86ba5a3e0da756ce05a3f`\n"
+      }
+    },
+    {
+      "version": "1.7.2",
+      "released": "2026-12-25",
+      "asset": {
+        "url": "https://github.com/OHHIM/Better-Crims/releases/download/v1.7.2/better_crims.asi",
+        "sha256": "f17305635a7f910c737d0982984c9e42f9a675dc7e9c645a06d774d7bdb7d3d5",
+        "size": 504320
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "better_crims.asi",
+          "to": "{exe}/plugins/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "New: a first person view, on the right stick (R3). It has its own switch in the menu, \"First person with R3\", and is off until you turn it on.\n\n- Walking: click R3 to switch between third and first person. Hold it to look behind, as before.\n- Aiming: R3 goes from third person to down the sights or scope, then first person with the gun lower, then back.\n- First person stays on when you stop aiming, until you click R3 again.\n- The gun doesn't fire when a wall is right in front of you in first person.\n\nKnown issue: near a safehouse the gun can sit in the wrong place in first person.\n\nTo update, close the game and replace `better_crims.asi` in your launcher's `plugins` folder. Your settings are "
+      }
+    },
+    {
+      "version": "1.3.2",
+      "released": "2026-12-25",
+      "asset": {
+        "url": "https://github.com/OHHIM/Better-Crims/releases/download/v1.3.2/better_crims.asi",
+        "sha256": "b90fefd1d706d28ecbd378b1404661b60c05b4ca2fbf629eee2361274d168b24",
+        "size": 492032
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "better_crims.asi",
+          "to": "{exe}/plugins/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "First public version.\n\n- Preferred guns: set one long gun per slot for each character. Your partner takes theirs when you take yours.\n- Quick equip: take out both preferred guns with one press in the trunk wheel.\n- Clean clothes: your partner changes into an outfit the police don't know when you do.\n- Masks: your partner adds a hat and glasses to their gaiter or bandana when you wear a full mask.\n- Full bags: you hand a full stash bag to your partner.\n- Bags in the trunk: your partner puts their bags in when you do.\n\nPut `better_crims.asi` in your launcher's `plugins` folder with the game closed. Needs GTA VI 1.0.2.1 and VISE 0.9.9.\n\nSHA-256: `b90fefd1d706d28ecbd378b1404661b60c05b4ca2fbf629e"
+      }
     }
   ]
 }

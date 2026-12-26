@@ -58,6 +58,35 @@
       "changelog": {
         "en": "Sprint, jump and mantle beyond Pegassi Towers. SprintJumpMantle unlocks movement, weapon and gear interactions in restricted areas while using the game's original wheels. You must own the items you select.\r\n\r\n## What's new in 2.1.0\r\n\r\n- Expanded swimming support for tested pistols, longarms, the underwater weapon, binoculars, handheld flashlight, body armor and parachute.\r\n- Added tested hat and sunglasses icon/apply support.\r\n- Extended vehicle and aircraft item controls; coverage varies by seat and item.\r\n- Preserved existing 2.x settings. Story mission overrides pause by default.\r\n\r\n##…"
       }
+    },
+    {
+      "version": "2.0.0",
+      "released": "2026-12-19",
+      "asset": {
+        "url": "https://github.com/timmyty/pegassi-towers-free-movement/releases/download/v2.0.0/SprintJumpMantle-2.0.0.zip",
+        "sha256": "f5ae6d3c05d5cfbe2b3d088769c3c8a1ea2d01fe490d07136d8df57f73293acd",
+        "size": 117632
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "plugins/SprintJumpMantle.asi",
+          "to": "{exe}/plugins/"
+        },
+        {
+          "from": "plugins/SprintJumpMantle.ini",
+          "to": "{exe}/plugins/"
+        }
+      ],
+      "keep_on_update": [
+        "{exe}/plugins/SprintJumpMantle.ini"
+      ],
+      "changelog": {
+        "en": "Sprint, jump and mantle beyond Pegassi Towers. Use the original weapon and gear wheels in restricted areas, including the safehouse lobby and penthouse. Show or hide your parachute and body armor, or put on and take off your bandana. You still need to own the items.\n\n## What changed\n\n- FreeAlways is now part of SprintJumpMantle. Keep only one ASI installed.\n- The mod pauses during story missions by default. Set `Missions = 1` to keep it active.\n- Larger, bold notifications stay visible for 3.5 seconds. Adjust `NotificationSize` in the INI.\n- **Ctrl+F9** toggles the mod. **Ctrl+Shift+F9** logs your position.\n\n## Install or upgrade\n\nRequires [VISE 0.8.0](https://github.com/letilav0/VISE/releas"
+      }
     }
   ]
 }

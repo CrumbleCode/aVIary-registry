@@ -47,6 +47,32 @@
   ],
   "versions": [
     {
+      "version": "0.1.61",
+      "released": "2026-12-26",
+      "asset": {
+        "url": "https://github.com/ALter-114514/MandysCharacterStudio/releases/download/v0.1.61/MandysCharacterStudio-v0.1.61.zip",
+        "sha256": "5e6565511262c1f5925a42fe56190b3405dec0c75e98b28ef7df9ba0f2f30a55",
+        "size": 20077443
+      },
+      "builds": {
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "MandysCharacterStudio-v0.1.61/bin/MandyLovePlusPlus/mandy-love.dll",
+          "to": "{mods}/"
+        },
+        {
+          "from": "MandysCharacterStudio-v0.1.61/scripts/*.luau",
+          "to": "{exe}/scripts/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "- Mix whole outfits, tops, outerwear, bottoms, shoes and socks.\n- Five character profiles, with import, export and share codes.\n- Fixes for Mandy and Vicki, and one-click Full Restore."
+      }
+    },
+    {
       "version": "0.1.60",
       "released": "2026-12-25",
       "asset": {

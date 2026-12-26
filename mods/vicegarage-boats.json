@@ -61,6 +61,98 @@
       "changelog": {
         "en": "**A huge update: Rub 'n' Tug Marine is now a full mod shop, and every boat can be fully customized.** We went through the boats one by one and mapped their paints, colors, fabrics, liveries and parts. Nearly everything the game lets a boat change, you can change. Until now the four shops could register and repair a boat. Now they paint it, fit it out, tune it and buy it from you, with the boat in front of you and every change shown on it before you pay.\n\n![A Tao in a Rub 'n' Tug Marine garage in purple and black glitter paint, with the Cosmetics…"
       }
+    },
+    {
+      "version": "0.1.4",
+      "released": "2026-12-23",
+      "asset": {
+        "url": "https://github.com/vicegarage/ViceGarageBoats/releases/download/v0.1.4/ViceGarageBoats-0.1.4.zip",
+        "sha256": "723ac16a87183bf77061939ec9ddbf207d3b317784d7b0b5e0e40f733d2be60e",
+        "size": 2649793
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "ViceGarageBoats.asi",
+          "to": "{exe}/plugins/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "**No more crash in the realty app and on the map when the game is in French.** The game crashed when it had to show the name of a marina: in the realty app, or with the cursor on a marina on the map. Other languages than English may have had the same crash. Thanks to gefetch ([#2](https://github.com/vicegarage/ViceGarageBoats/issues/2)), PukanBOOM ([#3](https://github.com/vicegarage/ViceGarageBoats/issues/3)) and embrayage for the reports.\n\n**Your marinas are safe when the game loads a save early.** On a slow or busy PC, the game could read your save before the mod was ready, and drop your marinas with the boats in them. They now go in while the mod itself is loaded. We never saw this happen"
+      }
+    },
+    {
+      "version": "0.1.3",
+      "released": "2026-12-23",
+      "asset": {
+        "url": "https://github.com/vicegarage/ViceGarageBoats/releases/download/v0.1.3/ViceGarageBoats-0.1.3.zip",
+        "sha256": "c63252368f141d365463c0e298d33bf93bcd2d731fdccab0998e81a256fbb397",
+        "size": 2649715
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "ViceGarageBoats.asi",
+          "to": "{exe}/plugins/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "**The map now treats your marinas like the game's own garages.** Move the cursor over a marina and you see its price, or the boats you keep there and how many berths are empty. A marina with no berth left shows as full.\n\n<p align=\"center\"><img src=\"https://raw.githubusercontent.com/vicegarage/ViceGarageBoats/v0.1.3/images/9-map-card.jpg\" width=\"800\" alt=\"The map with Visitor Center Dock: two boats and one empty berth\"></p>\n\n**Fixed:** the Rub 'n' Tug Marine shops were on the map and in its filter before you had been to that part of the map. Now each one shows up once you have uncovered the map there.\n\nTested in the game on copies of two story saves, one at 5% and one at 46%, alone and togeth"
+      }
+    },
+    {
+      "version": "0.1.2",
+      "released": "2026-12-22",
+      "asset": {
+        "url": "https://github.com/vicegarage/ViceGarageBoats/releases/download/v0.1.2/ViceGarageBoats-0.1.2.zip",
+        "sha256": "28bb939fe31979d404e3899ea32c0fa74d9e52d5a3b00bef1458209ad2cb605f",
+        "size": 2646430
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "ViceGarageBoats.asi",
+          "to": "{exe}/plugins/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "**Your boats have their pictures in Boat Hoes.** Install [ViceGaragePics](https://github.com/vicegarage/ViceGaragePics) 0.3.2 or later next to this mod, and the Boat Hoes app shows a picture of each of your boats, in the list and on its page. It is your boat, with its paint. Without ViceGaragePics the app works as before, with an icon for each boat.\n\n<p align=\"center\"><img src=\"https://raw.githubusercontent.com/vicegarage/ViceGarageBoats/v0.1.2/images/4-boat-hoes.jpg\" width=\"800\" alt=\"The Boat Hoes app: its icon, the list with a picture of the boat, and the boat's page\"></p>\n\nBoat Hoes also has a new icon and a new loading screen.\n\n**Fixed:** if the game had crashed and you then took the mod"
+      }
+    },
+    {
+      "version": "0.1.1",
+      "released": "2026-12-22",
+      "asset": {
+        "url": "https://github.com/vicegarage/ViceGarageBoats/releases/download/v0.1.1/ViceGarageBoats-0.1.1.zip",
+        "sha256": "c729a8ab365dd906a616807802eb16ff2b7e3e9d9698c20519d156d30b795da1",
+        "size": 1977396
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "ViceGarageBoats.asi",
+          "to": "{exe}/plugins/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "**Starts on LMB with its TLS optimization on, and a safer map.** With LMB's default `LARP_TLS_ELIDE=1`, 0.1.0 stopped at start with \"the game's code is not what was expected (5 of 57)\" and the Boats tab was missing ([#1](https://github.com/vicegarage/ViceGarageBoats/issues/1)). LMB rewrites a check of the game's thread-local data inside one of the functions the mod looks for. The mod now looks only at the code before such checks, in that function and the two others that have one. On the map, the Rub 'n' Tug Marine shops now change only what the game writes in answer about them. Before, a few bytes after such an answer could be changed too.\n\nTested on a copy of a story save. Under LMB 0.8.1 w"
+      }
     }
   ]
 }

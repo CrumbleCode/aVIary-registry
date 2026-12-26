@@ -134,6 +134,30 @@
       "changelog": {
         "en": "A new phone app, PS5 and PS4 controllers, and your own keys and buttons.\n\n**Updating? Copy both folders, `scripts` and `plugins`, with the game closed.** Two files in `scripts\\lib` and the plugin are new, and the app has new controls.\n\n### New\n\n- **The app has a live radar.** It shows the cars and people around you, police and guards in red. Pick a hack, set how far it reaches, send it out and watch it spread through the street\n- **PS5 and PS4 controllers:** DualSense, DualSense Edge and DualShock 4, by cable or Bluetooth, sticks and triggers included. The screen shows their own signs and names\n- **Change any key or button** right in the pause menu: pick Patchbay there. The same page is in t"
       }
+    },
+    {
+      "version": "0.71.1",
+      "released": "2026-12-26",
+      "asset": {
+        "url": "https://github.com/abyssalcurse/Patchbay/releases/download/v0.71.1/Patchbay-0.71.1.zip",
+        "sha256": "721e5409861f1e01acb88ea022107c2d0a50132e721337d1ead118b61f9ad08d",
+        "size": 3007181
+      },
+      "builds": {},
+      "install": [
+        {
+          "from": "plugins/patchbay-panel.asi",
+          "to": "{exe}/plugins/"
+        },
+        {
+          "from": "scripts/**",
+          "to": "{exe}/scripts/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "**Could not move, or open the phone or the map, while Patchbay went on working? Please update.** Also new: the Kite tags people, and every sound of Patchbay has its own volume.\n\n### Your input stays with the game\n\n- To find controllers, Patchbay had VISE look for one all the time. Where none was found, VISE read the input that was meant for the game. This could happen to anybody without an Xbox controller connected, on the keyboard and with PlayStation controllers\n- Patchbay now reads controllers from Windows itself and leaves the game's input alone. It also no longer looks at every key all the time, which could take presses away from other mods\n- If you wrote `game_input_fallback = on` into"
+      }
     }
   ]
 }

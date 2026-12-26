@@ -93,6 +93,36 @@
       "changelog": {
         "en": "# VISF-VISE-Port 1.2.0\r\n\r\n> **18+ ONLY.** Explicit sexual content between fictional adults. Do not download it if you are under 18, or where such content is not allowed.\r\n\r\nAn unofficial fork of [VISF](https://github.com/fxceless/VISF) by fxceless (`v0.1.25-wip`) that starts and works next to VISE and Custom Radio. It is not supported by the author of VISF.\r\n\r\nA small update to 1.1.0: one new **Fluid Effect**, on by default, replaces the two experimental fluid options. Everything else is the same as in [1.1.0](https://git.gtahub.st/froudump/VISF-VISE-Port/releases/tag/v1.1.0).\r\n\r\n**In the zip:** the mod (`visf.dll`), 25 animation packs with 196 positions, the Pester pictures, a ready-to-use "
       }
+    },
+    {
+      "version": "1.1.0",
+      "released": "2026-12-25",
+      "asset": {
+        "url": "https://git.gtahub.st/froudump/VISF-VISE-Port/releases/download/v1.1.0/VISF-VISE-Port-1.1.0.zip",
+        "sha256": "f4e461780d0a429b0bc5e3f504592d5dfcca9e66f3b01cf929d1ffb2499d6407",
+        "size": 73926041
+      },
+      "builds": {},
+      "install": [
+        {
+          "from": "mods/visf.dll",
+          "to": "{mods}/"
+        },
+        {
+          "from": "mods/intimacy/**",
+          "to": "{mods}/intimacy/"
+        },
+        {
+          "from": "mods.ini",
+          "to": "{exe}/"
+        }
+      ],
+      "keep_on_update": [
+        "{exe}/mods.ini"
+      ],
+      "changelog": {
+        "en": "# VISF-VISE-Port 1.1.0\r\n> **18+ ONLY.** Explicit sexual content between fictional adults. Do not download it if you are under 18, or where such content is not allowed.\r\n\r\nAn unofficial fork of [VISF](https://github.com/fxceless/VISF) by fxceless (`v0.1.25-wip`) that starts and works next to VISE and Custom Radio, with some new options. It is not supported by the author of VISF.\r\n\r\nThis version brings the people you meet to the game's own Contacts, messages on the phone, a new page for Fappages, ten more animation packs, and two companions at once with three-person scenes (experimental, off by default). It also fixes problems of 1.0.0.\r\n\r\n**In the zip:** the mod (`visf.dll`), 25 animation pac"
+      }
     }
   ]
 }

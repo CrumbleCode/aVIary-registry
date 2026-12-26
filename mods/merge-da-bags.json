@@ -52,6 +52,30 @@
       "keep_on_update": [],
       "changelog": {
         "en": "## 1.0.4\r\n\r\n- Added Marked Bills #2, the most valuable kind ($3,600 each). They take 10 %, 10 per bag. They were left alone before because their size wasn't known.\r\n\r\n## 1.0.3\r\n\r\n- Bags are now found in every car you own. Some cars, like the Caracara 4x4, use a different kind of trunk, and the mod only said \"No two bags in the same place\" there.\r\n- Added three more kinds of Marked Bills, including the ones from ATMs. All of them take 5 %, 20 per bag.\r\n- Half Brick Cocaine now counts with its real size (6.25 %, 16 per bag) instead of a cautious guess, so more of it fits.\r\n\r\n## 1.0.2\r\n\r\n- Added Jewelry #2, the more valuable kind (3 %, 33 per bag). It was left alone before because its size wasn"
+      },
+      "available": false
+    },
+    {
+      "version": "1.0.5",
+      "released": "2026-12-26",
+      "asset": {
+        "url": "https://github.com/NaveeleaL/VItamins/releases/download/merge-da-bags-v1.0.5/Merge_Da_Bags_1.0.5.zip",
+        "sha256": "a49539b3e8da22c701bd4cc6349c18cc24d22778c2c54c4df7535d1c027f4f82",
+        "size": 29375
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "VISE/merge_da_bags.luau",
+          "to": "{exe}/scripts/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "## 1.0.5\r\n\r\n- The mod now asks the game how much space each kind of loot takes, instead of using its own fixed list. With mods that make your bags bigger, like Stash Bag Capacity, it should now fill them up properly. I haven't tested that together in the game, because I don't use such mods myself. Feedback is welcome ([#1](https://github.com/NaveeleaL/VItamins/issues/1)).\r\n- Loot I never measured, like Molly, Acid or Shrooms, now counts with its real size instead of a cautious guess.\r\n- Bags in trailers are now merged too, for example the ones you stored with my mod [Hitch Your Stash](https://github.com/NaveeleaL/VItamins/releases/tag/hitch-your-stash-v1.0.0). Stand within 12 m of the traile"
       }
     }
   ]

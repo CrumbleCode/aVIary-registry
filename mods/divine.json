@@ -63,6 +63,28 @@
       "changelog": {
         "en": "**New in 2.3**\n\n- **Items** (Player > Items): 1,627 cards, treasures, magazines, snacks, tools and more, straight into your pockets.\n- **Collectables on the map** (Teleport): the nearest things you haven't found yet, out of 3,139 spots in 34 kinds.\n- **Themes** (Settings > Theme): 14 themes, or make and save your own.\n\n**Install:** put `DiVIne.asi` in the `mods` folder beside `vodka.exe`, replacing the old one. Your settings, favourites and saved things stay.\n\nFor game version **1.0.2.1**, story mode only. The automated tests pass, but the new features haven't been confirmed in the game yet.…"
       }
+    },
+    {
+      "version": "2.2",
+      "released": "2026-12-24",
+      "asset": {
+        "url": "https://github.com/balukaa00/DiVIne/releases/download/v2.2/DiVIne.asi",
+        "sha256": "d976c5457d9e89dea2ed17a3b26fc097fbf053702a301c0ce21e0a8056ee3210",
+        "size": 3949056
+      },
+      "builds": {
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "DiVIne.asi",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "For GTA VI **1.0.2.1**, story mode only. Back up your save first: many features have passed automated tests but haven't been confirmed in the game yet.\n\n**Install:** download `DiVIne.asi` below, put it in the `mods` folder beside `vodka.exe`, start the game and press **F3** (or D-pad left + R1).\n\n### New in 2.2\n- **Live preview in the mod shop:** parts show on the vehicle while you scroll. Enter keeps them.\n- **Gun workshop:** attachments, camo and colours for the guns you carry, and saved loadouts.\n- **Play as someone else:** any person or animal, and back to Jason or Lucia. Don't save from the pause menu while you're away.\n- **Collectable watches:** Unlock everything puts them in your ward"
+      }
     }
   ]
 }

@@ -128,6 +128,30 @@
       "changelog": {
         "en": "Smoother in vehicles, settings in the pause menu, and support for **LarpMoreBetter** next to VODKA. This release also includes everything from v0.5.1 to v0.5.6, which were never released.\n\n### What's New\n- **No more camera jump in vehicles:** Opening the phone in a car no longer fades to black or throws the camera around, and closing it no longer dips the view.\n- **Look stays free after closing the phone in a car:** You could get stuck unable to look up or down until you got out. Fixed.\n- **The phone no longer disappears in a car:** The 2D phone could vanish a moment after opening while the phone was still out. Fixed.\n- **Settings in the pause menu:** On VISE v0.9.8+, go to **VISE Plugins → "
       }
+    },
+    {
+      "version": "0.6.1",
+      "released": "2026-12-26",
+      "asset": {
+        "url": "https://github.com/lanadelslayo/2DPhone/releases/download/v0.6.1/Phone2D.asi",
+        "sha256": "3e0da6521f8fe5f596fbac01a0705efd407ca64090a37f25991ae60023750e0f",
+        "size": 420352
+      },
+      "builds": {
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "Phone2D.asi",
+          "to": "{exe}/plugins/"
+        }
+      ],
+      "keep_on_update": [
+        "{exe}/plugins/Phone2D.ini"
+      ],
+      "changelog": {
+        "en": "A small fix release for v0.6.0, checked with the new **VISE v1.0.1**.\n\n### Fixed\n- **The 2D phone no longer pops up in bed:** Your character holds a phone in bed, and the 2D phone came up by itself. Now it stays hidden until you open the phone.\n- **Ready for VISE v1.0.1:** That version can report the phone as closed while it is still out, which could have made the 2D phone vanish in vehicles again. Phone2D now double-checks with the game first.\n\n### Good to know\n- The game ignores the phone key for about 1.5 seconds after you close the phone. It does that without Phone2D as well.\n- Tested on LarpMoreBetter 0.8.1 with VISE v1.0.1, on foot and in a parked car. Bikes, boats and VODKA have not b"
+      }
     }
   ]
 }

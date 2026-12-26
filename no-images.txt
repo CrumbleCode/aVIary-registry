@@ -1,4 +1,6 @@
 # Mods that stay without pictures: the ones in their repository show the official game logo or artwork.
+# or the only one is far too big to load (rubble-rollback, 16 MB).
 # One id per line; the hourly Watch run skips them.
 vi-presence
 gta6-tr-yama
+rubble-rollback

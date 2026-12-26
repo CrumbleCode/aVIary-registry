@@ -32,7 +32,8 @@
   },
   "requires": [
     {
-      "id": "vicehook"
+      "id": "vicehook",
+      "min": "0.33.0"
     }
   ],
   "conflicts": [
@@ -121,6 +122,35 @@
       "keep_on_update": [],
       "changelog": {
         "en": "**[Baixar o VexMenu 0.11.4-alpha para Vodka](https://github.com/Vex-br/VexMenu/releases/download/v0.11.4-alpha/VexMenu-0.11.4-alpha-vodka.zip)** · [Guia de instalação e backup](https://github.com/Vex-br/VexMenu/blob/v0.11.4-alpha/release/INSTALL-vodka.md) · [Comparar com a 0.11.0](https://github.com/Vex-br/VexMenu/compare/v0.11.0...v0.11.4-alpha)\n\nNa **0.11.0**, você já podia mudar a pintura e ajustar a dirigibilidade. Agora dá para escolher peças na oficina, salvar a montagem completa e gerar o veículo de novo em outra sessão. A atualização também traz buscas sem acentos e correções no guarda-roupa e nos controles.\n\n**Testado no Vodka** · GTA VI Xbox Series **1.0.2.1** · Modo história offli"
+      }
+    },
+    {
+      "version": "0.15.0",
+      "released": "2026-12-26",
+      "asset": {
+        "url": "https://github.com/Vex-br/VexMenu/releases/download/v0.15.0/VexMenu-0.15.0-vodka.zip",
+        "sha256": "8a3320b659e048f5a31db0b63d53093729080a36e30125dbca3ce4f898c67b93",
+        "size": 52312779
+      },
+      "builds": {
+        "darner": "untested",
+        "larpcity": "untested",
+        "victory": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "mods/VexMenu.asi",
+          "to": "{mods}/"
+        },
+        {
+          "from": "mods/VexMenu/**",
+          "to": "{mods}/VexMenu/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "## VexMenu 0.15.0 para Vodka 🇧🇷\n\nVersão testada no **Vodka 0.5.5**, no modo história offline de GTA VI, build Xbox Series 1.0.2.1. Para instalar, baixe **VexMenu-0.15.0-vodka.zip** na seção de arquivos desta publicação.\n\n### O que mudou desde a 0.12.0-alpha\n\n- **Abrir interiores trancados (experimental)** — em **Mundo**, fique a até 4 m de uma porta com dobradiças e acione o comando. Em portas duplas, repita para a segunda folha. O jogo precisa ter carregado o interior. Evite usar durante missões.\n- **Editor de cenário** — posicione objetos e ajuste a câmera. Oculte a interface para capturar a cena.\n- **Personagens** — experimente tipos de corpo, acesse o guarda-roupa e use a recuperação de "
       }
     }
   ]

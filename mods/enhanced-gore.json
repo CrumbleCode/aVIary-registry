@@ -133,6 +133,30 @@
       "changelog": {
         "en": "**One small file now, with a menu of its own.** `EnhancedGore.asi` needs nothing but the original ViceHook and replaces no other mod. It works on LARP, too.\r\n\r\n- One plugin file: Kerosene and ViceHook stay as their authors made them\r\n- A menu of its own: press **Delete** (controller: RB + D-pad Down). No other menu mod is needed\r\n- Works on LARP, too (tested with 1.3.1 for AMD)\r\n- It no longer matters how late the plugin is loaded: \"Restart the game: bodies open then\" is gone\r\n- Heads on the ground no longer blink, look around or talk\r\n- The settings are also in Kerosene (Addons), in ViceMenu (Plugins) and in `EnhancedGore.ini`, whichever you have\r\n- Texts in Traditional Chinese\r\n- A new lic"
       }
+    },
+    {
+      "version": "1.4.2",
+      "released": "2026-12-26",
+      "asset": {
+        "url": "https://github.com/ChuangHoward902/gta6-enhanced-gore/releases/download/v1.4.2/EnhancedGore-1.4.2.zip",
+        "sha256": "7905c5be4aa981286818e1a78c366bb2be6fe4973563fe9839999d88c626813d",
+        "size": 470202
+      },
+      "builds": {
+        "larp-more-better": "untested",
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "mods/EnhancedGore.asi",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "**No more regular frame spikes while people are near.**\r\n\r\n- Up to 1.4.1, the mod looked at everybody around you at once, five times a second. That was a small spike each time, and you could feel it on PCs where the processor is the limit. Now it looks at a few people in every frame\r\n- It takes less time while you hold a blade, and while fast vehicles are around\r\n- What the game cannot make ready at the moment is no longer tried again without a pause\r\n\r\nThe wounds, limbs and settings themselves are the same as in 1.4.1. Thanks to everybody who reported the spikes.\r\n\r\n**Installation with ViceHook:** close the game, put `EnhancedGore.asi` into the `mods` folder where `ViceHook.dll` is, start t"
+      }
     }
   ]
 }

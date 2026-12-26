@@ -128,6 +128,28 @@
       "changelog": {
         "en": "## PengVIn phone display\n\n0.5.3 could keep showing the home screen while a VISE app was open on the handset. The title’s HUD query kept returning the original target ID. This release observes allocation, attachment, restoration and release through PengVIn’s shared detour API. A new allocation gets its own frame even if it reuses the previous app’s target ID.\n\nDirect touch is blocked while an app owns the display. Reconnecting to an idle page restores its last frame. Closing the app returns the stream and direct touch to the native phone without stowing it.\n\nVISE mirroring needs PengVIn ABI 1.6 and title 1.0.2.1. Native phone streaming still supports ABI 1.4. Some VISE menus read physical inp"
       }
+    },
+    {
+      "version": "0.5.3",
+      "released": "2026-12-25",
+      "asset": {
+        "url": "https://github.com/iggut/gta6-ifruit-companion/releases/download/v0.5.3/ifruit-companion-vodka-vise.zip",
+        "sha256": "b3e45c95ed0a1b92370d978296722258c206ee7525e029a7d5c303ecbe9f8652",
+        "size": 4541443
+      },
+      "builds": {
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "plugins/ifruit-companion.asi",
+          "to": "{exe}/plugins/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "## PengVIn\n\nClosing a VISE page now returns the stream and direct touch to the native phone without stowing it. The mod checks which render target the held phone is displaying. A static page can stay open indefinitely, even while the underlying home screen redraws.\n\nAnimated VISE pages follow the viewer’s FPS setting. The last draw is kept even when the page stops drawing. The browser controls now include Left, Up, Down and Right alongside Select and Back.\n\n## Install\n\nUse Mods → Browse → iFruit Companion in PengVIn once the community listing shows 0.5.3. For manual installs, use the Linux archive below. The matching Android app (version code 11), browser relay and Vodka packages are include"
+      }
     }
   ]
 }

@@ -58,6 +58,52 @@
       "changelog": {
         "en": "**New: works together with Dragon Mode.** Use Snowfall 1.0.2 and [Dragon Mode 1.0.4](https://github.com/PidgeonLover69/dragon-mode/releases/latest) or newer together, not older versions. Snow then also lies on the dragon.\n\n**Fixed:** when another mod had come first and both were loaded late, the mod said that it was loaded too late.\n\nTested together in short runs by day, without frame generation.\n\n**Update:** close the game and copy `Snowfall.asi` over the old one. Your settings stay.\n\n**New here?**\n1. Close the game.\n2. Download `Snowfall-Windows-v1.0.2.zip` below and open it.\n3. Copy…"
       }
+    },
+    {
+      "version": "1.0.1",
+      "released": "2026-12-26",
+      "asset": {
+        "url": "https://github.com/PidgeonLover69/snowfall-mod/releases/download/v1.0.1/Snowfall-Windows-v1.0.1.zip",
+        "sha256": "f58233315c7459b4afda6ecf510d5837b496555bb3f4c38d87d99c4ca0bfdea3",
+        "size": 279875
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "Snowfall.asi",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "**Fixed:** at some starts the mod said \"snow cannot be drawn on this setup\" although the setup was fine. It had been loaded a moment too late. It now finds its way in then too, also when you load it with Insert while you play.\n\n**Fixed:** after all mods were loaded again with Insert, Snowfall no longer worked until the next start of the game.\n\nIf it really comes too late, it says so plainly: \"Snowfall was loaded too late. Close the game and start it again.\" The log now also names the graphics card, its driver, the program and the version of ViceHook.\n\n**Please note:** do not use it together with Dragon Mode or another mod that draws into the picture itself, for now. In a test with early vers"
+      }
+    },
+    {
+      "version": "1.0.0",
+      "released": "2026-12-26",
+      "asset": {
+        "url": "https://github.com/PidgeonLover69/snowfall-mod/releases/download/v1.0.0/Snowfall-Windows-v1.0.0.zip",
+        "sha256": "6fe06c23b96005b75ef7001c3c1bafa555f1016a9c75ddc04dc753ecd7a0419f",
+        "size": 274970
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "Snowfall.asi",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "Snow on the streets, the roofs and the plants, a grey sky, and flakes coming down. Turn it on and it builds up. Turn it off and it melts.\n\n**Install**\n1. Close the game.\n2. Download `Snowfall-Windows-v1.0.0.zip` below and open it.\n3. Copy `Snowfall.asi` into your `mods` folder, next to `ViceHook.dll`.\n4. Start the game. A few seconds after you are in the world it begins to snow. The menu opens with **Page Down**, or hold **LB** and press **D-pad left** right after it. Both can be changed.\n\n**Please note:** do not use it together with Dragon Mode or another mod that draws into the picture itself, for now. In a test with early versions of both, the graphics card stopped and the game closed.\n\nM"
+      }
     }
   ]
 }

@@ -145,6 +145,26 @@
       "changelog": {
         "en": "- Fixed the game crashing or freezing when you requested a boat while another boat of the same model was nearby.\n- Fixed the \"Sell for\" banner staying on screen after you sold a boat or canceled the sale.\n- The phone app now shows a \"No boats yet\" message when you haven't registered a boat. It used to be blank.\n- The marina's icon on the big map now says \"Brian's Marina\" instead of \"Safehouse\".\n- Tested on Vodka 0.9.0, larp-more-better 0.8.1 and LarpCity v1.4-rc.2.\n- To update from 1.2 or newer, close the game and replace both `BriansMarina.dll` and the `BriansMarina` folder. Your boats stay.\n"
       }
+    },
+    {
+      "version": "2.0",
+      "released": "2026-12-26",
+      "asset": {
+        "url": "https://github.com/sjackp/brians-boatworks-marina/releases/download/v2.0/Brians-Boatworks-and-Marina-v2.0.zip",
+        "sha256": "0f2f0c9a37e3aa11ea2343bf5f88fcb1186ae63a9eef319a3c1b7d44846931df",
+        "size": 939208
+      },
+      "builds": {},
+      "install": [
+        {
+          "from": "mods/**",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "**Living on your boat**\n\n- Sleep on the Rhode, Torlan, Sea Enchantress, Dibnah, Yakuruna and Shasa. You wake up rested, and you can use your phone in bed.\n- Jason and Lucia can share the bed on the Rhode and the Torlan.\n- Loadout: get your guns from your own boat, at the game's own Loadout prompt. Works on 20 boats.\n- Stash bags: stow and take bags on the same 20 boats, at the game's own Storage prompt.\n- Room for ten bags on the Marquis, Nepa, Torlan, Sea Enchantress, Dibnah, Yakuruna and Shasa. The other boats hold four.\n- Bags stay in the boat when it's put away, when you load a save and when you restart the game.\n- A boat with bags in it gets the game's own bag badge on the map.\n- Take y"
+      }
     }
   ]
 }

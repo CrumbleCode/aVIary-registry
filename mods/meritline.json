@@ -171,6 +171,29 @@
       "changelog": {
         "en": "## Stability Update\r\n\r\n**A more reliable Achievement Hub experience.**\r\n\r\n### Improvements & Fixes\r\n\r\n- Fixed an issue where the Achievement Hub could appear behind the game window.\r\n- Introduced adaptive window Z-order recovery.\r\n- Improved reliability after Alt+Tab and switching between monitors.\r\n- Preserved native pause-menu integration without permanent always-on-top behavior.\r\n- Removed temporary diagnostic logging.\r\n\r\n### Validation\r\n\r\n- 158/158 automated Windows tests passed.\r\n- Successful Windows x64 release build.\r\n\r\n**Meritline. Every achievement matters.**"
       }
+    },
+    {
+      "version": "1.8.2",
+      "released": "2026-12-26",
+      "asset": {
+        "url": "https://github.com/iamdopamine/Meritline/releases/download/v1.8.2/Achievements.dll",
+        "sha256": "e8226de22c314f9dbaf525babbc6b3b957990633fb528a5cd54a057ff430edfc",
+        "size": 22493696
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "Achievements.dll",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "Built for players. Shaped by the community.\r\n\r\nThis update brings community-driven improvements to performance, customization, stability, and cross-platform support.\r\n\r\n## Improvements\r\n\r\n- Automated Windows and Linux release builds.\r\n- Shared runtime logic across both platforms.\r\n- Improved English achievement names and descriptions.\r\n- Improved theme rendering performance.\r\n- Improved Hub navigation, scrolling, and mouse interaction.\r\n- Independent navigation sound settings.\r\n- Optional keyboard and controller shortcuts.\r\n- Updated in-game community credits.\r\n\r\n## Fixes\r\n\r\n- Improved achievement progress preservation.\r\n- Fixed Backspace input leaking back into the game.\r\n- Improved Linux k"
+      }
     }
   ]
 }

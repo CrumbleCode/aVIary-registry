@@ -61,6 +61,98 @@
       "changelog": {
         "en": "**A small update that goes with ViceGarage 0.5.0 and ViceGarageBoats 0.2.0.**\n\n**New: your boat as you made it.** With [ViceGarageBoats](https://github.com/vicegarage/ViceGarageBoats) 0.2.0, a boat's picture in the Boat Hoes app shows the paint, livery, fabrics and parts you bought at Rub 'n' Tug Marine. Change something at the shop and the picture is taken again by itself, once you are outdoors on land.\n\n**Changed: the star of a favorite.** [ViceGarage](https://github.com/vicegarage/vicegarage) 0.5.0 puts your favorite cars first in the delivery app, each with a star. On a row with a picture…"
       }
+    },
+    {
+      "version": "0.3.2",
+      "released": "2026-12-22",
+      "asset": {
+        "url": "https://github.com/vicegarage/ViceGaragePics/releases/download/v0.3.2/ViceGaragePics-0.3.2.zip",
+        "sha256": "287a6468b373f39f23e29b7b3dccad5b2a35dcb7334510291a45f0c743a37784",
+        "size": 431539
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "ViceGaragePics.asi",
+          "to": "{exe}/plugins/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "**Better pictures, for vehicles of any size.** The glare on the pictures is gone. It washed out the paint, so a dark red roof came out pink. Now the colors are those of your car. Vehicles that were too big for the photo booth get their picture too, and small ones like motorbikes fill more of it. All your pictures are taken again once after the update, while you play.\n\n<p align=\"center\"><img src=\"https://raw.githubusercontent.com/vicegarage/ViceGaragePics/v0.3.2/images/garage.jpg\" width=\"800\" alt=\"Pictures the mod took of cars, pickups, a motorbike and boats\"></p>\n\n**New: the size of the pictures.** Choose from 50% to 120% on the Pictures tab of the ViceGarage app on your phone. 100% is the s"
+      }
+    },
+    {
+      "version": "0.3.1",
+      "released": "2026-12-22",
+      "asset": {
+        "url": "https://github.com/vicegarage/ViceGaragePics/releases/download/v0.3.1/ViceGaragePics-0.3.1.zip",
+        "sha256": "64ec260b64c25333cbca4711424008c940499dcca0ff7e2536a5ffc1a15378a6",
+        "size": 331961
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "ViceGaragePics.asi",
+          "to": "{exe}/plugins/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "**The ViceGarage app is on the phone itself.** The app used to open a page over the whole screen. Now it is drawn on the phone in your hand, like the game's own apps, with its own loading picture and a new icon. Take all pictures again is on its Pictures tab, and it asks before it starts. Tabs switch with Tab and Q, or LB and RB on a controller.\n\n<p align=\"center\"><img src=\"https://raw.githubusercontent.com/vicegarage/ViceGaragePics/v0.3.1/images/app.jpg\" width=\"800\" alt=\"The Pictures tab of the ViceGarage app on the phone\"></p>\n\n**New in the suite:** [ViceGarageBoats](https://github.com/vicegarage/ViceGarageBoats) is out, with four marinas, boat shops and boat delivery.\n\nTested in the game "
+      }
+    },
+    {
+      "version": "0.3.0",
+      "released": "2026-12-21",
+      "asset": {
+        "url": "https://github.com/vicegarage/ViceGaragePics/releases/download/v0.3.0/ViceGaragePics-0.3.0.zip",
+        "sha256": "54317dd5756b070171d244ab8d5cd6ae654ed1f92f94adf46929e66c452b3816",
+        "size": 193079
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "ViceGaragePics.asi",
+          "to": "{exe}/plugins/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "**In the ViceGarage app on your phone, and no more stutter every 30 seconds.** Take all pictures again moved from the pause menu into the ViceGarage app on the phone, where it has its own Pictures tab. The page in the pause menu could not be seen with frame generation on; the app can. With ViceGarage 0.4.0 the app has a tab for each.\n\n<p align=\"center\"><img src=\"https://raw.githubusercontent.com/vicegarage/ViceGaragePics/v0.3.0/images/app.jpg\" width=\"800\" alt=\"The Pictures tab of the ViceGarage app with Take all pictures again\"></p>\n\n**Fixed:** a frame stutter of about 45 ms every 30 seconds ([#3](https://github.com/vicegarage/ViceGaragePics/issues/3)). Each time the game stored a car's look"
+      }
+    },
+    {
+      "version": "0.2.1",
+      "released": "2026-12-20",
+      "asset": {
+        "url": "https://github.com/vicegarage/ViceGaragePics/releases/download/v0.2.1/ViceGaragePics-0.2.1.zip",
+        "sha256": "85ff3baaaf3ae0ef0fd1e476fe1263a8e5a175b2347e0f00423b0591103b9467",
+        "size": 185096
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "ViceGaragePics.asi",
+          "to": "{exe}/plugins/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "Pictures of your own cars in the game's delivery app. Story mode only.\n\n- **Goes with ViceGarage 0.3.1**, which lets the game set up more than 8 stored cars at once. The older version took 8 for the limit and could stop making pictures.\n\n**Requires [VISE](https://github.com/letilav0/VISE/releases) 0.8.0 or later.** Game build 1.0.2.1 only.\n\n**Install:** close the game and copy `ViceGaragePics.asi` into VISE's `plugins` folder, over the old one.\n\nIt doesn't change your saves.\n"
+      }
     }
   ]
 }

@@ -169,6 +169,38 @@
       "changelog": {
         "en": "First public release.\n\n**What it does:** smoother GPS routes with fewer corners, trips with up to 8 stops, saved routes, a route window on the map, and a route line in the colours of your stops, on the map and on the road.\n\n**Install:** close the game, then copy the `plugins` and `scripts` folders from the zip into the launcher's version folder. See the [README](https://github.com/Broekmans/GPS-Tools#readme) for the controls, the settings and how to remove it.\n\n**Needs:** game build 1.0.2.1 and VISE (tested with 0.9.8).\n"
       }
+    },
+    {
+      "version": "1.3.0",
+      "released": "2026-12-25",
+      "asset": {
+        "url": "https://github.com/Broekmans/GPS-Tools/releases/download/v1.3.0/GPS-Tools-1.3.0.zip",
+        "sha256": "3a82d74b34ab7a531785088c038170aa959049743d2b0e738b4665bf3be8329b",
+        "size": 297019
+      },
+      "builds": {
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "plugins/GpsTools.asi",
+          "to": "{exe}/plugins/"
+        },
+        {
+          "from": "plugins/GpsTools.ini",
+          "to": "{exe}/plugins/"
+        },
+        {
+          "from": "scripts/gps_tools_ui.luau",
+          "to": "{exe}/scripts/"
+        }
+      ],
+      "keep_on_update": [
+        "{exe}/plugins/GpsTools.ini"
+      ],
+      "changelog": {
+        "en": "**New: find the nearest, auto drive, undo, and names for your routes.**\n\n- **Find the nearest:** a new tab in the map window for 20 kinds of places, from gun stores to gas stations. It only knows places you have already discovered. Click to go there, or use the **+** to make it your first stop.\n- **Auto drive:** set a route, click **Auto drive** and close the map. The game drives along your route, without the cinematic camera. Steer, hold the brake, pull the handbrake or get out to take over.\n- **Trip total:** see how long the whole trip is, in distance and time.\n- **Undo:** takes back your last change to the route, up to 20 of them.\n- **Name your saved routes:** click the pen next to a save"
+      }
     }
   ]
 }
