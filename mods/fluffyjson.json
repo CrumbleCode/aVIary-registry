@@ -115,6 +115,32 @@
       "changelog": {
         "en": "## What's New in v1.0.2\n\n- **Kerosene is now optional**: FluffyJSON.asi now runs its core mirror logic on a standalone ViceHook script fiber, so the 5-tier safehouse mirror **Body Hair** menu works out-of-the-box with just **VISE + ViceHook**. Installing **Kerosene** automatically attaches the optional F2 debug/diagnostic menu pages.\n- **Native solid-circle \"Applied\" badge (●✓)**: Adopted VISE 0.9.7's deterministic 16-byte inventory GUID convention in \fluffyjson_bodyhair.luau to natively unequip old slot items and equip the active custom tier via INVENTORY::_INVENTORY_EQUIP_ITEM_WITH_GUID.\n- **Post-equip appearance guard**: Added a short post-commit verification pass in FluffyJSON.asi so asy"
       }
+    },
+    {
+      "version": "1.0.3",
+      "released": "2026-12-26",
+      "asset": {
+        "url": "https://github.com/Desharmonie258/FluffyJSON/releases/download/v1.0.3/FluffyJSON-v1.0.3.zip",
+        "sha256": "e5b17f158d2d27936c58a7e122b13b7abf61e92948bb8b9fa6f3d562c2877f4d",
+        "size": 430197
+      },
+      "builds": {
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "mods/FluffyJSON.asi",
+          "to": "{mods}/"
+        },
+        {
+          "from": "scripts/fluffyjson_bodyhair.luau",
+          "to": "{exe}/scripts/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "## What's New in v1.0.3\n\n- **Per-save persistence across restarts and save reloads**: Integrated VISE 1.0.0's `vise.gameui.save_get` / `save_set` story-save blobs (`fluffyjson.bodyhair`) so each GTA VI save slot remembers Jason's selected body-hair tier (including vanilla Tier 1/2) and automatically restores both his layered full-body hair and native mirror `●✓` equipped state on game launch, save load, or Lucia → Jason character switch — no need to revisit the mirror.\n- **Character-safe restore**: Added `PLAYER::_GET_PLAYER_CHARACTER_HASH` checks in both `FluffyJSON.asi` and `fluffyjson_bodyhair.luau` so saves loaded as Lucia are never modified and Jason's tier restores automatically upon s"
+      }
     }
   ]
 }

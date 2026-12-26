@@ -155,12 +155,12 @@
       }
     },
     {
-      "version": "1.2.2",
+      "version": "1.2.4",
       "released": "2026-12-26",
       "asset": {
-        "url": "https://github.com/iDannyMZ/SuperGTA/releases/download/v1.2.2/SuperGTA-v1.2.2-by-DannyMZ.zip",
-        "sha256": "94438b19c53e766bfff888bd399eb4ccd68d83ebb7f0ddcded11d824ee83bcbe",
-        "size": 29542817
+        "url": "https://github.com/iDannyMZ/SuperGTA/releases/download/v1.2.4/SuperGTA-v1.2.4-by-DannyMZ.zip",
+        "sha256": "5ea89f874c7d4ee388020b7d485c024630db8291f17516f7591e124620b10cfd",
+        "size": 29542925
       },
       "builds": {
         "larpcity": "untested",
@@ -180,7 +180,7 @@
         "{mods}/superman_settings.ini"
       ],
       "changelog": {
-        "en": "## Fixed\r\n- Missing flight animations. For some players he only stood or walked in the air and a message said his animations were missing. The mod now loads its animations itself when the mod loader does not, for example because a virus scanner removed one of VISE's files.\r\n- Lock-on and targeting: the marker stays on the target while you look around and fly. It no longer trails behind or stutters.\r\n- Heat vision: one of the two beams was only drawn as a thin line. Both are full beams now.\r\n- Small red lights that stayed in the air after traveling far, and parts of the laser that were never cleaned up.\r\n- PlayStation controllers now work in the mod's menu. The buttons are shown with their Pl"
+        "en": "## Fixed\r\n- Flying low and fast over water: the wake behind you was missing with VISE 1.0.0, and boats could be left behind in the sea. The wake is back and nothing is left behind.\r\n- Six stars with the military on: with VISE 1.0.0 the fighter jets had no pilot and fell out of the sky. They attack you again.\r\n\r\n## Fixed in v1.2.3\r\n- Crash: the game could close, and run slowly, while you held a car or bike in the middle of the city. This was in the older versions too.\r\n- PlayStation controllers: the menu now really shows their own button names when you play through VODKA. In v1.2.2 it still showed the Xbox names there.\r\n- Controllers: the menu no longer gets stuck on \"press...\" when you set a"
       }
     }
   ]
