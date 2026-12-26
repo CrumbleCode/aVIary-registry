@@ -54,7 +54,8 @@
       "keep_on_update": [],
       "changelog": {
         "en": "Lightweight, multi-station custom radio mod for GTA VI (Xbox Series v1.0.2.1) supporting both **local audio files** and **zero-server streaming links** (Spotify, Apple Music, YouTube / YouTube Music, Deezer & Tidal).\n\n### Supported Runners\nWorks across all compatible \\larp\\-based PC runners for GTA VI Xbox Series v1.0.2.1:\n- **VODKA** (\\mods/\\)\n- **Larp / Larp More Better (LMB)** (\\mods/\\)\n- **LarpCity** (\\mods/\\)\n- **VIctory / Vesper / YOTIKZ / Foxhound / Darner / OceanDrive** (\\mods/\\)\n- **VISE** (\\plugins/\\)\n\n### Features\n- **Zero-server streaming links (\\links.txt\\):** Paste Spotify,…"
-      }
+      },
+      "available": false
     },
     {
       "version": "1.1.0",
