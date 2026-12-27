@@ -90,6 +90,34 @@
       "changelog": {
         "en": "Octane 2.1.0 is for GTA VI story mode, game build **1.0.2.1**. It runs on [ViceHook](https://github.com/0x000NULL/vicehook) 0.9.0, which is included. It has only been tried on jaxe.\r\n\r\n## New\r\n\r\n- **Search:** a box at the top of Home finds any option on any page by part of its name, and you can use it right there.\r\n- **Shortcuts** (Settings > Shortcuts): waypoint teleport, teleport back, repair, flip upright, heal, clear wanted, refill ammo and god mode, each on a key or on R1 (RB) + a button you pick. They work with the menu closed. Noclip can have a pad combo too.\r\n- **Performance Test** (Vehicle > Performance Test): 0-60 mph, 0-100 km/h, 0-100 mph and the quarter mile. It shows your last "
       }
+    },
+    {
+      "version": "2.2.0",
+      "released": "2026-12-26",
+      "asset": {
+        "url": "https://github.com/Nihtmaere/Octane/releases/download/v2.2.0/Octane-2.2.0.zip",
+        "sha256": "1cc68337d7f5794bc7cac98e3f9444c0b8fb080155092435d74ad1e6eb0001ab",
+        "size": 2073402
+      },
+      "builds": {
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "mods/Octane.dll",
+          "to": "{mods}/"
+        },
+        {
+          "from": "mods/Octane/**",
+          "to": "{mods}/Octane/"
+        }
+      ],
+      "keep_on_update": [
+        "{mods}/Octane/settings.ini"
+      ],
+      "changelog": {
+        "en": "Octane 2.2.0 is for GTA VI story mode, game build **1.0.2.1**. It runs on [ViceHook](https://github.com/0x000NULL/vicehook) 0.9.0, which is included. It has only been tried on jaxe.\r\n\r\n## New\r\n\r\n- **Rewind** (Player > Movement): hold a button and you, or the vehicle you drive, go back the way you came, up to 30 seconds. Let go and you carry on from there, as fast as you were. Pick its key, or R1 (RB) + a button, first. Only you and the vehicle go back, not the traffic or the police. It is off in missions and races.\r\n- **Suppressor and Attachments** (Weapons): scopes, magazines, barrels, grips, stocks, lights and more for the gun in your hands, on 55 guns. Octane remembers them for each gun a"
+      }
     }
   ]
 }

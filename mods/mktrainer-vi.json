@@ -258,6 +258,31 @@
       "changelog": {
         "en": "## Highlights\r\n\r\n### New in 0.2.3\r\n\r\n- **Fitness & Stats** — Training records load again, and Strength, Cardio and Focus edits apply.\r\n- **Focus** — Level 4 now lasts longer than level 1, and later edits stay in step.\r\n\r\n## Fixes\r\n\r\n- **Fitness & Stats** — Training records load again, and Strength, Cardio and Focus edits apply.\r\n- **Focus** — Saves from the earlier Focus edits can keep a short bar until you reload one from before those edits. After that, later Focus changes stay in step.\r\n\r\n## Download\r\n\r\nChoose the `.zip` for guided setup or the standalone `.dll` for manual installation.\r\n\r\n### SHA-256 checksums\r\n\r\n```text\r\n50a883906f085bd921ca57cb01ba30210e0ac2da3f594e758dfb0fe0978ac28d  M"
       }
+    },
+    {
+      "version": "0.2.4",
+      "released": "2026-12-27",
+      "asset": {
+        "url": "https://github.com/mikakod/MKTrainerVI/releases/download/v0.2.4/MKTrainerV0.2.4.zip",
+        "sha256": "cfcb5b7eca6a77e969dd74281197bc5c0234f027421c1ff939be26317d03b539",
+        "size": 6133604
+      },
+      "builds": {
+        "darner": "untested",
+        "larpcity": "untested",
+        "victory": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "mktrainervi.dll",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "## Highlights\n\n- **Chams (Experimental)** — In story mode, **World > ESP > Chams** highlights up to six people with or without boxes. **Partner & Enemies** is the default. Choose **Partner Only** to find Lucia in magenta or Jason in teal. Your filter is saved. Adjust the glow and brightness for visible areas and parts behind cover. Cover is approximate.\n- **Fitness & Stats** — Pick Jason or Lucia and preview Strength, Cardio and Focus on one page. Adjust each level or try a **Quick Preset**, then select **Apply Changes** twice. **Review Changes** is optional. Strength and Cardio tracking show earned points separately from bonuses.\n- **Search and controls** — Try `Lucia lock level` or `Jason "
+      }
     }
   ]
 }

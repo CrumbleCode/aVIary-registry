@@ -289,6 +289,34 @@
       "changelog": {
         "en": "This release is a **convenient packaged build** of what is in the repo, not the only way to use NativeFirstPerson.\n\n> [!NOTE]\n> Prefer not to trust a binary? [Clone the source](https://github.com/0xAuro/NativeFirstPerson), run `cargo build --release --locked`, rename `NativeFirstPerson.dll` → `NativeFirstPerson.asi`, and copy `NativeFirstPerson.ini.example` beside it.\n\n## Install\n\n* Download `NativeFirstPerson-v0.6.0.zip` from the assets below and extract `NativeFirstPerson.asi` and `NativeFirstPerson.ini` into the host **`plugins/`** folder (alongside other VISE modules).\n\n## Changelog\n\n### Features\r\n\r\n* **fov:** add separate third-person in-vehicle FOV setting ([#78](https://github.com/0xA"
       }
+    },
+    {
+      "version": "0.6.1",
+      "released": "2026-12-27",
+      "asset": {
+        "url": "https://github.com/0xAuro/NativeFirstPerson/releases/download/v0.6.1/NativeFirstPerson-v0.6.1.zip",
+        "sha256": "2f7cccd4b96b69c4659cbec3d154d3bd34d6508c3213ecd425a6f3f218405779",
+        "size": 280882
+      },
+      "builds": {
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "NativeFirstPerson.asi",
+          "to": "{exe}/plugins/"
+        },
+        {
+          "from": "NativeFirstPerson.ini",
+          "to": "{exe}/plugins/"
+        }
+      ],
+      "keep_on_update": [
+        "{exe}/plugins/NativeFirstPerson.ini"
+      ],
+      "changelog": {
+        "en": "This release is a **convenient packaged build** of what is in the repo, not the only way to use NativeFirstPerson.\n\n> [!NOTE]\n> Prefer not to trust a binary? [Clone the source](https://github.com/0xAuro/NativeFirstPerson), run `cargo build --release --locked`, rename `NativeFirstPerson.dll` → `NativeFirstPerson.asi`, and copy `NativeFirstPerson.ini.example` beside it.\n\n## Install\n\n* Download `NativeFirstPerson-v0.6.1.zip` from the assets below and extract `NativeFirstPerson.asi` and `NativeFirstPerson.ini` into the host **`plugins/`** folder (alongside other VISE modules).\n\n## Changelog\n\n### Bug Fixes\r\n\r\n* fix pause menu lag on external Frame Generation overlays and improve camera and contro"
+      }
     }
   ]
 }

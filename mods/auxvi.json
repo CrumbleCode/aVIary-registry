@@ -10,16 +10,16 @@
     "music"
   ],
   "summary": {
-    "en": "Your Spotify library with covers inside the game's radio menu, while you drive or on foot.",
-    "nl": "Je Spotify-bibliotheek met hoezen in het radiomenu van het spel, tijdens het rijden of te voet."
+    "en": "Your Spotify or YouTube Music playlists in the game's radio menu, free or Premium, while you drive or on foot.",
+    "nl": "Je Spotify- of YouTube Music-afspeellijsten in het radiomenu van het spel, gratis of Premium, tijdens het rijden of te voet."
   },
   "description": {
-    "en": "Playlists, albums, podcasts and search open under the radio bar. With nothing set up it plays what the Spotify app on the PC plays. For the library in the game you connect once in its Settings page (Spotify Premium); that step opens the download of Spotify's own player in the browser. Unofficial: see the disclaimer in the repository.",
-    "nl": "Afspeellijsten, albums, podcasts en zoeken openen onder de radiobalk. Zonder instellingen speelt hij wat de Spotify-app op de pc speelt. Voor je bibliotheek in het spel verbind je één keer via de pagina Settings (Spotify Premium); die stap opent de download van Spotify's eigen speler in de browser. Onofficieel: zie de disclaimer in de repository."
+    "en": "Copy a playlist link, press + Add playlist in the game and pick a song by its cover. Works with Spotify Free, YouTube Free and, with a one-time setup in its Settings page, your whole Spotify Premium library and search. A small hidden browser window (Edge or Chrome) makes the sound for the free ways while you listen; their adverts play. From 0.9.0 the plugin can update itself from its GitHub releases (Settings, Automatic updates). Unofficial: see the disclaimer in the repository.",
+    "nl": "Kopieer een link van een afspeellijst, druk in het spel op + Add playlist en kies een nummer aan de hoes. Werkt met Spotify Free, YouTube Free en, na eenmalig instellen op de pagina Settings, je hele Spotify Premium-bibliotheek met zoeken. Voor de gratis manieren maakt een klein verborgen browservenster (Edge of Chrome) het geluid terwijl je luistert; hun reclame speelt mee. Vanaf 0.9.0 kan de plugin zichzelf bijwerken vanaf GitHub (Settings, Automatic updates). Onofficieel: zie de disclaimer in de repository."
   },
   "how_to_use": {
-    "en": "Open the Spotify app, get in a car, hold D-pad Left (Left arrow) and go to the Spotify station. Keep it held and move with the right stick (or arrows); A plays, B goes back.",
-    "nl": "Open de Spotify-app, stap in een auto, houd D-pad links (pijltje links) ingedrukt en ga naar het Spotify-station. Blijf ingedrukt houden en beweeg met de rechterstick (of de pijltjes); A speelt af, B gaat terug."
+    "en": "Get in a car, hold D-pad Left (Left arrow), go to the Spotify station and push the right stick down (Down arrow). Choose Spotify Free or YouTube Free, then pick a playlist or press + Add playlist. A plays, B goes back.",
+    "nl": "Stap in een auto, houd D-pad links (pijltje links) ingedrukt, ga naar het Spotify-station en duw de rechterstick omlaag (pijltje omlaag). Kies Spotify Free of YouTube Free en dan een afspeellijst, of druk op + Add playlist. A speelt af, B gaat terug."
   },
   "images": [
     "https://raw.githubusercontent.com/MenfaMAN/auxvi/main/docs/media/home.jpg",
@@ -140,6 +140,33 @@
       ],
       "changelog": {
         "en": "**AuxVI 0.8.1: louder**\n\n**The volume slider in the Spotify app no longer makes the car radio quiet.** With that slider at 50%, the station came out 25 dB too quiet while the game said \"Volume 100\". AuxVI now notices how far the slider is down and makes up for it: within about ten seconds the first time, and from the first sound after that. Found thanks to a comment on gta6-mods.fr.\n\n**Louder as it comes.** **Volume boost** starts at +6 dB instead of +3 dB. If yours stood at +3 dB, this update moves it to +6 dB. Too loud? Set it back in the panel's Settings, or use the volume keys.\n\n**Good to know**\n- With the Spotify app's slider at 0 nothing comes out. Below 20% the station stays quieter t"
+      }
+    },
+    {
+      "version": "0.9.0",
+      "released": "2026-12-26",
+      "asset": {
+        "url": "https://github.com/MenfaMAN/auxvi/releases/download/v0.9.0/auxvi-0.9.0.zip",
+        "sha256": "4ff6c762ec254dbf546aff5059c87adf813011698fe28426b404f440c6ca94bc",
+        "size": 1885759
+      },
+      "builds": {
+        "clancy": "works",
+        "larp-more-better": "works",
+        "larpcity": "works",
+        "vodka": "works"
+      },
+      "install": [
+        {
+          "from": "plugins/**",
+          "to": "{exe}/plugins/"
+        }
+      ],
+      "keep_on_update": [
+        "{exe}/plugins/spotify_radio.ini"
+      ],
+      "changelog": {
+        "en": "**Your playlists, free or Premium.** Spotify Free and YouTube Free are picked in the game now: ready-made playlists, and any playlist by its link.\n\n**Nothing to keep open.** A small hidden player makes the sound and closes when you stop listening.\n\n**Automatic updates**, with a switch in Settings.\n\n**Spotify Premium is one row in Settings** and downloads its player for you.\n\n**Volume on the pad:** hold B and pull RT or LT in the panel."
       }
     }
   ]

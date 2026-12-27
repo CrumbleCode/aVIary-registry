@@ -48,7 +48,8 @@
       "keep_on_update": [],
       "changelog": {
         "en": "## VICBBE v1.5.1 — Jason body controls, clothing stores and stability\n\n- **Keep Jason's in-game muscle level.** In Pause → Mod Settings → Body Studio, turn off **Jason Body Presets** to keep his physique while Lucia uses her own preset. Turning the switch back on restores the selected preset. Face edits stay active independently.\n- **Vanilla Stock (Off)** now uses the game's current physique when you switch away from a custom body. Face-only edits leave muscle controls and automatic skin normals alone.\n- **Clothing stores** now keep the active character's preset while you browse, preview or buy clothes. Body Studio checks the visible wardrobe rows before using preset controls.\n- **Uncapped Slider Limits** follows the selected preset. Loading settings no longer saves a new Custom preset for that option.\n- **Crash mitigation.** Body Studio now lets the game process accessory removals during outfit changes. Some scripted scenes may temporarily remove accessories. This addresses a suspected trigger for [issue #79](https://github.com/fxceless/bbc-mods/issues/79). The reported crash still needs confirmation from affected players.\n\n*Full history: [PATCH-NOTES.md](https://github.com/fxceless/VICBBE/blob/main/PATCH-NOTES.md)*\n"
-      }
+      },
+      "available": false
     },
     {
       "version": "1.5.2",
@@ -70,7 +71,8 @@
       "keep_on_update": [],
       "changelog": {
         "en": "## VICBBE v1.5.2 — Body Studio wardrobe stability\n\nBody Studio now uses smaller clothing lists for its wardrobe sliders. This reduces script memory use and may prevent a crash shortly after loading a save with a customized character.\n\n**Keep your presets, outfits and grooming files.** No reset or reinstall is needed. The update keeps worn clothing first when choosing which items make a slider visible.\n\nIf the crash returns or a slider disappears, please include your launcher version, `vi-body.log`, `bbc-mods.log` and the latest game crash report with your bug report. Copy the logs before restarting the game.\n\n*Full history: [PATCH-NOTES.md](https://github.com/fxceless/VICBBE/blob/main/PATCH-"
-      }
+      },
+      "available": false
     },
     {
       "version": "1.5.0",
@@ -92,7 +94,8 @@
       "keep_on_update": [],
       "changelog": {
         "en": "## VICBBE v1.5.0 — Character Swap, Nine Body Studio Categories & Appearance Fixes\n\n**Character Swap** lets you choose a compatible face, hair and body independently. You can keep a different mix for each character and save the mix with a face preset.\n\n### Nine categories in Body Studio\n\n1. Presets\n2. Character Swap\n3. Face, Skin & Eyes\n4. Hair, Brows & Lashes\n5. Makeup, Lips & Nails\n6. Piercings & Grills\n7. Tattoos\n8. Body Shape & Morphs\n9. Skin Details & Body Hair\n\n### Appearance and presets\n\n- Clothes update as you browse. The preview keeps more of your current look, including the custom face, hair, tattoos and unrelated clothing, during rapid changes.\n- Hair selections, salon changes, tat"
-      }
+      },
+      "available": false
     },
     {
       "version": "1.4.5",
@@ -114,7 +117,8 @@
       "keep_on_update": [],
       "changelog": {
         "en": "## VICBBE v1.4.5 — Persistent Piercings, Tattoos, Hair & Accessories Across Outfits and Save Reloads\n\n- **Fixed Body Studio Piercings, Earrings, Tattoos & Hair Resetting on Outfit Switches and Save Reloads:**\n  - Persisted Body Studio piercings, earrings, tattoos, and grooming pieces across Safehouse, Car, and Store Wardrobe outfit changes as well as save reloads (`grooming_state.json`), while keeping Clothing Store / Salon / Tattoo Parlor purchases synced cleanly on shop exit.\n  - Added Wardrobe-exit settle coordination so `SHOP_MENU` preview-ped despawns and outfit saves never race or overwrite Body Studio edits.\n- **Fixed Earbuds, Glasses/Shades, Hats & Other Accessories Being Stripped Au"
-      }
+      },
+      "available": false
     },
     {
       "version": "1.4.4",
@@ -136,7 +140,8 @@
       "keep_on_update": [],
       "changelog": {
         "en": "## VICBBE v1.4.4 — Wardrobe Outfit Save Fix & Grooming/Skin Tone Persistence\n\n- **Fixed Safehouse Wardrobe Outfit Saving Locked (`\"Current outfit can't be saved\"` / Padlock `🔒`, Fixes `bbc-mods#62`):**\n  - Separated the injected `OUTFITS -> Naked` (`0xBEBE_90A0`) node onto its own dedicated standard-clothing (`0x04D4_C7F4`) non-worn item buffer instead of sharing `Body Studio`'s multi-tab clothing & accessory pool.\n  - Hooked `GET_CATALOG_ITEMS` (`0x143E9B7A0`) and `GET_CATALOG_ITEMS_BY_HASH` (`0x143E9BF10`) to live-filter `OUTFITS -> Naked` against all currently worn pieces/variants on both the player ped and Wardrobe preview clone, preventing `08d17348` (`FN_806c52` / `FN_806c1c`) from fal"
-      }
+      },
+      "available": false
     },
     {
       "version": "1.5.3",
@@ -158,7 +163,8 @@
       "keep_on_update": [],
       "changelog": {
         "en": "## VICBBE v1.5.3 — OBody outfit and face restoration\n\nThe [reporter of #8 confirmed the fix](https://github.com/fxceless/VICBBE/issues/8#issuecomment-7931464778) with BBC Mods v0.7.73 and Body Studio v1.5.3. Mandy’s face stayed intact and her original outfit returned. The same ambient NPC redressed after every toggle cycle at a normal pace, without a **Retry restore** prompt.\n\n- **Preparing...** means OBody is waiting for assets. Press again to cancel before the outfit changes. OBody cancels incomplete clothing requests that could drop the head or other original pieces.\n- **Restoring...** keeps the original outfit saved while the game finishes applying changes. OBody checks the restored piec"
-      }
+      },
+      "available": false
     }
   ]
 }

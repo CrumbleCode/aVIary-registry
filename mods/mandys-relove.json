@@ -236,6 +236,31 @@
       "changelog": {
         "en": "## What's new\nA small hotfix.\n- **Fixed:** a compatibility problem with other mods while Lucia is Mandy. Thanks to **frankjsl1998** for the report!\n- **Fixed:** dirt from a story scene could stay on Mandy after a shower or a change of clothes, even with the 1.4.0 repair. Load your save once, then take a shower. Thanks to **iRiddler** for the report!\n\nNothing else changed since 1.4.0.\n\n## Installation\n1. Back up your saves and close the game.\n2. Download **[Mandys-ReLove-1.4.1.zip](https://github.com/Chaneklaus/Mandys-ReLove/releases/download/v1.4.1/Mandys-ReLove-1.4.1.zip)** below.\n3. Copy the `plugins` and `scripts` folders from the zip into your VODKA folder, replacing the old files.\n\nIf y"
       }
+    },
+    {
+      "version": "1.5.0",
+      "released": "2026-12-27",
+      "asset": {
+        "url": "https://github.com/Chaneklaus/Mandys-ReLove/releases/download/v1.5.0/mandy-love.asi",
+        "sha256": "466ac5a2f51b557ec3435a8845551a9f14a2d3fd9d28c3da1e8ffd4cff829db8",
+        "size": 1744384
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "mandy-love.asi",
+          "to": "{exe}/plugins/"
+        }
+      ],
+      "keep_on_update": [
+        "{exe}/plugins/protagonist-swap.ini"
+      ],
+      "changelog": {
+        "en": "## What's new\n- **Added:** support for the Leonida Outfitters mod. The hairstyles, make-up, eyebrows, nails and tattoos you pick there now show on Mandy.\n- **Added:** weight changes now show on Mandy's body too.\n- **Added:** Lock Hairstyle, a switch to keep Mandy's hairstyle and hair colour. It is off by default.\n- **Added:** a button to uninstall the mod, \"Uninstall: Give Lucia Back\". It also repairs saves where Lucia is invisible.\n- **Added:** experimental support for Linux, with PengVIn. Thanks to **LouislordtoA9** for testing it!\n- **Fixed:** with a sunburn, Mandy's torso and arms could have another skin tone than her face and legs. Thanks to ajookj2929-ctrl for the report!\n- **Fixed:** "
+      }
     }
   ]
 }

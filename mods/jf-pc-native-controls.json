@@ -218,6 +218,30 @@
       "changelog": {
         "en": "- Button prompts and the F2 menu now show the same pictures of keys and mouse buttons (issue #35). Before, most keys were plain caps with letters. Pictures from Kenney's Input Prompts, initial PR by CFinley. I added it to F2 menu and fixed some small issues.\n- `W`, `S` and the up arrow no longer zoom scopes and binoculars (issues #66 and #71). Now only the scope zoom keys do, the mouse wheel by default. Thanks to CFinley.\n- The binocular zoom prompt now shows the mouse wheel, or the keys you set for zoom. Before, it showed the arrow keys (issue #71).\n- The reset arrow in the F2 menu is now in the middle of its button.\n- The speed limiter (Lab feature) now has a configurable minimum braking p"
       }
+    },
+    {
+      "version": "1.5.2",
+      "released": "2026-12-27",
+      "asset": {
+        "url": "https://git.gtahub.st/jfmmm/jf-pc-native-controls/releases/download/v1.5.2/jf-pc-native-controls-1.5.2.zip",
+        "sha256": "03f2d0e03404aae130d2d4f2c17537ff703fb3a1bf9c03d4b7ecfb6e048f44cc",
+        "size": 2119766
+      },
+      "builds": {
+        "larp-more-better": "untested",
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "mods/native_input.dll",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "- Fixed Darner support (issues #75 and #79).\n- `F2` is already used by Darner, so the README has the line to put the mod's menu on `F5`.\n- Fixed a crash in the pause menu while a save loads, and the Save page not taking the mouse until a restart.\n"
+      }
     }
   ]
 }

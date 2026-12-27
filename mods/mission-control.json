@@ -128,6 +128,29 @@
       "changelog": {
         "en": "**Mission Control is now Nexus Toolkit.** Same project, rebuilt, with a lot more in it. This is a beta.\r\n\r\n- **Missions.** Skip or replay missions, checkpoints and cutscenes, as before.\r\n- **Doors.** Unlock the doors near you, or have them open as you walk up. Two separate switches.\r\n- **Vehicles.** Steal any vehicle, get in the one you look at, change seats, remove trackers, drive on water or through traffic, stop traffic.\r\n- **On Foot.** Double and triple jump, air dash, walk on water, and a spot to go back to.\r\n- **Shops anywhere.** Barber, nails, tattoos, clothes and the mod shop where you stand, free, with every style. Made by D-E-N-U for Kerosene.\r\n- **Bags.** Carry more loot, 1x to 20"
       }
+    },
+    {
+      "version": "0.4.2",
+      "released": "2026-12-27",
+      "asset": {
+        "url": "https://git.gtahub.st/VI-Nexus/Mission-Control/releases/download/v0.4.2/NexusToolkit.asi",
+        "sha256": "e7f6d92150b86e4ee02ab05b0b1438e774d185dd12f189b9e96e6e9767438dfe",
+        "size": 2743808
+      },
+      "builds": {
+        "larp-more-better": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "NexusToolkit.asi",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "**Floods show everywhere.** In much of the city the water vanished as soon as the camera came down to street level. Now it stays.\r\n\r\n**Cars float.** In a flood the vehicles around you rise with the water and ride the waves. When it drops, they're back on the street.\r\n\r\n**People drown.** Whoever is caught in the flood is swept off their feet and drowns if they stay in it. People on roofs and upper floors are safe.\r\n\r\n**Walk on Water works.** In 0.4.1 you got stuck. You can now walk, run and jump on the sea, also over waves.\r\n\r\n**Drive on Water is smoother.** Your car stands on the water, and you can get out and walk.\r\n\r\n**Body piercings** are now only in Tattoos, no longer in a row of their o"
+      }
     }
   ]
 }

@@ -158,6 +158,30 @@
       "changelog": {
         "en": "**Could not move, or open the phone or the map, while Patchbay went on working? Please update.** Also new: the Kite tags people, and every sound of Patchbay has its own volume.\n\n### Your input stays with the game\n\n- To find controllers, Patchbay had VISE look for one all the time. Where none was found, VISE read the input that was meant for the game. This could happen to anybody without an Xbox controller connected, on the keyboard and with PlayStation controllers\n- Patchbay now reads controllers from Windows itself and leaves the game's input alone. It also no longer looks at every key all the time, which could take presses away from other mods\n- If you wrote `game_input_fallback = on` into"
       }
+    },
+    {
+      "version": "0.71.2",
+      "released": "2026-12-27",
+      "asset": {
+        "url": "https://github.com/abyssalcurse/Patchbay/releases/download/v0.71.2/Patchbay-0.71.2.zip",
+        "sha256": "c633bbec488c0eb3632489f9daefac08da3f3a51f9f6cd8339e49b0e0e4668d0",
+        "size": 3009825
+      },
+      "builds": {},
+      "install": [
+        {
+          "from": "plugins/patchbay-panel.asi",
+          "to": "{exe}/plugins/"
+        },
+        {
+          "from": "scripts/**",
+          "to": "{exe}/scripts/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "**Presses that come late or get lost, no weapon wheel, a phone that is hard to leave? Please update.** Also new: squad cars with sirens, and passers-by stay out of arrests.\n\n### Your input stays with the game\n\n- If its plugin was not loaded, Patchbay 0.71.1 still had VISE look for your controller, and that could take presses away from the game. Now it never does\n- Without the plugin a controller's buttons still work in Patchbay, its sticks do not, and the game tells you that `patchbay-panel.asi` is missing\n- Still stuck? Another mod can cause the same. Write `game_input_fallback = off` below `[vise]` in `vise.ini` and start the game again. If that does not help, open an issue with your `vise"
+      }
     }
   ]
 }

@@ -193,6 +193,29 @@
       "changelog": {
         "en": "## VIStancer v1.3.2 (GTA VI 1.0.2.1 / VISE)\n\n**Created by Bepsi** — independent GTA VI mod, not affiliated with or endorsed by the original VStancer team.\n\n### Fixes\n- **VI Persistence 60 Cars & Mod-Sync Fitment Persistence:**\n  - Expanded the 0.50 s drift watchdog to monitor **all** wheel & fitment fields (`tyre_radius`, `rim_radius`, `vis_width`, `track_offset`, `hub_offset`, `camber_rad`, `susp_height`, and `hydraulic_raise`) on every wheel so persistence mods that re-sync LSC mods right after spawn no longer wipe camber, poke, or wheel width.\n  - Added an 8-second post-exit parked-vehicle watcher (polling every 0.50 s) that restores fitment if a persistence mod resets your car upon exiti"
       }
+    },
+    {
+      "version": "1.4.0",
+      "released": "2026-12-26",
+      "asset": {
+        "url": "https://github.com/Bepsiii/VIStancer/releases/download/v1.4.0/VIStancer-v1.4.0-windows-x64.zip",
+        "sha256": "58c24c2a5b0fc829eecda4159f17e4d2bb76717bba09c6030a78395f59c2d855",
+        "size": 254989
+      },
+      "builds": {},
+      "install": [
+        {
+          "from": "plugins/**",
+          "to": "{exe}/plugins/"
+        }
+      ],
+      "keep_on_update": [
+        "{exe}/plugins/VIStancer.ini",
+        "{exe}/plugins/VIStancer/presets.ini"
+      ],
+      "changelog": {
+        "en": "> **Thank you for 1,000+ combined downloads** across GitHub, GTA6-Mods, and LibertyCity! Huge thanks to everyone sharing builds, clips, and feedback — this update brings the biggest quality-of-life, UI, and performance upgrades yet.\n\n### Highlights\n- **Basic & Advanced UI Modes (`F` Key / `Y` / `Triangle` / `SETTINGS`):**\n  - **Basic Mode (`QUICK TUNE` | `SETTINGS`):** Clean zero-scroll 12-row single-screen tuner featuring Quick Presets, synced all-wheel Ride Height, Air Ride / Slam, Wheel Size, **Rim Size**, Wheel Width, Track Width / Poke, Camber Angle, Save For THIS Car (Plate), Settle On Ground, Reset Full Vehicle to Stock, and **Switch to Advanced Mode**.\n  - **Advanced Mode (`SUSP` | `"
+      }
     }
   ]
 }

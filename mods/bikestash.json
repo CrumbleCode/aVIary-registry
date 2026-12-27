@@ -159,6 +159,31 @@
       "changelog": {
         "en": "One set of files, no more choosing a folder.\n\n- The download has one `BikeStash.asi` and one `BikeStash.ini`. It starts with room for 2 bags; for 10, turn on \"Room for 10 bags\" in the settings or put `bags = 10` in `BikeStash.ini`.\n- Nothing else changed since 0.13.1.\n- **Had the 10-bag version?** The new `BikeStash.ini` says 2. Set it to 10 again BEFORE you start the game, or bags in your own bikes may be lost.\n- Needs game build 1.0.2.1 and ViceHook 0.27.0 or newer. VISE is optional.\n\nEvery version: see CHANGELOG.txt."
       }
+    },
+    {
+      "version": "0.14.0",
+      "released": "2026-12-26",
+      "asset": {
+        "url": "https://github.com/matstar862/BikeStash/releases/download/v0.14.0/BikeStash-0.14.0.zip",
+        "sha256": "86a539a60663955e8e569a516fde6325b0857141c89a690d94596fd86e8e4ecb",
+        "size": 210748
+      },
+      "builds": {
+        "victory-suspect": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "BikeStash.asi",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [
+        "{mods}/BikeStash.ini"
+      ],
+      "changelog": {
+        "en": "- New: outfits, hats, masks and glasses at your own motorbikes, in the loadout wheel.\n- New: the first bag you put in makes the game's own bag sound, and your character reaches out to open and close the storage.\n- Changed: seeing the bags on the bike is now optional (\"Show bags on the bike\").\n- Your settings survive updates.\n\nTake the bags out of your own bikes before you update."
+      }
     }
   ]
 }

@@ -88,6 +88,29 @@
       "changelog": {
         "en": "## Experimental pre-release\n\nModmee Director is a movie editor for the story game of GTA VI. Record a scene with **F11**, or keep the last 30 seconds with **F12**. Then press **F1**, go back into the scene, look at it from any side, set your cameras, cut it, give it another time of day or weather, and save it as an MP4 with sound.\n\n![The editor open in the game: the scene in the middle, the takes and the camera points of the film below](https://raw.githubusercontent.com/Modmee/modmee-director/main/docs/editor.jpg)\n\nThe first film we made with it runs on [the page of the project](https://github.com/Modmee/modmee-director#the-first-film).\n\n**[Download ModmeeDirector-0.1.0.zip](https://github.c"
       }
+    },
+    {
+      "version": "0.1.2",
+      "released": "2026-12-26",
+      "asset": {
+        "url": "https://github.com/Modmee/modmee-director/releases/download/v0.1.2/ModmeeDirector-0.1.2.zip",
+        "sha256": "d28c527b6002c496b3c2302e669f84ab231db91fd83c852dd18b5b38c9b48ff5",
+        "size": 1031786
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "plugins/modmee_director.asi",
+          "to": "{exe}/plugins/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "## See the scene from an NPC’s point of view\n\n**Experimental · Story mode only.** Record the action once, then watch it from the pavement or through a passenger’s eyes.\n\n1. Open your recording and choose **Edit → Camera → NPC POV**. Press **F** first if you're flying.\n2. Cycle through the people present. Play the take or scrub the timeline.\n3. Choose **Back to film camera** to leave without editing. Press **K** or **Set POV key** to keep the shot for playback and export. You can undo it.\n\nA new POV key holds until the next key. For a hard cut into POV, set the previous key to **Cut**. A saved key returns to the recorded or default view while its subject is missing.\n\nDirector estimates face d"
+      }
     }
   ]
 }

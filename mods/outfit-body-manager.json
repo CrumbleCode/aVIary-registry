@@ -157,6 +157,26 @@
       "changelog": {
         "en": "**Download `OutfitBodyManager-<version>-Setup.exe`**, close the game and run it. Its first page asks for the mods folder\r\nyour runner loads mods from: everything goes in there. If you don't have [ViceHook](https://github.com/0x000NULL/vicehook)\r\nyet, it offers to download it and put it in that folder for you. In game hold **R3** and press **d-pad Left** (or press **F3**).\r\n(Portable: the `-portable.zip`, then `install.bat`. Already installed? Run `update.bat`. Linux and Steam Deck: the\r\n`-portable.zip`, then `bash install.sh`.)\r\n\r\n## New in 1.4.0: the BIG bug fix and stability update\r\n\r\nHello again everyone, and happy holidays! This update is all about bugs and stability. We went through you"
       }
+    },
+    {
+      "version": "1.4.3",
+      "released": "2026-12-27",
+      "asset": {
+        "url": "https://github.com/relevant3131/outfit-body-manager/releases/download/v1.4.3/OutfitBodyManager-1.4.3-portable.zip",
+        "sha256": "7e5a6cc2823c029d3add89db6a6341d3470e9f773f0428590502a45f096197c8",
+        "size": 16635193
+      },
+      "builds": {},
+      "install": [
+        {
+          "from": "OutfitBodyManager/OutfitBodyManager.asi",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "**Download `OutfitBodyManager-<version>-Setup.exe`**, close the game and run it. Its first page asks for the mods folder\r\nyour runner loads mods from: everything goes in there. If you don't have [ViceHook](https://github.com/0x000NULL/vicehook)\r\nyet, it offers to download it and put it in that folder for you. In game hold **R3** and press **d-pad Left** (or press **F3**).\r\n(Portable: the `-portable.zip`, then `install.bat`. Already installed? Run `update.bat`. Linux and Steam Deck: the\r\n`-portable.zip`, then `bash install.sh`.)\r\n\r\n## New in 1.4.3: a crash fix\r\n\r\nA quick one, because the menu could close your game. Everything from 1.4.2 is in it too.\r\n\r\n- **Fixed: the game could close about a"
+      }
     }
   ]
 }

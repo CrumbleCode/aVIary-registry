@@ -62,6 +62,32 @@
       "changelog": {
         "en": "First release.\n\n- \"Tie Up Hair\" / \"Untie Hair\" prompt in the wheel, on Outfits\n- L does the same anywhere on foot\n- Every button can be changed, keyboard and controller, and the prompt shows it\n- Your choice is kept after changing clothes, sleeping and reloading\n\nTo install: close the game, extract the zip and run `Install.cmd`, or copy the `plugins` folder by hand (see README). Needs GTA VI v1.0.2.1 with VISE and its ViceHook.dll.\n\nTested on LMB with Lucia. Jason and VODKA are not tested yet.\n\nThe zip contains no game files. Source code is in this repository (MIT).\n\nSHA-256 of `Hair-Control-1.0.0.zip`: `8d02f1349c4d47f06c1ef588a3964391794550bf3f617d408b93d7d07c998d76`\n"
       }
+    },
+    {
+      "version": "1.1.0",
+      "released": "2026-12-26",
+      "asset": {
+        "url": "https://github.com/Vausito/hair-control/releases/download/v1.1.0/Hair-Control-1.1.0.zip",
+        "sha256": "be32ecc184ce0633689d90a02bc8cc987c3679e21b8de0cecd0828f9b8828162",
+        "size": 373886
+      },
+      "builds": {},
+      "install": [
+        {
+          "from": "Hair-Control/plugins/tie_up_hair.asi",
+          "to": "{exe}/plugins/"
+        },
+        {
+          "from": "Hair-Control/plugins/tie_up_hair.txt",
+          "to": "{exe}/plugins/"
+        }
+      ],
+      "keep_on_update": [
+        "{exe}/plugins/tie_up_hair.txt"
+      ],
+      "changelog": {
+        "en": "- Hair you untied stays untied at home. Before, the game tied it again within a second.\n- The prompt in the wheel works with EatMe installed. Before, it was missing.\n\nTo update, close the game and run Install.cmd again. Your buttons and your current choice are kept.\n\nIf you want the game to decide at home again, close the game and delete plugins/tie_up_hair_choice.txt.\n\nTested on LMB with Lucia and Jason. I haven't tested VODKA myself.\n"
+      }
     }
   ]
 }
