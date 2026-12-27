@@ -10,18 +10,19 @@
     "gameplay"
   ],
   "summary": {
-    "en": "An addition to VI Interiors: 23 buildings with shops, bars, restaurants, clinics and offices in Key Lento to walk into, with staff and customers.",
-    "nl": "Een uitbreiding voor VI Interiors: 23 gebouwen met winkels, bars, restaurants, praktijken en kantoren in Key Lento om binnen te lopen, met personeel en klanten."
+    "en": "An addition to VI Interiors: 32 buildings with shops, bars, restaurants, a guest house, a gym, clinics and offices in Key Lento to walk into, with staff and customers.",
+    "nl": "Een uitbreiding voor VI Interiors: 32 gebouwen met winkels, bars, restaurants, een pension, een sportschool, praktijken en kantoren in Key Lento om binnen te lopen, met personeel en klanten."
   },
   "description": {
-    "en": "The shops are what their signs say: a café, a bar, a rib restaurant, tackle and diving shops, a minimart, an animal hospital, a clinic, a body shop, a fish restaurant, a fortune teller, a community centre, a dry cleaner, a locksmith, a shop for boats and more, most with a counter, a store room or kitchen, an office and a toilet. You cannot buy anything. The download holds nothing of the game: the mod makes the interiors out of your own game's files.",
-    "nl": "De zaken zijn wat er op hun gevel staat: een café, een bar, een ribrestaurant, hengelsport- en duikwinkels, een minimarkt, een dierenkliniek, een praktijk, een garage, een visrestaurant, een waarzegster, een gemeenschapscentrum, een stomerij, een slotenmaker, een zaak voor boten en meer, de meeste met een toonbank, een magazijn of keuken, een kantoor en een toilet. Je kunt er niets kopen. In de download zit niets van het spel: de mod maakt de interieurs uit de bestanden van je eigen spel."
+    "en": "The shops are what their signs say: a café, a bar, a rib restaurant, tackle and diving shops, a minimart, an animal hospital, a clinic, a body shop, a fish restaurant, a fortune teller, a community centre, a dry cleaner, a locksmith, a pizzeria, a pawnshop, a gym, a shop for boats and more, most with a counter, a store room or kitchen, an office and a toilet. You cannot buy anything. The download holds nothing of the game: the mod makes the interiors out of your own game's files.",
+    "nl": "De zaken zijn wat er op hun gevel staat: een café, een bar, een ribrestaurant, hengelsport- en duikwinkels, een minimarkt, een dierenkliniek, een praktijk, een garage, een visrestaurant, een waarzegster, een gemeenschapscentrum, een stomerij, een slotenmaker, een pizzeria, een pandjeshuis, een sportschool, een zaak voor boten en meer, de meeste met een toonbank, een magazijn of keuken, een kantoor en een toilet. Je kunt er niets kopen. In de download zit niets van het spel: de mod maakt de interieurs uit de bestanden van je eigen spel."
   },
   "how_to_use": {
     "en": "Start the game, load your save and wait until the mod says that the interiors are ready, within a few minutes. Then start the game again. Every shop has a door on the map.",
     "nl": "Start het spel, laad je save en wacht tot de mod zegt dat de interieurs klaar zijn, binnen enkele minuten. Start het spel dan opnieuw. Elke zaak heeft een deur op de kaart."
   },
   "images": [
+    "https://raw.githubusercontent.com/CrumbleCode/vi-interiors-win/main/windows/pictures/shops-2.jpg",
     "https://raw.githubusercontent.com/CrumbleCode/vi-interiors-win/main/windows/pictures/shops.jpg"
   ],
   "claims": {
@@ -40,6 +41,35 @@
   ],
   "conflicts": [],
   "versions": [
+    {
+      "version": "1.2.0",
+      "released": "2026-12-27",
+      "asset": {
+        "url": "https://github.com/CrumbleCode/vi-interiors-win/releases/download/shops/vi-interiors-shops-1.2.0.zip",
+        "sha256": "a67d3835e41c39b90d3ccb0d810f514e37192e025869f726f1c4faf55e9a201d",
+        "size": 3635931
+      },
+      "builds": {
+        "larp-more-better": "works",
+        "victory-bogdy": "works",
+        "vodka": "works"
+      },
+      "install": [
+        {
+          "from": "addon-packs/recipes/**",
+          "to": "{mods}/addon-packs/recipes/"
+        }
+      ],
+      "keep_on_update": [],
+      "reviewed": {
+        "by": "CrumbleCode",
+        "on": "2026-12-27"
+      },
+      "changelog": {
+        "en": "Nine more: Cousin Carlo's pizza, Jakey's Cafe, the pawnshop, Skinner Propane, McGraw the builder, Key Lento Sport Fishing, a shop for small motors, a guest house and a gym. The till of Hook Haven and East Supply stands the right way round, and customers stay in front of the counter.",
+        "nl": "Negen erbij: Cousin Carlo's pizza, Jakey's Cafe, het pandjeshuis, Skinner Propane, aannemer McGraw, Key Lento Sport Fishing, een zaak voor kleine motoren, een pension en een sportschool. De kassa van Hook Haven en East Supply staat nu goed, en klanten blijven voor de toonbank."
+      }
+    },
     {
       "version": "1.1.0",
       "released": "2026-12-26",

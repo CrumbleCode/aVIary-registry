@@ -14,8 +14,8 @@
     "nl": "Loop 36 gebouwen binnen die in het spel dicht zijn: een hotel met een werkende lift, een kerk, een motel, een asylum en 32 huizen, met mensen erin."
   },
   "description": {
-    "en": "With the extensions 141 More Homes and Shops you can enter 200 buildings, some with an upper floor. Real doors, no loading screen, and a door on the map at every interior. In the houses people cook, eat, watch television and sleep at night; the hotel has guests on every floor. The Windows version of PhialsBasement's mod for Linux, with 28 homes of its own. The download holds nothing of the game: at the first start the mod makes the interiors out of your own game's files.",
-    "nl": "Met de uitbreidingen 141 More Homes en Shops kun je 200 gebouwen in, sommige met een bovenverdieping. Echte deuren, geen laadscherm, en een deur op de kaart bij elk interieur. In de huizen koken en eten mensen, kijken ze tv en slapen ze 's nachts; het hotel heeft gasten op elke verdieping. De Windows-versie van de mod van PhialsBasement voor Linux, met 28 eigen huizen erbij. In de download zit niets van het spel: bij de eerste start maakt de mod de interieurs uit de bestanden van je eigen spel."
+    "en": "With the extensions 147 More Homes and Shops you can enter 215 buildings, some with an upper floor. Real doors, no loading screen, and a door on the map at every interior. In the houses people cook, eat, watch television and sleep at night; the hotel has guests on every floor. The Windows version of PhialsBasement's mod for Linux, with 28 homes of its own. The download holds nothing of the game: at the first start the mod makes the interiors out of your own game's files.",
+    "nl": "Met de uitbreidingen 147 More Homes en Shops kun je 215 gebouwen in, sommige met een bovenverdieping. Echte deuren, geen laadscherm, en een deur op de kaart bij elk interieur. In de huizen koken en eten mensen, kijken ze tv en slapen ze 's nachts; het hotel heeft gasten op elke verdieping. De Windows-versie van de mod van PhialsBasement voor Linux, met 28 eigen huizen erbij. In de download zit niets van het spel: bij de eerste start maakt de mod de interieurs uit de bestanden van je eigen spel."
   },
   "how_to_use": {
     "en": "Start the game, load your save and wait until the mod says that the interiors are ready, within a few minutes. Then start the game again. Look for the doors on the map, walk up to the building's own door and push it open. In the hotel, press the button beside the lift. The settings are in addon-packs\\settings.ini, in the plugins folder with VISE and else in mods.",
@@ -44,6 +44,39 @@
     "vi-interiors-shops"
   ],
   "versions": [
+    {
+      "version": "0.7.1-win.12",
+      "released": "2026-12-27",
+      "asset": {
+        "url": "https://github.com/CrumbleCode/vi-interiors-win/releases/download/v0.7.1-win.12/vi-interiors-windows-0.7.1.zip",
+        "sha256": "7f8aad6ebbc08eb1cb451b288bc3943f3c2cb6f0ef1a6246edf3b6802b41894e",
+        "size": 9377317
+      },
+      "builds": {
+        "larp-more-better": "works",
+        "victory-bogdy": "works",
+        "vodka": "works"
+      },
+      "install": [
+        {
+          "from": "addon-packs.asi",
+          "to": "{mods}/"
+        },
+        {
+          "from": "addon-packs/recipes/**",
+          "to": "{mods}/addon-packs/recipes/"
+        }
+      ],
+      "keep_on_update": [],
+      "reviewed": {
+        "by": "CrumbleCode",
+        "on": "2026-12-27"
+      },
+      "changelog": {
+        "en": "In homes with an upper floor, people walk up and down the stairs now. All outer doors were checked: no more light beside the frames, nothing in the way before them, and every locked home can be broken into. Fixed: on the first visit, pieces of the game's fake rooms could hang in a shop and it stayed dark there.",
+        "nl": "In huizen met een bovenverdieping lopen de bewoners nu de trap op en af. Alle buitendeuren zijn nagekeken: geen licht meer naast de deurlijsten, niets meer dat in de weg staat, en elk gesloten huis is open te breken. Opgelost: bij het eerste bezoek konden er stukken van de nep-kamers van het spel in een winkel hangen, en bleef het er donker."
+      }
+    },
     {
       "version": "0.7.1-win.11",
       "released": "2026-12-26",
