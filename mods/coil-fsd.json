@@ -149,6 +149,33 @@
       "changelog": {
         "en": "Initial standalone release of Coil FSD for GTA VI 1.0.2.1 (VISE / LARP). Extract CoilFSD-v1.0.0.zip into your VISE/LARP bin folder (places plugins/fsd-radar.asi, scripts/fsd.luau, and scripts/lib/fsd_ui.luau). Includes hook-free 10 Hz radar & direct GPS memory reader, real-time Coil FSD HUD mini-widget with curved asphalt, adaptive lanes, dashed amber overtake S-curve, Next-Turn strip, optional Always-Show toggle, minimap-only person-dot blips (0x811F9939), F1 settings panel (EN/ES, KB/Pad/Mouse), and FSD-only anti-drift. See README.md for controls and credits."
       }
+    },
+    {
+      "version": "2.0.0",
+      "released": "2026-12-27",
+      "asset": {
+        "url": "https://github.com/sephirods/coil-fsd/releases/download/v2.0.0/CoilFSD-v2.0.0.zip",
+        "sha256": "a5839bffb9c5fb68959cbc002783a2efc608cc1a2b6740432a2ed9b371181224",
+        "size": 291013
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "plugins/fsd-radar.asi",
+          "to": "{exe}/plugins/"
+        },
+        {
+          "from": "scripts/**",
+          "to": "{exe}/scripts/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "### Install\n1. Download **`CoilFSD-v2.0.0.zip`** below.\n2. Extract it directly into your VISE **`bin`** folder (`plugins/fsd-radar.asi`, `scripts/fsd.luau`, `scripts/lib/fsd_ui.luau`).\n\n### What's New\n- **Helicopter & Plane autopilot** — fly straight to your waypoint with a new dedicated sky HUD (compass, altitude, and heading).\n- **Helicopter altitude presets** — adjust cruise height on the fly (**40 / 80 / 130 / 200 m**) with `LB + D-Pad Up/Down` or inside **F1 → Heli Mode**.\n- **Boat mode improvements** — hold **`X`** to disengage while cruising, plus better waypoint handling near shorelines.\n- **Standby blind-spot bars** — side amber bars now show even when FSD is not engaged.\n- **Smooth"
+      }
     }
   ]
 }

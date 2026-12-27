@@ -114,6 +114,34 @@
       "changelog": {
         "en": "## GTA VI Load Where Saved 1.2.0\n\n**Save anywhere. Load right there.** Load Where Saved makes loading in GTA VI work the way it does in other games. Same spot, same vehicle, same weapons, same boosts.\n\n**Needs:** GTA VI build **1.0.2.1** on **VODKA**, and **[VISE](https://github.com/letilav0/VISE/releases/latest) 0.9.1 or newer**.\n\n### What's new in 1.2.0\n- **Clothes stay on.** Outfit, mask, glasses and cap are as you left them. The original game resets them on every load. Switch: `restore_outfit`.\n- **Every vehicle in its place.** All vehicles the game keeps around you go back exactly where they stood, facing the same way and in the same condition, not only the last one you used.\n- **No loc"
       }
+    },
+    {
+      "version": "1.2.1",
+      "released": "2026-12-27",
+      "asset": {
+        "url": "https://github.com/utachiwana/gta6-load-where-saved/releases/download/v1.2.1/load-where-saved-v1.2.1.zip",
+        "sha256": "10ee2112ce46f34d829ce29af3116f07806f34c526c419fa7f5ee5f3dd0770df",
+        "size": 104654
+      },
+      "builds": {
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "plugins/load-where-saved.asi",
+          "to": "{exe}/plugins/"
+        },
+        {
+          "from": "plugins/load-where-saved.ini",
+          "to": "{exe}/plugins/"
+        }
+      ],
+      "keep_on_update": [
+        "{exe}/plugins/load-where-saved.ini"
+      ],
+      "changelog": {
+        "en": "## Changes since 1.2.0\n\n### Vehicles\n- Fixed: you could load next to your vehicle instead of in it. This covers cars, motorcycles, watercraft, helicopters and planes.\n- Fixed: a driver could be saved as a passenger. Older saves with this mistake load with you at the wheel.\n- After a load the mod checks that you are in your seat and tries again if you are not.\n- Aircraft saved in flight get their height and speed back with each of these tries.\n- Watercraft that drift a little are no longer moved back over and over.\n\n### Log\n- `vise.log` shows which seat you were put in and whether it worked.\n\n**Updating from 1.2.0:** close the game and replace `plugins\\load-where-saved.asi`. Your ini and save"
+      }
     }
   ]
 }

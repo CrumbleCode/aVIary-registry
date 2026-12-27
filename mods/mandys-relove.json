@@ -261,6 +261,31 @@
       "changelog": {
         "en": "## What's new\n- **Added:** support for the Leonida Outfitters mod. The hairstyles, make-up, eyebrows, nails and tattoos you pick there now show on Mandy.\n- **Added:** weight changes now show on Mandy's body too.\n- **Added:** Lock Hairstyle, a switch to keep Mandy's hairstyle and hair colour. It is off by default.\n- **Added:** a button to uninstall the mod, \"Uninstall: Give Lucia Back\". It also repairs saves where Lucia is invisible.\n- **Added:** experimental support for Linux, with PengVIn. Thanks to **LouislordtoA9** for testing it!\n- **Fixed:** with a sunburn, Mandy's torso and arms could have another skin tone than her face and legs. Thanks to ajookj2929-ctrl for the report!\n- **Fixed:** "
       }
+    },
+    {
+      "version": "1.5.1",
+      "released": "2026-12-27",
+      "asset": {
+        "url": "https://github.com/Chaneklaus/Mandys-ReLove/releases/download/v1.5.1/mandy-love.asi",
+        "sha256": "57ddaf6c2520686d3a382fe5d71fc0ae6b5c08b7780d48c08c6d724cfdd10fcc",
+        "size": 1744384
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "mandy-love.asi",
+          "to": "{exe}/plugins/"
+        }
+      ],
+      "keep_on_update": [
+        "{exe}/plugins/protagonist-swap.ini"
+      ],
+      "changelog": {
+        "en": "**1.5.1 hotfix:** with Training Shows off (`fitness = off`), Mandy could still look muscular if Lucia was trained. Now she keeps her own body. Thanks to **alstarskyz** for the report!\n\n## What's new\n- **Added:** support for the Leonida Outfitters mod. The hairstyles, make-up, eyebrows, nails and tattoos you pick there now show on Mandy.\n- **Added:** weight changes now show on Mandy's body too.\n- **Added:** Lock Hairstyle, a switch to keep Mandy's hairstyle and hair colour. It is off by default.\n- **Added:** a button to uninstall the mod, \"Uninstall: Give Lucia Back\". It also repairs saves where Lucia is invisible.\n- **Added:** experimental support for Linux, with PengVIn. Thanks to **Louislo"
+      }
     }
   ]
 }
