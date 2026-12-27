@@ -73,6 +73,60 @@
       "changelog": {
         "en": "\n- **Bikes and quads turn in a wheelie.** With the front up the game leaves a motorbike a quarter of its steering or less\n  and a quad none at all. While a wheelie is on, the mod now turns the nose with the stick and brings the bike's path\n  round with it: tight when slow, wide when fast.\n- **Wheelie steering**, in the menu under Bikes, sets how much: 0 to 200 %. At 0 it is the game's own.\n- On all wheels, in the air, in a stoppie and in the game's own wheelie (with the dial as a guide) nothing is changed.\n- Ridden in the game on one PC, on a dirt bike (a Sanchez) and a quad. The dirt bike turns more than the quad; if yours\n  turns too little or too much, that is what the setting is for. Bicycles, other bikes and steering with the keyboard have\n  only been through the offline tests.\n- Everything else is as in 1.1.0.\n\n\n**Install:** close the game, then `install.bat -Mod ViceUnleashed-1.2.0.zip` from ViceHook's folder.\nOr by hand: `asi\\ViceUnleashed.asi` and `scripts\\viceunleashed` into the mods folder beside\n`ViceHook.dll`. Needs ViceHook 0.24.0 or newer.\n"
       }
+    },
+    {
+      "version": "1.1.0",
+      "released": "2026-12-25",
+      "asset": {
+        "url": "https://github.com/Claus-GS/ViceUnleashed/releases/download/v1.1.0/ViceUnleashed-1.1.0.zip",
+        "sha256": "3daf9788f9218c9acba4acd31e4d1b8edd6e40069df0b819acbf244582e2e049",
+        "size": 7073506
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "asi/ViceUnleashed.asi",
+          "to": "{mods}/"
+        },
+        {
+          "from": "scripts/viceunleashed/**",
+          "to": "{mods}/scripts/viceunleashed/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "\n- **The co-driver speaks**, with a real recorded voice. All 115 calls are in the mod, for both call orders (\"four left\"\n  and \"left four\"), so there is nothing to make first. The switch is in the menu under Rally.\n- `make-voice.ps1 -Replace` puts a Windows voice in its place; without `-Replace` it leaves the recorded one alone.\n- **If you made a voice of your own, copy your `v-*.wav` files and `voice.lua` first**: this update writes over them.\n- Everything else is as in 1.0.1.\n\n\n**Install:** close the game, then `install.bat -Mod ViceUnleashed-1.1.0.zip` from ViceHook's folder.\nOr by hand: `asi\\ViceUnleashed.asi` and `scripts\\viceunleashed` into the mods folder beside\n`ViceHook.dll`. Needs "
+      }
+    },
+    {
+      "version": "1.0.1",
+      "released": "2026-12-25",
+      "asset": {
+        "url": "https://github.com/Claus-GS/ViceUnleashed/releases/download/v1.0.1/ViceUnleashed-1.0.1.zip",
+        "sha256": "5a8ec416c61b453a7b4c4da4b2b8370dfa487a9c90593b327b08ec581fdc8b00",
+        "size": 679907
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "asi/ViceUnleashed.asi",
+          "to": "{mods}/"
+        },
+        {
+          "from": "scripts/viceunleashed/**",
+          "to": "{mods}/scripts/viceunleashed/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "- **The first release**: manual gears and an ignition key for cars, wheelies and a kickstart for bikes, rally stages with\r\n  pace notes, and a camera for helicopters and planes, in one mod with one menu.\r\n- **Take my older mods out first**: Vice Shift, Vice Wheelie, Vice Rally and Vice Flight are all built in. Copy your own\r\n  recorded stages (`stage-custom-*`) out of `scripts\\vice-rally` before you do.\r\n- **SDL3 is required for a PlayStation controller under VODKA**: install it in the launcher under *System > Runtimes*, then\r\n  set *Controls > Controller > PlayStation controller input* to **SDL**.\r\n- **No more middle finger with the mod's R1 buttons.** At the wheel or on a bike with no weap"
+      }
     }
   ]
 }

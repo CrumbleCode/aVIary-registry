@@ -59,6 +59,81 @@
       "changelog": {
         "en": "https://youtu.be/ouJT6OGGhyo\r\n\r\n- Made pet pathing and following more fluent\r\n\r\n-Pets now walk and run by your side. If you have multiple pets, they spread out evenly so that they are not all running in the same spot\r\n\r\n-Added pace setting. Pets can be ordered to only walk, run, or both.\r\n\r\n-Pets no longer flee from shoot outs, and pets attack attackers/defend the player.\r\n\r\n_**Known Bugs:**_\r\n\r\n-Pets do not play their attacking animations\r\n\r\n-Pets sometimes do nothing when there are multiple attackers shooting at the player.\r\n\r\nThese issues will be fixed in the next release."
       }
+    },
+    {
+      "version": "3",
+      "released": "2026-12-17",
+      "asset": {
+        "url": "https://github.com/donsmods-gta6/petmenu/releases/download/v3/PetMenu.asi",
+        "sha256": "e379ce8daf913ed01a76ec1700f30129339a08a56c14ad653f6c453e4818ffa9",
+        "size": 280576
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "PetMenu.asi",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [
+        "{mods}/PetMenu.ini"
+      ],
+      "changelog": {
+        "en": "Added a \"Follow Closely\" toggle\r\n\r\nWhat it does:\r\n\r\n-Placement: with it on, the dog stays in a tight spot behind you. The first pet sits just behind you, and more pets line up a little further back. It never goes out in front or roams.\r\n\r\n-Base walk: it uses the same walk as before: a point always a few metres ahead of the dog, re-given about twice a second, with a little give so it isn't rigid. So it never stops while you walk, and it matches your walk, run and sprint. The base walk is unchanged, and its numbers in my tests are identical to before.\r\n\r\n-Not turning back: if the dog drifts slightly toward you, it carries on forward until you pull away rather than being sent back, which would "
+      }
+    },
+    {
+      "version": "2",
+      "released": "2026-12-17",
+      "asset": {
+        "url": "https://github.com/donsmods-gta6/petmenu/releases/download/v2/PetMenu.asi",
+        "sha256": "8a4f5444951693cb40067c43739ad6516d8199ddaf0d5f360f781062458537fa",
+        "size": 278016
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "PetMenu.asi",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [
+        "{mods}/PetMenu.ini"
+      ],
+      "changelog": {
+        "en": "-Made option to always show pet health, name, distance toggleable. Made new transparent name tag UI so it is less noticeable and immersion breaking.\r\n\r\n-Variety: every few seconds each pet picks a new offset. About 70% of the time it stays close beside you, about 18% it's out in front, and about 12% it roams a medium distance around you. You can set that radius with roam_radius (default 8 m), and a pet that strays too far goes back to close.\r\n\r\n-Pets will now feel more realistic when following. \r\n\r\nYouTube update showcase: \r\nhttps://youtu.be/SPCA1f9qHy4"
+      }
+    },
+    {
+      "version": "1",
+      "released": "2026-12-16",
+      "asset": {
+        "url": "https://github.com/donsmods-gta6/petmenu/releases/download/v1/PetMenu.asi",
+        "sha256": "85c9158abff97063129170bee0d79ee401cfe18e4185ff473685ca11881547a2",
+        "size": 262144
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "PetMenu.asi",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [
+        "{mods}/PetMenu.ini"
+      ],
+      "changelog": {
+        "en": "Features:\r\n\r\n-Spawn as many pets as you like. Currently there are only cats and dogs in the menu.\r\n\r\n-Rename each pet from a pre-selected option of names.\r\n\r\n-Pets enter vehicles with you and exit when you exit\r\n\r\n-Select each pet individually, or group select.\r\n\r\n-Follow, Stay, Flee, Wander commands.\r\n\r\n-Revive, heal, teleport to pet, bring pet to me, freeze pet, delete pet menu options.\r\n\r\n-Group select option allows you to command all spawned pets with one button press.\r\n\r\nRequirements:\r\n\r\n-ViceHook.dll\r\n\r\n-GTA VI XBOX BUILD 1.0.2.1\r\n\r\nInstallation:\r\n\r\nPlace PetMenu.dll and PetMenu.ini in your mods folder where ViceHook.dll is located."
+      }
     }
   ]
 }

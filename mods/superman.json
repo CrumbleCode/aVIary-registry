@@ -240,6 +240,35 @@
       "changelog": {
         "en": "## Fixed\r\n- The menu could stay invisible, and the frame rate could drop with the powers on, when ViceHook was still in the \"mods\" folder (versions up to 1.1.0 needed it). INSTALL.cmd now finds it and offers to switch it off when no other mod uses it.\r\n- The powers cost less performance: the mod now does far less work in every frame, most of all beside ViceHook.\r\n- The game could freeze for up to a quarter of a second, again and again, after the powers were turned on.\r\n\r\n## Changed\r\n- The download now comes with VISE 1.1.0. INSTALL.cmd updates an older VISE for you, so please run it once instead of only copying the files.\r\n\r\n# Also new since v1.2.7 (from v1.2.8)\r\n\r\n## New\r\n- The menu has a n"
       }
+    },
+    {
+      "version": "1.2.11",
+      "released": "2026-12-27",
+      "asset": {
+        "url": "https://github.com/iDannyMZ/SuperGTA/releases/download/v1.2.11/SuperGTA-v1.2.11-by-DannyMZ.zip",
+        "sha256": "4a3fd286eaa3f1f1439983c9b8b2474feb7b002666296d86fa1a47732a10a7a7",
+        "size": 31139329
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "packages/**",
+          "to": "{exe}/packages/"
+        },
+        {
+          "from": "mods/**",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [
+        "{mods}/superman_settings.ini"
+      ],
+      "changelog": {
+        "en": "## Changed\r\n- The download comes with the newest VISE (1.1.0), and INSTALL.cmd updates an older one. Some virus scanners warn about VISE's own files. The one in the download is the official one from its GitHub page, unchanged.\r\n- There is a second download without VISE, for those who already have it or want to get it themselves.\r\n- The files of 1.2.11 were replaced on 27 December 2026. The mod itself is the same, only VISE is different.\r\n\r\n# From v1.2.10\r\n\r\n## Fixed\r\n- A second target mark could sit beside him over open water, with nothing there to aim at. It was on the unseen boat the mod uses to make his water trail. The lock-on and the punches no longer pick that boat either.\r\n\r\n# From v1"
+      }
     }
   ]
 }

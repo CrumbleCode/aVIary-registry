@@ -68,6 +68,87 @@
       "changelog": {
         "en": "### Install\n1. Download **`CoilFSD-v1.1.1.zip`** below.\n2. Extract it directly into your VISE/LARP **`bin`** folder (`plugins/fsd-radar.asi`, `scripts/fsd.luau`, `scripts/lib/fsd_ui.luau`).\n\n### What's New in v1.1.1\n- **Native Boat Autopilot (Experimental):** Switched watercraft navigation to `TASK::_TASK_VEHICLE_SAIL_TO_COORD` with forward/shore-avoidance flags (`15`).\n- **Dedicated Water HUD:** Replaces road asphalt, lane markings, traffic-light stop bar, and `LIM/MAX` speed sign with an open-water radar view and centered course ribbon.\n- **Boat Silhouettes & Cleaner Water Radar:** Nearby boats and yachts render with boat silhouettes instead of car/truck shapes, and on-foot pedestrian icons are hidden while on water.\n- **Boat Mode UI:** Hides `Street / Cruise / Fast / Race` labels in the widget, F1 panel, and D-pad mode notifications while driving a boat or jet ski.\n\n### Known Limitation\n- Boat autopilot is still experimental and not 100% perfect in tight turns or narrow docks due to limited documentation for GTA VI `1.0.2.1` watercraft natives. Car driving behavior is unchanged.\n"
       }
+    },
+    {
+      "version": "1.1.0",
+      "released": "2026-12-27",
+      "asset": {
+        "url": "https://github.com/sephirods/coil-fsd/releases/download/v1.1.0/CoilFSD-v1.1.0.zip",
+        "sha256": "67f9dec846c4f136a559fbd368a75178bcbee6ed0c8582820c53b942cae1e83f",
+        "size": 277147
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "plugins/fsd-radar.asi",
+          "to": "{exe}/plugins/"
+        },
+        {
+          "from": "scripts/**",
+          "to": "{exe}/scripts/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "Coil FSD v1.1.0 for GTA VI 1.0.2.1 (VISE / LARP). Extract CoilFSD-v1.1.0.zip into your VISE/LARP bin folder (places plugins/fsd-radar.asi, scripts/fsd.luau, and scripts/lib/fsd_ui.luau). What's new in v1.1.0: Tesla-style on-foot pedestrian radar (read-only ped pool 0x0ABB6918, amber highlight when stepping into your lane), real vehicle length/width silhouettes (cars, SUVs/pickups, box trucks/buses, motorcycles, and boats/jet skis), cleaner U-turn road clamping, smoother low-speed queue stops (removed brake/throttle tug-of-war), and increased moving-traffic clearance (8 m / 18 m). See README.md for controls and credits."
+      }
+    },
+    {
+      "version": "1.0.1",
+      "released": "2026-12-27",
+      "asset": {
+        "url": "https://github.com/sephirods/coil-fsd/releases/download/v1.0.1/CoilFSD-v1.0.1.zip",
+        "sha256": "28d5a853b0ba9d3be69f1ff329d794f0a91deb6ac53394109e9719006dc641b6",
+        "size": 270709
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "plugins/fsd-radar.asi",
+          "to": "{exe}/plugins/"
+        },
+        {
+          "from": "scripts/**",
+          "to": "{exe}/scripts/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "Coil FSD v1.0.1 for GTA VI 1.0.2.1 (VISE / LARP). Extract CoilFSD-v1.0.1.zip into your VISE/LARP bin folder (places plugins/fsd-radar.asi, scripts/fsd.luau, and scripts/lib/fsd_ui.luau). What's new in v1.0.1: switched driving to native vehicle autopilot with K_GPS_ROUTE for smoother driving and proper first-person steering grip, kept mode switches live without resetting the active task, moved the Smart overtaking toggle to a radar-guarded Race-only oncoming lane guard (0x200), and replaced the dashed S-curve with an amber GPS ribbon and pulsing directional arrow on the mini-display. See README.md for controls and credits."
+      }
+    },
+    {
+      "version": "1.0.0",
+      "released": "2026-12-26",
+      "asset": {
+        "url": "https://github.com/sephirods/coil-fsd/releases/download/v1.0.0/CoilFSD-v1.0.0.zip",
+        "sha256": "2c83c0e2040a110ad722b2a9b158fdc31419baa11ef7a843d8d83fdc487ab80a",
+        "size": 267965
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "plugins/fsd-radar.asi",
+          "to": "{exe}/plugins/"
+        },
+        {
+          "from": "scripts/**",
+          "to": "{exe}/scripts/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "Initial standalone release of Coil FSD for GTA VI 1.0.2.1 (VISE / LARP). Extract CoilFSD-v1.0.0.zip into your VISE/LARP bin folder (places plugins/fsd-radar.asi, scripts/fsd.luau, and scripts/lib/fsd_ui.luau). Includes hook-free 10 Hz radar & direct GPS memory reader, real-time Coil FSD HUD mini-widget with curved asphalt, adaptive lanes, dashed amber overtake S-curve, Next-Turn strip, optional Always-Show toggle, minimap-only person-dot blips (0x811F9939), F1 settings panel (EN/ES, KB/Pad/Mouse), and FSD-only anti-drift. See README.md for controls and credits."
+      }
     }
   ]
 }

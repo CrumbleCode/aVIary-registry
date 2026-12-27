@@ -53,6 +53,75 @@
       "changelog": {
         "en": "## LMB support\r\n\r\nAJR now supports LARP More Better (LMB).\r\n\r\n**What’s new**\r\n\r\n- Added LMB compatibility with automatic runtime profile recognition.\r\n- Same standalone DLL for LMB v0.9.0, Darner v2026.12.25.01 and VODKA Continued v1.1.1, with no extra configuration.\r\n- Tested in-game on LMB v0.9.0.\r\n\r\n**Installation:** Replace any older AJR DLL in your loader’s `mods` folder with `AutoJacketRestore.dll`, then restart the game."
       }
+    },
+    {
+      "version": "1.1.1",
+      "released": "2026-12-26",
+      "asset": {
+        "url": "https://github.com/kAly-59/auto-jacket-restore/releases/download/v1.1.1/AutoJacketRestore.dll",
+        "sha256": "52f1a216b856c260d275b301c6cf776d48d40fcc320ebfe1e520f3477a551aa8",
+        "size": 34816
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "AutoJacketRestore.dll",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "## Darner support\r\n\r\nAJR now support Darner\r\n\r\nWhat’s new\r\n- Added Darner compatibility with automatic runtime profile recognition.\r\n- Same standalone DLL for Darner and VODKA Continued, with no extra configuration.\r\n- Tested in-game on Darner v2026.12.25.01 and VODKA Continued v1.1.1\r\n\r\n**Installation:** Replace any older AJR DLL in your loader's `mods` folder with `AutoJacketRestore.dll`, then restart the game.\r\n"
+      }
+    },
+    {
+      "version": "1.1.0",
+      "released": "2026-12-26",
+      "asset": {
+        "url": "https://github.com/kAly-59/auto-jacket-restore/releases/download/v1.1.0/AutoJacketRestore.dll",
+        "sha256": "37cc700a01858cbb2f6e18baf9645ee10aa4ae1ae181c600028a9a279e060976",
+        "size": 34304
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "AutoJacketRestore.dll",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "## Companion support\r\n\r\nAJR now automatically restores the jackets of both Jason and Lucia, including your companion when you are together.\r\n\r\n### What’s new\r\n- Automatic companion identification — no character switch required for recognized models.\r\n- Independent jacket restoration, including simultaneous armor removal.\r\n- Character identity and outfit validation before restoration.\r\n- Improved startup signature validation.\r\n\r\n### Compatibility\r\n- VODKA Continued 1.1.1\r\n\r\n### Installation\r\n1. Close the game and loader.\r\n2. Download `AutoJacketRestore.dll` below.\r\n3. Replace any previous AJR DLL in your loader’s `mods` folder.\r\n4. Restart the game.\r\n\r\nStandalone Windows x64 DLL\r\n\r\n### SHA-25"
+      }
+    },
+    {
+      "version": "1.0.0",
+      "released": "2026-12-26",
+      "asset": {
+        "url": "https://github.com/kAly-59/auto-jacket-restore/releases/download/v1.0.0/AutoJacketRestore.dll",
+        "sha256": "8bf4892f25f14e4759d52373f39e4616e2e8e4491a303ab0e7699196abca5cfd",
+        "size": 25088
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "AutoJacketRestore.dll",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "First public release of **Auto Jacket Restore (AJR)**. Automatically restores your previous jacket after removing body armor in GTA VI.\r\n\r\n### Highlights\r\n- Supports Jason and Lucia.\r\n- Standalone Windows x64 DLL; no VISE or configuration required.\r\n- 58/58 automated test scenarios passed.\r\n\r\n### Compatibility\r\n- VODKA 0.9.2 — Tested in-game\r\n- VODKA Continued 1.1.0 Stable — Tested in-game\r\n\r\n### Installation\r\n1. Close the game and loader.\r\n2. Download `AutoJacketRestore.dll` below.\r\n3. Replace any previous AJR DLL in your loader’s `mods` folder.\r\n4. Restart the game.\r\n\r\n### SHA-256\r\n`8bf4892f25f14e4759d52373f39e4616e2e8e4491a303ab0e7699196abca5cfd`\r\n\r\nFor compatibility reports or requests, "
+      }
     }
   ]
 }

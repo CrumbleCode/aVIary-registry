@@ -78,6 +78,29 @@
       "changelog": {
         "en": "- Speeds 1 to 3 follow the traffic laws; Speed 4 drives fast with the mod's own driver.\n- Works in land vehicles, boats, helicopters and planes, from any camera.\n- Skip the trip, or finish off-road at parking lots, yards and fields."
       }
+    },
+    {
+      "version": "2.0.0",
+      "released": "2026-12-27",
+      "asset": {
+        "url": "https://github.com/EraSoftware/AutoDriveUnlocked/releases/download/v2.0.0/AutoDriveUnlocked-2.0.0.zip",
+        "sha256": "1830a6fc7364a9894f2a1e5dfcc4b9801b3cb7e8fb98c5b736e720f0f832f0af",
+        "size": 290168
+      },
+      "builds": {
+        "larp-more-better": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "AutoDriveUnlocked.asi",
+          "to": "{exe}/plugins/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "# Auto Drive Unlocked 2.0.0\r\n\r\nCreated by **Northstar and Polaris** · MIT License\r\n\r\nSet a waypoint and let your vehicle drive itself there. Works from any camera, in land vehicles, boats, helicopters and planes.\r\n\r\n## What's new in 2.0\r\n- **Its own driver at Speed 4:** in cars, the mod now works the wheel, gas and brakes itself. It reads the road up to 220 metres ahead and picks the best of up to about 100 paths, ten times a second.\r\n- **Learns your car:** how each model turns, grips, brakes and accelerates, from its own driving and from yours.\r\n- **Better in traffic:** changes lanes early for a gap, and uses oncoming lanes only when there is time to get back.\r\n- **Powerful cars are driven "
+      }
     }
   ]
 }

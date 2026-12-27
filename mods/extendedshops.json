@@ -31,7 +31,7 @@
   "requires": [
     {
       "id": "vise",
-      "min": "0.5.0"
+      "min": "0.9.8"
     }
   ],
   "conflicts": [],
@@ -416,6 +416,38 @@
       "keep_on_update": [],
       "changelog": {
         "en": "### Highlights\r\n\r\n- About 1,000 more NPC tattoos in the tattoo studios\r\n- Fixed a crash some seconds after putting on an NPC mask\r\n- Fixed beards that changed, got lost or left a dark layer on the face\r\n- Lucia keeps her own toenails when the mod's styles are removed\r\n- Fixed NPC clothing that was invisible or without its colours\r\n\r\nRestart needed: yes\r\n\r\n### General\r\n\r\n- <details><summary>Smaller logs, with a new switch Debug logs on the page Help</summary>\r\n  <sub><i>Off by default: only the start, warnings and errors are written. Turn it on before you reproduce a problem for\r\n  a bug report.</i></sub>\r\n  </details>\r\n\r\n### Shops\r\n\r\n- <details><summary>About 1,000 more NPC tattoos in the ta"
+      }
+    },
+    {
+      "version": "1.3.3",
+      "released": "2026-12-27",
+      "asset": {
+        "url": "https://github.com/iMex6K/ExtendedShops/releases/download/v1.3.3/ExtendedShops-1.3.3.zip",
+        "sha256": "6e24b2ed38150e9935e69d72a7e031ebc66e8435e673201769af599e546b191a",
+        "size": 20938609
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "ExtendedShops-1.3.3/bin/plugins/**",
+          "to": "{exe}/plugins/"
+        },
+        {
+          "from": "ExtendedShops-1.3.3/bin/plugins/ExtendedShops/converter/esconvert.exe",
+          "to": "{exe}/plugins/ExtendedShops/converter/",
+          "program": true
+        },
+        {
+          "from": "ExtendedShops-1.3.3/bin/scripts/**",
+          "to": "{exe}/scripts/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "### Highlights\r\n\r\n- Fixed bought styles and NPC clothing that got lost or came back wrong after sleeping, loading or shopping\r\n- Fixed hairstyles with strands in the face or floating at the temples\r\n- Fixed masks, hats and glasses that came back after they were taken off\r\n- The tattoo studio ties back Jason's or Lucia's own hairstyle\r\n- The mod starts on Larp More Better 0.9, Anachronic and other runners based on Hustler\r\n- On Larp More Better 0.9 update VISE to 1.1.0 as well (the Setup does it): it brings the pause menu row\r\n  \"ExtendedShops\" back\r\n- Needs VISE 0.9.8 or newer\r\n\r\nRestart needed: yes\r\n\r\n### Barber and Tattoo Studio\r\n\r\n- <details><summary>The tattoo studio ties back Jason's or"
       }
     }
   ]

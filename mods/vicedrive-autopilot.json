@@ -60,6 +60,29 @@
       "changelog": {
         "en": "## ViceDrive v1.0.1 — Zero-Cost Idle Path & DLSS-G Focus-Safe Update\n\n### What's Fixed & Improved\n- **True Zero-Cost Idle Path**: Removed 4 Hz background native polling (`player_coords`, `current_vehicle`, `get_waypoint_coords`) when Chauffeur, Safe Warp, and the Phone App are idle — **0 native calls/frame while idle**.\n- **Opt-In Scaleform Phone Home Tile (`register_phone_tile = false` by default)**: Eliminates per-frame `GameUI.update()` calls and repeated Scaleform phone grid hooks unless explicitly enabled in ViceDrive Options. Hotkeys (`Ctrl+Shift+N/Y/T/V`) work seamlessly with DLSS Frame Generation on!\n- **DLSS Frame Generation Focus-Safe Hotkeys (`Ctrl+Shift+...`)**: Replaced all `Alt+...` shortcuts with `Ctrl+Shift+...` so Windows `WM_SYSKEYDOWN` never bounces focus or resets DLSS-G.\n- **Throttled Menu Bridge Polling**: Throttled `bridge:poll()` from every frame to 2 Hz, preventing per-frame disk I/O stalls on GTA VI's script thread.\n\n### Updated Quick Hotkeys\n- `Ctrl + Shift + U` — Open / Close ViceDrive Phone App (non-FG DX12 overlay)\n- `Ctrl + Shift + N` — Start / Stop Auto-Pilot Chauffeur to Map Waypoint\n- `Ctrl + Shift + Y` — Cycle Driving Style (`Chill → Cruise → Fast → Rush`)\n- `Ctrl + Shift + T` — Safe Fast-Travel to Map Waypoint (brings car safely)\n- `Ctrl + Shift + V` — Save Current Location to Active Favorite Slot\n\n### Verification\n- Validated with `vise-manage.py validate --strict`: **0 errors, 0 warnings** (`--!strict` Luau, VISE `0.9.10+`, GTA VI `1.0.2.1`).\n"
       }
+    },
+    {
+      "version": "1.0.0",
+      "released": "2026-12-26",
+      "asset": {
+        "url": "https://github.com/nocturnalworship5-glitch/gta6-autopilot-chauffeur/releases/download/v1.0.0/autopilot_chauffeur.luau",
+        "sha256": "9c5dddb8cd88f36d1719708392dd6bdad55fb6e50a7900ab5f200f378a43ab08",
+        "size": 58870
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "autopilot_chauffeur.luau",
+          "to": "{exe}/scripts/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "## ViceDrive `v1.0.0` - Auto-Pilot Chauffeur & Safe Fast-Travel\n\nAn in-game smartphone app (`ViceDrive`), road-following AI Chauffeur, and collision-streamed zero-fall-through Safe Fast-Travel mod for **GTA VI (`1.0.2.1`)** powered by **VISE (`0.9.10+`)**.\n\n### What's Inside\n- **Native-Styled In-Game Phone App (`Alt+U` + Phone Grid Tile):** Multi-screen app clipped inside GTA VI's calibrated smartphone screen with full Keyboard (`Arrows / Enter / Backspace`) and Controller (`D-Pad / A / B`) navigation.\n- **Road-Following AI Chauffeur (`Alt+N`):** Drives your vehicle along Leonida roads straight to your map waypoint, 10 verified landmarks, or 5 saved favorites with **4 Driving Styles (`Ctrl+A"
+      }
     }
   ]
 }

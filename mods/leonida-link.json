@@ -65,6 +65,56 @@
       "changelog": {
         "en": "What you have left to find, on the game's own maps.\n\n**New on Windows**\n- **Markers on the maps**: the pause menu map and the minimap can show the cards, magazines, treasures, meteorites, stunts, labs and other places you have left. No missions and no random encounters. Press `F8`, choose **Markers on the maps**, then turn on each kind for each map. They are off until you do.\n- **Minimap**: it shows only the places nearest to you, from none to 250.\n- The list comes from [Leonida Tracker](https://trackleonida.pages.dev): with the game running, open the page and click **Connect the game**. A marker goes away when the game saves and the page shows the item as found.\n\n**Changed**\n- `F8` opens the menu, instead of `F11`. To use another key, edit `menu_key` in `leonida-link.ini` next to the mod.\n\n**On PengVIn**, the mod still follows your saves and tells you about new items. It has no markers on the maps.\n\n**Update**: close the game, then replace the old files with the new ones.\n\n| Your system | Download |\n|---|---|\n| Windows | `leonida-link-vicehook-1.2.0.zip` (needs [ViceHook](https://github.com/0x000NULL/vicehook/releases/latest) 0.16.0 or newer for the menu and the markers) |\n| Linux with PengVIn | `leonida-link-pengvin-1.2.0.zip` (needs ABI 1.4 mods) |\n\nEach download holds the install steps and the full source code. The markers were tried in the real game on Windows with ViceHook 0.35.0. Both builds pass automatic tests with stand-ins for ViceHook and PengVIn. If something fails in your game, please open an issue with your port and its log.\n\nThanks to Dimouch-Mod, wuruoye, XEL and VISE, whose work helped with the markers.\n"
       }
+    },
+    {
+      "version": "1.1.0",
+      "released": "2026-12-26",
+      "asset": {
+        "url": "https://github.com/KatanaCZ/leonida-link/releases/download/v1.1.0/leonida-link-vicehook-1.1.0.zip",
+        "sha256": "98cc4d14dc54561fde7244219feb491791cf21b7ba542de8588913302f520775",
+        "size": 352564
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "LeonidaLink.asi",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [
+        "{mods}/leonida-link.ini"
+      ],
+      "changelog": {
+        "en": "Leonida Link now talks to you in the game.\n\n**New**\n- **Notification**: when [Leonida Tracker](https://trackleonida.pages.dev) shows a new collectible, the game tells you. It comes after the game's save, while the page is open and connected. You can turn it off.\n- **Menu on Windows**: `F11` opens it, with the keyboard or a pad. It shows if the page is connected, switches the notifications and changes the language. To use another key, edit `leonida-link.ini` next to the mod.\n- **PengVIn**: the switch for the notifications is in the mod's settings.\n\n**Update**: close the game, then replace the old files with the new ones.\n\n| Your system | Download |\n|---|---|\n| Windows | `leonida-link-vicehook"
+      }
+    },
+    {
+      "version": "1.0.0",
+      "released": "2026-12-26",
+      "asset": {
+        "url": "https://github.com/KatanaCZ/leonida-link/releases/download/v1.0.0/leonida-link-vicehook-1.0.0.zip",
+        "sha256": "bd1dda7ff877c2af3404f0c51d8952535e90941364c8b804be494a373d174d70",
+        "size": 253789
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "LeonidaLink.asi",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [
+        "{mods}/leonida-link.ini"
+      ],
+      "changelog": {
+        "en": "First release of Leonida Link, the mod that links GTA VI to [Leonida Tracker](https://trackleonida.pages.dev). When the game saves, your missions, items and map update by themselves.\n\n| Your system | Download |\n|---|---|\n| Windows | `leonida-link-vicehook-1.0.0.zip` (needs [ViceHook](https://github.com/0x000NULL/vicehook/releases/latest)) |\n| Linux with PengVIn | `leonida-link-pengvin-1.0.0.zip` (needs ABI 1.4 mods) |\n\nEach download holds the install steps and the full source code.\n\n**Good to know**\n- Leonida Link follows the saves: an item you pick up shows after the game's next save, automatic or manual.\n- The Windows and Linux builds pass automatic tests, with a stand-in for the PengVIn l"
+      }
     }
   ]
 }
