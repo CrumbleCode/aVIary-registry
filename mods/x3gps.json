@@ -178,6 +178,30 @@
       "changelog": {
         "en": "### Added\r\n\r\n- **Arrows on mission routes.** When a mission shows a route on the minimap and you have no waypoint\r\n  of your own, the arrows lie along the mission's route, in a colour of their own (Race pink to start\r\n  with). The route itself stays the game's. Two new menu rows: on or off, and the colour. Which slot\r\n  a mission's route is in was learnt from Route Arrows by SpysyWeeb. Thanks to @AJarland (#16).\r\n\r\n### Fixed\r\n\r\n- **Taxi and RydeMe rides.** x3GPS changed the waypoint's route whoever was driving, so during a\r\n  ride it allowed wrong-way roads, planned trial routes and re-aimed the route at a blip of its\r\n  own. It now leaves the route to the game while you are on foot or a pas"
       }
+    },
+    {
+      "version": "0.4.0",
+      "released": "2026-12-27",
+      "asset": {
+        "url": "https://github.com/Alexr03/x3GPS/releases/download/v0.4.0/x3GPS-v0.4.0.zip",
+        "sha256": "2a2ebcdefdaeb8c54829d0443dd2f50da02dbcfa996c72c4f758b77918eddb18",
+        "size": 163200
+      },
+      "builds": {
+        "larpcity": "untested"
+      },
+      "install": [
+        {
+          "from": "x3GPS.dll",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [
+        "{mods}/x3gps.ini"
+      ],
+      "changelog": {
+        "en": "### Added\r\n\r\n- **Floating arrows over turns.** A bigger arrow floats over each turn ahead on your route, up to\r\n  150 m away, pointing left or right; at a fork or an exit it points half up to the side to keep to.\r\n  They are in the route arrows' colour, and can be on with the arrows on the road off (#17).\r\n- **Automatic turn signals.** Your vehicle signals by itself before a turn, a fork, an exit or a\r\n  U-turn on the route, four seconds ahead (30 to 150 m), and stops once you are through it.\r\n\r\n  Both follow the game's own directions for the route, a mission's included when *On mission\r\n  routes* is on. Where the game keeps those directions was learnt from GPS HUD by garuspl.\r\n\r\n### Changed"
+      }
     }
   ]
 }

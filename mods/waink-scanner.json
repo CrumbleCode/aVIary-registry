@@ -90,6 +90,32 @@
       "changelog": {
         "en": "## Highlights\n\n- **Instant WAiNK vehicle stats:** Unlocks all 3 native stat pages (`R3`) and the nitrous/boost indicator immediately on scan - no need to sit in the vehicle first. *Whip It Good* discovery progression stays intact.\n- **Comparison against your last active vehicle** (stat bars and bottom ratings).\n- **Use WAiNK inside vehicles:** Unlocks the WAiNK app icon in the phone while seated and adds a quick `D-Pad Up + RB` trigger.\n- **Pay 'n' Spray \"Stored Vehicles\" tab:** Shows stats for the highlighted stored vehicle instead of only the car you drove in.\n\n## Requirements\n\n- **Grand Theft Auto VI** - build `1.0.2.1` (Offline Story Mode)\n- **VISE (VI Script Extender)** - `v0.9.7` or ne"
       }
+    },
+    {
+      "version": "1.1.1",
+      "released": "2026-12-26",
+      "asset": {
+        "url": "https://github.com/Says24/WainkScanner/releases/download/v1.1.1/WainkScanner-v1.1.1.zip",
+        "sha256": "4f464d597cd9bcca96c17cd6a10a50697bdc5a71853bc15d0bd5adf041be3ea7",
+        "size": 173867
+      },
+      "builds": {
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "plugins/WainkScanner.asi",
+          "to": "{exe}/plugins/"
+        },
+        {
+          "from": "scripts/**",
+          "to": "{exe}/scripts/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "## What's New in v1.1.1\n\n### Added\n- **ViceGarage & ViceGaragePics compatibility:** Resolved VISE hook collisions with `ViceGarage.asi` by moving internal hooks to non-conflicting core callees and expanded internal garage card / cache capacities (up to 512 cards) for expanded garages. Works seamlessly both with and without ViceGarage installed.\n\n### Improved\n- **Pay 'n' Spray stats panel:** Removed the empty collapsed 3rd page so `R3` / `C` cycles directly between the 2 data pages (Stats <-> Specs, 2-dot indicator), and ensured the panel always opens expanded on Page 1 by default.\n\n### Fixed\n- Fixed Scooter Bros vehicle stats panel leaking into unrelated Picker menus (such as street race sel"
+      }
     }
   ]
 }

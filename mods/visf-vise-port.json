@@ -123,6 +123,36 @@
       "changelog": {
         "en": "# VISF-VISE-Port 1.1.0\r\n> **18+ ONLY.** Explicit sexual content between fictional adults. Do not download it if you are under 18, or where such content is not allowed.\r\n\r\nAn unofficial fork of [VISF](https://github.com/fxceless/VISF) by fxceless (`v0.1.25-wip`) that starts and works next to VISE and Custom Radio, with some new options. It is not supported by the author of VISF.\r\n\r\nThis version brings the people you meet to the game's own Contacts, messages on the phone, a new page for Fappages, ten more animation packs, and two companions at once with three-person scenes (experimental, off by default). It also fixes problems of 1.0.0.\r\n\r\n**In the zip:** the mod (`visf.dll`), 25 animation pac"
       }
+    },
+    {
+      "version": "1.2.5",
+      "released": "2026-12-26",
+      "asset": {
+        "url": "https://git.gtahub.st/froudump/VISF-VISE-Port/releases/download/v1.2.5/VISF-VISE-Port-1.2.5.zip",
+        "sha256": "04c1acdd1822aef8c410009336829a2ed49cf7fba2fb2d2ce29ce001589c75d7",
+        "size": 74207124
+      },
+      "builds": {},
+      "install": [
+        {
+          "from": "mods/visf.dll",
+          "to": "{mods}/"
+        },
+        {
+          "from": "mods/intimacy/**",
+          "to": "{mods}/intimacy/"
+        },
+        {
+          "from": "mods.ini",
+          "to": "{exe}/"
+        }
+      ],
+      "keep_on_update": [
+        "{exe}/mods.ini"
+      ],
+      "changelog": {
+        "en": "# VISF-VISE-Port 1.2.5\r\n\r\n> **18+ ONLY.** Explicit sexual content between fictional adults. Do not download it if you are under 18, or where such content is not allowed.\r\n\r\nAn unofficial fork of [VISF](https://github.com/fxceless/VISF) by fxceless (`v0.1.25-wip`) that starts and works next to VISE and Custom Radio. It is not supported by the author of VISF.\r\n\r\nThe positions you set are now saved, and the mod speaks six languages. The last version published here was 1.2.0, so this one also brings what was made for 1.2.1: the Rhythm Minigame and a controller button for Fluid Effect.\r\n\r\n**In the zip:** the mod (`visf.dll`), 25 animation packs with 196 positions, the Pester pictures, a ready-to-"
+      }
     }
   ]
 }

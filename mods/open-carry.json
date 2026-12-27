@@ -61,6 +61,29 @@
       "changelog": {
         "en": "A weapon wheel laid out as in GTA V, for GTA VI story mode, Xbox build 1.0.2.1. It works with any launcher that loads [VISE](https://github.com/letilav0/VISE/releases/tag/v0.9.10), recommended version 0.9.10.\n\n**Install.** Close the game, copy `open_carry.asi` into VISE's `plugins` folder, and start the game again. The [README](https://github.com/inerthel-agi/open-carry/blob/v1.0.0/README.md) has the controls, the settings and the limits.\n\nThe same mod as a Luau script is in the source code below, in `scripts`. Install only one of the two: while the script is there, the plugin stays off.\n\nThe…"
       }
+    },
+    {
+      "version": "1.0.1",
+      "released": "2026-12-26",
+      "asset": {
+        "url": "https://github.com/inerthel-agi/open-carry/releases/download/v1.0.1/open_carry.asi",
+        "sha256": "5b2321fb96364bd0fa9519f66821302f0d39dc3569edff4f941fd65b6fbce4b8",
+        "size": 1900032
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "open_carry.asi",
+          "to": "{exe}/plugins/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "Bug-fix release for GTA VI story mode, Xbox build 1.0.2.1. Works with any launcher that loads [VISE](https://github.com/letilav0/VISE/releases/tag/v0.9.10) (recommended version 0.9.10 or newer).\n\n**Install.** Close the game, copy `open_carry.asi` into VISE's `plugins` folder, and start the game again. The [README](https://github.com/inerthel-agi/open-carry/blob/v1.0.1/README.md) has the controls, the settings and the limits.\n\nThe same mod as a Luau script is in the source code below, in `scripts`. Install only one of the two: while the script is there, the plugin stays off.\n\n### Fixed in 1.0.1\n\n- Fix frozen native ammo HUD after switching firearms (such as the Klose K17 MCD) by selecting ord"
+      }
     }
   ]
 }

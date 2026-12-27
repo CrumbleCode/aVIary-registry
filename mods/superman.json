@@ -211,6 +211,35 @@
       "changelog": {
         "en": "## Fixed\r\n- Flying without animations: he could stand or walk in the air, with no message at all. When the game threw his flying animation away a few times in a row, for example right after loading a save, the mod gave up on it. Now it keeps trying until it plays.\r\n- Black screen when entering the game, reported with VODKA 0.9.0 and Tequila: the cause that was reported is removed. I could not test on those two myself, so please tell me if you still get it.\r\n- The installer now finds Tequila and RIRIN. If you pick a folder inside a zip, it tells you to unpack it first.\r\n- If the game can't read the animations at all, or an old ViceHook.dll is in the way, a message now says so.\r\n\r\n## Fixed in "
       }
+    },
+    {
+      "version": "1.2.9",
+      "released": "2026-12-27",
+      "asset": {
+        "url": "https://github.com/iDannyMZ/SuperGTA/releases/download/v1.2.9/SuperGTA-v1.2.9-by-DannyMZ.zip",
+        "sha256": "9f4bfea69352348ad545f8f5c5f0d277f7f7afe5a128671adc09c7e6e5fc0821",
+        "size": 31139083
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "packages/**",
+          "to": "{exe}/packages/"
+        },
+        {
+          "from": "mods/**",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [
+        "{mods}/superman_settings.ini"
+      ],
+      "changelog": {
+        "en": "## Fixed\r\n- The menu could stay invisible, and the frame rate could drop with the powers on, when ViceHook was still in the \"mods\" folder (versions up to 1.1.0 needed it). INSTALL.cmd now finds it and offers to switch it off when no other mod uses it.\r\n- The powers cost less performance: the mod now does far less work in every frame, most of all beside ViceHook.\r\n- The game could freeze for up to a quarter of a second, again and again, after the powers were turned on.\r\n\r\n## Changed\r\n- The download now comes with VISE 1.1.0. INSTALL.cmd updates an older VISE for you, so please run it once instead of only copying the files.\r\n\r\n# Also new since v1.2.7 (from v1.2.8)\r\n\r\n## New\r\n- The menu has a n"
+      }
     }
   ]
 }

@@ -179,6 +179,52 @@
       "changelog": {
         "en": "0.17.2: Back on its wheels\n\nA small fix for vehicles that Sunshine moves for you.\n\n- If the Sunshine app can't start, a notice now says why: VISE is out of date, or files are missing\n- Fixed: a vehicle that was delivered, sent home or put back stayed frozen in place until you got in\n- Fixed: boats weren't anchored after being moved\n\nUpdating: close the game, then copy both the scripts and plugins folders over the old ones. If you've changed real-garages-vi.ini, keep your own.\n"
       }
+    },
+    {
+      "version": "0.21.0",
+      "released": "2026-12-27",
+      "asset": {
+        "url": "https://github.com/korpsicle/real-garages-vi/releases/download/v0.21.0/real-garages-vi-0.21.0.zip",
+        "sha256": "dfa9a5b4b216d51bf83d83a64a22e065dedb343c0514ec8376dd0d28f83e438f",
+        "size": 2113111
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "plugins/*.asi",
+          "to": "{exe}/plugins/"
+        },
+        {
+          "from": "plugins/real-garages-vi.ini",
+          "to": "{exe}/plugins/"
+        },
+        {
+          "from": "plugins/rgvi-phone/rgvi-phone-host.exe",
+          "to": "{exe}/plugins/rgvi-phone/",
+          "program": true
+        },
+        {
+          "from": "scripts/*.luau",
+          "to": "{exe}/scripts/"
+        },
+        {
+          "from": "scripts/lib/**",
+          "to": "{exe}/scripts/lib/"
+        },
+        {
+          "from": "scripts/real_garages_phone/**",
+          "to": "{exe}/scripts/real_garages_phone/"
+        }
+      ],
+      "keep_on_update": [
+        "{exe}/plugins/real-garages-vi.ini"
+      ],
+      "changelog": {
+        "en": "# 0.21.0: Rafi Explains Himself\n\nNo more guessing at the parts counter. Rafi now tells you what a part is and what it does, before you pay for it.\n\n> **Coming soon: a trunk that remembers.** We're working on keeping what you put in your Sunshine car's trunk, through a load and a trip back to its lot.\n\n## Highlights\n\n- **Ride height you can read.** \"Raise 3.1 in\" or \"Lower 1.2 in\" instead of \"Suspension 24\", in order, all at one price.\n- **Air suspension.** Lower the whole car 2.0 inches or more and it comes with air bags: it drops when you park and rises when you drive. Rafi's list says which heights have it.\n- **Wheels, tires and brakes with real names.** Sizes in inches, camber in degrees,"
+      }
     }
   ]
 }

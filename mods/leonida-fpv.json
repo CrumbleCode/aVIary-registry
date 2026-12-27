@@ -149,6 +149,35 @@
       "changelog": {
         "en": "## What's new in LeonidaFPV v1.2.0\n\n- **Camera mode:** a third flight mode that flies a DJI Mavic 3. It keeps the picture level, and it brakes and holds its place when you let go of the sticks. Pick Cine, Normal or Sport speed. Choose it in `F12 → FLY → Flight mode`.\n- **Swap drones in the air:** your drone becomes the Mavic for Camera mode, and your own comes back for Angle or Acro. It holds its place until you take over with the throttle.\n- **Video recording:** `V` saves an MP4 with the game's sound, with or without the OSD. Resolution, frame rate, bitrate and folder are in `FLY → Recording settings`.\n- **The game's drone races:** fly them with your own quad, rates and radio.\n- **LED light"
       }
+    },
+    {
+      "version": "1.3.0",
+      "released": "2026-12-27",
+      "asset": {
+        "url": "https://github.com/0x-denzel/LeonidaFPV/releases/download/v1.3.0/LeonidaFPV-v1.3.0.zip",
+        "sha256": "b6c337bb30276c052163e2fe0bb640d20d4f1316aefce97cc679c6e8cc5c2e81",
+        "size": 38789764
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "Larp/mods/LeonidaFPV.dll",
+          "to": "{mods}/"
+        },
+        {
+          "from": "Larp/mods/LeonidaFPV/**",
+          "to": "{mods}/LeonidaFPV/"
+        }
+      ],
+      "keep_on_update": [
+        "{mods}/LeonidaFPV/mods/leonida_fpv.toml"
+      ],
+      "changelog": {
+        "en": "## What's new in LeonidaFPV v1.3.0\n\n- **Zoom in Camera mode:** go from 1x to 10x with the D-pad's up and down, or `+` / `-`. Turning and tilting slow down as you get closer.\n- **Framing grid:** `CAMERA → Grid` draws 3x3 lines, diagonals or both in every flight mode. They stay out of your videos.\n- **Tilt on the triggers and the D-pad:** the D-pad's right and left tilt the camera in every mode, and the triggers do it in Camera mode. You can move tilt and zoom to other controls in `RADIO → CONTROL`.\n- **Leave your drone hovering:** `F2` in the air no longer drops it. Tap `F2` again to fly on.\n- **Water:** every drone splashes. The Mavic 3, Avata 2 and both wings sink, then come back in the air"
+      }
     }
   ]
 }

@@ -66,7 +66,8 @@
       "keep_on_update": [],
       "changelog": {
         "en": "## BBC Mods v0.7.68 + BBC Mod Manager v0.3.68\n\nClose the game and open BBC Mod Manager. If auto-update is off, select **Update Mods**. Check that mod support shows **v0.7.68**.\n\n### VISF vocal intensity\n\n- Open **Pause → Mod Settings → Intimacy → Vocal Intensity**. Choose **Soft** to keep the original voices, **Normal** for occasional extra reactions, or **Wild** to hear them earlier and more often. Normal is the default.\n- Scenes use the game’s own voice banks. If a new sound fails to play, the regular voice takes over. Lip sync and cooldowns follow actual playback.\n\nThis update adds only the vocal changes to v0.7.67. Thanks to [Kino141](https://github.com/fxceless/VISF/pull/40) for the original contribution.\n\n*Full history: [PATCH-NOTES.md](https://github.com/fxceless/bbc-mods/blob/main/PATCH-NOTES.md)*\n"
-      }
+      },
+      "available": false
     },
     {
       "version": "0.7.69",
@@ -100,7 +101,8 @@
       "keep_on_update": [],
       "changelog": {
         "en": "## BBC Mods v0.7.69 + BBC Mod Manager v0.3.69\n\nClose the game and open BBC Mod Manager. If auto-update is off, select **Update Mods**. Check that mod support shows **v0.7.69**.\n\n### Body Studio v1.5.2\n\nBody Studio now uses smaller clothing lists for its wardrobe sliders. This reduces script memory use and may prevent a crash shortly after loading a save with a customized character.\n\n**Keep your presets, outfits and grooming files.** No reset or reinstall is needed. The update keeps worn clothing first when choosing which items make a slider visible.\n\nIf the crash returns or a slider disappears, please include your launcher version, `vi-body.log`, `bbc-mods.log` and the latest game crash repo"
-      }
+      },
+      "available": false
     },
     {
       "version": "0.7.67",
@@ -134,7 +136,8 @@
       "keep_on_update": [],
       "changelog": {
         "en": "## BBC Mods v0.7.67 + BBC Mod Manager v0.3.67\n\nClose the game and open BBC Mod Manager. If auto-update is off, select **Update Mods**. Check that mod support shows **v0.7.67**.\n\n### Movable cameras and scene controls\n\n- Look around and zoom in both POV cameras, including the SFM first-person pack, and in Cinematic Close-Up. Tap **LB + RB** or **F6** to cycle views. Release the bumpers and use the **right stick** and **LT / RT**, or use the mouse and scroll wheel.\n- Switch positions faster. Your chosen speed carries across positions and packs until the scene ends. New VISF notifications replace the previous one.\n- **Free Scene Movement** under **Pause → Mod Settings → Intimacy** lets you move"
-      }
+      },
+      "available": false
     },
     {
       "version": "0.7.66",
@@ -168,7 +171,8 @@
       "keep_on_update": [],
       "changelog": {
         "en": "## BBC Mods v0.7.66 + BBC Mod Manager v0.3.66\n\nClose the game and open BBC Mod Manager. If auto-update is off, select **Update Mods**. Check that mod support shows **v0.7.66**.\n\n### Tempesta front trunk crash\n\n- Fixed a crash that could occur when closing the Tempesta’s front trunk with a partner nearby. Thanks to [MrManinBlack1337](https://github.com/fxceless/bbc-mods/issues/81) for the report and logs.\n- If a low or moving hood or trunk lid leaves too little room for a vehicle prompt, VISF skips that check. The prompt can return as soon as the panel is in a usable position. You can leave **Jason & Lucia Prompts** on.\n\n*Full history: [PATCH-NOTES.md](https://github.com/fxceless/bbc-mods/blo"
-      }
+      },
+      "available": false
     },
     {
       "version": "0.7.65",
@@ -202,7 +206,8 @@
       "keep_on_update": [],
       "changelog": {
         "en": "## BBC Mods v0.7.65 + BBC Mod Manager v0.3.65\n\nClose the game and open BBC Mod Manager. If auto-update is off, select **Update Mods**. Check that mod support shows **v0.7.65**.\n\n### Jason & Lucia Prompts\n\n- Open **Pause → Mod Settings → Intimacy** and turn **Jason & Lucia Prompts** off to hide **Spend Time** and partner prompts at furniture, by walls, and inside or near parked vehicles. The setting works when playing as either character.\n- **Send Home** remains available for invited partners. Manual shortcuts and prompts for other contacts still work.\n- The switch starts on and remembers your choice. To hide only apartment furniture prompts, leave this switch on and turn **Apartment Furnitur"
-      }
+      },
+      "available": false
     },
     {
       "version": "0.7.73",
@@ -236,7 +241,8 @@
       "keep_on_update": [],
       "changelog": {
         "en": "## BBC Mods v0.7.73 + BBC Mod Manager v0.3.73\n\n### Body Studio v1.5.3 — OBody outfit and face restoration\n\nThe [reporter of VICBBE #8 confirmed the fix](https://github.com/fxceless/VICBBE/issues/8#issuecomment-7931464778) with BBC Mods v0.7.73 and Body Studio v1.5.3. Mandy’s face stayed intact and her original outfit returned. The same ambient NPC redressed after every toggle cycle at a normal pace, without a **Retry restore** prompt.\n\nOBody waits for assets, cancels incomplete outfit requests and keeps the original pieces and colors until the game confirms the restore twice. Pressing the toggle during **Preparing...** cancels the pending change. If **Retry restore** appears, keep the NPC ne"
-      }
+      },
+      "available": false
     },
     {
       "version": "0.7.79",
@@ -270,7 +276,8 @@
       "keep_on_update": [],
       "changelog": {
         "en": "## BBC Mods v0.7.79 + BBC Mod Manager v0.3.79\n\n### VISF v0.1.34\n\n- Call someone through Fappages, then invite another contact on Pester. Both guests can stay with you.\n- With two compatible guests nearby, choose **Spend Time** or use **Quick Start** (**F8** or **LB + D-pad Up** by default). Choose **Pair**, **Trio**, or **Cancel** on clear, level ground indoors or outside. Beds also work.\n- **Pair** uses two-person animations. **Trio** cycles only through three-person animations that match the group.\n- Seven packs add 20 positions, bringing the total to 162 across 22 packs. The new packs cover foot play, two-woman scenes, and three trio combinations.\n\nMod Manager now checks that all 22 pack "
-      }
+      },
+      "available": false
     },
     {
       "version": "0.7.80",
@@ -304,7 +311,8 @@
       "keep_on_update": [],
       "changelog": {
         "en": "## BBC Mods v0.7.80 + BBC Mod Manager v0.3.80\n\n### VISF v0.1.35\n\n- **Strangers** can now find the phone archive from the launch command, `LARP_GAME_DIR`, or the launcher's `game-dir.txt` and `launcher-config.json`. This fixes the case where the switch turned itself off because VISF couldn't find the game folder.\n- **Physics strength** now has two sliders under **Pause → Mod Settings → Intimacy**. Adjust breast and butt movement independently from 0% to 200% in 5% steps. Your existing on and off settings carry over as 100% and 0%.\n- **Wall positions** now use automatic alignment for Wall Seduction. Wall Pinned & Lifted and Wall Pressed From Behind limit added movement to 45% and respect lower"
-      }
+      },
+      "available": false
     },
     {
       "version": "0.7.84",
@@ -360,7 +368,8 @@
           "version": "0.20.0",
           "plugins": "{root}/mods/BBCVIHook/vice/"
         }
-      ]
+      ],
+      "available": false
     },
     {
       "version": "0.7.86",
@@ -416,7 +425,8 @@
           "version": "0.20.0",
           "plugins": "{root}/mods/BBCVIHook/vice/"
         }
-      ]
+      ],
+      "available": false
     }
   ]
 }

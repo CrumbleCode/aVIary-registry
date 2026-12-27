@@ -216,6 +216,33 @@
       "changelog": {
         "en": "## What's Changed\n\n**No log files with logging off.** With **Write a log while playing** off (the default, `log = off`), truekeys no longer leaves `truekeys.log` or `truekeys-bindings-dump.tsv` in the game's folder. Before, only the per-run log followed the setting. A `truekeys.log` left from an earlier run is deleted when the game starts. With logging on, all of them are written as before, and switching it on while the game runs works too.\n\n`truekeys-status.txt` is still always there: one small file saying whether truekeys read `truekeys.ini` with problems (the app checks it after a save). If truekeys can't start at all (for example PengVIn's own keyboard mode is on), it still writes `truek"
       }
+    },
+    {
+      "version": "0.6.3",
+      "released": "2026-12-26",
+      "asset": {
+        "url": "https://github.com/FiveNine/truekeys/releases/download/v0.6.3/truekeys-0.6.3-windows.zip",
+        "sha256": "7d193a4c5c50d28e95fd7021c3f2a6748bc53d5e75e3dbec93273deaa73d46a3",
+        "size": 3850346
+      },
+      "builds": {
+        "darner": "untested",
+        "larpcity": "untested",
+        "victory": "untested",
+        "vodka": "untested"
+      },
+      "install": [],
+      "keep_on_update": [],
+      "installer": {
+        "file": "truekeys-0.6.3/truekeys.exe",
+        "uninstall_help": {
+          "en": "In the installer, press Uninstall.",
+          "nl": "Druk in de installer op Uninstall."
+        }
+      },
+      "changelog": {
+        "en": "## What's Changed\r\n\r\n**Fixes**\r\n- VODKA started by another launcher (Americas Launcher for example): truekeys now finds the `bindings.ini` VODKA really uses and switches VODKA's own keyboard mode off there. This is the \"E and the mouse buttons do nothing\" problem. truekeys may ask for one restart the first time. (#299)\r\n- Bins, trunks and drops: left click at a bin, or holding R to unload or drop, no longer adds a punch or a kick. (#214)\r\n- Knife: left click swings, aim and click throws. Molotovs, grenades and sticky bombs use the game's normal throw. (#204, #295)\r\n- Break In prompts: one left click opens the door. (#282)\r\n- Nitrous on B and the horn on G no longer get mixed up. (#281)\r\n- Co"
+      }
     }
   ]
 }

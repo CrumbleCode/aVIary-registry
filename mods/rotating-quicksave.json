@@ -128,6 +128,39 @@
       "changelog": {
         "en": "**F6 quicksave and optional timed autosave for VODKA, with a rotating save history.**\n\n- Five slots by default, configurable from 1 to 15.\n- Automatically chooses unused slots and remembers the pool across sessions.\n- Fills the highest empty slot first, then replaces the oldest save in the pool.\n- Numbered save labels and optional custom names.\n- Manual overwrites of rotating saves stay in the history.\n- Existing manual saves protected by default; optional takeover uses the oldest existing saves.\n- Autosave countdown pauses during missions, pause menus and loading.\n- Custom confirmation sound.\n\n### Install\n\nClose the game and back up your active `data/7952987A` folder, including saves and st"
       }
+    },
+    {
+      "version": "0.1.11",
+      "released": "2026-12-26",
+      "asset": {
+        "url": "https://github.com/JiggsNephron/rotating-quicksave/releases/download/v0.1.11/rotating-quicksave-v0.1.11-win64.zip",
+        "sha256": "d2a9a9583cdf656ef96aad88dcd9d001039b609a787f0041c0464cdbcf472a3e",
+        "size": 3229388
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "quicksave_ring.dll",
+          "to": "{mods}/"
+        },
+        {
+          "from": "quicksave_ring.ini",
+          "to": "{mods}/"
+        },
+        {
+          "from": "quicksave_ring.wav",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [
+        "{mods}/quicksave_ring.ini"
+      ],
+      "changelog": {
+        "en": "### Changes in v0.1.11\n\n- Added compatibility for **LarpMoreBetter (LMB) Native**, targeting **0.9.0 and later**. Numbered labels and F6 rotation were tested in-game on **0.9.1**. Other versions require a matching native executable layout.\n- Fixed startup on LMB Native where the mod found the saves but never enabled labels, quicksave or autosave.\n- The log now shows when Quicksave is waiting for a supported game image.\n\n**LMB Native setup** — Use the `mods` folder beside `larp.exe` and leave `save_directory = auto`. If moving from another launcher, see [moving saves](https://github.com/JiggsNephron/rotating-quicksave/blob/v0.1.11/CONFIGURATION.md#moving-saves).\n\n---\n\n**F6 quicksave and optio"
+      }
     }
   ]
 }

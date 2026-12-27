@@ -106,6 +106,31 @@
       "changelog": {
         "en": "﻿## What's New in v1.2.0\n\n### Zero-Lag Streaming Sync (Kills PyInstaller + 50x Process Spawns)\n- **One-Folder yt-dlp_win.zip (\tools\\yt-dlp\\):** Install-Local-Radio.cmd now downloads and extracts the official one-folder yt-dlp_win.zip once instead of using the single-file PyInstaller .exe — **zero %TEMP%\\_MEI unpacking, zero orphaned temp folders, zero Windows Defender re-scan spikes** on every track, and ~3× faster startup. (Automatically upgrades legacy \tools\\yt-dlp.exe installs when you re-run [1] Install / Update.)\n- **Batched URL Resolution + Native C++ WinHTTP Downloads:** Instead of spawning yt-dlp 50 times for a 50-track playlist, local_radio.asi resolves signed direct HTTPS audio str"
       }
+    },
+    {
+      "version": "1.2.1",
+      "released": "2026-12-27",
+      "asset": {
+        "url": "https://github.com/hech765/GTA6-Local-Radio-Mod/releases/download/v1.2.1/GTA6-Local-Radio.zip",
+        "sha256": "67ca4e0793b0390e3fd0edac1c688ea73cad2673ade64f46a71e7505f9917255",
+        "size": 1272101
+      },
+      "builds": {
+        "larp-more-better": "untested",
+        "larpcity": "untested",
+        "victory": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "local_radio.asi",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "﻿## What's Fixed in v1.2.1 (Hotfix)\n\n- **Fixed rapid silent skipping on streamed Spotify / YouTube .m4a tracks:** Direct HTTPS M4A streams from YouTube (itag 140) are DASH fragmented MP4s (\ftypdash / moof+mdat with empty stsz). Windows Media Foundation opens them and immediately reports end-of-stream (\u0000 frames), causing the radio wheel to cycle rapidly through tracks with no sound while the character still dances in the car.\n- **Built-in lossless C++ M4A defragmenter:** local_radio.asi now losslessly remuxes \ftypdash downloads into standard seekable .m4a files in ~10 ms (zero \ffmpeg, zero transcoding) — AND **automatically self-heals any already-downloaded .m4a files in your stream_cache/** "
+      }
     }
   ]
 }

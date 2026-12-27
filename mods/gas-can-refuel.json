@@ -103,6 +103,29 @@
       "changelog": {
         "en": "## v0.1\r\n- Initial public release.\r\n- Real-time liter-based refueling from Jerry Can to vehicle tank.\r\n- Automatic fuel cap detection.\r\n- Electric vehicle filtering.\r\n- Input protection during active refueling."
       }
+    },
+    {
+      "version": "0.1.3",
+      "released": "2026-12-27",
+      "asset": {
+        "url": "https://github.com/marksam95/VI-Gas-Can-Refuel/releases/download/0.1.3/VI_GasCanRefuel_v0.1.3.zip",
+        "sha256": "2b0f6d54e2b07b0357285d654e6e13d7dc840d588368b9ff7182013e32635732",
+        "size": 183453
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "GasCanRefuel.asi",
+          "to": "{exe}/plugins/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "## v0.1.3\r\n\r\n### Added\r\n- **In-Game VISE Menu Integration (`vise-menu.asi`)**: Added a dedicated **GasCan Refuel** submenu under *Extensions & Custom Menus* to adjust all mod settings live in-game (Jerry Can capacity, pour rate, UI refresh interval, detection/interaction radii, player input lock, alternate key, hold-to-refuel mode, and hold duration).\r\n- **Multi-Language Support (`Language = auto`)**: Added built-in localization embedded at compile time (`src/lang/*.ini`) with automatic Windows UI language detection (`auto`) and live language switching for both 3D world prompts and the VISE Menu.\r\n\r\n### Changed\r\n- **Bidirectional Config Sync**: Saving changes in the VISE Menu immediately wri"
+      }
     }
   ]
 }

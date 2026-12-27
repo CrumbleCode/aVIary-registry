@@ -69,6 +69,38 @@
       "changelog": {
         "en": "**Built on and for Vodka.** Smoke and dust that behave like the real thing, based on Volumetric Drift Smoke 2.3 by robin00795, with new lighting, ground and weather effects, and a full settings menu in English.\r\n\r\n**What this mod adds**\r\n- Light that shines into the smoke: sun, sky, headlights, flashlights and neon underglow, each in its own color\r\n- Real shadows from the smoke on the road, walls and cars\r\n- Smoke from the tires that really skid, front or rear, once they are hot\r\n- Up to 16 other cars that smoke too, and bikes, trucks and trailers\r\n- Dust from dirt, sand and gravel in the…"
       }
+    },
+    {
+      "version": "4.1.7",
+      "released": "2026-12-27",
+      "asset": {
+        "url": "https://github.com/itdoesntmatterwhoiam/fluid-smoke-dynamics/releases/download/v4.1.7/Fluid_Smoke_Dynamics_4.1.7_files_only.zip",
+        "sha256": "48df88e03752845769e2003a3f2542e1ddefd9377c70b40da4c539533e5367e5",
+        "size": 1191252
+      },
+      "builds": {
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "Fluid Smoke Dynamics.asi",
+          "to": "{exe}/plugins/"
+        },
+        {
+          "from": "Fluid Smoke Dynamics Menu.asi",
+          "to": "{exe}/plugins/"
+        },
+        {
+          "from": "Fluid Smoke Dynamics.ini",
+          "to": "{exe}/plugins/"
+        }
+      ],
+      "keep_on_update": [
+        "{exe}/plugins/Fluid Smoke Dynamics.ini"
+      ],
+      "changelog": {
+        "en": "**Hotfix for 4.1.6.** If you have 4.1.6, please update.\r\n\r\n**Fixed**\r\n- Smoke could multiply by itself next to walls until it filled the place as a solid block. The mod mixed up two numbers it knows about a wall, so smoke that touched one got impossible speeds. It now uses the real direction of the wall.\r\n\r\nNothing else changed. Tires make as much smoke as before, and it still piles up at walls, slides along them and fills garages.\r\n\r\n**Black screen in 4.1.6:** part of the screen could turn black after such a smoke block. This fix removes the smoke block, which is the most likely cause. If you still see a black area in 4.1.7, turn the mod off, restart the game and please report it here.\r\n\r\n*"
+      }
     }
   ]
 }

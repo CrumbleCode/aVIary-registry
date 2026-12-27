@@ -90,6 +90,30 @@
       "changelog": {
         "en": "**ANWindonesia v1.2.0 - UI, judul misi, fix typo, dan Jason ↔ Lucia improvement.** Rilis penuh di atas v1.1.2.\n\n## Perubahan utama\n\n- **Baku UI diterapkan:** **3.596 baris UI murni** dari 3.603 usulan. Tujuh baris yang sudah memiliki koreksi manual dipertahankan apa adanya. Perubahan manual UI lain seperti `Loot`, `Tenangkan`, `WAiNK IT`, `Damage`, dan judul main mission tidak diubah.\n- **Baku Social Media selektif:** **423 baris** diterapkan untuk **Berita/artikel** (256) dan **Iklan sponsor** (167). Lima baris iklan dikecualikan agar nada iklannya tetap santai. Postingan, komentar, forum, akun/handle, dan kategori non-formal lain (**15.454 baris**) tidak diubah.\n- **Judul main mission fina"
       }
+    },
+    {
+      "version": "1.2.1",
+      "released": "2026-12-26",
+      "asset": {
+        "url": "https://github.com/attala28/ANWindonesia/releases/download/v1.2.1/ANWindonesia_v1.2.1-VODKA.zip",
+        "sha256": "4fca835651b82de42253b6466e2e8b79d335298ac6325bd16c586bb253d2cc28",
+        "size": 11808853
+      },
+      "builds": {},
+      "install": [
+        {
+          "from": "ANWindonesia_v1.2.1.dll",
+          "to": "{mods}/"
+        },
+        {
+          "from": "ANWindonesia/**",
+          "to": "{mods}/ANWindonesia/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "New small open-source loader with the dictionary in a file of its own. The translation itself is the same as in 1.2.0."
+      }
     }
   ]
 }

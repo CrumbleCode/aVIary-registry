@@ -88,6 +88,34 @@
       "changelog": {
         "en": "# KeepMyHUD 1.0.1\r\n\r\nKeep GTA VI's original HUD visible with independent settings for health, stamina, focus, bank balance and cash. This release adds SDK compatibility and a keyboard/controller settings menu that no longer depends on a specific runner's mouse backend.\r\n\r\n### Added\r\n\r\n- Support for ViceHook 0.9.1.\r\n- Keyboard and controller navigation for the settings menu.\r\n- Automatic navigation fallback when mouse capture is unavailable.\r\n- Visual highlighting of the selected menu item.\r\n\r\n### Improved\r\n\r\n- Runner-independent settings menu architecture.\r\n- More flexible ViceHook SDK compatibility checks.\r\n- Improved input handling and input release when closing the menu.\r\n- Better resilie"
       }
+    },
+    {
+      "version": "1.1.0",
+      "released": "2026-12-26",
+      "asset": {
+        "url": "https://github.com/neocromicon/KeepMyHUD/releases/download/v1.1.0/KeepMyHUD-1.1.0-windows-x64.zip",
+        "sha256": "ab547c8b71895f52220a289249a7f9bd7c99ad4caf642fdbb5022ab5e2dff034",
+        "size": 215540
+      },
+      "builds": {
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "KeepMyHUD.dll",
+          "to": "{mods}/"
+        },
+        {
+          "from": "KeepMyHUD.ini",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [
+        "{mods}/KeepMyHUD.ini"
+      ],
+      "changelog": {
+        "en": "# KeepMyHUD 1.1.0\n\nKeep GTA VI's original health, stamina, focus, bank balance and cash indicators visible. Configure each independently. This release improves ViceHook compatibility and lets keyboard and controller menus share input priority.\n\n### Added\n\n- Runtime feature checks with `getHookFeature` when available. Older providers still use export checks.\n- Support for ViceHook input ownership. When another registered menu takes priority, KeepMyHUD closes its settings and clears pending actions.\n\n### Improved\n\n- Ready messages work without a separate overlay window and show the available shortcuts using your current bindings.\n- SDK versions and build strings are logged for diagnostics. A n"
+      }
     }
   ]
 }

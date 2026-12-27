@@ -175,6 +175,35 @@
       "changelog": {
         "en": "# Kerosene Multiplayer 1.1.0 — co-op for America\r\n\r\n> ## ⚠️ Not tested in game yet\r\n>\r\n> This build **has not been played**. The code compiles, the unit tests pass and\r\n> the addon interface was loaded outside the game with Kerosene's own header,\r\n> but nobody has opened the pages under Addons with this `Multi.asi` yet, nor\r\n> seen the weapon, bullet and damage sync on screen. Expect tuning and please\r\n> report what breaks: this is a test 1.1.0, not a validated build.\r\n\r\nFree roam co-op for **America** on VIctory and Kerosene: players in one lobby\r\nsee each other, follow each other, get into cars together, and the host hands\r\nits clock, weather, wanted level and its own street (pedestrians a"
       }
+    },
+    {
+      "version": "1.5.0",
+      "released": "2026-12-26",
+      "asset": {
+        "url": "https://github.com/Satanas1275/Kerosene-multiplayer/releases/download/1.5.0/kerosene-multiplayer-1.5.0.zip",
+        "sha256": "2ed52232795e1135b69ec5ccfa7ae2c74af70825cf972b7999a135122bd767b7",
+        "size": 1763395
+      },
+      "builds": {
+        "victory": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "Multi.asi",
+          "to": "{mods}/"
+        },
+        {
+          "from": "Multi/**",
+          "to": "{mods}/Multi/"
+        }
+      ],
+      "keep_on_update": [
+        "{mods}/Multi/settings.ini"
+      ],
+      "changelog": {
+        "en": "**Update everyone in the lobby and create a new managed room.** Choose Legacy lobby only when playing with older clients.\r\n\r\n## Private sessions and host controls\r\n\r\n- In managed rooms, the node identifies the host. Multi accepts world and street updates only from that host. When the host disconnects, the node selects a successor from the remaining members.\r\n- In legacy rooms, the creator ignores remote world updates. Joining clients follow one member who was present when they joined. Legacy nodes cannot verify the host's identity.\r\n- Find the private code in the Multiplayer menu. Multi keeps it off the gameplay HUD, out of the game's connection and settings logs and out of status.ini. Keep "
+      }
     }
   ]
 }

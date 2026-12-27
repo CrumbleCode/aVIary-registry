@@ -224,6 +224,37 @@
       "changelog": {
         "en": "The line no longer snaps at once, and you can now see it coming.\r\n\r\nWhat's new\r\n- Fixed: one short, strong pull could snap the fishing line. Now it only snaps when you keep reeling for about 1.5 seconds above the limit, and letting go helps right away. Leading the fish with the rod never counts.\r\n- New: a line tension bar while your lure is in the water. Green = fine, yellow = careful, red = let go.\r\n- Works with the stick, \"hold to reel\", keyboard and mouse.\r\n- Salt Fish and Candy Fish now have their right names.\r\n- The installer finds more runners (Vodka Continued, Tequila, runners with a \"bin\" folder).\r\n\r\nDid you set LINE_SNAP = \"off\" because of this bug? The new file sets it back to \"nor"
       }
+    },
+    {
+      "version": "1.6.2",
+      "released": "2026-12-26",
+      "asset": {
+        "url": "https://github.com/Patasnijak/fish-basket/releases/download/v1.6.2/FishBasket-1.6.2.zip",
+        "sha256": "cb5a401970d08d8b5fc69c485a90e779f9c4fe1b3918452267e34f8ffe9e2628",
+        "size": 295304
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "FishBasket/Patasnijak_FishBasket.luau",
+          "to": "{exe}/scripts/"
+        },
+        {
+          "from": "FishBasket/Patasnijak_FishBasket_*.png",
+          "to": "{exe}/scripts/"
+        },
+        {
+          "from": "FishBasket/plugins/Patasnijak_FishScale.asi",
+          "to": "{exe}/plugins/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "You choose how you dive: with or without the rope on your harpoon.\r\n\r\nWhat's new\r\n- Each time you put on the diving gear, two buttons ask: Cross / A (keyboard Y) = with rope, Circle / B (N) = without. Without the rope you swim to the fish and take it yourself. The spear comes back with it.\r\n- Focus mode (L3 + R3) also marks the fish your spear is stuck in, with name and distance. Spears that missed now show up to 150 m away.\r\n- Fixed: a hit in the middle of a school was sometimes taken for a miss, so there was no rope.\r\n- Fixed: buttons and marks stayed on the screen in the pause menu.\r\n\r\nInstall or update: close the game, unpack the zip and run Install-Patasnijak.cmd → 1. Your basket and yo"
+      }
     }
   ]
 }

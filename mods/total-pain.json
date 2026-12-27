@@ -88,6 +88,32 @@
       "changelog": {
         "en": "![Total Pain R61 Beta by Reality Overlay](https://github.com/realityoverlaystudio/GTA-VI-Total-Pain-MOD/raw/main/media/total-pain-wide.webp)\r\n\r\n**R61 Beta · Dec 25 · VIctory Suspect Update · Expect some jank.**\r\n\r\n**Already playing?** Close the game and open Setup. Choose **Update available** if offered, or download the latest **Total-Pain-R61-Setup.exe** from GitHub. Select the same folder and click **Update** to keep your settings.\r\n\r\n## New in this build\r\n\r\n- VIctory Suspect (NVIDIA only) now works with Total Pain. Select the main VIctorySuspect folder in Setup. Each runner version has its own folder, so run Setup again after a Suspect update.\r\n- Setup now accepts a blank Game Folder in A"
       }
+    },
+    {
+      "version": "r61-beta.20261227.1",
+      "released": "2026-12-26",
+      "asset": {
+        "url": "https://github.com/realityoverlaystudio/GTA-VI-Total-Pain-MOD/releases/download/r61-beta.20261227.1/Total-Pain-R61-Setup.exe",
+        "sha256": "e16dbbd2431e9638d77b1bf7eb9c235af891b648564ee983c5b18325eaa8a800",
+        "size": 99678208
+      },
+      "builds": {
+        "larp-more-better": "untested",
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [],
+      "keep_on_update": [],
+      "installer": {
+        "file": "Total-Pain-R61-Setup.exe",
+        "uninstall_help": {
+          "en": "In the installer, press Uninstall.",
+          "nl": "Druk in de installer op Uninstall."
+        }
+      },
+      "changelog": {
+        "en": "**Tequila 0.7.1 classic now works with Total Pain.** Setup can recognize compatible Windows x64 runners outside its built-in list. Seeing **Other runner** means Setup found a candidate. The runner still needs to load native mods.\r\n\r\n- Fixed a startup failure where Setup accepted Tequila but Total Pain never loaded.\r\n- Added detection for Vodka Continued, including folders that also contain an older vodka.exe.\r\n- The ViceHook fix is included. Gameplay and controls are unchanged.\r\n\r\n### Install or update\r\nClose the game. Download **Total-Pain-R61-Setup.exe**, select the folder for the runner you play through and click **Install** or **Update**. Updates keep your settings. On Vodka 0.9.2, enabl"
+      }
     }
   ]
 }

@@ -172,6 +172,28 @@
       "changelog": {
         "en": "Update the Android companion and relay with phone sound effects, standby previews, landscape viewing and checks that keep controls on the displayed screen. The VISE menu adapters are specific to PengVIn."
       }
+    },
+    {
+      "version": "0.7.0",
+      "released": "2026-12-26",
+      "asset": {
+        "url": "https://github.com/iggut/gta6-ifruit-companion/releases/download/v0.7.0/ifruit-companion-vodka-vise.zip",
+        "sha256": "54bf75925577aa612ce10660551ac7dcbb242b03bc5a5824f870b0f1c38bf84a",
+        "size": 4662289
+      },
+      "builds": {
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "plugins/ifruit-companion.asi",
+          "to": "{exe}/plugins/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "Update the bundled Android app and relay to 0.7.0. Android keeps message chimes audible during call transitions on supported hosts. The new text entry and mod menu controls require PengVIn."
+      }
     }
   ]
 }

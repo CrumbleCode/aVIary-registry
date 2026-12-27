@@ -242,6 +242,29 @@
       "changelog": {
         "en": "## Local-Interactive 5.1.1\n\n**A small update: sort places by distance, better photos and more descriptions.**\n\n![Vehicles sorted by distance](https://raw.githubusercontent.com/Kindeeer/Local-Interactive/v5.1.1/assets/gallery-21-sort.png)\n\n- **Sort places by name or by distance**: open a line of the checklist (collectibles, vehicles, weapons, robberies, races and more) and choose the order of its places. With *Distance* the nearest one is first, and every row says how far it is. Thank you for the idea in the issues!\n- **New photos** for ten places, animals and vehicles, most of them in place of ones that were wrong or hard to read. They are inside the mod, so there is no new photo pack to dow"
       }
+    },
+    {
+      "version": "5.2.0",
+      "released": "2026-12-26",
+      "asset": {
+        "url": "https://github.com/Kindeeer/Local-Interactive/releases/download/v5.2.0/local-interactive-5.2.0.zip",
+        "sha256": "942c975c039da6113ea3f35fc42b0dd0af021bb68ed60631ad9b8ffef6532b03",
+        "size": 24763239
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "mods/**",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "# ⚠️ NOT TESTED IN THE GAME YET\n\n**Because of technical problems on my PC I could not test 5.2.0 in the game itself.** The automatic tests of the mod passed, but Route and Tour have not been tried in real play. If something does not work, please tell me in the [issues](https://github.com/Kindeeer/Local-Interactive/issues), any feedback is welcome!\n\nIf you want the version that was tested in the game, stay on [5.1.1](https://github.com/Kindeeer/Local-Interactive/releases/tag/v5.1.1).\n\n## Local-Interactive 5.2.0\n\n**Route and Tour: the GPS now goes from one missing thing to the next by itself.**\n\n![A route through what is still missing](https://raw.githubusercontent.com/Kindeeer/Local-Interacti"
+      }
     }
   ]
 }

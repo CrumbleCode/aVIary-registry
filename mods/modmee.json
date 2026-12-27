@@ -666,6 +666,34 @@
       "changelog": {
         "en": "## Saved characters of yourself keep their clothes\n\n**Download [ModmeeCharacterEditor-0.43.1-Universal.zip](https://github.com/Modmee/modmee-character-editor/releases/download/v0.43.1/ModmeeCharacterEditor-0.43.1-Universal.zip). That is the mod, and all you need.** The other file on this page, `Optional-Modmee-character-tools-0.43.1.zip`, is an extra for importing whole characters. It does not contain the mod.\n\n0.43.1 is a small release: three fixes on top of 0.43.0, and no new switches. **We did not try its finished programs in the game before the release.** The same fixes were out first as the experimental [0.43.1-rc.1](https://github.com/Modmee/modmee-character-editor/releases/tag/v0.43.1"
       }
+    },
+    {
+      "version": "0.43.3",
+      "released": "2026-12-27",
+      "asset": {
+        "url": "https://github.com/Modmee/modmee-character-editor/releases/download/v0.43.3/ModmeeCharacterEditor-0.43.3-Universal.zip",
+        "sha256": "df6f157a98a9288d5cb4d1c66317fca3180226c3ce43892f02768a58900f76c0",
+        "size": 5833063
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "payload/editor/plugins/**",
+          "to": "{exe}/plugins/"
+        },
+        {
+          "from": "payload/editor/plugins/modmee_core/modmee_garment.exe",
+          "to": "{exe}/plugins/modmee_core/",
+          "program": true
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "## Mix saved looks and frame portraits\n\n[Download the Universal ZIP](https://github.com/Modmee/modmee-character-editor/releases/download/v0.43.3/ModmeeCharacterEditor-0.43.3-Universal.zip) for Windows x64 story mode. Back up your saves and keep a separate copy of the look you start with.\n\n**Online GTAFits failed to load the first listing during candidate testing.** A separate request returned HTTP 403. The editor does not use your browser login. New reviews need a working feed. Use **F5 → Clothes → Outfits** for saved clothes, or **GTAFits offline** for reviews already on disk. A star by itself is only a bookmark.\n\n### What’s new in F5\n\n- **Character → Mix saved looks.** Combine face, hair, "
+      }
     }
   ]
 }

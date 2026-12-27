@@ -170,6 +170,26 @@
       "changelog": {
         "en": "**Living on your boat**\n\n- Sleep on the Rhode, Torlan, Sea Enchantress, Dibnah, Yakuruna and Shasa. You wake up rested, and you can use your phone in bed.\n- Jason and Lucia can share the bed on the Rhode and the Torlan.\n- Loadout: get your guns from your own boat, at the game's own Loadout prompt. Works on 20 boats.\n- Stash bags: stow and take bags on the same 20 boats, at the game's own Storage prompt.\n- Room for ten bags on the Marquis, Nepa, Torlan, Sea Enchantress, Dibnah, Yakuruna and Shasa. The other boats hold four.\n- Bags stay in the boat when it's put away, when you load a save and when you restart the game.\n- A boat with bags in it gets the game's own bag badge on the map.\n- Take y"
       }
+    },
+    {
+      "version": "2.0.1",
+      "released": "2026-12-26",
+      "asset": {
+        "url": "https://github.com/sjackp/brians-boatworks-marina/releases/download/v2.0.1/Brians-Boatworks-and-Marina-v2.0.1.zip",
+        "sha256": "25de51058a4d7aa78da2900e27ec87d22965c39dc95a7c11a62b922228cebe5d",
+        "size": 937663
+      },
+      "builds": {},
+      "install": [
+        {
+          "from": "mods/**",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "**Fixes**\n\n- Fixed Marina not loading when VISE or another mod starts before it.\n- Fixed the phone app and boat shop missing when Marina starts later than usual.\n\n**Updating**\n\n- Close the game and replace both `BriansMarina.dll` and the `BriansMarina` folder. Your boats stay.\n"
+      }
     }
   ]
 }
