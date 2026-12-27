@@ -451,6 +451,38 @@
       "changelog": {
         "en": "### Highlights\r\n\r\n- Fixed bought styles and NPC clothing that got lost or came back wrong after sleeping, loading or shopping\r\n- Fixed hairstyles with strands in the face or floating at the temples\r\n- Fixed masks, hats and glasses that came back after they were taken off\r\n- The tattoo studio ties back Jason's or Lucia's own hairstyle\r\n- The mod starts on Larp More Better 0.9, Anachronic and other runners based on Hustler\r\n- On Larp More Better 0.9 update VISE to 1.1.0 as well (the Setup does it): it brings the pause menu row\r\n  \"ExtendedShops\" back\r\n- Needs VISE 0.9.8 or newer\r\n\r\nRestart needed: yes\r\n\r\n### Barber and Tattoo Studio\r\n\r\n- <details><summary>The tattoo studio ties back Jason's or"
       }
+    },
+    {
+      "version": "1.3.4",
+      "released": "2026-12-27",
+      "asset": {
+        "url": "https://github.com/iMex6K/ExtendedShops/releases/download/v1.3.4/ExtendedShops-1.3.4.zip",
+        "sha256": "4b41f1b96f8d7eb04132e4158f0318c85a897e5f5390ca669e3ea8de1ddcf240",
+        "size": 20918396
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "ExtendedShops-1.3.4/bin/plugins/**",
+          "to": "{exe}/plugins/"
+        },
+        {
+          "from": "ExtendedShops-1.3.4/bin/plugins/ExtendedShops/converter/esconvert.exe",
+          "to": "{exe}/plugins/ExtendedShops/converter/",
+          "program": true
+        },
+        {
+          "from": "ExtendedShops-1.3.4/bin/scripts/**",
+          "to": "{exe}/scripts/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "### Highlights\r\n\r\n- Fixed bent knees and standing on tiptoe while playing as another character\r\n\r\nRestart needed: yes\r\n\r\n### Bug Fixes\r\n\r\n- **Play as**\r\n  - <details><summary>Fixed bent knees and standing on tiptoe while playing as another character</summary>\r\n    <sub><i>The height of the character was not applied after some game starts. Taller characters then stood too low\r\n    and bent their knees, smaller ones stood on tiptoe.</i></sub>\r\n    </details>\r\n\n<!-- virustotal -->\n### VirusTotal\n\n| File | Engines reporting it | |\n|---|---|---|\n| `ExtendedShops-1.3.4.zip` | 1 / 68 | [report](https://www.virustotal.com/gui/file/4b41f1b96f8d7eb04132e4158f0318c85a897e5f5390ca669e3ea8de1ddcf240) |\n|"
+      }
     }
   ]
 }

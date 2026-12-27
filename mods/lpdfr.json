@@ -197,6 +197,29 @@
       "changelog": {
         "en": "## LPDFR 0.9.8\n\n### The laptop in your patrol car works\n- Park and press **I** (**LT + B** on a controller) and the camera goes to the **MDT** in your car. Search names and plates, and look at your call, BOLOs, units, custody, court cases and your shift.\n- It works with the mouse, the keyboard or a controller. Aim or fire and it's out of your way at once.\n\n### Plate reader\n- It comes on with the radar (**J**) and reads the plates around you. A stolen car or a wanted owner gets a tone, a red marker and a word from dispatch.\n\n### Add your own charges\n- Open **Charges** in a suspect's menu and pick up to 8 out of 53.\n- In career mode a judge wants something behind them: made-up ones are thrown "
       }
+    },
+    {
+      "version": "0.9.9",
+      "released": "2026-12-27",
+      "asset": {
+        "url": "https://github.com/LPDFRMOD/LPDFR/releases/download/v0.9.9/LPDFR-0.9.9.zip",
+        "sha256": "c85ea889f4e8570f5ab91d7df65acc2a2773046719e23766d87e7f4cba92a70e",
+        "size": 2416716
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "LPDFR.asi",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "## LPDFR 0.9.9\n\n### See your officer before the shift\n- **Go on duty** now opens a screen with your officer standing beside the real car. Pick the agency, uniform, face and car, and watch them change.\n- Start at that agency's own station, or right where you are.\n- Your car is parked where there's room for it, away from people and walls.\n- Want the old page back? Set `start_screen = 0` in `lpdfr.ini`.\n\n### Arrests you can see\n- Cuffing someone on their feet or on the ground, uncuffing and pat downs are animated.\n- Get within about 3 m of a runner and **Tackle them** comes up. They go down, and you cuff them right there.\n\n### Undercover cars\n- Eight unmarked cars with hidden lights, in the col"
+      }
     }
   ]
 }
