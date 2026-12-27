@@ -1,0 +1,67 @@
+{
+  "schema": 1,
+  "id": "golden-hour-director",
+  "name": "Golden Hour Director",
+  "author": "nocturnalworship5-glitch",
+  "homepage": "https://github.com/nocturnalworship5-glitch/gta6-golden-hour-director",
+  "license": "MIT",
+  "kind": "mod",
+  "category": [
+    "camera"
+  ],
+  "summary": {
+    "en": "Lighting looks for Leonida, a longer golden hour and a photo mode.",
+    "nl": "Lichtsferen voor Leonida, een langer gouden uur en een fotomodus."
+  },
+  "description": {
+    "en": "Eight looks with matching weather, wet streets without rain, and a free camera with lens and framing options. The longer golden hour is off until you turn it on.",
+    "nl": "Acht sferen met bijpassend weer, natte straten zonder regen, en een vrije camera met lenzen en hulplijnen. Het langere gouden uur staat uit tot je het aanzet."
+  },
+  "how_to_use": {
+    "en": "Ctrl + Shift + P opens the photo mode, Ctrl + Shift + R makes the streets wet, Ctrl + Shift + K turns the longer golden hour on.",
+    "nl": "Ctrl + Shift + P opent de fotomodus, Ctrl + Shift + R maakt de straten nat, Ctrl + Shift + K zet het langere gouden uur aan."
+  },
+  "images": [
+    "https://raw.githubusercontent.com/nocturnalworship5-glitch/gta6-golden-hour-director/main/assets/banner.jpg",
+    "https://raw.githubusercontent.com/nocturnalworship5-glitch/gta6-golden-hour-director/main/assets/gallery/01_before_after.jpg",
+    "https://raw.githubusercontent.com/nocturnalworship5-glitch/gta6-golden-hour-director/main/assets/gallery/02_miami_golden_hour.jpg",
+    "https://raw.githubusercontent.com/nocturnalworship5-glitch/gta6-golden-hour-director/main/assets/gallery/03_neon_wet_night.jpg",
+    "https://raw.githubusercontent.com/nocturnalworship5-glitch/gta6-golden-hour-director/main/assets/gallery/04_vice_pink_dusk.jpg"
+  ],
+  "claims": {
+    "files": [],
+    "hotkeys": []
+  },
+  "requires": [
+    {
+      "id": "vise",
+      "min": "0.9.10"
+    }
+  ],
+  "conflicts": [],
+  "versions": [
+    {
+      "version": "1.0.1",
+      "released": "2026-12-26",
+      "asset": {
+        "url": "https://github.com/nocturnalworship5-glitch/gta6-golden-hour-director/releases/download/v1.0.1/golden_hour_director.luau",
+        "sha256": "917eef7e9f9a58d42728a49f83f9425f91a676b61aa7bddf67375bad51d811f6",
+        "size": 80949
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "golden_hour_director.luau",
+          "to": "{exe}/scripts/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "## Golden Hour & Neon Vice Lighting Director v1.0.1 — Zero-Stutter & DLSS-G Focus-Safe Update\n\n### What's Fixed & Improved\n- **Zero-Glitch Hardware RTGI Default (`smart_pacing = false`)**: Smart Daylight Pacing is now opt-in instead of auto-running on boot, eliminating continuous `CLOCK::SET_CLOCK_TIME` calls that could re-step hardware RTGI & sun shadows on spawn. When enabled (`Ctrl+Shift+K`), clock steps are gently rate-limited to at most once every 2.0 real seconds.\n- **DLSS Frame Generation Focus-Safe Hotkeys (`Ctrl+Shift+...`)**: Replaced all `Alt+...` combos (and Photo Mode fine-adjust `Alt` → `Tab`) with `Ctrl+Shift+...` shortcuts so Windows `WM_SYSKEYDOWN` never bounces window focus or resets DLSS Frame Generation (`2x/3x/4x`).\n- **True Zero-Idle Native Path**: Throttled `bridge:poll()` from every frame to 2 Hz and bypassed all world/clock native calls when idle (**0 native calls/frame when idle**).\n- **Spotless Startup**: Photo composition guides now default to `Off` until cycled (`Ctrl+Shift+G`).\n\n### Updated Quick Hotkeys\n- `Ctrl + Shift + L` — Cycle 8 Looks → Natural Live\n- `Ctrl + Shift + P` — 6-DoF Photo Mode (`Tab` fine move, `Shift` boost, `[`/`]` live sun scrub)\n- `Ctrl + Shift + R` — Toggle Neon Wet Streets Reflections\n- `Ctrl + Shift + K` — Toggle Smart Daylight Pacing (opt-in)\n- `Ctrl + Shift + C` — Freeze / Unfreeze Sun & Clock\n- `Ctrl + Shift + H` — Clean Hide HUD\n- `Ctrl + Shift + G` — Cycle Photo Guides\n- `Ctrl + Shift + 9` — Slow-Motion (`1x → 0.5x → 0.25x → 0.05x`)\n- `Ctrl + Shift + 0` — Full Clean Restore\n\n### Verification\n- Validated with `vise-manage.py validate --strict`: **0 errors, 0 warnings** (`--!strict` Luau, VISE `0.9.10+`, GTA VI `1.0.2.1`).\n"
+      }
+    }
+  ]
+}

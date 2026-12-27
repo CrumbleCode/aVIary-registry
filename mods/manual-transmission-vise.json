@@ -1,0 +1,74 @@
+{
+  "schema": 1,
+  "id": "manual-transmission-vise",
+  "name": "Manual Transmission",
+  "author": "MonolithBI",
+  "homepage": "https://github.com/MonolithBI/Eq-Transmission-control",
+  "license": "GPL-3.0",
+  "kind": "mod",
+  "category": [
+    "vehicles"
+  ],
+  "summary": {
+    "en": "Shift your own gears, with a clutch and a rev counter.",
+    "nl": "Schakel zelf, met een koppeling en een toerenteller."
+  },
+  "description": {
+    "en": "A VISE version of Manual-6 by jackonick. The author calls it early and tested it on VODKA only.",
+    "nl": "Een VISE-versie van Manual-6 van jackonick. De maker noemt de mod nog vroeg en testte hem alleen op VODKA."
+  },
+  "how_to_use": {
+    "en": "= switches manual and automatic, [ and ] shift up and down, hold - for the clutch, 0 hides the gauge.",
+    "nl": "= wisselt tussen handgeschakeld en automaat, [ en ] schakelen op en terug, houd - vast voor de koppeling, 0 verbergt de meter."
+  },
+  "images": [
+    "https://raw.githubusercontent.com/MonolithBI/Eq-Transmission-control/main/media/banner.jpg"
+  ],
+  "claims": {
+    "files": [],
+    "hotkeys": [
+      "=",
+      "[",
+      "]",
+      "-",
+      "0"
+    ]
+  },
+  "requires": [
+    {
+      "id": "vise"
+    }
+  ],
+  "conflicts": [
+    "vice-unleashed",
+    "vice-shift",
+    "vise-manuals"
+  ],
+  "versions": [
+    {
+      "version": "0.1.0",
+      "released": "2026-12-18",
+      "asset": {
+        "url": "https://github.com/MonolithBI/Eq-Transmission-control/releases/download/v0.1.0/ManualTransmission.asi",
+        "sha256": "6e91c903e0f572eddd2d07784ad34ba217e499160820e95ee78029a636305948",
+        "size": 372224
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "ManualTransmission.asi",
+          "to": "{exe}/plugins/"
+        }
+      ],
+      "keep_on_update": [
+        "{exe}/plugins/ManualTransmission.ini"
+      ],
+      "changelog": {
+        "en": "First release of the manual gearbox plugin for GTA VI 1.0.2.1 on (only tested on) VODKA runner, but very probably works with all LARP/CNF based ones. needs VISE.\r\n\r\n## Install\r\n\r\n1. Download `ManualTransmission.asi` and `ManualTransmission.ini` below.\r\n2. Drag both files into VISE's `plugins\\` folder, next to your runner (for VODKA: the folder holding `vodka.exe`).\r\n3. Open `ManualTransmission.ini` and set any options you want (keys, buttons, kmh/mph, ...). Each one is explained there.\r\n4. Start the game, get in a car and press **=** (or **X + B** with `input = gamepad`) to switch to manual.\r\n\r\nNeeds the latest [VISE](https://github.com/letilav0/VISE/releases/latest). For the gauge, set `enable_overlay = true` in `vise.ini`. See the [README](https://github.com/MonolithBI/Eq-Transmission-control#readme) for controls and the known issue with the Steam overlay.\r\n\r\n## Licence\r\n\r\nGPL-3.0-or-later, a port of [Manual-6](https://github.com/jackonick/Manual-6) by jackonick. See [CREDITS.md](https://github.com/MonolithBI/Eq-Transmission-control/blob/main/CREDITS.md).\r\n\r\nThe `.asi` includes [MinHook](https://github.com/TsudaKageyu/minhook): Copyright (C) 2009-2017 Tsuda Kageyu, BSD-2-Clause ([full notice](https://github.com/TsudaKageyu/minhook/blob/master/LICENSE.txt))."
+      }
+    }
+  ]
+}

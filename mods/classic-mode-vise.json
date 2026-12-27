@@ -1,0 +1,64 @@
+{
+  "schema": 1,
+  "id": "classic-mode-vise",
+  "name": "Classic Mode for VISE",
+  "author": "PPDzero-QA",
+  "homepage": "https://github.com/PPDzero-QA/classic-mode-vise",
+  "license": "GPL-3.0",
+  "kind": "mod",
+  "category": [
+    "gameplay"
+  ],
+  "summary": {
+    "en": "Use guns anywhere and steal any car.",
+    "nl": "Gebruik overal wapens en steel elke auto."
+  },
+  "description": {
+    "en": "Guns work in no-weapon areas too and locked cars can be broken into. Story characters stay protected unless you change that. Based on Classic Mode from BBC Mods.",
+    "nl": "Wapens werken ook in gebieden waar dat niet mag en ook auto's op slot kun je openbreken. Personages uit het verhaal blijven beschermd, tenzij je dat aanpast. Gebaseerd op Classic Mode uit BBC Mods."
+  },
+  "how_to_use": {
+    "en": "Works by itself. The settings are in plugins\\classic_mode_vise.ini and change while you play.",
+    "nl": "Werkt vanzelf. De instellingen staan in plugins\\classic_mode_vise.ini en gelden meteen, ook tijdens het spelen."
+  },
+  "images": [],
+  "claims": {
+    "files": [],
+    "hotkeys": []
+  },
+  "requires": [
+    {
+      "id": "vise"
+    }
+  ],
+  "conflicts": [
+    "bbc-mods"
+  ],
+  "versions": [
+    {
+      "version": "1.0.0",
+      "released": "2026-12-26",
+      "asset": {
+        "url": "https://github.com/PPDzero-QA/classic-mode-vise/releases/download/v1.0.0/classic_mode_vise.asi",
+        "sha256": "2f927d7eac4c6945e555ca6d9208bfd283b2407789914a443c56e575ce2b5e10",
+        "size": 259584
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "classic_mode_vise.asi",
+          "to": "{exe}/plugins/"
+        }
+      ],
+      "keep_on_update": [
+        "{exe}/plugins/classic_mode_vise.ini"
+      ],
+      "changelog": {
+        "en": "Initial standalone VISE release ported from fxceless/bbc-mods (mods/classic-mode) for game build 1.0.2.1 (tested on Darner). Copy classic_mode_vise.asi and classic_mode_vise.ini into plugins/."
+      }
+    }
+  ]
+}

@@ -1,0 +1,63 @@
+{
+  "schema": 1,
+  "id": "smart-trunk",
+  "name": "Smart Trunk",
+  "author": "jnsdias",
+  "homepage": "https://github.com/jnsdias/smart-trunk",
+  "license": "MIT",
+  "kind": "mod",
+  "category": [
+    "gameplay"
+  ],
+  "summary": {
+    "en": "Packs the loot in your trunk into as few bags as possible.",
+    "nl": "Stopt de buit in je kofferbak in zo min mogelijk tassen."
+  },
+  "description": {
+    "en": "No extra space and no free items: it only tidies what you have, and only when a bag comes free.",
+    "nl": "Geen extra ruimte en geen gratis spullen: het ruimt alleen op wat je hebt, en alleen als er een tas vrijkomt."
+  },
+  "how_to_use": {
+    "en": "Stand behind the car and press A or Shift.",
+    "nl": "Ga achter de auto staan en druk op A of Shift."
+  },
+  "images": [
+    "https://raw.githubusercontent.com/jnsdias/smart-trunk/main/docs/demo.gif"
+  ],
+  "claims": {
+    "files": [],
+    "hotkeys": []
+  },
+  "requires": [
+    {
+      "id": "vise",
+      "min": "1.0.0"
+    }
+  ],
+  "conflicts": [],
+  "versions": [
+    {
+      "version": "1.1.0",
+      "released": "2026-12-27",
+      "asset": {
+        "url": "https://github.com/jnsdias/smart-trunk/releases/download/v1.1.0/smart_trunk-1.1.0.zip",
+        "sha256": "e31e9a2cb88edb5bd291d03ce2ff5c370db566e0d71190d443bcfea34ae7bead",
+        "size": 18685
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "scripts/smart_trunk.luau",
+          "to": "{exe}/scripts/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "Smart Trunk now also runs on Kerosene.\n\n- **New:** a Kerosene version, with the same features as the VISE one.\n- **Changed:** with the automatic on, your trunks are now also tidied when the game starts, not only when you turn it on or put a bag in. It is still off by default.\n\n### Downloads\nInstall only one of the two, on GTA VI 1.0.2.1. Save your game before using it for the first time.\n\n| File | For | Install |\n|---|---|---|\n| `smart_trunk-1.1.0.zip` | [VISE](https://github.com/letilav0/VISE) (tested with 1.0.0 and 1.1.0) | Extract into the folder that holds VISE's `scripts` folder and replace the old file, or drag the zip into VISE Manager |\n| `SmartTrunk-Kerosene-1.1.0.zip` | [Kerosene](https://github.com/ACDevkit/Kerosene) 0.15.0 | Extract `SmartTrunk.asi` into your `mods` folder, next to `Kerosene.asi` |\n\n### Known issues (Kerosene)\n- Tested on LarpMoreBetter only. If you use another launcher, please [tell me how it goes](https://github.com/jnsdias/smart-trunk/issues).\n- If the prompt does not appear behind your car after reloading the addons, load your save again.\n- On LarpMoreBetter, the result message uses Kerosene's style instead of the game's.\n"
+      }
+    }
+  ]
+}

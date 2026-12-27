@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "id": "vi-katana",
+  "name": "VI Katana",
+  "author": "5TXdYWK",
+  "homepage": "https://github.com/5TXdYWK/VI-Katana",
+  "license": "MIT",
+  "kind": "mod",
+  "category": [
+    "gameplay"
+  ],
+  "summary": {
+    "en": "Fight with a katana, with three sets of moves.",
+    "nl": "Vecht met een katana, met drie sets bewegingen."
+  },
+  "description": {
+    "en": "The katana takes the place of the machete: its slot, icon and 3D model. Other mods can add weapons to it. F4 is Kerosene's menu key as well, so change one of the two if you use both.",
+    "nl": "De katana komt in de plaats van de machete: het vak, het icoon en het 3D-model. Andere mods kunnen er wapens aan toevoegen. F4 is ook de menutoets van Kerosene, dus wijzig er een als je beide gebruikt."
+  },
+  "how_to_use": {
+    "en": "F4 gives you the katana. F6 or Y is the heavy attack.",
+    "nl": "F4 geeft je de katana. F6 of Y is de zware aanval."
+  },
+  "images": [],
+  "claims": {
+    "files": [],
+    "hotkeys": [
+      "F4",
+      "F6"
+    ]
+  },
+  "requires": [
+    {
+      "id": "vise",
+      "min": "0.9.1"
+    }
+  ],
+  "conflicts": [],
+  "versions": [
+    {
+      "version": "1.0",
+      "released": "2026-12-21",
+      "asset": {
+        "url": "https://github.com/5TXdYWK/VI-Katana/releases/download/v1.0/VI-Katana-v1.0.zip",
+        "sha256": "d8eaa3c46d0bf4c7d05145cf044cc16609f0c61305913b2d78b876d7d4899b0b",
+        "size": 11903779
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "plugins/vi-katana.asi",
+          "to": "{exe}/plugins/"
+        },
+        {
+          "from": "scripts/**",
+          "to": "{exe}/scripts/"
+        },
+        {
+          "from": "mods/**",
+          "to": "{exe}/mods/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "VI Katana prebuilt package for VISE 0.9.x on GTA VI 1.0.2.1. Extract VI-Katana-v1.0.zip into the runner root folder; see README for install steps and controls."
+      }
+    }
+  ]
+}

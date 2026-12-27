@@ -1,0 +1,65 @@
+{
+  "schema": 1,
+  "id": "vicedrive-autopilot",
+  "name": "ViceDrive Autopilot",
+  "author": "nocturnalworship5-glitch",
+  "homepage": "https://github.com/nocturnalworship5-glitch/gta6-autopilot-chauffeur",
+  "license": "MIT",
+  "kind": "mod",
+  "category": [
+    "vehicles"
+  ],
+  "summary": {
+    "en": "An app that drives you to your waypoint or takes you there at once.",
+    "nl": "Een app die je naar je bestemming rijdt of er meteen heen brengt."
+  },
+  "description": {
+    "en": "Four driving styles, and fast travel with your car that waits until the ground is loaded.",
+    "nl": "Vier rijstijlen, en snel reizen met je auto dat wacht tot de grond geladen is."
+  },
+  "how_to_use": {
+    "en": "Ctrl + Shift + U opens the app, Ctrl + Shift + N starts driving, Ctrl + Shift + Y changes the style. Steer or brake to take over.",
+    "nl": "Ctrl + Shift + U opent de app, Ctrl + Shift + N begint te rijden, Ctrl + Shift + Y wisselt de stijl. Stuur of rem om over te nemen."
+  },
+  "images": [
+    "https://raw.githubusercontent.com/nocturnalworship5-glitch/gta6-autopilot-chauffeur/main/assets/banner.jpg",
+    "https://raw.githubusercontent.com/nocturnalworship5-glitch/gta6-autopilot-chauffeur/main/assets/gallery/01_phone_app_preview.jpg",
+    "https://raw.githubusercontent.com/nocturnalworship5-glitch/gta6-autopilot-chauffeur/main/assets/gallery/02_leonida_fast_travel.jpg"
+  ],
+  "claims": {
+    "files": [],
+    "hotkeys": []
+  },
+  "requires": [
+    {
+      "id": "vise",
+      "min": "0.9.10"
+    }
+  ],
+  "conflicts": [],
+  "versions": [
+    {
+      "version": "1.0.1",
+      "released": "2026-12-26",
+      "asset": {
+        "url": "https://github.com/nocturnalworship5-glitch/gta6-autopilot-chauffeur/releases/download/v1.0.1/autopilot_chauffeur.luau",
+        "sha256": "619ed8c3d2e471793522ecbb6a1dab4465c23ba9bd5ee06c83f4828a98624c8e",
+        "size": 60179
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "autopilot_chauffeur.luau",
+          "to": "{exe}/scripts/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "## ViceDrive v1.0.1 — Zero-Cost Idle Path & DLSS-G Focus-Safe Update\n\n### What's Fixed & Improved\n- **True Zero-Cost Idle Path**: Removed 4 Hz background native polling (`player_coords`, `current_vehicle`, `get_waypoint_coords`) when Chauffeur, Safe Warp, and the Phone App are idle — **0 native calls/frame while idle**.\n- **Opt-In Scaleform Phone Home Tile (`register_phone_tile = false` by default)**: Eliminates per-frame `GameUI.update()` calls and repeated Scaleform phone grid hooks unless explicitly enabled in ViceDrive Options. Hotkeys (`Ctrl+Shift+N/Y/T/V`) work seamlessly with DLSS Frame Generation on!\n- **DLSS Frame Generation Focus-Safe Hotkeys (`Ctrl+Shift+...`)**: Replaced all `Alt+...` shortcuts with `Ctrl+Shift+...` so Windows `WM_SYSKEYDOWN` never bounces focus or resets DLSS-G.\n- **Throttled Menu Bridge Polling**: Throttled `bridge:poll()` from every frame to 2 Hz, preventing per-frame disk I/O stalls on GTA VI's script thread.\n\n### Updated Quick Hotkeys\n- `Ctrl + Shift + U` — Open / Close ViceDrive Phone App (non-FG DX12 overlay)\n- `Ctrl + Shift + N` — Start / Stop Auto-Pilot Chauffeur to Map Waypoint\n- `Ctrl + Shift + Y` — Cycle Driving Style (`Chill → Cruise → Fast → Rush`)\n- `Ctrl + Shift + T` — Safe Fast-Travel to Map Waypoint (brings car safely)\n- `Ctrl + Shift + V` — Save Current Location to Active Favorite Slot\n\n### Verification\n- Validated with `vise-manage.py validate --strict`: **0 errors, 0 warnings** (`--!strict` Luau, VISE `0.9.10+`, GTA VI `1.0.2.1`).\n"
+      }
+    }
+  ]
+}

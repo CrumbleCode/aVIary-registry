@@ -1,0 +1,67 @@
+{
+  "schema": 1,
+  "id": "lpdfr-paycheck",
+  "name": "LPDFR Paycheck",
+  "author": "Mobscripting",
+  "homepage": "https://github.com/MobScripting/LPDFR-Paycheck",
+  "license": "GPL-3.0",
+  "kind": "mod",
+  "category": [
+    "gameplay"
+  ],
+  "summary": {
+    "en": "Get paid for your police shifts in LPDFR.",
+    "nl": "Krijg loon voor je politiediensten in LPDFR."
+  },
+  "description": {
+    "en": "In career mode you get a wage every 10 minutes on duty, from $150 as a probationary officer to $600 as captain. Go off duty and change back to your own clothes before you remove it.",
+    "nl": "In de carrièremodus krijg je elke 10 minuten dienst loon, van $150 als aspirant tot $600 als captain. Ga uit dienst en trek je eigen kleren aan voor je de mod verwijdert."
+  },
+  "how_to_use": {
+    "en": "Paycheck's settings are in LPDFR's police menu, under Plugins.",
+    "nl": "De instellingen staan in het politiemenu van LPDFR, onder Plugins."
+  },
+  "images": [],
+  "claims": {
+    "files": [],
+    "hotkeys": []
+  },
+  "requires": [
+    {
+      "id": "vicehook",
+      "min": "0.19.0"
+    },
+    {
+      "id": "lpdfr",
+      "min": "0.9.8"
+    }
+  ],
+  "conflicts": [],
+  "versions": [
+    {
+      "version": "1.0",
+      "released": "2026-12-27",
+      "asset": {
+        "url": "https://github.com/MobScripting/LPDFR-Paycheck/releases/download/v1.0/LPDFR-Paycheck-1.0.zip",
+        "sha256": "d0904028f4cd83172d6e5b0e8f1f0d82cb250a5033a92659f26e14ef81285dc4",
+        "size": 141763
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "Paycheck.dll",
+          "to": "{mods}/lpdfr/plugins/"
+        }
+      ],
+      "keep_on_update": [
+        "{mods}/lpdfr/plugins/Paycheck.ini"
+      ],
+      "changelog": {
+        "en": "Get paid for your shift in LPDFR's career mode.\n\n- A paycheck every 10 minutes on duty, from $150 to $600 depending on your rank.\n- Paid to your bank account or your wallet: you choose in the police menu, under **Plugins**.\n- Your own money in uniform, and what you earn or spend on duty comes along when you change back.\n- Fines after a hearing that goes against you, taken from later paychecks.\n\n**To install:** close the game, back up your save, then put `Paycheck.dll` from the zip in `mods\\lpdfr\\plugins\\`. The [README](https://github.com/MobScripting/LPDFR-Paycheck#readme) has the details.\n\nNeeds LPDFR 0.9.8 with career mode on. Tested only on game build 1.0.2.1 with VODKA and VISE 0.9.10.\n"
+      }
+    }
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "schema": 1,
+  "id": "animal-rescue-vi",
+  "name": "Animal Rescue VI",
+  "author": "gtracerr",
+  "homepage": "https://git.gtahub.st/gtracerr/Animal-Rescue-VI",
+  "license": "MIT",
+  "kind": "mod",
+  "category": [
+    "gameplay"
+  ],
+  "summary": {
+    "en": "Help injured strays and pets you come across, and bring them to a clinic.",
+    "nl": "Help gewonde zwerfdieren en huisdieren die je tegenkomt, en breng ze naar een dierenkliniek."
+  },
+  "description": {
+    "en": "Feed, carry and heal them. It is good for your Criminal Profile, and an owner sometimes pays you.",
+    "nl": "Voer ze, draag ze en genees ze. Dat is goed voor je Criminal Profile, en soms betaalt een eigenaar je."
+  },
+  "how_to_use": {
+    "en": "Walk up to an animal with an orange marker and use the prompt.",
+    "nl": "Loop naar een dier met een oranje markering en gebruik de melding."
+  },
+  "images": [],
+  "claims": {
+    "files": [],
+    "hotkeys": []
+  },
+  "requires": [
+    {
+      "id": "vise",
+      "min": "0.9.8"
+    }
+  ],
+  "conflicts": [],
+  "versions": [
+    {
+      "version": "0.3.2",
+      "released": "2026-12-24",
+      "asset": {
+        "url": "https://git.gtahub.st/gtracerr/Animal-Rescue-VI/releases/download/v.0.3.2/animal_clinic.luau",
+        "sha256": "131d9f792c4121f2c14873262d8c6a982456f7058856c5b1d84b4c48f72cfa99",
+        "size": 54177
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "animal_clinic.luau",
+          "to": "{exe}/scripts/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "Version v.0.3.2 - First Public Release version.\r\nRequires [VISE (VI Script Extender)](https://github.com/letilav0/VISE) to use.\r\nFree to do whatever you want with this, improve upon it, etc.\r\n\r\nLeave credit where due"
+      }
+    }
+  ]
+}

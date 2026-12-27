@@ -1,0 +1,69 @@
+{
+  "schema": 1,
+  "id": "serpent-snake",
+  "name": "Serpent (Snake)",
+  "author": "grosskeks",
+  "homepage": "https://github.com/grosskeks/Snake",
+  "license": "MIT",
+  "kind": "mod",
+  "category": [
+    "gameplay"
+  ],
+  "summary": {
+    "en": "The classic snake game as an app on your phone.",
+    "nl": "Het klassieke slangenspel als app op je telefoon."
+  },
+  "description": {
+    "en": "The game is drawn on the phone in your hand, not over the screen. Closing the phone pauses your run.",
+    "nl": "Het spel staat op de telefoon in je hand, niet over het scherm heen. De telefoon wegstoppen zet je spel op pauze."
+  },
+  "how_to_use": {
+    "en": "Open the phone and pick Serpent. Steer with the arrow keys or D-pad; A or Enter starts, B or Backspace closes.",
+    "nl": "Open de telefoon en kies Serpent. Stuur met de pijltjes of de D-pad; A of Enter start, B of Backspace sluit."
+  },
+  "images": [],
+  "claims": {
+    "files": [],
+    "hotkeys": []
+  },
+  "requires": [
+    {
+      "id": "vise",
+      "min": "1.0.0"
+    }
+  ],
+  "conflicts": [],
+  "versions": [
+    {
+      "version": "1.0.0",
+      "released": "2026-12-27",
+      "asset": {
+        "url": "https://github.com/grosskeks/Snake/releases/download/1.0.0/snake.zip",
+        "sha256": "724872b8e967dd1bcae4e37c00008b20e20a10a37bace609d6c886bd41d979fd",
+        "size": 775448
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "serpent.luau",
+          "to": "{exe}/scripts/"
+        },
+        {
+          "from": "lib/**",
+          "to": "{exe}/scripts/lib/"
+        },
+        {
+          "from": "media/**",
+          "to": "{exe}/scripts/media/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "Snake game made with Vise\r\n1. extract\r\n2. put everything in there inside the scripts folder\r\n3. your ready to go"
+      }
+    }
+  ]
+}

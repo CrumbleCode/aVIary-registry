@@ -1,0 +1,64 @@
+{
+  "schema": 1,
+  "id": "viled",
+  "name": "VILED",
+  "author": "Vitsumi",
+  "homepage": "https://git.gtahub.st/Vitsumi/VILED",
+  "license": "MIT",
+  "kind": "mod",
+  "category": [
+    "tools"
+  ],
+  "summary": {
+    "en": "Your WLED light strips follow the game: police, wanted level and more.",
+    "nl": "Je WLED-ledstrips volgen het spel: politie, gezochtniveau en meer."
+  },
+  "description": {
+    "en": "Sends the colours the game has for the PS5 controller light to a WLED controller in your home network. You don't need a PS5 controller.",
+    "nl": "Stuurt de kleuren die het spel voor het lampje van de PS5-controller heeft naar een WLED-kastje in je thuisnetwerk. Je hebt geen PS5-controller nodig."
+  },
+  "how_to_use": {
+    "en": "F3, or hold R2 + D-pad left, opens the panel. Go to WLED and pick Discover WLED.",
+    "nl": "F3, of R2 + D-pad links vasthouden, opent het venster. Ga naar WLED en kies Discover WLED."
+  },
+  "images": [],
+  "claims": {
+    "files": [],
+    "hotkeys": [
+      "F3"
+    ]
+  },
+  "requires": [
+    {
+      "id": "vicehook"
+    }
+  ],
+  "conflicts": [],
+  "versions": [
+    {
+      "version": "0.1.0",
+      "released": "2026-12-26",
+      "asset": {
+        "url": "https://git.gtahub.st/Vitsumi/VILED/releases/download/v0.1.0/VILED.asi",
+        "sha256": "c2044188aedcd605e1518c492156e05364efec09e9c2f7fa1b5fadd221a87b2d",
+        "size": 385536
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "VILED.asi",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [
+        "{mods}/viled.ini"
+      ],
+      "changelog": {
+        "en": "### VILED v0.1.0 — First Public Release\r\n\r\n- Native GTA VI (build `1.0.2.1`) PS5 lightbar capture synced over UDP DNRGB to WLED strips.\r\n- Single-file `VILED.asi` install with automatic `viled.ini` creation.\r\n- In-game Direct2D overlay (`F3` or hold `R2 + D-pad Left`), working during gameplay, pause menu, and map.\r\n- Automatic WLED network discovery (mDNS + LAN `/json/info`), live IP/port/LED editing, and live connection status indicator.\r\n- Built-in LED strip presets (`WS2812B`, `SK6812 RGBW`, `WS2811/WS2815`, `APA102/SK9822`, `COB/FCOB`, `Raw 1:1`) + manual Gamma/RGB calibration.\r\n- Full English and Polish localization (`Auto` from Windows).\r\n\r\n**Installation:** Drop `VILED.asi` into your `mods` or `plugins` folder, open the overlay (`F3` / `R2 + D-pad Left`), go to the **WLED** tab, and run **Discover WLED**."
+      }
+    }
+  ]
+}

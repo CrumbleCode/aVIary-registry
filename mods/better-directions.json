@@ -1,0 +1,63 @@
+{
+  "schema": 1,
+  "id": "better-directions",
+  "name": "Better Directions",
+  "author": "ahhmaggieno",
+  "homepage": "https://git.gtahub.st/ahhmaggieno/BetterDirections",
+  "license": "MIT",
+  "kind": "mod",
+  "category": [
+    "vehicles"
+  ],
+  "summary": {
+    "en": "Street names on your GPS: which turn, onto which road, how far.",
+    "nl": "Straatnamen op je gps: welke afslag, welke weg en hoe ver."
+  },
+  "description": {
+    "en": "A small card at the bottom of the screen says what comes next, with the exit on highways. Distances are in feet and miles.",
+    "nl": "Een kaartje onderaan het scherm zegt wat er komt, met de afrit op snelwegen. Afstanden staan in feet en mijl."
+  },
+  "how_to_use": {
+    "en": "Set a waypoint and drive.",
+    "nl": "Zet een bestemming en ga rijden."
+  },
+  "images": [
+    "https://git.gtahub.st/ahhmaggieno/BetterDirections/raw/branch/master/preview_social.png"
+  ],
+  "claims": {
+    "files": [],
+    "hotkeys": []
+  },
+  "requires": [
+    {
+      "id": "vicehook",
+      "min": "0.15.0"
+    }
+  ],
+  "conflicts": [],
+  "versions": [
+    {
+      "version": "1.5.8",
+      "released": "2026-12-27",
+      "asset": {
+        "url": "https://git.gtahub.st/ahhmaggieno/BetterDirections/releases/download/v1.5.8/BetterDirections-1.5.8-windows.zip",
+        "sha256": "2ea5dfcc975a9a401a1bfce47e5358388aa676b3ced3b2a6946319b388e1697f",
+        "size": 158051
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "BetterDirections-1.5.8/BetterDirections.asi",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "# Better Directions 1.5.8\r\n\r\nStreet names on GTA VI's GPS. While a route is set, a card at the bottom of the screen says what comes next and how far it is: \"Turn Right at NE 2nd St\", 500 ft. On highways it names the exit, with the number on its sign, and says how long to stay on.\r\n\r\n- The text turns yellow as a turn comes up, and green when it is due\r\n- Exits, interstate splits, roundabouts and U-turns have their own instructions\r\n- You can move the card, change its size, or put it right over the game's own card\r\n- It changes no game data and doesn't use the network\r\n\r\n**You need** GTA VI 1.0.2.1 (build 1794606036). On another version the mod does nothing.\r\n\r\n| Download | For |\r\n|---|---|\r\n| `BetterDirections-1.5.8-windows.zip` | Windows, with ViceHook 0.15.0 or newer |\r\n| `BetterDirections-1.5.8-linux.zip` | Linux, with PengVIn (glibc 2.38 or newer) |\r\n| `BetterDirections-1.5.8-source.zip` | The source code |\r\n\r\n**Install on Windows:** close the game and copy `BetterDirections.asi` into the mods folder that has `ViceHook.dll` in it.\r\n\r\n**Install on Linux:** close the game. In PengVIn's launcher, open Mods > Browse > Sources, paste `https://git.gtahub.st/ahhmaggieno/BetterDirections` and press Add. Then choose Better Directions in the list and press Install. The launcher then offers updates too.\r\n\r\nOr by hand: copy the folder `better-directions` into PengVIn's mods folder, and switch it on under Mods in the launcher. Remove a copy like that before you install it from the launcher; your settings stay.\r\n\r\n**New in 1.5.8**\r\n- The card is in the middle of the screen now, a little above the lower edge\r\n- A setting puts it over the game's own card instead: \"Over the game's own card\"\r\n- PengVIn's launcher can install and update the mod\r\n- If you had moved the card, set it again; its size is kept\r\n\r\n**New in 1.5.7**\r\n- A version for Linux\r\n- In its own place the card now covers the game's own card completely\r\n- After a missed turn it says where the route is right away, inst"
+      }
+    }
+  ]
+}
