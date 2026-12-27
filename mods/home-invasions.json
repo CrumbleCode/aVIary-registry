@@ -14,8 +14,8 @@
     "nl": "Breek in bij de huizen van VI Interiors: sluip langs de bewoners, neem mee wat je vindt en wees weg voor de politie er is."
   },
   "description": {
-    "en": "Works on the homes of VI Interiors; add 141 More Homes for most of them. Run at a locked door to break it open, which everybody hears, or open it quietly with the snap gun; the richest homes only give way to the snap gun. Jewels, marked bills, cash or drugs lie on the furniture, picked up with the game's own button and carried in the game's own bag. Every resident is different: some run, some hide and call the police, some give up, some fight. No stars until somebody calls or an alarm goes off, and a call can be stopped.",
-    "nl": "Werkt op de huizen van VI Interiors; de meeste zitten in de toevoeging 141 More Homes. Ren tegen een deur op slot om ze open te breken, wat iedereen hoort, of open ze stil met de snap gun; de rijkste huizen gaan alleen met de snap gun open. Juwelen, gemerkt geld, cash of drugs liggen op de meubels; je raapt ze op met de knop van het spel zelf en draagt ze in de tas van het spel. Elke bewoner is anders: sommigen vluchten, sommigen verstoppen zich en bellen de politie, sommigen geven zich over, sommigen vechten. Geen sterren tot iemand belt of een alarm afgaat, en een telefoontje kan je stoppen."
+    "en": "Works on the homes of VI Interiors; add 141 More Homes for most of them. Run at a locked door to break it open, which everybody hears, or open it quietly with the snap gun; the richest homes only give way to the snap gun. Jewels, cash or drugs lie on the furniture, picked up with the game's own button and carried in the game's own bag. Every home is different: in one they are terrified and hide, in the next they run, shout at you or fight back, and only in some homes somebody calls the police. A call can be stopped, and the alarm box by the door can be switched off in time. With VI Interiors 0.7.1-win.13 or newer there are also homes where nobody is in.",
+    "nl": "Werkt op de huizen van VI Interiors; de meeste zitten in de toevoeging 141 More Homes. Ren tegen een deur op slot om ze open te breken, wat iedereen hoort, of open ze stil met de snap gun; de rijkste huizen gaan alleen met de snap gun open. Juwelen, cash of drugs liggen op de meubels; je raapt ze op met de knop van het spel zelf en draagt ze in de tas van het spel. Elk huis is anders: in het ene zijn ze doodsbang en verstoppen ze zich, in het andere vluchten ze, schreeuwen ze tegen je of vechten ze terug, en maar in sommige huizen belt iemand de politie. Een telefoontje kan je stoppen, en het alarmkastje bij de deur kan je op tijd uitschakelen. Met VI Interiors 0.7.1-win.13 of nieuwer zijn er ook huizen waar niemand thuis is."
   },
   "how_to_use": {
     "en": "Walk to the door of a home and stand still for a moment: you notice who is in and if there is an alarm. The settings are in HomeInvasions.ini.",
@@ -48,6 +48,45 @@
   ],
   "conflicts": [],
   "versions": [
+    {
+      "version": "0.2.0",
+      "released": "2026-12-27",
+      "asset": {
+        "url": "https://github.com/CrumbleCode/home-invasions/releases/download/v0.2.0/HomeInvasions-0.2.0.zip",
+        "sha256": "d574c68b75ace7fe100f38f60ded6a829b6a8b91029e49c00175c40a81b60be9",
+        "size": 246063
+      },
+      "builds": {
+        "larp-more-better": "works",
+        "victory-bogdy": "works",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "mods/HomeInvasions.asi",
+          "to": "{mods}/"
+        },
+        {
+          "from": "mods/HomeInvasions.ini",
+          "to": "{mods}/"
+        },
+        {
+          "from": "mods/HomeInvasions/**",
+          "to": "{mods}/HomeInvasions/"
+        }
+      ],
+      "keep_on_update": [
+        "{mods}/HomeInvasions.ini"
+      ],
+      "reviewed": {
+        "by": "CrumbleCode",
+        "on": "2026-12-27"
+      },
+      "changelog": {
+        "en": "Every home has its own mood and people with more or less nerve; fewer homes call the police; alarms can be switched off at the box by the door; homes where nobody is in (with VI Interiors 0.7.1-win.13); calls you can hear and stop; no more marked bills.",
+        "nl": "Elk huis heeft een eigen sfeer en bewoners met meer of minder lef; minder huizen bellen de politie; alarmen kan je uitschakelen aan het kastje bij de deur; huizen waar niemand thuis is (met VI Interiors 0.7.1-win.13); telefoontjes die je hoort en kan stoppen; geen gemerkt geld meer."
+      }
+    },
     {
       "version": "0.1.0",
       "released": "2026-12-27",
