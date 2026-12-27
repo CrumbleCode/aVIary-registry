@@ -1,0 +1,65 @@
+{
+  "schema": 1,
+  "id": "more-outfits",
+  "name": "More Outfits",
+  "author": "DarthPotato",
+  "homepage": "https://github.com/DarthPotato/more-outfits",
+  "license": "MIT",
+  "kind": "mod",
+  "category": [
+    "characters"
+  ],
+  "summary": {
+    "en": "64 saved outfits per character, with names you type yourself.",
+    "nl": "64 bewaarde outfits per personage, met namen die je zelf typt."
+  },
+  "description": {
+    "en": "They sit in the game's own Saved Outfits menu and the trunk works too. Don't play without the mod once you use outfit 11 and up: the game then drops those at its next autosave. The mod keeps backups and offers to put them back.",
+    "nl": "Ze staan in het eigen menu met bewaarde outfits en ook de kofferbak werkt. Speel niet meer zonder de mod als je outfit 11 of hoger gebruikt: het spel gooit die dan weg bij de volgende automatische opslag. De mod houdt reservekopieën bij en biedt aan om ze terug te zetten."
+  },
+  "how_to_use": {
+    "en": "Open the wardrobe and go to Saved Outfits, as you always do.",
+    "nl": "Open de kledingkast en ga naar de bewaarde outfits, zoals altijd."
+  },
+  "images": [],
+  "claims": {
+    "files": [],
+    "hotkeys": []
+  },
+  "requires": [
+    {
+      "id": "vicehook",
+      "min": "0.16.0"
+    }
+  ],
+  "conflicts": [
+    "more-saved-outfits"
+  ],
+  "versions": [
+    {
+      "version": "0.4.0",
+      "released": "2026-12-27",
+      "asset": {
+        "url": "https://github.com/DarthPotato/more-outfits/releases/download/v0.4.0/more-outfits-0.4.0.zip",
+        "sha256": "4dba4e7104d96104d348f1a1977174c803f18d5ef769672cbc48514f875afdaf",
+        "size": 225411
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "asi/MoreOutfits.asi",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [
+        "{mods}/MoreOutfits.ini"
+      ],
+      "changelog": {
+        "en": "New in 0.4.0:\n- New: backups of your outfits. A few seconds after an outfit changes, the mod writes them all, with their names, to a folder outside your mods folder. So removing the mod leaves them alone.\n- New: it can put them back. If you load a save that lost outfits, the mod asks if you want them back. It never replaces an outfit you have, and outfits you removed yourself stay removed.\n- New: a page in Kerosene (Addons > More Outfits) and in ViceMenu: Back Up Now, and Put Missing Outfits Back. In Kerosene you can pick an older backup too.\n- Fixed: after reloading plugins while playing, RENAME stopped working until you restarted the game.\n- Fixed: with ViceHook 0.34 and 0.35, names could only be typed in small letters.\n\n**Never start the game without the mod once you use outfits 11 and up.** Without it the game drops them at its next autosave. Now there is a backup if that happens, but still back up your saves.\n\nTested on VODKA (ViceHook 0.35.0, and VISE 0.9.9) and on larp-more-better 0.8.1 (VISE 1.0.1).\n\nThe method, the RENAME window and much of the code are Vausito's, from [More Saved Outfits and Rename](https://github.com/Vausito/more-saved-outfits-and-rename) (MIT). Install only one of the two. The controller input uses code from Kerosene (MIT).\n\nBy DarthPotato and Claude.\n"
+      }
+    }
+  ]
+}

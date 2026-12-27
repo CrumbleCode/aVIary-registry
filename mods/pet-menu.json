@@ -1,0 +1,64 @@
+{
+  "schema": 1,
+  "id": "pet-menu",
+  "name": "Pet Menu",
+  "author": "donsmods",
+  "homepage": "https://github.com/donsmods-gta6/petmenu",
+  "license": "None given",
+  "kind": "mod",
+  "category": [
+    "gameplay"
+  ],
+  "summary": {
+    "en": "Spawn cats and dogs that follow you and ride along.",
+    "nl": "Roep katten en honden op die je volgen en meerijden."
+  },
+  "description": {
+    "en": "Give each pet a name, tell one or all of them to follow, stay or wander, and heal or revive them. F4 is Kerosene's menu key as well.",
+    "nl": "Geef elk dier een naam, laat er een of allemaal volgen, blijven of rondlopen, en genees of herstel ze. F4 is ook de menutoets van Kerosene."
+  },
+  "how_to_use": {
+    "en": "F4 opens the menu.",
+    "nl": "F4 opent het menu."
+  },
+  "images": [],
+  "claims": {
+    "files": [],
+    "hotkeys": [
+      "F4"
+    ]
+  },
+  "requires": [
+    {
+      "id": "vicehook"
+    }
+  ],
+  "conflicts": [],
+  "versions": [
+    {
+      "version": "3.1",
+      "released": "2026-12-18",
+      "asset": {
+        "url": "https://github.com/donsmods-gta6/petmenu/releases/download/v3.1/PetMenu.asi",
+        "sha256": "6f1a678e4ceff21fad0c3a757375cac08c27f4c8aa19783cc2dd9dfd68383ba2",
+        "size": 286720
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "PetMenu.asi",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [
+        "{mods}/PetMenu.ini"
+      ],
+      "changelog": {
+        "en": "https://youtu.be/ouJT6OGGhyo\r\n\r\n- Made pet pathing and following more fluent\r\n\r\n-Pets now walk and run by your side. If you have multiple pets, they spread out evenly so that they are not all running in the same spot\r\n\r\n-Added pace setting. Pets can be ordered to only walk, run, or both.\r\n\r\n-Pets no longer flee from shoot outs, and pets attack attackers/defend the player.\r\n\r\n_**Known Bugs:**_\r\n\r\n-Pets do not play their attacking animations\r\n\r\n-Pets sometimes do nothing when there are multiple attackers shooting at the player.\r\n\r\nThese issues will be fixed in the next release."
+      }
+    }
+  ]
+}

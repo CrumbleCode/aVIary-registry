@@ -1,0 +1,66 @@
+{
+  "schema": 1,
+  "id": "ragdoll-control",
+  "name": "Ragdoll Control",
+  "author": "FunniMonki",
+  "homepage": "https://github.com/FunniMonki/RagdollControl",
+  "license": "MIT",
+  "kind": "mod",
+  "category": [
+    "gameplay"
+  ],
+  "summary": {
+    "en": "Go limp with a key, steer while you're down and get back up.",
+    "nl": "Laat je met een toets slap vallen, stuur terwijl je ligt en sta weer op."
+  },
+  "description": {
+    "en": "Gets you up by itself after 5 seconds, or only when you ask. Keep \"No Ragdoll\" in Kerosene off.",
+    "nl": "Je staat vanzelf op na 5 seconden, of alleen als je het vraagt. Laat \"No Ragdoll\" in Kerosene uit."
+  },
+  "how_to_use": {
+    "en": "F6 or LB + R3 to fall and get up, Space to get up, WASD or the left stick to steer.",
+    "nl": "F6 of LB + R3 om te vallen en op te staan, spatie om op te staan, WASD of de linkerstick om te sturen."
+  },
+  "images": [],
+  "claims": {
+    "files": [],
+    "hotkeys": [
+      "F6"
+    ]
+  },
+  "requires": [
+    {
+      "id": "vicehook"
+    },
+    {
+      "id": "kerosene",
+      "min": "0.15.0-alpha"
+    }
+  ],
+  "conflicts": [],
+  "versions": [
+    {
+      "version": "1.0.0",
+      "released": "2026-12-27",
+      "asset": {
+        "url": "https://github.com/FunniMonki/RagdollControl/releases/download/v1.0.0/RagdollControl-1.0.0.zip",
+        "sha256": "7905906433eefe14ce4be1ab8cc55bdb5ab3587f47f853a7317a8dbfa39ac2cd",
+        "size": 335464
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "RagdollControl.asi",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "First release.\n\n- Ragdoll hotkey (F6 / LB + R3) toggles ragdoll and get up.\n- Get Up hotkey (Space) while ragdolled.\n- Auto Get Up after an adjustable delay (1-30 s).\n- Steer while ragdolled with WASD or the left stick and adjustable force.\n- Recovers automatically when the addon is switched off or Turn Everything Off is used.\n\nDownload RagdollControl-1.0.0.zip for the built RagdollControl.asi, source, headers and build script."
+      }
+    }
+  ]
+}

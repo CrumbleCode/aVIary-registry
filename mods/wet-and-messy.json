@@ -1,0 +1,64 @@
+{
+  "schema": 1,
+  "id": "wet-and-messy",
+  "name": "Wet & Messy",
+  "author": "FunniMonki",
+  "homepage": "https://github.com/FunniMonki/WetAndMessy",
+  "license": "MIT",
+  "kind": "mod",
+  "category": [
+    "characters"
+  ],
+  "summary": {
+    "en": "Soaking wet, sweaty, muddy or covered in dye, whenever you like.",
+    "nl": "Doorweekt, bezweet, vol modder of onder de verf, wanneer je wilt."
+  },
+  "description": {
+    "en": "Four switches for how your character looks, and one button that cleans everything off.",
+    "nl": "Vier schakelaars voor hoe je personage eruitziet, en één knop die alles schoonmaakt."
+  },
+  "how_to_use": {
+    "en": "In Kerosene: Addons > Wet & Messy.",
+    "nl": "In Kerosene: Addons > Wet & Messy."
+  },
+  "images": [],
+  "claims": {
+    "files": [],
+    "hotkeys": []
+  },
+  "requires": [
+    {
+      "id": "vicehook"
+    },
+    {
+      "id": "kerosene",
+      "min": "0.15.0-alpha"
+    }
+  ],
+  "conflicts": [],
+  "versions": [
+    {
+      "version": "1.0.0",
+      "released": "2026-12-27",
+      "asset": {
+        "url": "https://github.com/FunniMonki/WetAndMessy/releases/download/v1.0.0/WetAndMessy-1.0.0.zip",
+        "sha256": "e52445d98a0f5916dd2a0b706305ec70504c2e8e5eb3499dd718bb261136c846",
+        "size": 331200
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "WetAndMessy.asi",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "First release.\n\n- Soaking Wet, Sweaty, Muddy and Covered in Dye Pack switches.\n- Clean Up washes every layer off.\n- Active looks stay on until switched off.\n\nDownload WetAndMessy-1.0.0.zip for the built WetAndMessy.asi, source, headers and build script."
+      }
+    }
+  ]
+}

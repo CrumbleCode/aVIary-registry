@@ -1,0 +1,73 @@
+{
+  "schema": 1,
+  "id": "vice-time-control",
+  "name": "Time Control",
+  "author": "DaStoatMan",
+  "homepage": "https://github.com/DaStoatMan/ViceTimeControl",
+  "license": "MIT",
+  "kind": "mod",
+  "category": [
+    "tools"
+  ],
+  "summary": {
+    "en": "Choose how fast time passes and what time it is.",
+    "nl": "Kies hoe snel de tijd gaat en hoe laat het is."
+  },
+  "description": {
+    "en": "Stop the clock, make a day last 10 minutes to 24 hours, or follow the clock of your PC. The game's clock stays as it is until you change something.",
+    "nl": "Zet de klok stil, laat een dag 10 minuten tot 24 uur duren, of volg de klok van je pc. De klok van het spel blijft zoals hij is tot je iets verandert."
+  },
+  "how_to_use": {
+    "en": "Page Up opens the menu. Arrow keys to move and change, Enter to set.",
+    "nl": "Page Up opent het menu. Pijltjes om te bewegen en te wijzigen, Enter om in te stellen."
+  },
+  "images": [],
+  "claims": {
+    "files": [],
+    "hotkeys": [
+      "PageUp"
+    ]
+  },
+  "requires": [
+    {
+      "id": "vicehook",
+      "min": "0.9.1"
+    }
+  ],
+  "conflicts": [],
+  "versions": [
+    {
+      "version": "1.0.1",
+      "released": "2026-12-26",
+      "asset": {
+        "url": "https://github.com/DaStoatMan/ViceTimeControl/releases/download/1.0.1/TimeControl-V1.0.1.zip",
+        "sha256": "fb8e7cf6fd3a186a22d0d07e1f2972868c69ec150167872f7d8feebf9e8a921d",
+        "size": 143334
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "TimeControl.asi",
+          "to": "{mods}/"
+        },
+        {
+          "from": "TimeControl.manifest.ini",
+          "to": "{mods}/"
+        },
+        {
+          "from": "TimeControl.ini",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [
+        "{mods}/TimeControl.ini"
+      ],
+      "changelog": {
+        "en": "**Full Changelog**: https://github.com/DaStoatMan/ViceTimeControl/compare/1.0.0...1.0.1"
+      }
+    }
+  ]
+}

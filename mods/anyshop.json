@@ -1,0 +1,64 @@
+{
+  "schema": 1,
+  "id": "anyshop",
+  "name": "AnyShop",
+  "author": "FunniMonki",
+  "homepage": "https://github.com/FunniMonki/AnyShop",
+  "license": "MIT",
+  "kind": "mod",
+  "category": [
+    "vehicles"
+  ],
+  "summary": {
+    "en": "Every mod shop sells every part for your car.",
+    "nl": "Elke tuningzaak verkoopt elk onderdeel voor je auto."
+  },
+  "description": {
+    "en": "Also shows hidden, specialist and challenge-locked parts. You still pay the normal price.",
+    "nl": "Toont ook verborgen onderdelen, onderdelen van specialisten en onderdelen achter uitdagingen. Je betaalt gewoon de normale prijs."
+  },
+  "how_to_use": {
+    "en": "In Kerosene: Addons > AnyShop. Both switches are on by default.",
+    "nl": "In Kerosene: Addons > AnyShop. Beide schakelaars staan standaard aan."
+  },
+  "images": [],
+  "claims": {
+    "files": [],
+    "hotkeys": []
+  },
+  "requires": [
+    {
+      "id": "vicehook"
+    },
+    {
+      "id": "kerosene",
+      "min": "0.15.0-alpha"
+    }
+  ],
+  "conflicts": [],
+  "versions": [
+    {
+      "version": "1.0.0",
+      "released": "2026-12-27",
+      "asset": {
+        "url": "https://github.com/FunniMonki/AnyShop/releases/download/v1.0.0/AnyShop-1.0.0.zip",
+        "sha256": "e789ac064f3b54beaa7b345c66e4976f96af14384fd2641d442155967cfbdc4d",
+        "size": 165463
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "AnyShop.asi",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "First release.\n\n- Every car mod shop sells every modification for the car you are driving, including Exclusive and Ultimate Edition / premium items.\n- Hidden and challenge-locked mod items are shown and can be bought.\n- Normal shop prices still apply.\n\nDownload AnyShop-1.0.0.zip for the built AnyShop.asi, source, addon header and MinHook."
+      }
+    }
+  ]
+}

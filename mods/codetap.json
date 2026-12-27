@@ -1,0 +1,64 @@
+{
+  "schema": 1,
+  "id": "codetap",
+  "name": "CodeTap",
+  "author": "KingofKFCJamal",
+  "homepage": "https://github.com/KingofKFCJamal/CodeTap-GTA6",
+  "license": "None given",
+  "kind": "mod",
+  "category": [
+    "gameplay"
+  ],
+  "summary": {
+    "en": "Type safe codes with your number keys.",
+    "nl": "Typ kluiscodes met je cijfertoetsen."
+  },
+  "description": {
+    "en": "You type the four digits and the mod presses the buttons on the keypad for you. For safes with a green display; door panels are untested. It uses VODKA's default arrow and Enter keys.",
+    "nl": "Jij typt de vier cijfers en de mod drukt voor je op de knoppen. Voor kluizen met een groen schermpje; deurpanelen zijn niet getest. De mod gebruikt de standaardtoetsen van VODKA (pijltjes en Enter)."
+  },
+  "how_to_use": {
+    "en": "Press F at the keypad, wait for READY and type the code. F2 closes the panel.",
+    "nl": "Druk op F bij het toetsenpaneel, wacht op READY en typ de code. F2 sluit het venster."
+  },
+  "images": [
+    "https://raw.githubusercontent.com/KingofKFCJamal/CodeTap-GTA6/main/art/CodeTap-Banner.png"
+  ],
+  "claims": {
+    "files": [],
+    "hotkeys": [
+      "F2"
+    ]
+  },
+  "requires": [
+    {
+      "id": "vicehook"
+    }
+  ],
+  "conflicts": [],
+  "versions": [
+    {
+      "version": "1.0.0",
+      "released": "2026-12-27",
+      "asset": {
+        "url": "https://github.com/KingofKFCJamal/CodeTap-GTA6/releases/download/v1.0.0/CodeTap-v1.0.0-win64.zip",
+        "sha256": "032ee11f3de781c625fa611402be19a7e9c14552c64d7559ff99200685764bbc",
+        "size": 1681732
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "CodeTap.asi",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "![CodeTap](https://raw.githubusercontent.com/KingofKFCJamal/CodeTap-GTA6/main/art/CodeTap-Banner.png)\n\nDownload **CodeTap-v1.0.0-win64.zip** and copy CodeTap.asi into your active mods folder beside ViceHook.dll.\n\nPress **F** or **Y** at a safe, wait for **READY**, and type four digits. The fourth digit starts playback automatically. Use Backspace to edit and F2 to close.\n\nRequires Windows x64, ViceHook and default VODKA keypad controls. Visual tracking can pause under glare or obstruction. Other keypad layouts are unverified."
+      }
+    }
+  ]
+}

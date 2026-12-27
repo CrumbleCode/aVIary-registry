@@ -1,0 +1,64 @@
+{
+  "schema": 1,
+  "id": "personal-vehicle",
+  "name": "Personal Vehicle",
+  "author": "FunniMonki",
+  "homepage": "https://github.com/FunniMonki/PersonalVehicle",
+  "license": "MIT",
+  "kind": "mod",
+  "category": [
+    "vehicles"
+  ],
+  "summary": {
+    "en": "Make the car you drive your own personal vehicle.",
+    "nl": "Maak van de auto waarin je rijdt je eigen auto."
+  },
+  "description": {
+    "en": "Asks the game's own vehicle manager to register the car as Jason's or Lucia's. The author calls it experimental: save first.",
+    "nl": "Vraagt het voertuigbeheer van het spel om de auto op naam van Jason of Lucia te zetten. De maker noemt het experimenteel: sla eerst op."
+  },
+  "how_to_use": {
+    "en": "Sit at the wheel in free roam and open Addons > Personal Vehicle > Make It My Personal Vehicle in Kerosene. Stay seated until it says the car is yours.",
+    "nl": "Zit achter het stuur in vrij spel en open in Kerosene Addons > Personal Vehicle > Make It My Personal Vehicle. Blijf zitten tot er staat dat de auto van jou is."
+  },
+  "images": [],
+  "claims": {
+    "files": [],
+    "hotkeys": []
+  },
+  "requires": [
+    {
+      "id": "vicehook"
+    },
+    {
+      "id": "kerosene",
+      "min": "0.15.0-alpha"
+    }
+  ],
+  "conflicts": [],
+  "versions": [
+    {
+      "version": "1.0.0",
+      "released": "2026-12-27",
+      "asset": {
+        "url": "https://github.com/FunniMonki/PersonalVehicle/releases/download/v1.0.0/PersonalVehicle-1.0.0.zip",
+        "sha256": "75c411357b2b05a65c241d1213d4ebc3c565b1bcece09efd5718dd54af498762",
+        "size": 348010
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "PersonalVehicle.asi",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "First release.\n\n- Make It My Personal Vehicle: hands the car you are driving to the story vehicle manager as Jason or Lucia.\n- Ported from Kerosene PR #419 by fraustiz.\n- Experimental: save before trying.\n\nDownload PersonalVehicle-1.0.0.zip for the built PersonalVehicle.asi, source, headers and build script."
+      }
+    }
+  ]
+}

@@ -1,0 +1,73 @@
+{
+  "schema": 1,
+  "id": "coil-fsd",
+  "name": "Coil FSD",
+  "author": "sephirods",
+  "homepage": "https://github.com/sephirods/coil-fsd",
+  "license": "MIT",
+  "kind": "mod",
+  "category": [
+    "vehicles"
+  ],
+  "summary": {
+    "en": "Your car drives itself to your waypoint, with a live dashboard.",
+    "nl": "Je auto rijdt zelf naar je bestemming, met een live dashboard."
+  },
+  "description": {
+    "en": "Four driving styles, from keeping to the limit to racing. The small display shows the road, traffic and turns around you.",
+    "nl": "Vier rijstijlen, van netjes volgens de regels tot racen. Het schermpje toont de weg, het verkeer en de bochten om je heen."
+  },
+  "how_to_use": {
+    "en": "Set a waypoint and press LB + D-pad right or Numpad 1. Brake or accelerate to take over. F1 opens the settings.",
+    "nl": "Zet een bestemming en druk op LB + D-pad rechts of Numpad 1. Rem of geef gas om over te nemen. F1 opent de instellingen."
+  },
+  "images": [
+    "https://raw.githubusercontent.com/sephirods/coil-fsd/main/docs/images/cover.png",
+    "https://raw.githubusercontent.com/sephirods/coil-fsd/main/docs/images/widget_closeup.png",
+    "https://raw.githubusercontent.com/sephirods/coil-fsd/main/docs/images/overtaking_live.png",
+    "https://raw.githubusercontent.com/sephirods/coil-fsd/main/docs/images/curved_ramp_night.png",
+    "https://raw.githubusercontent.com/sephirods/coil-fsd/main/docs/images/night_highway_traffic.png"
+  ],
+  "claims": {
+    "files": [],
+    "hotkeys": [
+      "F1",
+      "Numpad1"
+    ]
+  },
+  "requires": [
+    {
+      "id": "vise"
+    }
+  ],
+  "conflicts": [],
+  "versions": [
+    {
+      "version": "1.1.1",
+      "released": "2026-12-27",
+      "asset": {
+        "url": "https://github.com/sephirods/coil-fsd/releases/download/v1.1.1/CoilFSD-v1.1.1.zip",
+        "sha256": "475cf807cdaa39f2e8e9be278c82708ec9953df4a17e6c49af2fffd35bba529c",
+        "size": 277222
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "plugins/fsd-radar.asi",
+          "to": "{exe}/plugins/"
+        },
+        {
+          "from": "scripts/**",
+          "to": "{exe}/scripts/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "### Install\n1. Download **`CoilFSD-v1.1.1.zip`** below.\n2. Extract it directly into your VISE/LARP **`bin`** folder (`plugins/fsd-radar.asi`, `scripts/fsd.luau`, `scripts/lib/fsd_ui.luau`).\n\n### What's New in v1.1.1\n- **Native Boat Autopilot (Experimental):** Switched watercraft navigation to `TASK::_TASK_VEHICLE_SAIL_TO_COORD` with forward/shore-avoidance flags (`15`).\n- **Dedicated Water HUD:** Replaces road asphalt, lane markings, traffic-light stop bar, and `LIM/MAX` speed sign with an open-water radar view and centered course ribbon.\n- **Boat Silhouettes & Cleaner Water Radar:** Nearby boats and yachts render with boat silhouettes instead of car/truck shapes, and on-foot pedestrian icons are hidden while on water.\n- **Boat Mode UI:** Hides `Street / Cruise / Fast / Race` labels in the widget, F1 panel, and D-pad mode notifications while driving a boat or jet ski.\n\n### Known Limitation\n- Boat autopilot is still experimental and not 100% perfect in tight turns or narrow docks due to limited documentation for GTA VI `1.0.2.1` watercraft natives. Car driving behavior is unchanged.\n"
+      }
+    }
+  ]
+}

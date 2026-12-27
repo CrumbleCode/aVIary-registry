@@ -1,0 +1,63 @@
+{
+  "schema": 1,
+  "id": "disguise",
+  "name": "Disguise",
+  "author": "xalatorn",
+  "homepage": "https://git.gtahub.st/xalatorn/disguise",
+  "license": "GPL-3.0",
+  "kind": "mod",
+  "category": [
+    "gameplay"
+  ],
+  "summary": {
+    "en": "Wear the clothes of somebody you knocked out, once.",
+    "nl": "Draag één keer de kleren van iemand die je bewusteloos sloeg."
+  },
+  "description": {
+    "en": "The disguise sits in your item wheel; throw it away to get your own clothes back. Jason wears men's clothes, Lucia women's. Based on The Contractor by ZazaTsar. Take the disguise off and save before you remove the mod.",
+    "nl": "De vermomming zit in je voorwerpenwiel; gooi hem weg om je eigen kleren terug te krijgen. Jason draagt mannenkleren, Lucia vrouwenkleren. Gebaseerd op The Contractor van ZazaTsar. Doe de vermomming uit en sla op voor je de mod verwijdert."
+  },
+  "how_to_use": {
+    "en": "Stand next to the person and press comma. Press it again to change back.",
+    "nl": "Ga naast de persoon staan en druk op de komma. Druk nog eens om weer om te kleden."
+  },
+  "images": [],
+  "claims": {
+    "files": [],
+    "hotkeys": [
+      ","
+    ]
+  },
+  "requires": [
+    {
+      "id": "vise",
+      "min": "0.9.10"
+    }
+  ],
+  "conflicts": [],
+  "versions": [
+    {
+      "version": "0.1.0",
+      "released": "2026-12-25",
+      "asset": {
+        "url": "https://git.gtahub.st/xalatorn/disguise/releases/download/v0.1.0/Disguise-0.1.0.zip",
+        "sha256": "25668d292cd25dae35df2f4188e0497f1c707220607d9f93859dbbbe1f933635",
+        "size": 38570
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "packages/disguise/**",
+          "to": "{exe}/packages/disguise/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "Take the clothes off somebody you knocked out and wear them once, as a disguise. First public version, early: keep a copy of your saves.\n\n**Needs** game build 1.0.2.1 and [VISE](https://github.com/letilav0/VISE/releases) 0.9.10.\n\n**Install**\n1. Close the game.\n2. Unzip `Disguise-0.1.0.zip` into the folder that holds `vise_core.dll` (for VODKA: `%LOCALAPPDATA%\\VODKA`).\n3. Start the game, knock somebody out, stand next to them and press comma.\n\nTo take the disguise off, throw it away in the item wheel or press comma again. To remove the mod, delete `packages\\disguise` with the game closed.\n\n**Known limits**\n- A disguise is not kept when you load a save.\n- The key is comma and cannot be changed in the game yet.\n\nBased on The Contractor by ZazaTsar, changed by xalatorn, not made or endorsed by ZazaTsar. GPL-3.0-only with additional terms, both are in the archive.\n\nSHA-256 of the archive: `25668d292cd25dae35df2f4188e0497f1c707220607d9f93859dbbbe1f933635`"
+      }
+    }
+  ]
+}

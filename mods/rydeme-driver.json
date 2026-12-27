@@ -1,0 +1,64 @@
+{
+  "schema": 1,
+  "id": "rydeme-driver",
+  "name": "Rydeme DRIVER",
+  "author": "kekelxd",
+  "homepage": "https://github.com/kekelxd/rydeme-driver",
+  "license": "GPL-3.0",
+  "kind": "mod",
+  "category": [
+    "gameplay"
+  ],
+  "summary": {
+    "en": "Work as a ride-hailing driver with an app on your phone.",
+    "nl": "Werk als taxichauffeur met een app op je telefoon."
+  },
+  "description": {
+    "en": "Take rides, build up regulars and now and then drive a getaway. In English, Portuguese, Spanish and French.",
+    "nl": "Neem ritten aan, krijg vaste klanten en rijd af en toe een vlucht. In het Engels, Portugees, Spaans en Frans."
+  },
+  "how_to_use": {
+    "en": "Open Rydeme DRIVER on the phone. Honk or press F6 to accept a ride, F5 to decline.",
+    "nl": "Open Rydeme DRIVER op de telefoon. Toeter of druk op F6 om een rit aan te nemen, F5 om te weigeren."
+  },
+  "images": [],
+  "claims": {
+    "files": [],
+    "hotkeys": [
+      "F5",
+      "F6"
+    ]
+  },
+  "requires": [
+    {
+      "id": "vise",
+      "min": "1.0.0"
+    }
+  ],
+  "conflicts": [],
+  "versions": [
+    {
+      "version": "1.1.0",
+      "released": "2026-12-27",
+      "asset": {
+        "url": "https://github.com/kekelxd/rydeme-driver/releases/download/v1.1.0/rydeme-driver-1.1.0.zip",
+        "sha256": "e714702c5d7dbc095e46f0977b340733247a46a1c2c0126b47848e7f9bb97d1d",
+        "size": 2024927
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "scripts/**",
+          "to": "{exe}/scripts/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "## Novidades\r\n\r\n- **Viagens longas entre cidades:** de vez em quando alguém pede para ir a outra cidade, a até 10 km, e paga 4x a tarifa.\r\n- **Passageiros com memória:** quem já andou com você volta, comenta a última viagem e pode virar cliente fiel, que paga 10% a mais.\r\n- **Despedida com voz:** o passageiro agradece ou dá tchau ao descer. Se a corrida foi ruim, ele reclama.\r\n- **Jason e Lucia separados:** cada um tem o próprio veículo, ganhos, nota, avaliações, nível e clientes. As frases também concordam com a Lucia.\r\n- **Listas que rolam:** veja todas as avaliações, corridas e clientes. Ficam guardadas as últimas 50 avaliações de cada personagem.\r\n\r\n## Correção\r\n\r\n- Uma corrida não é mais aceita sem querer quando a oferta aparece no meio de um toque no app.\r\n\r\n## Como atualizar\r\n\r\nFeche o jogo, baixe o `rydeme-driver-1.1.0.zip` abaixo e extraia na pasta do port, substituindo os arquivos. O progresso é mantido e fica com o Jason; a Lucia começa do zero e precisa registrar um veículo.\r\n\r\n## CONFIRMADO no jogo\r\n\r\n- Despedida com voz\r\n- Perfis separados de Jason e Lucia\r\n- App no celular dos dois personagens\r\n- Corridas com a Lucia\r\n- Viagens longas entre cidades\r\n- Passageiros com memória\r\n- Listas que rolam\r\n\r\nAchou algo errado? Abra uma Issue com o seu `vise.log`, sem o seu nome de usuário.\r\n\r\n---\r\n\r\n## English\r\n\r\n- **Long trips between cities** that pay 4x the fare.\r\n- **Riders who remember you:** they come back, comment on the last trip and can become regulars, who pay 10% more.\r\n- **Spoken goodbyes** when the rider gets out.\r\n- **Separate profiles for Jason and Lucia.** Existing progress stays with Jason; Lucia starts fresh and needs to register a vehicle.\r\n- **Scrolling lists** for reviews, rides and customers.\r\n- **Fixed:** an offer could be accepted by accident if it appeared while you were tapping in the app.\r\n\r\nTo update, close the game and extract the ZIP over the port folder, replacing the files.\r\n\r\n**Confirmed in game:** spoken goodbyes, separate profi"
+      }
+    }
+  ]
+}

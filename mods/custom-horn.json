@@ -1,0 +1,64 @@
+{
+  "schema": 1,
+  "id": "custom-horn",
+  "name": "Custom Horn",
+  "author": "FunniMonki",
+  "homepage": "https://github.com/FunniMonki/CustomHorn",
+  "license": "MIT",
+  "kind": "mod",
+  "category": [
+    "vehicles"
+  ],
+  "summary": {
+    "en": "Use your own sound file as your car horn.",
+    "nl": "Gebruik je eigen geluid als claxon."
+  },
+  "description": {
+    "en": "Plays a wav, mp3, flac or m4a file at the car while you hold the horn, and mutes the car's own horn.",
+    "nl": "Speelt een wav, mp3, flac of m4a af bij de auto zolang je toetert, en dempt de gewone claxon."
+  },
+  "how_to_use": {
+    "en": "In Kerosene: Addons > Custom Horn > Where Is the Folder?. Put your sounds there, press Rescan Horn Files and pick one.",
+    "nl": "In Kerosene: Addons > Custom Horn > Where Is the Folder?. Zet je geluiden daar, druk op Rescan Horn Files en kies er een."
+  },
+  "images": [],
+  "claims": {
+    "files": [],
+    "hotkeys": []
+  },
+  "requires": [
+    {
+      "id": "vicehook"
+    },
+    {
+      "id": "kerosene",
+      "min": "0.15.0-alpha"
+    }
+  ],
+  "conflicts": [],
+  "versions": [
+    {
+      "version": "1.0.0",
+      "released": "2026-12-27",
+      "asset": {
+        "url": "https://github.com/FunniMonki/CustomHorn/releases/download/v1.0.0/CustomHorn-1.0.0.zip",
+        "sha256": "c144cdf9a5acff553b88e533aac27f0f02e51fe60e75cd206014cb73582225ca",
+        "size": 351047
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "CustomHorn.asi",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "First release.\n\n- Drop .wav/.mp3/.flac/.wma/.m4a/.aac files in the addon folder and pick one.\n- Mutes the stock horn while the custom sound loops from the vehicle.\n- Adjustable volume, range and file rescan.\n\nDownload CustomHorn-1.0.0.zip for the built CustomHorn.asi, source, headers and build script."
+      }
+    }
+  ]
+}

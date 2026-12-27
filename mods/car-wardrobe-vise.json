@@ -1,0 +1,64 @@
+{
+  "schema": 1,
+  "id": "car-wardrobe-vise",
+  "name": "Car Trunk Wardrobe for VISE",
+  "author": "PPDzero-QA",
+  "homepage": "https://github.com/PPDzero-QA/car-wardrobe-vise",
+  "license": "GPL-3.0",
+  "kind": "mod",
+  "category": [
+    "characters"
+  ],
+  "summary": {
+    "en": "Open your full wardrobe at the back of your car.",
+    "nl": "Open je hele kledingkast bij de kofferbak van je auto."
+  },
+  "description": {
+    "en": "Opens the game's own safehouse wardrobe behind your personal or last-driven car. Based on Car Trunk Wardrobe from BBC Mods.",
+    "nl": "Opent de gewone kledingkast van je schuilplaats achter je eigen of laatst gebruikte auto. Gebaseerd op Car Trunk Wardrobe uit BBC Mods."
+  },
+  "how_to_use": {
+    "en": "Stand behind the car and use the Wardrobe prompt.",
+    "nl": "Ga achter de auto staan en gebruik de melding Wardrobe."
+  },
+  "images": [],
+  "claims": {
+    "files": [],
+    "hotkeys": []
+  },
+  "requires": [
+    {
+      "id": "vise"
+    }
+  ],
+  "conflicts": [
+    "bbc-mods"
+  ],
+  "versions": [
+    {
+      "version": "1.0.0",
+      "released": "2026-12-26",
+      "asset": {
+        "url": "https://github.com/PPDzero-QA/car-wardrobe-vise/releases/download/v1.0.0/car_wardrobe_vise.asi",
+        "sha256": "164818216d23cf2399e787fc98583b1f8859c24221d513366c800a8703318f60",
+        "size": 218112
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "car_wardrobe_vise.asi",
+          "to": "{exe}/plugins/"
+        }
+      ],
+      "keep_on_update": [
+        "{exe}/plugins/car_wardrobe_vise.ini"
+      ],
+      "changelog": {
+        "en": "Initial standalone VISE release ported from fxceless/bbc-mods (mods/car-wardrobe) for game build 1.0.2.1 (tested on Darner). Waits for player ped before hooking +0x4d9dab0 and auto-discovers the title TLS slot. Copy car_wardrobe_vise.asi and car_wardrobe_vise.ini into plugins/."
+      }
+    }
+  ]
+}

@@ -1,0 +1,79 @@
+{
+  "schema": 1,
+  "id": "volumetriks",
+  "name": "Volumetriks",
+  "author": "ztaxEvador",
+  "homepage": "https://github.com/ztaxEvador/Volumetriks",
+  "license": "MIT",
+  "kind": "mod",
+  "category": [
+    "gameplay"
+  ],
+  "summary": {
+    "en": "Volumetric explosions, fire and smoke, plus an air strike and a nuke.",
+    "nl": "Volumetrische ontploffingen, vuur en rook, plus een luchtaanval en een kernbom."
+  },
+  "description": {
+    "en": "Needs an NVIDIA RTX card with DLSS and Ray Reconstruction on. Stay more than 100 m from a strike and 2 km from a 20 kt bomb. The comments in the settings file are in French.",
+    "nl": "Heeft een NVIDIA RTX-kaart nodig met DLSS en Ray Reconstruction aan. Blijf meer dan 100 m van een aanval en 2 km van een bom van 20 kt. De uitleg in het instellingenbestand is in het Frans."
+  },
+  "how_to_use": {
+    "en": "Set a waypoint, open the menu with F3, arm with Enter and fire with F7.",
+    "nl": "Zet een bestemming, open het menu met F3, zet op scherp met Enter en vuur met F7."
+  },
+  "images": [
+    "https://raw.githubusercontent.com/ztaxEvador/Volumetriks/main/docs/nucleaire.png",
+    "https://raw.githubusercontent.com/ztaxEvador/Volumetriks/main/docs/explosions_variantes.png",
+    "https://raw.githubusercontent.com/ztaxEvador/Volumetriks/main/docs/feu.png",
+    "https://raw.githubusercontent.com/ztaxEvador/Volumetriks/main/docs/surfaces.png",
+    "https://raw.githubusercontent.com/ztaxEvador/Volumetriks/main/docs/avion.png"
+  ],
+  "claims": {
+    "files": [],
+    "hotkeys": [
+      "F3",
+      "F7"
+    ]
+  },
+  "requires": [
+    {
+      "id": "vise"
+    }
+  ],
+  "conflicts": [],
+  "versions": [
+    {
+      "version": "6.1",
+      "released": "2026-12-26",
+      "asset": {
+        "url": "https://github.com/ztaxEvador/Volumetriks/releases/download/v6.1/Volumetriks.6.1.zip",
+        "sha256": "0eb8e258ed01a2664e0f6ba2b33e639eeaac86621917c95f06034e7e4830a3ea",
+        "size": 13025342
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "Volumetriks 6.1/volumetriks.asi",
+          "to": "{exe}/plugins/"
+        },
+        {
+          "from": "Volumetriks 6.1/volumetriks.ini",
+          "to": "{exe}/plugins/"
+        },
+        {
+          "from": "Volumetriks 6.1/volumetriks_sounds/**",
+          "to": "{exe}/plugins/volumetriks_sounds/"
+        }
+      ],
+      "keep_on_update": [
+        "{exe}/plugins/volumetriks.ini"
+      ],
+      "changelog": {
+        "en": "Tire pop, underwater explosions, engine smoke and bugfixes"
+      }
+    }
+  ]
+}

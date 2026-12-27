@@ -1,0 +1,63 @@
+{
+  "schema": 1,
+  "id": "wardrobe-fashion",
+  "name": "Wardrobe Fashion",
+  "author": "morechaoskev",
+  "homepage": "https://github.com/morechaoskev/wardrobe-fashion",
+  "license": "GPL-3.0",
+  "kind": "mod",
+  "category": [
+    "menus"
+  ],
+  "summary": {
+    "en": "Try on clothes, hair, tattoos and jewelry, or become anyone in the game.",
+    "nl": "Pas kleren, kapsels, tatoeages en sieraden, of word iemand anders uit het spel."
+  },
+  "description": {
+    "en": "One menu to browse by brand, without any other mod. On VODKA, Native mods must be on in the launcher's Mods tab.",
+    "nl": "Eén menu om per merk te zoeken, zonder andere mod. Op VODKA moet Native mods aan staan op het tabblad Mods van de launcher."
+  },
+  "how_to_use": {
+    "en": "F3 opens the menu a few seconds after you are in the game.",
+    "nl": "F3 opent het menu, een paar seconden nadat je in het spel bent."
+  },
+  "images": [
+    "https://raw.githubusercontent.com/morechaoskev/wardrobe-fashion/main/docs/images/cover.jpg",
+    "https://raw.githubusercontent.com/morechaoskev/wardrobe-fashion/main/docs/images/menu.jpg"
+  ],
+  "claims": {
+    "files": [],
+    "hotkeys": [
+      "F3"
+    ]
+  },
+  "requires": [],
+  "conflicts": [],
+  "versions": [
+    {
+      "version": "0.5.1",
+      "released": "2026-12-27",
+      "asset": {
+        "url": "https://github.com/morechaoskev/wardrobe-fashion/releases/download/v0.5.1/wardrobe-fashion-v0.5.1.zip",
+        "sha256": "0bd6742eba15f160408b369b13ef051b7fbdc5e514f74d78a137f77015ba9332",
+        "size": 1792684
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "WardrobeFashion.asi",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [
+        "{mods}/WardrobeFashion.toml"
+      ],
+      "changelog": {
+        "en": "- **Jason and Lucia always keep underwear on.** Taking off a top or pants, or putting on a dress, no longer leaves them bare. Underwear or swimwear you pick yourself takes the place of the default."
+      }
+    }
+  ]
+}

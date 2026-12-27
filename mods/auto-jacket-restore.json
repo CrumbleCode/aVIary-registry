@@ -1,0 +1,58 @@
+{
+  "schema": 1,
+  "id": "auto-jacket-restore",
+  "name": "Auto Jacket Restore",
+  "author": "kAly-59",
+  "homepage": "https://github.com/kAly-59/auto-jacket-restore",
+  "license": "MIT",
+  "kind": "mod",
+  "category": [
+    "characters"
+  ],
+  "summary": {
+    "en": "Your jacket comes back when you take off body armor.",
+    "nl": "Je jas komt terug als je je kogelvrije vest uittrekt."
+  },
+  "description": {
+    "en": "Putting on armor takes your jacket off. This mod remembers the jacket and puts it back when the armor goes, for Jason, Lucia and your companion.",
+    "nl": "Een vest aantrekken haalt je jas weg. Deze mod onthoudt de jas en trekt hem weer aan als het vest uitgaat, voor Jason, Lucia en wie met je meeloopt."
+  },
+  "how_to_use": {
+    "en": "Nothing to do. Wear a jacket, put on armor and take it off again.",
+    "nl": "Je hoeft niets te doen. Draag een jas, trek een vest aan en doe het weer uit."
+  },
+  "images": [
+    "https://raw.githubusercontent.com/kAly-59/auto-jacket-restore/main/media/lucia-demo.gif"
+  ],
+  "claims": {
+    "files": [],
+    "hotkeys": []
+  },
+  "requires": [],
+  "conflicts": [],
+  "versions": [
+    {
+      "version": "1.1.2",
+      "released": "2026-12-26",
+      "asset": {
+        "url": "https://github.com/kAly-59/auto-jacket-restore/releases/download/v1.1.2/AutoJacketRestore.dll",
+        "sha256": "241af732b9977511dfb255fe874c9df68ff4d20385ff1b5ef2a2910dc96b0278",
+        "size": 34816
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "AutoJacketRestore.dll",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "## LMB support\r\n\r\nAJR now supports LARP More Better (LMB).\r\n\r\n**What’s new**\r\n\r\n- Added LMB compatibility with automatic runtime profile recognition.\r\n- Same standalone DLL for LMB v0.9.0, Darner v2026.12.25.01 and VODKA Continued v1.1.1, with no extra configuration.\r\n- Tested in-game on LMB v0.9.0.\r\n\r\n**Installation:** Replace any older AJR DLL in your loader’s `mods` folder with `AutoJacketRestore.dll`, then restart the game."
+      }
+    }
+  ]
+}

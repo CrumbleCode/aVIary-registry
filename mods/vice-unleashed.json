@@ -1,0 +1,78 @@
+{
+  "schema": 1,
+  "id": "vice-unleashed",
+  "name": "ViceUnleashed",
+  "author": "Claus-GS",
+  "homepage": "https://github.com/Claus-GS/ViceUnleashed",
+  "license": "MIT",
+  "kind": "mod",
+  "category": [
+    "vehicles"
+  ],
+  "summary": {
+    "en": "Manual gears, wheelies, rally stages and better cameras in one mod.",
+    "nl": "Zelf schakelen, wheelies, rallyritten en betere camera's in één mod."
+  },
+  "description": {
+    "en": "Everything from Vice Shift and Vice Wheelie, plus eight rally stages with spoken pace notes and a camera for planes and helicopters. Take those two mods out first: both are built in. With a PlayStation controller on VODKA you need SDL3 (System > Runtimes in its launcher).",
+    "nl": "Alles uit Vice Shift en Vice Wheelie, plus acht rallyritten met gesproken aanwijzingen en een camera voor vliegtuigen en helikopters. Haal die twee mods eerst weg: ze zitten er allebei in. Met een PlayStation-controller op VODKA heb je SDL3 nodig (System > Runtimes in de launcher)."
+  },
+  "how_to_use": {
+    "en": "F12, or hold R1 and D-pad up for half a second, opens the menu. Circle / Square or Page Up / Page Down shift.",
+    "nl": "F12, of R1 en D-pad omhoog een halve seconde vasthouden, opent het menu. Schakel met rondje / vierkant of Page Up / Page Down."
+  },
+  "images": [
+    "https://raw.githubusercontent.com/Claus-GS/ViceUnleashed/main/docs/media/rally.webp",
+    "https://raw.githubusercontent.com/Claus-GS/ViceUnleashed/main/docs/media/bike.webp",
+    "https://raw.githubusercontent.com/Claus-GS/ViceUnleashed/main/docs/media/drift.webp",
+    "https://raw.githubusercontent.com/Claus-GS/ViceUnleashed/main/docs/media/plane.webp",
+    "https://raw.githubusercontent.com/Claus-GS/ViceUnleashed/main/docs/media/helicopter.webp"
+  ],
+  "claims": {
+    "files": [],
+    "hotkeys": [
+      "F12",
+      "PageUp",
+      "PageDown"
+    ]
+  },
+  "requires": [
+    {
+      "id": "vicehook",
+      "min": "0.24.0"
+    }
+  ],
+  "conflicts": [
+    "vice-shift",
+    "vice-wheelie"
+  ],
+  "versions": [
+    {
+      "version": "1.2.0",
+      "released": "2026-12-26",
+      "asset": {
+        "url": "https://github.com/Claus-GS/ViceUnleashed/releases/download/v1.2.0/ViceUnleashed-1.2.0.zip",
+        "sha256": "70906334192ce1aed11a927dc468eb0e34d49eb6f402b76751b4e861f7c9527b",
+        "size": 7076069
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "asi/ViceUnleashed.asi",
+          "to": "{mods}/"
+        },
+        {
+          "from": "scripts/viceunleashed/**",
+          "to": "{mods}/scripts/viceunleashed/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "\n- **Bikes and quads turn in a wheelie.** With the front up the game leaves a motorbike a quarter of its steering or less\n  and a quad none at all. While a wheelie is on, the mod now turns the nose with the stick and brings the bike's path\n  round with it: tight when slow, wide when fast.\n- **Wheelie steering**, in the menu under Bikes, sets how much: 0 to 200 %. At 0 it is the game's own.\n- On all wheels, in the air, in a stoppie and in the game's own wheelie (with the dial as a guide) nothing is changed.\n- Ridden in the game on one PC, on a dirt bike (a Sanchez) and a quad. The dirt bike turns more than the quad; if yours\n  turns too little or too much, that is what the setting is for. Bicycles, other bikes and steering with the keyboard have\n  only been through the offline tests.\n- Everything else is as in 1.1.0.\n\n\n**Install:** close the game, then `install.bat -Mod ViceUnleashed-1.2.0.zip` from ViceHook's folder.\nOr by hand: `asi\\ViceUnleashed.asi` and `scripts\\viceunleashed` into the mods folder beside\n`ViceHook.dll`. Needs ViceHook 0.24.0 or newer.\n"
+      }
+    }
+  ]
+}

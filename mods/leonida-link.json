@@ -1,0 +1,70 @@
+{
+  "schema": 1,
+  "id": "leonida-link",
+  "name": "Leonida Link",
+  "author": "KatanaCZ",
+  "homepage": "https://github.com/KatanaCZ/leonida-link",
+  "license": "GPL-3.0",
+  "kind": "mod",
+  "category": [
+    "tools"
+  ],
+  "summary": {
+    "en": "Links your game to the Leonida Tracker website: progress follows by itself.",
+    "nl": "Koppelt je spel aan de website Leonida Tracker: je voortgang gaat vanzelf mee."
+  },
+  "description": {
+    "en": "When the game saves, your missions, items and map on trackleonida.pages.dev update. It can also show what is left on the game's own maps. The mod listens on your own PC only, and only that website may read from it.",
+    "nl": "Als het spel opslaat, worden je missies, spullen en kaart op trackleonida.pages.dev bijgewerkt. De mod kan ook op de kaarten in het spel tonen wat er nog is. Hij luistert alleen op je eigen pc en alleen die website mag eruit lezen."
+  },
+  "how_to_use": {
+    "en": "With the game running, open trackleonida.pages.dev and click Connect the game. F8 opens the menu in the game.",
+    "nl": "Open met het spel aan trackleonida.pages.dev en klik op Connect the game. F8 opent het menu in het spel."
+  },
+  "images": [
+    "https://raw.githubusercontent.com/KatanaCZ/leonida-link/main/docs/banner.webp",
+    "https://raw.githubusercontent.com/KatanaCZ/leonida-link/main/docs/flow-en.webp",
+    "https://raw.githubusercontent.com/KatanaCZ/leonida-link/main/docs/guide-en.webp",
+    "https://raw.githubusercontent.com/KatanaCZ/leonida-link/main/docs/ingame-en.webp",
+    "https://raw.githubusercontent.com/KatanaCZ/leonida-link/main/docs/map-en.webp"
+  ],
+  "claims": {
+    "files": [],
+    "hotkeys": [
+      "F8"
+    ]
+  },
+  "requires": [
+    {
+      "id": "vicehook"
+    }
+  ],
+  "conflicts": [],
+  "versions": [
+    {
+      "version": "1.2.0",
+      "released": "2026-12-26",
+      "asset": {
+        "url": "https://github.com/KatanaCZ/leonida-link/releases/download/v1.2.0/leonida-link-vicehook-1.2.0.zip",
+        "sha256": "9f51d7a057a9020ed05ef129072c3c5a338f7439ca7769a85545702f80237a1c",
+        "size": 433336
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "LeonidaLink.asi",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [
+        "{mods}/leonida-link.ini"
+      ],
+      "changelog": {
+        "en": "What you have left to find, on the game's own maps.\n\n**New on Windows**\n- **Markers on the maps**: the pause menu map and the minimap can show the cards, magazines, treasures, meteorites, stunts, labs and other places you have left. No missions and no random encounters. Press `F8`, choose **Markers on the maps**, then turn on each kind for each map. They are off until you do.\n- **Minimap**: it shows only the places nearest to you, from none to 250.\n- The list comes from [Leonida Tracker](https://trackleonida.pages.dev): with the game running, open the page and click **Connect the game**. A marker goes away when the game saves and the page shows the item as found.\n\n**Changed**\n- `F8` opens the menu, instead of `F11`. To use another key, edit `menu_key` in `leonida-link.ini` next to the mod.\n\n**On PengVIn**, the mod still follows your saves and tells you about new items. It has no markers on the maps.\n\n**Update**: close the game, then replace the old files with the new ones.\n\n| Your system | Download |\n|---|---|\n| Windows | `leonida-link-vicehook-1.2.0.zip` (needs [ViceHook](https://github.com/0x000NULL/vicehook/releases/latest) 0.16.0 or newer for the menu and the markers) |\n| Linux with PengVIn | `leonida-link-pengvin-1.2.0.zip` (needs ABI 1.4 mods) |\n\nEach download holds the install steps and the full source code. The markers were tried in the real game on Windows with ViceHook 0.35.0. Both builds pass automatic tests with stand-ins for ViceHook and PengVIn. If something fails in your game, please open an issue with your port and its log.\n\nThanks to Dimouch-Mod, wuruoye, XEL and VISE, whose work helped with the markers.\n"
+      }
+    }
+  ]
+}

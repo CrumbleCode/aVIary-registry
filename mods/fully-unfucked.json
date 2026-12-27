@@ -1,0 +1,63 @@
+{
+  "schema": 1,
+  "id": "fully-unfucked",
+  "name": "Fully Unfucked",
+  "author": "vake",
+  "homepage": "https://git.gtahub.st/vake/fully-unfucked",
+  "license": "GPL-3.0",
+  "kind": "mod",
+  "category": [
+    "tools"
+  ],
+  "summary": {
+    "en": "Repairs a save that is stuck on a double Fully Catered mission.",
+    "nl": "Herstelt een save die vastzit op een dubbele missie Fully Catered."
+  },
+  "description": {
+    "en": "For when the mission is in your list twice and the story won't go on in chapter 4. On a healthy save it does nothing. Back up your saves first. It works with ViceHook, not with VISE.",
+    "nl": "Voor als de missie twee keer in je lijst staat en het verhaal in hoofdstuk 4 niet verdergaat. Bij een gezonde save doet de mod niets. Maak eerst een kopie van je saves. Werkt met ViceHook, niet met VISE."
+  },
+  "how_to_use": {
+    "en": "Load the broken save and stay in free roam, away from the catering trucks. Wait for FIXED, up to a minute, and save to a new slot.",
+    "nl": "Laad de kapotte save en blijf in vrij spel, weg van de cateringwagens. Wacht op FIXED, hooguit een minuut, en sla op in een nieuw vak."
+  },
+  "images": [],
+  "claims": {
+    "files": [],
+    "hotkeys": []
+  },
+  "requires": [
+    {
+      "id": "vicehook",
+      "min": "0.10.0"
+    }
+  ],
+  "conflicts": [
+    "vise"
+  ],
+  "versions": [
+    {
+      "version": "3.0.0",
+      "released": "2026-12-25",
+      "asset": {
+        "url": "https://git.gtahub.st/vake/fully-unfucked/releases/download/v3.0.0/FullyUnfucked.asi",
+        "sha256": "24ff72595bfa7aeff2603b7659440a5857687a36548495322c76f653cd3c8446",
+        "size": 206336
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "FullyUnfucked.asi",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "**You can play Fully Catered now.** Earlier versions repaired the save by skipping the mission. This one takes away only\r\nthe copy that shouldn't be there, and leaves you the real mission to play.\r\n\r\nTo update, close the game and replace `FullyUnfucked.asi` with the new one. If 2.x already fixed your save, you don't\r\nneed this version.\r\n\r\n- **No keys and no questions.** Load the save and wait for FIXED. Then save to a new slot and play the mission. On a\r\n  healthy save the mod shows nothing.\r\n- **FIXED comes only after the copy has stayed away for five seconds.** If it comes back later in the same save, the mod\r\n  tells you.\r\n- **If the fix fails, the mod asks you to close the game** and keeps it from autosaving until you do, if ViceHook can.\r\n- **It needs ViceHook 0.10.0 or newer.** It can't fix a save with VISE. There, use\r\n  [2.1.0](https://github.com/VakeVX/fully-unfucked/releases/tag/v2.1.0), which skips the mission, or\r\n  [load the save once with ViceHook](https://github.com/VakeVX/fully-unfucked/blob/main/docs/compatibility.md#if-you-use-vise).\r\n- For developers: the mod is less than half the size, and the logic is still one file, `src/unfuck.h`."
+      }
+    }
+  ]
+}
