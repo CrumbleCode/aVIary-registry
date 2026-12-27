@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "id": "vi-interiors-homes",
-  "name": "VI Interiors: 141 More Homes",
+  "name": "VI Interiors: 147 More Homes",
   "author": "CrumbleCode",
   "homepage": "https://github.com/CrumbleCode/vi-interiors-win/releases/tag/homes",
   "license": "GPL-3.0",
@@ -10,8 +10,8 @@
     "gameplay"
   ],
   "summary": {
-    "en": "An addition to VI Interiors: 141 more homes to walk into, 17 of them with an upper floor, with people who live there.",
-    "nl": "Een uitbreiding voor VI Interiors: nog 141 huizen om binnen te lopen, 17 met een bovenverdieping, met mensen die er wonen."
+    "en": "An addition to VI Interiors: 147 more homes to walk into, 17 of them with an upper floor, with people who live there.",
+    "nl": "Een uitbreiding voor VI Interiors: nog 147 huizen om binnen te lopen, 17 met een bovenverdieping, met mensen die er wonen."
   },
   "description": {
     "en": "Farmhouses, bungalows, trailers, houses on stilts and houses at the water, all over Leonida. It takes the place of 46 More Homes and 59 More Homes and has all their homes, with 36 new ones in Key Lento: aVIary switches those two off, and you can then remove them. The download holds nothing of the game: the mod makes the homes out of your own game's files.",
@@ -22,6 +22,7 @@
     "nl": "Start het spel, laad je save en wacht tot de mod zegt dat de interieurs klaar zijn, binnen enkele minuten. Start het spel dan opnieuw. Elk huis heeft een deur op de kaart."
   },
   "images": [
+    "https://raw.githubusercontent.com/CrumbleCode/vi-interiors-win/main/windows/pictures/homes-4.jpg",
     "https://raw.githubusercontent.com/CrumbleCode/vi-interiors-win/main/windows/pictures/homes-3.jpg",
     "https://raw.githubusercontent.com/CrumbleCode/vi-interiors-win/main/windows/pictures/homes-2.jpg"
   ],
@@ -44,6 +45,35 @@
     "vi-interiors-homes-3"
   ],
   "versions": [
+    {
+      "version": "1.1.0",
+      "released": "2026-12-27",
+      "asset": {
+        "url": "https://github.com/CrumbleCode/vi-interiors-win/releases/download/homes/vi-interiors-homes-1.1.0.zip",
+        "sha256": "f4a13df383fffd8488f9e612ca9c9b3c6b7a794f059f0f95f0e315a3ab2285c8",
+        "size": 25822564
+      },
+      "builds": {
+        "larp-more-better": "works",
+        "victory-bogdy": "works",
+        "vodka": "works"
+      },
+      "install": [
+        {
+          "from": "addon-packs/recipes/**",
+          "to": "{mods}/addon-packs/recipes/"
+        }
+      ],
+      "keep_on_update": [],
+      "reviewed": {
+        "by": "CrumbleCode",
+        "on": "2026-12-27"
+      },
+      "changelog": {
+        "en": "Most homes now have a corner that shows who lives there: fishing rods, a drum kit, an easel, a sewing table and more. Eight more homes in Key Lento, two of them floating in the harbour; two homes with a misplaced door are out. In homes with stairs, people walk up and down them.",
+        "nl": "De meeste huizen hebben nu een hoekje dat toont wie er woont: hengels, een drumstel, een schildersezel, een naaitafel en meer. Acht huizen erbij in Key Lento, waarvan twee drijvend in de haven; twee huizen met een verkeerd geplaatste deur zijn eruit. In huizen met een trap lopen de bewoners op en af."
+      }
+    },
     {
       "version": "1.0.0",
       "released": "2026-12-26",
