@@ -1,0 +1,91 @@
+{
+  "schema": 1,
+  "id": "home-invasions",
+  "name": "Home Invasions",
+  "author": "CrumbleCode",
+  "homepage": "https://github.com/CrumbleCode/home-invasions",
+  "license": "MIT",
+  "kind": "mod",
+  "category": [
+    "gameplay"
+  ],
+  "summary": {
+    "en": "Break into the homes of VI Interiors: sneak past the people who live there, take what you find and be gone before the police come.",
+    "nl": "Breek in bij de huizen van VI Interiors: sluip langs de bewoners, neem mee wat je vindt en wees weg voor de politie er is."
+  },
+  "description": {
+    "en": "Works on the homes of VI Interiors; add 141 More Homes for most of them. Run at a locked door to break it open, which everybody hears, or open it quietly with the snap gun; the richest homes only give way to the snap gun. Jewels, marked bills, cash or drugs lie on the furniture, picked up with the game's own button and carried in the game's own bag. Every resident is different: some run, some hide and call the police, some give up, some fight. No stars until somebody calls or an alarm goes off, and a call can be stopped.",
+    "nl": "Werkt op de huizen van VI Interiors; de meeste zitten in de toevoeging 141 More Homes. Ren tegen een deur op slot om ze open te breken, wat iedereen hoort, of open ze stil met de snap gun; de rijkste huizen gaan alleen met de snap gun open. Juwelen, gemerkt geld, cash of drugs liggen op de meubels; je raapt ze op met de knop van het spel zelf en draagt ze in de tas van het spel. Elke bewoner is anders: sommigen vluchten, sommigen verstoppen zich en bellen de politie, sommigen geven zich over, sommigen vechten. Geen sterren tot iemand belt of een alarm afgaat, en een telefoontje kan je stoppen."
+  },
+  "how_to_use": {
+    "en": "Walk to the door of a home and stand still for a moment: you notice who is in and if there is an alarm. The settings are in HomeInvasions.ini.",
+    "nl": "Loop naar de deur van een huis en sta even stil: je merkt wie er thuis is en of er een alarm hangt. De instellingen staan in HomeInvasions.ini."
+  },
+  "images": [
+    "https://raw.githubusercontent.com/CrumbleCode/home-invasions/main/assets/cover.jpg",
+    "https://raw.githubusercontent.com/CrumbleCode/home-invasions/main/docs/screenshots/door.jpg",
+    "https://raw.githubusercontent.com/CrumbleCode/home-invasions/main/docs/screenshots/loot.jpg",
+    "https://raw.githubusercontent.com/CrumbleCode/home-invasions/main/docs/screenshots/resident.jpg",
+    "https://raw.githubusercontent.com/CrumbleCode/home-invasions/main/docs/screenshots/alarm.jpg"
+  ],
+  "claims": {
+    "files": [],
+    "hotkeys": []
+  },
+  "requires": [
+    {
+      "id": "vicehook",
+      "min": "0.19.0"
+    },
+    {
+      "id": "vise",
+      "min": "0.9.0"
+    },
+    {
+      "id": "vi-interiors",
+      "min": "0.7.1-win.11"
+    }
+  ],
+  "conflicts": [],
+  "versions": [
+    {
+      "version": "0.1.0",
+      "released": "2026-12-27",
+      "asset": {
+        "url": "https://github.com/CrumbleCode/home-invasions/releases/download/v0.1.0/HomeInvasions-0.1.0.zip",
+        "sha256": "96015b2a993d78e8cd21cce9f1ed2c2d66b0e919417c8af6eed5edad5a421664",
+        "size": 231254
+      },
+      "builds": {
+        "larp-more-better": "works",
+        "victory-bogdy": "works",
+        "vodka": "works"
+      },
+      "install": [
+        {
+          "from": "mods/HomeInvasions.asi",
+          "to": "{mods}/"
+        },
+        {
+          "from": "mods/HomeInvasions.ini",
+          "to": "{mods}/"
+        },
+        {
+          "from": "mods/HomeInvasions/**",
+          "to": "{mods}/HomeInvasions/"
+        }
+      ],
+      "keep_on_update": [
+        "{mods}/HomeInvasions.ini"
+      ],
+      "reviewed": {
+        "by": "CrumbleCode",
+        "on": "2026-12-27"
+      },
+      "changelog": {
+        "en": "First version.",
+        "nl": "Eerste versie."
+      }
+    }
+  ]
+}
