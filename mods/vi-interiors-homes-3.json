@@ -67,7 +67,8 @@
       "changelog": {
         "en": "First version.",
         "nl": "Eerste versie."
-      }
+      },
+      "available": false
     }
   ]
 }

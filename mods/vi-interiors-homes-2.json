@@ -68,7 +68,8 @@
       "changelog": {
         "en": "All homes made again: no more holes in the door frames or daylight beside the doors, a colour or wallpaper for every room, and three homes with an upper floor.",
         "nl": "Alle huizen opnieuw gemaakt: geen gaten meer in de deurlijsten of daglicht naast de deuren, een eigen kleur of behang voor elke kamer, en drie huizen met een bovenverdieping."
-      }
+      },
+      "available": false
     },
     {
       "version": "1.1.0",
@@ -98,7 +99,8 @@
       "changelog": {
         "en": "Every home is new inside, in ten looks, with whole kitchens. One home is gone, as its building already had an interior.",
         "nl": "Elk huis is vernieuwd, in tien stijlen, met volledige keukens. Eén huis is weg, omdat het gebouw al een interieur had."
-      }
+      },
+      "available": false
     }
   ]
 }
