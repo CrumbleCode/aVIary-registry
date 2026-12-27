@@ -38,12 +38,12 @@
   "conflicts": [],
   "versions": [
     {
-      "version": "0.2.0-beta",
+      "version": "0.2.1-beta",
       "released": "2026-12-27",
       "asset": {
-        "url": "https://github.com/Kronik19/radio-subs/releases/download/v0.2.0-beta/radio-subs-0.2.0-beta.zip",
-        "sha256": "cca1fc2ebfdf7ebf9421a811803d413e3196c1638337c8a7552e784932f5b5f2",
-        "size": 99284140
+        "url": "https://github.com/Kronik19/radio-subs/releases/download/v0.2.1-beta/radio-subs-0.2.1-beta.zip",
+        "sha256": "39e1b945e3b3cdc2450d6c761a5c407337317ae14edad27a29ccd00195434f2c",
+        "size": 99285292
       },
       "builds": {
         "vodka": "untested"
@@ -64,8 +64,8 @@
         "{mods}/radio-subs/translate.txt"
       ],
       "changelog": {
-        "en": "### Added\n\n- Police radio subtitles (dispatcher and officers) in Spanish and English.\n- Own F4 menu with tropical palette, per-option descriptions, mouse and gamepad; blocks camera and game controls while open.\n- Optional VISE (F6/F10 page) and vise-apps (Settings tab) integration, enabled according to what is installed, with a key-conflict warning.\n- Per-channel anchoring (All / Podcast only / Police only / None) with independent style and position for the unanchored channel; 'When the game speaks' per channel (Move aside / Hide / Nothing); automatic colours like the game.\n\n### Install\n\nThis package installs the mod with its F4 menu. The VISE and vise-apps pages are optional extras: the zip has the VISE files in a separate folder, to copy by hand. Requires VODKA 0.7.5+ and GTA VI 1.0.2.1; set Subtitles to On.\n\n### Menu options\n\n- Follow game settings: pick which subtitles use the game's style; the unanchored channel uses its own style and position.\n- Speaker name: shows who is speaking before each line (Game / On / Off).\n- Subtitle language: switches subtitle language between ES and EN.\n- Minimum duration: shortest time a line stays on screen.\n- Podcast subtitles / Police subtitles: turn each channel on or off.\n- When the game speaks: per channel, Move aside, Hide or Nothing.\n- Size / Background / Outline / Shadow: style of the unanchored channel's subtitles.\n- Position: move or reset the unanchored channel's subtitles.\n- Menu language: language of this panel only.\n- Close menu: saves and closes.\n\n### Credits\n\nEnglish police radio texts from the LeonidaPedia transcript catalogue (https://leonidapedia.wiki), Spanish translation own; separate removable file. Optional dependencies: VISE (letilav0) and vise-apps (bagelshootingvertigo); VISE ui_kit files are MIT (Copyright (c) 2026 letilav0).",
-        "es": "### Anadido\n\n- Subtitulos de la radio de policia (centralita y agentes) en espanol e ingles.\n- Menu F4 propio con paleta tropical, descripciones por opcion, raton y mando; bloquea camara y controles del juego mientras esta abierto.\n- Integracion opcional con VISE (pagina F6/F10) y vise-apps (pestana en Ajustes), activada segun lo instalado, con aviso de conflicto de tecla.\n- Anclaje por canal (Todos / Solo podcast / Solo policia / Ninguno) con estilo y posicion independientes para el canal no anclado; 'Cuando hable el juego' por canal (Apartarse / Ocultar / Nada); colores automaticos como el juego.\n\n### Instalacion\n\nEste paquete instala el mod con su menu F4. Las paginas de VISE y vise-apps son extras opcionales: el zip lleva los archivos de VISE en una carpeta aparte, para copiar a mano. Requiere VODKA 0.7.5+ y GTA VI 1.0.2.1; pon Subtitulos en Si.\n\n### Opciones del menu\n\n- Anclar al juego: elige que subtitulos usan el estilo del juego; el canal no anclado usa su propio estilo y posicion.\n- Nombre del hablante: muestra quien habla antes de cada frase (Juego / Si / No).\n- Idioma de subtitulos: cambia el idioma entre ES y EN.\n- Duracion minima: tiempo minimo que una frase sigue en pantalla.\n- Subtitulos de podcast / Subtitulos de policia: activa o desactiva cada canal.\n- Cuando hable el juego: por canal, Apartarse, Ocultar o Nada.\n- Tamano / Fondo / Contorno / Sombra: estilo de los subtitulos del canal no anclado.\n- Posicion: mueve o restablece los subtitulos del canal no anclado.\n- Idioma del menu: solo el idioma de este panel.\n- Cerrar menu: guarda y cierra.\n\n### Creditos\n\nTextos en ingles de la radio de policia del catalogo de transcripciones de LeonidaPedia (https://leonidapedia.wiki), traduccion al espanol propia; fichero aparte retirable. Dependencias opcionales: VISE (letilav0) y vise-apps (bagelshootingvertigo); las utilidades ui_kit de VISE son MIT (Copyright (c) 2026 letilav0)."
+        "en": "Fixed updater input and official VISE installation. Existing user files are preserved; F4 and police data remain available if a dependency fails. If the 0.2.0-beta updater fails, use the .exe or copy the .rar over the old install, keeping config.ini and estilo.ini.",
+        "es": "Actualizador interactivo e instalación de VISE oficial corregidos. Se conservan los ficheros existentes y, si falla una dependencia, siguen disponibles F4 y los datos de policía. Si falla el actualizador de 0.2.0-beta, usa el .exe o copia encima el .rar conservando config.ini y estilo.ini."
       }
     }
   ]
