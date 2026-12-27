@@ -71,7 +71,10 @@
         "uninstall_help": {
           "en": "First take the extra clothes off in the game and save. Then answer yes in the window.",
           "nl": "Trek eerst in het spel de extra kleding uit en sla op. Antwoord daarna met yes in het venster."
-        }
+        },
+        "placed": [
+          "{mods}/WardrobeStudio-setup-state.json"
+        ]
       }
     }
   ]

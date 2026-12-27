@@ -65,7 +65,7 @@ pull request and downloads the archives the pull request changes.
 | `versions[].install` | `from` glob in the zip -> `to` under `{mods}/` or `{exe}/`; `"program": true` lets a rule place `.exe` files; `"web": true` lets it place the `.js` of a phone app's web page |
 | `versions[].launch` | programs the player can start from aVIary: `from` (placed by a program rule) and a `label` |
 | `versions[].provides` | curators only: a helper this version brings its own copy of, as `id`, the helper `version` it matches and the `plugins` folder it loads that helper's plugins from. VISE gives `{"id": "vicehook", "version": "0.17.0", "plugins": "{exe}/plugins/"}`: while VISE is on, aVIary puts the ViceHook mods' `{mods}` files in that folder and switches ViceHook itself off. A mod that needs a newer ViceHook than `version` cannot be installed beside it |
-| `versions[].installer` | only when files cannot be placed: `file` (the `.exe`), `install_args`, `uninstall_args` or `uninstall_help` |
+| `versions[].installer` | only when files cannot be placed: `file` (the `.exe`), `install_args`, `uninstall_args` or `uninstall_help`, and `placed`: files under `{mods}/` or `{exe}/` that exist only while the mod is installed (one is enough). aVIary looks for them after the installer closes, and asks the player when they are not given. Only name a file you have seen appear and go |
 | `versions[].ini` | `key = value` lines a mod needs in another mod's ini (`file`, `section`, `key`, `value`); set while the mod is on, put back when it is off |
 | `versions[].builds` | per build: `works`, `untested` or `broken` |
 | `versions[].reviewed` | curator handle and date |
