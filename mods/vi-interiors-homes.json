@@ -14,8 +14,8 @@
     "nl": "Een uitbreiding voor VI Interiors: nog 147 huizen om binnen te lopen, 17 met een bovenverdieping, met mensen die er wonen."
   },
   "description": {
-    "en": "Farmhouses, bungalows, trailers, houses on stilts and houses at the water, all over Leonida. It takes the place of 46 More Homes and 59 More Homes and has all their homes, with 36 new ones in Key Lento: aVIary switches those two off, and you can then remove them. The download holds nothing of the game: the mod makes the homes out of your own game's files.",
-    "nl": "Boerderijen, bungalows, trailers, paalwoningen en huizen aan het water, over heel Leonida. Vervangt 46 More Homes en 59 More Homes en bevat al hun huizen, plus 36 nieuwe in Key Lento: aVIary zet die twee uit, en daarna kun je ze verwijderen. In de download zit niets van het spel: de mod maakt de huizen uit de bestanden van je eigen spel."
+    "en": "Farmhouses, bungalows, trailers, houses on stilts and houses at the water, all over Leonida. It takes the place of 46 More Homes and 59 More Homes and has all their homes, with 36 new ones in Key Lento. Update aVIary to 0.1.20 and it makes the switch for you. The download holds nothing of the game: the mod makes the homes out of your own game's files.",
+    "nl": "Boerderijen, bungalows, trailers, paalwoningen en huizen aan het water, over heel Leonida. Vervangt 46 More Homes en 59 More Homes en bevat al hun huizen, plus 36 nieuwe in Key Lento. Werk aVIary bij naar 0.1.20, dan regelt die de overstap voor je. In de download zit niets van het spel: de mod maakt de huizen uit de bestanden van je eigen spel."
   },
   "how_to_use": {
     "en": "Start the game, load your save and wait until the mod says that the interiors are ready, within a few minutes. Then start the game again. Every home has a door on the map.",
@@ -41,6 +41,10 @@
     }
   ],
   "conflicts": [
+    "vi-interiors-homes-2",
+    "vi-interiors-homes-3"
+  ],
+  "replaces": [
     "vi-interiors-homes-2",
     "vi-interiors-homes-3"
   ],
