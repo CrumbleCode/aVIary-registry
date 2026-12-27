@@ -1,0 +1,78 @@
+{
+  "schema": 1,
+  "id": "leonida-outfitters",
+  "name": "Leonida Outfitters",
+  "author": "SirReborn",
+  "homepage": "https://github.com/SirReborn/leonida-outfitters",
+  "license": "Source-available: free to use, no re-uploads or changed versions",
+  "kind": "mod",
+  "category": [
+    "characters"
+  ],
+  "summary": {
+    "en": "Over 24,000 extra pieces of clothing, a salon and a tattoo parlor for Jason and Lucia, free in the pause menu or for sale in the stores.",
+    "nl": "Meer dan 24.000 extra kledingstukken, een kapper en een tattooshop voor Jason en Lucia, gratis in het pauzemenu of te koop in de winkels."
+  },
+  "description": {
+    "en": "Formerly Wardrobe Studio. It builds its clothes from your own copy of the game, so it has its own installer: aVIary checks the download and starts that installer in a window. It takes a few minutes and needs about 3 GB of free space while it works. It also adds a folder to your game folder (pack\\wardrobe000) and changes none of the game's own files. Removing it opens the installer again, which takes everything out. If you play and save without the mod, the extra clothes leave that save.",
+    "nl": "Heette eerst Wardrobe Studio. De mod maakt de kleding uit je eigen spelbestanden en heeft daarom een eigen installer: aVIary controleert de download en start die installer in een venster. Dat duurt enkele minuten en vraagt zolang ongeveer 3 GB vrije ruimte. Er komt ook een map bij in je spelmap (pack\\wardrobe000); de bestanden van het spel zelf veranderen niet. Verwijderen opent de installer opnieuw, en die haalt alles weg. Speel en bewaar je daarna zonder de mod, dan verdwijnt de extra kleding uit die save."
+  },
+  "how_to_use": {
+    "en": "Close the game. In the installer window, choose a version and pick the same program you use in aVIary. Then start the game, get out of your car, and open Wardrobe Studio in the pause menu. In the Immersive version you visit a store instead.",
+    "nl": "Sluit het spel. Kies in het installervenster een versie en hetzelfde programma als in aVIary. Start daarna het spel, stap uit je auto en open Wardrobe Studio in het pauzemenu. In de Immersive-versie ga je naar een winkel."
+  },
+  "images": [
+    "https://raw.githubusercontent.com/SirReborn/leonida-outfitters/main/docs/images/readme/version-studio.jpg",
+    "https://raw.githubusercontent.com/SirReborn/leonida-outfitters/main/docs/images/readme/version-immersive.jpg",
+    "https://raw.githubusercontent.com/SirReborn/leonida-outfitters/main/docs/images/readme/banner.jpg"
+  ],
+  "claims": {
+    "files": [],
+    "hotkeys": []
+  },
+  "requires": [
+    {
+      "id": "vise",
+      "min": "1.0.0"
+    }
+  ],
+  "conflicts": [],
+  "versions": [
+    {
+      "version": "2.3.3",
+      "released": "2026-12-26",
+      "asset": {
+        "url": "https://github.com/SirReborn/leonida-outfitters/releases/download/v2.3.3/leonida-outfitters-2.3.3.zip",
+        "sha256": "549951d3646dcfb0a84a92f73d7995dc58cfe124fcbcac2d7172ddbda24e6688",
+        "size": 68477846
+      },
+      "builds": {
+        "vodka": "works",
+        "larpcity": "untested",
+        "larp-more-better": "untested",
+        "victory": "untested"
+      },
+      "install": [],
+      "keep_on_update": [],
+      "installer": {
+        "file": "setup/python/python.exe",
+        "install_args": [
+          "-I",
+          "-B",
+          "-c",
+          "import os,sys,runpy\nsys.argv=['easy.py','install']\n[os.chmod(os.path.join(r,f),128) for r,_,fs in os.walk(os.path.abspath('../..')) for f in fs]\ntry: runpy.run_path(os.path.abspath('../easy.py'),run_name='__main__')\nfinally: input('\\nPress Enter to close this window. ')"
+        ],
+        "uninstall_args": [
+          "-I",
+          "-B",
+          "-c",
+          "import os,sys,runpy\nsys.argv=['easy.py','uninstall']\n[os.chmod(os.path.join(r,f),128) for r,_,fs in os.walk(os.path.abspath('../..')) for f in fs]\ntry: runpy.run_path(os.path.abspath('../easy.py'),run_name='__main__')\nfinally: input('\\nPress Enter to close this window. ')"
+        ],
+        "uninstall_help": {
+          "en": "First take the extra clothes off in the game and save. Then answer yes in the window.",
+          "nl": "Trek eerst in het spel de extra kleding uit en sla op. Antwoord daarna met yes in het venster."
+        }
+      }
+    }
+  ]
+}
