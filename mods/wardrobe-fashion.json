@@ -58,6 +58,31 @@
       "changelog": {
         "en": "- **Jason and Lucia always keep underwear on.** Taking off a top or pants, or putting on a dress, no longer leaves them bare. Underwear or swimwear you pick yourself takes the place of the default."
       }
+    },
+    {
+      "version": "0.5.0",
+      "released": "2026-12-27",
+      "asset": {
+        "url": "https://github.com/morechaoskev/wardrobe-fashion/releases/download/v0.5.0/wardrobe-fashion-v0.5.0.zip",
+        "sha256": "3e269f1b0491266e818a2ad9a4c02fd61f2559fe53da37ffd5a1ef46efc4d085",
+        "size": 1784682
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "WardrobeFashion.asi",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [
+        "{mods}/WardrobeFashion.toml"
+      ],
+      "changelog": {
+        "en": "The same download as the [mod post](https://gta6-mods.fr/en/wardrobe-fashion/). Unzip it, put `WardrobeFashion.asi` into `vodka\\mods` (or VISE's `plugins` folder) and press F3. Coming from 0.3.0 or older, delete the old `viper_wardrobe_fashion.dll` first. Full steps are in the README.\n\n\n- **A new look.** Chrome, hot pink and dark glass in the style of the 2000s: every row has a picture, tabs and buttons shine, and the card shows the colors of a piece as dots.\n- **Brands.** A section of its own for 90 brands of the game, each with a picture and lettering drawn for this mod. A brand has a page for each kind of thing it makes. 31 of them say which real brand players and the press see in them, l"
+      }
     }
   ]
 }

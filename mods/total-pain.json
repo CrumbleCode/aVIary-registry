@@ -114,6 +114,32 @@
       "changelog": {
         "en": "**Tequila 0.7.1 classic now works with Total Pain.** Setup can recognize compatible Windows x64 runners outside its built-in list. Seeing **Other runner** means Setup found a candidate. The runner still needs to load native mods.\r\n\r\n- Fixed a startup failure where Setup accepted Tequila but Total Pain never loaded.\r\n- Added detection for Vodka Continued, including folders that also contain an older vodka.exe.\r\n- The ViceHook fix is included. Gameplay and controls are unchanged.\r\n\r\n### Install or update\r\nClose the game. Download **Total-Pain-R61-Setup.exe**, select the folder for the runner you play through and click **Install** or **Update**. Updates keep your settings. On Vodka 0.9.2, enabl"
       }
+    },
+    {
+      "version": "r61-beta.20261226.1",
+      "released": "2026-12-26",
+      "asset": {
+        "url": "https://github.com/realityoverlaystudio/GTA-VI-Total-Pain-MOD/releases/download/r61-beta.20261226.1/Total-Pain-R61-Setup.exe",
+        "sha256": "fa9826efc51ff6c0c21f64264017c777ba6a0b24496b81a3a448b8960441cee4",
+        "size": 99672576
+      },
+      "builds": {
+        "larp-more-better": "untested",
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [],
+      "keep_on_update": [],
+      "installer": {
+        "file": "Total-Pain-R61-Setup.exe",
+        "uninstall_help": {
+          "en": "In the installer, press Uninstall.",
+          "nl": "Druk in de installer op Uninstall."
+        }
+      },
+      "changelog": {
+        "en": "**R61 Beta · Dec 26 · ViceHook hotfix · Expect some jank.**\r\n\r\nFixed a startup conflict with ViceHook 0.31 and newer that could stop Total Pain with “Another mod is using a part of the game that Total Pain needs.”\r\n\r\n**Already installed?** Close the game, run the new Setup, choose the same folder and click Update. Your settings are kept.\r\n\r\n![Total Pain R61 Beta by Reality Overlay](https://github.com/realityoverlaystudio/GTA-VI-Total-Pain-MOD/raw/main/media/total-pain-wide.webp)\r\n\r\n### First install\r\n\r\n1. Download **Total-Pain-R61-Setup.exe** from Assets below. Windows x64 only. The game and runner are separate.\r\n2. Close the game and run Setup. Select your Vodka, LMB, LarpCity or VIctory Su"
+      }
     }
   ]
 }

@@ -66,6 +66,60 @@
       "changelog": {
         "en": "**Seven coins, with prices from the real market.** Buy and sell Bitcoin, Ethereum, Solana, XRP, Dogecoin, Litecoin and Ethereum Classic in the BitVice app, with the money of the game.\n\n- Prices are read from the internet every five minutes, with moves five times larger. Without internet the last prices stay, and you can turn it off in **BitVice → Coins → Live prices**.\n- New pages in the app: what everything is worth, the list of coins, and each coin with its chart of the week, what you paid and your profit.\n- Buy and sell 10%, 25%, 50% or all. Each trade costs 1%.\n- Mining pays about the same at any price of bitcoin.\n\n**Before updating:** make a copy of your save folder. Your mining carries over, but a save made by 0.5.0 does not open in older versions.\n\n**Install or update:** close the game and extract the ZIP into your VISE folder, replacing the files. The step by step is on the [mod's page](https://github.com/pdkomito/bitvice-gta6#install).\n\n**Coming from 0.4.1?** The files changed names, and the two versions must not run together. First delete `plugins/mineracao.asi` and the `mineracao_placa_*` files in `mods/stream/addon`. Your mining stays in your saves.\n\nPrices are Binance's public market data (CC BY-NC-SA 4.0), for uses that make no money. Binance has no part in this mod and does not endorse it.\n\nTested with GTA VI 1.0.2.1 and VISE 0.9.8. Story mode only.\n"
       }
+    },
+    {
+      "version": "0.4.3",
+      "released": "2026-12-27",
+      "asset": {
+        "url": "https://github.com/pdkomito/bitvice-gta6/releases/download/v0.4.3/BitVice-0.4.3.zip",
+        "sha256": "931f948a424996f11dcc7e23a2c9ba6e4e06c0e8c3855694df728a1f1a3e6f13",
+        "size": 4672606
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "plugins/bitvice.asi",
+          "to": "{exe}/plugins/"
+        },
+        {
+          "from": "mods/stream/addon/**",
+          "to": "{exe}/mods/stream/addon/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "**BitVice opens every time on the phone.** After closing the app, its icon could stop answering until the phone was put away.\n\n- The arrows used inside the app no longer move the phone's home screen underneath.\n- `vise.log` now says which icon the phone highlights and how the app was opened.\n\n**Install or update:** close the game and extract the ZIP into your VISE folder, replacing the files. The step by step is on the [mod's page](https://github.com/pdkomito/bitvice-gta6#install).\n\n**Coming from 0.4.1?** The files changed names, and the two versions must not run together. First delete `plugins/mineracao.asi` and the `mineracao_placa_*` files in `mods/stream/addon`. Your mining stays in your"
+      }
+    },
+    {
+      "version": "0.4.2",
+      "released": "2026-12-26",
+      "asset": {
+        "url": "https://github.com/pdkomito/bitvice-gta6/releases/download/v0.4.2/BitVice-0.4.2.zip",
+        "sha256": "2220a8dbf232b3b2ab86d3ad984b98974784b4f1703a4a2b4ded5d42a2325108",
+        "size": 4671185
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "plugins/bitvice.asi",
+          "to": "{exe}/plugins/"
+        },
+        {
+          "from": "mods/stream/addon/**",
+          "to": "{exe}/mods/stream/addon/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "**The mod now speaks 13 languages** and follows the language your game is set to: English, French, German, Italian, Spanish, Mexican Spanish, Brazilian Portuguese, Polish, Russian, Korean, Japanese, and Traditional and Simplified Chinese.\n\n- District and shop names come from the game, in your language.\n- The rig name keyboard has the letters of each language.\n- The whole project is now in English, ready for contributions.\n\n**Install:** close the game and extract the ZIP into your VISE folder. The step by step is on the [mod's page](https://github.com/pdkomito/bitvice-gta6#install).\n\n**Coming from 0.4.1?** The files changed names, and the two versions must not run together. First delete `plug"
+      }
     }
   ]
 }

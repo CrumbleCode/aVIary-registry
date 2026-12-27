@@ -58,6 +58,52 @@
       "changelog": {
         "en": "Smart Trunk now also runs on Kerosene.\n\n- **New:** a Kerosene version, with the same features as the VISE one.\n- **Changed:** with the automatic on, your trunks are now also tidied when the game starts, not only when you turn it on or put a bag in. It is still off by default.\n\n### Downloads\nInstall only one of the two, on GTA VI 1.0.2.1. Save your game before using it for the first time.\n\n| File | For | Install |\n|---|---|---|\n| `smart_trunk-1.1.0.zip` | [VISE](https://github.com/letilav0/VISE) (tested with 1.0.0 and 1.1.0) | Extract into the folder that holds VISE's `scripts` folder and replace the old file, or drag the zip into VISE Manager |\n| `SmartTrunk-Kerosene-1.1.0.zip` | [Kerosene](https://github.com/ACDevkit/Kerosene) 0.15.0 | Extract `SmartTrunk.asi` into your `mods` folder, next to `Kerosene.asi` |\n\n### Known issues (Kerosene)\n- Tested on LarpMoreBetter only. If you use another launcher, please [tell me how it goes](https://github.com/jnsdias/smart-trunk/issues).\n- If the prompt does not appear behind your car after reloading the addons, load your save again.\n- On LarpMoreBetter, the result message uses Kerosene's style instead of the game's.\n"
       }
+    },
+    {
+      "version": "1.0.1",
+      "released": "2026-12-27",
+      "asset": {
+        "url": "https://github.com/jnsdias/smart-trunk/releases/download/v1.0.1/smart_trunk-1.0.1.zip",
+        "sha256": "7506ef990df3daaef9a1723cd4c24b9069065c75ffa2ac0be3f84100c5348afb",
+        "size": 18690
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "scripts/smart_trunk.luau",
+          "to": "{exe}/scripts/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "- Loot is now only moved when that frees at least one bag. Before, the prompt could also light up just to fill one bag further or to separate kinds of loot.\n\n**Requires** GTA VI 1.0.2.1 and [VISE](https://github.com/letilav0/VISE) (tested with 1.0.0).\n\n**Install or update:** extract `smart_trunk-1.0.1.zip` into the folder that holds VISE's `scripts` folder and replace the old file, or drag the zip into VISE Manager.\n"
+      }
+    },
+    {
+      "version": "1.0.0",
+      "released": "2026-12-27",
+      "asset": {
+        "url": "https://github.com/jnsdias/smart-trunk/releases/download/v1.0.0/smart_trunk-1.0.0.zip",
+        "sha256": "c67821940a1525e95f7b11a0966f436d332bd14c09af18135173c9c559e3cfa7",
+        "size": 18669
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "scripts/smart_trunk.luau",
+          "to": "{exe}/scripts/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "First release.\n\nStand behind your car, press **A** (Cross), and the loot in the trunk is packed into as few bags as possible. The automatic mode is optional and off by default.\n\n**Requires** GTA VI 1.0.2.1 and [VISE](https://github.com/letilav0/VISE) (tested with 1.0.0).\n\n**Install:** drag `smart_trunk-1.0.0.zip` into VISE Manager, or extract it into the folder that holds VISE's `scripts` folder.\n\nSave your game before using it for the first time.\n"
+      }
     }
   ]
 }

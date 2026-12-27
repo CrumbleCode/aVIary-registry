@@ -60,6 +60,31 @@
       "changelog": {
         "en": "New in 0.4.0:\n- New: backups of your outfits. A few seconds after an outfit changes, the mod writes them all, with their names, to a folder outside your mods folder. So removing the mod leaves them alone.\n- New: it can put them back. If you load a save that lost outfits, the mod asks if you want them back. It never replaces an outfit you have, and outfits you removed yourself stay removed.\n- New: a page in Kerosene (Addons > More Outfits) and in ViceMenu: Back Up Now, and Put Missing Outfits Back. In Kerosene you can pick an older backup too.\n- Fixed: after reloading plugins while playing, RENAME stopped working until you restarted the game.\n- Fixed: with ViceHook 0.34 and 0.35, names could only be typed in small letters.\n\n**Never start the game without the mod once you use outfits 11 and up.** Without it the game drops them at its next autosave. Now there is a backup if that happens, but still back up your saves.\n\nTested on VODKA (ViceHook 0.35.0, and VISE 0.9.9) and on larp-more-better 0.8.1 (VISE 1.0.1).\n\nThe method, the RENAME window and much of the code are Vausito's, from [More Saved Outfits and Rename](https://github.com/Vausito/more-saved-outfits-and-rename) (MIT). Install only one of the two. The controller input uses code from Kerosene (MIT).\n\nBy DarthPotato and Claude.\n"
       }
+    },
+    {
+      "version": "0.3.4-preview",
+      "released": "2026-12-26",
+      "asset": {
+        "url": "https://github.com/DarthPotato/more-outfits/releases/download/v0.3.4-preview/more-outfits-0.3.4.zip",
+        "sha256": "e528bede365d92c201819363b51a106525fd2a7fba49b39b11c6302fc989a1ef",
+        "size": 171745
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "asi/MoreOutfits.asi",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [
+        "{mods}/MoreOutfits.ini"
+      ],
+      "changelog": {
+        "en": "**64 saved outfits per character instead of 10, with names you type yourself.** They sit in the game's own Saved Outfits menu, for Jason and Lucia.\n\n- **Fixed: with ExtendedShops, opening the wardrobe could empty some saved outfits**, and the next save made that final. Outfits 11 and up are now safe from that. For the first ten, use ExtendedShops 1.3.1 or newer.\n- **Fixed: with ExtendedShops 1.3.0 or older and a newer VISE, outfits 11 and up could be hidden.**\n- **Fixed: on launchers like larp 1.4 the wardrobe stayed at 10 outfits.** The log then also says `script shared not found after 4 minutes`. This one was tested offline only, so please tell me if it works for you.\n- The hidden outfits "
+      }
     }
   ]
 }

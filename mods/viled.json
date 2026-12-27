@@ -21,7 +21,9 @@
     "en": "F3, or hold R2 + D-pad left, opens the panel. Go to WLED and pick Discover WLED.",
     "nl": "F3, of R2 + D-pad links vasthouden, opent het venster. Ga naar WLED en kies Discover WLED."
   },
-  "images": [],
+  "images": [
+    "https://git.gtahub.st/Vitsumi/VILED/raw/branch/main/assets/banner.jpg"
+  ],
   "claims": {
     "files": [],
     "hotkeys": [

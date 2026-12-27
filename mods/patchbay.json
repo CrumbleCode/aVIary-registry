@@ -182,6 +182,30 @@
       "changelog": {
         "en": "**Presses that come late or get lost, no weapon wheel, a phone that is hard to leave? Please update.** Also new: squad cars with sirens, and passers-by stay out of arrests.\n\n### Your input stays with the game\n\n- If its plugin was not loaded, Patchbay 0.71.1 still had VISE look for your controller, and that could take presses away from the game. Now it never does\n- Without the plugin a controller's buttons still work in Patchbay, its sticks do not, and the game tells you that `patchbay-panel.asi` is missing\n- Still stuck? Another mod can cause the same. Write `game_input_fallback = off` below `[vise]` in `vise.ini` and start the game again. If that does not help, open an issue with your `vise"
       }
+    },
+    {
+      "version": "0.71.3",
+      "released": "2026-12-27",
+      "asset": {
+        "url": "https://github.com/abyssalcurse/Patchbay/releases/download/v0.71.3/Patchbay-0.71.3.zip",
+        "sha256": "409b1900cbe9d1765817eabb66c9a15a837baba5cad062d27ddb51bf6d66fee3",
+        "size": 3011018
+      },
+      "builds": {},
+      "install": [
+        {
+          "from": "plugins/patchbay-panel.asi",
+          "to": "{exe}/plugins/"
+        },
+        {
+          "from": "scripts/**",
+          "to": "{exe}/scripts/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "**More than one runner? The setup now asks which one.** The mod itself is that of 0.71.2, so if you have that and only one runner, you do not need this.\n\n### The setup\n\n- `Patchbay SETUP.cmd` lists all your runners by name, Vodka or Tequila for example, with the Patchbay each one has. Type the number of the one you want\n- Until now it went on with the one it knew, and never showed a runner that VISE had not run with yet\n- When it is done, `R` takes you back to the list for the next one. In the menu it is `4`\n- A runner is not in the list? VISE has to be installed in it first. Or type `0` and pick its folder yourself\n\n### New in 0.71.2, if you come from an older one\n\n- One more cause of press"
+      }
     }
   ]
 }

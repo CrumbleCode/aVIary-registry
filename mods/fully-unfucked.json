@@ -58,6 +58,30 @@
       "changelog": {
         "en": "**You can play Fully Catered now.** Earlier versions repaired the save by skipping the mission. This one takes away only\r\nthe copy that shouldn't be there, and leaves you the real mission to play.\r\n\r\nTo update, close the game and replace `FullyUnfucked.asi` with the new one. If 2.x already fixed your save, you don't\r\nneed this version.\r\n\r\n- **No keys and no questions.** Load the save and wait for FIXED. Then save to a new slot and play the mission. On a\r\n  healthy save the mod shows nothing.\r\n- **FIXED comes only after the copy has stayed away for five seconds.** If it comes back later in the same save, the mod\r\n  tells you.\r\n- **If the fix fails, the mod asks you to close the game** and keeps it from autosaving until you do, if ViceHook can.\r\n- **It needs ViceHook 0.10.0 or newer.** It can't fix a save with VISE. There, use\r\n  [2.1.0](https://github.com/VakeVX/fully-unfucked/releases/tag/v2.1.0), which skips the mission, or\r\n  [load the save once with ViceHook](https://github.com/VakeVX/fully-unfucked/blob/main/docs/compatibility.md#if-you-use-vise).\r\n- For developers: the mod is less than half the size, and the logic is still one file, `src/unfuck.h`."
       }
+    },
+    {
+      "version": "2.1.0",
+      "released": "2026-12-24",
+      "asset": {
+        "url": "https://git.gtahub.st/vake/fully-unfucked/releases/download/v2.1.0/FullyUnfucked.asi",
+        "sha256": "0b7f6864ea67fa8063b3092b261913862d9bc153c57b31b651cf17f7264dc7e2",
+        "size": 233472
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "FullyUnfucked.asi",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "**Use this version only if you're on VISE.** With ViceHook, get 3.0.0 instead: it lets you play the mission.\r\n\r\nThis one repairs a save where Fully Catered is duplicated, but it **skips the mission**: the story goes on as if you had finished it.\r\n\r\n1. Close the game and back up your saves.\r\n2. Put `FullyUnfucked.asi` in the folder with your other `.asi` mods. You need VISE 0.7.0 or newer.\r\n3. Load the broken save and stay in free roam, away from the trucks.\r\n4. After about 20 seconds a message shows up. Press **Page Up** while it's on the screen.\r\n5. Wait for **FIXED**. Don't save or load meanwhile. Then save to a **new slot**.\r\n\r\nMissed the message? Press **Page Down** to check the save aga"
+      },
+      "available": false
     }
   ]
 }

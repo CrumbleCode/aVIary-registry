@@ -21,7 +21,9 @@
     "en": "Open the phone and pick Serpent. Steer with the arrow keys or D-pad; A or Enter starts, B or Backspace closes.",
     "nl": "Open de telefoon en kies Serpent. Stuur met de pijltjes of de D-pad; A of Enter start, B of Backspace sluit."
   },
-  "images": [],
+  "images": [
+    "https://raw.githubusercontent.com/grosskeks/Snake/main/banner.png"
+  ],
   "claims": {
     "files": [],
     "hotkeys": []
