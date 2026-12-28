@@ -45,6 +45,39 @@
   ],
   "versions": [
     {
+      "version": "0.7.1-win.14",
+      "released": "2026-12-28",
+      "asset": {
+        "url": "https://github.com/CrumbleCode/vi-interiors-win/releases/download/v0.7.1-win.14/vi-interiors-windows-0.7.1.zip",
+        "sha256": "d9dc1425dae9990fc04d58100d8d053d44ed9623e7d1b8ae7bfe72340a66f488",
+        "size": 9378935
+      },
+      "builds": {
+        "larp-more-better": "works",
+        "victory-bogdy": "works",
+        "vodka": "works"
+      },
+      "install": [
+        {
+          "from": "addon-packs.asi",
+          "to": "{mods}/"
+        },
+        {
+          "from": "addon-packs/recipes/**",
+          "to": "{mods}/addon-packs/recipes/"
+        }
+      ],
+      "keep_on_update": [],
+      "reviewed": {
+        "by": "CrumbleCode",
+        "on": "2026-12-28"
+      },
+      "changelog": {
+        "en": "Works on LarpMoreBetter 0.9 now: the mod did not recognise the game there. The buildings have not changed.",
+        "nl": "Werkt nu op LarpMoreBetter 0.9: de mod herkende het spel daar niet. Aan de gebouwen is niets veranderd."
+      }
+    },
+    {
       "version": "0.7.1-win.13",
       "released": "2026-12-27",
       "asset": {
