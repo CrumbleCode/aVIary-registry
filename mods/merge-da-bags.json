@@ -76,7 +76,8 @@
       "keep_on_update": [],
       "changelog": {
         "en": "## 1.0.5\r\n\r\n- The mod now asks the game how much space each kind of loot takes, instead of using its own fixed list. With mods that make your bags bigger, like Stash Bag Capacity, it should now fill them up properly. I haven't tested that together in the game, because I don't use such mods myself. Feedback is welcome ([#1](https://github.com/NaveeleaL/VItamins/issues/1)).\r\n- Loot I never measured, like Molly, Acid or Shrooms, now counts with its real size instead of a cautious guess.\r\n- Bags in trailers are now merged too, for example the ones you stored with my mod [Hitch Your Stash](https://github.com/NaveeleaL/VItamins/releases/tag/hitch-your-stash-v1.0.0). Stand within 12 m of the traile"
-      }
+      },
+      "available": false
     },
     {
       "version": "1.1.0",
