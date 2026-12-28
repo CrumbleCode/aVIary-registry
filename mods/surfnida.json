@@ -1,0 +1,48 @@
+{
+  "schema": 1,
+  "id": "surfnida",
+  "name": "surfnida",
+  "author": "xuzxultue",
+  "homepage": "https://github.com/xuzxultue/surfnida",
+  "license": "MIT",
+  "kind": "mod",
+  "category": [],
+  "summary": {
+    "en": "Real surfing for GTA VI on PC: big breaking waves, real riding and tricks. Free single player mod for VISE. Beta.",
+    "nl": "TODO: één eenvoudige zin over wat de mod doet."
+  },
+  "description": {},
+  "how_to_use": {
+    "en": "TODO: e.g. In the game, press F4.",
+    "nl": "TODO: bv. Druk in het spel op F4."
+  },
+  "images": [],
+  "claims": {
+    "files": [],
+    "hotkeys": []
+  },
+  "requires": [],
+  "conflicts": [],
+  "versions": [
+    {
+      "version": "0.84",
+      "released": "2026-12-27",
+      "asset": {
+        "url": "https://github.com/xuzxultue/Surfnida/releases/download/v0.84/Surfnida-Beta-0.84.zip",
+        "sha256": "7059ae77a205887c894c79849c49d3d1285d162c7ed9f7e68f493af67512ca33",
+        "size": 27185222
+      },
+      "builds": {},
+      "install": [
+        {
+          "from": "Surfnida Beta 0.84/files/plugins/surfnida-update.asi",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "**New in Beta 0.84**\n\n**Changed**\n- **He paddles like a real surfer now.** Paddling out is about three times slower and looks and sounds calmer. Everyone starts with it, also when you update from an older version. Catching and riding waves is the same as before\n- **Camera improvements.** Smoother when waves pass under you, while you lie, sit or swim\n\n**Added**\n- **Paddle speed** in Settings, if you want it faster: Real, Quick, Fast or Jet ski (the old speed)\n- **Tequila** is supported: the installer finds it by itself\n\n**Fixed**\n- Resting on the board with your nose towards the sea, you float over normal waves now. Only really steep ones still throw you off\n\n**Good to know**\n- It is still a beta. Found a bug? Please report it on GitHub\n- Free surfing is the same as before\n\n**This is a beta, so there may be bugs and glitches.** If something is wrong, press **Report a bug** in the installer and send it in here. Thank you!\n\n**Install or update:** close the game, unpack the whole zip, start `Install.cmd`, press **Install**. Coming from an older version? Just install over it, your settings and logbook stay. In the game press **F12**.\n\n**You need:** GTA VI 1.0.2.1 running through a port, and VISE 0.9.5 or newer. The installer checks both.\n\n**Ports:** made for every Windows port that runs VISE 0.9.5 or newer. Works on VODKA, larp-more-better and Tequila. The installer finds DILIH-Stable too (not played there by us yet). On another port? It should work the same, please tell us how it goes.\n\nSHA-256 of the zip: `7059ae77a205887c894c79849c49d3d1285d162c7ed9f7e68f493af67512ca33`\n"
+      }
+    }
+  ]
+}
