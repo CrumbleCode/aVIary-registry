@@ -32,7 +32,9 @@
       "min": "0.9.8"
     }
   ],
-  "conflicts": [],
+  "conflicts": [
+    "vc-network"
+  ],
   "versions": [
     {
       "version": "8",
