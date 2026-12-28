@@ -153,6 +153,29 @@
       }
     },
     {
+      "version": "0.8.0",
+      "released": "2026-12-28",
+      "asset": {
+        "url": "https://git.gtahub.st/VI-Nexus/Mission-Control/releases/download/v0.8.0/NexusToolkit.asi",
+        "sha256": "6ca7bd4c045caf86ff78a01e7a9277439486a68f175ff887af5f266c25306012",
+        "size": 3195904
+      },
+      "builds": {
+        "larp-more-better": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "NexusToolkit.asi",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "**Mission replays, the game's own way.** Replay a finished mission from the start or from any part, and the game takes you back to your save when it ends. Nothing in a replay counts. Save by hand first: the game loads your latest save for it. To play another part, press a mission once, then open Start From a Part.\r\n\r\n**The right character.** Each mission loads the character it was made for. Where either can play, choose Lucia or Jason. You can also pick a weapon set for the replay.\r\n\r\n**Stop a replay.** Skip This Mission ends it and takes you back to your save.\r\n\r\n**Pick Up Where I Left Off.** For a mission you didn't finish: go to its start on your map, and it carries on from the part you h"
+      }
+    },
+    {
       "version": "0.7.0",
       "released": "2026-12-28",
       "asset": {
