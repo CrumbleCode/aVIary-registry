@@ -67,7 +67,7 @@
       },
       "builds": {
         "larp-more-better": "untested",
-        "larp-more-better-native": "untested",
+        "larp-more-better-native": "works",
         "larpcity": "untested",
         "vodka": "untested"
       },
@@ -92,7 +92,7 @@
       },
       "builds": {
         "larp-more-better": "untested",
-        "larp-more-better-native": "untested",
+        "larp-more-better-native": "broken",
         "larpcity": "untested",
         "vodka": "untested"
       },
@@ -117,7 +117,7 @@
       },
       "builds": {
         "larp-more-better": "untested",
-        "larp-more-better-native": "untested",
+        "larp-more-better-native": "broken",
         "larpcity": "untested",
         "vodka": "untested"
       },
@@ -142,7 +142,7 @@
       },
       "builds": {
         "larp-more-better": "untested",
-        "larp-more-better-native": "untested",
+        "larp-more-better-native": "broken",
         "larpcity": "untested",
         "vodka": "untested"
       },
