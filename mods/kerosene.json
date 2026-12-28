@@ -515,7 +515,8 @@
       },
       "builds": {
         "larpcity": "untested",
-        "vodka": "untested"
+        "vodka": "untested",
+        "larp-more-better-native": "works"
       },
       "install": [
         {
