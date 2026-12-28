@@ -111,6 +111,26 @@
       "changelog": {
         "en": "## GyroAim v0.1.0\n\nStandalone pure-Rust 6-DOF gyro aiming & tilt steering mod (`GyroAim.dll`) for **VODKA** (GTA VI Xbox Series build `1.0.2.1`).\n\nNo custom `vodka.exe` fork or ViceHook required — just drop `GyroAim.dll` into your `mods\\` folder and play.\n\n### Highlights\n- **Broad controller support:**\n  - **DualShock 4** (both revisions + Sony wireless adapter / virtual DS4) over USB & Bluetooth via read-only Windows HID\n  - **DualSense & DualSense Edge** over USB & Bluetooth via read-only Windows HID\n  - **SDL3 motion pads** (Switch Pro, Steam Deck, 8BitDo, etc.) via non-destructive `SDL_GetGamepadSensorData` (skips Sony `0x054C` so PlayStation pads are never double-counted)\n- **Precision "
       }
+    },
+    {
+      "version": "0.4.0",
+      "released": "2026-12-28",
+      "asset": {
+        "url": "https://github.com/SixEyedVixen/gVIro-Aim/releases/download/v0.4.0/GyroAim-v0.4.0-win64.zip",
+        "sha256": "ea303187dd86bfb4b5ccbf5960648353928c44d801b9157e4489e7be63da7cb0",
+        "size": 413011
+      },
+      "builds": {},
+      "install": [
+        {
+          "from": "GyroAim.dll",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "## gVIro Aim (`GyroAim`) v0.4.0\r\n\r\nSet up button remapping inside the game, and a first native Linux version for the PengVIn layer. The remapping menu is by [Sandhu-Saabji](https://github.com/Sandhu-Saabji/gVIro-Aim).\r\n\r\n> **Linux is experimental:** the PengVIn version passes its automated tests, but has not been tried in the game yet. Please report what works and what doesn't.\r\n\r\n### What's New\r\n- **Button Remapping menu:** open the overlay (`F4` or RB + D-pad down) and choose **Button Remapping** at the bottom. Press the button, grip or trackpad you want to remap, then pick what it does and where. Trackpad, mouse and haptic settings are there too. Changes save to `GyroRemap.ini` right away"
+      }
     }
   ]
 }

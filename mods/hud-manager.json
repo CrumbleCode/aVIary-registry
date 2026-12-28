@@ -59,6 +59,29 @@
       "changelog": {
         "en": "- **Hunger and tiredness:** two new bars below the physique. They run down until your character eats or sleeps.\n- **Aiming hides the physique:** while you aim, only the focus bar and its level stay on screen.\n- **Everything works on a controller:** in the game, **Settings → Display → HUD Manager → All options on exit** opens every option, the same as F3.\n- **PlayStation buttons** on screen when you play with a DualShock 4 or a DualSense.\n\n**Update:** close the game and extract the ZIP over the old version. Your options stay.\n\n**Install:** close the game and extract the ZIP into your VISE folder, the one with `vise_core.dll`. The step by step is on the [mod's page](https://github.com/pdkomito/hud-manager-gta6#install).\n\nFor GTA VI 1.0.2.1. Tested on VISE 1.1.0. Story mode only.\n"
       }
+    },
+    {
+      "version": "1.0.0",
+      "released": "2026-12-27",
+      "asset": {
+        "url": "https://github.com/pdkomito/hud-manager-gta6/releases/download/v1.0.0/HUD-Manager-1.0.0.zip",
+        "sha256": "b4a27fa603ad43b735869d7fe279fcba1cb814b3a211c7719c7344531ea516ac",
+        "size": 1168397
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "scripts/**",
+          "to": "{exe}/scripts/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "First public version.\n\n- **On the HUD:** physique, cardio and focus levels, date, weather, distance left, engine revs, gear, speed, relationship, criminal profiles and the time left until you can switch characters.\n- **F3** opens the options: when each part shows, where it goes and how big it is.\n- **13 languages**, following the one your game is set to.\n\n**Install:** close the game and extract the ZIP into your VISE folder, the one with `vise_core.dll`. The step by step is on the [mod's page](https://github.com/pdkomito/hud-manager-gta6#install).\n\nFor GTA VI 1.0.2.1 and VISE 0.9.8. Story mode only.\n"
+      }
     }
   ]
 }

@@ -57,6 +57,98 @@
       "changelog": {
         "en": "New in 0.2.0:\n- Fixed: on a car with a sticker pack from the mod shop, every choice showed the same sticker. Now you get the one you choose.\n- New: the stickers of all 19 packs from the mod shop, 686 more designs, on any car with sticker spots. The car doesn't need the pack.\n- New: the Stickers row at the top of the menu picks the group, and Tab goes to the next one. If your car wears a pack, that one comes first of the packs. Every spot can have a sticker of another group.\n\nTested on Anachronic and larp-more-better 0.9.1, both with VISE 1.1.0.\n\nBy DarthPotato and Claude.\n"
       }
+    },
+    {
+      "version": "0.1.4",
+      "released": "2026-12-27",
+      "asset": {
+        "url": "https://github.com/DarthPotato/bumper-stickers/releases/download/v0.1.4/bumper-stickers-0.1.4.zip",
+        "sha256": "8db99c655512c11fde87bdd4f4ed9215123dc195fc435a4b9a9e3363a99e09f3",
+        "size": 180086
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "asi/BumperStickers.asi",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "New in 0.1.4:\n- Fixed: opening the sticker menu right after a car got its stickers back could leave some of them off or wrong.\n- Fixed: two cars of yours that look alike could end up sharing stickers. Each keeps its own now.\n- Fixed: switching the mod off in Kerosene (Addon Settings) only removed its page. Now it really stops. Your choices are kept.\n- A damaged save file of the mod no longer costs you the good lines, and a copy of it is kept.\n- If you press the key while the mod is still getting ready, the menu opens by itself as soon as it can.\n- Much less searching in the background when something can't be found.\n\nTested on VODKA (ViceHook 0.35.0, and VISE 0.9.9) and on larp-more-better 0."
+      }
+    },
+    {
+      "version": "0.1.3",
+      "released": "2026-12-26",
+      "asset": {
+        "url": "https://github.com/DarthPotato/bumper-stickers/releases/download/v0.1.3/bumper-stickers-0.1.3.zip",
+        "sha256": "9ad76b4aa1cfb6e31a4187fdb995d6e995b24c52bd34271c7714fc4a7afea058",
+        "size": 173061
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "asi/BumperStickers.asi",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "New in 0.1.3:\n- Open the sticker menu from Kerosene (Addons > Bumper Stickers) or ViceMenu (Plugins > Bumper Stickers), so you can use it with only a controller. Choose \"Open the Sticker Menu\", then close that menu.\n- The sticker menu shows the controller buttons when you use one.\n- Holding Enter, Backspace, A or B no longer counts as pressing it again and again.\n\nChecked in game: on VODKA with ViceHook 0.34.0 and Kerosene 0.15.0, and with Kerosene 0.13.5; on larp-more-better with VISE 0.9.9 and Kerosene 0.13.1. The controller buttons were only tried with a simulated controller.\n\nGood to know: on a special edition or a car with another bumper the stickers may not show (seen on a special Cara"
+      }
+    },
+    {
+      "version": "0.1.2",
+      "released": "2026-12-24",
+      "asset": {
+        "url": "https://github.com/DarthPotato/bumper-stickers/releases/download/v0.1.2/bumper-stickers-0.1.2.zip",
+        "sha256": "81b58ee588db094f9e23531a4aa2339e27452e9047eab4c8a9da9459d93562a0",
+        "size": 171606
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "asi/BumperStickers.asi",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "New in 0.1.2:\n- Fixed: the menu could close by itself, or do nothing until you restarted the game. The game moves its sticker data while you play, and the mod gave up on it.\n- It now looks again as often as needed, tells you to wait about 20 seconds, and opens the menu by itself when it's ready.\n- On cars with only one layout the menu starts on the first sticker spot.\n- Reloading mods right after the game starts no longer leaves it off, and reloading with the menu open no longer leaves the camera stuck.\n\nChecked in game with VISE 0.9.9: everything on VODKA; on larp-more-better that it starts, finds the stickers and recovers when they move.\n\nBy DarthPotato and Claude.\n"
+      }
+    },
+    {
+      "version": "0.1.1",
+      "released": "2026-12-23",
+      "asset": {
+        "url": "https://github.com/DarthPotato/bumper-stickers/releases/download/v0.1.1/bumper-stickers-0.1.1.zip",
+        "sha256": "3386d62d1c658fd50e338d5ebd5b141a1b7c89d2d0eea0050aade227c7bd3a24",
+        "size": 169740
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "asi/BumperStickers.asi",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "New in 0.1.1:\n- Fixed short stutters while the mod looked for your cars nearby.\n- Two identical cars you own no longer share stickers.\n- The menu key works on German, French and similar keyboards.\n- Fixed a possible crash when mods are reloaded while it's still getting ready.\n- Your saved stickers are never overwritten if their file can't be read.\n- Looks for the stickers again if the game wasn't ready yet. Before, it tried once and then said that no car has sticker spots.\n- Works when a folder name has accents or another alphabet in it.\n- Tells you when a car can't be changed.\n\nBy DarthPotato and Claude.\n"
+      }
     }
   ]
 }

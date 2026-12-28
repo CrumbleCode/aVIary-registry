@@ -1,0 +1,61 @@
+{
+  "schema": 1,
+  "id": "evail-drivehud",
+  "name": "Evail's DriveHUD",
+  "author": "evaildev",
+  "homepage": "https://github.com/evaildev/DriveHUD",
+  "license": "GPL-3.0",
+  "kind": "mod",
+  "category": [
+    "vehicles"
+  ],
+  "summary": {
+    "en": "A speedometer in four styles and your GPS route on the HUD and on the road.",
+    "nl": "Een snelheidsmeter in vier stijlen en je gps-route op de HUD en op de weg."
+  },
+  "description": {},
+  "how_to_use": {
+    "en": "Get into a vehicle. F3 opens the menu (controller: hold the right stick in and press D-pad down).",
+    "nl": "Stap in een voertuig. F3 opent het menu (controller: rechterstick ingedrukt houden en D-pad omlaag)."
+  },
+  "images": [
+    "https://raw.githubusercontent.com/evaildev/DriveHUD/main/images/gallery-7-styles.jpg",
+    "https://raw.githubusercontent.com/evaildev/DriveHUD/main/images/gallery-6-route.jpg",
+    "https://raw.githubusercontent.com/evaildev/DriveHUD/main/images/gallery-1-speedometer.jpg"
+  ],
+  "claims": {
+    "files": [],
+    "hotkeys": [
+      "F3"
+    ]
+  },
+  "requires": [],
+  "conflicts": [],
+  "versions": [
+    {
+      "version": "2.2.2",
+      "released": "2026-12-28",
+      "asset": {
+        "url": "https://github.com/evaildev/DriveHUD/releases/download/v2.2.2/evail-drivehud-v2.2.2.zip",
+        "sha256": "22786ad3d3329f89cf4db10f41ccb923df045bee582255859b99f5899680078b",
+        "size": 744561
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "works",
+        "larp-more-better": "works",
+        "larp-more-better-native": "works"
+      },
+      "install": [
+        {
+          "from": "evail-drivehud-v2.2.2/files/drivehud.dll",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "## Fixed\n- **ViceX works together with DriveHUD.** DriveHUD wrote over the start of a function ViceX looks for, so most of ViceX turned itself off when DriveHUD loaded first. The load order doesn't matter any more. Arrow up in the F3 menu doesn't pull out the phone with ViceX in either.\n- **Beside map sits right next to the minimap in both sizes.** The game has Settings > UI > Minimap Size, and DriveHUD only knew the large one, so with the normal size there was a gap. Now it follows the map, also when you change the size while playing.\n- **It follows HUD Placement and HUD Scale in larp-more-better** (F10 > Overlay, ultrawide only). A larger map no longer ends up under the speedometer.\n- **Hidden while the idle camera wanders.** When you sat still in a car for a minute, the speedometer stayed on screen, cut off by the black bar.\n\nTested in larp-more-better v0.9.1 at 1440p and in a 2560x1080 window. Not tested in vodka this time, or on a real ultrawide screen.\n\n## Install or update\nDownload `evail-drivehud-v2.2.2.zip`, unzip it and run `install.cmd`. Your settings are kept.\n"
+      }
+    }
+  ]
+}

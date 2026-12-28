@@ -108,6 +108,31 @@
       "changelog": {
         "en": "Close the game, unzip the download and put `LeonidaFashion.asi` into `vodka\\mods` (or VISE's `plugins` folder) in place of the old one, then press **F3**. Or double-click `Update Leonida Fashion.bat`, which does that for VODKA. Your looks and settings stay.\n\n**Fixed**\n\n- **Your clothes stay on in cars, on missions and at the wheel.** When the game takes them off, they go back on within a few seconds of standing still. A hat, glasses, a mask or a haircut you get in between stays on too. You no longer need **Keep my clothes** on **Always** for that.\n- **Carrying a bag of loot** (#1): the game can refuse new clothes then. The menu tells you so now, and your kept clothes go on by themselves once your hands are free.\n- **Dressed when you get up.** What Jason or Lucia had on is back a few steps from the bed.\n- **The camera finds the free side** next to walls and doors.\n\n**Also new**\n\n- **Cross Patch Jeans** and **Graffiti Patch Jeans** have names. Typing \"cross patch\", \"chrome hearts\" or \"jordan\" finds what you mean.\n- The settings say that underwear always stays on, and where to choose it.\n\n**Tested:** 192 automatic checks passed. An earlier build of 0.6.1 ran in the game (version 1.0.2.1, VODKA 0.9.2); the fixes for cars, missions and loot came after that and have not been tried in the running game yet. If something looks wrong, please open an issue or leave a comment on the mod page.\n\nEverything that changed is in the [changelog](https://github.com/morechaoskev/leonida-fashion/b"
       }
+    },
+    {
+      "version": "0.6.0",
+      "released": "2026-12-28",
+      "asset": {
+        "url": "https://github.com/morechaoskev/leonida-fashion/releases/download/v0.6.0/leonida-fashion-0.6.0.zip",
+        "sha256": "97bfd83518d712e42638b2f4f1db0cc4cc6d75bcc4eea2c1081e8b29efeb1a42",
+        "size": 2369089
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "LeonidaFashion.asi",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [
+        "{mods}/LeonidaFashion.toml"
+      ],
+      "changelog": {
+        "en": "Wardrobe Fashion is called **Leonida Fashion** now. Close the game, unzip the download and put `LeonidaFashion.asi` into `vodka\\mods` (or VISE's `plugins` folder), then press **F3**. Delete the old `WardrobeFashion.asi`; your looks and settings come along by themselves. Or double-click `Install Leonida Fashion.bat`, which does all of that for VODKA.\n\n**New**\n\n- **One store.** What only NPCs wear is on the same pages as the clothes Jason and Lucia can buy.\n- **My outfits.** Save all you have on, hair and tattoos too, and put it on again with one press. **Recently worn** has what you took off.\n- **Hair, beards and chains stay on.** When the game drops one, the mod puts it back.\n- **Body shape."
+      }
     }
   ]
 }

@@ -62,6 +62,60 @@
       "changelog": {
         "en": "**Available for both VISE and ViceHook.** Install only one of them.\n\n- **Phone.** The headlights no longer flash while your phone is out, so you can scroll with the D-pad in peace.\n- **Mod shops and garages.** The headlights no longer flash while you browse the menus there.\n\nYour settings are kept.\n\n**Download**\n\n- `Nosee-Flash-to-Pass-6.9-VISE.zip` if you use VISE\n- `Nosee-Flash-to-Pass-6.9-ViceHook.zip` if you use ViceHook\n\nEach zip has a README with the installation and the keys. Update the plugin (`.asi`) and the script together.\n\n**Needs** GTA VI 1.0.2.1 and one of these: VISE 0.6.2 or newer, or ViceHook 0.28.1 or newer. The newest version is best.\n"
       }
+    },
+    {
+      "version": "6.8",
+      "released": "2026-12-25",
+      "asset": {
+        "url": "https://github.com/NoseeMods/nosee-flash-to-pass/releases/download/v6.8/Nosee-Flash-to-Pass-6.8-VISE.zip",
+        "sha256": "7d4ad1667737cc8a4db9a150a9d03924821ded2a6d028bc53e0f23655b83d33e",
+        "size": 153646
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "scripts/**",
+          "to": "{exe}/scripts/"
+        },
+        {
+          "from": "plugins/**",
+          "to": "{exe}/plugins/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "**Available for both VISE and ViceHook.** Install only one of them.\n\n- **Controllers.** The mod now reads Xbox and PlayStation controllers (DualSense, DualShock 4, by cable or Bluetooth) in several ways of its own. It no longer depends on the launcher or the mod loader seeing the controller.\n\nYour settings are kept.\n\n**Download**\n\n- `Nosee-Flash-to-Pass-6.8-VISE.zip` if you use VISE\n- `Nosee-Flash-to-Pass-6.8-ViceHook.zip` if you use ViceHook\n\nEach zip has a README with the installation and the keys. Update the plugin (`.asi`) and the script together.\n\n**Needs** GTA VI 1.0.2.1 and one of these: VISE 0.6.2 or newer, or ViceHook 0.28.1 or newer. The newest version is best.\n"
+      }
+    },
+    {
+      "version": "6.7",
+      "released": "2026-12-21",
+      "asset": {
+        "url": "https://github.com/NoseeMods/nosee-flash-to-pass/releases/download/v6.7/Nosee-Flash-to-Pass-6.7-VISE.zip",
+        "sha256": "c6674f80f1eecd6453f5b16ca38727ffa12397703fa473a2f433d96ee009fa99",
+        "size": 133425
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "scripts/**",
+          "to": "{exe}/scripts/"
+        },
+        {
+          "from": "plugins/**",
+          "to": "{exe}/plugins/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "Now for ViceHook too.\n\n- There is a version for ViceHook. Nothing changes on VISE.\n- For the settings on ViceHook use [Nosee Mod Menu](https://github.com/NoseeMods/nosee-mod-menu) 1.5, the ViceHook version.\n\nYour settings are kept.\n\n**Download**\n\n- `Nosee-Flash-to-Pass-6.7-VISE.zip` if you use VISE\n- `Nosee-Flash-to-Pass-6.7-ViceHook.zip` if you use ViceHook\n\nEach zip has a README with the installation and the keys. Install only one of them.\n\n**Needs** GTA VI 1.0.2.1 and one of these: VISE 0.6.2, or ViceHook 0.28.1 or newer.\n"
+      }
     }
   ]
 }

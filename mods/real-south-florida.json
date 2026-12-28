@@ -62,6 +62,114 @@
       "changelog": {
         "en": "## What's new in 1.11.4\n\n- **The installer** tells you when LARP 0.9 cannot see VISE, and when the launcher is on drive G:, where car badges, signs and shoes cannot load.\n\n### Install\n1. Close the game.\n2. Extract the zip into a folder and double-click **Install.bat**.\n3. Press **Install** (or **Update** if an older version is there), then start the game.\n\nNeeds VISE 0.9.5 or newer.\n"
       }
+    },
+    {
+      "version": "1.11.3",
+      "released": "2026-12-26",
+      "asset": {
+        "url": "https://github.com/ZBGC/Real-South-Florida/releases/download/v1.11.3/Real-South-Florida-v1.11.3.zip",
+        "sha256": "b097f95619ef608891128317457c760277c8d64054c3a537b4fbb78d30adca3d",
+        "size": 11652252
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "bin/mods/**",
+          "to": "{exe}/mods/"
+        },
+        {
+          "from": "bin/scripts/**",
+          "to": "{exe}/scripts/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "## What's New in v1.11.3\n\n- **Synced v3.2.0 Release Alignment:** updated script version headers, `vise.mod.json`, and `Install.bat` to `1.11.3`.\n\n### Install\n1. Close GTA VI, VODKA, and Tequila.\n2. Extract the zip and double-click **`Install.bat`** (click **Install** or **Update**). Use **Customize parts** to toggle individual components or skip vehicle names if running another car pack (remembered automatically on future updates).\n3. Start the game. Built for **VISE v1.0.0+** (4,096 text-label slots, numeric `0x.zdd` overrides, native `.zmt` layouts, and 2 GiB parallel `.dgtex` loading).\n"
+      }
+    },
+    {
+      "version": "1.11.2",
+      "released": "2026-12-26",
+      "asset": {
+        "url": "https://github.com/ZBGC/Real-South-Florida/releases/download/v1.11.2/Real-South-Florida-v1.11.2.zip",
+        "sha256": "07bfd3a8a42efe8c0ed6c6200c6adb135f2401f1dd74dfe63073f321a28aea27",
+        "size": 11652235
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "bin/mods/**",
+          "to": "{exe}/mods/"
+        },
+        {
+          "from": "bin/scripts/**",
+          "to": "{exe}/scripts/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "## What's New in v1.11.2\n\n- **Synced v3.1.0 Release Alignment:** updated script version headers, `vise.mod.json`, and `Install.bat` to `1.11.2`.\n\n### Install\n1. Close GTA VI, VODKA, and Tequila.\n2. Extract the zip and double-click **`Install.bat`** (click **Install** or **Update**). Use **Customize parts** to toggle individual components or skip vehicle names if running another car pack (remembered automatically on future updates).\n3. Start the game. Built for **VISE v1.0.0+** (4,096 text-label slots, numeric `0x.zdd` overrides, and 2 GiB parallel `.dgtex` loading).\n"
+      }
+    },
+    {
+      "version": "1.11.1",
+      "released": "2026-12-26",
+      "asset": {
+        "url": "https://github.com/ZBGC/Real-South-Florida/releases/download/v1.11.1/Real-South-Florida-v1.11.1.zip",
+        "sha256": "abebebbd584cdbff82125adee7ae12f75b7db7044f102ed59dc3ca9b8efdbd39",
+        "size": 11652094
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "bin/mods/**",
+          "to": "{exe}/mods/"
+        },
+        {
+          "from": "bin/scripts/**",
+          "to": "{exe}/scripts/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "## What's New in v1.11.1\n\n- **Synced Script Headers & Persistent User Config:** updated header comments and `VERSION` strings to `1.11.1`, added optional `scripts/lib/user_real_south_florida.luau` override loading (preserved across updates), and refreshed `Install.bat`.\n\n### Install\n1. Close GTA VI, VODKA, and Tequila.\n2. Extract the zip and double-click **`Install.bat`** (click **Install** or **Update**). Use **Customize parts** to toggle individual components or skip vehicle names if running another car pack (remembered automatically on future updates).\n3. Start the game. Built for **VISE v1.0.0+** (4,096 text-label slots and 2 GiB parallel `.dgtex` loading).\n"
+      }
+    },
+    {
+      "version": "1.11.0",
+      "released": "2026-12-26",
+      "asset": {
+        "url": "https://github.com/ZBGC/Real-South-Florida/releases/download/v1.11.0/Real-South-Florida-v1.11.0.zip",
+        "sha256": "e077c8a9e085f91685a3926aaaa7d34d1363818d1c91c53d962e74e9e85f25a9",
+        "size": 11649558
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "bin/mods/**",
+          "to": "{exe}/mods/"
+        },
+        {
+          "from": "bin/scripts/**",
+          "to": "{exe}/scripts/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "## What's New in v1.11.0\n\n- **VISE v1.0.0 ready:** updated installer to set `text_label_max_overrides = 4096` and `text_label_store_kib = 2048` in `vise.ini`, added schema-valid `vise.mod.json` (`vise.mod.v1`) for VISE Manager installs, and synced version metadata with Real Florida Overhaul v3.0.0.\n\n### Install\n1. Close GTA VI, VODKA, and Tequila.\n2. Extract the zip and double-click **`Install.bat`** (click **Install** or **Update**). Standalone packs (`Real-iPhone`, `Real-Apps-VI`, `Real-South-Florida`, `Real-Brands-VI`) also include `vise.mod.json` for VISE v1.0.0 Manager installs.\n3. Start the game. Built for **VISE v1.0.0+** (4,096 text-label slots, 2 GiB parallel `.dgtex` pool loading, "
+      }
     }
   ]
 }

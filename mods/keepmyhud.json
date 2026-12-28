@@ -116,6 +116,34 @@
       "changelog": {
         "en": "# KeepMyHUD 1.1.0\n\nKeep GTA VI's original health, stamina, focus, bank balance and cash indicators visible. Configure each independently. This release improves ViceHook compatibility and lets keyboard and controller menus share input priority.\n\n### Added\n\n- Runtime feature checks with `getHookFeature` when available. Older providers still use export checks.\n- Support for ViceHook input ownership. When another registered menu takes priority, KeepMyHUD closes its settings and clears pending actions.\n\n### Improved\n\n- Ready messages work without a separate overlay window and show the available shortcuts using your current bindings.\n- SDK versions and build strings are logged for diagnostics. A n"
       }
+    },
+    {
+      "version": "1.2.0",
+      "released": "2026-12-28",
+      "asset": {
+        "url": "https://github.com/neocromicon/KeepMyHUD/releases/download/v1.2.0/KeepMyHUD-1.2.0-windows-x64.zip",
+        "sha256": "95a6a172a403933919bdd276b37c7da2cda179d3dc27cafcad2f916e0f7458c6",
+        "size": 227424
+      },
+      "builds": {
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "KeepMyHUD.dll",
+          "to": "{mods}/"
+        },
+        {
+          "from": "KeepMyHUD.ini",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [
+        "{mods}/KeepMyHUD.ini"
+      ],
+      "changelog": {
+        "en": "# KeepMyHUD 1.2.0\n\nKeep GTA VI's original health, stamina, focus, bank balance and cash indicators visible. You can now configure KeepMyHUD from the game's settings menu or keep using Ctrl+F7 as before.\n\n### Added\n\n- Optional Native Settings integration with eight controls for startup, the five HUD elements and both shortcuts. Thanks to [JGtm](https://github.com/JGtm) for [PR #4](https://github.com/neocromicon/KeepMyHUD/pull/4).\n- Bind punctuation and layout-specific keys such as German umlauts in the KeepMyHUD menu.\n- Set `MenuKey` or `ToggleKey` to `None` independently. Disabled shortcuts disappear from the startup notification.\n\n### Improved\n\n- Share one INI between both menus using `Conf"
+      }
     }
   ]
 }

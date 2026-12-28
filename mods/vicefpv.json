@@ -60,6 +60,29 @@
       "changelog": {
         "en": "\n- The name is written ViceFPV everywhere now, in the menu too. Nothing else has changed.\n\n\n**Install:** close the game, then `install.bat -Mod ViceFPV-0.14.1.zip` from ViceHook's folder.\nOr by hand: `asi\\ViceFPV.asi` into the mods folder beside `ViceHook.dll`.\nNeeds ViceHook 0.24.0 or newer, and a radio in USB joystick mode.\n"
       }
+    },
+    {
+      "version": "0.14.0",
+      "released": "2026-12-28",
+      "asset": {
+        "url": "https://github.com/Claus-GS/ViceFPV/releases/download/v0.14.0/ViceFPV-0.14.0.zip",
+        "sha256": "52dc21c4abab83bd605df4108929198a2fb5ca752362a3d2d34cd36dd5973e15",
+        "size": 358011
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "asi/ViceFPV.asi",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "\n- The first public version, and a new name: **Vice FPV**. It was called ViceDrone up to 0.13.4. The plugin is `ViceFPV.asi`, its settings are in\n  `ViceFPV.ini`. The flight, the camera and the menu are 0.13.4's.\n- The drone no longer drops to half its speed now and then with nothing in its way: a frame in which the game leaves its mods out\n  isn't taken for a hit any more.\n- If you have ViceDrone: take `ViceDrone.asi` out of the mods folder first, the two can't run together. Rename `ViceDrone.ini` to `ViceFPV.ini`\n  to keep your settings.\n\n\n**Install:** close the game, then `install.bat -Mod ViceFPV-0.14.0.zip` from ViceHook's folder.\nOr by hand: `asi\\ViceFPV.asi` into the mods folder besid"
+      }
     }
   ]
 }

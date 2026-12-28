@@ -125,6 +125,28 @@
       "changelog": {
         "en": "Extract the zip into the folder with your launcher's `.exe` (VODKA: the folder with `vodka.exe`; LMB: the `bin` folder). Needs GTA VI build 1.0.2.1 and [VISE 0.9.7 or newer](https://github.com/letilav0/VISE/releases/latest). Full steps are in the [README](https://github.com/clock-worked/better-atms#install).\n\n**Updating from 1.0.1 or newer:** close the game, delete `packages/atm_mod`, then extract the new version.\n**Updating from 1.0.0:** remove the old files first, see [Install](https://github.com/clock-worked/better-atms#install).\n\n## New in 1.2.2\n- New pictures of the Deposit page and the keypad\n- The mod itself works the same as 1.2.0, so you don't have to update from it. There is no 1.2"
       }
+    },
+    {
+      "version": "1.2.0",
+      "released": "2026-12-27",
+      "asset": {
+        "url": "https://github.com/clock-worked/better-atms/releases/download/v1.2.0/Better-ATMs-1.2.0.zip",
+        "sha256": "d28c5d981c02e9b48e126fae7fe9c06138e4b86c9d67c1015958d9b82917f567",
+        "size": 159430
+      },
+      "builds": {
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "packages/atm_mod/**",
+          "to": "{exe}/packages/atm_mod/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "Extract the zip into the folder with your launcher's `.exe` (VODKA: the folder with `vodka.exe`; LMB: the `bin` folder). Needs GTA VI build 1.0.2.1 and [VISE 0.9.7 or newer](https://github.com/letilav0/VISE/releases/latest). Full steps are in the [README](https://github.com/clock-worked/better-atms#install).\n\n**Updating from 1.0.1 or newer:** close the game, delete `packages/atm_mod`, then extract the new version.\n**Updating from 1.0.0:** remove the old files first, see [Install](https://github.com/clock-worked/better-atms#install).\n\n## New in 1.2.0\n- Type the amount with the number keys, or on a keypad on the ATM's screen (Y on the controller, F on the keyboard)\n- LB / RB (Q / E) are now sh"
+      }
     }
   ]
 }

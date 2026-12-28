@@ -332,6 +332,46 @@
       "changelog": {
         "en": "## 更新内容 / What's new\n\n- **支持第三方收音机播放自电台**。公寓室内外等第三方收音机选择自电台后，可正常播放本地音乐和网络广播，不再播放模板电台声音。外部播放和下车不熄火续播会显示曲名并支持轮盘操作提示，歌词字幕仍只在玩家自己的电台显示。\n- **固定使用游戏原生混音**。移除独立播放器，设置中移除「音频输出」选项，旧配置中的 `AudioMode` 会被自动忽略。自电台统一跟随游戏电台音量；RadioManager 桌面试听不受影响。\n- **字幕大小可分别调节**。新增电台字幕和警用字幕大小，范围 75%–200%，每次 5%，按 `X` 或手柄 `X` 恢复 100%。两类字幕以屏幕中线为分界，电台字幕向下扩展，警用字幕向上扩展，并自动换行或缩小超长文本。\n- **设置菜单拦截按键**。打开设置菜单时会阻止按键（尤其是左右键）冒泡到游戏，避免调整菜单时误操作游戏。\n\n<details>\n<summary>English</summary>\n\n- **Self Radio on third-party radios.** Apartment and other world radios can now play local music and internet streams when Self Radio is selected instead of the template station audio. External radios and playback that continues after leaving a vehicle show"
       }
+    },
+    {
+      "version": "0.7.1",
+      "released": "2026-12-28",
+      "asset": {
+        "url": "https://github.com/Rxdey/radio-subtitles-mod/releases/download/v0.7.1/radio-subtitles-v0.7.1.zip",
+        "sha256": "007821adcdff0fbf94eeac33e30c2311657c40a45d872152afa837c23e5b572a",
+        "size": 13388520
+      },
+      "builds": {
+        "larpcity": "untested"
+      },
+      "install": [
+        {
+          "from": "mods/radio-subtitles.asi",
+          "to": "{mods}/"
+        },
+        {
+          "from": "mods/self-radio/*.tsv",
+          "to": "{mods}/self-radio/"
+        },
+        {
+          "from": "mods/self-radio/*.txt",
+          "to": "{mods}/self-radio/"
+        },
+        {
+          "from": "mods/self-radio/*.md",
+          "to": "{mods}/self-radio/"
+        },
+        {
+          "from": "mods/self-radio/*.png",
+          "to": "{mods}/self-radio/"
+        }
+      ],
+      "keep_on_update": [
+        "{mods}/self-radio/config.ini"
+      ],
+      "changelog": {
+        "en": "- 调整本地音乐暂停方式，恢复时从原进度继续播放，减少关闭地图后意外跳歌的情况。\n- 修复 Native 模式下操作自电台菜单时，按键同时触发游戏操作的问题。"
+      }
     }
   ]
 }

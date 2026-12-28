@@ -1,0 +1,58 @@
+{
+  "schema": 1,
+  "id": "wait-your-turn",
+  "name": "Wait Your Turn",
+  "author": "dydrmr",
+  "homepage": "https://github.com/dydrmr/WaitYourTurn",
+  "license": "MIT",
+  "kind": "mod",
+  "category": [
+    "vehicles"
+  ],
+  "summary": {
+    "en": "Drivers wait behind you at red lights and in traffic, instead of honking and going round you.",
+    "nl": "Bestuurders wachten achter je bij rood licht en in de file, in plaats van te toeteren en je in te halen."
+  },
+  "description": {},
+  "how_to_use": {
+    "en": "Works by itself. Turn it off in ViceMenu > Plugins > Wait Your Turn.",
+    "nl": "Werkt vanzelf. Uitzetten kan in ViceMenu > Plugins > Wait Your Turn."
+  },
+  "images": [],
+  "claims": {
+    "files": [],
+    "hotkeys": []
+  },
+  "requires": [
+    {
+      "id": "vicehook",
+      "min": "0.12.0"
+    }
+  ],
+  "conflicts": [],
+  "versions": [
+    {
+      "version": "1.2.0",
+      "released": "2026-12-28",
+      "asset": {
+        "url": "https://github.com/dydrmr/WaitYourTurn/releases/download/v1.2.0/WaitYourTurn.1.2.0.zip",
+        "sha256": "702d1806ac9570d3e8def5fe9e3e222da65f204e7a26a289d04679aa04c59830",
+        "size": 144183
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "WaitYourTurn.asi",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "Drivers now also wait behind you at drawbridges, and the mod notices sooner that a railroad crossing is closing.\n\n**New**\n- Drawbridges: drivers wait behind you and keep quiet while the bridge is closed. This starts when the game closes the road, well before the gate comes down.\n- Railroad crossings: the mod notices earlier that a crossing is closing, also before the gate comes down. An open crossing still changes nothing.\n- Performance: a check of the game's memory that could be slow on some PCs is gone. If an earlier version slowed your game down while you stood still, this one should help.\n- The debug view has a second panel, `PERFORMANCE`, which shows what each part of the mod costs. The debug view is still off by default.\n\n**Still slow for you?** Please send a screenshot of both debug panels. [How to do that](https://github.com/dydrmr/WaitYourTurn#is-the-mod-slow-for-you)\n\n**Install or update:** copy `WaitYourTurn.asi` into your mods folder, next to `ViceHook.dll`, replacing the old one, and start the game.\n\nNeeds ViceHook 0.12.0 or newer; 0.32.0 or newer is recommended.\n"
+      }
+    }
+  ]
+}

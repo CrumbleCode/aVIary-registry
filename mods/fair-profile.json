@@ -53,6 +53,98 @@
       "changelog": {
         "en": "New in 0.5.4:\n- Fixed: switching the mod off in Kerosene (Addon Settings) only removed its page. Now it really stops, and the game counts everything as it always did.\n- Fixed: two penalties at the same moment could make the mod forget the first one, and then forgive a drop of a whole tier that should count.\n- With ACAB on, a cop who is hit twice and disappears in between still counts as a cop.\n- A switch that couldn't be saved is saved later instead of being lost.\n- The help lines fit in ViceMenu now.\n\nTested on VODKA (ViceHook 0.35.0, and VISE 0.9.9) and on larp-more-better 0.8.1 (VISE 1.0.1).\n\nBy DarthPotato and Claude.\n"
       }
+    },
+    {
+      "version": "0.5.3",
+      "released": "2026-12-24",
+      "asset": {
+        "url": "https://github.com/DarthPotato/fair-profile/releases/download/v0.5.3/fair-profile-0.5.3.zip",
+        "sha256": "a81504b55217bce06879d22ccbc2a3ac93da4b97b0f7b30f121bf9323985e7c3",
+        "size": 125335
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "asi/FairProfile.asi",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "New in 0.5.3:\n- Fixed: with Jason and Lucia together, the partner could escape a penalty that did count, if a forgiven one came right after it.\n- Fixed a possible crash when mods are reloaded while you play, mostly with VISE.\n- Fixed: after a few reloads, Kerosene could switch the mod off.\n- More careful when the game handles several penalties at the same moment, and when another mod changes the same function.\n- A typo in FairProfile.ini no longer switches something on or off.\n\nBy DarthPotato and Claude.\n"
+      }
+    },
+    {
+      "version": "0.5.2",
+      "released": "2026-12-23",
+      "asset": {
+        "url": "https://github.com/DarthPotato/fair-profile/releases/download/v0.5.2/fair-profile-0.5.2.zip",
+        "sha256": "589b4394bd19858a24b4e366c15bb2c088ff2f56886a0bf482f58b9b274df0eb",
+        "size": 122197
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "asi/FairProfile.asi",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "New in 0.5.2:\n- Much lighter: fixes the stutter some of you saw. It used to look at everyone nearby at once, several times a second. Now it's a few people per frame.\n- New switch \"Snitches only\", ON by default: only people who are on the phone, or were in the last two minutes, are free to knock out. This changes how the mod plays: turn it off and nobody who survives counts against you, as before.\n- New switch \"Bikers are free\", on by default. Turn it off if hitting bikers should count.\n- All three switches (with ACAB) are in ViceMenu: Plugins > Fair Profile, and Kerosene: Addons > Fair Profile.\n- When Jason and Lucia are together, the game gives both of them the penalty. If the mod forgives "
+      }
+    },
+    {
+      "version": "0.5.1",
+      "released": "2026-12-23",
+      "asset": {
+        "url": "https://github.com/DarthPotato/fair-profile/releases/download/v0.5.1/fair-profile-0.5.1.zip",
+        "sha256": "d9b1dd0c674e3a02e5a710d370e082416d48e4e82d5d3f20d343fdafa7983076",
+        "size": 110901
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "asi/FairProfile.asi",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "- Switch ACAB on and off in game: ViceMenu > Plugins > Fair Profile, or Kerosene > Addons > Fair Profile. Off by default, and it's remembered.\n- The game's sudden whole-tier drop only counts if a penalty counted in the last 5 minutes. (This rule hasn't come up in a test yet.)\n- Without a menu, `FairProfile.ini` still works."
+      }
+    },
+    {
+      "version": "0.5.0",
+      "released": "2026-12-23",
+      "asset": {
+        "url": "https://github.com/DarthPotato/fair-profile/releases/download/v0.5.0/fair-profile-0.5.0.zip",
+        "sha256": "13af56797855e0a099eecf30ecd82ef5c02934c7afcb8c75569dde07df391fcb",
+        "size": 109667
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "asi/FairProfile.asi",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "**New: the ACAB setting.** Turn it on and killing cops doesn't count against your Criminal Profile. It's off by default. Change `acab=no` to `acab=yes` in `FairProfile.ini` (it appears next to the plugin after the first start) and save: it works right away, even while you play.\n\n**Fixed with VISE:** a biker you knock off first and hit again later counts as a biker there too. Before, the plugin couldn't list the people nearby under VISE.\n\n**Install:** drop the zip, still zipped, onto ViceHook's `install.bat` (0.30 or newer), or copy `asi\\FairProfile.asi` into your launcher's `mods` folder (VISE: its `plugins` folder).\n"
+      }
     }
   ]
 }

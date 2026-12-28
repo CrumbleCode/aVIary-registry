@@ -144,6 +144,34 @@
       "changelog": {
         "en": "![ViceX 2.2](https://git.gtahub.st/Draco/ViceX/raw/branch/main/branding/png/banner-2.2.png)\r\n\r\nViceX 2.2.0: a picture of every vehicle, what you use most first, PlayStation controllers and four more game builds.\r\n\r\n**On Windows, download `ViceX-2.2.0.zip` below, under Assets.** `SHA256SUMS.txt` has the checksums. The \"Source code\" files are only the source.\r\n\r\n**Already have ViceX?** Close the game and run `update.bat`. **New here?** Extract the whole zip, close the game, run `install.bat` and choose your build. Your options stay. Start the game and press **F4** (**F9** in Mandy).\r\n\r\n**New**\r\n- **See each vehicle before you spawn it.** A picture beside the menu for 283 vehicles.\r\n- **The men"
       }
+    },
+    {
+      "version": "2.2.1",
+      "released": "2026-12-28",
+      "asset": {
+        "url": "https://git.gtahub.st/Draco/ViceX/releases/download/v2.2.1/ViceX-2.2.1.zip",
+        "sha256": "3632523c16a36e93ceaf07572314a83f9373064ad2d96dea2266acf160b9efac",
+        "size": 6469146
+      },
+      "builds": {
+        "darner": "untested",
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "mods/vicex.dll",
+          "to": "{mods}/"
+        },
+        {
+          "from": "mods/vicex/**",
+          "to": "{mods}/vicex/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "![ViceX 2.2](https://git.gtahub.st/Draco/ViceX/raw/branch/main/branding/png/banner-2.2.png)\r\n\r\n**ViceX 2.2.1 is an update focused on fixes and the menu's overall functionality.** The installer puts ViceX in your game again. It has no new options: what 2.2.0 brought is in [its own notes](https://git.gtahub.st/Draco/ViceX/releases/tag/v2.2.0).\r\n\r\n**On Windows, download `ViceX-2.2.1.zip` below, under Assets.** `SHA256SUMS.txt` has the checksums. The \"Source code\" files are only the source.\r\n\r\n**Fixed**\r\n- **`install.bat` 2.2.0 stopped with a red `Split-Path` error** when it looked for your game. It finds it again.\r\n- It also finds a game that is right on a drive, with no folder of its own.\r\n\r\n*"
+      }
     }
   ]
 }

@@ -341,6 +341,33 @@
       "changelog": {
         "en": "## Leonida Undead v1.8.0 — The mystery box is in the world\r\n\r\n### The mystery box\r\n- **A real 3D chest, in all four maps.** It stands in the arena, you cannot walk through it, and it has its own marker on the map.\r\n- **You open it on the spot.** Walk up to it and press **E** (right on the D-pad) to pay $1,500. It can no longer be opened from the F4 menu, which now only tells you how far it is or when it comes back.\r\n- **3D weapons.** The weapons cycle above the open chest as real 3D models, then yours stays in the air. Press **E** again to take it: you have 12 seconds, or it is lost.\r\n- **Co-op.** Everyone sees the same box, the same draw and the same weapon. One player at a time; each playe"
       }
+    },
+    {
+      "version": "2.0.0",
+      "released": "2026-12-28",
+      "asset": {
+        "url": "https://github.com/ssyst3mfr/leonida-undead/releases/download/v2.0.0/LeonidaUndead-v2.0.0.zip",
+        "sha256": "43b5e5134ade0d9cfc00b01f254e0708fb99e5163e1b84e1ca8dd0640b9a1a8f",
+        "size": 41334951
+      },
+      "builds": {
+        "darner": "untested",
+        "larpcity": "untested",
+        "victory": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "LeonidaUndead-v2.0.0/mods/**",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [
+        "{mods}/ZombieMode.ini"
+      ],
+      "changelog": {
+        "en": "## Leonida Undead v2.0.0 — Custom maps, Pack a Punch and perks\r\n\r\nThe biggest update since the mod came out.\r\n\r\n### 💬 The official Discord is open: https://discord.gg/pPHJhqWk2c\r\n**Custom maps are shared there, not here.** They are not in this zip and not on GitHub: to get maps made by the community, including classic zombies maps from other games, join the Discord and open the custom maps channel. It is also the place for help, bug reports and news.\r\n\r\n### Custom maps\r\n- **Play maps made by the community.** Put a map's folder in `mods\\ZombieMode\\custom map`, then **F4 > Custom map**. The line shows up when there is at least one map.\r\n- **What a map can have:** several rooms and floors, door"
+      }
     }
   ]
 }

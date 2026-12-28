@@ -1,0 +1,87 @@
+{
+  "schema": 1,
+  "id": "autodriveview",
+  "name": "AutoDriveView",
+  "author": "fjtb1989",
+  "homepage": "https://github.com/fjtb1989/AutoDriveView",
+  "license": "MIT",
+  "kind": "mod",
+  "category": [
+    "camera"
+  ],
+  "summary": {
+    "en": "First person when you get into a vehicle, third person when you get out. Made for Tequila.",
+    "nl": "Eerste persoon als je instapt, derde persoon als je uitstapt. Gemaakt voor Tequila."
+  },
+  "description": {},
+  "how_to_use": {
+    "en": "Page Up turns the switching on or off. End lets the view follow the steering.",
+    "nl": "Page Up zet het wisselen aan of uit. Met End kijkt de camera mee als je stuurt."
+  },
+  "images": [],
+  "claims": {
+    "files": [],
+    "hotkeys": [
+      "PageUp",
+      "End"
+    ]
+  },
+  "requires": [
+    {
+      "id": "vise",
+      "min": "1.1.0"
+    }
+  ],
+  "conflicts": [],
+  "versions": [
+    {
+      "version": "1.2.0",
+      "released": "2026-12-28",
+      "asset": {
+        "url": "https://github.com/fjtb1989/AutoDriveView/releases/download/v1.2.0/AutoDriveView-1.2.0-windows-x64.zip",
+        "sha256": "0a97cdf5a591a53b10848e0fccc58d87db068965c6cde8e4be2d78c99f214c48",
+        "size": 13955
+      },
+      "builds": {
+        "tequila": "works",
+        "larpcity": "broken",
+        "larp-more-better": "broken",
+        "larp-more-better-native": "broken",
+        "vodka": "broken",
+        "clancy": "broken",
+        "darner": "broken",
+        "victory": "broken",
+        "victory-bogdy": "broken",
+        "victory-suspect": "broken",
+        "jaxe": "broken",
+        "yotikz": "broken",
+        "kelvaroq": "broken",
+        "revive": "broken",
+        "palmline": "broken",
+        "limberdev": "broken",
+        "hyperport": "broken",
+        "vcrr": "broken",
+        "flint-vi": "broken",
+        "vivid": "broken",
+        "vdl-fsr": "broken",
+        "miamivice": "broken",
+        "ctavi": "broken",
+        "vigilante": "broken",
+        "omega": "broken",
+        "delphinium": "broken",
+        "bandaid": "broken",
+        "anachronic": "broken"
+      },
+      "install": [
+        {
+          "from": "plugins/AutoDriveView.asi",
+          "to": "{exe}/plugins/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "**New in v1.2.0 — Steer Look**\n\nPress **End** in first-person vehicle view to enable steering-based camera movement. Use the Xbox left stick or A/D to look into turns. The camera eases back toward center when you release the input and yields to manual right-stick movement.\n\n- **Page Up** toggles Auto View. Starts ON.\n- **End** toggles Steer Look independently. Starts OFF.\n- **F7** remains Tequila's manual view switch. Page Down is unassigned.\n\n### Install or upgrade\n\nFor Windows x64, Tequila Native 0.8.1, VISE 1.1.0 and game build 1.0.2.1. Close the game and extract **AutoDriveView-1.2.0-windows-x64.zip** into the Tequila folder. Replace only `plugins/AutoDriveView.asi`.\n\n### Previous version\n\n[Download v1.1.0 for Windows x64](https://github.com/fjtb1989/AutoDriveView/releases/download/v1.1.0/AutoDriveView-1.1.0-windows-x64.zip) · [v1.1.0 release notes](https://github.com/fjtb1989/AutoDriveView/releases/tag/v1.1.0)\n\n### ZIP SHA-256\n\n```\n0a97cdf5a591a53b10848e0fccc58d87db068965c6cde8e4be2d78c99f214c48\n```"
+      }
+    }
+  ]
+}

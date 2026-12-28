@@ -107,6 +107,26 @@
       "changelog": {
         "en": "GTA VI (1.0.2.1) vehicle tuning menu. See the [README](https://github.com/RoCk3T-L/horizon#readme) for install steps, controls and building.\n\n**In this release**\n- Added per-model named presets: save, load, overwrite, rename and delete tunes from the menu\n- Restored the transmission gear chart (RPM vs MPH) and fixed tyre radius reads through the wheel runtime component\n- Chart speed axis stops at 120% of the current Top speed; each gear line ends at its upshift RPM\n- Added a Shift Points group with per-gear upshift RPM rows (saved with tunes and presets)\n- Gear ratios now stay in descending order when adjusted; extra gear rows are hidden for the car's actual gear count\n- Gear chart lines are"
       }
+    },
+    {
+      "version": "1.1.1",
+      "released": "2026-12-28",
+      "asset": {
+        "url": "https://github.com/RoCk3T-L/horizon/releases/download/v1.1.1/Horizon.asi",
+        "sha256": "9a15046cddf2f30b23d01ef5206374735dfdeac034d8fc0b0f3594b5fba0c7db",
+        "size": 2055680
+      },
+      "builds": {},
+      "install": [
+        {
+          "from": "Horizon.asi",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "v1.1.1 replaces v1.1.0: the speedometer HUD is redrawn with original materials and SIL OFL fonts, and the release now bundles third-party notices (THIRD-PARTY.md, FONT-OFL.txt). Please replace any copy of v1.1.0."
+      }
     }
   ]
 }

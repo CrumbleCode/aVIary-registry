@@ -18,7 +18,9 @@
     "en": "Works by itself. F3 (controller: LB + D-pad right) opens the settings of the boat you are in.",
     "nl": "Werkt vanzelf. F3 (controller: LB + D-pad rechts) opent de instellingen van de boot waarin je vaart."
   },
-  "images": [],
+  "images": [
+    "https://raw.githubusercontent.com/andizla/true-hulls/main/images/cover.jpg"
+  ],
   "claims": {
     "files": [],
     "hotkeys": [

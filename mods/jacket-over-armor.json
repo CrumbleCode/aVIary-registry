@@ -1,9 +1,9 @@
 {
   "schema": 1,
   "id": "jacket-over-armor",
-  "name": "Jacket Over Armor",
+  "name": "Armor Over Jacket",
   "author": "kAly-59",
-  "homepage": "https://github.com/kAly-59/jacket-over-armor",
+  "homepage": "https://github.com/kAly-59/armor-over-jacket",
   "license": "MIT",
   "kind": "mod",
   "category": [
@@ -18,7 +18,9 @@
     "en": "Works by itself.",
     "nl": "Werkt vanzelf."
   },
-  "images": [],
+  "images": [
+    "https://raw.githubusercontent.com/kAly-59/jacket-over-armor/main/media/aoj-demo.gif"
+  ],
   "claims": {
     "files": [],
     "hotkeys": []
@@ -32,7 +34,7 @@
       "version": "1.0.1",
       "released": "2026-12-28",
       "asset": {
-        "url": "https://github.com/kAly-59/jacket-over-armor/releases/download/v1.0.1/JacketOverArmor.dll",
+        "url": "https://github.com/kAly-59/armor-over-jacket/releases/download/v1.0.1/JacketOverArmor.dll",
         "sha256": "44b3ed065d92974c2ff17a0829886fc083c17ea774a5fd0c3c23c68e092fca52",
         "size": 29184
       },
@@ -49,6 +51,29 @@
       "keep_on_update": [],
       "changelog": {
         "en": "## Naming update\n\n- Renamed the DLL to `JacketOverArmor.dll`.\n- Renamed the log to `JacketOverArmor.log`.\n- No gameplay changes from v1.0.0.\n\n**Installation:** Close the game and its loader. Remove the old `JacketArmorLayer.dll` (and AJR, if installed), place `JacketOverArmor.dll` in the `mods` folder, and restart. Choose one mod only."
+      }
+    },
+    {
+      "version": "1.1.1",
+      "released": "2026-12-28",
+      "asset": {
+        "url": "https://github.com/kAly-59/armor-over-jacket/releases/download/v1.1.1/ArmorOverJacket.dll",
+        "sha256": "85f2d0579c1fa801611d4579565159d02c5f8c9fad846d07e09292420fe1d24d",
+        "size": 29696
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "ArmorOverJacket.dll",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "# Armor Over Jacket v1.1.1\n\nJacket Over Armor is now **Armor Over Jacket (AOJ)**. The DLL and log have been renamed. Gameplay is unchanged from v1.1.0.\n\n## Installation\n\n1. Close the game and loader.\n2. Remove `JacketOverArmor.dll`, `JacketArmorLayer.dll` and any previous AOJ DLL from `mods`. Remove Auto Jacket Restore if installed.\n3. Download **ArmorOverJacket.dll** below and place it in `mods`. Restart the game.\n\nThe new log is `ArmorOverJacket.log`. Use only one jacket mod at a time.\n"
       }
     }
   ]

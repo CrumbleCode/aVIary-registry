@@ -13,6 +13,7 @@
     "en": "A slow-motion pill on the Quick Select wheel, with a heartbeat that speeds up as it wears off.",
     "nl": "Een slow-motionpil in het snelmenu, met een hartslag die versnelt als het effect uitwerkt."
   },
+  "description": {},
   "how_to_use": {
     "en": "Focus a vendor and press G to buy a pill. Hold Tab and press H to take one.",
     "nl": "Richt op een verkoper en druk op G om een pil te kopen. Houd Tab ingedrukt en druk op H om er een te nemen."
@@ -58,6 +59,34 @@
       ],
       "changelog": {
         "en": "Download **Tempo-v1.0.0-win64.zip** for GTA VI story mode on Xbox build 1.0.2.1 with ViceHook.\n\nHold **Tab**, press **H** on the Quick Select wheel, then release Tab. The 45-second slowdown starts after the pill animation finishes. The heartbeat and red pulse climb from 50 to 150 BPM during the final 15 seconds.\n\nFocus a shopkeeper and press **G** to buy a pill for $25. With $25 or less, one free pill is available every five minutes. Carry up to five. Doses cannot stack.\n\nBack up your save and close the game. Copy Tempo.asi and Tempo.ini into the ViceHook mods folder. Remove Adrenaline.asi if present and keep Adrenaline.asi.txt for inventory migration. The two audio effects can be disabled separately in Tempo.ini."
+      }
+    },
+    {
+      "version": "1.0.1",
+      "released": "2026-12-28",
+      "asset": {
+        "url": "https://github.com/KingofKFCJamal/Tempo-GTA6/releases/download/v1.0.1/Tempo-v1.0.1-win64.zip",
+        "sha256": "af9f8382ea7e90d5cbcbfcd34a788991365c8ddabc9a69e8973a1584f9b198e8",
+        "size": 158213
+      },
+      "builds": {
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "Tempo.asi",
+          "to": "{mods}/"
+        },
+        {
+          "from": "Tempo.ini",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [
+        "{mods}/Tempo.ini"
+      ],
+      "changelog": {
+        "en": "Download **Tempo-v1.0.1-win64.zip** for GTA VI story mode on Xbox build 1.0.2.1 with ViceHook.\n\n## What changed in v1.0.1\n\n**Shopkeepers fixed.** The buy prompt used to show at businesses that don't sell Tempo, because clerks of every shop share a handful of ped models. Tempo now recognises a clerk by who they are rather than what they look like: the game keeps each shopkeeper as a persistent character named after its shop, and the 81 convenience store and gas station clerks are matched on that character hash. Barbers, clothes shops and the rest no longer offer pills.\n\n**Purchases fixed.** Cash on hand now drops the moment you buy. The $25 is taken through the game's own money setter, so the"
       }
     }
   ]

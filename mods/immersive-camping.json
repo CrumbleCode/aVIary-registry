@@ -62,6 +62,33 @@
       "changelog": {
         "en": "**New in 1.0.1**\n\n- **Updates from inside the game.** When there is a newer version, it is the first page of the camping catalog. Press *Install*, and it is there from the next start.\n- **Campers in the workshop.** Pay 'n' Spray and the tuning shops let the Journey, the Moocher and the Trotter in. Paint and parts stay.\n- **A night in the tent** is a real scene now: lie down, watch the sky go by, wake up inside.\n- **Petting your animals** has the game's own movements.\n- **Beds:** you lie where you should, with your head on the pillow.\n- **Walk about in the Osprey Journey,** sit in its armchairs and sleep in the back.\n\nEverything else is in the [changelog](https://github.com/Zlizz3R/Immersive-Camping/blob/main/CHANGELOG.md).\n\n**Install:** close the game, unpack the zip and copy the two folders `scripts` and `plugins` into the folder of your launcher, the one with `tequila.exe` or `vodka.exe` in it (ViceLauncher: `ports\\recompdev-tequila\\app`; VODKA: `%LOCALAPPDATA%\\VODKA`). Coming from 1.0.0? The same way, your camps stay.\n\nYou need GTA VI 1.0.2.1 and VISE 0.9.0 or newer (tested with 0.9.10). This version was tested with Tequila 0.7.2 (ViceLauncher), the one before also with VODKA 0.9.1. Do not run it together with *Working Campers* or *Sleeping Around – RV Camper*.\n\nWhat it can do and what does not work yet: see the [README](https://github.com/Zlizz3R/Immersive-Camping#readme). The file `update.txt` is for the mod itself, you don't need it.\n"
       }
+    },
+    {
+      "version": "1.0.0",
+      "released": "2026-12-26",
+      "asset": {
+        "url": "https://github.com/Zlizz3R/Immersive-Camping/releases/download/v1.0.0/Immersive-Camping-1.0.0.zip",
+        "sha256": "49f1c190547f1250e31207791f0d312830c400909e3fc2ec9007b89b9c9c3c0d",
+        "size": 90768519
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "plugins/besitz.asi",
+          "to": "{exe}/plugins/"
+        },
+        {
+          "from": "scripts/**",
+          "to": "{exe}/scripts/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "Walk into the campers of GTA VI, sleep in them, change your clothes, and put up a camp beside them that you furnish yourself.\n\n**Install:** close the game, unpack the zip and copy the two folders `scripts` and `plugins` into `%LOCALAPPDATA%\\VODKA`.\n\nYou need GTA VI 1.0.2.1, VODKA (tested with 0.9.1) and VISE 0.9.0 or newer (tested with 0.9.10). Do not run it together with *Working Campers* or *Sleeping Around – RV Camper*.\n\nWhat it can do and what does not work yet: see the [README](https://github.com/Zlizz3R/Immersive-Camping#readme).\n"
+      }
     }
   ]
 }

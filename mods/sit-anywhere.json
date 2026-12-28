@@ -56,6 +56,29 @@
       "changelog": {
         "en": "**Full Changelog**: https://github.com/carcinodehyde/sit-anywhere-gta6-VISE-script/compare/v1.0.0...v1.1.0\n\nAdd sitting on chair (that jason normally couldn't sit on) experimental feature"
       }
+    },
+    {
+      "version": "1.0.0",
+      "released": "2026-12-23",
+      "asset": {
+        "url": "https://github.com/carcinodehyde/sit-anywhere-gta6-VISE-script/releases/download/v1.0.0/Sit-Anywhere-v1.0.0.zip",
+        "sha256": "d4552d01674976d99fa92d3ccdc32a396587aac0e7f7048b89618f21a8cc4940",
+        "size": 6497
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "scripts/**",
+          "to": "{exe}/scripts/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "Initial release\r\nRead INSTALL.txt for instructions"
+      }
     }
   ]
 }

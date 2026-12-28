@@ -66,6 +66,37 @@
       "changelog": {
         "en": "Snake game made with Vise\r\n1. extract\r\n2. put everything in there inside the scripts folder\r\n3. your ready to go"
       }
+    },
+    {
+      "version": "1.0.1",
+      "released": "2026-12-28",
+      "asset": {
+        "url": "https://github.com/grosskeks/Snake/releases/download/1.0.1/snake.zip",
+        "sha256": "0c9616caac45c4f2aa98cb8bc57b1bd81ba509777175f956c827ecc994cdc1dd",
+        "size": 773900
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "serpent.luau",
+          "to": "{exe}/scripts/"
+        },
+        {
+          "from": "lib/**",
+          "to": "{exe}/scripts/lib/"
+        },
+        {
+          "from": "media/**",
+          "to": "{exe}/scripts/media/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "Forgot to bundle in the sounds... "
+      }
     }
   ]
 }

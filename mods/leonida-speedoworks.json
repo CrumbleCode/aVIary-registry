@@ -1,0 +1,64 @@
+{
+  "schema": 1,
+  "id": "leonida-speedoworks",
+  "name": "Leonida Speedoworks",
+  "author": "wnonymoux-rgb",
+  "homepage": "https://github.com/wnonymoux-rgb/leonida-speedoworks",
+  "license": "MIT",
+  "kind": "mod",
+  "category": [
+    "vehicles"
+  ],
+  "summary": {
+    "en": "A speedometer of its own for each of 290 vehicles, lit up at night.",
+    "nl": "Een eigen snelheidsmeter voor elk van 290 voertuigen, verlicht in het donker."
+  },
+  "description": {},
+  "how_to_use": {
+    "en": "Get into a vehicle. Units, size and place are in plugins\\LeonidaSpeedoworks.ini. Turn other speedometer mods off.",
+    "nl": "Stap in een voertuig. Eenheid, grootte en plaats staan in plugins\\LeonidaSpeedoworks.ini. Zet andere snelheidsmeters uit."
+  },
+  "images": [
+    "https://raw.githubusercontent.com/wnonymoux-rgb/leonida-speedoworks/main/images/02-in-the-game.jpg",
+    "https://raw.githubusercontent.com/wnonymoux-rgb/leonida-speedoworks/main/images/03-day-and-night.jpg",
+    "https://raw.githubusercontent.com/wnonymoux-rgb/leonida-speedoworks/main/images/04-gallery.png"
+  ],
+  "claims": {
+    "files": [],
+    "hotkeys": []
+  },
+  "requires": [
+    {
+      "id": "vise",
+      "min": "1.1.0"
+    }
+  ],
+  "conflicts": [],
+  "versions": [
+    {
+      "version": "1.1.0",
+      "released": "2026-12-28",
+      "asset": {
+        "url": "https://github.com/wnonymoux-rgb/leonida-speedoworks/releases/download/v1.1/Leonida-Speedoworks-1.1.zip",
+        "sha256": "8304c306529c2bf28da1e9a74cd40c8bbe118d8f6e4d7371f1fbd89835da05ec",
+        "size": 702082
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "Leonida Speedoworks 1.1/LeonidaSpeedoworks.asi",
+          "to": "{exe}/plugins/"
+        }
+      ],
+      "keep_on_update": [
+        "{exe}/plugins/LeonidaSpeedoworks.ini"
+      ],
+      "changelog": {
+        "en": "**290 vehicles, 290 different dials.** Version 1.1 makes the boost gauge behave more like the real thing and gets the dial out of the way in the mod shops.\n\n### New\n- **Mod shops:** the dial hides when a mod shop opens its door for your car. It comes back after you have driven about 25 metres.\n- **Changing gears:** a turbo's needle drops and then fills again. A supercharger, which hangs on the engine, only dips.\n- **Off the gas:** the pressure falls much faster.\n\n### Update from 1.0\nClose the game and replace `LeonidaSpeedoworks.asi` in `plugins`. Your settings stay as they are.\n\n### Needs\nVISE 1.1.0 or newer. Made for game version 1.0.2.1.\n"
+      }
+    }
+  ]
+}
