@@ -1,0 +1,69 @@
+{
+  "schema": 1,
+  "id": "radio-subs",
+  "name": "Radio Subs",
+  "author": "Kronik19",
+  "homepage": "https://github.com/Kronik19/radio-subs",
+  "license": "GPL-3.0",
+  "kind": "mod",
+  "category": [
+    "music"
+  ],
+  "summary": {
+    "en": "Spanish and English subtitles for the podcasts and the police radio.",
+    "nl": "Spaanse en Engelse ondertitels voor de podcasts en de politieradio."
+  },
+  "description": {},
+  "how_to_use": {
+    "en": "Set Subtitles to On in the game's settings. F4 opens the menu of the mod.",
+    "nl": "Zet ondertitels aan bij de instellingen van het spel. F4 opent het menu van de mod."
+  },
+  "images": [
+    "https://raw.githubusercontent.com/Kronik19/radio-subs/main/docs/imagenes/portada.jpg",
+    "https://raw.githubusercontent.com/Kronik19/radio-subs/main/docs/imagenes/policia.jpg",
+    "https://raw.githubusercontent.com/Kronik19/radio-subs/main/docs/imagenes/menu-f4.jpg"
+  ],
+  "claims": {
+    "files": [],
+    "hotkeys": [
+      "F4"
+    ]
+  },
+  "requires": [],
+  "conflicts": [
+    "subtitles-plus"
+  ],
+  "versions": [
+    {
+      "version": "0.2.1-beta",
+      "released": "2026-12-27",
+      "asset": {
+        "url": "https://github.com/Kronik19/radio-subs/releases/download/v0.2.1-beta/radio-subs-0.2.1-beta.zip",
+        "sha256": "39e1b945e3b3cdc2450d6c761a5c407337317ae14edad27a29ccd00195434f2c",
+        "size": 99285292
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "radio-subs.asi",
+          "to": "{mods}/"
+        },
+        {
+          "from": "radio-subs/**",
+          "to": "{mods}/radio-subs/"
+        }
+      ],
+      "keep_on_update": [
+        "{mods}/radio-subs/config.ini",
+        "{mods}/radio-subs/estilo.ini",
+        "{mods}/radio-subs/translate.txt"
+      ],
+      "changelog": {
+        "en": "# radio-subs 0.2.1-beta — nota de release / release notes\n\n[Archivos de la versión / Release files](https://github.com/Kronik19/radio-subs/releases/tag/v0.2.1-beta)\n\n## Español\n\n### Arreglos de la 0.2.1-beta\n\n- `actualizar.cmd` vuelve a aceptar respuestas.\n- El actualizador y el instalador eligen el Runner Bundle oficial de VISE y comprueban su SHA-256 antes de copiarlo, sin pisar ficheros existentes. Si una dependencia falla, F4 y los datos de policía siguen disponibles.\n- **Si tienes la 0.2.0-beta**, su `actualizar.cmd` puede fallar al preguntar antes de descargar. Usa el instalador `.exe` o copia encima el `.rar` conservando `config.ini` y `estilo.ini`.\n\nSubtítulos para los podcasts de la radio de GTA VI y para la radio de policía\n(centralita y agentes) en ES/EN, como mod `.asi` independiente para VODKA: no\nmodifica VODKA ni el juego.\n\n### Características (breve)\n\n- Subtítulos de podcasts (llamadas de oyentes incluidas) en el coche y con\n  auriculares, y subtítulos de la radio de policía (centralita y agentes) en\n  español e inglés.\n- Menú propio F4 con paleta tropical, descripciones, ratón y mando; bloquea la\n  cámara y los controles del juego mientras está abierto.\n- Integración opcional con VISE (página de ajustes F6/F10) y vise-apps\n  (pestaña en los Ajustes del juego), activada según lo instalado y con aviso\n  si hay conflicto de tecla.\n- Anclaje por canal (Todos / Solo pódcast / Solo policía / Ninguno) con estilo\n  y posición independientes para el canal no anclado; "
+      }
+    }
+  ]
+}

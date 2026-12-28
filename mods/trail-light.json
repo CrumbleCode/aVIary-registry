@@ -1,0 +1,65 @@
+{
+  "schema": 1,
+  "id": "trail-light",
+  "name": "Trail Light",
+  "author": "nilanshpratapanand",
+  "homepage": "https://github.com/nilanshpratapanand/gta-vi-flashlight",
+  "license": "None given",
+  "kind": "mod",
+  "category": [
+    "gameplay"
+  ],
+  "summary": {
+    "en": "A flashlight that follows your camera.",
+    "nl": "Een zaklamp die je camera volgt."
+  },
+  "description": {},
+  "how_to_use": {
+    "en": "On foot, T turns it on or off, B changes the brightness and Y moves the glow between head and hand.",
+    "nl": "Te voet zet T de lamp aan of uit, B wijzigt de helderheid en Y verplaatst de gloed tussen hoofd en hand."
+  },
+  "images": [
+    "https://raw.githubusercontent.com/nilanshpratapanand/gta-vi-flashlight/main/screenshots/gta-vi-flashlight-off.png",
+    "https://raw.githubusercontent.com/nilanshpratapanand/gta-vi-flashlight/main/screenshots/gta-vi-flashlight-on.png",
+    "https://raw.githubusercontent.com/nilanshpratapanand/gta-vi-flashlight/main/screenshots/gta-vi-tree-off.png"
+  ],
+  "claims": {
+    "files": [],
+    "hotkeys": [
+      "T",
+      "B",
+      "Y"
+    ]
+  },
+  "requires": [
+    {
+      "id": "vise"
+    }
+  ],
+  "conflicts": [],
+  "versions": [
+    {
+      "version": "2.0.0",
+      "released": "2026-12-27",
+      "asset": {
+        "url": "https://github.com/nilanshpratapanand/gta-vi-flashlight/releases/download/v2.0.0/TrailLight-v2.zip",
+        "sha256": "d30b7c5390c92086a085421722c45aed576f6d4649f57f7e554395bbe857e4c3",
+        "size": 2643
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "scripts/**",
+          "to": "{exe}/scripts/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "Download **TrailLight-v2.zip** below. Requires VISE 1.1.0 with Luau enabled. Copy scripts/TrailLight.luau into your runner's scripts folder. Press **T** on foot to toggle, **B** for brightness and **Y** to switch mounts. [Before and after screenshots and setup guide](https://github.com/nilanshpratapanand/gta-vi-flashlight#before-and-after)."
+      }
+    }
+  ]
+}

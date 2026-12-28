@@ -1,0 +1,67 @@
+{
+  "schema": 1,
+  "id": "mod-settings",
+  "name": "Mod Settings",
+  "author": "clock-worked",
+  "homepage": "https://github.com/clock-worked/mod-settings",
+  "license": "MIT",
+  "kind": "mod",
+  "category": [
+    "menus",
+    "tools"
+  ],
+  "summary": {
+    "en": "One place in the pause menu for the settings of your mods.",
+    "nl": "Eén plek in het pauzemenu voor de instellingen van je mods."
+  },
+  "description": {},
+  "how_to_use": {
+    "en": "Open the pause menu and go to VISE Plugins. Mods that support it have a line there.",
+    "nl": "Open het pauzemenu en ga naar VISE Plugins. Mods die dit ondersteunen hebben daar een regel."
+  },
+  "images": [
+    "https://raw.githubusercontent.com/clock-worked/mod-settings/master/docs/images/thumbnail.jpg",
+    "https://raw.githubusercontent.com/clock-worked/mod-settings/master/docs/images/menu.png",
+    "https://raw.githubusercontent.com/clock-worked/mod-settings/master/docs/images/page.png"
+  ],
+  "claims": {
+    "files": [],
+    "hotkeys": []
+  },
+  "requires": [
+    {
+      "id": "vise",
+      "min": "0.9.8"
+    }
+  ],
+  "conflicts": [],
+  "versions": [
+    {
+      "version": "1.1.0",
+      "released": "2026-12-27",
+      "asset": {
+        "url": "https://github.com/clock-worked/mod-settings/releases/download/v1.1.0/Mod-Settings-1.1.0.zip",
+        "sha256": "74741964c7a6e004092f00ca37ac0e2e82edee781a27c8b95776ac3e8e4f340b",
+        "size": 235992
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "plugins/**",
+          "to": "{exe}/plugins/"
+        },
+        {
+          "from": "scripts/**",
+          "to": "{exe}/scripts/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "One place for your mods' settings: each mod gets a page in the pause menu, under **VISE Plugins**.\n\nExtract `Mod-Settings-1.1.0.zip` into the folder with your launcher's `.exe` (VODKA: the folder with `vodka.exe`; LMB: the `bin` folder). Needs [VISE](https://github.com/letilav0/VISE/releases/latest) 0.9.8 or newer; tested in game with 1.0.0. The gear icon needs GTA VI build 1.0.2.1.\n\n**Updating from 1.0.0:** close the game and extract the new version over the old one. Your settings are kept.\n\n**Do not use this together with Extras Menu.** It is not supported; use one or the other.\n\n## New in 1.1.0\n- The menu follows the game's language (11 languages). The translations are not checked by native speakers, so corrections are welcome.\n- Lowering a number that could delete something: the question now comes when you leave the page, not while you are changing it\n- [Better Shopping](https://github.com/clock-worked/better-shopping) 1.1.0, [Better ATMs](https://github.com/clock-worked/better-atms) 1.2.0 and [Just Quit](https://github.com/clock-worked/just-quit) 1.2.0 have a page\n\n## For mod developers\n`Mod-Settings-SDK-1.1.0.zip` has the Luau library, the C++ headers, examples and guides. Players do not need it. Start with [docs/START.md](https://github.com/clock-worked/mod-settings/blob/master/docs/START.md).\n\nSHA-256:\n- `Mod-Settings-1.1.0.zip`: `74741964c7a6e004092f00ca37ac0e2e82edee781a27c8b95776ac3e8e4f340b`\n- `Mod-Settings-SDK-1.1.0.zip`: `0ca5436268fa36a034ae63f68807f17ea8674338"
+      }
+    }
+  ]
+}

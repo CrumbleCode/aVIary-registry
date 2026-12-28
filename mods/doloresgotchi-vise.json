@@ -1,0 +1,64 @@
+{
+  "schema": 1,
+  "id": "doloresgotchi-vise",
+  "name": "Doloresgotchi for VISE",
+  "author": "KingofKFCJamal",
+  "homepage": "https://github.com/KingofKFCJamal/Doloresgotchi-GTA-6-VISE-App",
+  "license": "None given",
+  "kind": "mod",
+  "category": [
+    "gameplay"
+  ],
+  "summary": {
+    "en": "A virtual pet corn snake with her own tile on your phone in the game. This is the VISE version.",
+    "nl": "Een virtuele rattenslang als huisdier, met een eigen tegel op je telefoon in het spel. Dit is de versie voor VISE."
+  },
+  "description": {},
+  "how_to_use": {
+    "en": "Open Doloresgotchi on the home screen of your phone in the game.",
+    "nl": "Open Doloresgotchi op het startscherm van je telefoon in het spel."
+  },
+  "images": [
+    "https://raw.githubusercontent.com/KingofKFCJamal/Doloresgotchi-GTA-6-VISE-App/main/docs/banner.png",
+    "https://raw.githubusercontent.com/KingofKFCJamal/Doloresgotchi-GTA-6-VISE-App/main/docs/screenshots/home.jpg",
+    "https://raw.githubusercontent.com/KingofKFCJamal/Doloresgotchi-GTA-6-VISE-App/main/docs/screenshots/pet.jpg"
+  ],
+  "claims": {
+    "files": [],
+    "hotkeys": []
+  },
+  "requires": [
+    {
+      "id": "vise",
+      "min": "1.1.0"
+    }
+  ],
+  "conflicts": [
+    "doloresgotchi"
+  ],
+  "versions": [
+    {
+      "version": "1.0.0",
+      "released": "2026-12-27",
+      "asset": {
+        "url": "https://github.com/KingofKFCJamal/Doloresgotchi-GTA-6-VISE-App/releases/download/v1.0.0/Doloresgotchi-VISE-1.0.0.zip",
+        "sha256": "7bb6034058ed0e34ce3a3016470cdd821a5a45d28c072327b3a57b8f18e74b59",
+        "size": 482590
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "scripts/**",
+          "to": "{exe}/scripts/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "# Doloresgotchi for VISE 1.0.0\n\nDownload **Doloresgotchi-VISE-1.0.0.zip** and merge its `scripts` folder into the `scripts` folder beside the VISE runner executable, then restart the runner. Requires GTA VI story mode on Xbox game build 1.0.2.1 and VISE 1.1.0 on Windows x64.\n\nThis is the VISE Luau edition, separate from the [iFruit Store release](https://github.com/KingofKFCJamal/Doloresgotchi-GTA-6-iFruit-App-for-iFruitStore). It keeps its own save in VISE storage.\n\n## What is in the app\n- Corn snake in three ages (hatchling, juvenile, adult) with every state animated across 16 rows.\n- Care loop on the in-game clock: Fullness, Habitat, Bond and age keep moving while the phone is closed.\n- Habitat upgrades: Fresh Bedding (4), Cork Hide (6), Heat Lamp (8) — each slows its stat's decay and shows in the terrarium.\n- Minigames: Scent Trail, Hide Memory, Handling (unlocks at 60% bond) and the three-round Terrarium Maze; three-minute shared cooldown.\n- Care alerts on the Messages page plus a text-style phone notification that clears itself.\n- Shedding every 48 GTA hours; death and restart (restart wipes supplies and upgrades, journal and records carry over).\n- 8-bit death jingle on opening the app to a dead pet.\n\n## Files\n- `Doloresgotchi-VISE-1.0.0.zip` — install package (merge into the runner's `scripts` folder).\n- `Doloresgotchi-VISE-1.0.0-source.zip` — main branch source.\n- `SHA256SUMS.txt` — checksums."
+      }
+    }
+  ]
+}

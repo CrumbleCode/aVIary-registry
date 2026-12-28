@@ -1,0 +1,62 @@
+{
+  "schema": 1,
+  "id": "bumper-stickers",
+  "name": "Bumper Stickers",
+  "author": "DarthPotato",
+  "homepage": "https://github.com/DarthPotato/bumper-stickers",
+  "license": "MIT",
+  "kind": "mod",
+  "category": [
+    "vehicles"
+  ],
+  "summary": {
+    "en": "Put single bumper stickers on your car and choose what goes where, from 776 of the game's own designs.",
+    "nl": "Plak losse bumperstickers op je auto en kies zelf welke waar komt, uit 776 ontwerpen van het spel zelf."
+  },
+  "description": {},
+  "how_to_use": {
+    "en": "Press \\ in your car, or next to the last one you drove, with the car standing still.",
+    "nl": "Druk op \\ in je auto, of naast de laatste waarmee je reed, terwijl die stilstaat."
+  },
+  "images": [
+    "https://raw.githubusercontent.com/DarthPotato/bumper-stickers/main/docs/screenshot.jpg"
+  ],
+  "claims": {
+    "files": [],
+    "hotkeys": [
+      "\\"
+    ]
+  },
+  "requires": [
+    {
+      "id": "vicehook",
+      "min": "0.12.0"
+    }
+  ],
+  "conflicts": [],
+  "versions": [
+    {
+      "version": "0.2.0",
+      "released": "2026-12-27",
+      "asset": {
+        "url": "https://github.com/DarthPotato/bumper-stickers/releases/download/v0.2.0/bumper-stickers-0.2.0.zip",
+        "sha256": "2514b1e6404f42c542288ad0343178f3fbda9c2d3613fc84fb41be748c540bbd",
+        "size": 205309
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "asi/BumperStickers.asi",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "New in 0.2.0:\n- Fixed: on a car with a sticker pack from the mod shop, every choice showed the same sticker. Now you get the one you choose.\n- New: the stickers of all 19 packs from the mod shop, 686 more designs, on any car with sticker spots. The car doesn't need the pack.\n- New: the Stickers row at the top of the menu picks the group, and Tab goes to the next one. If your car wears a pack, that one comes first of the packs. Every spot can have a sticker of another group.\n\nTested on Anachronic and larp-more-better 0.9.1, both with VISE 1.1.0.\n\nBy DarthPotato and Claude.\n"
+      }
+    }
+  ]
+}

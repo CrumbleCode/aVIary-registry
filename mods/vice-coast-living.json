@@ -1,0 +1,62 @@
+{
+  "schema": 1,
+  "id": "vice-coast-living",
+  "name": "Vice Coast Living",
+  "author": "is2baad",
+  "homepage": "https://github.com/is2baad/Vice-Coast-Living",
+  "license": "GPL-3.0",
+  "kind": "mod",
+  "category": [
+    "gameplay"
+  ],
+  "summary": {
+    "en": "Design, furnish and rent out your own apartment in Vice City.",
+    "nl": "Ontwerp, bemeubel en verhuur je eigen appartement in Vice City."
+  },
+  "description": {},
+  "how_to_use": {
+    "en": "Play it in the game. The separate Studio of the author, for drawing plans on your PC, is not part of this install.",
+    "nl": "Speel het in het spel zelf. De aparte Studio van de maker, om op je pc plannen te tekenen, zit niet in deze installatie."
+  },
+  "images": [
+    "https://raw.githubusercontent.com/is2baad/Vice-Coast-Living/main/docs/images/studio-plan.png",
+    "https://raw.githubusercontent.com/is2baad/Vice-Coast-Living/main/docs/images/studio-walk.png",
+    "https://raw.githubusercontent.com/is2baad/Vice-Coast-Living/main/docs/images/vcl-desktop.png"
+  ],
+  "claims": {
+    "files": [],
+    "hotkeys": []
+  },
+  "requires": [
+    {
+      "id": "vise",
+      "min": "0.9.7"
+    }
+  ],
+  "conflicts": [],
+  "versions": [
+    {
+      "version": "0.1.0",
+      "released": "2026-12-28",
+      "asset": {
+        "url": "https://github.com/is2baad/Vice-Coast-Living/releases/download/v0.1.0/Vice-Coast-Living-0.1.0.zip",
+        "sha256": "a9ef371109a73a0b31430bf44b4d78bb0249e3a42b6c1d28d046d46521c0f316",
+        "size": 5472236
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "Vice-Coast-Living-0.1.0/scripts/**",
+          "to": "{exe}/scripts/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "**Design it. Build it. Live in it.** The first public release of Vice Coast Living, a free and open-source real estate mod for single-player Grand Theft Auto VI.\n\n- Buy one of twelve furnished homes, or create your own at a door of the city.\n- Design it in VCL Studio: plan, 3D, walk-through, ready-made apartments. Then send it to the game.\n- Furnish it with 6,975 of the game's own objects, paint the walls and do the repairs by hand.\n- Rent it out to tenants with a character of their own.\n\n## Which file?\n\nOne is enough. Each holds the mod and the Studio.\n\n| File | For |\n|---|---|\n| `VCL-Setup.exe` | VCL Desktop, installed in Windows. It puts the mod in your game, keeps copies, and opens the Studio in its own window |\n| `VCL-Desktop-Portable.zip` | The same application with nothing to install: extract it, start `VCL.exe` |\n| `Vice-Coast-Living-0.1.0.zip` | The mod and the Studio without the application, with scripts you can read |\n\n## Before you start\n\n1. **Copy your story saves somewhere safe.** VCL writes in them.\n2. You need your own copy of the game (build 1.0.2.1) in story mode, and [VISE](https://github.com/letilav0/VISE/releases) 0.9.7 or later, by letilav0. VCL provides neither.\n3. Install with VCL Desktop, or follow [INSTALLATION.md](https://github.com/is2baad/Vice-Coast-Living/blob/main/INSTALLATION.md). In the game, press **M**.\n\n**Windows will probably warn you**: `VCL.exe` and `VCL-Setup.exe` are not signed. Compare the file with the SHA-256 below before you go on "
+      }
+    }
+  ]
+}

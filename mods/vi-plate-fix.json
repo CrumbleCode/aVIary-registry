@@ -1,0 +1,55 @@
+{
+  "schema": 1,
+  "id": "vi-plate-fix",
+  "name": "GTA VI Plate Fix",
+  "author": "c4k3ss",
+  "homepage": "https://github.com/c4k3ss/GTA-VI-Plate-Fix",
+  "license": "Wavestar Noncommercial License 1.0",
+  "kind": "mod",
+  "category": [
+    "vehicles"
+  ],
+  "summary": {
+    "en": "Fixes your cars getting the licence plate \"BOB RU\".",
+    "nl": "Verhelpt dat je auto's de nummerplaat \"BOB RU\" krijgen."
+  },
+  "description": {},
+  "how_to_use": {
+    "en": "Works by itself. Plates it has fixed stay fixed.",
+    "nl": "Werkt vanzelf. Herstelde nummerplaten blijven hersteld."
+  },
+  "images": [
+    "https://raw.githubusercontent.com/c4k3ss/GTA-VI-Plate-Fix/main/banner.png"
+  ],
+  "claims": {
+    "files": [],
+    "hotkeys": []
+  },
+  "requires": [],
+  "conflicts": [],
+  "versions": [
+    {
+      "version": "0.2.0-rc.1",
+      "released": "2026-12-27",
+      "asset": {
+        "url": "https://github.com/c4k3ss/GTA-VI-Plate-Fix/releases/download/v0.2.0-rc.1/vi_platefix.zip",
+        "sha256": "69d7543c2d45d4b07cda9a1036be25533a74f40416a3bb4d2528d5f6ae53ba5f",
+        "size": 100960
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "vi_platefix.asi",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "The first release of GTA VI Plate Fix. It stops the game from giving your cars the licence plate **BOB RU**, and cars\nthat already have it get a real plate the next time you take them out.\n\nThis is a pre-release: it has been tested on one runtime so far. **Back up your save** before you install it, and\nplease [tell us how it runs on yours](https://github.com/c4k3ss/GTA-VI-Plate-Fix/issues/new?template=layer_report.yml),\nworking or not.\n\n### What it does\n\n- Cars keep their real plate when the game saves them before their plate has loaded, which is when it used to write\n  BOB RU.\n- Cars that already have BOB RU get a real plate when you take them out. The game makes it from the number it keeps\n  for each car, so it's the same plate every time, and vanity plates come back.\n- The plate shop's preview shows a real plate.\n- Real plates, and plates you bought, stay as they are. The new plates are saved by the game and stay after loading.\n\nNot fixed: cars that show no plate at all.\n\n### Install\n\nCopy `vi_platefix.asi` from `vi_platefix.zip` into your runtime's `mods` folder, or an .asi loader's folder (VISE's\n`plugins\\`, ViceASI's). Details in the [README](https://github.com/c4k3ss/GTA-VI-Plate-Fix#install).\n\n### Tested\n\n- VODKA 0.9.1 (its `mods` folder), GTA VI 1.0.2.1: cars with BOB RU came out with real plates, the plates stayed after\n  saving and loading, and the plate shop's preview showed a real plate.\n\n`vi_platefix-symbols.zip` holds the symbols (`vi_platefix.pdb`) for crash r"
+      }
+    }
+  ]
+}

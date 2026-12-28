@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "id": "flatbed-bros",
+  "name": "Flatbed Bros",
+  "author": "steve_jobs_ghost",
+  "homepage": "https://git.gtahub.st/steve_jobs_ghost/flatbed-bros",
+  "license": "GPL-3.0",
+  "kind": "mod",
+  "category": [
+    "vehicles"
+  ],
+  "summary": {
+    "en": "A phone app that moves your vehicles between garages, your home and 78 landmarks, for a price and at a set time.",
+    "nl": "Een app op je telefoon die je voertuigen verplaatst tussen garages, je huis en 78 bekende plekken, tegen betaling en op een vast moment."
+  },
+  "description": {},
+  "how_to_use": {
+    "en": "Open Flatbed Bros on your phone in the game.",
+    "nl": "Open Flatbed Bros op je telefoon in het spel."
+  },
+  "images": [],
+  "claims": {
+    "files": [],
+    "hotkeys": []
+  },
+  "requires": [
+    {
+      "id": "vise",
+      "min": "1.1.0"
+    },
+    {
+      "id": "phone-kit",
+      "min": "0.3.0"
+    }
+  ],
+  "conflicts": [],
+  "versions": [
+    {
+      "version": "2026.12.27",
+      "released": "2026-12-27",
+      "asset": {
+        "url": "https://git.gtahub.st/steve_jobs_ghost/flatbed-bros/releases/download/v2026.12.27/Flatbed-Bros.zip",
+        "sha256": "7af4079324a1f6b110af264364531dd41d577e05d76735dcb0a2a100069fb5e4",
+        "size": 23891778
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "bin/mods/**",
+          "to": "{mods}/"
+        },
+        {
+          "from": "bin/plugins/**",
+          "to": "{exe}/plugins/"
+        },
+        {
+          "from": "bin/scripts/**",
+          "to": "{exe}/scripts/"
+        }
+      ],
+      "keep_on_update": [
+        "{mods}/scooter-bros.ini"
+      ],
+      "changelog": {
+        "en": "**Download `Flatbed-Bros.zip` below** for the ready-to-play mod. It includes the plug-ins, phone app, six TV ads, installation guide and source code.\n\nUse your in-game phone to book street pickups, swap cars between garages or arrange delivery to 78 landmarks. You can keep four vehicles out, check your stored vehicles’ trunks, give them custom names and follow a route to a parked car. Hiding Scooter Bros is optional.\n\n### Installation\n\nClose the game and back up your saves. Install [VISE](https://github.com/letilav0/VISE/releases/tag/v1.1.0) and [phone-kit](https://github.com/dazacode/phone-kit/releases/download/v0.3.0/dazacode.phone-kit-0.3.0.zip) if needed, then follow the [installation guide](https://git.gtahub.st/steve_jobs_ghost/flatbed-bros/src/branch/main/INSTALL.md#install).\n\nTested on LMB for Windows and VODKA under Proton with VISE 1.1.0 and phone-kit 0.3.0. The in-game phone was verified on LMB.\n\n[Player guide](https://git.gtahub.st/steve_jobs_ghost/flatbed-bros/src/branch/main/INSTALL.md) · [Feedback and known issues](https://git.gtahub.st/steve_jobs_ghost/flatbed-bros/issues)\n\nSHA-256 `7af4079324a1f6b110af264364531dd41d577e05d76735dcb0a2a100069fb5e4`"
+      }
+    }
+  ]
+}

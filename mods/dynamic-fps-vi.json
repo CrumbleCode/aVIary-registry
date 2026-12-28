@@ -1,0 +1,60 @@
+{
+  "schema": 1,
+  "id": "dynamic-fps-vi",
+  "name": "DynamicFPS-VI",
+  "author": "bnoeu",
+  "homepage": "https://github.com/bnoeu/DynamicFPS-VI",
+  "license": "MIT",
+  "kind": "mod",
+  "category": [
+    "tools"
+  ],
+  "summary": {
+    "en": "Lowers draw distance and detail when your frame rate drops, and raises them again when there is room.",
+    "nl": "Verlaagt zichtafstand en detail als je framerate zakt, en verhoogt ze weer als er ruimte is."
+  },
+  "description": {},
+  "how_to_use": {
+    "en": "F1 shows or hides the panel. F3 opens the menu with the profile and the target FPS.",
+    "nl": "F1 toont of verbergt het paneel. F3 opent het menu met het profiel en de gewenste FPS."
+  },
+  "images": [],
+  "claims": {
+    "files": [],
+    "hotkeys": [
+      "F1",
+      "F3"
+    ]
+  },
+  "requires": [
+    {
+      "id": "vise"
+    }
+  ],
+  "conflicts": [],
+  "versions": [
+    {
+      "version": "0.6.4",
+      "released": "2026-12-25",
+      "asset": {
+        "url": "https://github.com/bnoeu/DynamicFPS-VI/releases/download/v0.6.4/DynamicFPS-VI-v0.6.4.zip",
+        "sha256": "ae51c8a589fa936b45170c51fcac0710ee5312390d1ffc020b57a2372cda6eab",
+        "size": 10467
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "scripts/**",
+          "to": "{exe}/scripts/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "## What changed since v0.6.3\n- **Fixed: the crowd and traffic cut now really works.** The mod description already promised it, but it did nothing in v0.6.3 and earlier: the game never received the values, and the panel still showed a lower \"pop\" number. Draw distance and detail (LOD) always worked.\n- Now, when draw distance and detail are already at their minimum and the FPS is still low, the mod also cuts crowd and traffic.\n- **What to expect:** in **Standard** (setting down to 50%) you get fewer cars, about 44% fewer in my test, while the number of people almost does not change. At the lowest **Low-end PC** setting (10%), people and cars both dropped by about 58%.\n- **The FPS gain is small:** on the same downtown route, 36.3 FPS with no cut, 37.1 at 50% and 39.0 at 10%.\n- Nothing else changed: same menu, same hotkeys, and your saved settings are kept.\n\nGood to know: people and cars that are already in the scene do not vanish at once. The number drops as you move and the game replaces them.\n\n## Update\nDownload `DynamicFPS-VI-v0.6.4.zip` and replace `scripts/dynamic_fps_vi.luau` in the `scripts/` folder of VISE (v0.8.0 or newer).\n\n## Limits\nBeta. Tested in game on one PC (Ryzen 5 5600, RTX 5060, 32 GB RAM), with VODKA 0.9.2 and VISE v0.8.0: one downtown route, 1 or 2 runs per setting. The 10% setting was tested with the draw distance and detail of Standard; the full Low-end PC profile was not tested again.\n\n---\n\n## O que mudou desde a v0.6.3\n- **Corrigido: o corte de pessoas "
+      }
+    }
+  ]
+}

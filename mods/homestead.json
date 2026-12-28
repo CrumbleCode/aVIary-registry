@@ -344,6 +344,34 @@
       }
     },
     {
+      "version": "0.5.3",
+      "released": "2026-12-28",
+      "asset": {
+        "url": "https://git.gtahub.st/seven/homestead/releases/download/v0.5.3/Homestead-0.5.3.zip",
+        "sha256": "10facecc05df94f16dda8bce310265208e295589c8031746fdf85bb034e54ba4",
+        "size": 99134086
+      },
+      "builds": {
+        "larpcity": "untested",
+        "victory": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "homestead.dll",
+          "to": "{mods}/"
+        },
+        {
+          "from": "Homestead/**",
+          "to": "{mods}/Homestead/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "## Homestead 0.5.3\n\n**Grow and sell your own weed, a new home in Capri, a weapon wall, and decorating from above.**\n\n![Capri House with its lawn, palms and pool](https://git.gtahub.st/seven/homestead/releases/download/v0.5.3/capri-house.jpg)\n\n### New\n\n- **Grow weed at home.** Place a **Grow light** and **Weed plants** from **Upgrades** in any home or garage you own. Plant, water twice and harvest. A crop takes half an hour of play beside other things, and a notice tells you when your plants need you. Then put the bag in the trunk of a buyer's car nearby.\n  - **Grower** is a new profession with five levels. They raise your pay and the number of plants, from 12 to 40, and open gear that saves "
+      }
+    },
+    {
       "version": "0.5.2",
       "released": "2026-12-27",
       "asset": {

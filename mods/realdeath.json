@@ -1,0 +1,64 @@
+{
+  "schema": 1,
+  "id": "realdeath",
+  "name": "RealDeath",
+  "author": "itzdaimy",
+  "homepage": "https://github.com/itzdaimy/RealDeath",
+  "license": "MIT",
+  "kind": "mod",
+  "category": [
+    "gameplay"
+  ],
+  "summary": {
+    "en": "When you die, an ambulance or a helicopter comes to get you back on your feet.",
+    "nl": "Als je doodgaat, komt een ambulance of een helikopter je weer op de been helpen."
+  },
+  "description": {},
+  "how_to_use": {
+    "en": "Works by itself, and you can skip the scene. The settings are in plugins\\RealDeath.ini.",
+    "nl": "Werkt vanzelf, en je kunt de scène overslaan. De instellingen staan in plugins\\RealDeath.ini."
+  },
+  "images": [
+    "https://raw.githubusercontent.com/itzdaimy/realdeath/main/assets/branding/social.png",
+    "https://raw.githubusercontent.com/itzdaimy/realdeath/main/assets/screenshots/medics_here.jpg",
+    "https://raw.githubusercontent.com/itzdaimy/realdeath/main/assets/screenshots/heli_landed.jpg"
+  ],
+  "claims": {
+    "files": [],
+    "hotkeys": []
+  },
+  "requires": [
+    {
+      "id": "vise",
+      "min": "1.0.1"
+    }
+  ],
+  "conflicts": [],
+  "versions": [
+    {
+      "version": "0.4.1",
+      "released": "2026-12-27",
+      "asset": {
+        "url": "https://github.com/itzdaimy/RealDeath/releases/download/v0.4.1/RealDeath-0.4.1-windows-x64.zip",
+        "sha256": "a9ffe9a589cbaf8bf585edc99d515c11d85f087b62e2544162a2eead31a8a797",
+        "size": 190823
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "RealDeath.asi",
+          "to": "{exe}/plugins/"
+        }
+      ],
+      "keep_on_update": [
+        "{exe}/plugins/RealDeath.ini"
+      ],
+      "changelog": {
+        "en": "### Added\n\n- Choose which hospitals you can wake up at. Every hospital has its own line in `RealDeath.ini`, and you go to the nearest one that is on. They are all on by default.\n\n## Install\n\n1. Download `RealDeath-0.4.1-windows-x64.zip` and extract it.\n2. Close the game, then copy `RealDeath.asi` into your VISE `plugins` folder.\n3. Load story mode. There is nothing to set up.\n\nTo update, replace `RealDeath.asi`. See the [README](https://github.com/itzdaimy/RealDeath/blob/v0.4.1/README.md) for requirements and removal.\n\n## SHA-256\n\n```text\na9ffe9a589cbaf8bf585edc99d515c11d85f087b62e2544162a2eead31a8a797  RealDeath-0.4.1-windows-x64.zip\nf705a2d6dadf3d9f3db383fdc33a93ea72b3517f6d5f0abcd82550255ace4d17  RealDeath.asi\n```\n"
+      }
+    }
+  ]
+}

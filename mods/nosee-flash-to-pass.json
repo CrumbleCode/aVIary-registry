@@ -1,0 +1,67 @@
+{
+  "schema": 1,
+  "id": "nosee-flash-to-pass",
+  "name": "Nosee Flash to Pass",
+  "author": "NoseeMods",
+  "homepage": "https://github.com/NoseeMods/nosee-flash-to-pass",
+  "license": "None given",
+  "kind": "mod",
+  "category": [
+    "vehicles"
+  ],
+  "summary": {
+    "en": "Flash your headlights and the slow car in front of you moves aside.",
+    "nl": "Sein met je koplampen en de trage auto voor je gaat opzij."
+  },
+  "description": {},
+  "how_to_use": {
+    "en": "Press B in a car, or D-pad down on a controller.",
+    "nl": "Druk in een auto op B, of op D-pad omlaag met een controller."
+  },
+  "images": [
+    "https://raw.githubusercontent.com/NoseeMods/nosee-flash-to-pass/main/assets/banner.png",
+    "https://raw.githubusercontent.com/NoseeMods/nosee-flash-to-pass/main/assets/video.jpg",
+    "https://raw.githubusercontent.com/NoseeMods/nosee-flash-to-pass/main/assets/cars-make-way.jpg"
+  ],
+  "claims": {
+    "files": [],
+    "hotkeys": [
+      "B"
+    ]
+  },
+  "requires": [
+    {
+      "id": "vise"
+    }
+  ],
+  "conflicts": [],
+  "versions": [
+    {
+      "version": "6.9.0",
+      "released": "2026-12-25",
+      "asset": {
+        "url": "https://github.com/NoseeMods/nosee-flash-to-pass/releases/download/v6.9/Nosee-Flash-to-Pass-6.9-VISE.zip",
+        "sha256": "75218778fb3d5b0fdfc2a500972666a65d204d35599f8af6004943b66c277019",
+        "size": 154542
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "scripts/**",
+          "to": "{exe}/scripts/"
+        },
+        {
+          "from": "plugins/**",
+          "to": "{exe}/plugins/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "**Available for both VISE and ViceHook.** Install only one of them.\n\n- **Phone.** The headlights no longer flash while your phone is out, so you can scroll with the D-pad in peace.\n- **Mod shops and garages.** The headlights no longer flash while you browse the menus there.\n\nYour settings are kept.\n\n**Download**\n\n- `Nosee-Flash-to-Pass-6.9-VISE.zip` if you use VISE\n- `Nosee-Flash-to-Pass-6.9-ViceHook.zip` if you use ViceHook\n\nEach zip has a README with the installation and the keys. Update the plugin (`.asi`) and the script together.\n\n**Needs** GTA VI 1.0.2.1 and one of these: VISE 0.6.2 or newer, or ViceHook 0.28.1 or newer. The newest version is best.\n"
+      }
+    }
+  ]
+}

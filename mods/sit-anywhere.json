@@ -1,0 +1,61 @@
+{
+  "schema": 1,
+  "id": "sit-anywhere",
+  "name": "Sit Anywhere",
+  "author": "carcinodehyde",
+  "homepage": "https://github.com/carcinodehyde/sit-anywhere-gta6-VISE-script",
+  "license": "MIT",
+  "kind": "mod",
+  "category": [
+    "characters"
+  ],
+  "summary": {
+    "en": "Jason can sit down on roads, pavements and rooftops, and on many benches and chairs.",
+    "nl": "Jason kan gaan zitten op straat, stoepen en daken, en op veel banken en stoelen."
+  },
+  "description": {},
+  "how_to_use": {
+    "en": "Use the normal rest button. Hold it next to a free seat to sit there.",
+    "nl": "Gebruik de gewone rustknop. Hou die ingedrukt naast een vrije stoel om daar te gaan zitten."
+  },
+  "images": [
+    "https://raw.githubusercontent.com/carcinodehyde/sit-anywhere-gta6-vise-script/main/screenshots/sitting.jpg",
+    "https://raw.githubusercontent.com/carcinodehyde/sit-anywhere-gta6-vise-script/main/screenshots/picnic-table.jpg",
+    "https://raw.githubusercontent.com/carcinodehyde/sit-anywhere-gta6-vise-script/main/screenshots/bleachers.jpg"
+  ],
+  "claims": {
+    "files": [],
+    "hotkeys": []
+  },
+  "requires": [
+    {
+      "id": "vise"
+    }
+  ],
+  "conflicts": [],
+  "versions": [
+    {
+      "version": "1.1.0",
+      "released": "2026-12-23",
+      "asset": {
+        "url": "https://github.com/carcinodehyde/sit-anywhere-gta6-VISE-script/releases/download/v1.1.0/Sit-Anywhere-v1.1.0.zip",
+        "sha256": "b578bfebeaacbe54d20c53ff51760510c24b0d0f2edfe32103327025dcbbe294",
+        "size": 11467
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "scripts/**",
+          "to": "{exe}/scripts/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "**Full Changelog**: https://github.com/carcinodehyde/sit-anywhere-gta6-VISE-script/compare/v1.0.0...v1.1.0\n\nAdd sitting on chair (that jason normally couldn't sit on) experimental feature"
+      }
+    }
+  ]
+}

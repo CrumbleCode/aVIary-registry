@@ -1,0 +1,65 @@
+{
+  "schema": 1,
+  "id": "realistic-guns-by-back2back",
+  "name": "Realistic Guns by Back2Back",
+  "author": "FnafguyBE",
+  "homepage": "https://github.com/FnafguyBE/realistic-guns-by-back2back",
+  "license": "None given",
+  "kind": "mod",
+  "category": [
+    "gameplay"
+  ],
+  "summary": {
+    "en": "Realistic gun sounds that change with the room and the distance, real weapon names and gun smoke.",
+    "nl": "Realistische wapengeluiden die veranderen met de ruimte en de afstand, echte wapennamen en rook uit de loop."
+  },
+  "description": {},
+  "how_to_use": {
+    "en": "Press End for the sound menu, where you can also turn the names and the smoke off.",
+    "nl": "Druk op End voor het geluidsmenu, waar je ook de namen en de rook kunt uitzetten."
+  },
+  "images": [
+    "https://raw.githubusercontent.com/FnafguyBE/realistic-guns-by-back2back/main/gun-smoke.jpg"
+  ],
+  "claims": {
+    "files": [],
+    "hotkeys": [
+      "End"
+    ]
+  },
+  "requires": [
+    {
+      "id": "vise"
+    }
+  ],
+  "conflicts": [],
+  "versions": [
+    {
+      "version": "11.23",
+      "released": "2026-12-28",
+      "asset": {
+        "url": "https://github.com/FnafguyBE/realistic-guns-by-back2back/releases/download/v11.23/Realistic_Guns_v11.23_NO_INSTALLER_by_Back2Back.zip",
+        "sha256": "ce1e08d2b55127d82b56ce5b8c72b5e5554180a7ea99414d29f2b96d7b255005",
+        "size": 379927208
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "mods/**",
+          "to": "{exe}/mods/"
+        },
+        {
+          "from": "scripts/**",
+          "to": "{exe}/scripts/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "- New: realistic gun smoke. After a long spray the barrel keeps smoking for a moment\n- New in the END menu: \"Gun smoke\" on or off\n\nRequires VISE: https://github.com/letilav0/VISE/releases/latest"
+      }
+    }
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "schema": 1,
+  "id": "vi-custom-stations",
+  "name": "Mikanitt VI Custom Stations",
+  "author": "mkssette",
+  "homepage": "https://github.com/mkssette/Mikanitt-VI-Custom-Stations",
+  "license": "PolyForm-Strict-1.0.0",
+  "kind": "mod",
+  "category": [
+    "music"
+  ],
+  "summary": {
+    "en": "Adds your own radio stations to the radio wheel of the game.",
+    "nl": "Voegt je eigen radiozenders toe aan het radiowiel van het spel."
+  },
+  "description": {},
+  "how_to_use": {
+    "en": "Put your music in a folder under VICustomStations\\stations, then pick the station on the radio wheel.",
+    "nl": "Zet je muziek in een map onder VICustomStations\\stations en kies de zender op het radiowiel."
+  },
+  "images": [],
+  "claims": {
+    "files": [],
+    "hotkeys": []
+  },
+  "requires": [
+    {
+      "id": "vise"
+    }
+  ],
+  "conflicts": [],
+  "versions": [
+    {
+      "version": "1.0.0",
+      "released": "2026-12-27",
+      "asset": {
+        "url": "https://github.com/mkssette/Mikanitt-VI-Custom-Stations/releases/download/v1.0/Mikanitt-VI-Custom-Stations-v1.0.zip",
+        "sha256": "a5b746e5f53f977ab7be7543fe9d92ae57f9a12023be4d6a6e156c272e89cc04",
+        "size": 512037
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "plugins/**",
+          "to": "{exe}/plugins/"
+        },
+        {
+          "from": "VICustomStations/**",
+          "to": "{exe}/VICustomStations/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "Initial release of Mikanitt VI Custom Stations for GTA VI (1.0.2.1) via VISE.\n\nTested on Tequila / Tequila Native and VODKA.\n\n### Included\n- Native multi-station support on GTA VI's radio wheel (up to 90 active feeds across custom stations and merges).\n- Per-station `metadata.json` configuration, custom PNG logos (with embedded default logo), shuffle, per-station volume, and world/NPC radio mix.\n- Per-station bumpers (`bumpers/`) and configurable commercial breaks (`ads/` and shared `VICustomStations/ads/`).\n- Base-game radio merging (`VICustomStations/merges/`) with live `stock_stations.json` export and HUD song/artist switching.\n- Native in-game phone and pause audio behavior.\n- Default `Kanitt-VI-Radio` setup, `README.md`, `LICENSE` (PolyForm Strict 1.0.0), and documentation (`docs/STATIONS.md`, `docs/MERGING.md`).\n\n### Install\n1. Extract `Mikanitt-VI-Custom-Stations-v1.0.zip` directly into your launcher's VISE folder (containing `vise_core.dll` and `plugins\\`).\n2. Add audio files (`.mp3`, `.wav`, `.flac`, `.ogg`, `.m4a`, `.aac`, `.mp4`, `.wma`) to `VICustomStations\\stations\\Kanitt-VI-Radio\\songs\\`."
+      }
+    }
+  ]
+}

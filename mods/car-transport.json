@@ -1,0 +1,62 @@
+{
+  "schema": 1,
+  "id": "car-transport",
+  "name": "Car Transport",
+  "author": "srkoliveira",
+  "homepage": "https://github.com/srkoliveira/car-transport",
+  "license": "MIT",
+  "kind": "mod",
+  "category": [
+    "vehicles"
+  ],
+  "summary": {
+    "en": "Load cars and motorcycles on trucks, trailers and pickups, with ramps and tie-downs.",
+    "nl": "Laad auto's en motoren op vrachtwagens, aanhangers en pick-ups, met oprijplaten en spanbanden."
+  },
+  "description": {},
+  "how_to_use": {
+    "en": "It is off at first: turn it on in ViceMenu, or in Kerosene under F4 > Addons. Then walk to the rear of a truck and press Enter.",
+    "nl": "De mod staat eerst uit: zet hem aan in ViceMenu, of in Kerosene bij F4 > Addons. Loop dan naar de achterkant van een vrachtwagen en druk op Enter."
+  },
+  "images": [
+    "https://raw.githubusercontent.com/srkoliveira/car-transport/main/images/00-thumbnail.jpg",
+    "https://raw.githubusercontent.com/srkoliveira/car-transport/main/images/01-tutorial.jpg",
+    "https://raw.githubusercontent.com/srkoliveira/car-transport/main/images/02-options.jpg"
+  ],
+  "claims": {
+    "files": [],
+    "hotkeys": []
+  },
+  "requires": [
+    {
+      "id": "vicehook",
+      "min": "0.27.0"
+    }
+  ],
+  "conflicts": [],
+  "versions": [
+    {
+      "version": "2.0.0",
+      "released": "2026-12-28",
+      "asset": {
+        "url": "https://github.com/srkoliveira/car-transport/releases/download/v2.0/CarTransport-2.0.zip",
+        "sha256": "08481a0a0187c963c7f9e6f6871c209bb049261072bd0ffa273cb73b20ee5029",
+        "size": 210615
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "CarTransport.asi",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "Carry cars and motorcycles on trucks, trailers and pickups. Everything is in one list: walk up to the rear and press Enter.\n\n**Install:** copy `CarTransport.asi` to your mods folder, the one that holds `ViceHook.dll`. Coming from 1.11? Replace the old file. Then turn the mod on in F4 > Addons > Car Transport. It is off by default.\n\nNeeds ViceHook 0.27.0 or newer. Kerosene 0.13.5 or newer is optional. Offline story mode only.\n\n**What's new**\n- Written from scratch\n- Ramps you drive up. The car no longer goes up by itself\n- Tailgates on trucks, trailers and pickups\n- Planks to load a motorcycle on a pickup\n- Tie down and release\n- Create a vehicle from the menu\n- Option to lock the truck while the ramp is out\n- Controller support\n- One list, opened with Enter, replaces the 0 and 8 keys\n- If the cargo may belong to a mission, Clear asks you to choose it again\n- Removed: options to change the keys and the car height\n\n**Known bug**\n\nWhen you tie down a car or motorcycle, its wheels drop. You can also drive without tying it down, but the vehicle may fall off now and then, depending on your speed.\n"
+      }
+    }
+  ]
+}

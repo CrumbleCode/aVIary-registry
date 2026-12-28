@@ -1,0 +1,64 @@
+{
+  "schema": 1,
+  "id": "subtitles-plus",
+  "name": "Subtitles Plus",
+  "author": "nemojinn",
+  "homepage": "https://github.com/nemojinn/subtitles-plus",
+  "license": "GPL-3.0",
+  "kind": "mod",
+  "category": [
+    "tools"
+  ],
+  "summary": {
+    "en": "English subtitles for the radio, podcasts, TV, phone videos, the police radio and people in the street.",
+    "nl": "Engelse ondertitels voor de radio, podcasts, tv, telefoonvideo's, de politieradio en mensen op straat."
+  },
+  "description": {},
+  "how_to_use": {
+    "en": "Turn subtitles on in the game's settings. The options are in VISE's menu, under Extensions & Custom Menus.",
+    "nl": "Zet ondertitels aan bij de instellingen van het spel. De opties staan in het menu van VISE, onder Extensions & Custom Menus."
+  },
+  "images": [
+    "https://raw.githubusercontent.com/nemojinn/subtitles-plus/main/images/cover.png"
+  ],
+  "claims": {
+    "files": [],
+    "hotkeys": []
+  },
+  "requires": [
+    {
+      "id": "vise",
+      "min": "0.9.10"
+    }
+  ],
+  "conflicts": [
+    "radio-subs"
+  ],
+  "versions": [
+    {
+      "version": "1.0.0",
+      "released": "2026-12-27",
+      "asset": {
+        "url": "https://github.com/nemojinn/subtitles-plus/releases/download/v1.0.0/SubtitlesPlus-1.0.0.zip",
+        "sha256": "033c1218e294fa276aa2fcd1b41e3454e3e65915bc133a33d22731cae2559db5",
+        "size": 65017952
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "plugins/**",
+          "to": "{exe}/plugins/"
+        }
+      ],
+      "keep_on_update": [
+        "{exe}/plugins/SubtitlesPlus/SubtitlesPlus.ini"
+      ],
+      "changelog": {
+        "en": "First release.\n\n- `SubtitlesPlus-1.0.0.zip`: unpack it and run `Install.cmd`, or copy `SubtitlesPlus.asi` and the `SubtitlesPlus` folder into VISE's `plugins` folder.\n- `SubtitlesPlus-1.0.0-vise-manager.zip`: the same mod without the installer, for VISE Manager.\n\nNeeds GTA VI build 1.0.2.1 and VISE 0.9.10 or later. Subtitles have to be on in the game's settings.\n"
+      }
+    }
+  ]
+}

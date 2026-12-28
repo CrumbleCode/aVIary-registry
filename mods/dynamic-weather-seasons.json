@@ -256,6 +256,31 @@
       "changelog": {
         "en": "0.9.3\r\n\r\n* Snow works on Darner: on the ground, on cars and falling. After you install this version, start the game twice: the first start prepares the snow's shaders, the second one has all of it. Support for Darner is new, so if something looks wrong there, please open an issue with your log\r\n* Changed: when you load a game, cars others parked have snow on them and bare ground under them, but your own does not. After a sleep, or when you load a game by a safehouse you slept in, all parked cars have both\r\n* Fixed: footprints near you were missing or only showed up after you walked away\r\n* Fixed: tire tracks from the ground could show up on car roofs\r\n* Fixed: a body print appeared when you "
       }
+    },
+    {
+      "version": "0.9.5",
+      "released": "2026-12-28",
+      "asset": {
+        "url": "https://github.com/kGierek/dynamic-weather-seasons/releases/download/0.9.5/DynamicWeatherSeasons-0.9.5.zip",
+        "sha256": "e8f14b1584678bf3d974d7c8208ccf2e740132b0ab482c5f7bacffc673350c5b",
+        "size": 4819493
+      },
+      "builds": {
+        "darner": "untested",
+        "larpcity": "untested",
+        "victory": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "DynamicWeatherSeasons.asi",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "I didn't want to release it yet, but people were complaining about LMB, Tequila and Darner, so it is what it is. More polish for the snow is coming tomorrow.\r\n\r\n**Important: start the game twice after you install it.** The first start prepares the snow, the second one has all of it."
+      }
     }
   ]
 }

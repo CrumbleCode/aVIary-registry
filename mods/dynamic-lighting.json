@@ -1,0 +1,63 @@
+{
+  "schema": 1,
+  "id": "dynamic-lighting",
+  "name": "ViceLights (Dynamic Lighting)",
+  "author": "RealDishwash",
+  "homepage": "https://github.com/RealDishwash/ViceLights",
+  "license": "MIT",
+  "kind": "mod",
+  "category": [
+    "tools"
+  ],
+  "summary": {
+    "en": "Makes Windows Dynamic Lighting keyboards, mice and monitors follow the game.",
+    "nl": "Laat toetsenborden, muizen en schermen met Windows Dynamic Lighting meedoen met het spel."
+  },
+  "description": {},
+  "how_to_use": {
+    "en": "Needs Windows 11, with Dynamic Lighting switched on in Settings > Personalisation.",
+    "nl": "Vereist Windows 11, met Dynamische verlichting aan bij Instellingen > Persoonlijke instellingen."
+  },
+  "images": [],
+  "claims": {
+    "files": [],
+    "hotkeys": []
+  },
+  "requires": [
+    {
+      "id": "vicehook"
+    }
+  ],
+  "conflicts": [],
+  "versions": [
+    {
+      "version": "0.1.0",
+      "released": "2026-12-28",
+      "asset": {
+        "url": "https://github.com/RealDishwash/ViceLights/releases/download/v0.1.0/ViceLights-0.1.0.zip",
+        "sha256": "3d2d60c39abc2a7a8ad7281e1b1b3b8840628ac2da6e075a77754b341fe0af85",
+        "size": 174304
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "ViceLights.asi",
+          "to": "{mods}/"
+        },
+        {
+          "from": "ViceLights.ini",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [
+        "{mods}/ViceLights.ini"
+      ],
+      "changelog": {
+        "en": "First release. Windows Dynamic Lighting devices follow GTA VI: police lights while you are wanted, a red pulse at low health, and a glow for the time of day.\n\n**Install:** unzip, put `ViceLights.asi` and `ViceLights.ini` in the folder with your other `.asi` plugins, then turn on both Dynamic Lighting settings in Windows. The [readme](https://github.com/RealDishwash/ViceLights#install) has the details.\n\n**Needs:** Windows 11, GTA VI 1.0.2.1 (the Xbox Series build), and ViceHook or VISE. Story mode only.\n\nIt works in the game with one Dynamic Lighting monitor. Other devices have not been tried yet.\n\n**Flashing lights:** the police effect goes round at most twice a second. If you are sensitive to flashing, set `Police=0` and `LowHealth=0` before you play.\n"
+      }
+    }
+  ]
+}

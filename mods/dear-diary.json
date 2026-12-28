@@ -1,0 +1,64 @@
+{
+  "schema": 1,
+  "id": "dear-diary",
+  "name": "Dear Diary",
+  "author": "githmagl",
+  "homepage": "https://github.com/githmagl/dear-diary",
+  "license": "GPL-3.0",
+  "kind": "mod",
+  "category": [
+    "gameplay",
+    "tools"
+  ],
+  "summary": {
+    "en": "Save in the middle of a mission and go on from its checkpoint, and replay finished missions from any checkpoint.",
+    "nl": "Sla op in het midden van een missie en ga verder vanaf het controlepunt, en speel voltooide missies opnieuw vanaf elk controlepunt."
+  },
+  "description": {},
+  "how_to_use": {
+    "en": "Everything is under Pause > Game. F2 makes a quick save.",
+    "nl": "Alles staat bij Pauze > Game. F2 slaat snel op."
+  },
+  "images": [
+    "https://raw.githubusercontent.com/githmagl/dear-diary/main/shots/load-game.jpg",
+    "https://raw.githubusercontent.com/githmagl/dear-diary/main/shots/resumed-mission.jpg",
+    "https://raw.githubusercontent.com/githmagl/dear-diary/main/shots/mission-replay.jpg"
+  ],
+  "claims": {
+    "files": [],
+    "hotkeys": [
+      "F2"
+    ]
+  },
+  "requires": [
+    {
+      "id": "kerosene"
+    }
+  ],
+  "conflicts": [],
+  "versions": [
+    {
+      "version": "3.8.2",
+      "released": "2026-12-27",
+      "asset": {
+        "url": "https://github.com/githmagl/dear-diary/releases/download/v3.8.2/DearDiary-3.8.2-Kerosene.zip",
+        "sha256": "84bbcdaee16dc183f83462839112b55a82b6e132aafc26589a6e58645794ddf9",
+        "size": 1254588
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "mods/**",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "Kerosene build ready for the Kerosene Workshop: the mission list moved to `mods/Kerosene/addons/githmagl.dear-diary/`. If you\ninstalled an earlier version by hand, copy the new files over it. The PengVIn build only changes its version number and is now a `.tar.gz`.\n\nGTA VI still contains Rockstar's own mission replay, but the retail game has no menu entry that opens it. I reverse engineered\nit and switched it back on, then added the choice of the checkpoint and resuming in the story.\n\n- **Savegame+**: save during a mission, close the game, come back later: the mission restarts from that checkpoint in your story.\n- **Mission Replay**: replay finished missions from any of their checkpoints, with character and loadout.\n- **Save Vault**: saves and autosaves without a slot limit, with picture, map and details.\n\nIt is all inside the game's Pause menu, in English and Italian. Your current save is backed up before a checkpoint is\nresumed. The replay list hides missions you have not finished yet.\n\nDownloads: `DearDiary-3.8.2-Kerosene.zip` (Windows), `DearDiary-3.8.2-PengVIn.tar.gz` (Linux, GLIBC 2.38 or later). Checksums in `SHA256SUMS`.\nGood to know: after loading, move the character and the mission starts a few seconds later. It restarts from the beginning\nof the checkpoint, not from the exact spot where you saved. Mission Replay lists 113 missions, each one started in the game\nbefore release; the ones the game refused are not listed. Resuming in your story was tested on five missio"
+      }
+    }
+  ]
+}

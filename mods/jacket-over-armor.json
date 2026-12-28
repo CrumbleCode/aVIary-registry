@@ -1,0 +1,55 @@
+{
+  "schema": 1,
+  "id": "jacket-over-armor",
+  "name": "Jacket Over Armor",
+  "author": "kAly-59",
+  "homepage": "https://github.com/kAly-59/jacket-over-armor",
+  "license": "MIT",
+  "kind": "mod",
+  "category": [
+    "characters"
+  ],
+  "summary": {
+    "en": "Keeps your jacket on when you put on body armor.",
+    "nl": "Houdt je jas aan als je een kogelwerend vest aantrekt."
+  },
+  "description": {},
+  "how_to_use": {
+    "en": "Works by itself.",
+    "nl": "Werkt vanzelf."
+  },
+  "images": [],
+  "claims": {
+    "files": [],
+    "hotkeys": []
+  },
+  "requires": [],
+  "conflicts": [
+    "auto-jacket-restore"
+  ],
+  "versions": [
+    {
+      "version": "1.0.1",
+      "released": "2026-12-28",
+      "asset": {
+        "url": "https://github.com/kAly-59/jacket-over-armor/releases/download/v1.0.1/JacketOverArmor.dll",
+        "sha256": "44b3ed065d92974c2ff17a0829886fc083c17ea774a5fd0c3c23c68e092fca52",
+        "size": 29184
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "JacketOverArmor.dll",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "## Naming update\n\n- Renamed the DLL to `JacketOverArmor.dll`.\n- Renamed the log to `JacketOverArmor.log`.\n- No gameplay changes from v1.0.0.\n\n**Installation:** Close the game and its loader. Remove the old `JacketArmorLayer.dll` (and AJR, if installed), place `JacketOverArmor.dll` in the `mods` folder, and restart. Choose one mod only."
+      }
+    }
+  ]
+}

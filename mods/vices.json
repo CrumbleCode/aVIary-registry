@@ -1,0 +1,63 @@
+{
+  "schema": 1,
+  "id": "vices",
+  "name": "Vices",
+  "author": "Kyrumin",
+  "homepage": "https://github.com/Kyrumin/gta6-vices",
+  "license": "MIT",
+  "kind": "mod",
+  "category": [
+    "gameplay",
+    "characters"
+  ],
+  "summary": {
+    "en": "Smoking, alcohol and drugs with real consequences: tolerance, craving, withdrawal and overdoses, separately for Jason and Lucia.",
+    "nl": "Roken, alcohol en drugs met echte gevolgen: gewenning, hunkering, ontwenning en overdoses, apart voor Jason en Lucia."
+  },
+  "description": {},
+  "how_to_use": {
+    "en": "Open it from its line in the pause menu.",
+    "nl": "Open de mod via de regel in het pauzemenu."
+  },
+  "images": [],
+  "claims": {
+    "files": [],
+    "hotkeys": []
+  },
+  "requires": [
+    {
+      "id": "vise",
+      "min": "1.1.0"
+    }
+  ],
+  "conflicts": [],
+  "versions": [
+    {
+      "version": "0.1.0",
+      "released": "2026-12-27",
+      "asset": {
+        "url": "https://github.com/Kyrumin/gta6-vices/releases/download/v0.1.0/VICES-0.1.0.zip",
+        "sha256": "22542d968928be92597f4d66d88024d3f4fdbcf5f099c1b8b88ab008ffc17939",
+        "size": 23708
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "scripts/**",
+          "to": "{exe}/scripts/"
+        },
+        {
+          "from": "plugins/**",
+          "to": "{exe}/plugins/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "First release of Vices for GTA VI: smoking, vaping, weed, drugs and alcohol with highs, habits, craving, withdrawal and organ wear.\n\n**Install:** extract `VICES-0.1.0.zip` into your VISE `bin` folder (for larp-more-better: `LarpMoreBetter\\bin`), start the game and pick \"Vices\" in the pause menu. Requires VISE 1.1+.\n\n- Cigarettes (on foot and in vehicles), cigars, vapes, the medical vape (weaker nicotine), joints, drugs (cocaine and meth), alcohol\n- Alcohol is read from the game's own drunkenness, so any drink counts, including drinks from other mods\n- Highs, tolerance, habits, craving, withdrawal, overdose, drug comedown, hangover; lungs, heart and liver wear\n- Sleeping and skipping time in the game age the body (one skipped game hour = 15 minutes)\n- One body per character, stored in the story save\n- Pause menu screen: state and time to the next stage, a 5-page guide and settings (effects, notices, language)\n- English and Russian\n\n---\n\n**Установка:** распакуйте `VICES-0.1.0.zip` в папку `bin` от VISE (для larp-more-better: `LarpMoreBetter\\bin`), запустите игру и выберите «Пороки» в меню паузы. Нужен VISE 1.1+.\n\nПодробности — в README."
+      }
+    }
+  ]
+}

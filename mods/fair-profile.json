@@ -1,0 +1,58 @@
+{
+  "schema": 1,
+  "id": "fair-profile",
+  "name": "Fair Profile",
+  "author": "DarthPotato",
+  "homepage": "https://github.com/DarthPotato/fair-profile",
+  "license": "MIT",
+  "kind": "mod",
+  "category": [
+    "gameplay"
+  ],
+  "summary": {
+    "en": "Makes the Criminal Profile fairer: stopping someone who is calling the police no longer counts against you, as long as they live.",
+    "nl": "Maakt het Criminal Profile eerlijker: iemand tegenhouden die de politie belt telt niet meer tegen je, zolang die persoon het overleeft."
+  },
+  "description": {},
+  "how_to_use": {
+    "en": "Works by itself.",
+    "nl": "Werkt vanzelf."
+  },
+  "images": [],
+  "claims": {
+    "files": [],
+    "hotkeys": []
+  },
+  "requires": [
+    {
+      "id": "vicehook",
+      "min": "0.10.1"
+    }
+  ],
+  "conflicts": [],
+  "versions": [
+    {
+      "version": "0.5.4",
+      "released": "2026-12-27",
+      "asset": {
+        "url": "https://github.com/DarthPotato/fair-profile/releases/download/v0.5.4/fair-profile-0.5.4.zip",
+        "sha256": "91f7730418b9b1ce8ad65ad3b0d645be8f8ab498221e44017a69a723bbcefdd5",
+        "size": 131372
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "asi/FairProfile.asi",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "New in 0.5.4:\n- Fixed: switching the mod off in Kerosene (Addon Settings) only removed its page. Now it really stops, and the game counts everything as it always did.\n- Fixed: two penalties at the same moment could make the mod forget the first one, and then forgive a drop of a whole tier that should count.\n- With ACAB on, a cop who is hit twice and disappears in between still counts as a cop.\n- A switch that couldn't be saved is saved later instead of being lost.\n- The help lines fit in ViceMenu now.\n\nTested on VODKA (ViceHook 0.35.0, and VISE 0.9.9) and on larp-more-better 0.8.1 (VISE 1.0.1).\n\nBy DarthPotato and Claude.\n"
+      }
+    }
+  ]
+}
