@@ -51,6 +51,11 @@
         {
           "from": "VISE/plugins/**",
           "to": "{exe}/plugins/"
+        },
+        {
+          "from": "VISE/plugins/VicePhone/Bridge.exe",
+          "to": "{exe}/plugins/VicePhone/",
+          "program": true
         }
       ],
       "keep_on_update": [],

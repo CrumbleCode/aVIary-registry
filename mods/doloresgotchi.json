@@ -47,6 +47,11 @@
         {
           "from": "mods/**",
           "to": "{mods}/"
+        },
+        {
+          "from": "mods/ifruit/apps/dolores/Dolores.exe",
+          "to": "{mods}/ifruit/apps/dolores/",
+          "program": true
         }
       ],
       "keep_on_update": [

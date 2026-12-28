@@ -245,6 +245,11 @@
         {
           "from": "mods/**",
           "to": "{mods}/"
+        },
+        {
+          "from": "mods/MangoMenu/MangoPreviewCache.exe",
+          "to": "{mods}/MangoMenu/",
+          "program": true
         }
       ],
       "keep_on_update": [
@@ -269,6 +274,11 @@
         {
           "from": "mods/**",
           "to": "{mods}/"
+        },
+        {
+          "from": "mods/MangoMenu/MangoPreviewCache.exe",
+          "to": "{mods}/MangoMenu/",
+          "program": true
         }
       ],
       "keep_on_update": [
@@ -293,6 +303,11 @@
         {
           "from": "mods/**",
           "to": "{mods}/"
+        },
+        {
+          "from": "mods/MangoMenu/MangoPreviewCache.exe",
+          "to": "{mods}/MangoMenu/",
+          "program": true
         }
       ],
       "keep_on_update": [
@@ -317,6 +332,11 @@
         {
           "from": "mods/**",
           "to": "{mods}/"
+        },
+        {
+          "from": "mods/MangoMenu/MangoPreviewCache.exe",
+          "to": "{mods}/MangoMenu/",
+          "program": true
         }
       ],
       "keep_on_update": [

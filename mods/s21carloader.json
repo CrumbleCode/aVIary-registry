@@ -44,6 +44,11 @@
         {
           "from": "mods/**",
           "to": "{mods}/"
+        },
+        {
+          "from": "mods/s21carloader/s21build.exe",
+          "to": "{mods}/s21carloader/",
+          "program": true
         }
       ],
       "keep_on_update": [],

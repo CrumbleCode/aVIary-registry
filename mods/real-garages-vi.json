@@ -78,7 +78,8 @@
         },
         {
           "from": "scripts/real_garages_phone/**",
-          "to": "{exe}/scripts/real_garages_phone/"
+          "to": "{exe}/scripts/real_garages_phone/",
+          "web": true
         }
       ],
       "keep_on_update": [
@@ -124,7 +125,8 @@
         },
         {
           "from": "scripts/real_garages_phone/**",
-          "to": "{exe}/scripts/real_garages_phone/"
+          "to": "{exe}/scripts/real_garages_phone/",
+          "web": true
         }
       ],
       "keep_on_update": [
@@ -170,7 +172,8 @@
         },
         {
           "from": "scripts/real_garages_phone/**",
-          "to": "{exe}/scripts/real_garages_phone/"
+          "to": "{exe}/scripts/real_garages_phone/",
+          "web": true
         }
       ],
       "keep_on_update": [
@@ -216,7 +219,8 @@
         },
         {
           "from": "scripts/real_garages_phone/**",
-          "to": "{exe}/scripts/real_garages_phone/"
+          "to": "{exe}/scripts/real_garages_phone/",
+          "web": true
         }
       ],
       "keep_on_update": [
@@ -262,7 +266,8 @@
         },
         {
           "from": "scripts/real_garages_phone/**",
-          "to": "{exe}/scripts/real_garages_phone/"
+          "to": "{exe}/scripts/real_garages_phone/",
+          "web": true
         }
       ],
       "keep_on_update": [
@@ -308,7 +313,8 @@
         },
         {
           "from": "scripts/real_garages_phone/**",
-          "to": "{exe}/scripts/real_garages_phone/"
+          "to": "{exe}/scripts/real_garages_phone/",
+          "web": true
         }
       ],
       "keep_on_update": [
@@ -354,7 +360,8 @@
         },
         {
           "from": "scripts/real_garages_phone/**",
-          "to": "{exe}/scripts/real_garages_phone/"
+          "to": "{exe}/scripts/real_garages_phone/",
+          "web": true
         }
       ],
       "keep_on_update": [
