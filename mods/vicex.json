@@ -116,6 +116,34 @@
       "changelog": {
         "en": "![ViceX 2.1](https://git.gtahub.st/Draco/ViceX/raw/branch/main/branding/png/banner-2.1.png)\r\n\r\nViceX 2.1.1: fixes for what players reported.\r\n\r\n**On Windows, download `ViceX-2.1.1.zip` below, under Assets.** `SHA256SUMS.txt` has the checksums. The \"Source code\" files are only the source.\r\n\r\n**Already have ViceX?** Close the game and run `update.bat`. **New here?** Extract the whole zip, close the game, run `install.bat` and choose your build. Your options stay. Start the game and press **F4**.\r\n\r\n**Fixed**\r\n- **Riot mode, Zombies and Fight you** could crash the game a moment after they made someone fight.\r\n- **Cruise around** couldn't be ended. Stop autopilot, W, A, S, D, Space, F or the con"
       }
+    },
+    {
+      "version": "2.2.0",
+      "released": "2026-12-27",
+      "asset": {
+        "url": "https://git.gtahub.st/Draco/ViceX/releases/download/v2.2.0/ViceX-2.2.0.zip",
+        "sha256": "e39b8c6587a873213cec9fbdb103df6147204230c926d2c8005208fd261219b1",
+        "size": 6469022
+      },
+      "builds": {
+        "darner": "untested",
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "mods/vicex.dll",
+          "to": "{mods}/"
+        },
+        {
+          "from": "mods/vicex/**",
+          "to": "{mods}/vicex/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "![ViceX 2.2](https://git.gtahub.st/Draco/ViceX/raw/branch/main/branding/png/banner-2.2.png)\r\n\r\nViceX 2.2.0: a picture of every vehicle, what you use most first, PlayStation controllers and four more game builds.\r\n\r\n**On Windows, download `ViceX-2.2.0.zip` below, under Assets.** `SHA256SUMS.txt` has the checksums. The \"Source code\" files are only the source.\r\n\r\n**Already have ViceX?** Close the game and run `update.bat`. **New here?** Extract the whole zip, close the game, run `install.bat` and choose your build. Your options stay. Start the game and press **F4** (**F9** in Mandy).\r\n\r\n**New**\r\n- **See each vehicle before you spawn it.** A picture beside the menu for 283 vehicles.\r\n- **The men"
+      }
     }
   ]
 }

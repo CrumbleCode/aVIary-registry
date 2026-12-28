@@ -242,6 +242,30 @@
       "changelog": {
         "en": "- Fixed Darner support (issues #75 and #79).\n- `F2` is already used by Darner, so the README has the line to put the mod's menu on `F5`.\n- Fixed a crash in the pause menu while a save loads, and the Save page not taking the mouse until a restart.\n"
       }
+    },
+    {
+      "version": "1.5.3",
+      "released": "2026-12-28",
+      "asset": {
+        "url": "https://git.gtahub.st/jfmmm/jf-pc-native-controls/releases/download/v1.5.3/jf-pc-native-controls-1.5.3.zip",
+        "sha256": "431b2254de12a01fcbef72155e134575079ffde7579a8d39850c9abc80b542bd",
+        "size": 2134278
+      },
+      "builds": {
+        "larp-more-better": "untested",
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "mods/native_input.dll",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "- `Shift` now fires KERS in electric cars, the same way it fires nitrous (issue #63).\r\n- The mod now supports Coroq (v1.5.1). Coroq needs a few settings and a small file documented in the readme.\r\n- The mod now supports Tequila (v0.7.2), both the classic and the native version (issues #84, #91 and #93). The mod's menu, the mouse and Tequila's own `F10` menu all work. Two lines need changing in Tequila's `bindings.ini`, documented in the readme. Thanks to KHudson4207 for PR #99.\r\n- larp-more-better 0.9: HDR and SDL controller support work again with the mod in, and the game no longer takes 10 seconds longer to start (issues #49 and #96). Thanks to CFinley for PR #101.\r\n- `W` `A` `S` `D` now a"
+      }
     }
   ]
 }

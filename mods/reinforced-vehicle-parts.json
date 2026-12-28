@@ -151,6 +151,33 @@
         "en": "**VISE:** the installer no longer refuses to install next to VISE 0.9.9 or newer. That version is made to run beside ViceHook, so the installer now explains what to watch for and asks before it goes on. It still stops for older VISE versions. This mod has not been tested in the game with VISE yet.\n\nThe mod can't run on VISE alone: it needs the real ViceHook, which the installer can download for you.\n\nNothing else changed since 0.11.1. **To install:** unpack the zip and run `install.bat`. You need GTA VI 1.0.2.1 and 12 GB of free space while installing. Back up your saves first.\n"
       },
       "available": false
+    },
+    {
+      "version": "0.13.3",
+      "released": "2026-12-28",
+      "asset": {
+        "url": "https://github.com/maltyjava/VI-Reinforced-Vehicle-Parts/releases/download/v0.13.3/VI-Reinforced-Vehicle-Parts-0.13.3.zip",
+        "sha256": "14ff32d74d12f77397e730cc0477e5517699fe829c597d598e9568641f1089cb",
+        "size": 251427
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "VI-Reinforced-Vehicle-Parts-0.13.3/crumple.asi",
+          "to": "{mods}/"
+        },
+        {
+          "from": "VI-Reinforced-Vehicle-Parts-0.13.3/crumple-lang/**",
+          "to": "{mods}/crumple-lang/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "**The mod is in 13 languages now**, and the installer finds Tequila and helps you with ViceHook and VISE.\n\n## New\n\n- **12 more languages:** French, German, Italian, Japanese, Korean, Polish, Portuguese (Brazil), Russian, Spanish, Turkish and Chinese (Simplified and Traditional). They are built into `crumple.asi` and follow the language of Windows. Japanese, Korean, Russian and Chinese you [choose yourself](https://github.com/maltyjava/VI-Reinforced-Vehicle-Parts#languages), because the game may not have their letters when it is in another language.\n- **You can change the texts or add a language** with a text file, without building anything. If you improve a translation, please send it in as "
+      }
     }
   ]
 }

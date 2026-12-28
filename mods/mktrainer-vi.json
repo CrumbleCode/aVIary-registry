@@ -131,7 +131,8 @@
       "keep_on_update": [],
       "changelog": {
         "en": "## Highlights\r\n\r\n### New in 0.1.1\r\n\r\n- **Smaller DLL** — The trainer is about 5.7 MB smaller and still includes all 186,847 world model names. \r\n(Compressed the buildings/props lists)\r\n\r\n### Major features from 0.1.0\r\n\r\n- **Button Icons** — See available actions as PlayStation symbols or Xbox and Nintendo letters. **Auto** follows the last controller used. Choose **PC**, **PlayStation** or **Xbox** under **Settings > Appearance > Button Icons** to override it. Aftermarket DualSense style controllers should have significantly better support, especially Victrix controllers.\r\n- **Menu** — Clearer labels, group dividers, separate **Population** and **Chaos** pages, and a logo that matches your t"
-      }
+      },
+      "available": false
     },
     {
       "version": "0.1.0",
@@ -182,7 +183,8 @@
       "keep_on_update": [],
       "changelog": {
         "en": "## Highlights\r\n\r\n### New in 0.1.2\r\n\r\n- **Fitness & Stats (Experimental)** - Edit Strength, Cardio and Focus levels, points and workouts under **Character**, then review changes and confirm twice. Includes **Physical Attributes**, five named level presets per character (saved in trainer settings), temporary snapshots with undo, **Compare Characters** and optional **Prevent Decay**, **Lock Level** or **Freeze Progress** controls. Changing weight leaves training progress intact and **Body** uses the same muscle rules. Back up your save first.\r\n- **Criminal Profile (Experimental)** - Choose Jason's or Lucia's profile, preview a target tier or score, apply it once, clear **Irredeemable**, block f"
-      }
+      },
+      "available": false
     },
     {
       "version": "0.2.0",
@@ -207,7 +209,8 @@
       "keep_on_update": [],
       "changelog": {
         "en": "## Highlights\n\n### New in 0.2.0\n\n- **Active Effects** — See a live count on the main menu and stop individual effects, including fitness controls for each character and skill. Pin **Turn Off All Cheats** or find it in Settings. It keeps your preferences, training history and saved items.\n- **Garage delivery** — **Call Vehicle from Garage** brings a temporary copy. Your active car and stored record stay in place. Automatic parking is disabled.\n- **Menu appearance** — Choose 80% to 140% scale and 60% to 100% opacity under **Settings > Appearance**. The menu adjusts to fit smaller windows.\n- **Controller navigation** — Hold the D-pad to scroll or use the character strip to type. Tap **LB / L1**"
-      }
+      },
+      "available": false
     },
     {
       "version": "0.2.1",
@@ -232,7 +235,8 @@
       "keep_on_update": [],
       "changelog": {
         "en": "## Highlights\r\n\r\n### New in 0.2.1\r\n\r\n- **ESP classification** — Bodyguards now highlight as allies, armed NPCs stand out from unarmed bystanders, wrecked vehicles are marked distinctly from drivable ones, and the ped selected in **NPC Inspector** gets a mint highlight and overhead marker.\r\n- **ESP readability** — Distant and dead targets fade smoothly behind nearby threats so close dangers stay on top. Label pills avoid overlapping one another, relocate important callouts above their box when crowded, and combine vehicle names, status and distance onto a single cleaner pill.\r\n- **ESP loot and beacons** — Loot detection now uses the embedded world catalog with cleaner filtering to cut down fa"
-      }
+      },
+      "available": false
     },
     {
       "version": "0.2.3",
@@ -257,7 +261,8 @@
       "keep_on_update": [],
       "changelog": {
         "en": "## Highlights\r\n\r\n### New in 0.2.3\r\n\r\n- **Fitness & Stats** — Training records load again, and Strength, Cardio and Focus edits apply.\r\n- **Focus** — Level 4 now lasts longer than level 1, and later edits stay in step.\r\n\r\n## Fixes\r\n\r\n- **Fitness & Stats** — Training records load again, and Strength, Cardio and Focus edits apply.\r\n- **Focus** — Saves from the earlier Focus edits can keep a short bar until you reload one from before those edits. After that, later Focus changes stay in step.\r\n\r\n## Download\r\n\r\nChoose the `.zip` for guided setup or the standalone `.dll` for manual installation.\r\n\r\n### SHA-256 checksums\r\n\r\n```text\r\n50a883906f085bd921ca57cb01ba30210e0ac2da3f594e758dfb0fe0978ac28d  M"
-      }
+      },
+      "available": false
     },
     {
       "version": "0.2.4",
@@ -282,6 +287,32 @@
       "keep_on_update": [],
       "changelog": {
         "en": "## Highlights\n\n- **Chams (Experimental)** — In story mode, **World > ESP > Chams** highlights up to six people with or without boxes. **Partner & Enemies** is the default. Choose **Partner Only** to find Lucia in magenta or Jason in teal. Your filter is saved. Adjust the glow and brightness for visible areas and parts behind cover. Cover is approximate.\n- **Fitness & Stats** — Pick Jason or Lucia and preview Strength, Cardio and Focus on one page. Adjust each level or try a **Quick Preset**, then select **Apply Changes** twice. **Review Changes** is optional. Strength and Cardio tracking show earned points separately from bonuses.\n- **Search and controls** — Try `Lucia lock level` or `Jason "
+      },
+      "available": false
+    },
+    {
+      "version": "0.3.0",
+      "released": "2026-12-27",
+      "asset": {
+        "url": "https://github.com/mikakod/MKTrainerVI/releases/download/v0.3.0/MKTrainerV0.3.0.zip",
+        "sha256": "83ab6bb39475528f97057a065938c0387ccdc856bcfcbeaff65fcfd51cfefef5",
+        "size": 2805722
+      },
+      "builds": {
+        "darner": "untested",
+        "larpcity": "untested",
+        "victory": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "mktrainervi.dll",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "## Highlights\n\n- **Vehicle previews** — Highlight a model in **Spawn Vehicle** to see an original drawing in your menu colours. Each model keeps the same illustration. Bodywork, paint and parts can differ when you spawn it.\n- **Police search** — Type `police` or `cop` to see the full selection. You can also search by the base vehicle name when available.\n- **Local lists** — Vehicles and NPCs appear after a background scan. Props and buildings appear as you explore. **Find Song** adds tracks as you listen. Some entries show IDs or station numbers until a label is available.\n- **Menu choices** — Police vehicles and weapon presets have short descriptions. The workshop lists parts for your curre"
       }
     }
   ]

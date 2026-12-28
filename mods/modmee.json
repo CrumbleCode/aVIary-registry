@@ -694,6 +694,34 @@
       "changelog": {
         "en": "## Mix saved looks and frame portraits\n\n[Download the Universal ZIP](https://github.com/Modmee/modmee-character-editor/releases/download/v0.43.3/ModmeeCharacterEditor-0.43.3-Universal.zip) for Windows x64 story mode. Back up your saves and keep a separate copy of the look you start with.\n\n**Online GTAFits failed to load the first listing during candidate testing.** A separate request returned HTTP 403. The editor does not use your browser login. New reviews need a working feed. Use **F5 → Clothes → Outfits** for saved clothes, or **GTAFits offline** for reviews already on disk. A star by itself is only a bookmark.\n\n### What’s new in F5\n\n- **Character → Mix saved looks.** Combine face, hair, "
       }
+    },
+    {
+      "version": "0.43.6",
+      "released": "2026-12-27",
+      "asset": {
+        "url": "https://github.com/Modmee/modmee-character-editor/releases/download/v0.43.6/ModmeeCharacterEditor-0.43.6-Universal.zip",
+        "sha256": "1b01780a5e749141e1063104aa8e271ea7e77f820034d5e4eb028a6522d79c36",
+        "size": 6154669
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "payload/editor/plugins/**",
+          "to": "{exe}/plugins/"
+        },
+        {
+          "from": "payload/editor/plugins/modmee_core/modmee_garment.exe",
+          "to": "{exe}/plugins/modmee_core/",
+          "program": true
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "## ViceFramework Outfits\n\n**[Universal ZIP for Windows x64](https://github.com/Modmee/modmee-character-editor/releases/download/v0.43.6/ModmeeCharacterEditor-0.43.6-Universal.zip)** · [Install or upgrade](https://github.com/Modmee/modmee-character-editor/blob/v0.43.6/README.md#install) · [VF setup and support](https://github.com/Modmee/modmee-character-editor/blob/v0.43.6/GARMENT-STUDIO.md#viceframework-in-f5)\n\nBack up saves, the preload file and your profiles. Close the game and launcher, extract to a fresh folder and run setup. Keep Microsoft Defender enabled. Install VISE separately. Review the [LMB performance warning](https://github.com/Modmee/modmee-character-editor/blob/v0.43.6/EDITOR"
+      }
     }
   ]
 }

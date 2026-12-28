@@ -41,7 +41,9 @@
         "sha256": "47a687239d550134602fffe5004730cafeeeb1f519940ca8eefd90177cab4a9c",
         "size": 255559
       },
-      "builds": {},
+      "builds": {
+        "larp-more-better-native": "broken"
+      },
       "install": [
         {
           "from": "Motels.dll",
@@ -61,7 +63,9 @@
         "sha256": "cc131c34fa6059b4c94874ffffef9e2d2e4126610ace78132c24c94f588a46c7",
         "size": 253990
       },
-      "builds": {},
+      "builds": {
+        "larp-more-better-native": "broken"
+      },
       "install": [
         {
           "from": "Motels.dll",
@@ -81,7 +85,9 @@
         "sha256": "981a59f82daa270d7e3c24122f5b961b7ec1e59f2d59ddb1c07078afe57a8990",
         "size": 184562
       },
-      "builds": {},
+      "builds": {
+        "larp-more-better-native": "broken"
+      },
       "install": [
         {
           "from": "Motels.dll",
@@ -101,7 +107,9 @@
         "sha256": "b96c7df91c795c81417ee27ffb8beff2188f31a7bdff1a676016c8bd255aaaed",
         "size": 186049
       },
-      "builds": {},
+      "builds": {
+        "larp-more-better-native": "broken"
+      },
       "install": [
         {
           "from": "Motels.dll",
@@ -111,6 +119,26 @@
       "keep_on_update": [],
       "changelog": {
         "en": "**Fixed**\n- When Jason and Lucia are both in the room, both of them now wake up rested. Before, only the one you were playing did.\n- Picking a wake-up time in the current hour made you sleep for almost a whole day.\n- A night’s sleep could fail to count if the clock had been set back since the last one.\n\n**To update:** Close the game and replace `Motels.dll`. Keep `Motels.ini`, which holds your settings.\n\n**Tested on:** Vodka 0.9.0 and larp-more-better 0.8.1.\n"
+      }
+    },
+    {
+      "version": "0.8.2",
+      "released": "2026-12-27",
+      "asset": {
+        "url": "https://github.com/sjackp/leonida-motels/releases/download/v0.8.2/Leonida-Motels-v0.8.2.zip",
+        "sha256": "1c804051d698f39f215e90ea064f7b9626779b1d92ee109a8f033eba73f5d924",
+        "size": 186041
+      },
+      "builds": {},
+      "install": [
+        {
+          "from": "Motels.dll",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "**Fixed**\n- Fixed the mod not starting on larp-more-better 0.9.\n\n**To update:** Close the game and replace `Motels.dll`. Keep `Motels.ini`, which holds your settings.\n"
       }
     }
   ]

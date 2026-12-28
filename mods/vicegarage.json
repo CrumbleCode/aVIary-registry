@@ -288,6 +288,29 @@
       "changelog": {
         "en": "**The biggest update so far: favorites in the delivery app, and a Cars tab that moves, backs up and restores your cars.** With many cars, the one you want was somewhere down the list, and where a car was parked was up to the game. Now your favorites are on top, and you put each car where you want it.\n\n![The car delivery app: Add to Favorites in a car's menu, and favorite cars with a star at the top of the stored cars](https://raw.githubusercontent.com/vicegarage/vicegarage/v0.5.0/images/favorites.jpg)\n\n**Favorites.** Open a stored car in the game's car delivery app and choose Add to Favorites. Favorites come first among the stored cars, each with a star, and they are kept in your save. Asked"
       }
+    },
+    {
+      "version": "0.5.1",
+      "released": "2026-12-27",
+      "asset": {
+        "url": "https://github.com/vicegarage/vicegarage/releases/download/v0.5.1/ViceGarage-0.5.1.zip",
+        "sha256": "025423b63bda03f6bde5565bd2e103436e528022f05da062253287bc4f9a72ce",
+        "size": 891257
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "ViceGarage.asi",
+          "to": "{exe}/plugins/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "Bug fixes for favorites, the Cars tab and the lots.\n\n**Fixed:**\n- A car you marked as a favorite got its star and its place at the top only after you had put the phone away and taken it out again.\n- Without the delivery app's Premium there was no Add to Favorites. While you have a car out, a stored car's page now has it in the place of Upgrade to Premium. The car you are using keeps the upgrade on its page.\n- With Tequila's native PC renderer (0.7.2), favorites were gone after a restart. They are now kept in `ViceGarage-favorites.txt`, next to the mod, as well as in your save, so keep that file if you play in native mode.\n- The Pegassi Tower lot could stay empty if you loaded a save and then"
+      }
     }
   ]
 }

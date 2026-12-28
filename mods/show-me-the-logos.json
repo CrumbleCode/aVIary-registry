@@ -54,6 +54,28 @@
       "changelog": {
         "en": "# Installation\r\n## 1. Automated Install\r\n- Download SMTL-X.X.X-win-64.zip and extract it.\r\n- Run Install.cmd and pass in your source folder when asked (the one that contains runner.exe. For Vodka, this is \"release\".)\r\n- If VISE is not found, it is automatically downloaded and installed.\r\n- Run Uninstall.cmd to remove the plugin. If VISE was downloaded it is kept.\r\n\r\n## 2. Manual Install\r\n- Download show-me-the-logos.asi and place it in your VISE plugins folder.\r\n\r\nThe plugin is run automatically with the game. No manual activation or action is required."
       }
+    },
+    {
+      "version": "1.0.1",
+      "released": "2026-12-27",
+      "asset": {
+        "url": "https://github.com/rubidadium/show-me-the-logos/releases/download/1.0.1/show-me-the-logos.asi",
+        "sha256": "50e491108d328e1f44fe84751b39fc69a9c6151dad4c77ad398d1b8070de208b",
+        "size": 172032
+      },
+      "builds": {
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "show-me-the-logos.asi",
+          "to": "{exe}/plugins/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "- Rewrite size validations to support executables of various sizes (native runners)\r\n- Ensure Tequila compatiblity (needs more testing) (PR #2 @SixEyedVixen)\r\n\r\n# Installing\r\n### Easy/Automated Install\r\n\r\nDownload the plugin through [vise.website's](https://vise.website/mod/show-me-the-logos) mod hub introduced with VISE 1.0.0, available in the Vise Manager app.\r\n\r\n### Manual Install\r\n\r\nDownload show-me-the-logos.asi from the latest [Release](https://github.com/rubidadium/show-me-the-logos/releases) and place it into your VISE /plugins folder."
+      }
     }
   ]
 }

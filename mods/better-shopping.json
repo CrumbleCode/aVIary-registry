@@ -61,6 +61,29 @@
       "changelog": {
         "en": "Extract the zip into the folder with your launcher's `.exe` (VODKA: the folder with `vodka.exe`; LMB: the `bin` folder). Needs GTA VI build 1.0.2.1 and [VISE](https://github.com/letilav0/VISE/releases/latest). Full steps are in the [README](https://github.com/clock-worked/better-shopping#install).\n\n## First public release\n- Racks in clothing, shoe and souvenir stores show how much of them you own\n- A checkmark on racks you have completed\n- Finished stores get a checkmark on the map and minimap: one if one character owns everything, two if both do\n- Store cards on the map show Jason's and…"
       }
+    },
+    {
+      "version": "1.1.0",
+      "released": "2026-12-27",
+      "asset": {
+        "url": "https://github.com/clock-worked/better-shopping/releases/download/v1.1.0/Better-Shopping-1.1.0.zip",
+        "sha256": "9986bff5d7749f9bf0a9b2250eeddbb6bdd01aab65b9f00d22d5de3692c51f55",
+        "size": 193932
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "packages/better_shopping/**",
+          "to": "{exe}/packages/better_shopping/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "Extract the zip into the folder with your launcher's `.exe` (VODKA: the folder with `vodka.exe`; LMB: the `bin` folder). Needs GTA VI build 1.0.2.1 and [VISE](https://github.com/letilav0/VISE/releases/latest). Full steps are in the [README](https://github.com/clock-worked/better-shopping#install).\n\n**Updating from 1.0.0:** close the game, delete `packages/better_shopping`, then extract the new version.\n\n## New in 1.1.0\nA settings page in the pause menu, if you also have [Mod Settings](https://github.com/clock-worked/mod-settings/releases/latest). It is optional: without it nothing changes.\n- Progress on racks: 3/13, 23%, 10 left, or only the checkmark\n- Progress on store cards: 24/36, 66%, 1"
+      }
     }
   ]
 }

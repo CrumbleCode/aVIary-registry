@@ -97,6 +97,26 @@
       "changelog": {
         "en": "<p align=\"center\">\n  <img src=\"https://github.com/etaif725/CineCam/raw/v2.1.1/docs/screenshots/readme/header-xmas.jpg\" alt=\"CineCam 2.1.1\" width=\"100%\">\n</p>\n\n# CineCam 2.1.1\n\nCineCam 2.1.1 is ready for VISE 0.9.8 on GTA VI 1.0.2.1 in story mode. If you run 2.1.0, update.\n\nThe installer is a window. It looks for VISE, shows the folder it found, and asks language, input, start mode and camera. Controller is the default. Setup then shares those answers and the choices you made. CineCam collects no telemetry, hardware info, or IDs. Those shares are for analytics and for understanding the community, usage, and player feedback. The data is anonymous and goes only to HungryBamba, the official deve"
       }
+    },
+    {
+      "version": "2.1.2",
+      "released": "2026-12-27",
+      "asset": {
+        "url": "https://github.com/etaif725/CineCam/releases/download/v2.1.2/CineCam-2.1.2.zip",
+        "sha256": "9c1c6e07aac9f3465db751ff602636ab1e0624181737fb1a1abfbf52ced4f548",
+        "size": 22835595
+      },
+      "builds": {},
+      "install": [
+        {
+          "from": "src/scripts/**",
+          "to": "{exe}/scripts/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "![CineCam](https://github.com/etaif725/CineCam/raw/v2.1.2/docs/screenshots/readme/00-Cover.png)\n\n# CineCam 2.1.2\n\n**[Download CineCam-2.1.2.zip](https://github.com/etaif725/CineCam/releases/download/v2.1.2/CineCam-2.1.2.zip)** · Windows · GTA VI 1.0.2.1 · Story mode · VISE 0.9.8\n\n## Take Cinematic chase through a few corners\n\nChange lanes and watch the car stay near the middle of the screen. The camera follows the line you drive, so a quick flick of the left stick won’t swing the whole view sideways. In a tight bend it turns around the car to show you the exit. The bank eases off as you straighten up or countersteer out of a slide.\n\n**Brake behind a truck, then pull out and pass.** The camera keeps its distance and zoom. On a fast straight it drops up to 32 cm closer to the road where there’s room. Nitro still kicks it back, and a rough landing still dips the view.\n\n**Crash shots now work in Cinematic chase.** A hard impact or rollover in free roam can briefly slow time and dip the camera once. Set **Effects strength** to zero to switch that shot off.\n\n## Look wherever you want\n\n- **Steering and free look:** small amounts of stick drift no longer turn steering into a camera orbit. Look down a side street while you turn. The view holds the direction you picked, even with a low custom camera.\n- **Driving Focus:** click **L3 + R3**. The game gets the right stick immediately. You can release the clicks and keep panning through the highlight. When normal speed returns, let go of t"
+      }
     }
   ]
 }

@@ -60,6 +60,29 @@
       "changelog": {
         "en": "Extract the zip into the folder with your launcher's `.exe` (VODKA: the folder with `vodka.exe`; LMB: the `bin` folder). You should now have `plugins/just-quit.asi`. Needs GTA VI build 1.0.2.1 and [VISE](https://github.com/letilav0/VISE/releases/latest), 0.9.9 recommended (0.9.7 or newer works).\n\n**Save before you quit.** Anything since your last save is lost.\n\n## New in 1.1.0\n- The row and question follow the game's language (11 languages). The translations are not checked by native speakers, so corrections are welcome.\n\n## Since 1.0.0\n- Quit stays on the main pause menu (newer VISE moves…"
       }
+    },
+    {
+      "version": "1.2.0",
+      "released": "2026-12-27",
+      "asset": {
+        "url": "https://github.com/clock-worked/just-quit/releases/download/v1.2.0/Just-Quit-1.2.0.zip",
+        "sha256": "2d59e580cf0ee695d2b3b1dc500a3a19c7a5c95f08d53a7d008d13bb370c6ecf",
+        "size": 161531
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "plugins/just-quit.asi",
+          "to": "{exe}/plugins/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "Extract the zip into the folder with your launcher's `.exe` (VODKA: the folder with `vodka.exe`; LMB: the `bin` folder). You should now have `plugins/just-quit.asi`. Needs GTA VI build 1.0.2.1 and [VISE](https://github.com/letilav0/VISE/releases/latest), 0.9.9 recommended (0.9.7 or newer works).\n\n**Updating:** close the game and extract the new version over the old one.\n\n**Save before you quit.** Anything since your last save is lost.\n\n## New in 1.2.0\n- A settings page in the pause menu, if you also have [Mod Settings](https://github.com/clock-worked/mod-settings/releases/latest) (optional): turn \"Ask before quitting\" off to quit in one press. Without it, Quit asks as before.\n- Fixed the row"
+      }
     }
   ]
 }

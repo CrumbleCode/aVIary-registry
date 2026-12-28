@@ -104,6 +104,29 @@
       "changelog": {
         "en": "First release.\n\nStand behind your car, press **A** (Cross), and the loot in the trunk is packed into as few bags as possible. The automatic mode is optional and off by default.\n\n**Requires** GTA VI 1.0.2.1 and [VISE](https://github.com/letilav0/VISE) (tested with 1.0.0).\n\n**Install:** drag `smart_trunk-1.0.0.zip` into VISE Manager, or extract it into the folder that holds VISE's `scripts` folder.\n\nSave your game before using it for the first time.\n"
       }
+    },
+    {
+      "version": "1.1.2",
+      "released": "2026-12-27",
+      "asset": {
+        "url": "https://github.com/jnsdias/smart-trunk/releases/download/v1.1.2/smart_trunk-1.1.2.zip",
+        "sha256": "4cc34a51fc08b6e7447098f4355a1255edbb14a1a9b4e72883800069155d888a",
+        "size": 19063
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "scripts/smart_trunk.luau",
+          "to": "{exe}/scripts/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "Fixes the trunk prompt disappearing until the game was restarted. Recommended for everyone.\n\n- **Fixed:** while you play, the game can move its list of current cars to another place in memory. The mod kept looking in the old place, thought you had no car out, and the prompt behind your car was gone until you restarted the game. It now follows the list wherever it goes.\n- **VISE version:** if the list cannot be read for a while, the mod goes by the cars you used instead, and returns to normal once the list is back.\n\nYour loot and your options are not affected.\n\n### Downloads\nInstall only one of the two, on GTA VI 1.0.2.1. Both work with LarpMoreBetter 0.8 and 0.9. Save your game before using "
+      }
     }
   ]
 }

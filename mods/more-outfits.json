@@ -85,6 +85,31 @@
       "changelog": {
         "en": "**64 saved outfits per character instead of 10, with names you type yourself.** They sit in the game's own Saved Outfits menu, for Jason and Lucia.\n\n- **Fixed: with ExtendedShops, opening the wardrobe could empty some saved outfits**, and the next save made that final. Outfits 11 and up are now safe from that. For the first ten, use ExtendedShops 1.3.1 or newer.\n- **Fixed: with ExtendedShops 1.3.0 or older and a newer VISE, outfits 11 and up could be hidden.**\n- **Fixed: on launchers like larp 1.4 the wardrobe stayed at 10 outfits.** The log then also says `script shared not found after 4 minutes`. This one was tested offline only, so please tell me if it works for you.\n- The hidden outfits "
       }
+    },
+    {
+      "version": "0.4.1",
+      "released": "2026-12-28",
+      "asset": {
+        "url": "https://github.com/DarthPotato/more-outfits/releases/download/v0.4.1/more-outfits-0.4.1.zip",
+        "sha256": "2bc707fb32f9dad7019d587cdab4f3104de8ddef3b6e0d6187c063a3e6bb2178",
+        "size": 228511
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "asi/MoreOutfits.asi",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [
+        "{mods}/MoreOutfits.ini"
+      ],
+      "changelog": {
+        "en": "New in 0.4.1:\n- Fixed: after deleting an outfit from 11 up while you wore it, the wardrobe locked all clothes and couldn't save until you put on a saved outfit. If your save is stuck like that, it is put right when you load it.\n- Fixed: on Anachronic, the RENAME window didn't work with a controller, and typing also moved the list behind it.\n\n**Never start the game without the mod once you use outfits 11 and up.** Without it the game drops them at its next autosave. The mod keeps backups in case that happens, but still back up your saves.\n\nTested on Anachronic 1.0.1 (VISE 1.1.0, Kerosene 0.13.1). The controller was a virtual Xbox one; PlayStation controllers may not work in the RENAME window "
+      }
     }
   ]
 }

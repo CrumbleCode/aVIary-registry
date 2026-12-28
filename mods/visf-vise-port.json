@@ -153,6 +153,36 @@
       "changelog": {
         "en": "# VISF-VISE-Port 1.2.5\r\n\r\n> **18+ ONLY.** Explicit sexual content between fictional adults. Do not download it if you are under 18, or where such content is not allowed.\r\n\r\nAn unofficial fork of [VISF](https://github.com/fxceless/VISF) by fxceless (`v0.1.25-wip`) that starts and works next to VISE and Custom Radio. It is not supported by the author of VISF.\r\n\r\nThe positions you set are now saved, and the mod speaks six languages. The last version published here was 1.2.0, so this one also brings what was made for 1.2.1: the Rhythm Minigame and a controller button for Fluid Effect.\r\n\r\n**In the zip:** the mod (`visf.dll`), 25 animation packs with 196 positions, the Pester pictures, a ready-to-"
       }
+    },
+    {
+      "version": "1.2.6",
+      "released": "2026-12-28",
+      "asset": {
+        "url": "https://git.gtahub.st/froudump/VISF-VISE-Port/releases/download/v1.2.6/VISF-VISE-Port-1.2.6.zip",
+        "sha256": "334165c5072e152917901e0bf1d3e9044944ed2d60f390807603158b52acd0f2",
+        "size": 74205046
+      },
+      "builds": {},
+      "install": [
+        {
+          "from": "mods/visf.dll",
+          "to": "{mods}/"
+        },
+        {
+          "from": "mods/intimacy/**",
+          "to": "{mods}/intimacy/"
+        },
+        {
+          "from": "mods.ini",
+          "to": "{exe}/"
+        }
+      ],
+      "keep_on_update": [
+        "{exe}/mods.ini"
+      ],
+      "changelog": {
+        "en": "# VISF-VISE-Port 1.2.6\r\n\r\n> **18+ ONLY.** Explicit sexual content between fictional adults. Do not download it if you are under 18, or where such content is not allowed.\r\n\r\nAn unofficial fork of [VISF](https://github.com/fxceless/VISF) by fxceless (`v0.1.25-wip`) that starts and works next to VISE and Custom Radio. It is not supported by the author of VISF.\r\n\r\nThis version is about dances that started by accident, options in a car that were always on the screen, and the picture during the pole dance. **VISE is now required.** It also has what was made for 1.2.1 and 1.2.5: the Rhythm Minigame, the saved positions and the six languages.\r\n\r\n**In the zip:** the mod (`visf.dll`), 25 animation pac"
+      }
     }
   ]
 }

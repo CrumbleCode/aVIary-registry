@@ -642,6 +642,51 @@
       "changelog": {
         "en": "For the Xbox Series build v1.0.2.1 (PE timestamp 1794606036).\n\n**Install / upgrade:** download `ViceHook-0.35.0-windows-x64.zip`, unzip it and double-click **install.bat** (close the game first). If it asks for a menu, Enter picks Kerosene. On Linux or a Mac, run `sh install.sh` in the unzipped folder. By hand: copy bin/ViceHook.dll, bin/ViceLua.asi, bin/ViceLuau.asi, bin/ViceJS.asi, bin/ViceModSdk.asi and, if you want it, bin/ViceMenu.asi into your layer's mods folder.\n\n**ViceMenu and mods list your add-on cars and peds.** When a mod you have on adds cars or peds, ViceMenu shows them on Spawn, Vehicles, Add-on cars and on Spawn, Peds, Add-on peds. They are in search and favourites too, the "
       }
+    },
+    {
+      "version": "0.36.0",
+      "released": "2026-12-27",
+      "asset": {
+        "url": "https://github.com/0x000NULL/vicehook/releases/download/v0.36.0/ViceHook-0.36.0-windows-x64.zip",
+        "sha256": "327f61c78a29b6a2cea4ffe23f5f874ee2fd238bcc43ca085907a323a97c41f0",
+        "size": 24481356
+      },
+      "builds": {
+        "darner": "untested",
+        "larpcity": "untested",
+        "victory": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "bin/ViceHook.dll",
+          "to": "{mods}/"
+        },
+        {
+          "from": "bin/ViceMenu.asi",
+          "to": "{mods}/"
+        },
+        {
+          "from": "bin/ViceLua.asi",
+          "to": "{mods}/"
+        },
+        {
+          "from": "bin/ViceLuau.asi",
+          "to": "{mods}/"
+        },
+        {
+          "from": "bin/ViceJS.asi",
+          "to": "{mods}/"
+        },
+        {
+          "from": "bin/ViceModSdk.asi",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "For the Xbox Series build v1.0.2.1 (PE timestamp 1794606036).\n\n**Install / upgrade:** download `ViceHook-0.36.0-windows-x64.zip`, unzip it and double-click **install.bat** (close the game first). If it asks for a menu, Enter picks Kerosene. On Linux or a Mac, run `sh install.sh` in the unzipped folder. By hand: copy bin/ViceHook.dll, bin/ViceLua.asi, bin/ViceLuau.asi, bin/ViceJS.asi, bin/ViceModSdk.asi and, if you want it, bin/ViceMenu.asi into your layer's mods folder.\n\n**Change model puts you on the ground.** The new body was put about 1 m above it, and your own body too when you went back. How high depended on the model. It needs ViceHook 0.32.0 or newer. We tried it in the game on larp w"
+      }
     }
   ]
 }

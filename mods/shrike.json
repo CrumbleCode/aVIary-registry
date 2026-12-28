@@ -129,6 +129,29 @@
       "changelog": {
         "en": "# Shrike v2.0.0\r\n\r\nSecond public release of **Shrike**, an independent fork of https://github.com/keiranross/HelpMe. 2.0.0 moves the mod into a VISE one-folder package, splits the single script into modules, and adds map waypoint dispatch, an on-phone Shrike panel, automatic emergency support and a set of police AI fixes.\r\n\r\n## Highlights\r\n\r\n- **Shrike panel on the phone** — a new app with a **Status** page (active units, heat, threats, a paged list of every unit out and a dispatch card) and a **Settings** page (all toggles saved with `vise.storage`, plus **Reset to defaults**). Left/Right switches pages, Up/Down moves or pages, Enter/A toggles or dispatches, R/B closes.\r\n- **Map waypoint di"
       }
+    },
+    {
+      "version": "2.4.0",
+      "released": "2026-12-27",
+      "asset": {
+        "url": "https://github.com/chencu5958/Shrike/releases/download/v2.4.0/Shrike-2.4.0.zip",
+        "sha256": "51bebd6f6578483bc63f0b021f1ecce29f20541aaf3bc7e57cc5e19c3b77e66b",
+        "size": 343930
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "packages/shrike/**",
+          "to": "{exe}/packages/shrike/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "<p align=\"center\">\r\n  <strong>Shrike v2.4.0 — 911 Emergency Response Overhaul for GTA VI</strong><br>\r\n  Call 911 from your phone. Police, fire and EMS respond with lights, sirens and a response director.\r\n</p>\r\n\r\n<p align=\"center\">\r\n  <img alt=\"GTA VI 1.0.2.1\" src=\"https://img.shields.io/badge/GTA%20VI-1.0.2.1-E81B2C?style=flat-square\">\r\n  <img alt=\"VISE 1.1.0+\" src=\"https://img.shields.io/badge/VISE-1.1.0%2B-2160F0?style=flat-square\">\r\n  <img alt=\"Release\" src=\"https://img.shields.io/badge/status-release-2ea44f?style=flat-square\">\r\n  <img alt=\"License: GPL-3.0\" src=\"https://img.shields.io/badge/license-GPL--3.0-2b3240?style=flat-square\">\r\n  <img alt=\"GitHub stars\" src=\"https://img.shields."
+      }
     }
   ]
 }

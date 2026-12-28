@@ -367,6 +367,31 @@
       "changelog": {
         "en": "## Living Passengers\n\n- Meet talkative and quiet passengers. Returning voices recognize you during a shift and can add a $15 or $30 loyalty tip.\n- Hear 120 new US English voice clips across 10 voices, including reactions to hard braking, crashes, detours and detected pedestrian impacts.\n- Speed reminders are limited to **one per fare**, only after more than 144 km/h for six continuous seconds. Quiet passengers and rush fares skip them entirely.\n- Change the radio or drive smoothly for 20 seconds to earn a $25 bonus. Listen for rush fares and mid-trip changes of destination.\n- Some passengers try to leave without paying. The log distinguishes a fare evasion from a failed wallet credit. Easy m"
       }
+    },
+    {
+      "version": "1.9.0",
+      "released": "2026-12-27",
+      "asset": {
+        "url": "https://github.com/v3ry/taxi-leonida/releases/download/v1.9.0/Taxi-Leonida-v1.9.0.zip",
+        "sha256": "8f6fef4c52db4311fb8bfeff23248d7a499cd66bc2ae772c4d14828971c6acec",
+        "size": 4136775
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "scripts/**",
+          "to": "{exe}/scripts/"
+        }
+      ],
+      "keep_on_update": [
+        "{exe}/scripts/.data/taxi-leonida-service.json"
+      ],
+      "changelog": {
+        "en": "## 🚕 v1.9.0 — Streets of Leonida\n\nEvery ride can now take an unexpected turn!\n\n- **Fare Dodgers:** Chase down passengers who try to leave without paying.\n- **Getaway Driver:** Escape the police and earn a risk bonus.\n- **Group Rides:** Pick up additional passengers along the way.\n- **Dynamic Pricing:** Fares now vary depending on time, weather and location.\n- **Career Progression:** New objectives, rewards and progression improvements.\n- **Gamepad Support:** PlayStation and Xbox shortcuts with automatic input detection.\n- **More Immersion:** New passenger dialogue and radio dispatch calls.\n- **Customization:** Adjustable event frequency and additional gameplay settings.\n- **Bug Fixes:** Improved GPS handling, passenger behavior, payment verification and HUD stability.\n\nSpecial thanks to **@VincentCATILLON** for contributing gamepad support! ❤️ (#5)\n\n**Back up your game save before upgrading.**\n\n## Gameplay notes\n\nCatch fare dodgers on foot or use the service shortcut to give up without ending your shift. A getaway bonus requires a confirmed pursuit. If the second rider is unavailable, the trip continues directly.\n\n- Adjustable event frequency (40% by default), time, weather and location fare modifiers, career goals and 272 English audio clips. The core HUD supports 13 languages; some new prompts are in French or English.\n- Start or stop service with **T** or **L1/LB + D-pad Right**. Hold L1/LB and press Up, Down or Left to enlarge, shrink or reset the HUD.\n- If an immediate w"
+      }
     }
   ]
 }

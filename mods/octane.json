@@ -3,7 +3,7 @@
   "id": "octane",
   "name": "Octane",
   "author": "Nihtmaere",
-  "homepage": "https://github.com/Nihtmaere/Octane",
+  "homepage": "https://github.com/isolyrc/Octane",
   "license": "MIT",
   "kind": "mod",
   "category": [
@@ -39,7 +39,7 @@
       "version": "2.0.0",
       "released": "2026-12-17",
       "asset": {
-        "url": "https://github.com/Nihtmaere/Octane/releases/download/v2.0.0/Octane-2.0.0.zip",
+        "url": "https://github.com/isolyrc/Octane/releases/download/v2.0.0/Octane-2.0.0.zip",
         "sha256": "edbc8f8ee148cab17016224f25f043ebe0124046dc9b71cad849f6727a24982b",
         "size": 1982520
       },
@@ -67,7 +67,7 @@
       "version": "2.1.0",
       "released": "2026-12-22",
       "asset": {
-        "url": "https://github.com/Nihtmaere/Octane/releases/download/v2.1.0/Octane-2.1.0.zip",
+        "url": "https://github.com/isolyrc/Octane/releases/download/v2.1.0/Octane-2.1.0.zip",
         "sha256": "d881570bb7ad0610904f05f914e36a04095fbbf0534e9f91630e693dfcc3daa9",
         "size": 2015856
       },
@@ -95,7 +95,7 @@
       "version": "2.2.0",
       "released": "2026-12-26",
       "asset": {
-        "url": "https://github.com/Nihtmaere/Octane/releases/download/v2.2.0/Octane-2.2.0.zip",
+        "url": "https://github.com/isolyrc/Octane/releases/download/v2.2.0/Octane-2.2.0.zip",
         "sha256": "1cc68337d7f5794bc7cac98e3f9444c0b8fb080155092435d74ad1e6eb0001ab",
         "size": 2073402
       },

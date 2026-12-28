@@ -32,7 +32,8 @@
   },
   "requires": [
     {
-      "id": "vicehook"
+      "id": "vicehook",
+      "min": "0.36.0"
     }
   ],
   "conflicts": [],
@@ -219,6 +220,33 @@
       "keep_on_update": [],
       "changelog": {
         "en": "## LPDFR 0.9.9\n\n### See your officer before the shift\n- **Go on duty** now opens a screen with your officer standing beside the real car. Pick the agency, uniform, face and car, and watch them change.\n- Start at that agency's own station, or right where you are.\n- Your car is parked where there's room for it, away from people and walls.\n- Want the old page back? Set `start_screen = 0` in `lpdfr.ini`.\n\n### Arrests you can see\n- Cuffing someone on their feet or on the ground, uncuffing and pat downs are animated.\n- Get within about 3 m of a runner and **Tackle them** comes up. They go down, and you cuff them right there.\n\n### Undercover cars\n- Eight unmarked cars with hidden lights, in the col"
+      }
+    },
+    {
+      "version": "0.9.10",
+      "released": "2026-12-28",
+      "asset": {
+        "url": "https://github.com/LPDFRMOD/LPDFR/releases/download/v0.9.10/LPDFR-0.9.10.zip",
+        "sha256": "0226e3a2345fbf5bf66dc471fa1c09c611c9ffffabc3e5550e1770c598b2a28f",
+        "size": 3004850
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "LPDFR.asi",
+          "to": "{mods}/"
+        },
+        {
+          "from": "lang/**",
+          "to": "{mods}/lpdfr/lang/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "> [!IMPORTANT]\n> ## Update ViceHook first\n> **LPDFR 0.9.10 needs the newest ViceHook: 0.36.0 or newer.** It is **not** in this download, and you need it even if you already have an older one.\n>\n> 1. **[Download ViceHook here](https://github.com/0x000NULL/vicehook/releases/latest)**: the file `ViceHook-<version>-windows-x64.zip`.\n> 2. Close the game, and copy `bin\\ViceHook.dll` from it into your `mods` folder, over the old one.\n> 3. Then install LPDFR.\n>\n> Not sure which one you have? The first line of `mods\\ViceHook.log` says it. With an old one the menu blinks and the plate reader shows made-up plates.\n\n## What's new in LPDFR 0.9.10\n\n### Field sobriety test\n- Put a drunk driver through the "
       }
     }
   ]

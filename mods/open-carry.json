@@ -84,6 +84,29 @@
       "changelog": {
         "en": "Bug-fix release for GTA VI story mode, Xbox build 1.0.2.1. Works with any launcher that loads [VISE](https://github.com/letilav0/VISE/releases/tag/v0.9.10) (recommended version 0.9.10 or newer).\n\n**Install.** Close the game, copy `open_carry.asi` into VISE's `plugins` folder, and start the game again. The [README](https://github.com/inerthel-agi/open-carry/blob/v1.0.1/README.md) has the controls, the settings and the limits.\n\nThe same mod as a Luau script is in the source code below, in `scripts`. Install only one of the two: while the script is there, the plugin stays off.\n\n### Fixed in 1.0.1\n\n- Fix frozen native ammo HUD after switching firearms (such as the Klose K17 MCD) by selecting ord"
       }
+    },
+    {
+      "version": "1.0.2",
+      "released": "2026-12-27",
+      "asset": {
+        "url": "https://github.com/inerthel-agi/open-carry/releases/download/v1.0.2/open_carry.asi",
+        "sha256": "c6a00d52309f7f85faa4860583785b11dcfb952aecce29ce660241aab1b49593",
+        "size": 1901568
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "open_carry.asi",
+          "to": "{exe}/plugins/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "Bug-fix release for GTA VI story mode, Xbox build 1.0.2.1. Works with any launcher that loads [VISE](https://github.com/letilav0/VISE/releases/tag/v0.9.10) (recommended version 0.9.10 or newer).\n\n**Install.** Close the game, copy `open_carry.asi` into VISE's `plugins` folder, and start the game again. The [README](https://github.com/inerthel-agi/open-carry/blob/v1.0.2/README.md) has the controls, the settings and the limits.\n\nThe same mod as a Luau script is in the source code below, in `scripts`. Install only one of the two: while the script is there, the plugin stays off.\n\n### Fixed in 1.0.2\n\n- Detect the game image base on Darner and other launchers that map `game_scarlett_master.exe` in "
+      }
     }
   ]
 }

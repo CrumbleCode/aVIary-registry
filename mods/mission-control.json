@@ -151,6 +151,29 @@
       "changelog": {
         "en": "**Floods show everywhere.** In much of the city the water vanished as soon as the camera came down to street level. Now it stays.\r\n\r\n**Cars float.** In a flood the vehicles around you rise with the water and ride the waves. When it drops, they're back on the street.\r\n\r\n**People drown.** Whoever is caught in the flood is swept off their feet and drowns if they stay in it. People on roofs and upper floors are safe.\r\n\r\n**Walk on Water works.** In 0.4.1 you got stuck. You can now walk, run and jump on the sea, also over waves.\r\n\r\n**Drive on Water is smoother.** Your car stands on the water, and you can get out and walk.\r\n\r\n**Body piercings** are now only in Tattoos, no longer in a row of their o"
       }
+    },
+    {
+      "version": "0.7.0",
+      "released": "2026-12-28",
+      "asset": {
+        "url": "https://git.gtahub.st/VI-Nexus/Mission-Control/releases/download/v0.7.0/NexusToolkit.asi",
+        "sha256": "47d7a196ec42838f578d8eec314998d3851683e5124d9968f27e58c97d4ca709",
+        "size": 2946560
+      },
+      "builds": {
+        "larp-more-better": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "NexusToolkit.asi",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "**Tornado.** In World: a storm cloud gathers over the city and a funnel comes down in front of you. It pulls in cars and people, spins them round and throws them out, and it takes you too if you're out in the open. Pick Small, Large or Huge, have it pass by or come after you, and end it when you like. The sky clears again afterwards. It can't run at the same time as the tsunami.\r\n\r\nCredit: how the tornado and its storm cloud are drawn comes from Leonida Viva by XAndromedaXR. How the sky is changed comes from VISE by letilav0.\r\n\r\n**Antivirus warnings.** Some antivirus programs may flag these files. We believe these are false alarms: the files aren't signed, and the mod loads into the game and"
+      }
     }
   ]
 }

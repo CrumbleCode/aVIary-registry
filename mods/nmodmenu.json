@@ -172,6 +172,33 @@
       "changelog": {
         "en": "# nModMenu v1.0\n\nThe first release of **nModMenu**, an unofficial single-player mod menu for **Grand Theft Auto VI** on the **Xbox Series / GDK PC build 1.0.2.1** with a compatible Windows runtime and ViceHook.\n\n## Highlights\n\n- **Player & Look** - health, armour, movement, wanted level, cash, first person, protagonist options, Body Shape and more.\n- **Model Changer** - Play as any of **2,542 character and animal models** (2,234 humans + 308 animals) with dedicated search and clean categories. Return to My Character switches back safely.\n- **Outfits & Clothing** - Expanded catalog with **5,378 clothing IDs** across tops, bottoms, shoes, hats, accessories and new categories. Restore Story Out"
       }
+    },
+    {
+      "version": "1.3.3",
+      "released": "2026-12-27",
+      "asset": {
+        "url": "https://github.com/33noah3/nModMenu/releases/download/v1.3.3/nModMenu-v1.3.3.zip",
+        "sha256": "3692d6fb39c2a36a8fb128e933fb87cf3d46c3d34a8ff7c247a7bb71b495ba52",
+        "size": 8583104
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "mods/nModMenu.dll",
+          "to": "{mods}/"
+        },
+        {
+          "from": "mods/nModMenu/**",
+          "to": "{mods}/nModMenu/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "# nModMenu v1.3.3\n\n**nModMenu** is the unofficial single-player mod menu for **Grand Theft Auto VI** on the **Xbox Series / GDK PC build 1.0.2.1**.\n\n## Replay finished missions\n\nThe **Missions** tab now replays missions you have already finished, as often as you like. It uses the game's own hidden mission replay and replaces the old **Start Mission** option.\n\n- Missions are listed by chapter. The list follows the loaded save and grows as you play on.\n- Open **Missions**, pick a chapter and a mission, then choose **Replay Mission** and press Enter again to confirm.\n- The game loads your latest save, runs the mission and brings you back to that save at the end.\n- Characters who die later in th"
+      }
     }
   ]
 }

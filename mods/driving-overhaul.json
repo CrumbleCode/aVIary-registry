@@ -199,6 +199,37 @@
       "changelog": {
         "en": "Driving Overhaul 0.3.1\n\nFixes the load failure reported on older ViceHook builds.\n\nFixed\n- \"plugin DrivingOverhaul.asi did not load (Windows error 127): it needs unloadHandlerRegister\": the plugin imported that function (and showNotification) statically, so any ViceHook that predates those exports refused to load it. Both are now resolved by name at first use. On a loader without them the plugin still runs; it just skips the unload handler and prints notifications to ViceHook.log instead of the toast. Everything ViceHook added after 0.20 is resolved that way now (drawLine, drawPoly, drawTextFont, showNotification, unloadHandlerRegister, gameFieldGet), so the minimum is ViceHook 0.20.0 instea"
       }
+    },
+    {
+      "version": "0.5.0",
+      "released": "2026-12-27",
+      "asset": {
+        "url": "https://github.com/atef1995/gta6-driving-overhaul/releases/download/v0.5.0/DrivingOverhaul-v0.5.0.zip",
+        "sha256": "fd2dc1b82a0b820ff6b6da102e880cbff7b64b3aaac5607b383a1ce6c6b1d1b1",
+        "size": 3982703
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "DrivingOverhaul.asi",
+          "to": "{mods}/"
+        },
+        {
+          "from": "dial_*.png",
+          "to": "{mods}/"
+        },
+        {
+          "from": "*_light*.png",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "Driving Overhaul 0.5.0\n\nEverything since 0.3.1 in one update. This supersedes 0.4.0, which was only published here on GitHub and never went to the mod sites - so if you are coming from 0.3.1, this release contains all of it.\n\nAdded\n- **TT cluster** HUD style, built from a real virtual-cockpit cluster photo: the tacho is a printed arc with no needle, so the revs are a fill along it, white to 9 and red above where the artwork prints red, with a marker on the leading edge so it reads as a pointer rather than a progress bar.\n- Speed and unit in the empty centre of that cluster with the gear under them, the fuel arc on the right-hand gauge (empty at its 00 mark, full at 100), the clock in the sma"
+      }
     }
   ]
 }

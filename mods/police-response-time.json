@@ -78,6 +78,35 @@
       "changelog": {
         "en": "First release.\r\n\r\nKnown issue:\r\nThe timer is not allowing dispatches to resume correctly i.e 100 second delay = 1 cop car every 100 seconds, currently fixing..."
       }
+    },
+    {
+      "version": "0.3",
+      "released": "2026-12-27",
+      "asset": {
+        "url": "https://github.com/kardashev-source/VI-Configurable-Police-Dispatch/releases/download/0.3/police_response_time.zip",
+        "sha256": "e47b203e48ad5c0ab66813afc1e1a026a7d5e9fda5cdcd8de0e243e89495da14",
+        "size": 30628
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "police_response_time.asi",
+          "to": "{exe}/plugins/"
+        },
+        {
+          "from": "police_response_time.ini",
+          "to": "{exe}/plugins/"
+        }
+      ],
+      "keep_on_update": [
+        "{exe}/plugins/police_response_time.ini"
+      ],
+      "changelog": {
+        "en": "**UI Improvements**\n\n- Redesigned the configuration menu with a cleaner, more readable side-panel layout.\n- Improved menu scaling, spacing, animations, and status indicators.\n\n**VISE Hook Improvements**\n- Only uses clean VISE handles, should never break between ports\n\n**Heat Management**\n\n- Added configurable Heat Reset Timer (0–500 seconds), allowing heat to be automatically cleared after a set period. Set to 0 to disable.\n- Added manual Clear Heat command (C while the menu is open).\n- Fixed heat-period tracking so temporary zero wanted-level readings don't restart the initial response delay.\n- Ensured the initial response delay only triggers once per heat period.\n- Fixed the heat-reset timer to continue running independently of temporary wanted-level changes.\n- Clearing heat automatically or manually resets the system for the next wanted period.\n\n**Configuration**\n\n- Initial response delay: 1–500 seconds.\n- Automatic heat reset: 0–500 seconds.\n- Configurable menu key via INI.\n- Default menu key: F7."
+      }
     }
   ]
 }

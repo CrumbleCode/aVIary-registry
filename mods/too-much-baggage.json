@@ -38,7 +38,9 @@
         "sha256": "2b0b5721b5932346657bde9db0999a2580fb9bcafb2be6c672053b33c0a9b60a",
         "size": 171710
       },
-      "builds": {},
+      "builds": {
+        "larp-more-better-native": "broken"
+      },
       "install": [
         {
           "from": "StashBag.dll",
@@ -60,7 +62,9 @@
         "sha256": "fc538bc86d914482f78aec26e4c4cbba4e41b228ed5157fbb61694742e07c94c",
         "size": 290946
       },
-      "builds": {},
+      "builds": {
+        "larp-more-better-native": "broken"
+      },
       "install": [
         {
           "from": "StashBag.dll",
@@ -82,7 +86,9 @@
         "sha256": "8ce0f052ac2477c830575628d5c4e853fea12c1af2ff264277c7df9c8685388a",
         "size": 290186
       },
-      "builds": {},
+      "builds": {
+        "larp-more-better-native": "broken"
+      },
       "install": [
         {
           "from": "StashBag.dll",
@@ -104,7 +110,9 @@
         "sha256": "52c7886a41d8c0d5b79f19ee42a4732090f9e1b2737e28dc5cae4ad06855b70a",
         "size": 172475
       },
-      "builds": {},
+      "builds": {
+        "larp-more-better-native": "broken"
+      },
       "install": [
         {
           "from": "StashBag.dll",
@@ -126,7 +134,9 @@
         "sha256": "e29e927b6b82d3b8aeaa5a79e33c2fcc04eb3d60f28e42760410edeb74e6031d",
         "size": 174515
       },
-      "builds": {},
+      "builds": {
+        "larp-more-better-native": "broken"
+      },
       "install": [
         {
           "from": "StashBag.dll",
@@ -138,6 +148,28 @@
       ],
       "changelog": {
         "en": "- Stash bag tiles now show each bag's real colors.\n- The camo, monogram, floral and leopard bags show their actual print.\n- Every bag now has a style name, such as Floral or Black & Gray.\n\n**To update from any 2.0 version:** Close the game and replace `StashBag.dll`. Keep `StashBag.ini`, which holds your saved choices. If you use Glove Compartment, update it to 2.1 too. Coming from 1.9.7 or older? Follow the steps under v2.0.\n"
+      }
+    },
+    {
+      "version": "2.1.2",
+      "released": "2026-12-27",
+      "asset": {
+        "url": "https://github.com/sjackp/Too-Much-Baggage/releases/download/v2.1.2/Too-Much-Baggage-v2.1.2.zip",
+        "sha256": "c6d3c5b156aacd3034b9db4ce5be68d748fece372dd8af0b334e0f1938f29aa7",
+        "size": 176212
+      },
+      "builds": {},
+      "install": [
+        {
+          "from": "StashBag.dll",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [
+        "{mods}/StashBag.ini"
+      ],
+      "changelog": {
+        "en": "- Fixed the mod not starting on larp-more-better 0.9. The change in 2.1.1 didn't fix it.\n\n**To update from 2.0 or newer:** Close the game and replace `StashBag.dll`. Keep `StashBag.ini`, which holds your saved choices. If you use Glove Compartment, update it to 2.1.2 too. Coming from 1.9.7 or older? Follow the steps under v2.0.\n"
       }
     }
   ]

@@ -170,6 +170,34 @@
       "changelog": {
         "en": "## VanIty v0.4.3 – Performance & Lettering Improvements\r\n\r\n### 🚀 Performance Improvements\r\n\r\n- Reduced CPU overhead during license plate rendering.\r\n- Eliminated redundant memory queries when rendering customized plates.\r\n- Optimized vehicle tracking to skip unused vehicle slots.\r\n- Preserved parked vehicle restoration and existing plate persistence.\r\n\r\n### 🛠️ Bug Fixes\r\n\r\n- Fixed an issue where certain specialty vanilla plates could cause custom lettering to appear white, incorrect or nearly invisible.\r\n- Improved lettering compatibility with plates such as UVC Black.\r\n- Improved consistency across Auto, Dark and White lettering modes.\r\n- Preserved the vehicle's original vanilla plate selec"
       }
+    },
+    {
+      "version": "0.5.1",
+      "released": "2026-12-28",
+      "asset": {
+        "url": "https://github.com/properrrr/VanIty/releases/download/v0.5.1/VanIty-v0.5.1.zip",
+        "sha256": "7261ccf77ac927071036477e56b709a437ec2b92adf3e4ddd99e180830c30510",
+        "size": 7227354
+      },
+      "builds": {
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "plugins/VanIty.asi",
+          "to": "{exe}/plugins/"
+        },
+        {
+          "from": "plugins/VanIty/**",
+          "to": "{exe}/plugins/VanIty/"
+        }
+      ],
+      "keep_on_update": [
+        "{exe}/plugins/VanIty.ini"
+      ],
+      "changelog": {
+        "en": "## VanIty v0.5.1 — Hotfix\r\n\r\nMoved the VanIty shortcut from **F8** to **Home** to avoid conflicts with other mods and improve compatibility with VISE."
+      }
     }
   ]
 }
