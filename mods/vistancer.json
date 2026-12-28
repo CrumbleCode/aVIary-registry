@@ -216,6 +216,29 @@
       "changelog": {
         "en": "> **Thank you for 1,000+ combined downloads** across GitHub, GTA6-Mods, and LibertyCity! Huge thanks to everyone sharing builds, clips, and feedback — this update brings the biggest quality-of-life, UI, and performance upgrades yet.\n\n### Highlights\n- **Basic & Advanced UI Modes (`F` Key / `Y` / `Triangle` / `SETTINGS`):**\n  - **Basic Mode (`QUICK TUNE` | `SETTINGS`):** Clean zero-scroll 12-row single-screen tuner featuring Quick Presets, synced all-wheel Ride Height, Air Ride / Slam, Wheel Size, **Rim Size**, Wheel Width, Track Width / Poke, Camber Angle, Save For THIS Car (Plate), Settle On Ground, Reset Full Vehicle to Stock, and **Switch to Advanced Mode**.\n  - **Advanced Mode (`SUSP` | `"
       }
+    },
+    {
+      "version": "1.4.1",
+      "released": "2026-12-28",
+      "asset": {
+        "url": "https://github.com/Bepsiii/VIStancer/releases/download/v1.4.1/VIStancer-v1.4.1-windows-x64.zip",
+        "sha256": "4d24087ddcad0e5c0e5b8d491f2cc1ef46b8bab4a3f9b4c697357766eea517c0",
+        "size": 263131
+      },
+      "builds": {},
+      "install": [
+        {
+          "from": "plugins/**",
+          "to": "{exe}/plugins/"
+        }
+      ],
+      "keep_on_update": [
+        "{exe}/plugins/VIStancer.ini",
+        "{exe}/plugins/VIStancer/presets.ini"
+      ],
+      "changelog": {
+        "en": "## VIStancer v1.4.1 — Brake Disc & Caliper Scaling, Rolling Tire Collider Fix, Aftermarket Rim Fix & Smooth Presets\n\n### Added\n- **Brake Customisation Toggle (`ON` / `OFF`) + Independent Brake Disc & Caliper Scaling:**\n  - Available in **Advanced Mode → `WHEELS`** (independent Front & Rear axles, respecting `Sync Front & Rear`) and **Basic Mode → `QUICK TUNE`** (synced all-wheel sliders).\n  - Independently scale **Brake Disc Size (`50%–220%`)** and **Brake Caliper Size (`50%–220%`)** in real time via GTA VI's native `brakedisc_*` and `caliper_*` draw attachments (`FindAttachmentsByHash` + `CWheel+0x12A4`, now **18/18 verified RVAs**).\n  - Persisted per-car, per-model, and in Custom Slots (`p"
+      }
     }
   ]
 }

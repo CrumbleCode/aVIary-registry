@@ -184,6 +184,31 @@
       "changelog": {
         "en": "- New: outfits, hats, masks and glasses at your own motorbikes, in the loadout wheel.\n- New: the first bag you put in makes the game's own bag sound, and your character reaches out to open and close the storage.\n- Changed: seeing the bags on the bike is now optional (\"Show bags on the bike\").\n- Your settings survive updates.\n\nTake the bags out of your own bikes before you update."
       }
+    },
+    {
+      "version": "0.14.2",
+      "released": "2026-12-28",
+      "asset": {
+        "url": "https://github.com/matstar862/BikeStash/releases/download/v0.14.2/BikeStash-0.14.2.zip",
+        "sha256": "358dbb0301412dc351c55bc1336e9b6ce3c22d07f4200e5a8fdb56de3654fa5d",
+        "size": 211876
+      },
+      "builds": {
+        "victory-suspect": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "BikeStash.asi",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [
+        "{mods}/BikeStash.ini"
+      ],
+      "changelog": {
+        "en": "ViceHook is no longer required, and a crash when putting a bag in is fixed.\n\n- ViceHook is no longer required. If you have VISE, that is enough: put BikeStash.asi in VISE's plugins folder. It still works with ViceHook too. Use one place only, not both.\n- Fixed: the game could crash or freeze when you put a bag in. The cause was the bag sound that came with 0.14.0. Seen and fixed with VISE alone.\n- Fixed: remembered bags were not put back on some clients (Tequila Native).\n- Fixed: your own empty motorbike could show as a stranger's after a ride.\n\n**Updating:** take the bags out of your own bikes first, then replace `BikeStash.asi`. Leave your `BikeStash.ini` where it is. Moving the mod to VIS"
+      }
     }
   ]
 }

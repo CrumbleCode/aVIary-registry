@@ -1,0 +1,62 @@
+{
+  "schema": 1,
+  "id": "coil-shocker-shop",
+  "name": "Coil Shocker Shop",
+  "author": "Solilord",
+  "homepage": "https://github.com/Solilord/coil-shocker-shop",
+  "license": "MIT",
+  "kind": "mod",
+  "category": [
+    "gameplay"
+  ],
+  "summary": {
+    "en": "Buy the Coil Shocker stun gun and its ammo in the gun shops.",
+    "nl": "Koop de Coil Shocker, een stroomstootwapen, en de munitie ervoor in de wapenwinkels."
+  },
+  "description": {},
+  "how_to_use": {
+    "en": "Visit a gun shop: it is with the pistols. Prices are in plugins\\coil-shocker.ini.",
+    "nl": "Ga naar een wapenwinkel: hij ligt bij de pistolen. De prijzen staan in plugins\\coil-shocker.ini."
+  },
+  "images": [
+    "https://raw.githubusercontent.com/Solilord/coil-shocker-shop/main/docs/images/shop.png",
+    "https://raw.githubusercontent.com/Solilord/coil-shocker-shop/main/docs/images/stats.png"
+  ],
+  "claims": {
+    "files": [],
+    "hotkeys": []
+  },
+  "requires": [
+    {
+      "id": "vise"
+    }
+  ],
+  "conflicts": [],
+  "versions": [
+    {
+      "version": "0.9.0",
+      "released": "2026-12-28",
+      "asset": {
+        "url": "https://github.com/Solilord/coil-shocker-shop/releases/download/v0.9.0/Coil-Shocker-Shop-0.9.0.zip",
+        "sha256": "94cc6ef8e665fd263fc7263fe50731b6500c9335575a69c43dc26a1570aeabc1",
+        "size": 97789
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "plugins/**",
+          "to": "{exe}/plugins/"
+        }
+      ],
+      "keep_on_update": [
+        "{exe}/plugins/coil-shocker.ini"
+      ],
+      "changelog": {
+        "en": "**Buy the Coil Shocker natively in GTA VI's own gun shop menu, like any other weapon.** No trainer and no extra mod menu. First public beta.\n\n**⚠️ Requires [VISE](https://github.com/letilav0/VISE).** Without it this mod does nothing.\n\n- Coil Shocker for $450, with a check mark once you own it\n- A new Coil Shocker comes with 12 rounds\n- Ammo in the shop, 4 rounds for $20, carry limit 36\n- Prices, pack size and carry limit can be changed in `coil-shocker.ini`\n\n**Install:** download `Coil-Shocker-Shop-0.9.0.zip` below and copy `coil-shocker.asi` and `coil-shocker.ini` into VISE's `plugins` folder next to your runner's `.exe` (`bin\\plugins`), not into `mods`. Back up your saves first.\n\n**Known limits**\n- The Coil Shocker cannot be customized, the game has no parts for it.\n- Put away the Coil Shocker and the shop may offer it again. Do not pay twice.\n- Not every gun shop has been tested.\n- A short stutter can occur while the game loads.\n\nThe ZIP contains no game files.\n\nSHA256: `94CC6EF8E665FD263FC7263FE50731B6500C9335575A69C43DC26A1570AEABC1`\n\n\n"
+      }
+    }
+  ]
+}

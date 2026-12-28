@@ -317,6 +317,52 @@
       "changelog": {
         "en": "# 0.23.0: Wild Hog Point\n\nRafi has a place of his own out at Wild Hog Point, and he works on boats, planes and helicopters there. Bring your car too: it's 20% cheaper than in town.\n\n> **Coming soon: Rafi moves in.** You'll finally meet the man under the hood. We're working on putting Rafi himself out at Wild Hog Point, with a beach house to call home.\n\n![A speedboat at Rafi's Dock](https://raw.githubusercontent.com/korpsicle/real-garages-vi/v0.23.0/docs/images/release-0.23-dock.jpg)\n\n## Highlights\n\n- **Rafi's Dock, for boats.** Tie up at a floating platform and pick paint, liveries, interiors, presets and more.\n- **Rafi's Airstrip, for planes and helicopters.** Land, stop at the marker, and "
       }
+    },
+    {
+      "version": "0.23.1",
+      "released": "2026-12-28",
+      "asset": {
+        "url": "https://github.com/korpsicle/real-garages-vi/releases/download/v0.23.1/real-garages-vi-0.23.1.zip",
+        "sha256": "d08c02a9aa6e990be496137455ea867d8526282c0b7ab1cab7101bf661756395",
+        "size": 2141843
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "plugins/*.asi",
+          "to": "{exe}/plugins/"
+        },
+        {
+          "from": "plugins/real-garages-vi.ini",
+          "to": "{exe}/plugins/"
+        },
+        {
+          "from": "plugins/rgvi-phone/rgvi-phone-host.exe",
+          "to": "{exe}/plugins/rgvi-phone/",
+          "program": true
+        },
+        {
+          "from": "scripts/*.luau",
+          "to": "{exe}/scripts/"
+        },
+        {
+          "from": "scripts/lib/**",
+          "to": "{exe}/scripts/lib/"
+        },
+        {
+          "from": "scripts/real_garages_phone/**",
+          "to": "{exe}/scripts/real_garages_phone/"
+        }
+      ],
+      "keep_on_update": [
+        "{exe}/plugins/real-garages-vi.ini"
+      ],
+      "changelog": {
+        "en": "## 0.23.1: The right page, every time\n\nA small fix for the Sunshine app, for those of you on native ports.\n\n> **Coming soon:** we're working on Rafi himself. He's getting a place of his own at Wild Hog Point, right by the water.\n\n### Fixed\n- **Old pages in the Sunshine app.** On some native ports, the app could show a page you'd already left, or a list that jumped back to the top, as you pressed buttons. Now it shows the page you're on. Thanks to everyone who reported it!\n\n### Tested on\nWe ran Sunshine on these ourselves, with VISE 1.2.0:\n\n| Runner | Sunshine |\n|---|---|\n| larp-more-better 0.8.1 | Works |\n| larp-more-better 0.9.1 | Works |\n| Darner Native v2026.12.27.01 | Works |\n| Tequila 0"
+      }
     }
   ]
 }

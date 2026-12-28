@@ -174,6 +174,35 @@
       "changelog": {
         "en": "## New\n\n- **Advanced kill cam.** Time freezes the moment they die, you included. The camera flies from your view to a close-up of the victim's head, holds for a beat, then their death plays out in slow motion as the camera drifts round them. Then the speed comes back and the view returns to you.\n- **Basic or advanced, per kill type.** Each kind of kill (driving, headshot, other gunshot, explosion, bleed-out) can use the advanced kill cam or the basic slow-motion sweep. Headshots use the advanced one by default.\n- **Kill cams on sniper kills.** Your gunshot kills get the kill cam at any distance. Driving, explosion and bleed-out kills keep a range, now a setting (60 m by default).\n- **Kill ca"
       }
+    },
+    {
+      "version": "2.0.0",
+      "released": "2026-12-28",
+      "asset": {
+        "url": "https://github.com/WinterMeat/OverkillVI/releases/download/v2.0.0/OverkillVI-2.0.0.zip",
+        "sha256": "06fba6f9668c6b41d4c209b790b5de408063079d47cf4ec0d125a638576d8ca3",
+        "size": 311536
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "overkill.asi",
+          "to": "{exe}/plugins/"
+        },
+        {
+          "from": "overkill.ini",
+          "to": "{exe}/plugins/"
+        }
+      ],
+      "keep_on_update": [
+        "{exe}/plugins/overkill.ini"
+      ],
+      "changelog": {
+        "en": "The biggest Overkill update so far: Jason and Lucia can lose limbs too, cars, crashes and animals take people apart, and every setting is in the new setup.\n\n> **Before you update**\n> - **Do a fresh install:** delete your old `overkill.asi` **and** `overkill.ini` first.\n> - **Expect bugs.** A lot changed, and it has mostly been played on one PC.\n> - **Back up your saves** if you want to be careful, above all before you turn on *Gore on you*.\n> - **Go through the setup** when it opens. *Gore on you* and *Wounds* are off until you turn them on.\n\n## New\n\n- **Gore on you.** You and your companion can lose limbs, go down screaming in your own voice and bleed out. Choose off, only on the killing bl"
+      }
     }
   ]
 }

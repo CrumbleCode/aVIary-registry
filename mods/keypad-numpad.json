@@ -57,6 +57,29 @@
       "changelog": {
         "en": "Unzip it and copy `KeypadNumpad.asi` into the mods folder next to `ViceHook.dll`. The README in the zip has the details.\n\nSHA-256 of the zip: `388c6b7eab62cc99be35b3a9f82a483650cb26dcfb04452789b4d9f680941c2c`"
       }
+    },
+    {
+      "version": "0.0.1",
+      "released": "2026-12-27",
+      "asset": {
+        "url": "https://github.com/ge1sterfahrer/keypad-numpad/releases/download/v0.0.1/KeypadNumpad-0.0.1.zip",
+        "sha256": "f73b69a53f28b73596ac6d40378773e2c76c22e275d1fb3cf51c20d1e8d0fde1",
+        "size": 156888
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "KeypadNumpad.asi",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "Unzip it and copy `KeypadNumpad.asi` into the mods folder next to `ViceHook.dll`. The README in the zip has the details.\n\nSHA-256 of the zip: `f73b69a53f28b73596ac6d40378773e2c76c22e275d1fb3cf51c20d1e8d0fde1`"
+      }
     }
   ]
 }

@@ -1,0 +1,64 @@
+{
+  "schema": 1,
+  "id": "vice-rewind",
+  "name": "Vice Rewind",
+  "author": "jon2281",
+  "homepage": "https://github.com/jon2281/Vice-Rewind",
+  "license": "GPL-3.0",
+  "kind": "mod",
+  "category": [
+    "gameplay"
+  ],
+  "summary": {
+    "en": "Rewind up to 15 seconds of story mode, with the sound. A preview version.",
+    "nl": "Spoel tot 15 seconden van de verhaalmodus terug, met het geluid erbij. Een voorlopige versie."
+  },
+  "description": {},
+  "how_to_use": {
+    "en": "Play for 20 seconds, then hold Page Down (controller: LB + RB) and let go where you want to go on. Use it in free roam only.",
+    "nl": "Speel 20 seconden, houd dan Page Down ingedrukt (controller: LB + RB) en laat los waar je verder wilt. Gebruik het alleen buiten missies."
+  },
+  "images": [],
+  "claims": {
+    "files": [],
+    "hotkeys": [
+      "PageDown"
+    ]
+  },
+  "requires": [
+    {
+      "id": "vise",
+      "min": "1.1.0"
+    }
+  ],
+  "conflicts": [
+    "rewindvi",
+    "retrace",
+    "race-rewind"
+  ],
+  "versions": [
+    {
+      "version": "5.2.0-preview",
+      "released": "2026-12-28",
+      "asset": {
+        "url": "https://github.com/jon2281/Vice-Rewind/releases/download/v5.2-preview/Vice-Rewind-5.2-Preview-Windows-x64.zip",
+        "sha256": "e99b867ec1c0d0293ea04909292d12fd1416c732b33c80f72734a41c0da4d5f3",
+        "size": 31433002
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "1 - Rewind/plugins/Rewind.asi",
+          "to": "{exe}/plugins/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "[**Download Vice Rewind 5.2 Preview · Windows x64**](https://github.com/jon2281/Vice-Rewind/releases/download/v5.2-preview/Vice-Rewind-5.2-Preview-Windows-x64.zip) · [Illustrated guide](https://github.com/jon2281/Vice-Rewind#install) · [SHA-256](https://github.com/jon2281/Vice-Rewind/releases/download/v5.2-preview/Vice-Rewind-5.2-Preview-SHA256SUMS.txt)\n\nHold **LB + RB** or **Page Down** to rewind up to 15 seconds of driving and game audio. Release to take a different turn. Based on [Tenet-VI by Wilnox23](https://github.com/Wilnox23/Tenet-VI/tree/v0.8.7).\n\n### One ZIP, two folders\n\n1. **Rewind** works on its own in free roam. Back up your saves, close the launcher and game, and move any older rewind plug-in out of the load path. Copy `Rewind.asi` into `plugins`.\n2. **Vice Air R5.4** is optional. Existing [Vice Air](https://github.com/jon2281/Vice-Air-Radio) users can back up and replace the radio plug-in for same-song sync, scene detection and **Pause → Rewind Settings**. The optional Nina pack adds 68 recorded lines, including 12 rewind reactions.\n\nOpen **START HERE.txt** in the download for the exact paths and rollback steps. This unsigned preview was tested in offline Story Mode with Vodka Continued 1.1.2. It requires a compatible loader. No game files, player accounts, music or generators are bundled.\n\n### Before you play\n\nGive music a second to resume between rewinds. A quick repeat can miss the second jump, and stale player data can give a false confirmation. A track ch"
+      }
+    }
+  ]
+}

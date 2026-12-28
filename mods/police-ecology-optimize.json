@@ -33,7 +33,7 @@
   "requires": [
     {
       "id": "vise",
-      "min": "0.9.5"
+      "min": "1.1.0"
     }
   ],
   "conflicts": [],
@@ -176,6 +176,34 @@
       ],
       "changelog": {
         "en": "1.修复任务屏蔽不生效的问题\r\n\r\n2.修复非主控主角可能被当npc上报的问题"
+      }
+    },
+    {
+      "version": "1.55",
+      "released": "2026-12-28",
+      "asset": {
+        "url": "https://github.com/Frost-Flash/PoliceEcologyOptimize/releases/download/1.55/PEO1.55_VISE.Ver.zip",
+        "sha256": "9e1f81487bed9932bebfc6ff9f37178e3f49df7d8181acf4a835c777339b1e8d",
+        "size": 3405193
+      },
+      "builds": {
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "放入VODKA根目录/plugins/**",
+          "to": "{exe}/plugins/"
+        }
+      ],
+      "keep_on_update": [
+        "{exe}/plugins/ArrestNPC.ini",
+        "{exe}/plugins/callVCPD.ini",
+        "{exe}/plugins/NpcCrimeReport.ini",
+        "{exe}/plugins/PoliceAiFix.ini",
+        "{exe}/plugins/PursuitDispatch.ini"
+      ],
+      "changelog": {
+        "en": "1.前置框架升级至新版\n2.性能优化\n2.VCPD手机应用重构为“紧急呼叫 / 911”（操作改为 Space 确认 / Ctrl 退出） \n3.紧急呼叫支持警察、消防、医疗三项服务\n4.优化 NPC 通缉圈：原生动态扩散半径并采用真实最后目击位置，且首次被警察目击前保持目击状态便于警方定位 \n5.新增通缉 NPC 远距离保活机制，2500 米内不会因距离过远而刷掉 \n6.优化持械 NPC 行为，持有武器的徒步 NPC 面对警方时不再盲目逃跑 \n7.优化路人报警系统：支持 3-10 秒随机报警延迟与概率触发，支持对车内开枪报警，近战报警改为需造成实际伤害，同时将 pop7 过滤改为 INI 可调开关 \n8.优化警察直接目击机制，新增 360° 枪击听觉目击，修复附近交火未及时上报的问题 \n9.修复帮派据点触发预设警情时异常偷警导致的无限补警问题 \n10.优化逮捕规则，严格仅允许对 1-2 星通缉目标实施逮捕，3 星及以上禁止逮捕"
       }
     }
   ]

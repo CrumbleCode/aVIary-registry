@@ -59,8 +59,7 @@
       "builds": {
         "larp-more-better": "works",
         "victory-bogdy": "works",
-        "vodka": "untested",
-        "larp-more-better-native": "works"
+        "vodka": "untested"
       },
       "install": [
         {

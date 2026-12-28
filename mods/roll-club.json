@@ -18,7 +18,11 @@
     "en": "Go to the lakehouse parking spot and get in the wheelchair. The control tab on screen shows the keys and the paint options.",
     "nl": "Ga naar de parkeerplaats bij het huis aan het meer en stap in de rolstoel. Het tabblad op het scherm toont de toetsen en de kleuren."
   },
-  "images": [],
+  "images": [
+    "https://raw.githubusercontent.com/KingofKFCJamal/Roll-Club-GTA6/main/images/vodka_2sm9xvX9nM.jpg",
+    "https://raw.githubusercontent.com/KingofKFCJamal/Roll-Club-GTA6/main/images/vodka_eetFNr6HjE.jpg",
+    "https://raw.githubusercontent.com/KingofKFCJamal/Roll-Club-GTA6/main/images/vodka_JmikxG2jtD.png"
+  ],
   "claims": {
     "files": [],
     "hotkeys": []
@@ -68,6 +72,30 @@
       "keep_on_update": [],
       "changelog": {
         "en": "Download **RollClub-v28-win64.zip** for the Windows x64 plugin. Extract `RollClub.asi` into the `mods` folder beside `ViceHook.dll`, then start story mode or press Insert to reload ViceHook plugins.\r\n\r\nFind the wheelchair outside the lakehouse. Hold **/** while seated for controls. Press **1** to switch between Realistic and Chaotic handling and **4** or **Numpad 4** to cycle through 11 paint options.\r\n\r\nThe movement, parking and paint simulations passed. Physical paint changes were confirmed in-game. Some interactions still require leaving the chair, and full story completion has not been verified."
+      }
+    },
+    {
+      "version": "67",
+      "released": "2026-12-28",
+      "asset": {
+        "url": "https://github.com/KingofKFCJamal/Roll-Club-GTA6/releases/download/v67/RollClub-v67-win64.zip",
+        "sha256": "b37243ccf7796292760591150b2bee621803511ca886a6a074771f4c4d30e1dc",
+        "size": 714188
+      },
+      "builds": {},
+      "install": [
+        {
+          "from": "RollClub.asi",
+          "to": "{mods}/"
+        },
+        {
+          "from": "RollClub-Radio*.wav",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "## Roll Club v67\n\n- Cycle Realistic, Chaotic and Gun Mode with **1**. Gun Mode switches the rider to unarmed and blocks personal firing while seated.\n- Use **G** for camera aim and **LMB / RT** for the mounted rifles. Free aim skips shots when the game cannot align them with the reticle.\n- Press **7** for rocket flight and **K** to fasten the optional seatbelt. Watch the altitude display for jet warnings at four or more wanted stars.\n- Find the chair on the minimap and hold **/** while seated for the controls.\n\nDownload **RollClub-v67-win64.zip** and copy **RollClub.asi** and the three radio WAV files beside **ViceHook.dll** in the mods folder.\n\nThe Windows build passed 11 automated test pro"
       }
     }
   ]

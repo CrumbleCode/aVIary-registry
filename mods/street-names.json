@@ -56,6 +56,98 @@
       "changelog": {
         "en": "New in 0.8.2:\n- Fixed: switching the mod off in Kerosene (Addon Settings) only removed its page. Now it really stops, and it stays off the next time you start the game.\n- In Kerosene's Clean Recording Mode, nothing of the mod is on the screen.\n- After loading a save while sitting in a car, or changing to a character who sits in one, the street shows.\n- The font's name in StreetNames.ini can have accents or another alphabet in it, whatever editor saved the file.\n- A place or size you changed right before reloading your mods is saved.\n- The help lines fit in ViceMenu now.\n\nTested on VODKA (ViceHook 0.35.0, and VISE 0.9.9) and on larp-more-better 0.8.1 (VISE 1.0.1).\n\nBy DarthPotato and Claude.\n"
       }
+    },
+    {
+      "version": "0.8.1",
+      "released": "2026-12-26",
+      "asset": {
+        "url": "https://github.com/DarthPotato/street-names/releases/download/v0.8.1/street-names-0.8.1.zip",
+        "sha256": "48e4da997062caa65b128be667271ca43c39a02535f18495c10d54fc74b2617f",
+        "size": 177850
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "asi/StreetNames.asi",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "New in 0.8.1:\n- New fonts not showing? Then your ViceHook is too old for them (Kerosene 0.13.1 and older come with one). The mod now says so on the screen. Update Kerosene to 0.14 or newer, or ViceHook to 0.15 or newer, and you get all 12 fonts.\n- Fixed: on a PC that has been on for weeks, a boat on land could show the name of a water.\n\nTested on VODKA with VISE 1.0.0 and on larp-more-better.\n\nBy DarthPotato and Claude.\n"
+      }
+    },
+    {
+      "version": "0.8.0",
+      "released": "2026-12-24",
+      "asset": {
+        "url": "https://github.com/DarthPotato/street-names/releases/download/v0.8.0/street-names-0.8.0.zip",
+        "sha256": "25efef8393fae1cd9ad6ab9e4f266d9e1534f2601d72e1510a969a9ff3cee012",
+        "size": 177223
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "asi/StreetNames.asi",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "New in 0.8.0:\n- On the water it shows the river, lake, bay or ocean you're swimming in or boating on. All 66 on the game's map.\n- New look: a Vice City style brush script, included in the mod. For the old look, set Font to Plain.\n- 12 fonts to choose from in the menu, with SignPainter House Script (GTA V's street names) if you have the font file. Or use any font of your own.\n- Size, 50 to 200 percent. Shadow: Off, Normal or Strong (with an outline). Left - right and Up - down put it anywhere on the screen.\n- Everything is in ViceMenu: Plugins > Street Names, and Kerosene: Addons > Street Names. Changes show right away and are saved.\n- Fixed: random codes like 0x781644... instead of a name. W"
+      }
+    },
+    {
+      "version": "0.7.3",
+      "released": "2026-12-23",
+      "asset": {
+        "url": "https://github.com/DarthPotato/street-names/releases/download/v0.7.3/street-names-0.7.3.zip",
+        "sha256": "a4a92ac6e4cf1ac335ca18d52dbbb365efe19546f09ca60f4d21900b91b2afce",
+        "size": 120641
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "asi/StreetNames.asi",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "New in 0.7.3:\n- New switch, off by default: also show the name when you turn onto another street in a vehicle. ViceMenu: Plugins > Street Names. Kerosene: Addons > Street Names.\n- Makes its own settings file (StreetNames.ini) the first time you start the game.\n- Works when a folder name has accents or another alphabet in it.\n- A damaged translation file no longer turns street names into codes.\n- Tells you on screen when a setting can't be saved.\n\nBy DarthPotato and Claude.\n"
+      }
+    },
+    {
+      "version": "0.7.2",
+      "released": "2026-12-23",
+      "asset": {
+        "url": "https://github.com/DarthPotato/street-names/releases/download/v0.7.2/street-names-0.7.2.zip",
+        "sha256": "8dcbe76dc3f1a4823899cd50c3e8935fac5b6dd17e513cc4f1d66e8258f7b423",
+        "size": 106071
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "asi/StreetNames.asi",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "- Switch the waypoint's street on and off in game: ViceMenu > Plugins > Street Names, or Kerosene > Addons > Street Names. Off by default, and it's remembered.\n- Without a menu, `waypoint=1` in `StreetNames.ini` still works."
+      }
     }
   ]
 }

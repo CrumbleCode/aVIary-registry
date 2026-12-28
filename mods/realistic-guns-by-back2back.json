@@ -60,6 +60,114 @@
       "changelog": {
         "en": "- New: realistic gun smoke. After a long spray the barrel keeps smoking for a moment\n- New in the END menu: \"Gun smoke\" on or off\n\nRequires VISE: https://github.com/letilav0/VISE/releases/latest"
       }
+    },
+    {
+      "version": "11.22",
+      "released": "2026-12-27",
+      "asset": {
+        "url": "https://github.com/FnafguyBE/realistic-guns-by-back2back/releases/download/v11.22/Realistic_Guns_v11.22_NO_INSTALLER_by_Back2Back.zip",
+        "sha256": "9b16885bc8e0766c98439f1b9ad49b41b33b74d73b406e5fdee906df580cc7de",
+        "size": 379590175
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "mods/**",
+          "to": "{exe}/mods/"
+        },
+        {
+          "from": "scripts/**",
+          "to": "{exe}/scripts/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "- New in the END menu: choose your own key to open the menu\r\n- \"Wall echo\" in the menu is now called \"Audio Tracing Technology\"\r\n\r\nRequires VISE: https://github.com/letilav0/VISE/releases/latest"
+      }
+    },
+    {
+      "version": "11.21",
+      "released": "2026-12-27",
+      "asset": {
+        "url": "https://github.com/FnafguyBE/realistic-guns-by-back2back/releases/download/v11.21/Realistic_Guns_v11.21_NO_INSTALLER_by_Back2Back.zip",
+        "sha256": "2bcf9a74b8e11a78efe9820cf3d4c31c9ee55c0658e0117cc664c2190a28eae1",
+        "size": 379589470
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "mods/**",
+          "to": "{exe}/mods/"
+        },
+        {
+          "from": "scripts/**",
+          "to": "{exe}/scripts/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "- New: BACK2BACK Audio Tracing Technology. Shots now echo off the real walls around you. A close wall gives a fast echo, a wall further away gives a later one\r\n- New: big halls and parking garages ring on longer than small rooms\r\n- New silenced sounds for every gun, outdoors and indoors\r\n- New in the END menu: \"Wall echo\" on or off\r\n\r\nRequires VISE: https://github.com/letilav0/VISE/releases/latest"
+      }
+    },
+    {
+      "version": "11.19",
+      "released": "2026-12-26",
+      "asset": {
+        "url": "https://github.com/FnafguyBE/realistic-guns-by-back2back/releases/download/v11.19/Realistic_Guns_v11.19_NO_INSTALLER_by_Back2Back.zip",
+        "sha256": "2f85862c78d8711c76c8346d7ca50c5fd097878e1b48d12124fca4a528fd22f4",
+        "size": 329945430
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "mods/**",
+          "to": "{exe}/mods/"
+        },
+        {
+          "from": "scripts/**",
+          "to": "{exe}/scripts/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "- When you are inside and someone shoots outside, the shot now dies out softer and shorter, with a bit of your own room in it\r\n- Explosions now do the same: they sound different in your room, outside a door or window, and behind a wall\r\n\r\nRequires VISE: https://github.com/letilav0/VISE/releases/latest"
+      }
+    },
+    {
+      "version": "11.18",
+      "released": "2026-12-26",
+      "asset": {
+        "url": "https://github.com/FnafguyBE/realistic-guns-by-back2back/releases/download/v11.18/Realistic_Guns_v11.18_NO_INSTALLER_by_Back2Back.zip",
+        "sha256": "b15441e092c8bec5b74c82529167b4a76ced5bebb9e8311bedc1e74f70da9179",
+        "size": 324890266
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "mods/**",
+          "to": "{exe}/mods/"
+        },
+        {
+          "from": "scripts/**",
+          "to": "{exe}/scripts/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "- Indoor shots are louder, sharper and less of a \"thud\"\r\n- New in the END menu: \"Show version text\" hides the small text at the bottom left\r\n- New download without the installer (NO_INSTALLER): a normal zip, just copy two folders. Also easier on Linux\r\n\r\nRequires VISE: https://github.com/letilav0/VISE/releases/latest"
+      }
     }
   ]
 }

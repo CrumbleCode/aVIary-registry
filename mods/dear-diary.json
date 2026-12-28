@@ -59,6 +59,75 @@
       "changelog": {
         "en": "Kerosene build ready for the Kerosene Workshop: the mission list moved to `mods/Kerosene/addons/githmagl.dear-diary/`. If you\ninstalled an earlier version by hand, copy the new files over it. The PengVIn build only changes its version number and is now a `.tar.gz`.\n\nGTA VI still contains Rockstar's own mission replay, but the retail game has no menu entry that opens it. I reverse engineered\nit and switched it back on, then added the choice of the checkpoint and resuming in the story.\n\n- **Savegame+**: save during a mission, close the game, come back later: the mission restarts from that checkpoint in your story.\n- **Mission Replay**: replay finished missions from any of their checkpoints, with character and loadout.\n- **Save Vault**: saves and autosaves without a slot limit, with picture, map and details.\n\nIt is all inside the game's Pause menu, in English and Italian. Your current save is backed up before a checkpoint is\nresumed. The replay list hides missions you have not finished yet.\n\nDownloads: `DearDiary-3.8.2-Kerosene.zip` (Windows), `DearDiary-3.8.2-PengVIn.tar.gz` (Linux, GLIBC 2.38 or later). Checksums in `SHA256SUMS`.\nGood to know: after loading, move the character and the mission starts a few seconds later. It restarts from the beginning\nof the checkpoint, not from the exact spot where you saved. Mission Replay lists 113 missions, each one started in the game\nbefore release; the ones the game refused are not listed. Resuming in your story was tested on five missio"
       }
+    },
+    {
+      "version": "3.8.3",
+      "released": "2026-12-28",
+      "asset": {
+        "url": "https://github.com/githmagl/dear-diary/releases/download/v3.8.3/DearDiary-3.8.3-Kerosene.zip",
+        "sha256": "8a82b39ca93e74b1e022b3c1f57b3868685443706f476dfbdf4267abb157a3cd",
+        "size": 1254711
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "mods/**",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "**PengVIn users: please update.** 3.8.2 asked for PengVIn 0.3.3 by mistake, and on 0.3.1 or 0.3.2 the launcher said \"mod refused\ninitialization\". 3.8.3 starts on 0.3.1 and newer. The Kerosene build only changes its version number.\n\nGTA VI still contains Rockstar's own mission replay, but the retail game has no menu entry that opens it. I reverse engineered\nit and switched it back on, then added the choice of the checkpoint and resuming in the story.\n\n- **Savegame+**: save during a mission, close the game, come back later: the mission restarts from that checkpoint in your story.\n- **Mission Replay**: replay finished missions from any of their checkpoints, with character and loadout.\n- **Save "
+      }
+    },
+    {
+      "version": "3.8.1",
+      "released": "2026-12-27",
+      "asset": {
+        "url": "https://github.com/githmagl/dear-diary/releases/download/v3.8.1/DearDiary-3.8.1-Kerosene.zip",
+        "sha256": "31ba1d1e11189ebbef21c36535806ac2d1f721ffe47fee3b8dae8edc1e78bad8",
+        "size": 1253820
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "mods/**",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "PengVIn build fixed: the 3.8.0 file did not load on most Linux distributions. This one needs GLIBC 2.38 or later. The\nKerosene build only changes its version number.\n\nGTA VI still contains Rockstar's own mission replay, but the retail game has no menu entry that opens it. I reverse engineered\nit and switched it back on, then added the choice of the checkpoint and resuming in the story.\n\n- **Savegame+**: save during a mission, close the game, come back later: the mission restarts from that checkpoint in your story.\n- **Mission Replay**: replay finished missions from any of their checkpoints, with character and loadout.\n- **Save Vault**: saves and autosaves without a slot limit, with picture, "
+      }
+    },
+    {
+      "version": "3.8.0",
+      "released": "2026-12-27",
+      "asset": {
+        "url": "https://github.com/githmagl/dear-diary/releases/download/v3.8.0/DearDiary-3.8.0-Kerosene.zip",
+        "sha256": "01c3ecd1972032e967a9f81955d15b348079b3ec262694c4d5827d9c570a9b85",
+        "size": 1253751
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "mods/**",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "**Use [3.8.1](https://github.com/githmagl/dear-diary/releases/tag/v3.8.1) instead.** The PengVIn file of this release did not load on most Linux distributions and was removed.\n\nGTA VI still contains Rockstar's own mission replay, but the retail game has no menu entry that opens it. I reverse engineered\nit and switched it back on, then added the choice of the checkpoint and resuming in the story.\n\n- **Savegame+**: save during a mission, close the game, come back later: the mission restarts from that checkpoint in your story.\n- **Mission Replay**: replay finished missions from any of their checkpoints, with character and loadout.\n- **Save Vault**: saves and autosaves without a slot limit, with"
+      }
     }
   ]
 }

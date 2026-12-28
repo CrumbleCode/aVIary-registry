@@ -104,6 +104,29 @@
       "changelog": {
         "en": "Snow on the streets, the roofs and the plants, a grey sky, and flakes coming down. Turn it on and it builds up. Turn it off and it melts.\n\n**Install**\n1. Close the game.\n2. Download `Snowfall-Windows-v1.0.0.zip` below and open it.\n3. Copy `Snowfall.asi` into your `mods` folder, next to `ViceHook.dll`.\n4. Start the game. A few seconds after you are in the world it begins to snow. The menu opens with **Page Down**, or hold **LB** and press **D-pad left** right after it. Both can be changed.\n\n**Please note:** do not use it together with Dragon Mode or another mod that draws into the picture itself, for now. In a test with early versions of both, the graphics card stopped and the game closed.\n\nM"
       }
+    },
+    {
+      "version": "1.0.3",
+      "released": "2026-12-28",
+      "asset": {
+        "url": "https://github.com/PidgeonLover69/snowfall-mod/releases/download/v1.0.3/Snowfall-Windows-v1.0.3.zip",
+        "sha256": "ca8feac48f88e00f03e103fd9a0b285af23d598fc243ca13570d1dec3f090b73",
+        "size": 280482
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "Snowfall.asi",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "**Fixed**\n- When the mod was loaded at the very start of the game, it could take the game for an unknown version and stay off. It now waits and starts by itself.\n- With a ViceHook older than 0.6.0 the menu could not be opened with the controller when LB was held first, and the D-pad, A and B did nothing in it.\n- When the mod is loaded late, it finds the right place to draw the falling flakes more reliably.\n\n**The menu opens with Page Down**, or hold **LB** and press **D-pad left** right after it. The Delete key belongs to Dragon Mode's menu, not to this one.\n\nIf you also use Dragon Mode, take [Dragon Mode 1.0.4](https://github.com/PidgeonLover69/dragon-mode/releases/latest) or newer.\n\n**Upda"
+      }
     }
   ]
 }

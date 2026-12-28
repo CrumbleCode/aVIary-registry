@@ -55,6 +55,75 @@
       "changelog": {
         "en": "## What changed since v0.6.3\n- **Fixed: the crowd and traffic cut now really works.** The mod description already promised it, but it did nothing in v0.6.3 and earlier: the game never received the values, and the panel still showed a lower \"pop\" number. Draw distance and detail (LOD) always worked.\n- Now, when draw distance and detail are already at their minimum and the FPS is still low, the mod also cuts crowd and traffic.\n- **What to expect:** in **Standard** (setting down to 50%) you get fewer cars, about 44% fewer in my test, while the number of people almost does not change. At the lowest **Low-end PC** setting (10%), people and cars both dropped by about 58%.\n- **The FPS gain is small:** on the same downtown route, 36.3 FPS with no cut, 37.1 at 50% and 39.0 at 10%.\n- Nothing else changed: same menu, same hotkeys, and your saved settings are kept.\n\nGood to know: people and cars that are already in the scene do not vanish at once. The number drops as you move and the game replaces them.\n\n## Update\nDownload `DynamicFPS-VI-v0.6.4.zip` and replace `scripts/dynamic_fps_vi.luau` in the `scripts/` folder of VISE (v0.8.0 or newer).\n\n## Limits\nBeta. Tested in game on one PC (Ryzen 5 5600, RTX 5060, 32 GB RAM), with VODKA 0.9.2 and VISE v0.8.0: one downtown route, 1 or 2 runs per setting. The 10% setting was tested with the draw distance and detail of Standard; the full Low-end PC profile was not tested again.\n\n---\n\n## O que mudou desde a v0.6.3\n- **Corrigido: o corte de pessoas "
       }
+    },
+    {
+      "version": "0.6.3",
+      "released": "2026-12-24",
+      "asset": {
+        "url": "https://github.com/bnoeu/DynamicFPS-VI/releases/download/v0.6.3/DynamicFPS-VI-v0.6.3.zip",
+        "sha256": "f60a266b9453ca747f381652bf1c0a67f5fc23cc7b1e207570337720cbdd7e83",
+        "size": 9927
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "scripts/**",
+          "to": "{exe}/scripts/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "## What changed since v0.6.2\n- **Choose your hotkeys:** the mod menu has two new options, **Menu hotkey** and **HUD hotkey**. The change works at once and is saved. The defaults are still **F3** and **F1**.\n- The list only has keys with no default shortcut in VODKA 0.9.0 or VISE: F1, F3, Pause, B, M, P, T, Y and Z. The two hotkeys can never be the same.\n- Nothing else changed: the quality control works as in v0.6.2, and your saved settings are kept.\n\nGood to know: if you pick a letter, it also works while you type in the VISE search box or console. If you changed VODKA shortcuts yourself, pick a key you do not use there.\n\n## Update\nDownload `DynamicFPS-VI-v0.6.3.zip` and replace `scripts/dyn"
+      }
+    },
+    {
+      "version": "0.6.2",
+      "released": "2026-12-24",
+      "asset": {
+        "url": "https://github.com/bnoeu/DynamicFPS-VI/releases/download/v0.6.2/DynamicFPS-VI-v0.6.2.zip",
+        "sha256": "2a96f1f572530bbdc8df2a0339081830d49e5e0c5c5ac82717df853dc2560afe",
+        "size": 9364
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "scripts/**",
+          "to": "{exe}/scripts/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "## What changed since v0.6.1\n- **New hotkeys:** the menu now opens with **F3** (was F7) and the on-screen panel is shown or hidden with **F1** (was F9). F7 and F9 are used by VODKA for the first-person camera and the performance overlay. Thanks to ezpz231 for the report.\n- Nothing else changed: the quality control works as in v0.6.1, and your saved profile and target FPS are kept.\n\nIf another mod that uses the same shared Mods menu is installed, that menu may still open with F7.\n\n## Update\nDownload `DynamicFPS-VI-v0.6.2.zip` and replace `scripts/dynamic_fps_vi.luau` in the `scripts/` folder of VISE (v0.8.0 or newer).\n\n## Limits\nBeta. The new hotkeys were tested outside the game, with the men"
+      }
+    },
+    {
+      "version": "0.6.1",
+      "released": "2026-12-23",
+      "asset": {
+        "url": "https://github.com/bnoeu/DynamicFPS-VI/releases/download/v0.6.1/DynamicFPS-VI-v0.6.1.zip",
+        "sha256": "d9e008a452797fc965e4cc094710fc265a3a02e10bdaa7e558bcd3c9ac3586da",
+        "size": 9300
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "scripts/**",
+          "to": "{exe}/scripts/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "## What changed since v0.4.0\n- **Faster reaction:** cuts start after about 2 seconds of low FPS (1 second for big drops), and quality no longer rises while the FPS is low.\n- **Crowd and traffic better protected:** a big cut stops at the minimum draw distance and LOD. Crowd only drops if the FPS stays low after that.\n- **Profiles:** Standard, and Low-end PC (experimental), under \"Profile\" in the menu.\n- **Saved settings:** the profile and its target FPS are kept between sessions.\n- **Controller:** LB + RB no longer opens this mod's menu. Use F7.\n- **MIT License.**\n\n## Install\nDownload `DynamicFPS-VI-v0.6.1.zip` and copy `scripts/dynamic_fps_vi.luau` into the `scripts/` folder of VISE (v0.8.0 "
+      }
     }
   ]
 }

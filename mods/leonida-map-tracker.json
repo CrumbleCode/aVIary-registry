@@ -656,6 +656,29 @@
       "changelog": {
         "en": "**Leonida-Map-Tracker 1.47** — édition française de Leonida Interactive Map, par Dimouch-Mod. Version dérivée non officielle de [LeonidaInteractiveMap 1.0.0](https://github.com/dimouch-design/Leonida-Map-Tracker/blob/main/docs/README-upstream.md) (MIT).\n\n> Build du jeu `1794606036` (Xbox Series 1.0.2.1) uniquement. VODKA avec **[VISE](https://github.com/letilav0/VISE) 0.9.10 (conseillé)**, ou ViceHook 0.10.0 / 0.3.3. Testé sur une seule machine. À utiliser à vos risques.\n\n## Nouveau dans la 1.47\n\n**Une seule carte : MapGenie, complétée par tout ce que seul Gamersky avait.**\n\n- **645 marqueurs de plus**, décochés au départ : 204 événements aléatoires, 83 easter eggs, missions, zones de chasse"
       }
+    },
+    {
+      "version": "1.48",
+      "released": "2026-12-28",
+      "asset": {
+        "url": "https://github.com/dimouch-design/Leonida-Map-Tracker/releases/download/v1.48/Leonida-Map-Tracker-1.48.zip",
+        "sha256": "5d79ec089cd282e50d85f77962ecaa8eee2e1367f94c5f00bbd4bc5dc532c2aa",
+        "size": 5554348
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "Leonida-Map-Tracker-1.48/mods/**",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "**Leonida-Map-Tracker 1.48** — édition française de Leonida Interactive Map, par Dimouch-Mod. Version dérivée non officielle de [LeonidaInteractiveMap 1.0.0](https://github.com/dimouch-design/Leonida-Map-Tracker/blob/main/docs/README-upstream.md) (MIT).\n\n> Build du jeu `1794606036` (Xbox Series 1.0.2.1) uniquement. VODKA avec **[VISE](https://github.com/letilav0/VISE) 1.2.0 (conseillé)**, ou ViceHook 0.10.0 / 0.3.3. Testé sur une seule machine. À utiliser à vos risques.\n\n## Nouveau dans la 1.48\n\n- **Quartiers sur la carte : les noms et pourcentages s'affichent enfin.** Sur certains écrans, ils n'apparaissaient pas, même carte dézoomée. Ils sont maintenant visibles dès que la carte montre au "
+      }
     }
   ]
 }

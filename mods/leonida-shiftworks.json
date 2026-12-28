@@ -55,6 +55,52 @@
       "changelog": {
         "en": "Every warning line - clutch-in timing, grinding, the reverse report - now hangs under the gauge plate's left edge instead of floating beside it, so it reads as part of the instrument that produced it. The README also gained a Credit section and dropped the build-claim paragraph.\n\n- `ShiftWorks.asi` - 419,840 bytes, sha256 `eb7324964cdd66b23e72efa32019789104000717ecd7e07006769cd8ba4323cb`\n- `lsw-chrome.zip` - 2,955,574 bytes, sha256 `15b2ffab4dc2914ae295ac537f365e40b8f6eac39bae1f9815ecebe2650beb34`, byte-identical to v0.9.1's\n- Source: tag `v0.9.2` on main.\n- Built and host-tested (1,796 assertions, all suites green). Not installed on the test machine; install only with VODKA and the launcher closed."
       }
+    },
+    {
+      "version": "0.9.1",
+      "released": "2026-12-19",
+      "asset": {
+        "url": "https://github.com/CarbonatedSnot/Leonida-Shiftworks/releases/download/v0.9.1/ShiftWorks.asi",
+        "sha256": "b6562db38e9186aba716ec3c2b596fbc8ffcb5ecd6d61f6a40285bc5ed310495",
+        "size": 419840
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "ShiftWorks.asi",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "## Leonida ShiftWorks 0.9.1\n\n**The reverse report.**\n\nReverse goes in as it always did - the box arrives at the gear and the allowed range closes on it - and this build adds the one thing the layer can actually do about a car that will not pull away: it says what moves it.\n\nGTA VI produces backwards motion from the brake pedal rather than the throttle. `INPUT_VEH_MOVE_BACKWARD` is one of the controls LSW's own brake list is built from, and two live sessions left the car in reverse with the clutch up and the gas down for the better part of a minute without moving; the only interval either car moved was one with no throttle in it at all. ViceHook 0.3.3 has no export that writes a control *into"
+      }
+    },
+    {
+      "version": "0.9.0",
+      "released": "2026-12-19",
+      "asset": {
+        "url": "https://github.com/CarbonatedSnot/Leonida-Shiftworks/releases/download/v0.9.0/ShiftWorks.asi",
+        "sha256": "5e5ba578309bca5ff49778f0b7284a93693a1e3dd9ccc5556a4fcf16dbea1bc8",
+        "size": 420864
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "ShiftWorks.asi",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "Take control. Shift your way.\n\nA controller-first manual transmission and clutch mod for GTA 6 on PC. You work a real H-gate:\nclutch, gear up/down, neutral, reverse, rev-matching, and a live gear plate next to the minimap.\nMade by carbonatedsnot.\n\n## Requirements\n\n* VODKA with the ViceHook 0.3.3 script loader (Windows, single-player)\n* A controller is optional - keyboard bindings ship as well\n\n## Install\n\n1. Close VODKA and `vodka-launcher.exe` completely.\n2. Copy `ShiftWorks.asi` into `F:\\VODKA\\mods\\`.\n3. Extract `lsw-chrome.zip` into the same folder so you end up with `F:\\VODKA\\mods\\lsw-chrome\\`\n   containing the 300 PNGs. The HUD will not draw without that folder.\n4. Launch the game throu"
+      }
     }
   ]
 }

@@ -62,6 +62,81 @@
       "changelog": {
         "en": "## Pick one download\n\n- **[main.lua](https://github.com/aFasfq/Borealis/releases/download/v1.2.0-alpha.3/main.lua)** — standalone. Put it in mods/scripts/Borealis. No modules or manifest required.\n- **[Borealis-1.2.0-alpha.3.zip](https://github.com/aFasfq/Borealis/releases/download/v1.2.0-alpha.3/Borealis-1.2.0-alpha.3.zip)** — extract into mods for the full folder, manifest and guide.\n\nKeep store.json when updating. The separate source-code archives are for developers.\n\n## Open Sky Studio\n\nPress **Delete** with ViceMenu closed, or choose **Open sky studio** from the Lua mods menu.\n\n- Choose between 12 swatches, drag RGB sliders, preview edits, undo and save three looks.\n- Preview day, twilight or night lighting independently of the saved mode. Steady mode now tints the night sky as well as the stars and airglow.\n- Try the new reflection controls and the 60-second wet-road preview. The actual reflection depends on the game, weather, surface and camera.\n- Sky status logs delayed field readback to help diagnose changes that are hard to see.\n\nTested offline on ViceHook 0.28.1 and 0.36.0. Live rendering and reflection appearance still need testing. [Report a problem](https://github.com/aFasfq/Borealis/issues)."
       }
+    },
+    {
+      "version": "1.2.0-alpha.6",
+      "released": "2026-12-28",
+      "asset": {
+        "url": "https://github.com/aFasfq/Borealis/releases/download/v1.2.0-alpha.6/Borealis-1.2.0-alpha.6.zip",
+        "sha256": "b66bc43b8d7031a62da60548930097c86058645d060e99f2468f334335db4994",
+        "size": 18652
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "scripts/Borealis/**",
+          "to": "{mods}/scripts/Borealis/"
+        }
+      ],
+      "keep_on_update": [
+        "{mods}/scripts/Borealis/store.json"
+      ],
+      "changelog": {
+        "en": "## Enable Aurora directly\n\nPress **Delete → Enable Aurora** outdoors, or choose **Enable Aurora** in ViceMenu. The custom star check is no longer required for Aurora.\n\n- A native teal atmosphere can tint the whole scene. If the game refuses it, Borealis tries Starlight.\n- From 19:00 to 06:00, choose Jade, Ice or Violet. The glow uses four atmospheric lighting fields. If the signal fails, the base effect stays on.\n- A failed custom check now requests the previous game scene again.\n\nInstall **main.lua** in mods/scripts/Borealis or extract the ZIP into mods. Use one format and keep store.json.\n\n**Alpha limits** — Atmospheric colour only, without curtain geometry. Both packages passed offline Vi"
+      }
+    },
+    {
+      "version": "1.2.0-alpha.2",
+      "released": "2026-12-28",
+      "asset": {
+        "url": "https://github.com/aFasfq/Borealis/releases/download/v1.2.0-alpha.2/Borealis-1.2.0-alpha.2.zip",
+        "sha256": "757a0ba0915adec5a2740cda0a9446753fa9d38808a3857a61f876173b23804e",
+        "size": 8607
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "scripts/Borealis/**",
+          "to": "{mods}/scripts/Borealis/"
+        }
+      ],
+      "keep_on_update": [
+        "{mods}/scripts/Borealis/store.json"
+      ],
+      "changelog": {
+        "en": "## Download\nChoose **Borealis-1.2.0-alpha.2.zip** under Assets. With Tequila closed, extract it into the mods folder next to tequila.exe. Keep store.json when upgrading.\n\n## Changes\n- **Night scene** now opens a list of named actions. Press Enter to save the selection and choose Current selection to confirm. Page Up still cycles with the menu closed.\n- **Steady mode** starts on to reduce sky flicker. It holds static airglow and stars at night, leaves cloud and moon lighting alone, and ignores brief interior and fade signals.\n- New Lagoon and Apricot Haze day scenes, four twilight palettes and three night scenes including Jade Eclipse, Blood Moon and Deep Field.\n- Turn Steady mode off for col"
+      }
+    },
+    {
+      "version": "1.2.0-alpha.1",
+      "released": "2026-12-28",
+      "asset": {
+        "url": "https://github.com/aFasfq/Borealis/releases/download/v1.2.0-alpha.1/Borealis-1.2.0-alpha.1.zip",
+        "sha256": "c7c46f44b1a330d72d49b8e22becc738766886c9eea03f2df9e2e5fc3fd8a72f",
+        "size": 6341
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "scripts/Borealis/**",
+          "to": "{mods}/scripts/Borealis/"
+        }
+      ],
+      "keep_on_update": [
+        "{mods}/scripts/Borealis/store.json"
+      ],
+      "changelog": {
+        "en": "## Native atmosphere\nThis alpha replaces the previous screen overlay with game timecycle controls. The game renders sky scattering, moon colour, airglow, cirrus and four layers of starlight. Four day presets blend into seven night palettes.\n\n**Download Borealis-1.2.0-alpha.1.zip below.** Extract into Tequila's mods folder with the game closed. Keep store.json if upgrading. Remove the previous mod's .bin masks, which are no longer used. In story mode open ViceMenu → Lua mods → Borealis Alpha → Check sky status.\n\n### What to test\n- Look past building edges and tree branches, then enter an interior. Page Down should release all changes.\n- After dark, compare Polar Lights and Milky Way. Try chan"
+      }
     }
   ]
 }

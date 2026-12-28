@@ -140,6 +140,31 @@
       "changelog": {
         "en": "A new menu, and you choose what you track, where it shows and how big it is.\n\n**New on Windows and Linux**\n- **A menu with four tabs**: `F8` opens Markers, Notifications, Display and General. It is the same on both systems, with the keyboard or a pad.\n- **Track only what you want**: choose each category for the pause menu map and for the minimap. **Details** goes further, item by item: stunt jumps without time trials, for example.\n- **Minimap**: set how many markers it shows, and how far from you they can be.\n- **Move and resize**: put the menu and the notifications in a corner or anywhere on the screen, from 70 to 130 %.\n- **Notifications**: choose how long they stay, and see an example at "
       }
+    },
+    {
+      "version": "1.4.1",
+      "released": "2026-12-28",
+      "asset": {
+        "url": "https://github.com/KatanaCZ/leonida-link/releases/download/v1.4.1/leonida-link-vicehook-1.4.1.zip",
+        "sha256": "2299f38b0175da72714c9432b4602827d82d18d10c7e3f8d5bbdb21876884487",
+        "size": 550036
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "LeonidaLink.asi",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [
+        "{mods}/leonida-link.ini"
+      ],
+      "changelog": {
+        "en": "Fixes a crash that could happen with many markers on the maps.\n\n**Fixed on Windows and Linux**\n- **Crash with the markers on**: the game keeps a limited number of places for what its missions use, and each marker takes one. With many markers, a mission could find none left and the game crashed. The mod now watches these places and always leaves some free.\n- **Markers give way**: when a mission needs room, the mod removes or groups some markers, then puts them back when there is room again.\n- **Log**: `ViceHook.log` on Windows, or the mod's log in PengVIn, says how many places are used. Please send it if you still get a crash.\n\n**Update**: close the game, then replace the old files with the n"
+      }
     }
   ]
 }

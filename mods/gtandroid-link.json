@@ -1,0 +1,66 @@
+{
+  "schema": 1,
+  "id": "gtandroid-link",
+  "name": "GTAndroid Link",
+  "author": "ChrissNeo",
+  "homepage": "https://github.com/ChrissNeo/GTAndroid-Link",
+  "license": "MIT",
+  "kind": "mod",
+  "category": [
+    "tools"
+  ],
+  "summary": {
+    "en": "Shows the notifications of your Android phone on the phone in the game.",
+    "nl": "Toont de meldingen van je Android-telefoon op de telefoon in het spel."
+  },
+  "description": {},
+  "how_to_use": {
+    "en": "Link your phone in Windows' Phone Link first, then open GTAndroid Link on the phone in the game. The mod reads the notifications on your PC, so mind what shows when you stream.",
+    "nl": "Koppel je telefoon eerst in Telefoonkoppeling van Windows en open dan GTAndroid Link op de telefoon in het spel. De mod leest de meldingen op je pc, dus let op wat in beeld komt als je streamt."
+  },
+  "images": [
+    "https://raw.githubusercontent.com/ChrissNeo/GTAndroid-Link/main/assets/GTAndroidLink-neon-city.png"
+  ],
+  "claims": {
+    "files": [],
+    "hotkeys": []
+  },
+  "requires": [
+    {
+      "id": "vicehook",
+      "min": "0.35.0"
+    }
+  ],
+  "conflicts": [],
+  "versions": [
+    {
+      "version": "1.2.3",
+      "released": "2026-12-28",
+      "asset": {
+        "url": "https://github.com/ChrissNeo/GTAndroid-Link/releases/download/v1.2.3/GTAndroidLink-1.2.3.zip",
+        "sha256": "7065de9df9e0d6181454741125c377a82de13f836630bb3b542ad19653cd35e8",
+        "size": 178776
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "GTAndroidLink.asi",
+          "to": "{mods}/"
+        },
+        {
+          "from": "GTAndroidLink-tile.png",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [
+        "{mods}/GTAndroidLink.ini"
+      ],
+      "changelog": {
+        "en": "\n- **Nothing is drawn on top of anything else.** The 1.2.x screen put the sender\n  line and the first line of the message on the same pixels, drew the status\n  message over the bottom edge of the last card, cut the status line with the\n  header's hairline, and let the title's descenders touch the line under it. In\n  the thread view the name and the \"app, time\" line overlapped the same way.\n  Every row now has its own band: app and time, then the sender, then two lines\n  of the message that end inside the card; the status message sits below the\n  list; the hairline sits below the status text. The mouse hit-test uses the\n  row pitch the screen is drawn with, so a click lands on the row it is on.\n- **Mark as read shows.** A read card is visibly darker than an unread one, loses\n  its accent stripe and dot, and says *Read* beside the app name. Before, read\n  and unread differed by a shade of fill, which read as nothing happening.\n- **The social and messaging apps only, by default.** Phone Link mirrors every\n  app on the phone, and the 1.2.x reader let all of them through, so a system\n  update or a finished download came up as a card in the middle of a game. The\n  app's name is now taken from the toast's first line, where the phone puts it,\n  instead of \"Phone Link\" for all of them; a toast whose words name one of\n  these apps counts as well, so WhatsApp still comes through when the reader\n  does not recognise Phone Link's handler on a Windows build; and\n  `[filter] source=0` keeps"
+      }
+    }
+  ]
+}

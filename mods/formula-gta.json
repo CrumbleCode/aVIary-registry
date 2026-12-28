@@ -1,0 +1,64 @@
+{
+  "schema": 1,
+  "id": "formula-gta",
+  "name": "Formula GTA",
+  "author": "pancakeofwallst",
+  "homepage": "https://github.com/pancakeofwallst/formulagta",
+  "license": "GPL-3.0",
+  "kind": "mod",
+  "category": [
+    "gameplay",
+    "vehicles"
+  ],
+  "summary": {
+    "en": "Fairer road races: opponents that really drive, brake and make room, without catching up by cheating.",
+    "nl": "Eerlijkere wegraces: tegenstanders die echt rijden, remmen en ruimte geven, zonder vals bij te komen."
+  },
+  "description": {},
+  "how_to_use": {
+    "en": "F12 opens the settings, with four difficulty levels.",
+    "nl": "F12 opent de instellingen, met vier moeilijkheidsgraden."
+  },
+  "images": [
+    "https://raw.githubusercontent.com/pancakeofwallst/formulagta/main/docs/settings.png"
+  ],
+  "claims": {
+    "files": [],
+    "hotkeys": [
+      "F12"
+    ]
+  },
+  "requires": [],
+  "conflicts": [
+    "honest-races"
+  ],
+  "versions": [
+    {
+      "version": "1.0.0-rc.1",
+      "released": "2026-12-28",
+      "asset": {
+        "url": "https://github.com/pancakeofwallst/formulagta/releases/download/v1.0.0-rc.1/FormulaGTA-1.0.0-rc.1.zip",
+        "sha256": "5f70ff45778fcd63ce698770a0b3722b03dcb1bd10a468dfab9fc6fa302a2949",
+        "size": 1616748
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "works",
+        "larp-more-better": "works"
+      },
+      "install": [
+        {
+          "from": "mods/**",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [
+        "{mods}/race_ai/live_controls.json",
+        "{mods}/race_ai/car_grip.json"
+      ],
+      "changelog": {
+        "en": "The first public version, a release candidate for 1.0.\n\n- Opponents in road races drive for themselves, with practised lines on 17 courses. They learn other road courses while you\n  race there.\n- The game's catch-up can be switched off.\n- Four difficulty levels, sliders for pace and aggression, and Verstappen mode.\n- Settings window on F12, with a switch that records a race for a problem report. The mod itself sends nothing.\n- For game build 1.0.2.1 on VODKA and LMB.\n"
+      }
+    }
+  ]
+}

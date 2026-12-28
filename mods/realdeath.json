@@ -59,6 +59,106 @@
       "changelog": {
         "en": "### Added\n\n- Choose which hospitals you can wake up at. Every hospital has its own line in `RealDeath.ini`, and you go to the nearest one that is on. They are all on by default.\n\n## Install\n\n1. Download `RealDeath-0.4.1-windows-x64.zip` and extract it.\n2. Close the game, then copy `RealDeath.asi` into your VISE `plugins` folder.\n3. Load story mode. There is nothing to set up.\n\nTo update, replace `RealDeath.asi`. See the [README](https://github.com/itzdaimy/RealDeath/blob/v0.4.1/README.md) for requirements and removal.\n\n## SHA-256\n\n```text\na9ffe9a589cbaf8bf585edc99d515c11d85f087b62e2544162a2eead31a8a797  RealDeath-0.4.1-windows-x64.zip\nf705a2d6dadf3d9f3db383fdc33a93ea72b3517f6d5f0abcd82550255ace4d17  RealDeath.asi\n```\n"
       }
+    },
+    {
+      "version": "0.5.0",
+      "released": "2026-12-28",
+      "asset": {
+        "url": "https://github.com/itzdaimy/RealDeath/releases/download/v0.5.0/RealDeath-0.5.0-windows-x64.zip",
+        "sha256": "19b03d99566da419851432e2b8e438e205c52203314f9370b46d17265247bee7",
+        "size": 207477
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "RealDeath.asi",
+          "to": "{exe}/plugins/"
+        }
+      ],
+      "keep_on_update": [
+        "{exe}/plugins/RealDeath.ini"
+      ],
+      "changelog": {
+        "en": "### Added\n\n- The medics put you on a stretcher and push you to the ambulance or helicopter, before the ride to the hospital.\n- `stretcher` in `RealDeath.ini`. Set it to `0` to skip the stretcher.\n\n### Changed\n\n- RealDeath is now built for VISE 1.2.0.\n\n### Fixed\n\n- Lucia lay the wrong way around in the bed of Vice City Hospital.\n\n## Install\n\n1. Download `RealDeath-0.5.0-windows-x64.zip` and extract it.\n2. Close the game, then copy `RealDeath.asi` into your VISE `plugins` folder.\n3. Load story mode. There is nothing to set up.\n\nTo update, replace `RealDeath.asi`. See the [README](https://github.com/itzdaimy/RealDeath/blob/v0.5.0/README.md) for requirements and removal.\n\n## SHA-256\n\n```text\n19b"
+      }
+    },
+    {
+      "version": "0.4.0",
+      "released": "2026-12-27",
+      "asset": {
+        "url": "https://github.com/itzdaimy/RealDeath/releases/download/v0.4.0/RealDeath-0.4.0-windows-x64.zip",
+        "sha256": "858ef2cc8822819641c7a7d6882c7c3785de106bfb8c87b4340d365a6876afae",
+        "size": 190085
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "RealDeath.asi",
+          "to": "{exe}/plugins/"
+        }
+      ],
+      "keep_on_update": [
+        "{exe}/plugins/RealDeath.ini"
+      ],
+      "changelog": {
+        "en": "### Added\n\n- The ambulance or helicopter takes you along. After a short ride in first person you wake up at the nearest of seven hospitals, in a bed in Vice City Hospital or in front of the entrance of the others.\n- `RealDeath.ini` in the `plugins` folder. Set `hospital=0` to get up where you died, like before.\n- Everyone leaves you alone for 20 seconds after you wake up in the hospital.\n\n### Changed\n\n- The helicopter is now a Buckingham Swift in the colors of Vice City Hospital.\n- People who are fighting you walk away when you go down.\n\n### Fixed\n\n- The police kept looking for you when you died with stars.\n- Waiting times ran on while the game was paused.\n\n## Install\n\n1. Download `RealDeath"
+      }
+    },
+    {
+      "version": "0.3.0",
+      "released": "2026-12-27",
+      "asset": {
+        "url": "https://github.com/itzdaimy/RealDeath/releases/download/v0.3.0/RealDeath-0.3.0-windows-x64.zip",
+        "sha256": "68ac27f74624204615e9a43c5ca3488fa08e98063f05461f49e983607cce4309",
+        "size": 166213
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "RealDeath.asi",
+          "to": "{exe}/plugins/"
+        }
+      ],
+      "keep_on_update": [
+        "{exe}/plugins/RealDeath.ini"
+      ],
+      "changelog": {
+        "en": "### Added\n\n- A helicopter with two medics that lands near you when you die more than 100 m from a road.\n- The helicopter takes over when the ambulance takes longer than 40 seconds or drives away from you.\n\n### Fixed\n\n- Dying while something keeps hurting you could give you the normal respawn.\n\n## Install\n\n1. Download `RealDeath-0.3.0-windows-x64.zip` and extract it.\n2. Close the game, then copy `RealDeath.asi` into your VISE `plugins` folder.\n3. Load story mode. There is nothing to set up.\n\nTo update, replace `RealDeath.asi`. See the [README](https://github.com/itzdaimy/RealDeath/blob/v0.3.0/README.md) for requirements and removal.\n\n## SHA-256\n\n```text\n68ac27f74624204615e9a43c5ca3488fa08e980"
+      }
+    },
+    {
+      "version": "0.2.1",
+      "released": "2026-12-26",
+      "asset": {
+        "url": "https://github.com/itzdaimy/RealDeath/releases/download/v0.2.1/RealDeath-0.2.1-windows-x64.zip",
+        "sha256": "84b8936f2f9ea5525b13de9a69d3f4170e4e5d486a28370b30dcefd9d6322184",
+        "size": 151106
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "RealDeath.asi",
+          "to": "{exe}/plugins/"
+        }
+      ],
+      "keep_on_update": [
+        "{exe}/plugins/RealDeath.ini"
+      ],
+      "changelog": {
+        "en": "### Fixed\n\n- Small stutters after the ambulance drove off.\n\n## Install\n\n1. Download `RealDeath-0.2.1-windows-x64.zip` and extract it.\n2. Close the game, then copy `RealDeath.asi` into your VISE `plugins` folder.\n3. Load story mode. There is nothing to set up.\n\nTo update, replace `RealDeath.asi`. See the [README](https://github.com/itzdaimy/RealDeath/blob/v0.2.1/README.md) for requirements and removal.\n\n## SHA-256\n\n```text\n84b8936f2f9ea5525b13de9a69d3f4170e4e5d486a28370b30dcefd9d6322184  RealDeath-0.2.1-windows-x64.zip\nf4ff7cc09c9d154e885229609db62873b19ffd657a354723a48aee2075d96512  RealDeath.asi\n```\n"
+      }
     }
   ]
 }

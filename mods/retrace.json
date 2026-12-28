@@ -135,6 +135,30 @@
       "changelog": {
         "en": "Each story now has its own route: a New Game starts on a blank map, and your other saves keep theirs.\n\n- **One route per story.** Load a save, and the map shows the route of that story. There is nothing to set.\n- **Your saves so far** all keep the route you have today. What was already mixed cannot be sorted out.\n- **A mark in your saves.** To tell the stories apart, Retrace puts 15 characters in each save, through VISE. The game ignores them, and so it does if you remove the mod.\n\n**This has not been tried in the game with a New Game yet**, only in test programs: reports are welcome. In doubt, Retrace goes on with the same route, and never erases one.\n\n**Before you start a New Game:** load "
       }
+    },
+    {
+      "version": "0.15.0",
+      "released": "2026-12-27",
+      "asset": {
+        "url": "https://github.com/JGtm/Retrace/releases/download/v0.15.0/Retrace-0.15.0.zip",
+        "sha256": "2cff7662949199fd5e58dae727b60ae0668407708814561fe69511283f149145",
+        "size": 490259
+      },
+      "builds": {},
+      "install": [
+        {
+          "from": "mods/Retrace.asi",
+          "to": "{mods}/"
+        },
+        {
+          "from": "plugins/RetraceMap.asi",
+          "to": "{exe}/plugins/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "The buttons have moved next to the game's own, you can choose which part of your route shows, and there is a first support for Linux.\n\n![The replay, with the buttons at the bottom right](https://raw.githubusercontent.com/JGtm/Retrace/main/docs/replay.gif)\n\n- **Buttons at the bottom right**, above the game's own on the map, in the same look.\n- **Hold Y (Triangle)** to show the route, play it, and hide it at the end. A short press of Y goes to the game again: some missions use it to take your partner along. During the replay, a short press still pauses, holding Y speeds up and holding X (Square) slows down. On the keyboard, it is T and G.\n- **Part of the route shown:** everything (as before), "
+      }
     }
   ]
 }

@@ -173,6 +173,33 @@
       "changelog": {
         "en": "Turn into a dragon: walk, take off, fly, breathe fire, blow a street empty, and be yourself again whenever you like.\n\n**Install**\n1. Close the game.\n2. Download `DragonMode-Windows-v1.0.0.zip` below and open it.\n3. Copy `DragonMode.asi` and the folder `DragonMode` into your `mods` folder, next to `ViceHook.dll`.\n4. Start the game, go outdoors and press **End**, or **LB** and **D-pad down** together.\n\nThe menu opens with **Delete**, or **LB** and **D-pad right**. Both can be changed in the menu under *Buttons*.\n\nThe full guide is in [INSTALL.md](https://github.com/PidgeonLover69/dragon-mode/blob/main/INSTALL.md), the controls and known faults are in the [README](https://github.com/PidgeonLove"
       }
+    },
+    {
+      "version": "1.0.5",
+      "released": "2026-12-28",
+      "asset": {
+        "url": "https://github.com/PidgeonLover69/dragon-mode/releases/download/v1.0.5/DragonMode-Windows-v1.0.5.zip",
+        "sha256": "967e8e965ea99f5f3b993df57e3275b70ab283070e4195138a4d97b666e22382",
+        "size": 107364275
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "DragonMode.asi",
+          "to": "{mods}/"
+        },
+        {
+          "from": "DragonMode/**",
+          "to": "{mods}/DragonMode/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "**Fixed**\n- A fault that could, rarely, crash the graphics driver and with it the game while the dragon is drawn.\n- The gust of the wings passed over loose things. What lies or stands around loose is now blown away too, like people and cars.\n- After you were put down far away, the mod held you in place until the ground was loaded, even when the game itself moved you meanwhile. The game now has the last word.\n- When the mod was loaded at the very start of the game, it could take the game for an unknown version and stay off. It now waits and starts by itself.\n\nIf you also use Snowfall, take [Snowfall 1.0.2](https://github.com/PidgeonLover69/snowfall-mod/releases/latest) or newer.\n\n**Update:** "
+      }
     }
   ]
 }
