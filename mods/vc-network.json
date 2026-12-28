@@ -1,0 +1,68 @@
+{
+  "schema": 1,
+  "id": "vc-network",
+  "name": "VC Network",
+  "author": "boink821-ux",
+  "homepage": "https://github.com/boink821-ux/VCnetwork",
+  "license": "GPL-3.0",
+  "kind": "mod",
+  "category": [
+    "gameplay"
+  ],
+  "summary": {
+    "en": "Eleven apps on the in-game phone: property, vehicles, drug businesses, contract jobs, a casino, a bank and the weather.",
+    "nl": "Elf apps op de telefoon in het spel: vastgoed, voertuigen, drugszaken, huurmoorden, een casino, een bank en het weer."
+  },
+  "description": {
+    "en": "A modified version of PandaMart v7, by another author. Use one of the two, not both. It is a beta, so back up your saves first. The download is about 144 MB because of the photos in the catalog.",
+    "nl": "Een aangepaste versie van PandaMart v7, door een andere maker. Gebruik een van de twee, niet allebei. Het is een beta, dus maak eerst een kopie van je saves. De download is ongeveer 144 MB door de foto's in de catalogus."
+  },
+  "how_to_use": {
+    "en": "Load a story save, open your phone and pick VC Network. Prices and settings are in pandamart.ini in the mods folder.",
+    "nl": "Laad een save, open je telefoon en kies VC Network. Prijzen en instellingen staan in pandamart.ini in de map mods."
+  },
+  "images": [
+    "https://raw.githubusercontent.com/boink821-ux/VCnetwork/main/docs/images/cover.jpg",
+    "https://raw.githubusercontent.com/boink821-ux/VCnetwork/main/docs/images/market.jpg",
+    "https://raw.githubusercontent.com/boink821-ux/VCnetwork/main/docs/images/property.jpg",
+    "https://raw.githubusercontent.com/boink821-ux/VCnetwork/main/docs/images/casino.jpg"
+  ],
+  "claims": {
+    "files": [],
+    "hotkeys": []
+  },
+  "requires": [],
+  "conflicts": [
+    "pandamart"
+  ],
+  "versions": [
+    {
+      "version": "1.7.1",
+      "released": "2026-12-28",
+      "asset": {
+        "url": "https://github.com/boink821-ux/VCnetwork/releases/download/1.7.1/VC.Network.1.7.1.zip",
+        "sha256": "35a901825404038005a292647571a393a39c3388f4dd50f313c2ce8fbb8e80d0",
+        "size": 144148075
+      },
+      "builds": {
+        "vodka": "works",
+        "larp-more-better-native": "works",
+        "larp-more-better": "untested",
+        "larpcity": "untested",
+        "victory-bogdy": "broken"
+      },
+      "install": [
+        {
+          "from": "VC Network/mods/**",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [
+        "{mods}/pandamart.ini"
+      ],
+      "changelog": {
+        "en": "- Moving money from the Bank of Hialeah to BuckMe works again when BuckMe is almost empty.\n\nNew in 1.7.0:\n- Works with LarpMoreBetter 0.9.\n- Armed targets fight back, and a bar shows when they notice your gun.\n- One Hold Y at the buyer sells every stash bag you carry.\n- The Pegassi Penthouse needs the mod \"GTA: The World Is Yours\"."
+      }
+    }
+  ]
+}
