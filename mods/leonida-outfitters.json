@@ -47,10 +47,10 @@
         "size": 68477846
       },
       "builds": {
-        "vodka": "works",
-        "larpcity": "untested",
         "larp-more-better": "untested",
-        "victory": "untested"
+        "larpcity": "untested",
+        "victory": "untested",
+        "vodka": "works"
       },
       "install": [],
       "keep_on_update": [],
@@ -75,6 +75,174 @@
         "placed": [
           "{mods}/WardrobeStudio-setup-state.json"
         ]
+      }
+    },
+    {
+      "version": "2.3.1",
+      "released": "2026-12-26",
+      "asset": {
+        "url": "https://github.com/SirReborn/leonida-outfitters/releases/download/v2.3.1/leonida-outfitters-2.3.1.zip",
+        "sha256": "0fe0ed1909054894f3ba1c81c4c1dfb5f6c0a82034de03e210c8ab3d3fad8182",
+        "size": 68461125
+      },
+      "builds": {
+        "larp-more-better": "untested",
+        "larpcity": "untested",
+        "victory": "untested",
+        "vodka": "untested"
+      },
+      "install": [],
+      "keep_on_update": [],
+      "installer": {
+        "file": "setup/python/python.exe",
+        "install_args": [
+          "-I",
+          "-B",
+          "-c",
+          "import os,sys,runpy\nsys.argv=['easy.py','install']\n[os.chmod(os.path.join(r,f),128) for r,_,fs in os.walk(os.path.abspath('../..')) for f in fs]\ntry: runpy.run_path(os.path.abspath('../easy.py'),run_name='__main__')\nfinally: input('\\nPress Enter to close this window. ')"
+        ],
+        "uninstall_args": [
+          "-I",
+          "-B",
+          "-c",
+          "import os,sys,runpy\nsys.argv=['easy.py','uninstall']\n[os.chmod(os.path.join(r,f),128) for r,_,fs in os.walk(os.path.abspath('../..')) for f in fs]\ntry: runpy.run_path(os.path.abspath('../easy.py'),run_name='__main__')\nfinally: input('\\nPress Enter to close this window. ')"
+        ],
+        "uninstall_help": {
+          "en": "First take the extra clothes off in the game and save. Then answer yes in the window.",
+          "nl": "Trek eerst in het spel de extra kleding uit en sla op. Antwoord daarna met yes in het venster."
+        },
+        "placed": [
+          "{mods}/WardrobeStudio-setup-state.json"
+        ]
+      },
+      "changelog": {
+        "en": "**Hotfix for the crash in 2.3.0.** In 2.3.0 the game could close the moment you opened Clothes, Salon or Tattoo Parlor from the pause menu. That is fixed. Everything else is the same as 2.3.0.\n\n**You already have 2.3.0?** You don't have to install again:\n1. Close the game and the launcher.\n2. Open the new zip and copy `mods\\WardrobeStudio.asi` over the one in your mods folder.\n3. If you had set `studio_real=0` in `WardrobeStudio.ini`, set it back to `1` to get the furnished studio.\n\n**Coming from an older version, or new here?** Extract the zip into a new folder and run `Install.bat`.\n\nStill crashing? Please add your ViceHook.log (or vise.log) to #44, with your Windows user name taken out.\n"
+      }
+    },
+    {
+      "version": "2.3.0",
+      "released": "2026-12-26",
+      "asset": {
+        "url": "https://github.com/SirReborn/leonida-outfitters/releases/download/v2.3.0/leonida-outfitters-2.3.0.zip",
+        "sha256": "deab3b9a76dc19bf47a9db2a523efb8a861dcf15fe53455a487b78ee561ad779",
+        "size": 68461162
+      },
+      "builds": {
+        "larp-more-better": "untested",
+        "larpcity": "untested",
+        "victory": "untested",
+        "vodka": "untested"
+      },
+      "install": [],
+      "keep_on_update": [],
+      "installer": {
+        "file": "setup/python/python.exe",
+        "install_args": [
+          "-I",
+          "-B",
+          "-c",
+          "import os,sys,runpy\nsys.argv=['easy.py','install']\n[os.chmod(os.path.join(r,f),128) for r,_,fs in os.walk(os.path.abspath('../..')) for f in fs]\ntry: runpy.run_path(os.path.abspath('../easy.py'),run_name='__main__')\nfinally: input('\\nPress Enter to close this window. ')"
+        ],
+        "uninstall_args": [
+          "-I",
+          "-B",
+          "-c",
+          "import os,sys,runpy\nsys.argv=['easy.py','uninstall']\n[os.chmod(os.path.join(r,f),128) for r,_,fs in os.walk(os.path.abspath('../..')) for f in fs]\ntry: runpy.run_path(os.path.abspath('../easy.py'),run_name='__main__')\nfinally: input('\\nPress Enter to close this window. ')"
+        ],
+        "uninstall_help": {
+          "en": "First take the extra clothes off in the game and save. Then answer yes in the window.",
+          "nl": "Trek eerst in het spel de extra kleding uit en sla op. Antwoord daarna met yes in het venster."
+        },
+        "placed": [
+          "{mods}/WardrobeStudio-setup-state.json"
+        ]
+      },
+      "changelog": {
+        "en": "**2.3 fills up the Salon:** 59 new nail designs, contact lenses, 288 brow colors, freckles, and makeup for Jason. The pause menu pages open in a furnished studio now. There is also a long list of fixes. Many of them come from your reports.\n\n### 💅 New nails\n- **59 new designs.** 57 for Lucia and 2 for Jason: cat eye, chrome, glitter, French tips, butterflies, flowers, fruit, seashells and more. 14 come in a second length, and 9 have matching toenails.\n- They shine like the gel nails of the game, and the pearls on three of them stand out from the nail. 144 plain color nails got the same shine.\n- Nails for Lucia are a list of nail types now, and every nail has its own tile. 93 patterned nails s"
+      }
+    },
+    {
+      "version": "2.2.0",
+      "released": "2026-12-25",
+      "asset": {
+        "url": "https://github.com/SirReborn/leonida-outfitters/releases/download/v2.2.0/leonida-outfitters-2.2.0.zip",
+        "sha256": "5080a5db8ecae8568cddac675d27340984715cbc75b1e23d06737458af9169be",
+        "size": 50387164
+      },
+      "builds": {
+        "larp-more-better": "untested",
+        "larpcity": "untested",
+        "victory": "untested",
+        "vodka": "untested"
+      },
+      "install": [],
+      "keep_on_update": [],
+      "installer": {
+        "file": "setup/python/python.exe",
+        "install_args": [
+          "-I",
+          "-B",
+          "-c",
+          "import os,sys,runpy\nsys.argv=['easy.py','install']\n[os.chmod(os.path.join(r,f),128) for r,_,fs in os.walk(os.path.abspath('../..')) for f in fs]\ntry: runpy.run_path(os.path.abspath('../easy.py'),run_name='__main__')\nfinally: input('\\nPress Enter to close this window. ')"
+        ],
+        "uninstall_args": [
+          "-I",
+          "-B",
+          "-c",
+          "import os,sys,runpy\nsys.argv=['easy.py','uninstall']\n[os.chmod(os.path.join(r,f),128) for r,_,fs in os.walk(os.path.abspath('../..')) for f in fs]\ntry: runpy.run_path(os.path.abspath('../easy.py'),run_name='__main__')\nfinally: input('\\nPress Enter to close this window. ')"
+        ],
+        "uninstall_help": {
+          "en": "First take the extra clothes off in the game and save. Then answer yes in the window.",
+          "nl": "Trek eerst in het spel de extra kleding uit en sla op. Antwoord daarna met yes in het venster."
+        },
+        "placed": [
+          "{mods}/WardrobeStudio-setup-state.json"
+        ]
+      },
+      "changelog": {
+        "en": "**2.2 gives every store its own stock,** so each branch of a chain is worth a visit. There are 166 new outfits, a Take Off All button, Wear Styles you can flip through, and a long list of fixes. Many of them come from your reports.\n\n### The big ones\n- **Every branch its own stock (Immersive).** Each store has a range picked for its area. Our own store on Ocean Beach carries the rest, about 11,500 things.\n- **166 new outfits.** In the wardrobe under Outfits, and for sale in the clothing stores in both Immersive versions.\n- **Take Off All.** Hold the button on the wardrobe page to undress down to the underwear.\n- **Wear Styles on the wardrobe page.** Up and down change the style of the piece y"
+      }
+    },
+    {
+      "version": "2.1.1",
+      "released": "2026-12-23",
+      "asset": {
+        "url": "https://github.com/SirReborn/leonida-outfitters/releases/download/v2.1.1/leonida-outfitters-2.1.1.zip",
+        "sha256": "476c7fe2a5daacd21014d748baca98a0bbf2ececced379501475cdc933178bd2",
+        "size": 50088540
+      },
+      "builds": {
+        "larp-more-better": "untested",
+        "larpcity": "untested",
+        "victory": "untested",
+        "vodka": "untested"
+      },
+      "install": [],
+      "keep_on_update": [],
+      "installer": {
+        "file": "setup/python/python.exe",
+        "install_args": [
+          "-I",
+          "-B",
+          "-c",
+          "import os,sys,runpy\nsys.argv=['easy.py','install']\n[os.chmod(os.path.join(r,f),128) for r,_,fs in os.walk(os.path.abspath('../..')) for f in fs]\ntry: runpy.run_path(os.path.abspath('../easy.py'),run_name='__main__')\nfinally: input('\\nPress Enter to close this window. ')"
+        ],
+        "uninstall_args": [
+          "-I",
+          "-B",
+          "-c",
+          "import os,sys,runpy\nsys.argv=['easy.py','uninstall']\n[os.chmod(os.path.join(r,f),128) for r,_,fs in os.walk(os.path.abspath('../..')) for f in fs]\ntry: runpy.run_path(os.path.abspath('../easy.py'),run_name='__main__')\nfinally: input('\\nPress Enter to close this window. ')"
+        ],
+        "uninstall_help": {
+          "en": "First take the extra clothes off in the game and save. Then answer yes in the window.",
+          "nl": "Trek eerst in het spel de extra kleding uit en sla op. Antwoord daarna met yes in het venster."
+        },
+        "placed": [
+          "{mods}/WardrobeStudio-setup-state.json"
+        ]
+      },
+      "changelog": {
+        "en": "**A small update with two important fixes.** Everything else is the same as in [2.1.0](https://github.com/SirReborn/leonida-outfitters/releases/tag/v2.1.0).\n\n### Fixed\n- In both Immersive versions, clothes you wear indoors now become yours for free, so you can save the outfit. Before, saving could stop with a message that some of the clothes don't belong to you.\n- Install.bat no longer stops with \"UnicodeEncodeError\" when a folder name has letters such as Cyrillic, Chinese or Polish ones.\n\n### Do I need it?\n- You play one of the Immersive versions: yes.\n- Install.bat stopped with that error: yes.\n- Everything works for you with the Wardrobe Studio version: you can stay on 2.1.0.\n\n### How to "
       }
     }
   ]

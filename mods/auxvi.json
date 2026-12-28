@@ -168,6 +168,33 @@
       "changelog": {
         "en": "**Your playlists, free or Premium.** Spotify Free and YouTube Free are picked in the game now: ready-made playlists, and any playlist by its link.\n\n**Nothing to keep open.** A small hidden player makes the sound and closes when you stop listening.\n\n**Automatic updates**, with a switch in Settings.\n\n**Spotify Premium is one row in Settings** and downloads its player for you.\n\n**Volume on the pad:** hold B and pull RT or LT in the panel."
       }
+    },
+    {
+      "version": "0.10.0",
+      "released": "2026-12-28",
+      "asset": {
+        "url": "https://github.com/MenfaMAN/auxvi/releases/download/v0.10.0/auxvi-0.10.0.zip",
+        "sha256": "61b480f3e1d5e83ca658b24ba1a90a58f1cd17964ee4ee76c3f0d42fb75f3f2d",
+        "size": 2861234
+      },
+      "builds": {
+        "clancy": "untested",
+        "larp-more-better": "untested",
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "plugins/**",
+          "to": "{exe}/plugins/"
+        }
+      ],
+      "keep_on_update": [
+        "{exe}/plugins/spotify_radio.ini"
+      ],
+      "changelog": {
+        "en": "**[Watch the film (2:41)](https://youtu.be/J1ej7JA5rho)**\n\n**Your own music files on the radio, a song widget on the map, and a Home page laid out like Spotify's.** With automatic updates on, this version comes by itself.\n\n**New**\n\n- **My music**, a second station: the MP3, FLAC, WAV, OGG and M4A files on your PC, with no account. It starts with your Windows Music folder; Settings takes another one. Each folder is a playlist.\n  It plays as loud as Spotify: each file is brought to the same loudness, and Volume boost counts for it too.\n- **A widget on the map** names the song while you drive. The game's own windows, such as the next turn, move up on top of it and come back down after. Switch i"
+      }
     }
   ]
 }

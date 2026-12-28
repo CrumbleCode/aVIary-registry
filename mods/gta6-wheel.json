@@ -141,6 +141,28 @@
       "changelog": {
         "en": "\n**Français**\n- Bateaux : le volant barre les bateaux (accélérateur = en avant, frein = en arrière). `boats = 0` pour revenir à la\n  manette / au clavier seulement.\n- Retour de force en bateau : la houle dans la barre, une claque quand la coque retombe, la barre qui devient légère en\n  l'air, un grondement quand la coque racle le fond, et les chocs comme en voiture. Réglage `boat_feel` (60 par défaut,\n  0 = désactivé), aussi dans le menu en jeu.\n- Mesuré et essayé en jeu sur un Como ; les dosages n'ont pas encore été essayés sur un vrai volant.\n\n**English**\n- Boats: the wheel steers them (throttle = ahead, brake = astern). `boats = 0` for pad / keyboard only.\n- Force feedback in a boat: the "
       }
+    },
+    {
+      "version": "0.9.1",
+      "released": "2026-12-27",
+      "asset": {
+        "url": "https://github.com/kipavy/gta6-wheel/releases/download/v0.9.1/gta6_wheel.dll",
+        "sha256": "cdff351d7871d379e7c360bc794cd4d645183f6cf1e2ce860b9d2082a34004e1",
+        "size": 1323008
+      },
+      "builds": {
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "gta6_wheel.dll",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "\n**Français**\n- **Turbos** : la pédale de gaz compte comme plein gaz dès 90 % de sa course. Le turbo du jeu ne monte en pression qu'à exactement plein gaz, et beaucoup de pédales s'arrêtent juste avant. Réglage `full_throttle` (100 = toute la course).\n- **Comodo de clignotants qui reste en place** : sa position règle directement le clignotant du jeu. Si le jeu l'a déjà coupé après un virage, revenir au centre ne le rallume plus. Pas encore essayé en jeu. (#37)\n- Un frein à main branché à part ne compte plus comme à moitié tiré tant que vous n'y avez pas touché.\n\n**English**\n- **Turbos**: the throttle pedal counts as full from 90% of its travel. The game's turbos build boost only at exactly f"
+      }
     }
   ]
 }

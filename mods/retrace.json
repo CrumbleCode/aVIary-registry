@@ -111,6 +111,30 @@
       "changelog": {
         "en": "The replay now shows what you were riding, and the width of the line can be changed.\n\n![The 22 vehicles](https://raw.githubusercontent.com/JGtm/Retrace/main/docs/vehicles.png)\n\n- **22 vehicles.** The figure rides a sedan, a pickup, a bus, a motocross, a boat, a helicopter... It faces the way you were going, and moves a little during the replay.\n- **Width of the line**, from half to double: in the game's settings with Native Settings 0.2.2 or later, or in `ReglagesMods.ini`. See the [README](https://github.com/JGtm/Retrace#settings).\n- What you recorded before this version is kept, but does not say which vehicle it was: it shows as a car, a motorcycle, a boat or a plane.\n\n**Update:** with the"
       }
+    },
+    {
+      "version": "0.16.0",
+      "released": "2026-12-27",
+      "asset": {
+        "url": "https://github.com/JGtm/Retrace/releases/download/v0.16.0/Retrace-0.16.0.zip",
+        "sha256": "b51e6a8e9cd28d249b4b3196c519b73fd4668926a8de2378e8e9708617c309e0",
+        "size": 501242
+      },
+      "builds": {},
+      "install": [
+        {
+          "from": "mods/Retrace.asi",
+          "to": "{mods}/"
+        },
+        {
+          "from": "plugins/RetraceMap.asi",
+          "to": "{exe}/plugins/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "Each story now has its own route: a New Game starts on a blank map, and your other saves keep theirs.\n\n- **One route per story.** Load a save, and the map shows the route of that story. There is nothing to set.\n- **Your saves so far** all keep the route you have today. What was already mixed cannot be sorted out.\n- **A mark in your saves.** To tell the stories apart, Retrace puts 15 characters in each save, through VISE. The game ignores them, and so it does if you remove the mod.\n\n**This has not been tried in the game with a New Game yet**, only in test programs: reports are welcome. In doubt, Retrace goes on with the same route, and never erases one.\n\n**Before you start a New Game:** load "
+      }
     }
   ]
 }

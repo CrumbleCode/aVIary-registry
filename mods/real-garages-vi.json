@@ -271,6 +271,52 @@
       "changelog": {
         "en": "## BACK UP YOUR SAVES BEFORE YOU UPDATE\n\n**You can't go back to an older version with the same save.** Once you save your game with 0.20.0, older versions of Real Garages VI can't open Sunshine in that save, and the game's autosave counts too.\n\n**Copy your saves folder somewhere safe first.** If you do go back, play from that copy. Your story progress isn't at risk: the save still loads, and your lots and vehicles are there again once you update.\n\n---\n\n# 0.20.0: Rafi Does It All\n\nRafi can now work on every part of your car, inside and out, and there are new lots to park the results. This is the biggest update so far.\n\n> **Coming soon: suspension that says what it does.** No more guessing bet"
       }
+    },
+    {
+      "version": "0.23.0",
+      "released": "2026-12-28",
+      "asset": {
+        "url": "https://github.com/korpsicle/real-garages-vi/releases/download/v0.23.0/real-garages-vi-0.23.0.zip",
+        "sha256": "07cc1fb041d11c2c32e0daffdc3b8099cadf95e2d141f22e772573fada94041c",
+        "size": 2140558
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "plugins/*.asi",
+          "to": "{exe}/plugins/"
+        },
+        {
+          "from": "plugins/real-garages-vi.ini",
+          "to": "{exe}/plugins/"
+        },
+        {
+          "from": "plugins/rgvi-phone/rgvi-phone-host.exe",
+          "to": "{exe}/plugins/rgvi-phone/",
+          "program": true
+        },
+        {
+          "from": "scripts/*.luau",
+          "to": "{exe}/scripts/"
+        },
+        {
+          "from": "scripts/lib/**",
+          "to": "{exe}/scripts/lib/"
+        },
+        {
+          "from": "scripts/real_garages_phone/**",
+          "to": "{exe}/scripts/real_garages_phone/"
+        }
+      ],
+      "keep_on_update": [
+        "{exe}/plugins/real-garages-vi.ini"
+      ],
+      "changelog": {
+        "en": "# 0.23.0: Wild Hog Point\n\nRafi has a place of his own out at Wild Hog Point, and he works on boats, planes and helicopters there. Bring your car too: it's 20% cheaper than in town.\n\n> **Coming soon: Rafi moves in.** You'll finally meet the man under the hood. We're working on putting Rafi himself out at Wild Hog Point, with a beach house to call home.\n\n![A speedboat at Rafi's Dock](https://raw.githubusercontent.com/korpsicle/real-garages-vi/v0.23.0/docs/images/release-0.23-dock.jpg)\n\n## Highlights\n\n- **Rafi's Dock, for boats.** Tie up at a floating platform and pick paint, liveries, interiors, presets and more.\n- **Rafi's Airstrip, for planes and helicopters.** Land, stop at the marker, and "
+      }
     }
   ]
 }

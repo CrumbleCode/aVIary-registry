@@ -80,6 +80,28 @@
       "changelog": {
         "en": "Vice Lights lights up your PC and your room with GTA VI: police lights, ambilight, music and more on Corsair, OpenRGB, DualSense, Philips Hue and Home Assistant. [Try it in your browser](https://corgan2222.github.io/vice-lights/).\n\n**Install:** give `ViceLights-0.9.33.zip` to your mod manager, or open `ViceLights.exe` and click Install. More in the [README](https://github.com/corgan2222/vice-lights#set-it-up).\n\n## New in 0.9.33\n\n- New: your game's values in Home Assistant, through the integration PS Export Bridge 0.10.0 or newer: progress on the 100 % list, play time and money, and while you play wanted level, health, speed, weather and more. After the sign-in the mod looks whether the integ"
       }
+    },
+    {
+      "version": "0.9.35",
+      "released": "2026-12-27",
+      "asset": {
+        "url": "https://github.com/corgan2222/vice-lights/releases/download/v0.9.35/ViceLights-0.9.35.zip",
+        "sha256": "ad245c888104cd8de809b375f8939be3aba40de62552270664456b02250fadd2",
+        "size": 1336647
+      },
+      "builds": {},
+      "install": [
+        {
+          "from": "plugins/**",
+          "to": "{exe}/plugins/"
+        }
+      ],
+      "keep_on_update": [
+        "{exe}/plugins/ViceLights.ini"
+      ],
+      "changelog": {
+        "en": "Vice Lights lights up your PC and your room with GTA VI: police lights, ambilight, music and more on Corsair, OpenRGB, DualSense, Philips Hue and Home Assistant. [Try it in your browser](https://corgan2222.github.io/vice-lights/).\n\n**Install:** give `ViceLights-0.9.35.zip` to your mod manager, or open `ViceLights.exe` and click Install. More in the [README](https://github.com/corgan2222/vice-lights#set-it-up).\n\n## New in 0.9.35\n\n- \"Cash\" in Home Assistant shows the money you carry. It was always 20000 ([#9](https://github.com/corgan2222/vice-lights/issues/9)).\n- The effect \"Money\" now comes when your wallet grows. It read the same wrong number and missed it.\n- ViceLights.exe finds Vodka Cont"
+      }
     }
   ]
 }

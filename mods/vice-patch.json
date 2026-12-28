@@ -206,6 +206,28 @@
       "changelog": {
         "en": "Vice Patch 1.2.0 works alongside a script extender: the pause menu, the screen filters and the other fixes stay working with it loaded.\n\n## What is new\n\nWith a script extender loaded, \"Mods\" and \"Exit game\" are asked from it, so each shows once, with its own label and icon, next to the rows other mods add. The row text follows the game's language. It is still one DLL in the `mods` folder.\n\n## What is fixed\n\n- With a script extender loaded, one row stayed stuck with the Settings label and opened Settings (#55, #56).\n- The screen filters stayed off when another mod had changed the same part of the game.\n- \"Exit game\" and the updater's \"Close game\" took 10 seconds on some launchers. They now cl"
       }
+    },
+    {
+      "version": "1.3.0",
+      "released": "2026-12-27",
+      "asset": {
+        "url": "https://github.com/HexAbyss/vice-patch/releases/download/v1.3.0/VicePatch.zip",
+        "sha256": "997d0fc47626b5e7f87afbbe6f3986a1f4fd5a1a5ccdefbf37638aeb3f4153d0",
+        "size": 502452
+      },
+      "builds": {
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "VicePatch.dll",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "Vice Patch 1.3.0 makes the controller vibrate on the mod's screens and fixes a case where the mod did not load.\r\n\r\n## What is new\r\n\r\n- The controller vibrates on the mod's screens: when you move, confirm and go back on the Mods page, on the Exit game question and on the update page. L1 and R1 have vibrations of their own, and there is an alert when an update shows up, finishes or fails.\r\n- On the update page, the d-pad and left stick pick the mod, and the right stick scrolls the description. On the keyboard, Page Up and Page Down scroll the description.\r\n\r\n## What is fixed\r\n\r\n- The mod could fail to load on the supported game, with \"game image not found\" in the log (#76). If it still happens"
+      }
     }
   ]
 }

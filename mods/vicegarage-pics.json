@@ -153,6 +153,29 @@
       "changelog": {
         "en": "Pictures of your own cars in the game's delivery app. Story mode only.\n\n- **Goes with ViceGarage 0.3.1**, which lets the game set up more than 8 stored cars at once. The older version took 8 for the limit and could stop making pictures.\n\n**Requires [VISE](https://github.com/letilav0/VISE/releases) 0.8.0 or later.** Game build 1.0.2.1 only.\n\n**Install:** close the game and copy `ViceGaragePics.asi` into VISE's `plugins` folder, over the old one.\n\nIt doesn't change your saves.\n"
       }
+    },
+    {
+      "version": "0.3.4",
+      "released": "2026-12-27",
+      "asset": {
+        "url": "https://github.com/vicegarage/ViceGaragePics/releases/download/v0.3.4/ViceGaragePics-0.3.4.zip",
+        "sha256": "850395881d1714d59a42993100a4664c0fa3ac74a0fbc303699093bf22f34583",
+        "size": 436871
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "ViceGaragePics.asi",
+          "to": "{exe}/plugins/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "**Pictures now work with Tequila's native PC renderer.** The mod turned itself off there, because the native version replaces two of the game's functions it uses. Now it accepts them. You need Tequila 0.7.2 or later for this: older versions don't load VISE in native mode.\n\n![The car delivery app in Tequila's native mode, with a picture of every car](https://raw.githubusercontent.com/vicegarage/ViceGaragePics/v0.3.4/images/native.jpg)\n\n**Fixed:**\n- One vehicle the mod didn't know could leave every car in the list without its picture. Now only that one has none. Thanks to Rune for the log.\n- When you opened the delivery app again with the phone still up, the mod could not find the list anew an"
+      }
     }
   ]
 }

@@ -139,6 +139,28 @@
       "changelog": {
         "en": "- Stash bag tiles now show each bag's real colors.\n- The camo, monogram, floral and leopard bags show their actual print.\n- Every bag now has a style name, such as Floral or Black & Gray.\n\n**To update from any 2.0 version:** Close the game and replace `StashBag.dll`. Keep `StashBag.ini`, which holds your saved choices. If you use Glove Compartment, update it to 2.1 too. Coming from 1.9.7 or older? Follow the steps under v2.0.\n"
       }
+    },
+    {
+      "version": "2.1.2",
+      "released": "2026-12-27",
+      "asset": {
+        "url": "https://github.com/sjackp/Too-Much-Baggage/releases/download/v2.1.2/Too-Much-Baggage-v2.1.2.zip",
+        "sha256": "c6d3c5b156aacd3034b9db4ce5be68d748fece372dd8af0b334e0f1938f29aa7",
+        "size": 176212
+      },
+      "builds": {},
+      "install": [
+        {
+          "from": "StashBag.dll",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [
+        "{mods}/StashBag.ini"
+      ],
+      "changelog": {
+        "en": "- Fixed the mod not starting on larp-more-better 0.9. The change in 2.1.1 didn't fix it.\n\n**To update from 2.0 or newer:** Close the game and replace `StashBag.dll`. Keep `StashBag.ini`, which holds your saved choices. If you use Glove Compartment, update it to 2.1.2 too. Coming from 1.9.7 or older? Follow the steps under v2.0.\n"
+      }
     }
   ]
 }

@@ -77,6 +77,29 @@
       "changelog": {
         "en": "## 1.0.5\r\n\r\n- The mod now asks the game how much space each kind of loot takes, instead of using its own fixed list. With mods that make your bags bigger, like Stash Bag Capacity, it should now fill them up properly. I haven't tested that together in the game, because I don't use such mods myself. Feedback is welcome ([#1](https://github.com/NaveeleaL/VItamins/issues/1)).\r\n- Loot I never measured, like Molly, Acid or Shrooms, now counts with its real size instead of a cautious guess.\r\n- Bags in trailers are now merged too, for example the ones you stored with my mod [Hitch Your Stash](https://github.com/NaveeleaL/VItamins/releases/tag/hitch-your-stash-v1.0.0). Stand within 12 m of the traile"
       }
+    },
+    {
+      "version": "1.1.0",
+      "released": "2026-12-27",
+      "asset": {
+        "url": "https://github.com/NaveeleaL/VItamins/releases/download/merge-da-bags-v1.1.0/Merge_Da_Bags_1.1.0.zip",
+        "sha256": "652b395921916a2e23097a9b2e93b188a194fd229b9523f04285d68682bb2a20",
+        "size": 40296
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "VISE/merge_da_bags.luau",
+          "to": "{exe}/scripts/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "## 1.1.0\n\n- Controller support: stand at the open trunk of your own car and press D-pad right. With my mod [Hitch Your Stash](https://github.com/NaveeleaL/VItamins/releases/tag/hitch-your-stash-v1.0.0) it also works at the back of a trailer. Everywhere else the button still belongs to the game.\n- A prompt at the trunk shows you the button, or Page Down on the keyboard. If you use [Pop the Trunk](https://github.com/NaveeleaL/VItamins/releases/tag/pop-the-trunk-v1.0.0), it moves below its line. The idea for the prompt comes from [Smart Trunk](https://github.com/jnsdias/smart-trunk) by jnsdias.\n- You can pick another button in the menu, or turn it off together with the prompt.\n- ViceHook: the c"
+      }
     }
   ]
 }

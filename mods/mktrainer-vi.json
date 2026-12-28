@@ -283,6 +283,31 @@
       "changelog": {
         "en": "## Highlights\n\n- **Chams (Experimental)** — In story mode, **World > ESP > Chams** highlights up to six people with or without boxes. **Partner & Enemies** is the default. Choose **Partner Only** to find Lucia in magenta or Jason in teal. Your filter is saved. Adjust the glow and brightness for visible areas and parts behind cover. Cover is approximate.\n- **Fitness & Stats** — Pick Jason or Lucia and preview Strength, Cardio and Focus on one page. Adjust each level or try a **Quick Preset**, then select **Apply Changes** twice. **Review Changes** is optional. Strength and Cardio tracking show earned points separately from bonuses.\n- **Search and controls** — Try `Lucia lock level` or `Jason "
       }
+    },
+    {
+      "version": "0.3.0",
+      "released": "2026-12-27",
+      "asset": {
+        "url": "https://github.com/mikakod/MKTrainerVI/releases/download/v0.3.0/MKTrainerV0.3.0.zip",
+        "sha256": "83ab6bb39475528f97057a065938c0387ccdc856bcfcbeaff65fcfd51cfefef5",
+        "size": 2805722
+      },
+      "builds": {
+        "darner": "untested",
+        "larpcity": "untested",
+        "victory": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "mktrainervi.dll",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "## Highlights\n\n- **Vehicle previews** — Highlight a model in **Spawn Vehicle** to see an original drawing in your menu colours. Each model keeps the same illustration. Bodywork, paint and parts can differ when you spawn it.\n- **Police search** — Type `police` or `cop` to see the full selection. You can also search by the base vehicle name when available.\n- **Local lists** — Vehicles and NPCs appear after a background scan. Props and buildings appear as you explore. **Find Song** adds tracks as you listen. Some entries show IDs or station numbers until a label is available.\n- **Menu choices** — Police vehicles and weapon presets have short descriptions. The workshop lists parts for your curre"
+      }
     }
   ]
 }

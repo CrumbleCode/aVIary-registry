@@ -181,6 +181,30 @@
       "changelog": {
         "en": "**No more big frame drops on VISE while shooting and driving fast.**\r\n\r\n- With VISE, every shot that hit somebody new, a car or a wall took 50 to 110 ms, and so did a fast vehicle, several times a second. The mod asked for a list of all people each time, and VISE needs that long for one. Now it asks the game itself who was hit\r\n- In my test on VISE (12 people shot, the same scene), the average went from 42 back to 76 FPS, the same as without the mod\r\n- Nothing changes with the original ViceHook, which never had this problem\r\n\r\nThe wounds, limbs and settings themselves are the same as in 1.4.2. Thanks to Feng-hua-A for the detailed report. Tested on one PC (RX 9070 XT) with LarpMoreBetter 0.8"
       }
+    },
+    {
+      "version": "1.5.0",
+      "released": "2026-12-27",
+      "asset": {
+        "url": "https://github.com/ChuangHoward902/gta6-enhanced-gore/releases/download/v1.5.0/EnhancedGore-1.5.0.zip",
+        "sha256": "83795737196b138f9f3fd29be3d1d2d3401cd60c4af2c0f609144bee4ffeec5c",
+        "size": 13194025
+      },
+      "builds": {
+        "larp-more-better": "untested",
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "mods/EnhancedGore.asi",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "**New: real intestines**\r\n\r\n- Open bellies are filled with intestines made for this mod, instead of pieces of the game's own flesh. There are several ways they lie, so not everybody looks the same\r\n- Some of them hang out. They swing while a person moves, and lie still on the clothes when somebody is down or dead\r\n- Sometimes the large bowel is torn through and its end hangs loose\r\n- A wound in the back shows small bowel only\r\n\r\n**New: wounds open bit by bit**\r\n\r\n- The first hit shows a little of what is inside, the next one more, the third all of it, whatever the gun. Every place that is hit shows a little of its own. The switch is \"Opens Bit by Bit\"\r\n- A stab with a blade leaves a small cu"
+      }
     }
   ]
 }

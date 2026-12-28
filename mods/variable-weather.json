@@ -201,6 +201,35 @@
       "changelog": {
         "en": "**Fixed:** a bug that stopped certain missions from keeping their own weather. Only some missions were affected.\n\n**Updating from 0.2.x:** replace `VarIableWeather.dll`. Your `.ini` and `.state` can stay.\n\nChecksums are in `SHA256SUMS.txt`. Source and licence (GPL-3.0-or-later) are in this repository.\n"
       }
+    },
+    {
+      "version": "0.2.4",
+      "released": "2026-12-27",
+      "asset": {
+        "url": "https://github.com/Adstar123/VarIable-Weather-Everywhere/releases/download/v0.2.4/VarIable-Weather-Everywhere-0.2.4.zip",
+        "sha256": "5fca8fd94b16922b60431e5159c690f5718aeb5d9b8d8fd2068873afe1677c36",
+        "size": 202868
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "VarIable-Weather-Everywhere/VarIableWeather.dll",
+          "to": "{mods}/"
+        },
+        {
+          "from": "VarIable-Weather-Everywhere/VarIableWeather.ini",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [
+        "{mods}/VarIableWeather.ini"
+      ],
+      "changelog": {
+        "en": "**Changed:** the development hotkeys now say what they did. PengVIn shows it on screen, Windows writes it to the log. Thanks to @hlriffel (#10).\n\nNothing else changed, so there is no need to update if you don't use the hotkeys.\n"
+      }
     }
   ]
 }

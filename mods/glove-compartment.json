@@ -139,6 +139,28 @@
       "changelog": {
         "en": "- Glove tiles now show each pair's real colors.\n- Removed the Hand Wraps type, because they looked scuffed. Outfits saved with hand wraps go back to their own gloves.\n\n**To update from any 2.0 version:** Close the game and replace `Gloves.dll`. Keep `Gloves.ini`, which holds your saved choices. If you use Too Much Baggage, update it to 2.1 too. Coming from 1.2.5 or older? Follow the steps under v2.0.\n"
       }
+    },
+    {
+      "version": "2.1.2",
+      "released": "2026-12-27",
+      "asset": {
+        "url": "https://github.com/sjackp/glove-compartment/releases/download/v2.1.2/Glove-Compartment-v2.1.2.zip",
+        "sha256": "8c6f3bcd3cc1204d726ea33302e5a9580af0a81a61bdc3983f5da299a95f0461",
+        "size": 194766
+      },
+      "builds": {},
+      "install": [
+        {
+          "from": "Gloves.dll",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [
+        "{mods}/Gloves.ini"
+      ],
+      "changelog": {
+        "en": "- Fixed the mod not starting on larp-more-better 0.9. The change in 2.1.1 didn't fix it.\n\n**To update from 2.0 or newer:** Close the game and replace `Gloves.dll`. Keep `Gloves.ini`, which holds your saved choices. If you use Too Much Baggage, update it to 2.1.2 too. Coming from 1.2.5 or older? Follow the steps under v2.0.\n"
+      }
     }
   ]
 }

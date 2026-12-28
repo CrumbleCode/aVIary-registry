@@ -153,6 +153,29 @@
       "changelog": {
         "en": "**Starts on LMB with its TLS optimization on, and a safer map.** With LMB's default `LARP_TLS_ELIDE=1`, 0.1.0 stopped at start with \"the game's code is not what was expected (5 of 57)\" and the Boats tab was missing ([#1](https://github.com/vicegarage/ViceGarageBoats/issues/1)). LMB rewrites a check of the game's thread-local data inside one of the functions the mod looks for. The mod now looks only at the code before such checks, in that function and the two others that have one. On the map, the Rub 'n' Tug Marine shops now change only what the game writes in answer about them. Before, a few bytes after such an answer could be changed too.\n\nTested on a copy of a story save. Under LMB 0.8.1 w"
       }
+    },
+    {
+      "version": "0.3.0",
+      "released": "2026-12-27",
+      "asset": {
+        "url": "https://github.com/vicegarage/ViceGarageBoats/releases/download/v0.3.0/ViceGarageBoats-0.3.0.zip",
+        "sha256": "70451ed92e0934d470a4aeef9a429d24a2e7bc148bc9dbed8483a771e31a3198",
+        "size": 9350720
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "ViceGarageBoats.asi",
+          "to": "{exe}/plugins/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "**No water near you? Your boat now comes by road.** Order it with Boat Hoes anywhere near a street, and a pickup in the Boat Hoes wrap brings it on its trailer. She stops at a clear spot close to you, unhitches the trailer with your boat on it and drives off. Near open water it still comes over the water, and it is $100 either way.\n\n![A pickup in the Boat Hoes wrap with a Squalo on its trailer, on a street in Port Gellhorn](https://raw.githubusercontent.com/vicegarage/ViceGarageBoats/v0.3.0/images/13-by-road.jpg)\n\nA pickup of your own with a tow hitch can take the trailer from there. 15 of the boats fit a trailer. For the others the app says that they are only delivered near water, and if th"
+      }
     }
   ]
 }

@@ -292,6 +292,32 @@
       "changelog": {
         "en": "## What's New in v1.8.0\n\n- **Cleaned Square App Icons, Cash App Bank Swap & Wallpapers (Credit: [JustBlan1984](https://github.com/JustBlan1984)):**\n  - Cleaned outer edges on **36 square app icons** so they sit flush inside the square selection ring with zero rounded-mask border artifacts.\n  - Added **2 new Cash App icons** (`real_apps_vi_cashapp_premium.dgtex` & `_small.dgtex`) turning the purple bank icon into Cash App.\n  - Updated all **8 app wallpapers** to align cleanly with the tighter Dynamic Island top status bar (pairs directly with Real iPhone v1.3.0).\n- **Synced Script Headers:** updated header comments, `VERSION` string, and `vise.mod.json` to `1.8.0`.\n\n### Install\n1. Close GTA V"
       }
+    },
+    {
+      "version": "1.8.1",
+      "released": "2026-12-28",
+      "asset": {
+        "url": "https://github.com/ZBGC/Real-Apps-VI/releases/download/v1.8.1/Real-Apps-VI-v1.8.1.zip",
+        "sha256": "732328a7e2b16f37ea2277022a94ad0d2fe26c934651039b8da3c7b2a2640744",
+        "size": 3571494
+      },
+      "builds": {},
+      "install": [
+        {
+          "from": "bin/scripts/**",
+          "to": "{exe}/scripts/"
+        },
+        {
+          "from": "bin/mods/**",
+          "to": "{exe}/mods/"
+        }
+      ],
+      "keep_on_update": [
+        "{exe}/scripts/lib/real_apps_vi_config.luau"
+      ],
+      "changelog": {
+        "en": "## What's new in 1.8.1\n\n- **The installer** tells you when LARP 0.9 cannot see VISE, and when the launcher is on drive G:, where car badges, signs and shoes cannot load.\n\n### Install\n1. Close the game.\n2. Extract the zip into a folder and double-click **Install.bat**.\n3. Press **Install** (or **Update** if an older version is there), then start the game.\n\nNeeds VISE 0.9.5 or newer.\n"
+      }
     }
   ]
 }

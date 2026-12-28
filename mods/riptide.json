@@ -523,6 +523,33 @@
       "changelog": {
         "en": "**Hulk Mode made new, two more finishers in flight, and one switch for all of Superhuman.**\n\n## Hulk Mode\nPlayer > Hulk Mode turns you into the monster from the story, without the hat, with moves custom made for him:\n- **X (X or left click):** heavy hits, a different one each time. Hold it to keep going. Out of reach he charges.\n- **A (Space):** the super jump, high and a long way forward. He lands hard enough to throw everything round him, and buildings stop him.\n- **Y (Y) and B (B):** two finishers. One whips somebody into the ground by the ankle, the other crushes their head.\n- **D-pad down (Z):** ground pound. In the air he slams straight down.\n- **D-pad right (T):** picks up the person "
       }
+    },
+    {
+      "version": "1.26.3",
+      "released": "2026-12-27",
+      "asset": {
+        "url": "https://github.com/Dev-gu/Riptide/releases/download/v1.26.3/Riptide-1.26.3-darner.zip",
+        "sha256": "d4c661a850d5ab258bd8265cdd762fb7a9228729ed5a4577553dc1dd4d0bbd5f",
+        "size": 22128359
+      },
+      "builds": {
+        "darner": "untested",
+        "larpcity": "untested"
+      },
+      "install": [
+        {
+          "from": "mods/Riptide.asi",
+          "to": "{mods}/"
+        },
+        {
+          "from": "mods/Riptide/**",
+          "to": "{mods}/Riptide/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "**Riptide supports Vodka Continued.**\n\n- **Its own download:** `Riptide-1.26.3-vodka-continued.zip`, with its own install guide.\n- **Install Update** (Settings > Advanced) gets that zip when you play on Vodka Continued.\n- **The two flying finishers** no longer end in an explosion. Hammered into the street (hold B), the person stays whole. When you pull somebody's arms off (hold Y), the fire and smoke are gone.\n\n## Installing on Vodka Continued\n1. In the launcher, go to **Mods > Folders** and press **Open folder**.\n2. Copy everything in the zip's `mods` folder there. `ViceHook.dll` and `Riptide.asi` must be side by side.\n3. Start the game and press **F4** (controller: **RB + d-pad left**).\n\nD"
+      }
     }
   ]
 }

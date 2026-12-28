@@ -115,6 +115,31 @@
       "changelog": {
         "en": "First release of Leonida Link, the mod that links GTA VI to [Leonida Tracker](https://trackleonida.pages.dev). When the game saves, your missions, items and map update by themselves.\n\n| Your system | Download |\n|---|---|\n| Windows | `leonida-link-vicehook-1.0.0.zip` (needs [ViceHook](https://github.com/0x000NULL/vicehook/releases/latest)) |\n| Linux with PengVIn | `leonida-link-pengvin-1.0.0.zip` (needs ABI 1.4 mods) |\n\nEach download holds the install steps and the full source code.\n\n**Good to know**\n- Leonida Link follows the saves: an item you pick up shows after the game's next save, automatic or manual.\n- The Windows and Linux builds pass automatic tests, with a stand-in for the PengVIn l"
       }
+    },
+    {
+      "version": "1.4.0",
+      "released": "2026-12-27",
+      "asset": {
+        "url": "https://github.com/KatanaCZ/leonida-link/releases/download/v1.4.0/leonida-link-vicehook-1.4.0.zip",
+        "sha256": "f124ec436b312428618757b3b0bfe11563319d47812e7ae603499e5157f3cdb7",
+        "size": 546924
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "LeonidaLink.asi",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [
+        "{mods}/leonida-link.ini"
+      ],
+      "changelog": {
+        "en": "A new menu, and you choose what you track, where it shows and how big it is.\n\n**New on Windows and Linux**\n- **A menu with four tabs**: `F8` opens Markers, Notifications, Display and General. It is the same on both systems, with the keyboard or a pad.\n- **Track only what you want**: choose each category for the pause menu map and for the minimap. **Details** goes further, item by item: stunt jumps without time trials, for example.\n- **Minimap**: set how many markers it shows, and how far from you they can be.\n- **Move and resize**: put the menu and the notifications in a corner or anywhere on the screen, from 70 to 130 %.\n- **Notifications**: choose how long they stay, and see an example at "
+      }
     }
   ]
 }

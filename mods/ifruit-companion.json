@@ -194,6 +194,28 @@
       "changelog": {
         "en": "Update the bundled Android app and relay to 0.7.0. Android keeps message chimes audible during call transitions on supported hosts. The new text entry and mod menu controls require PengVIn."
       }
+    },
+    {
+      "version": "0.8.0",
+      "released": "2026-12-27",
+      "asset": {
+        "url": "https://github.com/iggut/gta6-ifruit-companion/releases/download/v0.8.0/ifruit-companion-vodka-vise.zip",
+        "sha256": "3b5d1f3f2361c4d83a54ad8a390011514618888068ecaf825d7b61ec8e214053",
+        "size": 5269691
+      },
+      "builds": {
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "plugins/ifruit-companion.asi",
+          "to": "{exe}/plugins/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "## Android lock screen calls, messages and driving directions\n\n> [!WARNING]\n> **Stock Vodka on Radeon with Proton** — Opening the in-game phone just as the HUD appears can trigger GPU device loss (0x887A0005) and close the game. On an RX 7900 XTX running Vodka 0.9.0 with VISE, this happened both with and without iFruit Companion, even with frame generation off. The cause remains unresolved. As a precaution, save your progress and let gameplay settle before opening the phone.\n\n- See incoming game calls on your locked phone, with the contact picture and ringtone from your own game installation when available. Answer, decline or silence the call from Android.\n- Receive WhatUp messages and drivi"
+      }
     }
   ]
 }

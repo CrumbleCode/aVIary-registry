@@ -112,6 +112,26 @@
       "changelog": {
         "en": "**Fixed**\n- When Jason and Lucia are both in the room, both of them now wake up rested. Before, only the one you were playing did.\n- Picking a wake-up time in the current hour made you sleep for almost a whole day.\n- A night’s sleep could fail to count if the clock had been set back since the last one.\n\n**To update:** Close the game and replace `Motels.dll`. Keep `Motels.ini`, which holds your settings.\n\n**Tested on:** Vodka 0.9.0 and larp-more-better 0.8.1.\n"
       }
+    },
+    {
+      "version": "0.8.2",
+      "released": "2026-12-27",
+      "asset": {
+        "url": "https://github.com/sjackp/leonida-motels/releases/download/v0.8.2/Leonida-Motels-v0.8.2.zip",
+        "sha256": "1c804051d698f39f215e90ea064f7b9626779b1d92ee109a8f033eba73f5d924",
+        "size": 186041
+      },
+      "builds": {},
+      "install": [
+        {
+          "from": "Motels.dll",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "**Fixed**\n- Fixed the mod not starting on larp-more-better 0.9.\n\n**To update:** Close the game and replace `Motels.dll`. Keep `Motels.ini`, which holds your settings.\n"
+      }
     }
   ]
 }

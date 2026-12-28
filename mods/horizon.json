@@ -87,6 +87,26 @@
       "changelog": {
         "en": "GTA VI (1.0.2.1) vehicle tuning menu. See the [README](https://github.com/RoCk3T-L/horizon#readme) for install steps, controls and building.\n\n**In this release**\n- Ride height, final drive and tyre width now show in real units (cm, ratio, mm)\n- Added traction bias, low-speed traction loss, suspension travel, centre of mass, wheel mass, ABS bias, shift delay and inertia rows\n- The full menu only shows with a loaded, tunable car; otherwise a short hint is shown\n- Sections regrouped under General; added Tire grip and Transmission groups; removed the Wheels section and the gear chart\n- Ride height split into front and rear rows, with 0 cm centred on the bar; old merged-slot height items migrate "
       }
+    },
+    {
+      "version": "1.0.3",
+      "released": "2026-12-27",
+      "asset": {
+        "url": "https://github.com/RoCk3T-L/horizon/releases/download/v1.0.3/Horizon.asi",
+        "sha256": "c50478f2fe0581af65677b6cc4785f29da64dbfe032666e8e9e657c314d81060",
+        "size": 6666240
+      },
+      "builds": {},
+      "install": [
+        {
+          "from": "Horizon.asi",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "GTA VI (1.0.2.1) vehicle tuning menu. See the [README](https://github.com/RoCk3T-L/horizon#readme) for install steps, controls and building.\n\n**In this release**\n- Added per-model named presets: save, load, overwrite, rename and delete tunes from the menu\n- Restored the transmission gear chart (RPM vs MPH) and fixed tyre radius reads through the wheel runtime component\n- Chart speed axis stops at 120% of the current Top speed; each gear line ends at its upshift RPM\n- Added a Shift Points group with per-gear upshift RPM rows (saved with tunes and presets)\n- Gear ratios now stay in descending order when adjusted; extra gear rows are hidden for the car's actual gear count\n- Gear chart lines are"
+      }
     }
   ]
 }

@@ -152,6 +152,30 @@
       "changelog": {
         "en": "A small fix release for v0.6.0, checked with the new **VISE v1.0.1**.\n\n### Fixed\n- **The 2D phone no longer pops up in bed:** Your character holds a phone in bed, and the 2D phone came up by itself. Now it stays hidden until you open the phone.\n- **Ready for VISE v1.0.1:** That version can report the phone as closed while it is still out, which could have made the 2D phone vanish in vehicles again. Phone2D now double-checks with the game first.\n\n### Good to know\n- The game ignores the phone key for about 1.5 seconds after you close the phone. It does that without Phone2D as well.\n- Tested on LarpMoreBetter 0.8.1 with VISE v1.0.1, on foot and in a parked car. Bikes, boats and VODKA have not b"
       }
+    },
+    {
+      "version": "0.6.4",
+      "released": "2026-12-27",
+      "asset": {
+        "url": "https://github.com/lanadelslayo/2DPhone/releases/download/v0.6.4/Phone2D.asi",
+        "sha256": "8d9c32f731bf3df46642c9051abe7ff19cce8eae2f1e4adfafe31462d1d17d7b",
+        "size": 433152
+      },
+      "builds": {
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "Phone2D.asi",
+          "to": "{exe}/plugins/"
+        }
+      ],
+      "keep_on_update": [
+        "{exe}/plugins/Phone2D.ini"
+      ],
+      "changelog": {
+        "en": "VISE phone apps now show on the 2D phone, and the phone hides while the game is paused.\n\n### New\n- **VISE phone apps on the 2D phone:** apps with a screen of their own (the VISE Apps folder, Shrike, 911, Discord RPC) now show there, in the right colours. Before, the 2D phone stayed on the home screen.\n- **Hidden while paused:** the 2D phone goes while the pause menu is up and comes straight back afterwards.\n\n### Fixed\n- Very low frame rates should no longer bring up old pictures.\n\n### Good to know\n- After leaving an app like Shrike or Discord RPC, the home screen can take about 1.5 to 3 seconds to come back. Those apps don't say when they close, so Phone2D waits to be sure.\n- With VISE Apps "
+      }
     }
   ]
 }

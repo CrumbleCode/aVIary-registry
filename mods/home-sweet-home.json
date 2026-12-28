@@ -122,6 +122,37 @@
       "changelog": {
         "en": "# Home Sweet Home 0.3.0\n\nGet your Key Lento house back after the fire. The house restores itself when you load your save.\n\nWorks with GTA VI Xbox **1.0.2.1** on Windows. No ViceHook or VISE needed.\n\n**Enable only one of Home Sweet Home and Brian’s Marina at a time.**\n\n## Install\n\n1. In Vodka, turn on **Native mods** and click **Open folder** next to **Mods folder**. Close the game if it’s running.\n2. If you’re updating, move the old `HomeSweetHome.asi` out of the mods folder.\n3. Unzip the download. Copy `HomeSweetHome.dll`, `HomeSweetHome.ini` and `HomeSweetHome.early.ini` into the mods folder. Keep your old settings files if you changed them.\n4. Start the game and visit Key Lento after the "
       }
+    },
+    {
+      "version": "0.4.2",
+      "released": "2026-12-27",
+      "asset": {
+        "url": "https://github.com/sjackp/Home-Sweet-Home/releases/download/v0.4.2/HomeSweetHome-v0.4.2.zip",
+        "sha256": "c331a1f6c586aced4d3a1de6842bc4e0282599ca393d099de43209a362c35127",
+        "size": 254664
+      },
+      "builds": {},
+      "install": [
+        {
+          "from": "HomeSweetHome.dll",
+          "to": "{mods}/"
+        },
+        {
+          "from": "HomeSweetHome.ini",
+          "to": "{mods}/"
+        },
+        {
+          "from": "HomeSweetHome.early.ini",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [
+        "{mods}/HomeSweetHome.ini",
+        "{mods}/HomeSweetHome.early.ini"
+      ],
+      "changelog": {
+        "en": "- Fixed the mod not starting on larp-more-better 0.9.\n- To update from 0.4.1, close the game and replace `HomeSweetHome.dll`.\n"
+      }
     }
   ]
 }

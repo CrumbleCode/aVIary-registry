@@ -395,6 +395,50 @@
       "changelog": {
         "en": "### Fixed\n\n- **\"Your money can't be read\", and nothing could be bought.** Vice Living checks the game's money code before it touches it. When another mod had hooked that code, the check took it for a different version of the game and refused every purchase, with a number like `02EB6CA0` in the message. It now works together with such a mod. If the code really is changed, the message shows what was found there, which helps in a bug report. (#27, #28)\n\n### Also\n\n- Tested with VISE 1.1.0.\n- The installer's note about larp-more-better 0.9 is up to date: VISE 1.0.1 can't show phone apps there, and VISE 1.1.0 says it can.\n\n### Install or update\n\nDownload **ViceLiving.zip**, unzip it and run **Inst"
       }
+    },
+    {
+      "version": "1.24",
+      "released": "2026-12-27",
+      "asset": {
+        "url": "https://github.com/pictoe/vice-living/releases/download/v1.24/ViceLiving.zip",
+        "sha256": "3adbb45bbd46f10f016ae309955c6763ebd944a56994c6079d246d842b10f7c0",
+        "size": 330793811
+      },
+      "builds": {
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "mods/ViceLiving.asi",
+          "to": "{mods}/"
+        },
+        {
+          "from": "mods/ViceLiving/**",
+          "to": "{mods}/ViceLiving/",
+          "web": true
+        },
+        {
+          "from": "mods/ViceLiving/phone/ViceLivingPhone.exe",
+          "to": "{mods}/ViceLiving/phone/",
+          "program": true
+        },
+        {
+          "from": "plugins/ViceLivingLink.asi",
+          "to": "{exe}/plugins/"
+        },
+        {
+          "from": "scripts/vice_living_phone.luau",
+          "to": "{exe}/scripts/"
+        },
+        {
+          "from": "scripts/vl_map_homes.png",
+          "to": "{exe}/scripts/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "Two new apps on the phone. **Career** turns everything the mod has into a story, from a bag and $500 to the whole city. **Underworld** makes money the other way, with the gang hideouts, gangs and street cars the game already has.\n\n### New: Career\n\n- **Eight chapters.** A motel room, a wreck to fix, a first home, a first business, and then somebody who wants what you have. Three or four goals each, and they are things you do in the other apps anyway. Every chapter pays, from $1,500 to $150,000, and any goal can be skipped.\n- **Start with what you have, or from nothing.** From nothing means $500 and your clothes. Your money is put aside, and what you own rests: no income, no bills, no loan pay"
+      }
     }
   ]
 }

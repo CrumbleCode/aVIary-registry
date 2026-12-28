@@ -223,6 +223,45 @@
       "changelog": {
         "en": "**New: a new look for the menu, and a small REPLAY MODE frame.** All my mods now share this shape, and each mod keeps its own colors. The keys and the pages are the same as before.\n\n![The new menu](https://raw.githubusercontent.com/bwcon/vice-mission-replay/v1.8.0/docs/media/mission-list.jpg)\n\n- **The REPLAY MODE frame** is now small, at the top right. On a loading screen, it is in the black bar above the picture. When you hold a gun, it moves a little to the left, so that it does not cover the ammo.\n- **Messages stand below the frame.** The cards of my other mods do too.\n- **New setting Transparency:** 0, 25, 50, 75 or 100%, and 75% at the start. At 100% only the text stays. The text never "
       }
+    },
+    {
+      "version": "1.8.1",
+      "released": "2026-12-28",
+      "asset": {
+        "url": "https://github.com/bwcon/vice-mission-replay/releases/download/v1.8.1/MissionReplay-1.8.1.zip",
+        "sha256": "763fc28dcba6334de0ecd2ad575e8c9eb686c9c63d7c38d890f911f6ef1ba9b9",
+        "size": 681855
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "MissionReplay.asi",
+          "to": "{mods}/"
+        },
+        {
+          "from": "MissionReplay/*.txt",
+          "to": "{mods}/MissionReplay/"
+        },
+        {
+          "from": "MissionReplay/*.md",
+          "to": "{mods}/MissionReplay/"
+        },
+        {
+          "from": "MissionReplay/LICENSE",
+          "to": "{mods}/MissionReplay/"
+        },
+        {
+          "from": "MissionReplay/ui/**",
+          "to": "{mods}/MissionReplay/ui/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "**Fixes: \"Get lists.cmd\" and the REPLAY MODE frame.** If you saw \"The mission data is missing\" after you ran `Get lists.cmd`, try this version.\n\n- **Get lists.cmd works with accents.** It stopped with \"vicerpf could not read the start places\" when the path of the Windows temp folder had an accent or a special letter, for example from your user name.\n- **Get lists.cmd works with newer versions of vicerpf.** With your own newer copy (for example 0.9.9 or 0.16.0), 112 missions had no start rules. The version that the script downloads did not have this problem.\n- **Native mode of Tequila:** the mod now knows the game file of that mode. Before, it did not start scenes inside a mission there. Not "
+      }
     }
   ]
 }

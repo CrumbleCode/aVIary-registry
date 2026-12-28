@@ -62,6 +62,29 @@
       "changelog": {
         "en": "First release.\n\n- Raises the $20,000 pocket cash limit to any amount up to $1,000,000\n- The cash survives a restart; lowering the limit or switching off pays the surplus into BuckMe\n- For game build 1.0.2.1, with ViceHook 0.27.0+ and Kerosene 0.13.5+\n\nOffline story mode only. Make a copy of your save first, and read \"Remove\" in the README before deleting the file."
       }
+    },
+    {
+      "version": "1.1",
+      "released": "2026-12-28",
+      "asset": {
+        "url": "https://github.com/huarata/BiggerWallet/releases/download/v1.1/BiggerWallet.asi",
+        "sha256": "2e4eb67b7ae35e5c5102fdcd0685a7c45305712d239c8156140e0c0df29b2795",
+        "size": 180736
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "BiggerWallet.asi",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "- **The mod says why when you can't find its settings.** About 20 seconds after you are in the game it tells you, on the screen and in `ViceHook.log`: the Kerosene menu isn't loaded, or Kerosene is there but doesn't show the mod (switched off, or `BiggerWallet.asi` is in the folder twice). The second one comes only once ever, so it doesn't bother you if you switched the mod off on purpose. When everything is fine, it says nothing.\r\n- README: new section \"The page isn't there?\".\r\n- The limit and the banking work as before. Your settings are kept.\r\n\r\n\r\nOffline story mode only. Make a copy of your save first, and read \"Remove\" in the README before deleting the file.\r\n\r\n**Update:** close the gam"
+      }
     }
   ]
 }

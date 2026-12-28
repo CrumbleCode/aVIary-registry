@@ -120,6 +120,33 @@
       "changelog": {
         "en": "**The mod now speaks 13 languages** and follows the language your game is set to: English, French, German, Italian, Spanish, Mexican Spanish, Brazilian Portuguese, Polish, Russian, Korean, Japanese, and Traditional and Simplified Chinese.\n\n- District and shop names come from the game, in your language.\n- The rig name keyboard has the letters of each language.\n- The whole project is now in English, ready for contributions.\n\n**Install:** close the game and extract the ZIP into your VISE folder. The step by step is on the [mod's page](https://github.com/pdkomito/bitvice-gta6#install).\n\n**Coming from 0.4.1?** The files changed names, and the two versions must not run together. First delete `plug"
       }
+    },
+    {
+      "version": "0.5.1",
+      "released": "2026-12-27",
+      "asset": {
+        "url": "https://github.com/pdkomito/bitvice-gta6/releases/download/v0.5.1/BitVice-0.5.1.zip",
+        "sha256": "a03dbcd5deb7891a5f94a4598b47b42be7d2dd17ae86095f2b277252adc9be46",
+        "size": 4770163
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "plugins/bitvice.asi",
+          "to": "{exe}/plugins/"
+        },
+        {
+          "from": "mods/stream/addon/**",
+          "to": "{exe}/mods/stream/addon/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "**Choose what each rig mines.** Bitcoin, Dogecoin, Litecoin or Ethereum Classic, one per rig, on the phone or at the rig. The list shows what each would make in a day.\n\n- The difficulty of each coin changes every game day, so the best one to mine changes too. Changing coins loses the block in progress.\n- Graphics card prices follow the market, up to 20% up or down: new, used and repairs.\n\n**Fixed**\n\n- Putting the phone away and taking it out again right after no longer leaves the app dead.\n- If something knocks the phone out of your hand with the app open, the app goes back to the phone.\n- In a shop, changing tabs with E no longer opens the shop's own shelf underneath.\n- Closing a menu with "
+      }
     }
   ]
 }

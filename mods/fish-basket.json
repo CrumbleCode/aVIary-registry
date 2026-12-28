@@ -255,6 +255,37 @@
       "changelog": {
         "en": "You choose how you dive: with or without the rope on your harpoon.\r\n\r\nWhat's new\r\n- Each time you put on the diving gear, two buttons ask: Cross / A (keyboard Y) = with rope, Circle / B (N) = without. Without the rope you swim to the fish and take it yourself. The spear comes back with it.\r\n- Focus mode (L3 + R3) also marks the fish your spear is stuck in, with name and distance. Spears that missed now show up to 150 m away.\r\n- Fixed: a hit in the middle of a school was sometimes taken for a miss, so there was no rope.\r\n- Fixed: buttons and marks stayed on the screen in the pause menu.\r\n\r\nInstall or update: close the game, unpack the zip and run Install-Patasnijak.cmd → 1. Your basket and yo"
       }
+    },
+    {
+      "version": "1.7.1",
+      "released": "2026-12-27",
+      "asset": {
+        "url": "https://github.com/Patasnijak/fish-basket/releases/download/v1.7.1/FishBasket-1.7.1.zip",
+        "sha256": "4c326b6283e100ceefd95631d4c89ee72ca7e0ef05fe2423b87d4f7c0749b538",
+        "size": 1410631
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "FishBasket/Patasnijak_FishBasket.luau",
+          "to": "{exe}/scripts/"
+        },
+        {
+          "from": "FishBasket/Patasnijak_FishBasket_*.png",
+          "to": "{exe}/scripts/"
+        },
+        {
+          "from": "FishBasket/plugins/Patasnijak_FishScale.asi",
+          "to": "{exe}/plugins/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "A small update for everyone who hunts with the harpoon.\r\n\r\n- Fixed: in a crowded reef the mod could miss the fish you had just hit (no rope, no button, and the spear counted as lost).\r\n- Fixed: when a big fish took two spears, you got only one of them back.\r\n- Fixed: thin fish like the moray could weigh too little.\r\n- Real photos of all 49 fish in the picture of your basket and cooler.\r\n\r\nGood to know: big fish like the swordfish, the sailfish and the goliath grouper take two spears.\r\n\r\nInstall or update: close the game, unpack the zip and run Install-Patasnijak.cmd → 1. Your basket and your own spots are kept.\r\nInstalling by hand? There is a new file: copy Patasnijak_FishBasket_parts.luau a"
+      }
     }
   ]
 }

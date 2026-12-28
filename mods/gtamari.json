@@ -67,6 +67,33 @@
       "changelog": {
         "en": "Download **gtamari-0.1.1.zip** and drop it on ViceHook's `install.bat`. The [README](https://github.com/StackOwOFlow/GTAmari#readme) has the steps.\n\n\n- One zip with everything in it, the plugin too: drop it on ViceHook's `install.bat`.\n- Buildings the ball took stay gone when you look back from far away or return later.\n- People who sit, lean or stand in a scene come along with the ball.\n- A new copy the game puts where the ball took an object is hidden for the round.\n- Faster: the walk costs about a third of what it did, and the ball no longer stops while a building is copied. The plugin and…"
       }
+    },
+    {
+      "version": "0.1.2",
+      "released": "2026-12-28",
+      "asset": {
+        "url": "https://github.com/StackOwOFlow/GTAmari/releases/download/v0.1.2/gtamari-0.1.2.zip",
+        "sha256": "6dc179eaa8730fe7ec045f845b3602c6479fa4c3c6f416bc3d245168b431a3e3",
+        "size": 7346693
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "scripts/gtamari/**",
+          "to": "{mods}/scripts/gtamari/"
+        },
+        {
+          "from": "asi/GTAmariMap.asi",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "Download **gtamari-0.1.2.zip** and drop it on ViceHook's `install.bat`. The [README](https://github.com/StackOwOFlow/GTAmari#readme) has the steps.\n\n\n- Works with ViceHook 0.31.0 and newer too. It refused to start there: \"a buffer isn't where it was expected\".\n- When the mod's folder is in the wrong place, `ViceHook.log` says so, and so does the game when you press Page Down.\n\n"
+      }
     }
   ]
 }

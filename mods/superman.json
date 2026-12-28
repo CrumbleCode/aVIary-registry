@@ -269,6 +269,35 @@
       "changelog": {
         "en": "## Changed\r\n- The download comes with the newest VISE (1.1.0), and INSTALL.cmd updates an older one. Some virus scanners warn about VISE's own files. The one in the download is the official one from its GitHub page, unchanged.\r\n- There is a second download without VISE, for those who already have it or want to get it themselves.\r\n- The files of 1.2.11 were replaced on 27 December 2026. The mod itself is the same, only VISE is different.\r\n\r\n# From v1.2.10\r\n\r\n## Fixed\r\n- A second target mark could sit beside him over open water, with nothing there to aim at. It was on the unseen boat the mod uses to make his water trail. The lock-on and the punches no longer pick that boat either.\r\n\r\n# From v1"
       }
+    },
+    {
+      "version": "1.2.13",
+      "released": "2026-12-27",
+      "asset": {
+        "url": "https://github.com/iDannyMZ/SuperGTA/releases/download/v1.2.13/SuperGTA-v1.2.13-by-DannyMZ.zip",
+        "sha256": "efa94a2f1e711fe30e1530a24b6d4e95fb434c2dca39065e150bbb0b4eaf3048",
+        "size": 31143755
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "packages/**",
+          "to": "{exe}/packages/"
+        },
+        {
+          "from": "mods/**",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [
+        "{mods}/superman_settings.ini"
+      ],
+      "changelog": {
+        "en": "Thank you to the supporters on Ko-fi: **Willy Tha Pooh**, **tongtong525**\r\n\r\n## New\r\n- \"No knockback\" (Health and abilities, on by default): punches and bullets no longer push him back, make him stagger or leave blood on him. Super HP still counts every hit. Some blood spray from bullets can still show around him.\r\n- \"Camera lock\" (Flight): Manual tilts his body with the view as before, Automatic keeps him upright in the air.\r\n- \"Sonic boom\" (Flight, on by default): a ring of mist ahead of him and a boom at every speed stage.\r\n- \"Speed stages\" (Flight): reach 1200 mph with 3, 4 or 5 presses of the Fast key.\r\n- \"Blast force: cars\": how far the Blast laser throws cars. It is now half as strong"
+      }
     }
   ]
 }

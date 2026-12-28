@@ -342,6 +342,34 @@
       "changelog": {
         "en": "## Homestead 0.5.1\n\n**Three fixes for your homes.**\n\n### Fixed\n\n- Peacock Bay Houseboat was missing from its dock late in the story. It's there in every save now, whether you own it or want to look at it first.\n- The gang that holds Watson Lake House in the game shot at you after you bought it. Once you own the home they're gone, and so are their cars. Its page says before you buy that it's a robbery location.\n- Homes you own no longer show what the story or a robbery leaves behind: broken glass and knocked-over furniture at Vespucci Mansion, boarded windows and rubble at Hamlet Cottage, party trash at Salton House and closed shutters at Watson Lake House. During a mission there, everything "
       }
+    },
+    {
+      "version": "0.5.2",
+      "released": "2026-12-27",
+      "asset": {
+        "url": "https://git.gtahub.st/seven/homestead/releases/download/v0.5.2/Homestead-0.5.2.zip",
+        "sha256": "dd02fbd2f71bf04c69a00598bd0e465e2a0c392ac47ccf6002489c5890031ed5",
+        "size": 97367533
+      },
+      "builds": {
+        "larpcity": "untested",
+        "victory": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "homestead.dll",
+          "to": "{mods}/"
+        },
+        {
+          "from": "Homestead/**",
+          "to": "{mods}/Homestead/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "## Homestead 0.5.2\n\n**Many additional sofas and seats, five TV channels, and fixes for your homes and cars.**\n\n### New\n\n- **Many additional sofas and seats added.** You can sit on more of the sofas in **Add furniture**, corner and round ones included, and lie down on more of them. Stools, benches, garden benches, sun loungers and daybeds were added too, and on a flat lounger you lie down at once. You can also sleep in three more beds.\n- **TV channels.** While a TV at home is on, press Left and Right to change the channel: **Weazel**, **Megamundo** (in Spanish), **News**, **Shopping** and **Music**. Programs follow one another with commercials between them, so a TV no longer stops after one c"
+      }
     }
   ]
 }

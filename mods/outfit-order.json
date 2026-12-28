@@ -51,6 +51,26 @@
       "changelog": {
         "en": "First public release.\n\nYour trunk outfits stay where you put them: the outfit you wear no longer jumps to the front of the item wheel.\n\n**Needs:** GTA VI 1.0.2.1 with VODKA, and VISE.\n\n**Install:** with the game closed, copy the zip's `plugins` folder next to `vodka.exe`. There is nothing to set.\n"
       }
+    },
+    {
+      "version": "0.3.0",
+      "released": "2026-12-27",
+      "asset": {
+        "url": "https://github.com/JGtm/OutfitOrder/releases/download/v0.3.0/Outfit-Order-0.3.0.zip",
+        "sha256": "825bc8bcb34cfc95e9c8177652e3b1672f2cb87af9a7eabd37ff7637cb33e117",
+        "size": 179186
+      },
+      "builds": {},
+      "install": [
+        {
+          "from": "plugins/outfit_order.asi",
+          "to": "{exe}/plugins/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "Sorting, in the item wheel and in the wardrobe.\n\n**New since 0.1.0**\n- **Sort the trunk outfits in the wheel:** click the right stick, or press T, to go from the order of the trunk to alphabetical, date added or last worn. The button and the current order show on screen.\n- **Jason and Lucia each have their own order**, and it is kept from one session to the next.\n- **The \"Saved Outfits\" page of the wardrobe is in alphabetical order.** `wardrobe=0` in `plugins\\OutfitOrder.ini` brings the game's order back.\n- As before, the outfit you wear no longer jumps to the front of the wheel.\n\n**Works with** (neither is needed)\n- [Extended Trunk Outfits](https://github.com/Vausito/extended-trunk-outfits)"
+      }
     }
   ]
 }

@@ -190,6 +190,26 @@
       "changelog": {
         "en": "**Fixes**\n\n- Fixed Marina not loading when VISE or another mod starts before it.\n- Fixed the phone app and boat shop missing when Marina starts later than usual.\n\n**Updating**\n\n- Close the game and replace both `BriansMarina.dll` and the `BriansMarina` folder. Your boats stay.\n"
       }
+    },
+    {
+      "version": "2.0.2",
+      "released": "2026-12-27",
+      "asset": {
+        "url": "https://github.com/sjackp/brians-boatworks-marina/releases/download/v2.0.2/Brians-Boatworks-and-Marina-v2.0.2.zip",
+        "sha256": "07ab7565e98d3f55d73e631dd198599e52b8b71a5f4a05889069cb65b6b7a327",
+        "size": 940739
+      },
+      "builds": {},
+      "install": [
+        {
+          "from": "mods/**",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "**Fixes**\n\n- Fixed Marina not starting on larp-more-better 0.9.\n- The Inspect and Pay prompts now stay up when a small boat rocks on the waves.\n- If a delivery can't be confirmed, the boat stays in your list and you can't be charged for it twice.\n- Returning a boat to storage now waits until the game has let go of it. This should stop a crash.\n- Boat gear is checked again at the end of a delivery and put back if it's missing.\n\n**Good to know**\n\n- If you're at the helm by the hoist and don't see Inspect, press right on the D-pad or the right arrow key once.\n\n**Updating**\n\n- Close the game and replace both `BriansMarina.dll` and the `BriansMarina` folder. Your boats stay.\n"
+      }
     }
   ]
 }

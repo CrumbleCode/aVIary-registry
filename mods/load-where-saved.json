@@ -142,6 +142,34 @@
       "changelog": {
         "en": "## Changes since 1.2.0\n\n### Vehicles\n- Fixed: you could load next to your vehicle instead of in it. This covers cars, motorcycles, watercraft, helicopters and planes.\n- Fixed: a driver could be saved as a passenger. Older saves with this mistake load with you at the wheel.\n- After a load the mod checks that you are in your seat and tries again if you are not.\n- Aircraft saved in flight get their height and speed back with each of these tries.\n- Watercraft that drift a little are no longer moved back over and over.\n\n### Log\n- `vise.log` shows which seat you were put in and whether it worked.\n\n**Updating from 1.2.0:** close the game and replace `plugins\\load-where-saved.asi`. Your ini and save"
       }
+    },
+    {
+      "version": "1.3.0",
+      "released": "2026-12-27",
+      "asset": {
+        "url": "https://github.com/utachiwana/gta6-load-where-saved/releases/download/v1.3.0/load-where-saved-v1.3.0.zip",
+        "sha256": "2233adcda60ad0dc686908d2ccd8afe04e9f728365937f2153238e5727e6c5fa",
+        "size": 118740
+      },
+      "builds": {
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "plugins/load-where-saved.asi",
+          "to": "{exe}/plugins/"
+        },
+        {
+          "from": "plugins/load-where-saved.ini",
+          "to": "{exe}/plugins/"
+        }
+      ],
+      "keep_on_update": [
+        "{exe}/plugins/load-where-saved.ini"
+      ],
+      "changelog": {
+        "en": "## Changes since 1.2.1\n\n### Partner\n- The other main character goes along with you again if they did when you saved, next to you or in their seat of the same vehicle.\n- If they were driving, they are back at the wheel. A passenger whose driver is not back takes the wheel.\n- Their health, armour, boosts and clothes are kept.\n\n### Details\n- The convertible roof, the lights and open doors of the vehicle you saved in or next to.\n- The rounds loaded in the weapon in your hands.\n- The direction of the camera.\n\n### After a load\n- The screen stays black until everything is in its place, 10 seconds at most.\n\n### Fixed\n- Manual saves made with a PlayStation controller could load without anything the m"
+      }
     }
   ]
 }

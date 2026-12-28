@@ -160,6 +160,38 @@
       "changelog": {
         "en": "## ⚠️ Read this first\r\n\r\n**This version has not been tested in the game yet.** All five switches have only been checked outside the game. 0.5.0 is the last version that was tried in the game.\r\n\r\nThe mod is fresh and experimental, and it needs testing.\r\n\r\n- **Ideally, only play it on a save with 100% completion.** It switches the missions off, so you can't progress the story with it.\r\n- **Use a copy of your save, never your only one.** Drug items can disappear from a save for good.\r\n- **Something unsuitable can still slip through.** Play it yourself before you hand over the controller.\r\n\r\n## New: no scenes at home\r\n\r\nJason and Lucia's scenes together at home should no longer start. Their othe"
       }
+    },
+    {
+      "version": "0.10.0",
+      "released": "2026-12-27",
+      "asset": {
+        "url": "https://git.gtahub.st/AllTooSloppy/child-friendly-mod/releases/download/v0.10.0/ChildFriendlyMod-0.10.0.zip",
+        "sha256": "384e874beb029e528b457bc57f162f9b4a34c83a148e3a88e09b22b8fcc186d1",
+        "size": 114299
+      },
+      "builds": {
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "plugins/ChildFriendly.asi",
+          "to": "{exe}/plugins/"
+        },
+        {
+          "from": "plugins/ChildFriendly.ini",
+          "to": "{exe}/plugins/"
+        },
+        {
+          "from": "scripts/child_friendly.luau",
+          "to": "{exe}/scripts/"
+        }
+      ],
+      "keep_on_update": [
+        "{exe}/plugins/ChildFriendly.ini"
+      ],
+      "changelog": {
+        "en": "## ⚠️ Read this first\r\n\r\n**This version is only partly tested in the game.** What was tested and what wasn't is listed below.\r\n\r\nThe mod is fresh and experimental, and it needs testing.\r\n\r\n- **Ideally, only play it on a save with 100% completion.** It switches the missions off, so you can't progress the story with it.\r\n- **Use a copy of your save, never your only one.** Drug items can disappear from a save for good.\r\n- **Something unsuitable can still slip through.** Play it yourself before you hand over the controller.\r\n\r\n## New: clean billboards\r\n\r\nBillboards with ads that are not for kids show one of the game's own clean ads instead, mixed anew at every start. About 330 ads are swapped fo"
+      }
     }
   ]
 }

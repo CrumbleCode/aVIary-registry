@@ -82,6 +82,29 @@
       "changelog": {
         "en": "Work as a rideshare driver in GTA VI 1.0.2.1 story mode, with cars or motorcycles.\r\n\r\n**Requires [VISE](https://github.com/letilav0/VISE/releases).** Tested in game on Vodka Continued with VISE 1.0.1. Other ports and newer VISE versions are untested.\r\n\r\n**Install:** download `rydeme-driver-1.0.0.zip` below and extract it into your port's folder, the one with the `.exe` and the `scripts` folder.\r\n\r\n---\r\n\r\n**Precisa do VISE.** Baixe o `rydeme-driver-1.0.0.zip` abaixo e extraia na pasta do port, a que tem o `.exe` e a pasta `scripts`. Guia completo no LEIA-ME.md."
       }
+    },
+    {
+      "version": "1.2.0",
+      "released": "2026-12-27",
+      "asset": {
+        "url": "https://github.com/kekelxd/rydeme-driver/releases/download/v1.2.0/rydeme-driver-1.2.0.zip",
+        "sha256": "871ce734e714c14ae5fce9e3391d9524435f7453aa09832f7f27db8484296e80",
+        "size": 2091937
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "scripts/**",
+          "to": "{exe}/scripts/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "## Novidades\r\n\r\n### Assaltos\r\n\r\n- **Bolsa de dinheiro:** os assaltantes levam a bolsa nas costas.\r\n- **Tiros na viatura:** eles atiram no carro da polícia e em quem está nele, sem acabar a munição. No banco, usam uma metralhadora curta.\r\n- **Banco vale mais:** paga 40x (antes 15x), com mínimo de $4.000 e mais 20% por minuto de fuga. Na loja, cada minuto soma 10%.\r\n- **Banco longe:** se não houver banco por perto, a busca vai até 20 km.\r\n- **Esconderijo secreto:** o nome, a distância e a rota só aparecem depois que você despista a polícia.\r\n\r\n### Polícia\r\n\r\n- **Banco sempre com 4 estrelas**, até você despistar.\r\n- **Uma viatura do mod** espera perto do local; o resto é a polícia do próprio jo"
+      }
     }
   ]
 }

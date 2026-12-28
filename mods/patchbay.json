@@ -206,6 +206,30 @@
       "changelog": {
         "en": "**More than one runner? The setup now asks which one.** The mod itself is that of 0.71.2, so if you have that and only one runner, you do not need this.\n\n### The setup\n\n- `Patchbay SETUP.cmd` lists all your runners by name, Vodka or Tequila for example, with the Patchbay each one has. Type the number of the one you want\n- Until now it went on with the one it knew, and never showed a runner that VISE had not run with yet\n- When it is done, `R` takes you back to the list for the next one. In the menu it is `4`\n- A runner is not in the list? VISE has to be installed in it first. Or type `0` and pick its folder yourself\n\n### New in 0.71.2, if you come from an older one\n\n- One more cause of press"
       }
+    },
+    {
+      "version": "0.73.5",
+      "released": "2026-12-28",
+      "asset": {
+        "url": "https://github.com/abyssalcurse/Patchbay/releases/download/v0.73.5/Patchbay-0.73.5.zip",
+        "sha256": "c00a860b08d988321117b08a173492e4e91aee75e99d6b7da26453e3854e4ff2",
+        "size": 3042200
+      },
+      "builds": {},
+      "install": [
+        {
+          "from": "plugins/patchbay-panel.asi",
+          "to": "{exe}/plugins/"
+        },
+        {
+          "from": "scripts/**",
+          "to": "{exe}/scripts/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "**The setup now tells you about the detailed Spider.** The mod itself is that of 0.73.4: if you have that and do not use the detailed models, you do not need this.\n\n- If you have made the detailed Kite, but not the detailed Spider yet, the setup says so after an update, and how to get it\n- When you uninstall and have the models deleted too, those of the Spider go as well. Until now they stayed\n\n### New in 0.73.4, if you come from an older one\n\n- **The Spider:** a second drone on six legs. It climbs walls and ceilings, pushes doors open, hacks from anywhere, and has a needle\n- **Arrests** run smoothly, from the squad car that arrives to the one that drives off\n- Typing in VISE's own menu or i"
+      }
     }
   ]
 }

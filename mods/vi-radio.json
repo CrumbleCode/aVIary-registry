@@ -158,6 +158,29 @@
       "changelog": {
         "en": "Everything from the two v0.3.4 release candidates, now as the stable release, plus one small updater change (below). **If Windows Defender flagged the mod when you closed the game, or the music cut out every few seconds, this is the release to get.**\r\n\r\n## What's new since v0.3.3\r\n\r\n**Fixes**\r\n- **No more Windows Defender warning when the game closes** (#30, PR #34): Spotify's volume used to be put back by a small helper program the mod started next to the game, and Windows Defender took that helper for a Trojan. Now the mod does it inside the game, as you close the game window: closing waits about half a second while Spotify is paused and gets its volume back, and no helper is started.\r\n- *"
       }
+    },
+    {
+      "version": "0.3.5",
+      "released": "2026-12-27",
+      "asset": {
+        "url": "https://github.com/c4k3ss/GTA-VI-Spotify-Radio/releases/download/v0.3.5/vi_radio.zip",
+        "sha256": "031e602ceb48f9bd080e4c06ff62beceb38aa73b74124f0fbced093b59ac1382",
+        "size": 538390
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "vi_radio.asi",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "A small stable release: the Coroq fix from v0.3.5-rc.1. **If you play on Coroq and the station had a blank icon and no song names, this is the release to get.** On every other runtime nothing changes.\r\n\r\n## What's new since v0.3.4\r\n\r\n- **Coroq: station name, song names and the wheel icon** (#47): the mod needs a little memory close to the game for its hooks, and it only looked for it above the game. Coroq loads the game right at the top of memory, so there was no room: the station played, but the wheel showed a blank icon and the song names of the station it copies. When there's no room above the game, the mod now looks below it. Thanks to @victorsousazor91-svg, who found the cause, sent the"
+      }
     }
   ]
 }

@@ -450,6 +450,38 @@
       "changelog": {
         "en": "# ViceNet changelog\r\n\r\n## 2.2.40\r\n\r\n**Replies to you were held up for minutes (a 2.2.39 regression).** The \"ask you for help in person\" check added in 2.2.39 rebuilt the whole contact list from a copy of every person in your save, once per contact, for every rule of every action, for each person you spoke to. With a big save one reply took minutes: in the 2.2.39 log, \"hey\" to Enrique waited from 08:07:54 to 08:10:04, and \"hello\" to Rafael was never answered. It now checks only the person in front of you, and the person store is read in place. The same check on a test save of 1,500 people went…"
       }
+    },
+    {
+      "version": "2.3.2",
+      "released": "2026-12-27",
+      "asset": {
+        "url": "https://github.com/trevaun23/ViceNET/releases/download/2.3.2/ViceNet-2.3.2-vise.zip",
+        "sha256": "abb5ef03aa03c9afa7c6fac0454ebf39a1ff1b8e15951dbb13e92c24b6d1a916",
+        "size": 16605474
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "ViceNet-2.3.2-vise/bin/plugins/ViceNet.asi",
+          "to": "{exe}/plugins/"
+        },
+        {
+          "from": "ViceNet-2.3.2-vise/bin/plugins/ViceNet/**",
+          "to": "{exe}/plugins/ViceNet/",
+          "program": true
+        },
+        {
+          "from": "ViceNet-2.3.2-vise/bin/scripts/lib/vicenet_phone_screen.luau",
+          "to": "{exe}/scripts/lib/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "## 2.3.2\r\n\r\n**Phone**\r\n- **Time in person doesn't bump chats.** Running into someone or spending time with them in person no longer moves their chat to the top of Messages. Only actual messages do. The grey \"In person\" note is still added to the thread.\r\n- **No count from in-person time.** In-person notes never add to a chat's unread number; they were already saved as read, and now they're excluded from the count as well. Only unread texts from the person show a number.\r\n\r\n**Zombix and Adrenaline (from #143)**\r\n- **Visible in the logs.** The plugin log now says how many Zombix and Adrenaline the game reports you carrying, every time that changes. If the game's carried-item count isn't availa"
+      }
     }
   ]
 }

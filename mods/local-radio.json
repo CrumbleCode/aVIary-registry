@@ -131,6 +131,31 @@
       "changelog": {
         "en": "﻿## What's Fixed in v1.2.1 (Hotfix)\n\n- **Fixed rapid silent skipping on streamed Spotify / YouTube .m4a tracks:** Direct HTTPS M4A streams from YouTube (itag 140) are DASH fragmented MP4s (\ftypdash / moof+mdat with empty stsz). Windows Media Foundation opens them and immediately reports end-of-stream (\u0000 frames), causing the radio wheel to cycle rapidly through tracks with no sound while the character still dances in the car.\n- **Built-in lossless C++ M4A defragmenter:** local_radio.asi now losslessly remuxes \ftypdash downloads into standard seekable .m4a files in ~10 ms (zero \ffmpeg, zero transcoding) — AND **automatically self-heals any already-downloaded .m4a files in your stream_cache/** "
       }
+    },
+    {
+      "version": "1.2.3",
+      "released": "2026-12-27",
+      "asset": {
+        "url": "https://github.com/hech765/GTA6-Local-Radio-Mod/releases/download/v1.2.3/GTA6-Local-Radio.zip",
+        "sha256": "951f6b19cb493bb351be423350dc2667253c24412aa545bdfaca0c00f5ca66d3",
+        "size": 1278081
+      },
+      "builds": {
+        "larp-more-better": "untested",
+        "larpcity": "untested",
+        "victory": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "local_radio.asi",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "﻿## What's Fixed in v1.2.3\n\n- **Hide Radio HUD on Weapon Selection Wheel while driving:** GTA VI shares HUD_QUICK_SELECT across the weapon wheel, vehicle wheel, and radio wheel. is_radio_wheel_open() now reads the active HUD_QUICK_SELECT sub-page stack (inventory_audio_menu = \u0000x9A00EF05 + companion \u0000x392E6CCB, pure read-only with zero extra hooks) so the song progress and volume HUD **only appears on the Radio Wheel** and stays completely hidden when opening the Weapon Selection Wheel in a car. (Pressing -/= while driving still pops up the minimal single-row volume bar for 2.2s as usual.)\n\n### How to Update\n1. Close GTA VI.\n2. Run **Install-Local-Radio.cmd** -> [1] Install / Update Local Rad"
+      }
     }
   ]
 }
