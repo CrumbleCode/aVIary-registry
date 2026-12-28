@@ -96,6 +96,35 @@
       "changelog": {
         "en": "MTVI 1.0.1\n\nNEW\n- Update from inside the game: MTVI tells you when a new version is out and you press Update. Nothing installs by itself.\n- Quick shifts: with manual gears the next gear goes in at once.\n- Check the force direction, for a wheel that pulls away from centre.\n- Driver sits still option.\n- Support button in the panel. Every feature stays free.\n- Experimental: Simagic bases, shifting without the clutch when the revs match (H-shifter), tilt steering with a DualSense.\n\nFIXED\n- Neutral now shows N on every gauge.\n- Mouse pointer stuck in the panel on some setups.\n- Controller and keys getting in the way while driving with a wheel on Darner.\n- Less disk work while playing.\n- Faster D-pad look in the driver camera.\n- Neon gauges glow in the right colour again.\n\nThe experimental parts have not been tried on real hardware yet. Reports are welcome.\n\nHOW TO UPDATE\nClose the game, extract the zip, run INSTALL_MTVI.bat. Your settings stay.\n\n-------------------\n\nMTVI 1.0.1\n\nMỚI\n- Cập nhật ngay trong game: có bản mới thì MTVI báo, bạn bấm mới tải. Không tự cài ngầm.\n- Vào số nhanh: chạy số sàn thì số vào ngay.\n- Nút kiểm tra chiều lực, cho vô lăng bị kéo ra xa tâm.\n- Tùy chọn tài xế ngồi yên.\n- Nút ủng hộ trong bảng. Mọi tính năng vẫn miễn phí.\n- Thử nghiệm: đế Simagic, khớp vòng tua thì khỏi đạp côn (cần số H), lái bằng cách nghiêng tay cầm DualSense.\n\nĐÃ SỬA\n- Về mo thì mọi đồng hồ hiện N. Cảm ơn Lê Ngọc Tiên đã báo.\n- Con trỏ chuột bị đứng trong bảng ở một số máy.\n- Tay cầm "
       }
+    },
+    {
+      "version": "0.9.95",
+      "released": "2026-12-26",
+      "asset": {
+        "url": "https://github.com/MART1NVNNNN/MTVI/releases/download/V0.9.95/MTVI_0.9.95.zip",
+        "sha256": "3a44f846dd1558cdf2ab9e02b72d4c58453f037bd2828a43e0f58b8a81a7e7aa",
+        "size": 7811739
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "MTVI_0.9.95/files/MTVI.asi",
+          "to": "{mods}/"
+        },
+        {
+          "from": "MTVI_0.9.95/files/skins/**",
+          "to": "{mods}/MTVI/skins/"
+        }
+      ],
+      "keep_on_update": [
+        "{mods}/MTVI/mt6.ini"
+      ],
+      "changelog": {
+        "en": "First public release.\r\n\r\nInstall: close the game, unzip everything, run INSTALL_MTVI.bat. Needs Kerosene 0.10.0 or newer and ViceHook in the game's mods folder.\r\n\r\nTested on a MOZA R3. Other wheels are not tested yet, reports are welcome in Issues."
+      }
     }
   ]
 }
