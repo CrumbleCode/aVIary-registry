@@ -1,0 +1,58 @@
+{
+  "schema": 1,
+  "id": "vehicle-care",
+  "name": "Vehicle Care",
+  "author": "StuartVoid",
+  "homepage": "https://git.gtahub.st/StuartVoid/vehicle-care",
+  "license": "GPL-3.0",
+  "kind": "mod",
+  "category": [
+    "vehicles"
+  ],
+  "summary": {
+    "en": "Your cars keep their damage and fuel when you park, store or deliver them, or load a save.",
+    "nl": "Je auto's houden hun schade en brandstof als je ze parkeert, stalt, laat bezorgen of een save laadt."
+  },
+  "description": {},
+  "how_to_use": {
+    "en": "Works by itself. An empty car gets a Refuel button in the delivery app.",
+    "nl": "Werkt vanzelf. Een lege auto krijgt een knop Refuel in de bezorgapp."
+  },
+  "images": [],
+  "claims": {
+    "files": [],
+    "hotkeys": []
+  },
+  "requires": [
+    {
+      "id": "vise",
+      "min": "0.9.7"
+    }
+  ],
+  "conflicts": [],
+  "versions": [
+    {
+      "version": "1.2.0",
+      "released": "2026-12-26",
+      "asset": {
+        "url": "https://git.gtahub.st/StuartVoid/vehicle-care/releases/download/v1.2.0/vehicle-care.asi",
+        "sha256": "4c80bd2c8bb4813e644dc185149ea7502ac0c9bd3f63e5868a0c243f55d4d200",
+        "size": 406016
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "vehicle-care.asi",
+          "to": "{exe}/plugins/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "- Runs on VISE (0.9.7 or newer); ViceHook is no longer used. The files now go in VISE's `plugins` folder.\n- Chapter 1: engine, fuel, glass and doors are kept with each save and given back on load. Joey's requests and repairs are left alone.\n- Parked cars are looked after, and each garage gets its own car back.\n- Cars that scripts make for themselves are left to the game.\n\nPut `vehicle-care.asi` and `vehicle-care.ini` in VISE's `plugins` folder. Coming from 1.1: move your `vehicle-care*` files from `mods` to `plugins`. Game build 1.0.2.1."
+      }
+    }
+  ]
+}
