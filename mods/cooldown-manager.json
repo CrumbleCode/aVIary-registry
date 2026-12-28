@@ -1,0 +1,62 @@
+{
+  "schema": 1,
+  "id": "cooldown-manager",
+  "name": "Cooldown Manager",
+  "author": "koawaa",
+  "homepage": "https://github.com/koawaa/gta6-hideout-cooldown-reset",
+  "license": "MIT",
+  "kind": "mod",
+  "category": [
+    "gameplay"
+  ],
+  "summary": {
+    "en": "Reset the cooldowns of gang hideouts, shops, banks and more, and optionally those of the gym.",
+    "nl": "Zet de wachttijden van bendeschuilplaatsen, winkels, banken en meer op nul, en naar keuze ook die van de sportschool."
+  },
+  "description": {},
+  "how_to_use": {
+    "en": "Press Page Up to open the menu.",
+    "nl": "Druk op Page Up om het menu te openen."
+  },
+  "images": [],
+  "claims": {
+    "files": [],
+    "hotkeys": [
+      "PageUp"
+    ]
+  },
+  "requires": [
+    {
+      "id": "vise",
+      "min": "1.0.1"
+    }
+  ],
+  "conflicts": [],
+  "versions": [
+    {
+      "version": "3.0.0",
+      "released": "2026-12-26",
+      "asset": {
+        "url": "https://github.com/koawaa/gta6-hideout-cooldown-reset/releases/download/v3.0.0/GTA6-Cooldown-Manager-v3.0.zip",
+        "sha256": "05f3d5c2da52758f568611b56dbeb50220131809a88ae4dad8c2ea456241bd92",
+        "size": 494319
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "plugins/**",
+          "to": "{exe}/plugins/"
+        }
+      ],
+      "keep_on_update": [
+        "{exe}/plugins/cooldown_manager_v3.ini"
+      ],
+      "changelog": {
+        "en": "**Cooldown Manager v3.0.0** for GTA VI (PC, build 1.0.2.1) and VISE 1.0.1+.\n\nAll-in-one native VISE plugin (`plugins/cooldown_manager_v3.asi`) with a standalone Vice City DX12 overlay (**PageUp**) to reset cooldowns for gang hideouts, stores / banks / jewelry, tabletop and container loot, and gym / fitness.\n\n### What's new\n- Replaces the old Luau script `hideout_cooldown_reset.luau` and the standalone `no_gym_cooldown.asi`.\n- Real loot respawn: v2.0.0 cleared compound loot flags without respawning cash registers, safes, pills, or tabletop drugs/cash. v3.0 clears the matching `CEntityPersistence` entries so that loot respawns.\n- Store, bank, and jewelry robbery lockdowns and cooldowns can be reset.\n- Optional No Gym Cooldown, **OFF by default**.\n- `CooldownManager-Setup.cmd` installs or uninstalls the plugin for any VISE launcher and removes files from previous versions.\n\n### Archive contents\n- `CooldownManager-Setup.cmd`\n- `plugins/cooldown_manager_v3.asi`\n- `README.md`\n- `LICENSE`\n\n### Before resetting\nWait until the location is marked cleared (gray map icon). After the reset, move about **1 km (~1 mile)** away and come back so the area reloads.\n"
+      }
+    }
+  ]
+}

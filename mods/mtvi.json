@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "id": "mtvi",
+  "name": "MTVI",
+  "author": "MART1NVNNNN",
+  "homepage": "https://github.com/MART1NVNNNN/MTVI",
+  "license": "GPL-3.0",
+  "kind": "mod",
+  "category": [
+    "vehicles"
+  ],
+  "summary": {
+    "en": "Steering wheel support and a manual gearbox, with gauges.",
+    "nl": "Ondersteuning voor een stuur en een handgeschakelde versnellingsbak, met meters."
+  },
+  "description": {},
+  "how_to_use": {
+    "en": "Get in a car and press End (Page Down on VODKA). The first time it helps you set up your wheel.",
+    "nl": "Stap in een auto en druk op End (Page Down bij VODKA). De eerste keer helpt de mod je om je stuur in te stellen."
+  },
+  "images": [
+    "https://raw.githubusercontent.com/MART1NVNNNN/MTVI/main/docs/mtvi-banner.png",
+    "https://raw.githubusercontent.com/MART1NVNNNN/MTVI/main/docs/ingame-wheel.jpg",
+    "https://raw.githubusercontent.com/MART1NVNNNN/MTVI/main/docs/ingame-port.jpg"
+  ],
+  "claims": {
+    "files": [],
+    "hotkeys": [
+      "End",
+      "PageDown"
+    ]
+  },
+  "requires": [
+    {
+      "id": "vicehook"
+    }
+  ],
+  "conflicts": [
+    "wheel-bridge"
+  ],
+  "versions": [
+    {
+      "version": "1.0.0",
+      "released": "2026-12-26",
+      "asset": {
+        "url": "https://github.com/MART1NVNNNN/MTVI/releases/download/v1.0/MTVI_1.0.zip",
+        "sha256": "679d9b88e66ab2fa3d0b60b11a8e89d4db5dae8bee708cbfcb6b48ccaa82708f",
+        "size": 7842139
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "MTVI_1.0/files/MTVI.asi",
+          "to": "{mods}/"
+        },
+        {
+          "from": "MTVI_1.0/files/skins/**",
+          "to": "{mods}/MTVI/skins/"
+        }
+      ],
+      "keep_on_update": [
+        "{mods}/MTVI/mt6.ini"
+      ],
+      "changelog": {
+        "en": "- Kerosene is now optional. MTVI runs on ViceHook alone.\n- The controller stays still while you drive with the wheel. Pick it up and it rumbles again.\n- Menu arrow keys no longer open the phone (Tequila, Larp More Better 0.9).\n- Install guides in English and Vietnamese are inside the zip.\n\nDriven in game on Tequila 0.7.1. Other ports were driven with earlier versions. Ports released later may need an MTVI update."
+      }
+    }
+  ]
+}

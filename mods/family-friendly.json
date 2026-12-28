@@ -1,0 +1,63 @@
+{
+  "schema": 1,
+  "id": "family-friendly",
+  "name": "GTA 6 Family-Friendly",
+  "author": "Silentfan86",
+  "homepage": "https://github.com/Silentfan86/GTA-6-family-friendly",
+  "license": "MIT",
+  "kind": "mod",
+  "category": [
+    "gameplay"
+  ],
+  "summary": {
+    "en": "Explore the world without violence: no weapons, fights, blood, police chases or missions.",
+    "nl": "Verken de wereld zonder geweld: geen wapens, gevechten, bloed, achtervolgingen of missies."
+  },
+  "description": {},
+  "how_to_use": {
+    "en": "Works by itself. All switches are in ViceMenu, under Plugins. The other loading screens need an extra step by the author, which aVIary leaves out.",
+    "nl": "Werkt vanzelf. Alle schakelaars staan in ViceMenu, onder Plugins. De andere laadschermen vragen een extra stap van de maker, die aVIary overslaat."
+  },
+  "images": [],
+  "claims": {
+    "files": [],
+    "hotkeys": []
+  },
+  "requires": [
+    {
+      "id": "vicehook"
+    }
+  ],
+  "conflicts": [],
+  "versions": [
+    {
+      "version": "1.0.0-beta",
+      "released": "2026-12-27",
+      "asset": {
+        "url": "https://github.com/Silentfan86/GTA-6-family-friendly/releases/download/v1.0-beta/gta-6-family-friendly-1.0-beta.zip",
+        "sha256": "3e0d29eb4f8462039da3527d74cc0fbc23227146baa5ebd72b27504181c112d9",
+        "size": 133191
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "gta-6-family-friendly/gta-6-family-friendly.asi",
+          "to": "{mods}/"
+        },
+        {
+          "from": "gta-6-family-friendly/gta-6-family-friendly.ini",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [
+        "{mods}/gta-6-family-friendly.ini"
+      ],
+      "changelog": {
+        "en": "Explore the world of GTA VI without weapons, fights, blood, explosions, police or missions.\n\n**This is a beta.** Most of the mod has been tested in the game with Vodka (Continued) and Tequila, but not everything has been tested extensively yet. Please back up your save files first.\n\n- For GTA VI, Xbox Series build 1.0.2.1, story mode only\n- Requires ViceHook 0.14 or newer\n- **The mod deletes the weapons your characters already own.**\n\nInstallation and all details: see the readme."
+      }
+    }
+  ]
+}

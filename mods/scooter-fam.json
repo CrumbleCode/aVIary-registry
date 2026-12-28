@@ -1,0 +1,60 @@
+{
+  "schema": 1,
+  "id": "scooter-fam",
+  "name": "Scooter Fam",
+  "author": "ttolerantss",
+  "homepage": "https://github.com/ttolerantss/ScooterFam",
+  "license": "MIT",
+  "kind": "mod",
+  "category": [
+    "gameplay"
+  ],
+  "summary": {
+    "en": "A story mode job with its own phone app: ride a scooter to somebody's car, pick it up and deliver it.",
+    "nl": "Een baantje in de verhaalmodus met een eigen app op je telefoon: rij met een scooter naar iemands auto, haal die op en lever hem af."
+  },
+  "description": {},
+  "how_to_use": {
+    "en": "Open the Scooter Fam app on your phone and go in service. It pays real story mode money, so back up your save first.",
+    "nl": "Open de app Scooter Fam op je telefoon en ga in dienst. Je verdient echt geld in de verhaalmodus, dus maak eerst een kopie van je save."
+  },
+  "images": [
+    "https://raw.githubusercontent.com/ttolerantss/ScooterFam/main/assets/hero.webp",
+    "https://raw.githubusercontent.com/ttolerantss/ScooterFam/main/assets/ui_app.webp"
+  ],
+  "claims": {
+    "files": [],
+    "hotkeys": []
+  },
+  "requires": [
+    {
+      "id": "vise"
+    }
+  ],
+  "conflicts": [],
+  "versions": [
+    {
+      "version": "0.1.0",
+      "released": "2026-12-27",
+      "asset": {
+        "url": "https://github.com/ttolerantss/ScooterFam/releases/download/v0.1.0/ScooterFam-0.1.0.zip",
+        "sha256": "badbdebe4745c80f2f9171eb7199c27f59c0fd9154e00678de1f42ce0f92f5cf",
+        "size": 153878
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "scripts/**",
+          "to": "{exe}/scripts/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "Scooter Fam is a story mode job on your phone. Go in service, ride your scooter to a parked car, get it out of there, bring it in, and get paid.\n\n**This replaces the first 0.1.0. If you downloaded that one, get this zip and copy the new files over the old ones.** Your rating and earnings are kept.\n\nWhat changed since then:\n\n- **Phone fixed.** Taking the phone out again right after putting it away could leave tiles and pages dead. Its button now rests for about two seconds instead.\n- **No more car alarms.** The alarm on gang hideout jobs could go on for the whole drive.\n- **153 places** to fetch cars from (there were 66) and **35 drop-offs**. You are sent there by name or by the nearest road.\n- **97 special cars**, most in one of the game's own ready-made looks, next to 49 everyday ones.\n- When your bank account is full, you are paid in cash.\n- Made with VISE 1.2.0.\n\n**Install:** you need VISE with Luau, on VODKA or Tequila, and GTA VI 1.0.2.1. With the game closed, copy what is in the zip's `scripts` folder into your launcher's `scripts` folder. Then open Scooter Fam on your phone.\n\n**Early build.** The phone fix has been seen working on Tequila. Whole jobs with pay have been seen on VODKA, but not on Tequila yet. Most of the new places and special cars have not been tried in the game. The README lists what is not known. The mod pays real story mode money, so back up your save first. Story mode only.\n\nA fan-made mod, not affiliated with Rockstar Games or Take-Two. No game fil"
+      }
+    }
+  ]
+}

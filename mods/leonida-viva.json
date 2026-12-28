@@ -1,0 +1,68 @@
+{
+  "schema": 1,
+  "id": "leonida-viva",
+  "name": "Leonida Viva",
+  "author": "XAndromedaXR",
+  "homepage": "https://github.com/XAndromedaXR/leonida-viva",
+  "license": "MIT",
+  "kind": "mod",
+  "category": [
+    "gameplay"
+  ],
+  "summary": {
+    "en": "Real weather with tornadoes and hurricanes, residents with a name and a routine, and a newspaper about your world.",
+    "nl": "Echt weer met tornado's en orkanen, bewoners met een naam en een dagritme, en een krant over jouw wereld."
+  },
+  "description": {},
+  "how_to_use": {
+    "en": "Two apps on your phone: Tempo (weather and settings) and Notícias (news).",
+    "nl": "Twee apps op je telefoon: Tempo (weer en instellingen) en Notícias (nieuws)."
+  },
+  "images": [
+    "https://raw.githubusercontent.com/XAndromedaXR/leonida-viva/main/imagens/botao_discord.png",
+    "https://raw.githubusercontent.com/XAndromedaXR/leonida-viva/main/imagens/botao_baixar.png",
+    "https://raw.githubusercontent.com/XAndromedaXR/leonida-viva/main/imagens/tornado_f3.jpg"
+  ],
+  "claims": {
+    "files": [],
+    "hotkeys": []
+  },
+  "requires": [
+    {
+      "id": "vise",
+      "min": "0.9.5"
+    }
+  ],
+  "conflicts": [],
+  "versions": [
+    {
+      "version": "2.1.0",
+      "released": "2026-12-27",
+      "asset": {
+        "url": "https://github.com/XAndromedaXR/leonida-viva/releases/download/v2.1/LeonidaViva-2.1-Completo.zip",
+        "sha256": "593570818025ef3c7a9318bbb5e635f861e63127ef651cb9417e40f27c9424f6",
+        "size": 31197975
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "1-leonida-viva/plugins/**",
+          "to": "{exe}/plugins/"
+        },
+        {
+          "from": "1-leonida-viva/scripts/**",
+          "to": "{exe}/scripts/"
+        }
+      ],
+      "keep_on_update": [
+        "{exe}/plugins/LeonidaMotor.ini"
+      ],
+      "changelog": {
+        "en": "# Leonida Viva 2.1 – Pacote Completo / Full Package\n\n💬 **Discord:** https://discord.gg/portheon\n\n**[🇧🇷 Português](#portugues)** · **[🇺🇸 English](#english)**\n\n<a id=\"portugues\"></a>\n\n## 🇧🇷 Português\n\nMod para o **modo história do GTA VI** que deixa Leonida viva: clima de verdade, tornados e furacões, moradores com nome e rotina e um jornal que conta o que acontece no seu mundo.\n\n> Mod de fã, gratuito e sem ligação com a Rockstar Games ou a Take-Two. Não traz arquivos do jogo.\n\n### Do que você precisa\n\n- GTA VI **1.0.2.1** no PC\n- Qualquer launcher com **VISE 0.9.5 ou mais novo** (recomendado: 1.1.0)\n\n**Feito para todos os launchers com VISE:** VIctory Suspect, Vodka, Tequila, Anachronic, Kelvaroq, Coroq e outros. Foi desenvolvido no VIctory Suspect 2.4.0. Usa outro? Conte como foi no [Discord](https://discord.gg/portheon).\n\n### Como instalar\n\n1. Faça uma cópia do seu save. Feche o jogo e o launcher.\n2. Baixe `LeonidaViva-2.1-Completo.zip` e extraia.\n3. Clique com o botão direito em `INSTALAR-TUDO.ps1` e escolha **Executar com o PowerShell**. Ele acha sozinho o VIctory Suspect e o Vodka.\n4. O Leonida Viva é instalado primeiro. Depois aparecem os outros mods, um por um: responda **S** nos que quiser e **N** nos que não quiser.\n5. Abra o jogo. No celular aparecem dois apps novos: **Tempo** e **Notícias**.\n\n**Em outro launcher**, abra o PowerShell na pasta do pacote e indique a pasta que tem o arquivo `vise.ini`:\n\n```powershell\npowershell -ExecutionPolicy Bypass -File .\\INSTALAR-T"
+      }
+    }
+  ]
+}

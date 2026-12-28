@@ -1,0 +1,62 @@
+{
+  "schema": 1,
+  "id": "clear-water",
+  "name": "Clear Water",
+  "author": "nilszh",
+  "homepage": "https://github.com/nilszh/clear-water",
+  "license": "MIT",
+  "kind": "mod",
+  "category": [
+    "gameplay"
+  ],
+  "summary": {
+    "en": "See farther and brighter under water, at the press of a key.",
+    "nl": "Zie verder en helderder onder water, met één druk op een toets."
+  },
+  "description": {},
+  "how_to_use": {
+    "en": "Press U to go to the next level: off, farther view, full view.",
+    "nl": "Druk op U voor de volgende stand: uit, verder zicht, volledig zicht."
+  },
+  "images": [
+    "https://raw.githubusercontent.com/nilszh/clear-water/main/clear-water-cover.png",
+    "https://raw.githubusercontent.com/nilszh/clear-water/main/clear-water-comparison.png"
+  ],
+  "claims": {
+    "files": [],
+    "hotkeys": [
+      "U"
+    ]
+  },
+  "requires": [
+    {
+      "id": "vise"
+    }
+  ],
+  "conflicts": [],
+  "versions": [
+    {
+      "version": "1.0.0",
+      "released": "2026-12-20",
+      "asset": {
+        "url": "https://github.com/nilszh/clear-water/releases/download/v1.0/Clear-Water-v1.0.zip",
+        "sha256": "10ad08637ea4d77296d823d605812e1e04167b40566ed731541d208678093a25",
+        "size": 489464
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "scripts/**",
+          "to": "{exe}/scripts/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "<p align=\"center\">\n  <a href=\"https://github.com/nilszh/clear-water/releases/latest\"><img alt=\"Latest release\" src=\"https://img.shields.io/github/v/release/nilszh/clear-water?style=flat-square&color=2b3240&label=release\"></a>\n  <img alt=\"GTA VI 1.0.2.1\" src=\"https://img.shields.io/badge/GTA%20VI-1.0.2.1-E81B2C?style=flat-square\">\n  <a href=\"https://github.com/letilav0/VISE\"><img alt=\"Built for VISE\" src=\"https://img.shields.io/badge/built%20for-VISE-2160F0?style=flat-square\"></a>\n  <img alt=\"One Luau script\" src=\"https://img.shields.io/badge/Luau-one%20script-2b3240?style=flat-square\">\n  <img alt=\"Keyboard: U key\" src=\"https://img.shields.io/badge/keyboard-U%20key-2b3240?style=flat-square\">\n  <a href=\"https://github.com/nilszh/clear-water/blob/main/LICENSE\"><img alt=\"License: MIT\" src=\"https://img.shields.io/github/license/nilszh/clear-water?style=flat-square&color=2b3240&label=license\"></a>\n</p>\n\nFirst release of Clear Water.\n\n- See farther and brighter under water, in two levels: farther view and full view\n- Works only while the camera is under water and gives the game's own values back when it comes up\n- `U` switches the level; the key can be changed in the VISE Menu or in the script\n- Small message at the top of the screen\n- English and German\n- Off at every start until you press the key\n\nInstall: extract Clear-Water-v1.0.zip into your VODKA folder. Needs VISE. See the README for details.\nBugs: please open an issue and attach the clear-water lines from your vise.log.\n\n"
+      }
+    }
+  ]
+}

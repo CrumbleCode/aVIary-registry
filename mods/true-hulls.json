@@ -1,0 +1,63 @@
+{
+  "schema": 1,
+  "id": "true-hulls",
+  "name": "True Hulls",
+  "author": "andizla",
+  "homepage": "https://github.com/andizla/true-hulls",
+  "license": "AGPL-3.0",
+  "kind": "mod",
+  "category": [
+    "vehicles"
+  ],
+  "summary": {
+    "en": "Boats that handle like boats: the bow rises, they plane and they glide on. With bigger splashes.",
+    "nl": "Boten die varen als boten: de boeg komt omhoog, ze planeren en glijden uit. Met grotere spatten."
+  },
+  "description": {},
+  "how_to_use": {
+    "en": "Works by itself. F3 (controller: LB + D-pad right) opens the settings of the boat you are in.",
+    "nl": "Werkt vanzelf. F3 (controller: LB + D-pad rechts) opent de instellingen van de boot waarin je vaart."
+  },
+  "images": [],
+  "claims": {
+    "files": [],
+    "hotkeys": [
+      "F3"
+    ]
+  },
+  "requires": [
+    {
+      "id": "vise"
+    }
+  ],
+  "conflicts": [],
+  "versions": [
+    {
+      "version": "1.0.0",
+      "released": "2026-12-28",
+      "asset": {
+        "url": "https://github.com/andizla/true-hulls/releases/download/v1.0.0/True-Hulls-1.0.0.zip",
+        "sha256": "0cf060ca482ed2c81107415314b8bc9be08cd43efabbcf416bbafa61a0c0d396",
+        "size": 167795
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "scripts/**",
+          "to": "{exe}/scripts/"
+        },
+        {
+          "from": "plugins/**",
+          "to": "{exe}/plugins/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "First public version.\n\n- Bow rise from a standstill, a hump to get over, planing lift, a glide when you let go, and a boat that sits a little lower at rest.\n- Extra top speed as a percentage of what each boat does by itself, measured in the game.\n- Bigger splashes: bow spray, propeller spray and foam trail (game version 1.0.2.1 only).\n- Starting values of their own for 21 boats, and settings for every type of boat.\n- A settings page with sliders (F3 or LB + D-pad right), and a page in the VISE menu.\n- A list that spawns any of the game's 32 boats.\n\nNeeds [VISE](https://github.com/letilav0/VISE) with its menu (`vise-menu.asi`).\n\n**Install:** unpack `True-Hulls-1.0.0.zip` into the folder with your runner's `.exe`. `true_hulls.luau` should end up in `scripts` and `true_hulls_splash.asi` in `plugins`.\n"
+      }
+    }
+  ]
+}

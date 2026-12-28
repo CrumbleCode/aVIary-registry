@@ -1,0 +1,67 @@
+{
+  "schema": 1,
+  "id": "volume-plus",
+  "name": "Volume Plus",
+  "author": "nemojinn",
+  "homepage": "https://github.com/nemojinn/volume-plus",
+  "license": "GPL-3.0",
+  "kind": "mod",
+  "category": [
+    "music"
+  ],
+  "summary": {
+    "en": "Change the radio volume from the radio wheel.",
+    "nl": "Pas het volume van de radio aan via het radiowiel."
+  },
+  "description": {},
+  "how_to_use": {
+    "en": "Open the radio wheel and press Y (Triangle), or use Page Up and Page Down.",
+    "nl": "Open het radiowiel en druk op Y (driehoek), of gebruik Page Up en Page Down."
+  },
+  "images": [
+    "https://raw.githubusercontent.com/nemojinn/volume-plus/main/images/cover.png"
+  ],
+  "claims": {
+    "files": [],
+    "hotkeys": [
+      "PageUp",
+      "PageDown"
+    ]
+  },
+  "requires": [
+    {
+      "id": "vise",
+      "min": "0.9.10"
+    }
+  ],
+  "conflicts": [
+    "volume-tiers"
+  ],
+  "versions": [
+    {
+      "version": "1.0.2",
+      "released": "2026-12-27",
+      "asset": {
+        "url": "https://github.com/nemojinn/volume-plus/releases/download/v1.0.2/VolumePlus-1.0.2.zip",
+        "sha256": "9c239c1a4fa7327ac3924cbab8a1be667de88e6c46785b1aa83ea62f27ea3ed0",
+        "size": 161431
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "plugins/**",
+          "to": "{exe}/plugins/"
+        }
+      ],
+      "keep_on_update": [
+        "{exe}/plugins/VolumePlus.ini"
+      ],
+      "changelog": {
+        "en": "First release.\n\n- `VolumePlus-1.0.2.zip`: unpack it and run `Install.cmd`, or copy `VolumePlus.asi` into VISE's `plugins` folder.\n- `VolumePlus-1.0.2-vise-manager.zip`: the same mod without the installer, for VISE Manager.\n\nNeeds GTA VI build 1.0.2.1 and VISE 0.9.10 or later. Remove VolumeTiers if you have it.\n"
+      }
+    }
+  ]
+}

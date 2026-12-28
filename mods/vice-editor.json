@@ -1,0 +1,65 @@
+{
+  "schema": 1,
+  "id": "vice-editor",
+  "name": "Vice Editor",
+  "author": "ttolerantss",
+  "homepage": "https://github.com/ttolerantss/ViceEditor",
+  "license": "MIT",
+  "kind": "mod",
+  "category": [
+    "camera",
+    "tools"
+  ],
+  "summary": {
+    "en": "Records your game and lets you direct the scene again afterwards, in the spirit of the Rockstar Editor.",
+    "nl": "Neemt je spel op en laat je de scène daarna opnieuw regisseren, in de geest van de Rockstar Editor."
+  },
+  "description": {},
+  "how_to_use": {
+    "en": "F5 (controller: hold RB + D-pad right) starts and stops a recording. To export video, put ffmpeg.exe in plugins\\ViceEditor.",
+    "nl": "F5 (controller: RB + D-pad rechts ingedrukt houden) start en stopt een opname. Zet ffmpeg.exe in plugins\\ViceEditor om video te exporteren."
+  },
+  "images": [
+    "https://raw.githubusercontent.com/ttolerantss/ViceEditor/main/assets/hero.webp",
+    "https://raw.githubusercontent.com/ttolerantss/ViceEditor/main/assets/ui_project.webp",
+    "https://raw.githubusercontent.com/ttolerantss/ViceEditor/main/assets/ui_camera.webp"
+  ],
+  "claims": {
+    "files": [],
+    "hotkeys": [
+      "F5"
+    ]
+  },
+  "requires": [
+    {
+      "id": "vise",
+      "min": "0.9.5"
+    }
+  ],
+  "conflicts": [],
+  "versions": [
+    {
+      "version": "0.1.4",
+      "released": "2026-12-26",
+      "asset": {
+        "url": "https://github.com/ttolerantss/ViceEditor/releases/download/v0.1.4/ViceEditor.asi",
+        "sha256": "82157b1c6de039d312593d959fc4bc960de563ee4a3912a966bee8c0c681ca19",
+        "size": 1566720
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "ViceEditor.asi",
+          "to": "{exe}/plugins/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "This release removes the black bars on ultrawide screens, stops animals from crowding people out of clips, and gets the menus ready for translation.\n\n**This version hasn't been run in the game yet.** It has only passed its offline tests. If something goes wrong, [0.1.3](https://github.com/ttolerantss/ViceEditor/releases/tag/v0.1.3) still works with the same clips and projects. Keep copies of anything you care about.\n\n## Fixed\n\n- **Black bars on ultrawide:** projects started with Aspect Ratio set to 16:9, which drew bars on wider screens. They now start at **Full Screen**, with no bars on any screen shape. Exports always had the full picture.\n- **Crossfade preview** shows the whole picture on wide screens instead of the 16:9 middle.\n- **Animals** have places of their own, so a flock of birds no longer pushes people out of a clip. This helps clips you already have, too: more of the people in them can show.\n\n## New\n\n- **Explosions** are saved with new clips. They don't play back yet, so record now and they'll be there when playback arrives.\n- **Translations:** the menus can be translated with one text file per language. None are included yet. [How to make one](https://github.com/ttolerantss/ViceEditor#translations).\n- **Settings:** `RecordAnimals`, `StandInAnimals`, `RecordExplosions` and `Language` are added to your `ViceEditor.ini`. Yours are kept.\n\n## Good to know\n\n- Projects you already have lose their 16:9 bars too. If you picked 16:9 on purpose, choose it again in Aspect R"
+      }
+    }
+  ]
+}

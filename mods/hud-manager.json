@@ -1,0 +1,64 @@
+{
+  "schema": 1,
+  "id": "hud-manager",
+  "name": "HUD Manager",
+  "author": "pdkomito",
+  "homepage": "https://github.com/pdkomito/hud-manager-gta6",
+  "license": "MIT",
+  "kind": "mod",
+  "category": [
+    "gameplay",
+    "menus"
+  ],
+  "summary": {
+    "en": "Adds your speed, fitness, hunger, tiredness and more to the HUD, in the style of the game.",
+    "nl": "Voegt je snelheid, conditie, honger, vermoeidheid en meer toe aan de HUD, in de stijl van het spel."
+  },
+  "description": {},
+  "how_to_use": {
+    "en": "Press F3 to choose what shows when, and to move the parts on the screen.",
+    "nl": "Druk op F3 om te kiezen wat wanneer zichtbaar is en om de onderdelen te verplaatsen."
+  },
+  "images": [
+    "https://raw.githubusercontent.com/pdkomito/hud-manager-gta6/main/docs/images/cover.jpg",
+    "https://raw.githubusercontent.com/pdkomito/hud-manager-gta6/main/docs/images/in-game.jpg",
+    "https://raw.githubusercontent.com/pdkomito/hud-manager-gta6/main/docs/images/hud.jpg"
+  ],
+  "claims": {
+    "files": [],
+    "hotkeys": [
+      "F3"
+    ]
+  },
+  "requires": [
+    {
+      "id": "vise"
+    }
+  ],
+  "conflicts": [],
+  "versions": [
+    {
+      "version": "1.1.0",
+      "released": "2026-12-28",
+      "asset": {
+        "url": "https://github.com/pdkomito/hud-manager-gta6/releases/download/v1.1.0/HUD-Manager-1.1.0.zip",
+        "sha256": "0c47a0eea7efe1ad208047b815ae6d4908648785bc3e49bf890cc7860c78e603",
+        "size": 1234468
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "scripts/**",
+          "to": "{exe}/scripts/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "- **Hunger and tiredness:** two new bars below the physique. They run down until your character eats or sleeps.\n- **Aiming hides the physique:** while you aim, only the focus bar and its level stay on screen.\n- **Everything works on a controller:** in the game, **Settings → Display → HUD Manager → All options on exit** opens every option, the same as F3.\n- **PlayStation buttons** on screen when you play with a DualShock 4 or a DualSense.\n\n**Update:** close the game and extract the ZIP over the old version. Your options stay.\n\n**Install:** close the game and extract the ZIP into your VISE folder, the one with `vise_core.dll`. The step by step is on the [mod's page](https://github.com/pdkomito/hud-manager-gta6#install).\n\nFor GTA VI 1.0.2.1. Tested on VISE 1.1.0. Story mode only.\n"
+      }
+    }
+  ]
+}

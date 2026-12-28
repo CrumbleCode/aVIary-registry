@@ -1,0 +1,66 @@
+{
+  "schema": 1,
+  "id": "dead-line",
+  "name": "Dead Line",
+  "author": "KingofKFCJamal",
+  "homepage": "https://github.com/KingofKFCJamal/Dead-Line-GTA6",
+  "license": "None given",
+  "kind": "mod",
+  "category": [
+    "gameplay"
+  ],
+  "summary": {
+    "en": "Answer ringing payphones across Leonida and take on ten contracts, each unlocking the next.",
+    "nl": "Neem rinkelende telefooncellen in Leonida op en voer tien opdrachten uit; elke opdracht ontgrendelt de volgende."
+  },
+  "description": {},
+  "how_to_use": {
+    "en": "Stand beside a ringing payphone, or open ViceMenu > Plugins > Dead Line (controller: LB + RB).",
+    "nl": "Ga naast een rinkelende telefooncel staan, of open ViceMenu > Plugins > Dead Line (controller: LB + RB)."
+  },
+  "images": [
+    "https://raw.githubusercontent.com/KingofKFCJamal/Dead-Line-GTA6/main/media/Banner-1280x720.png",
+    "https://raw.githubusercontent.com/KingofKFCJamal/Dead-Line-GTA6/main/media/screenshots/vodka_8JBEGrlYiy.jpg",
+    "https://raw.githubusercontent.com/KingofKFCJamal/Dead-Line-GTA6/main/media/screenshots/vodka_caan6axzAA.jpg"
+  ],
+  "claims": {
+    "files": [],
+    "hotkeys": []
+  },
+  "requires": [
+    {
+      "id": "vicehook",
+      "min": "0.16.0"
+    }
+  ],
+  "conflicts": [],
+  "versions": [
+    {
+      "version": "1.1.0",
+      "released": "2026-12-27",
+      "asset": {
+        "url": "https://github.com/KingofKFCJamal/Dead-Line-GTA6/releases/download/v1.1/Dead-Line-1.1.zip",
+        "sha256": "9e0f1a90aa052e67bbcaa77b42163d878b7bd6b70d23d2b4bc50bff7524a97b7",
+        "size": 967130
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "PayphoneAssassins.asi",
+          "to": "{mods}/"
+        },
+        {
+          "from": "PayphoneAssassins-*.wav",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "# Dead Line 1.1\n\nAnswer ringing payphones across Leonida to take on ten story-mode contracts. Each completed hit unlocks the next. The contract board shows the terms, and the mission HUD tracks objectives, time, and failure reasons.\n\n## Install\n\nCopy the ASI and all five WAV files into your ViceHook mods folder. Open Dead Line from ViceMenu > Plugins or hold LB + RB on a controller. You can also stand beside a ringing payphone to accept the next contract.\n\nBuilt against the ViceHook 0.16.0 SDK for GTA VI story mode, Xbox Series build 1.0.2.1. The latest boss arrival change passed the host checks and still needs an in-game retest.  Calls in this build use the in-game prompt.\n\n\n"
+      }
+    }
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "schema": 1,
+  "id": "fart-n-poop",
+  "name": "Fart N Poop",
+  "author": "Premium-Slice",
+  "homepage": "https://github.com/Premium-Slice/FartNPoop",
+  "license": "MIT",
+  "kind": "mod",
+  "category": [
+    "gameplay"
+  ],
+  "summary": {
+    "en": "Eat something, crouch and leave a poop on the pavement, then throw it at somebody.",
+    "nl": "Eet iets, hurk neer en laat een drol achter op de stoep, en gooi die daarna naar iemand."
+  },
+  "description": {},
+  "how_to_use": {
+    "en": "Eat, crouch and keep still for 2 seconds, then press E (A on an Xbox controller).",
+    "nl": "Eet iets, hurk en blijf 2 seconden stil, druk daarna op E (A op een Xbox-controller)."
+  },
+  "images": [
+    "https://raw.githubusercontent.com/Premium-Slice/FartNPoop/main/docs/banner.jpg",
+    "https://raw.githubusercontent.com/Premium-Slice/FartNPoop/main/docs/poop.jpg",
+    "https://raw.githubusercontent.com/Premium-Slice/FartNPoop/main/docs/throw.jpg"
+  ],
+  "claims": {
+    "files": [],
+    "hotkeys": []
+  },
+  "requires": [
+    {
+      "id": "vicehook"
+    }
+  ],
+  "conflicts": [],
+  "versions": [
+    {
+      "version": "1.0.0",
+      "released": "2026-12-28",
+      "asset": {
+        "url": "https://github.com/Premium-Slice/FartNPoop/releases/download/v1.0.0/FartNPoop-1.0.0.zip",
+        "sha256": "c90583e9d7a8024d2f31eb4cc5188d54602c1334b94caa5c2ae09008c3b69767",
+        "size": 221733
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "FartNPoop.dll",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "First public release.\n\n**You need one of these** (not both):\n- [VISE](https://github.com/letilav0/VISE/releases/latest) (tested with 1.1.0)\n- [ViceHook](https://github.com/0x000NULL/vicehook/releases/latest) 0.32 or newer\n\n**Install:** unzip, and put `FartNPoop.dll` in your launcher's mods folder with the game closed. The [README](https://github.com/Premium-Slice/FartNPoop#install) has the folder for each launcher.\n\nFor GTA VI build 1.0.2.1 on PC, story mode only. Tested on Vodka with VISE 1.1.0. Vodka with ViceHook, larp / LarpCity and VIctory should work but are not tested.\n"
+      }
+    }
+  ]
+}

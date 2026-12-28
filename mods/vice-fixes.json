@@ -1,0 +1,62 @@
+{
+  "schema": 1,
+  "id": "vice-fixes",
+  "name": "Vice Fixes",
+  "author": "ttolerantss",
+  "homepage": "https://github.com/ttolerantss/ViceFixes",
+  "license": "MIT",
+  "kind": "mod",
+  "category": [
+    "gameplay"
+  ],
+  "summary": {
+    "en": "A set of small fixes: sprint indoors, first person, more trunk space, no screen filter, refuel with a jerry can and more.",
+    "nl": "Een reeks kleine verbeteringen: binnen sprinten, eerste persoon, meer kofferruimte, geen beeldfilter, tanken met een jerrycan en meer."
+  },
+  "description": {},
+  "how_to_use": {
+    "en": "Switch each fix on or off in the game's Settings. A few can only be set in plugins\\ViceFixes.ini.",
+    "nl": "Zet elke verbetering aan of uit bij de instellingen van het spel. Enkele staan alleen in plugins\\ViceFixes.ini."
+  },
+  "images": [
+    "https://raw.githubusercontent.com/ttolerantss/ViceFixes/main/assets/hero.webp"
+  ],
+  "claims": {
+    "files": [],
+    "hotkeys": []
+  },
+  "requires": [
+    {
+      "id": "vise",
+      "min": "0.4.0"
+    }
+  ],
+  "conflicts": [],
+  "versions": [
+    {
+      "version": "0.1.0",
+      "released": "2026-12-28",
+      "asset": {
+        "url": "https://github.com/ttolerantss/ViceFixes/releases/download/v0.1.0/ViceFixes-0.1.0.zip",
+        "sha256": "346feef3e90dcc9b3014cffd26f29f3b15585d2c25f1600925591c16594784a4",
+        "size": 1894698
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "ViceFixes-0.1.0/ViceFixes.asi",
+          "to": "{exe}/plugins/"
+        }
+      ],
+      "keep_on_update": [
+        "{exe}/plugins/ViceFixes.ini"
+      ],
+      "changelog": {
+        "en": "First release. One `ViceFixes.asi` with all 11 fixes, for GTA VI Xbox Series build 1.0.2.1 on PC with VISE. **The same file works in VODKA and in Tequila (Classic and native).**\n\n## Install\n\n1. Close the game.\n2. Copy `ViceFixes.asi` into the launcher's `plugins` folder:\n   - **VODKA:** `%LOCALAPPDATA%\\VODKA\\plugins`\n   - **Tequila:** the `plugins` folder next to `tequila.exe`\n3. Start the game. Turn fixes on and off in the game's Settings screen, section **Vice Fixes**.\n\nUse `ViceFixes.asi` *or* files from `single fixes`, not both. To uninstall, delete the `.asi`, `.ini` and `.log` files.\n\n## Fixes\n\nQuitGame, HideStore, NoForcedWalk (sprint indoors), Prone, FirstPerson (with FOV), NoScreenFilter, NoFlightLimits, MoreVehicleStorage (roof box trunk space, back-seat bags, tidy bags), GasCan, JacketRestore, NpcClothing (off by default).\n\n## Launcher support\n\n- **VODKA:** works with VODKA's own first-person FOV slider. Most fixes have been seen working in VODKA on earlier builds; this exact build hasn't been run there yet.\n- **Tequila:** reads Tequila's settings folder for the FOV slider, accepts the native version's larger game image, and finds Tequila's SDL3 for the tidy shortcut. Classic: QuitGame, HideStore, NoForcedWalk, Prone and FirstPerson seen working. Native: not tested yet.\n\n## Fixed in this build\n\n- No more freezes from JacketRestore (frames of 100 to 670 ms every half second) or slow Prone frames: memory checks no longer use a Windows call that gets slow in the game'"
+      }
+    }
+  ]
+}

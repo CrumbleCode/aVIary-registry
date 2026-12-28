@@ -1,0 +1,67 @@
+{
+  "schema": 1,
+  "id": "borealis",
+  "name": "Borealis",
+  "author": "aFasfq",
+  "homepage": "https://github.com/aFasfq/Borealis",
+  "license": "None given",
+  "kind": "mod",
+  "category": [
+    "gameplay"
+  ],
+  "summary": {
+    "en": "Northern lights and other sky colours, with an editor for your own.",
+    "nl": "Noorderlicht en andere luchtkleuren, met een editor voor je eigen ontwerp."
+  },
+  "description": {},
+  "how_to_use": {
+    "en": "Delete opens Sky Studio, Page Up goes to the next night sky and Page Down turns the colours off.",
+    "nl": "Delete opent Sky Studio, Page Up gaat naar de volgende nachthemel en Page Down zet de kleuren uit."
+  },
+  "images": [
+    "https://raw.githubusercontent.com/aFasfq/Borealis/main/docs/studio.png",
+    "https://raw.githubusercontent.com/aFasfq/Borealis/main/docs/swatches.png",
+    "https://raw.githubusercontent.com/aFasfq/Borealis/main/docs/night.png"
+  ],
+  "claims": {
+    "files": [],
+    "hotkeys": [
+      "Delete",
+      "PageUp",
+      "PageDown"
+    ]
+  },
+  "requires": [
+    {
+      "id": "vicehook"
+    }
+  ],
+  "conflicts": [],
+  "versions": [
+    {
+      "version": "1.2.0-alpha.3",
+      "released": "2026-12-28",
+      "asset": {
+        "url": "https://github.com/aFasfq/Borealis/releases/download/v1.2.0-alpha.3/Borealis-1.2.0-alpha.3.zip",
+        "sha256": "ce698b588594b263a7b09aa93610dbb9449c498c48d5498e2000963d5dd28b40",
+        "size": 12945
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "scripts/Borealis/**",
+          "to": "{mods}/scripts/Borealis/"
+        }
+      ],
+      "keep_on_update": [
+        "{mods}/scripts/Borealis/store.json"
+      ],
+      "changelog": {
+        "en": "## Pick one download\n\n- **[main.lua](https://github.com/aFasfq/Borealis/releases/download/v1.2.0-alpha.3/main.lua)** — standalone. Put it in mods/scripts/Borealis. No modules or manifest required.\n- **[Borealis-1.2.0-alpha.3.zip](https://github.com/aFasfq/Borealis/releases/download/v1.2.0-alpha.3/Borealis-1.2.0-alpha.3.zip)** — extract into mods for the full folder, manifest and guide.\n\nKeep store.json when updating. The separate source-code archives are for developers.\n\n## Open Sky Studio\n\nPress **Delete** with ViceMenu closed, or choose **Open sky studio** from the Lua mods menu.\n\n- Choose between 12 swatches, drag RGB sliders, preview edits, undo and save three looks.\n- Preview day, twilight or night lighting independently of the saved mode. Steady mode now tints the night sky as well as the stars and airglow.\n- Try the new reflection controls and the 60-second wet-road preview. The actual reflection depends on the game, weather, surface and camera.\n- Sky status logs delayed field readback to help diagnose changes that are hard to see.\n\nTested offline on ViceHook 0.28.1 and 0.36.0. Live rendering and reflection appearance still need testing. [Report a problem](https://github.com/aFasfq/Borealis/issues)."
+      }
+    }
+  ]
+}

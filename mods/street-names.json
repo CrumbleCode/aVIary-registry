@@ -1,0 +1,61 @@
+{
+  "schema": 1,
+  "id": "street-names",
+  "name": "Street Names",
+  "author": "DarthPotato",
+  "homepage": "https://github.com/DarthPotato/street-names",
+  "license": "MIT",
+  "kind": "mod",
+  "category": [
+    "gameplay"
+  ],
+  "summary": {
+    "en": "Shows the name of the street you are on in the bottom right corner, like in GTA V.",
+    "nl": "Toont rechtsonder de naam van de straat waar je bent, zoals in GTA V."
+  },
+  "description": {},
+  "how_to_use": {
+    "en": "The name shows when you get into a vehicle and when you press D-pad down.",
+    "nl": "De naam verschijnt als je instapt en als je op D-pad omlaag drukt."
+  },
+  "images": [
+    "https://raw.githubusercontent.com/DarthPotato/street-names/main/docs/boat.jpg",
+    "https://raw.githubusercontent.com/DarthPotato/street-names/main/docs/screenshot.jpg"
+  ],
+  "claims": {
+    "files": [],
+    "hotkeys": []
+  },
+  "requires": [
+    {
+      "id": "vicehook",
+      "min": "0.10.1"
+    }
+  ],
+  "conflicts": [],
+  "versions": [
+    {
+      "version": "0.8.2",
+      "released": "2026-12-27",
+      "asset": {
+        "url": "https://github.com/DarthPotato/street-names/releases/download/v0.8.2/street-names-0.8.2.zip",
+        "sha256": "94e83cf438b4825093502df568a8650cf02a3912d33bb8dc45e825d5b2d7e296",
+        "size": 173822
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "asi/StreetNames.asi",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "New in 0.8.2:\n- Fixed: switching the mod off in Kerosene (Addon Settings) only removed its page. Now it really stops, and it stays off the next time you start the game.\n- In Kerosene's Clean Recording Mode, nothing of the mod is on the screen.\n- After loading a save while sitting in a car, or changing to a character who sits in one, the street shows.\n- The font's name in StreetNames.ini can have accents or another alphabet in it, whatever editor saved the file.\n- A place or size you changed right before reloading your mods is saved.\n- The help lines fit in ViceMenu now.\n\nTested on VODKA (ViceHook 0.35.0, and VISE 0.9.9) and on larp-more-better 0.8.1 (VISE 1.0.1).\n\nBy DarthPotato and Claude.\n"
+      }
+    }
+  ]
+}

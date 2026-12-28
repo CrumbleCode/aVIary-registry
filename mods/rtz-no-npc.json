@@ -1,0 +1,65 @@
+{
+  "schema": 1,
+  "id": "rtz-no-npc",
+  "name": "RTZ No NPC",
+  "author": "apotyonpython",
+  "homepage": "https://github.com/apotyonpython/RTZ_NoNPC",
+  "license": "MIT",
+  "kind": "mod",
+  "category": [
+    "gameplay"
+  ],
+  "summary": {
+    "en": "Clears the streets of pedestrians, or of pedestrians and traffic.",
+    "nl": "Haalt de voetgangers van de straat, of de voetgangers en het verkeer."
+  },
+  "description": {},
+  "how_to_use": {
+    "en": "F1 turns it on or off, Ctrl + F1 changes the mode.",
+    "nl": "F1 zet de mod aan of uit, Ctrl + F1 wisselt de stand."
+  },
+  "images": [
+    "https://raw.githubusercontent.com/apotyonpython/RTZ_NoNPC/main/before-traffic.webp",
+    "https://raw.githubusercontent.com/apotyonpython/RTZ_NoNPC/main/after-empty-world.webp",
+    "https://raw.githubusercontent.com/apotyonpython/RTZ_NoNPC/main/after-interchange.png"
+  ],
+  "claims": {
+    "files": [],
+    "hotkeys": [
+      "F1",
+      "Ctrl+F1"
+    ]
+  },
+  "requires": [
+    {
+      "id": "vise",
+      "min": "1.0.1"
+    }
+  ],
+  "conflicts": [],
+  "versions": [
+    {
+      "version": "0.1.5",
+      "released": "2026-12-26",
+      "asset": {
+        "url": "https://github.com/apotyonpython/RTZ_NoNPC/releases/download/v0.1.5/RTZ-No-NPC-v0.1.5-Windows-x64.zip",
+        "sha256": "85f0e7c1ebf6202de438cf56328e0829fa7228856f4d10bf9ea0a59c7ee52eac",
+        "size": 14926
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "scripts/**",
+          "to": "{exe}/scripts/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "**Requires VISE 1.0.1 with the Luau plugin.** For offline GTA VI Story Mode on build 1.0.2.1.\n\nKeep the roads busy while clearing the sidewalks, empty the streets entirely, or switch back to normal NPCs and traffic.\n\n## Choose a population setting\n\n- **No pedestrians** removes NPCs on foot while keeping traffic moving.\n- **Empty world** clears ambient pedestrians and NPC traffic across the map. This is the default on first launch.\n- **Normal population** returns control to the game. Press **F1** to switch the mod off and let the streets fill up again.\n\nPress **Ctrl + F1** while the mod is on to cycle modes, including **Quiet streets** and **Busy streets**. You can also use **VISE → Extensions & Custom Menus → RTZ NPC MOD**.\n\n## What to expect\n\n**Player vehicles left outside may despawn.** Park vehicles you want to keep in a garage and save your game before enabling the mod.\n\nInitial cleanup can take **up to 30 seconds**. You may notice a few stutters or longer frame times while the mod clears NPCs and vehicles that have already loaded. An occasional NPC may still appear briefly. With **Remove leftovers** enabled by default, the mod removes those NPCs as they come into range.\n\nStory characters and indoor shop staff may remain. The mod pauses during missions and cutscenes by default. If normal traffic does not return after you switch the mod off, restart the game.\n\n## Install\n\nClose the game and launcher. If you used the v0.1.4 test build, move `plugins/rtz_nonpc_engine.asi` ou"
+      }
+    }
+  ]
+}

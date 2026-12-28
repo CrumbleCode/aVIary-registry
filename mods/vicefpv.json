@@ -1,0 +1,65 @@
+{
+  "schema": 1,
+  "id": "vicefpv",
+  "name": "ViceFPV",
+  "author": "Claus-GS",
+  "homepage": "https://github.com/Claus-GS/ViceFPV",
+  "license": "MIT",
+  "kind": "mod",
+  "category": [
+    "vehicles",
+    "camera"
+  ],
+  "summary": {
+    "en": "Fly an FPV drone anywhere with your own radio, with real acro controls.",
+    "nl": "Vlieg overal met een FPV-drone met je eigen zender, met echte acro-besturing."
+  },
+  "description": {},
+  "how_to_use": {
+    "en": "You need a radio with EdgeTX or OpenTX in USB joystick mode. In the drone, F9 opens the menu and F7 switches controls. Use one FPV mod at a time.",
+    "nl": "Je hebt een zender met EdgeTX of OpenTX in USB-joystickmodus nodig. In de drone opent F9 het menu en wisselt F7 de besturing. Gebruik één FPV-mod tegelijk."
+  },
+  "images": [
+    "https://raw.githubusercontent.com/Claus-GS/ViceFPV/main/docs/media/water.webp",
+    "https://raw.githubusercontent.com/Claus-GS/ViceFPV/main/docs/media/alley.webp"
+  ],
+  "claims": {
+    "files": [],
+    "hotkeys": [
+      "F7",
+      "F9"
+    ]
+  },
+  "requires": [
+    {
+      "id": "vicehook",
+      "min": "0.24.0"
+    }
+  ],
+  "conflicts": [],
+  "versions": [
+    {
+      "version": "0.14.1",
+      "released": "2026-12-28",
+      "asset": {
+        "url": "https://github.com/Claus-GS/ViceFPV/releases/download/v0.14.1/ViceFPV-0.14.1.zip",
+        "sha256": "6a77e7602705134469a3dc371b85dcf88e008f548562d6ea51ad36690342bbf9",
+        "size": 358015
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "asi/ViceFPV.asi",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "\n- The name is written ViceFPV everywhere now, in the menu too. Nothing else has changed.\n\n\n**Install:** close the game, then `install.bat -Mod ViceFPV-0.14.1.zip` from ViceHook's folder.\nOr by hand: `asi\\ViceFPV.asi` into the mods folder beside `ViceHook.dll`.\nNeeds ViceHook 0.24.0 or newer, and a radio in USB joystick mode.\n"
+      }
+    }
+  ]
+}
