@@ -57,6 +57,29 @@
       "changelog": {
         "en": "**Design it. Build it. Live in it.** The first public release of Vice Coast Living, a free and open-source real estate mod for single-player Grand Theft Auto VI.\n\n- Buy one of twelve furnished homes, or create your own at a door of the city.\n- Design it in VCL Studio: plan, 3D, walk-through, ready-made apartments. Then send it to the game.\n- Furnish it with 6,975 of the game's own objects, paint the walls and do the repairs by hand.\n- Rent it out to tenants with a character of their own.\n\n## Which file?\n\nOne is enough. Each holds the mod and the Studio.\n\n| File | For |\n|---|---|\n| `VCL-Setup.exe` | VCL Desktop, installed in Windows. It puts the mod in your game, keeps copies, and opens the Studio in its own window |\n| `VCL-Desktop-Portable.zip` | The same application with nothing to install: extract it, start `VCL.exe` |\n| `Vice-Coast-Living-0.1.0.zip` | The mod and the Studio without the application, with scripts you can read |\n\n## Before you start\n\n1. **Copy your story saves somewhere safe.** VCL writes in them.\n2. You need your own copy of the game (build 1.0.2.1) in story mode, and [VISE](https://github.com/letilav0/VISE/releases) 0.9.7 or later, by letilav0. VCL provides neither.\n3. Install with VCL Desktop, or follow [INSTALLATION.md](https://github.com/is2baad/Vice-Coast-Living/blob/main/INSTALLATION.md). In the game, press **M**.\n\n**Windows will probably warn you**: `VCL.exe` and `VCL-Setup.exe` are not signed. Compare the file with the SHA-256 below before you go on "
       }
+    },
+    {
+      "version": "0.1.1",
+      "released": "2026-12-28",
+      "asset": {
+        "url": "https://github.com/is2baad/Vice-Coast-Living/releases/download/v0.1.1/Vice-Coast-Living-0.1.1.zip",
+        "sha256": "be49e2bfcbd08a2807065dc6fb4d57bd5942e214a1f21617cb372b449298d58b",
+        "size": 5506362
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "Vice-Coast-Living-0.1.1/scripts/**",
+          "to": "{exe}/scripts/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "Repairs for Vice Coast Living 0.1.0. **Your homes, leases and saves are kept.**\r\n\r\n## Update\r\n\r\n1. Close the game.\r\n2. **With VCL Desktop:** run the new `VCL-Setup.exe`, or start the new portable copy, and let it update the mod in your game. **With the ZIP:** extract it, and run `install\\Install-VCL.cmd` over 0.1.0.\r\n3. Start the game again. Never change scripts while it runs.\r\n\r\n## Repaired\r\n\r\n- **Doors, people and objects that stopped answering after a while.** VCL used up places that the game shares between all scripts. It gives them back now.\r\n- **Interior doors** that opened and never closed. If you stand in the way, your character takes a step aside by himself.\r\n- **Fridge**: your char"
+      }
     }
   ]
 }

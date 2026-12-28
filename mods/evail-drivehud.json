@@ -41,10 +41,10 @@
         "size": 744561
       },
       "builds": {
-        "larpcity": "untested",
-        "vodka": "works",
         "larp-more-better": "works",
-        "larp-more-better-native": "works"
+        "larp-more-better-native": "works",
+        "larpcity": "untested",
+        "vodka": "works"
       },
       "install": [
         {
@@ -55,6 +55,106 @@
       "keep_on_update": [],
       "changelog": {
         "en": "## Fixed\n- **ViceX works together with DriveHUD.** DriveHUD wrote over the start of a function ViceX looks for, so most of ViceX turned itself off when DriveHUD loaded first. The load order doesn't matter any more. Arrow up in the F3 menu doesn't pull out the phone with ViceX in either.\n- **Beside map sits right next to the minimap in both sizes.** The game has Settings > UI > Minimap Size, and DriveHUD only knew the large one, so with the normal size there was a gap. Now it follows the map, also when you change the size while playing.\n- **It follows HUD Placement and HUD Scale in larp-more-better** (F10 > Overlay, ultrawide only). A larger map no longer ends up under the speedometer.\n- **Hidden while the idle camera wanders.** When you sat still in a car for a minute, the speedometer stayed on screen, cut off by the black bar.\n\nTested in larp-more-better v0.9.1 at 1440p and in a 2560x1080 window. Not tested in vodka this time, or on a real ultrawide screen.\n\n## Install or update\nDownload `evail-drivehud-v2.2.2.zip`, unzip it and run `install.cmd`. Your settings are kept.\n"
+      }
+    },
+    {
+      "version": "2.2.1",
+      "released": "2026-12-26",
+      "asset": {
+        "url": "https://github.com/evaildev/DriveHUD/releases/download/v2.2.1/evail-drivehud-v2.2.1.zip",
+        "sha256": "d6c72d19781ccc26d81f879a84feaa58e782c537fb266bd94e6a251ee89c44c4",
+        "size": 740287
+      },
+      "builds": {
+        "larp-more-better": "untested",
+        "larp-more-better-native": "works",
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "evail-drivehud-v2.2.1/files/drivehud.dll",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "## Fixed\n- **DriveHUD now works in larp-more-better v0.9.0.** That version turns the game into its own `larp.exe`, and DriveHUD 2.2.0 took it for another build of the game and stayed out.\n- **The installer finds larp-more-better v0.9.0**, where `larp.exe` has moved out of the `bin` folder.\n- **Your style, size and other choices come along** when you go from an older larp-more-better to v0.9.0, which looks for them in another folder.\n\nTested in larp-more-better v0.9.0 at 1440p. Not tested there in 4K or in a race.\n\nThis page is now called DriveHUD instead of vodka-evail. Old links to the page and the downloads still lead here.\n\n## Install or update\nDownload `evail-drivehud-v2.2.1.zip`, unzip "
+      }
+    },
+    {
+      "version": "2.2.0",
+      "released": "2026-12-24",
+      "asset": {
+        "url": "https://github.com/evaildev/DriveHUD/releases/download/v2.2.0/evail-drivehud-v2.2.0.zip",
+        "sha256": "0193fbd5505925134b70beb256ecba68e958ab24c4a035f3f8622aacdd181971",
+        "size": 739614
+      },
+      "builds": {
+        "larp-more-better": "untested",
+        "larp-more-better-native": "broken",
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "evail-drivehud-v2.2.0/files/drivehud.dll",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "## New\n- **Two new places for the speedometer** (Position in the F3 menu): *Beside map*, right next to the minimap, and *Lower left*, the minimap's own corner, for playing with the minimap off.\n\n## Fixed\n- **Motorcycles showed R in first gear**, and every gear after it was one too low.\n- **4K: the speedometer disappeared while you held up on the D-pad to talk.** It now slides above the choices and back down when you let go.\n- **Settings were forgotten when the game is on drive G:** They are now kept in the `mods` folder too.\n- **The speedometer stayed on top of the pause menu.** It is now hidden there, in Settings and in Photo Studio.\n- **Phone messages ended up behind the speedometer** on s"
+      }
+    },
+    {
+      "version": "2.1.2",
+      "released": "2026-12-23",
+      "asset": {
+        "url": "https://github.com/evaildev/DriveHUD/releases/download/v2.1.2/evail-drivehud-v2.1.2.zip",
+        "sha256": "4e13d30d4c15b8f6f1ae17449d20ca8ba58b5cd0f0e26005cd6d827d82888679",
+        "size": 732579
+      },
+      "builds": {
+        "larp-more-better": "untested",
+        "larp-more-better-native": "broken",
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "evail-drivehud-v2.1.2/files/drivehud.dll",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "## Fixed\n- **No speedometer and no menu when another program takes over the picture**, such as an overlay. DriveHUD now notices it and takes its place back after a few seconds. If you saw nothing at all from DriveHUD, please try this version.\n- **4K: the speedometer covered what you can say to people.** It now hides while you hold up on the D-pad and comes back when you let go.\n- **4K: messages on the phone** were half covered. The speedometer now moves up above them, and down again afterwards.\n- **Electric cars stayed in gear 1.** Many of them only have one gear, so the speedometer now shows D.\n- **Many vehicles had pale colours.** DriveHUD now asks the game what kind of vehicle it is, so s"
+      }
+    },
+    {
+      "version": "2.1.1",
+      "released": "2026-12-22",
+      "asset": {
+        "url": "https://github.com/evaildev/DriveHUD/releases/download/v2.1.1/evail-drivehud-v2.1.1.zip",
+        "sha256": "582cf418da459caa64ad020e2c7eae4f8ee0cc1f665fcd7bf76709d1e54e5b91",
+        "size": 720519
+      },
+      "builds": {
+        "larp-more-better": "untested",
+        "larp-more-better-native": "broken",
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "evail-drivehud-v2.1.1/files/drivehud.dll",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "## Fixed\n- **The game could freeze while it starts** when DriveHUD runs beside ViceHook, or another mod that hooks into the game the same way. The picture stood still and the game closed after about a minute. It happened now and then, and starting again helped. If you use ViceHook, please update.\n\nTested with vodka v0.9.0 and larp-more-better v0.8.1, with all the mods on the README's list running.\n\n## Install or update\nDownload `evail-drivehud-v2.1.1.zip`, unzip it and run `install.cmd`. Your settings are kept.\n"
       }
     }
   ]

@@ -53,6 +53,29 @@
       "changelog": {
         "en": "Drivers now also wait behind you at drawbridges, and the mod notices sooner that a railroad crossing is closing.\n\n**New**\n- Drawbridges: drivers wait behind you and keep quiet while the bridge is closed. This starts when the game closes the road, well before the gate comes down.\n- Railroad crossings: the mod notices earlier that a crossing is closing, also before the gate comes down. An open crossing still changes nothing.\n- Performance: a check of the game's memory that could be slow on some PCs is gone. If an earlier version slowed your game down while you stood still, this one should help.\n- The debug view has a second panel, `PERFORMANCE`, which shows what each part of the mod costs. The debug view is still off by default.\n\n**Still slow for you?** Please send a screenshot of both debug panels. [How to do that](https://github.com/dydrmr/WaitYourTurn#is-the-mod-slow-for-you)\n\n**Install or update:** copy `WaitYourTurn.asi` into your mods folder, next to `ViceHook.dll`, replacing the old one, and start the game.\n\nNeeds ViceHook 0.12.0 or newer; 0.32.0 or newer is recommended.\n"
       }
+    },
+    {
+      "version": "1.1.0",
+      "released": "2026-12-26",
+      "asset": {
+        "url": "https://github.com/dydrmr/WaitYourTurn/releases/download/v1.1.0/WaitYourTurn.1.1.0.zip",
+        "sha256": "df9ec656b168667efe631f569e05f88440944dcd3919ac255f3b63a3b8c2796b",
+        "size": 135137
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "WaitYourTurn.asi",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "Drivers now also wait behind you at stop signs and closed railroad crossings, and the mod does less work per frame.\r\n\r\n**New**\r\n- Stop signs: drivers wait behind you and keep quiet for up to 30 seconds. To change that, set `StopSignSeconds` in the optional ini; 0 turns it off.\r\n- Railroad crossings: they wait while the crossing is closed. An open crossing changes nothing.\r\n- Less work per frame. If 1.0.0 stuttered for you while you stood still, please try this version, with ViceHook 0.32.0 or newer.\r\n- The debug view has a new, easier to read panel, which also shows what the mod costs per frame. It is still off by default.\r\n\r\n**Install or update:** copy `WaitYourTurn.asi` into your mods fold"
+      }
     }
   ]
 }

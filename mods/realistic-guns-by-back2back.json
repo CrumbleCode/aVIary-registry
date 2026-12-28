@@ -168,6 +168,33 @@
       "changelog": {
         "en": "- Indoor shots are louder, sharper and less of a \"thud\"\r\n- New in the END menu: \"Show version text\" hides the small text at the bottom left\r\n- New download without the installer (NO_INSTALLER): a normal zip, just copy two folders. Also easier on Linux\r\n\r\nRequires VISE: https://github.com/letilav0/VISE/releases/latest"
       }
+    },
+    {
+      "version": "11.25",
+      "released": "2026-12-28",
+      "asset": {
+        "url": "https://github.com/FnafguyBE/realistic-guns-by-back2back/releases/download/v11.25/Realistic_Guns_v11.25_NO_INSTALLER_by_Back2Back.zip",
+        "sha256": "7eb93816613c99f568cca2d89ecf923500b85cece40752ab3649a3137760c4f5",
+        "size": 430445452
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "mods/**",
+          "to": "{exe}/mods/"
+        },
+        {
+          "from": "scripts/**",
+          "to": "{exe}/scripts/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "- New: guns on helicopters and mounted guns are clear and loud, also in missions and cutscenes\r\n- New: guns get a little softer while Jason and Lucia talk in a mission. On or off in the END menu\r\n- New: guns have their own under water sound\r\n- New: guns sound duller with headphones or earbuds on. On or off in the END menu\r\n- Fixed: your own shots now always come from the middle, whatever shoulder the camera is behind\r\n- Fixed: some shots were silent or too soft in missions and cutscenes\r\n- Fixed: shots right next to you were too soft\r\n\r\nNo installer or Linux? Delete the 3 old files named in the README first.\r\n\r\nRequires VISE: https://github.com/letilav0/VISE/releases/latest"
+      }
     }
   ]
 }

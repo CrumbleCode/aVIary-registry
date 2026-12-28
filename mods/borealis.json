@@ -137,6 +137,31 @@
       "changelog": {
         "en": "## Native atmosphere\nThis alpha replaces the previous screen overlay with game timecycle controls. The game renders sky scattering, moon colour, airglow, cirrus and four layers of starlight. Four day presets blend into seven night palettes.\n\n**Download Borealis-1.2.0-alpha.1.zip below.** Extract into Tequila's mods folder with the game closed. Keep store.json if upgrading. Remove the previous mod's .bin masks, which are no longer used. In story mode open ViceMenu → Lua mods → Borealis Alpha → Check sky status.\n\n### What to test\n- Look past building edges and tree branches, then enter an interior. Page Down should release all changes.\n- After dark, compare Polar Lights and Milky Way. Try chan"
       }
+    },
+    {
+      "version": "1.2.0-alpha.5",
+      "released": "2026-12-28",
+      "asset": {
+        "url": "https://github.com/aFasfq/Borealis/releases/download/v1.2.0-alpha.5/Borealis-1.2.0-alpha.5.zip",
+        "sha256": "4d0e4d758fdd9d513b9295d72ecd8605d983a46c7f01d89a1c958c966643f44e",
+        "size": 17231
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "scripts/Borealis/**",
+          "to": "{mods}/scripts/Borealis/"
+        }
+      ],
+      "keep_on_update": [
+        "{mods}/scripts/Borealis/store.json"
+      ],
+      "changelog": {
+        "en": "## Starlight and Blue hour\n\nSelect **Delete → Day and night → Apricot / Starlight** for a warm day and blue airglow after dark. Three quick pairs set both clock slots in one step. Existing game scene preferences carry over.\n\n- Two new built-in scenes bring the total to nine. The game receives a 0.65-second transition request.\n- Custom lighting softens stars and galaxy intensity under heavy cloud and carries twilight colours into reflected light.\n- Strength waits for a changed game effect index. The stability guard checks the last frame before applying more edits.\n\n**Install one download** with the game closed. Put main.lua in mods/scripts/Borealis or extract the ZIP into mods. Keep store.jso"
+      }
     }
   ]
 }
