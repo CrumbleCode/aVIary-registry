@@ -76,7 +76,8 @@
       "install": [
         {
           "from": "ghosty224.blackline-private/scripts/**",
-          "to": "{exe}/scripts/"
+          "to": "{exe}/scripts/",
+          "web": true
         }
       ],
       "keep_on_update": [

@@ -52,6 +52,11 @@
         {
           "from": "TideFM-0.3.3/Manual/plugins/**",
           "to": "{exe}/plugins/"
+        },
+        {
+          "from": "TideFM-0.3.3/Manual/plugins/tidefm-menu-032.exe",
+          "to": "{exe}/plugins/",
+          "program": true
         }
       ],
       "keep_on_update": [
@@ -75,6 +80,11 @@
         {
           "from": "TideFM-0.3.2/Manual/plugins/**",
           "to": "{exe}/plugins/"
+        },
+        {
+          "from": "TideFM-0.3.2/Manual/plugins/tidefm-menu-032.exe",
+          "to": "{exe}/plugins/",
+          "program": true
         }
       ],
       "keep_on_update": [

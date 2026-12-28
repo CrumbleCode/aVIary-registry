@@ -50,6 +50,11 @@
         {
           "from": "mods/**",
           "to": "{mods}/"
+        },
+        {
+          "from": "mods/Custom Characters/loader/CustomCharacters.exe",
+          "to": "{mods}/Custom Characters/loader/",
+          "program": true
         }
       ],
       "keep_on_update": [],
@@ -70,6 +75,11 @@
         {
           "from": "mods/**",
           "to": "{mods}/"
+        },
+        {
+          "from": "mods/Custom Characters/loader/CustomCharacters.exe",
+          "to": "{mods}/Custom Characters/loader/",
+          "program": true
         }
       ],
       "keep_on_update": [],
@@ -90,6 +100,11 @@
         {
           "from": "mods/**",
           "to": "{mods}/"
+        },
+        {
+          "from": "mods/Custom Characters/loader/CustomCharacters.exe",
+          "to": "{mods}/Custom Characters/loader/",
+          "program": true
         }
       ],
       "keep_on_update": [],
@@ -110,6 +125,11 @@
         {
           "from": "mods/**",
           "to": "{mods}/"
+        },
+        {
+          "from": "mods/Custom Characters/loader/CustomCharacters.exe",
+          "to": "{mods}/Custom Characters/loader/",
+          "program": true
         }
       ],
       "keep_on_update": [],
@@ -130,6 +150,11 @@
         {
           "from": "mods/**",
           "to": "{mods}/"
+        },
+        {
+          "from": "mods/Custom Characters/loader/CustomCharacters.exe",
+          "to": "{mods}/Custom Characters/loader/",
+          "program": true
         }
       ],
       "keep_on_update": [],

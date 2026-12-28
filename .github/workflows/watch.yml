@@ -20,7 +20,7 @@ concurrency:
   cancel-in-progress: false
 
 env:
-  TOOLS_REV: 965cabf011bb88cf91508e67518415b6fd5e37fa
+  TOOLS_REV: 298476fe3861f8a41b2625f4d7ed27fc829e3ef4
 
 jobs:
   watch:
