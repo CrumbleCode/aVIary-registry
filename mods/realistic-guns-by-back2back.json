@@ -1,0 +1,43 @@
+{
+  "schema": 1,
+  "id": "realistic-guns-by-back2back",
+  "name": "realistic-guns-by-back2back",
+  "author": "FnafguyBE",
+  "homepage": "https://github.com/FnafguyBE/realistic-guns-by-back2back",
+  "license": "",
+  "kind": "mod",
+  "category": [],
+  "summary": {
+    "en": "Dynamic gun sounds and real weapon names for GTA VI. Requires VISE.",
+    "nl": "TODO: één eenvoudige zin over wat de mod doet."
+  },
+  "description": {},
+  "how_to_use": {
+    "en": "TODO: e.g. In the game, press F4.",
+    "nl": "TODO: bv. Druk in het spel op F4."
+  },
+  "images": [],
+  "claims": {
+    "files": [],
+    "hotkeys": []
+  },
+  "requires": [],
+  "conflicts": [],
+  "versions": [
+    {
+      "version": "11.23",
+      "released": "2026-12-28",
+      "asset": {
+        "url": "https://github.com/FnafguyBE/realistic-guns-by-back2back/releases/download/v11.23/Realistic_Guns_v11.23_by_Back2Back.zip",
+        "sha256": "2d80898a3b8988aff9bf0cea694f5034bc26da166ba85f80a2a7fa80fb450457",
+        "size": 328943628
+      },
+      "builds": {},
+      "install": [],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "- New: realistic gun smoke. After a long spray the barrel keeps smoking for a moment\r\n- New in the END menu: \"Gun smoke\" on or off\r\n\r\nRequires VISE: https://github.com/letilav0/VISE/releases/latest"
+      }
+    }
+  ]
+}
