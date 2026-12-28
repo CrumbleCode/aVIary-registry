@@ -1,0 +1,60 @@
+{
+  "schema": 1,
+  "id": "leonida-shiftworks",
+  "name": "Leonida ShiftWorks",
+  "author": "CarbonatedSnot",
+  "homepage": "https://github.com/CarbonatedSnot/Leonida-Shiftworks",
+  "license": "MIT",
+  "kind": "mod",
+  "category": [
+    "vehicles"
+  ],
+  "summary": {
+    "en": "A realistic manual gearbox: shift yourself, with a gauge that shows the gear and revs.",
+    "nl": "Een realistische handgeschakelde versnellingsbak: schakel zelf, met een meter die versnelling en toeren toont."
+  },
+  "description": {},
+  "how_to_use": {
+    "en": "F6 (controller: View) opens the screens. In a car, M (controller: L3) switches manual shifting on.",
+    "nl": "F6 (controller: View) opent de schermen. In een auto zet M (controller: L3) handmatig schakelen aan."
+  },
+  "images": [],
+  "claims": {
+    "files": [],
+    "hotkeys": [
+      "F6",
+      "M"
+    ]
+  },
+  "requires": [
+    {
+      "id": "vicehook"
+    }
+  ],
+  "conflicts": [],
+  "versions": [
+    {
+      "version": "0.9.2",
+      "released": "2026-12-19",
+      "asset": {
+        "url": "https://github.com/CarbonatedSnot/Leonida-Shiftworks/releases/download/v0.9.2/ShiftWorks.asi",
+        "sha256": "eb7324964cdd66b23e72efa32019789104000717ecd7e07006769cd8ba4323cb",
+        "size": 419840
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "ShiftWorks.asi",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "Every warning line - clutch-in timing, grinding, the reverse report - now hangs under the gauge plate's left edge instead of floating beside it, so it reads as part of the instrument that produced it. The README also gained a Credit section and dropped the build-claim paragraph.\n\n- `ShiftWorks.asi` - 419,840 bytes, sha256 `eb7324964cdd66b23e72efa32019789104000717ecd7e07006769cd8ba4323cb`\n- `lsw-chrome.zip` - 2,955,574 bytes, sha256 `15b2ffab4dc2914ae295ac537f365e40b8f6eac39bae1f9815ecebe2650beb34`, byte-identical to v0.9.1's\n- Source: tag `v0.9.2` on main.\n- Built and host-tested (1,796 assertions, all suites green). Not installed on the test machine; install only with VODKA and the launcher closed."
+      }
+    }
+  ]
+}
