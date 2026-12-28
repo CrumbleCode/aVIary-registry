@@ -1,9 +1,9 @@
 {
   "schema": 1,
   "id": "wardrobe-fashion",
-  "name": "Wardrobe Fashion",
+  "name": "Leonida Fashion",
   "author": "morechaoskev",
-  "homepage": "https://github.com/morechaoskev/wardrobe-fashion",
+  "homepage": "https://github.com/morechaoskev/leonida-fashion",
   "license": "GPL-3.0",
   "kind": "mod",
   "category": [
@@ -14,16 +14,16 @@
     "nl": "Pas kleren, kapsels, tatoeages en sieraden, of word iemand anders uit het spel."
   },
   "description": {
-    "en": "One menu to browse by brand, without any other mod. On VODKA, Native mods must be on in the launcher's Mods tab.",
-    "nl": "Eén menu om per merk te zoeken, zonder andere mod. Op VODKA moet Native mods aan staan op het tabblad Mods van de launcher."
+    "en": "One menu to browse by brand, without any other mod. On VODKA, Native mods must be on in the launcher's Mods tab. Called Wardrobe Fashion before 0.6.",
+    "nl": "Eén menu om per merk te zoeken, zonder andere mod. Op VODKA moet Native mods aan staan op het tabblad Mods van de launcher. Heette voor 0.6 Wardrobe Fashion."
   },
   "how_to_use": {
     "en": "F3 opens the menu a few seconds after you are in the game.",
     "nl": "F3 opent het menu, een paar seconden nadat je in het spel bent."
   },
   "images": [
-    "https://raw.githubusercontent.com/morechaoskev/wardrobe-fashion/main/docs/images/cover.jpg",
-    "https://raw.githubusercontent.com/morechaoskev/wardrobe-fashion/main/docs/images/menu.jpg"
+    "https://raw.githubusercontent.com/morechaoskev/leonida-fashion/main/docs/images/cover.jpg",
+    "https://raw.githubusercontent.com/morechaoskev/leonida-fashion/main/docs/images/menu.jpg"
   ],
   "claims": {
     "files": [],
@@ -38,7 +38,7 @@
       "version": "0.5.1",
       "released": "2026-12-27",
       "asset": {
-        "url": "https://github.com/morechaoskev/wardrobe-fashion/releases/download/v0.5.1/wardrobe-fashion-v0.5.1.zip",
+        "url": "https://github.com/morechaoskev/leonida-fashion/releases/download/v0.5.1/wardrobe-fashion-v0.5.1.zip",
         "sha256": "0bd6742eba15f160408b369b13ef051b7fbdc5e514f74d78a137f77015ba9332",
         "size": 1792684
       },
@@ -63,7 +63,7 @@
       "version": "0.5.0",
       "released": "2026-12-27",
       "asset": {
-        "url": "https://github.com/morechaoskev/wardrobe-fashion/releases/download/v0.5.0/wardrobe-fashion-v0.5.0.zip",
+        "url": "https://github.com/morechaoskev/leonida-fashion/releases/download/v0.5.0/wardrobe-fashion-v0.5.0.zip",
         "sha256": "3e269f1b0491266e818a2ad9a4c02fd61f2559fe53da37ffd5a1ef46efc4d085",
         "size": 1784682
       },
@@ -82,6 +82,31 @@
       ],
       "changelog": {
         "en": "The same download as the [mod post](https://gta6-mods.fr/en/wardrobe-fashion/). Unzip it, put `WardrobeFashion.asi` into `vodka\\mods` (or VISE's `plugins` folder) and press F3. Coming from 0.3.0 or older, delete the old `viper_wardrobe_fashion.dll` first. Full steps are in the README.\n\n\n- **A new look.** Chrome, hot pink and dark glass in the style of the 2000s: every row has a picture, tabs and buttons shine, and the card shows the colors of a piece as dots.\n- **Brands.** A section of its own for 90 brands of the game, each with a picture and lettering drawn for this mod. A brand has a page for each kind of thing it makes. 31 of them say which real brand players and the press see in them, l"
+      }
+    },
+    {
+      "version": "0.6.1",
+      "released": "2026-12-28",
+      "asset": {
+        "url": "https://github.com/morechaoskev/leonida-fashion/releases/download/v0.6.1/leonida-fashion-0.6.1.zip",
+        "sha256": "beb6f4ef199f113d05458a1dfb0a429c5bf121bf43eb0b2fecde1389d4f60f15",
+        "size": 2377280
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "LeonidaFashion.asi",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [
+        "{mods}/LeonidaFashion.toml"
+      ],
+      "changelog": {
+        "en": "Close the game, unzip the download and put `LeonidaFashion.asi` into `vodka\\mods` (or VISE's `plugins` folder) in place of the old one, then press **F3**. Or double-click `Update Leonida Fashion.bat`, which does that for VODKA. Your looks and settings stay.\n\n**Fixed**\n\n- **Your clothes stay on in cars, on missions and at the wheel.** When the game takes them off, they go back on within a few seconds of standing still. A hat, glasses, a mask or a haircut you get in between stays on too. You no longer need **Keep my clothes** on **Always** for that.\n- **Carrying a bag of loot** (#1): the game can refuse new clothes then. The menu tells you so now, and your kept clothes go on by themselves once your hands are free.\n- **Dressed when you get up.** What Jason or Lucia had on is back a few steps from the bed.\n- **The camera finds the free side** next to walls and doors.\n\n**Also new**\n\n- **Cross Patch Jeans** and **Graffiti Patch Jeans** have names. Typing \"cross patch\", \"chrome hearts\" or \"jordan\" finds what you mean.\n- The settings say that underwear always stays on, and where to choose it.\n\n**Tested:** 192 automatic checks passed. An earlier build of 0.6.1 ran in the game (version 1.0.2.1, VODKA 0.9.2); the fixes for cars, missions and loot came after that and have not been tried in the running game yet. If something looks wrong, please open an issue or leave a comment on the mod page.\n\nEverything that changed is in the [changelog](https://github.com/morechaoskev/leonida-fashion/b"
       }
     }
   ]

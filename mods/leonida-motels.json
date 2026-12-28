@@ -41,7 +41,9 @@
         "sha256": "47a687239d550134602fffe5004730cafeeeb1f519940ca8eefd90177cab4a9c",
         "size": 255559
       },
-      "builds": {},
+      "builds": {
+        "larp-more-better-native": "broken"
+      },
       "install": [
         {
           "from": "Motels.dll",
@@ -61,7 +63,9 @@
         "sha256": "cc131c34fa6059b4c94874ffffef9e2d2e4126610ace78132c24c94f588a46c7",
         "size": 253990
       },
-      "builds": {},
+      "builds": {
+        "larp-more-better-native": "broken"
+      },
       "install": [
         {
           "from": "Motels.dll",
@@ -81,7 +85,9 @@
         "sha256": "981a59f82daa270d7e3c24122f5b961b7ec1e59f2d59ddb1c07078afe57a8990",
         "size": 184562
       },
-      "builds": {},
+      "builds": {
+        "larp-more-better-native": "broken"
+      },
       "install": [
         {
           "from": "Motels.dll",
@@ -101,7 +107,9 @@
         "sha256": "b96c7df91c795c81417ee27ffb8beff2188f31a7bdff1a676016c8bd255aaaed",
         "size": 186049
       },
-      "builds": {},
+      "builds": {
+        "larp-more-better-native": "broken"
+      },
       "install": [
         {
           "from": "Motels.dll",

@@ -220,6 +220,10 @@
         {
           "from": "dial_*.png",
           "to": "{mods}/"
+        },
+        {
+          "from": "*_light*.png",
+          "to": "{mods}/"
         }
       ],
       "keep_on_update": [],

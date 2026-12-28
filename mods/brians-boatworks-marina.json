@@ -39,7 +39,9 @@
         "sha256": "f12ada1b0b93a5d6da89b01ea839408c1584fa90196d6e68bc969db4893c7c69",
         "size": 711780
       },
-      "builds": {},
+      "builds": {
+        "larp-more-better-native": "broken"
+      },
       "install": [
         {
           "from": "mods/**",
@@ -59,7 +61,9 @@
         "sha256": "48efed461804fc7b9732c87250c43694e66f780a2df90ff6bf0b1ae676f6cb8b",
         "size": 854430
       },
-      "builds": {},
+      "builds": {
+        "larp-more-better-native": "broken"
+      },
       "install": [
         {
           "from": "mods/**",
@@ -79,7 +83,9 @@
         "sha256": "f6b8b8cc5184f4eed3154f036a0b112715c197bf60a7d1b67331625b5a6a0014",
         "size": 853211
       },
-      "builds": {},
+      "builds": {
+        "larp-more-better-native": "broken"
+      },
       "install": [
         {
           "from": "mods/**",
@@ -99,7 +105,9 @@
         "sha256": "844e829e7990993a53344e6d1084d905708a2ca6e7928237d8e204c39e4e00b8",
         "size": 852532
       },
-      "builds": {},
+      "builds": {
+        "larp-more-better-native": "broken"
+      },
       "install": [
         {
           "from": "mods/**",
@@ -119,7 +127,9 @@
         "sha256": "91f1dcfdfad40d956eebf5b681cf2f2a1f29995585b61616ea609a37e8f0658a",
         "size": 963874
       },
-      "builds": {},
+      "builds": {
+        "larp-more-better-native": "broken"
+      },
       "install": [
         {
           "from": "mods/**",
@@ -139,7 +149,9 @@
         "sha256": "8572e7d7db7e5a0d3f94b15538430787c7a13e50541a43c4c1a297053f45bb63",
         "size": 713698
       },
-      "builds": {},
+      "builds": {
+        "larp-more-better-native": "broken"
+      },
       "install": [
         {
           "from": "mods/**",
@@ -159,7 +171,9 @@
         "sha256": "0f2f0c9a37e3aa11ea2343bf5f88fcb1186ae63a9eef319a3c1b7d44846931df",
         "size": 939208
       },
-      "builds": {},
+      "builds": {
+        "larp-more-better-native": "broken"
+      },
       "install": [
         {
           "from": "mods/**",
@@ -179,7 +193,9 @@
         "sha256": "25de51058a4d7aa78da2900e27ec87d22965c39dc95a7c11a62b922228cebe5d",
         "size": 937663
       },
-      "builds": {},
+      "builds": {
+        "larp-more-better-native": "broken"
+      },
       "install": [
         {
           "from": "mods/**",

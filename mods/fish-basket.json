@@ -274,8 +274,32 @@
           "to": "{exe}/scripts/"
         },
         {
-          "from": "FishBasket/Patasnijak_FishBasket_*.png",
+          "from": "FishBasket/Patasnijak_FishBasket_parts.luau",
+          "to": "{exe}/scripts/lib/"
+        },
+        {
+          "from": "FishBasket/Patasnijak_FishBasket_text.luau",
+          "to": "{exe}/scripts/lib/"
+        },
+        {
+          "from": "FishBasket/Patasnijak_FishBasket_glow.png",
           "to": "{exe}/scripts/"
+        },
+        {
+          "from": "FishBasket/Patasnijak_FishBasket_button.png",
+          "to": "{exe}/scripts/"
+        },
+        {
+          "from": "FishBasket/Patasnijak_FishBasket_cross.png",
+          "to": "{exe}/scripts/"
+        },
+        {
+          "from": "FishBasket/Patasnijak_FishBasket_circle.png",
+          "to": "{exe}/scripts/"
+        },
+        {
+          "from": "FishBasket/Patasnijak_FishBasket/**",
+          "to": "{exe}/scripts/Patasnijak_FishBasket/"
         },
         {
           "from": "FishBasket/plugins/Patasnijak_FishScale.asi",

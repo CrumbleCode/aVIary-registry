@@ -38,7 +38,9 @@
         "sha256": "3c35edb3590d472a9971bee641c8e9ce7bf3a65295b7775db76a31b41cb98177",
         "size": 254624
       },
-      "builds": {},
+      "builds": {
+        "larp-more-better-native": "broken"
+      },
       "install": [
         {
           "from": "HomeSweetHome.dll",
@@ -69,7 +71,9 @@
         "sha256": "ac43b5105a62f6faa84c1034ffa6beadbcc5d2c1170ed450268917e209240ce6",
         "size": 222298
       },
-      "builds": {},
+      "builds": {
+        "larp-more-better-native": "broken"
+      },
       "install": [
         {
           "from": "HomeSweetHome.dll",
@@ -100,7 +104,9 @@
         "sha256": "b74a8ff0dc0746e379549aabfd5c63c5e8319de78d655f0664642a5364231112",
         "size": 222250
       },
-      "builds": {},
+      "builds": {
+        "larp-more-better-native": "broken"
+      },
       "install": [
         {
           "from": "HomeSweetHome.dll",

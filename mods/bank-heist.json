@@ -4,7 +4,7 @@
   "name": "Bank Heist Mod",
   "author": "SIEMIPIER",
   "homepage": "https://github.com/SIEMIPIER/Bank-Heist-Mod",
-  "license": "MIT",
+  "license": "Free to use, change and share with credit (1.0.6 and older: MIT)",
   "kind": "mod",
   "category": [
     "gameplay"
@@ -14,8 +14,8 @@
     "nl": "Beroof als Lucia de acht bankkluizen: schakel het alarm uit, boor de deur open en ontsnap."
   },
   "description": {
-    "en": "Only Lucia can drill for now. Does not work with VISE 0.8.0 yet (the drill is not placed): keep VISE on 0.7.1 (pick 0.7.1 on VISE's page in aVIary).",
-    "nl": "Voorlopig kan alleen Lucia boren. Werkt nog niet met VISE 0.8.0 (de boor wordt niet neergezet): hou VISE op 0.7.1 (kies 0.7.1 op de pagina van VISE in aVIary)."
+    "en": "Drill the vaults of the banks, or rob the Sinfrontera National Bank with key cards, guards and a breaching charge. The author's installer also makes its own key card design and adds a song of yours; without it the mod uses cards the game already has and plays no music.",
+    "nl": "Boor de kluizen van de banken open, of overval de Sinfrontera National Bank met sleutelkaarten, bewakers en een springlading. De installer van de maker maakt ook eigen sleutelkaarten en voegt een nummer van jou toe; zonder die installer gebruikt de mod kaarten die al in het spel zitten en is er geen muziek."
   },
   "how_to_use": {
     "en": "Get a vault kit from Yasmani, cut the alarm at the bank's security PC or alarm box, then drill the vault door.",
@@ -33,7 +33,7 @@
   "requires": [
     {
       "id": "vise",
-      "min": "0.7.1"
+      "min": "0.9.0"
     }
   ],
   "conflicts": [],
@@ -242,6 +242,10 @@
       "install": [
         {
           "from": "BankHeistMod-1.1.0/bin/plugins/bhm-alarm-guard.asi",
+          "to": "{exe}/plugins/"
+        },
+        {
+          "from": "BankHeistMod-1.1.0/bin/plugins/bhm-heist.asi",
           "to": "{exe}/plugins/"
         },
         {

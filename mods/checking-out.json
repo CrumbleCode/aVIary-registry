@@ -39,7 +39,9 @@
         "sha256": "6af9269a541cad0a67c5cfaa36ef417e14cd376d22b481d12bd8a3586ab2c7f5",
         "size": 241889
       },
-      "builds": {},
+      "builds": {
+        "larp-more-better-native": "broken"
+      },
       "install": [
         {
           "from": "Starlet.dll",

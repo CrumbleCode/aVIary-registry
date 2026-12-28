@@ -65,6 +65,10 @@
         {
           "from": "plugins/outfit_order.asi",
           "to": "{exe}/plugins/"
+        },
+        {
+          "from": "scripts/outfit_order.luau",
+          "to": "{exe}/scripts/"
         }
       ],
       "keep_on_update": [],

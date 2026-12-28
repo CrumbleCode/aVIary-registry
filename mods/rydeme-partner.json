@@ -61,6 +61,29 @@
       "changelog": {
         "en": "Windows · GTA VI 1.0.2.1 · Requires the full [VISE 1.0.0 runner](https://github.com/letilav0/VISE/releases/tag/v1.0.0).\n\nClose the game and launcher. Back up scripts, profiles and matching story saves. Check your download against **SHA256SUMS.txt** and choose one installation method.\n\n- **RydeME-Partner-0.5.6.zip** includes the installer, manual files, instructions and optional settings tools. Extract outside the game folder.\n- **RydeME-Partner-0.5.6.py** is the standalone Python installer for upgrades or fresh installs. Select the game folder with F, install with 1 and verify with 2.\n-…"
       }
+    },
+    {
+      "version": "0.6.1",
+      "released": "2026-12-28",
+      "asset": {
+        "url": "https://github.com/diskondire/RydeME-Partner/releases/download/v0.6.1/RydeMe.v0.6.1.zip",
+        "sha256": "06830862e15839e2818201cdde8bc6a3e503d1927f9ed896c00ea65d7d828336",
+        "size": 5854482
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "scripts/**",
+          "to": "{exe}/scripts/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "## RydeVans and citywide transfers\n\nDrive a Vapid Shuttle with five free passenger seats. Enable Group under **Career → Booking preferences**, then choose **Ride Types → RydeVans** while offline.\n\n- Carry four or five passengers on a checked airport or hotel transfer. The first search favors the nearest reachable pickup. Later offers rotate origins and reduce repeated destinations.\n- After a hotel-to-hotel offer, dispatch favors airport transfers. The target is about 55% airport and 45% hotel across many offers. The actual mix depends on roads, rating and available destinations.\n- Earn an additional $12 per pickup kilometre beyond 3.5 km, up to $120 total pickup compensation on RydeVans. The passenger rate is unchanged.\n- Check the active ride on your phone. Driver updates can suggest where to go when no pickup is reachable. Confirmed unrelated NPC combat preserves your streak on unsafe pickup cancellation.\n\n## Manual installation\n\nWindows, GTA VI 1.0.2.1 and the full [VISE 1.0.0 runner](https://github.com/letilav0/VISE/releases/tag/v1.0.0). Choose the **RydeMe v0.6.1 ZIP** from Assets and verify it against SHA256SUMS.txt. The automatic source archives are for developers.\n\n1. Close the game, launcher and any settings watcher. Back up the existing scripts folder, hidden data, profiles and story saves.\n2. Extract outside the game and merge the included scripts folder into the game root. Overwrite matching Partner files only. Keep the existing scripts folder, settings, .data and"
+      }
     }
   ]
 }

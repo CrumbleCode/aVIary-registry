@@ -168,6 +168,10 @@
         {
           "from": "VI-Reinforced-Vehicle-Parts-0.13.3/crumple.asi",
           "to": "{mods}/"
+        },
+        {
+          "from": "VI-Reinforced-Vehicle-Parts-0.13.3/crumple-lang/**",
+          "to": "{mods}/crumple-lang/"
         }
       ],
       "keep_on_update": [],

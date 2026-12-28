@@ -48,7 +48,8 @@
       },
       "builds": {
         "larpcity": "untested",
-        "vodka": "untested"
+        "vodka": "untested",
+        "larp-more-better-native": "broken"
       },
       "install": [
         {
@@ -70,7 +71,8 @@
       },
       "builds": {
         "larpcity": "untested",
-        "vodka": "untested"
+        "vodka": "untested",
+        "larp-more-better-native": "broken"
       },
       "install": [
         {
@@ -95,7 +97,8 @@
       },
       "builds": {
         "larpcity": "untested",
-        "vodka": "untested"
+        "vodka": "untested",
+        "larp-more-better-native": "broken"
       },
       "install": [
         {
@@ -120,7 +123,8 @@
       },
       "builds": {
         "larpcity": "untested",
-        "vodka": "untested"
+        "vodka": "untested",
+        "larp-more-better-native": "broken"
       },
       "install": [
         {
@@ -145,7 +149,8 @@
       },
       "builds": {
         "larpcity": "untested",
-        "vodka": "untested"
+        "vodka": "untested",
+        "larp-more-better-native": "broken"
       },
       "install": [
         {
@@ -170,7 +175,8 @@
       },
       "builds": {
         "larpcity": "untested",
-        "vodka": "untested"
+        "vodka": "untested",
+        "larp-more-better-native": "broken"
       },
       "install": [
         {
@@ -195,7 +201,8 @@
       },
       "builds": {
         "larpcity": "untested",
-        "vodka": "untested"
+        "vodka": "untested",
+        "larp-more-better-native": "broken"
       },
       "install": [
         {
@@ -220,7 +227,8 @@
       },
       "builds": {
         "larpcity": "untested",
-        "vodka": "untested"
+        "vodka": "untested",
+        "larp-more-better-native": "broken"
       },
       "install": [
         {
@@ -245,7 +253,8 @@
       },
       "builds": {
         "larpcity": "untested",
-        "vodka": "untested"
+        "vodka": "untested",
+        "larp-more-better-native": "broken"
       },
       "install": [
         {
@@ -270,7 +279,8 @@
       },
       "builds": {
         "larpcity": "untested",
-        "vodka": "untested"
+        "vodka": "untested",
+        "larp-more-better-native": "broken"
       },
       "install": [
         {
@@ -295,7 +305,8 @@
       },
       "builds": {
         "larpcity": "untested",
-        "vodka": "untested"
+        "vodka": "untested",
+        "larp-more-better-native": "broken"
       },
       "install": [
         {
@@ -320,7 +331,8 @@
       },
       "builds": {
         "larpcity": "untested",
-        "vodka": "untested"
+        "vodka": "untested",
+        "larp-more-better-native": "broken"
       },
       "install": [
         {
@@ -345,7 +357,8 @@
       },
       "builds": {
         "larpcity": "untested",
-        "vodka": "untested"
+        "vodka": "untested",
+        "larp-more-better-native": "works"
       },
       "install": [
         {

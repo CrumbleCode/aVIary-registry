@@ -38,7 +38,9 @@
         "sha256": "c0b93ea3fa4e78dad732607f233c465642e0d6176effb933a382a33aef47c006",
         "size": 189416
       },
-      "builds": {},
+      "builds": {
+        "larp-more-better-native": "broken"
+      },
       "install": [
         {
           "from": "Gloves.dll",
@@ -60,7 +62,9 @@
         "sha256": "a41de98c11f3abca93de7bd0722c804ded15ffaca9365cc5541d80352fbc9b0a",
         "size": 329181
       },
-      "builds": {},
+      "builds": {
+        "larp-more-better-native": "broken"
+      },
       "install": [
         {
           "from": "Gloves.dll",
@@ -82,7 +86,9 @@
         "sha256": "1f5208e54f1d5ed06cae74fabb0bfefc1400c24a693d1c7ecc20f024e17fbc14",
         "size": 328352
       },
-      "builds": {},
+      "builds": {
+        "larp-more-better-native": "broken"
+      },
       "install": [
         {
           "from": "Gloves.dll",
@@ -104,7 +110,9 @@
         "sha256": "2c184541a129deeffc4a947dc787861a0ee82750a9563bbb1a008b0ccf9a3f0b",
         "size": 190069
       },
-      "builds": {},
+      "builds": {
+        "larp-more-better-native": "broken"
+      },
       "install": [
         {
           "from": "Gloves.dll",
@@ -126,7 +134,9 @@
         "sha256": "4bf6514719d06466ed13862d1d53b79fffec79d2bd828b87c8516dad76b19671",
         "size": 193370
       },
-      "builds": {},
+      "builds": {
+        "larp-more-better-native": "broken"
+      },
       "install": [
         {
           "from": "Gloves.dll",

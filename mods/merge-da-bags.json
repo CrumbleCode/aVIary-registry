@@ -94,6 +94,10 @@
         {
           "from": "VISE/merge_da_bags.luau",
           "to": "{exe}/scripts/"
+        },
+        {
+          "from": "VISE/merge_da_bags/**",
+          "to": "{exe}/scripts/merge_da_bags/"
         }
       ],
       "keep_on_update": [],

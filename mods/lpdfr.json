@@ -32,7 +32,8 @@
   },
   "requires": [
     {
-      "id": "vicehook"
+      "id": "vicehook",
+      "min": "0.36.0"
     }
   ],
   "conflicts": [],
@@ -237,6 +238,10 @@
         {
           "from": "LPDFR.asi",
           "to": "{mods}/"
+        },
+        {
+          "from": "lang/**",
+          "to": "{mods}/lpdfr/lang/"
         }
       ],
       "keep_on_update": [],

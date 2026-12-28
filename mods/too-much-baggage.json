@@ -38,7 +38,9 @@
         "sha256": "2b0b5721b5932346657bde9db0999a2580fb9bcafb2be6c672053b33c0a9b60a",
         "size": 171710
       },
-      "builds": {},
+      "builds": {
+        "larp-more-better-native": "broken"
+      },
       "install": [
         {
           "from": "StashBag.dll",
@@ -60,7 +62,9 @@
         "sha256": "fc538bc86d914482f78aec26e4c4cbba4e41b228ed5157fbb61694742e07c94c",
         "size": 290946
       },
-      "builds": {},
+      "builds": {
+        "larp-more-better-native": "broken"
+      },
       "install": [
         {
           "from": "StashBag.dll",
@@ -82,7 +86,9 @@
         "sha256": "8ce0f052ac2477c830575628d5c4e853fea12c1af2ff264277c7df9c8685388a",
         "size": 290186
       },
-      "builds": {},
+      "builds": {
+        "larp-more-better-native": "broken"
+      },
       "install": [
         {
           "from": "StashBag.dll",
@@ -104,7 +110,9 @@
         "sha256": "52c7886a41d8c0d5b79f19ee42a4732090f9e1b2737e28dc5cae4ad06855b70a",
         "size": 172475
       },
-      "builds": {},
+      "builds": {
+        "larp-more-better-native": "broken"
+      },
       "install": [
         {
           "from": "StashBag.dll",
@@ -126,7 +134,9 @@
         "sha256": "e29e927b6b82d3b8aeaa5a79e33c2fcc04eb3d60f28e42760410edeb74e6031d",
         "size": 174515
       },
-      "builds": {},
+      "builds": {
+        "larp-more-better-native": "broken"
+      },
       "install": [
         {
           "from": "StashBag.dll",
