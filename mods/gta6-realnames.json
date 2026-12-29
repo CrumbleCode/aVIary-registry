@@ -1,0 +1,65 @@
+{
+  "schema": 1,
+  "id": "gta6-realnames",
+  "name": "Real Names",
+  "author": "Standdy19",
+  "homepage": "https://github.com/Standdy19/GTA6-RealNames",
+  "license": "MIT",
+  "kind": "mod",
+  "category": [
+    "gameplay"
+  ],
+  "summary": {
+    "en": "Shows the real-world names of 59 weapons and 278 vehicles beside the game's own.",
+    "nl": "Toont de echte namen van 59 wapens en 278 voertuigen naast die van het spel."
+  },
+  "description": {},
+  "how_to_use": {
+    "en": "Works by itself. Ctrl+F11 switches the names on or off, Ctrl+Shift+F11 also adds the brands.",
+    "nl": "Werkt vanzelf. Ctrl+F11 zet de namen aan of uit, Ctrl+Shift+F11 zet er ook de merken bij."
+  },
+  "images": [
+    "https://raw.githubusercontent.com/Standdy19/GTA6-RealNames/main/screenshots/01_vehicle_hud.jpg",
+    "https://raw.githubusercontent.com/Standdy19/GTA6-RealNames/main/screenshots/02_phone_scanner.jpg",
+    "https://raw.githubusercontent.com/Standdy19/GTA6-RealNames/main/screenshots/03_weapon_wheel.jpg"
+  ],
+  "claims": {
+    "files": [],
+    "hotkeys": [
+      "Ctrl+F11",
+      "Ctrl+Shift+F11"
+    ]
+  },
+  "requires": [
+    {
+      "id": "vise",
+      "min": "0.9.0"
+    }
+  ],
+  "conflicts": [],
+  "versions": [
+    {
+      "version": "2.0.0",
+      "released": "2026-12-29",
+      "asset": {
+        "url": "https://github.com/Standdy19/GTA6-RealNames/releases/download/v2.0.0/GTA6-RealNames-v2.0.0-EN.zip",
+        "sha256": "482ed9016b9509eab530ddcb6e02e29aab45a448cd72fcfdc114fe6b154c3f1c",
+        "size": 116812
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "plugins/real_names.asi",
+          "to": "{exe}/plugins/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "## GTA VI Real-World Weapon & Vehicle Names — v2.0.0\n\nAuthor: **Standdy19** | License: **MIT** | Target: **GTA VI 1.0.2.1 + VISE Core (ABI v1.7+)**\n\nAppends real-world firearm and vehicle prototype names in parentheses right next to GTA VI's original lore names (`公爵1922 (柯尔特 M1911)`, `露西娅的'97半影使者FF ('97 三菱日蚀 ECLIPSE)`, `'77明日之星 ('75 别克 LESABRE)`), keeping the vanilla UI clean and coherent.\n\n### Live In-Game Proof (GTA VI 1.0.2.1 + VODKA v0.9.2 / VISE v0.6.0)\n\n| First-Entry Vehicle HUD | Phone Car-Scanner (Before Entering Locked Car) | Weapon Wheel |\n| :---: | :---: | :---: |\n| ![Vehicle HUD](https://raw.githubusercontent.com/Standdy19/GTA6-RealNames/main/screenshots/01_vehicle_hud.jpg) | ![Phone Scanner](https://raw.githubusercontent.com/Standdy19/GTA6-RealNames/main/screenshots/02_phone_scanner.jpg) | ![Weapon Wheel](https://raw.githubusercontent.com/Standdy19/GTA6-RealNames/main/screenshots/03_weapon_wheel.jpg) |\n\n### What's New in v2.0.0 (Complete C++20 Native Rewrite)\n- **Bypasses the 64-slot `VISE::_SET_TEXT_LABEL` limit**: All **59 weapons + 278 vehicles** (336 unique localized labels) are mounted simultaneously in memory in `< 1 ms` once the text table loads.\n- **Full VISE Core v0.6.0 compatibility**: Seamlessly coexists with VISE Core's built-in `game ui: text lookup` detour on `find_entry`.\n- **Instant 1st-entry vehicle HUD & Phone Scanner App support**: Real-world names appear the very first time you enter any street vehicle, scan locked cars with the in-game phone app, browse dealerships, or open the weapon wheel.\n- **Zero entity polling / zero FPS overhead**: Replaces runtime entity scanning and LRU eviction with a tiny 1.5s pointer check to self-heal after text-pack reloads.\n- **100% non-destructive & reversible**: Never modifies game files on disk; original text pointers are restored cleanly on `Ctrl+F11` or game exit.\n- **Zero external DLL dependencies**: Statically linked x64 PE DLL (imports only `KERNEL32.dll`, `msvcrt.dll`, `USER32.dll`).\n- **Dual "
+      }
+    }
+  ]
+}

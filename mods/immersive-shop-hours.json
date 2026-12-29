@@ -1,0 +1,62 @@
+{
+  "schema": 1,
+  "id": "immersive-shop-hours",
+  "name": "Immersive Shop Hours",
+  "author": "MasterRoshiHehe",
+  "homepage": "https://github.com/MasterRoshiHehe/Immersive-Shop-Hours",
+  "license": "MIT",
+  "kind": "mod",
+  "category": [
+    "gameplay"
+  ],
+  "summary": {
+    "en": "Shops close at night: about 900 places lock their doors, each with its own hours.",
+    "nl": "Winkels gaan 's nachts dicht: zo'n 900 zaken doen de deur op slot, elk met eigen openingstijden."
+  },
+  "description": {},
+  "how_to_use": {
+    "en": "Works by itself.",
+    "nl": "Werkt vanzelf."
+  },
+  "images": [],
+  "claims": {
+    "files": [],
+    "hotkeys": []
+  },
+  "requires": [
+    {
+      "id": "vise",
+      "min": "1.2.1"
+    }
+  ],
+  "conflicts": [],
+  "versions": [
+    {
+      "version": "0.4.1",
+      "released": "2026-12-29",
+      "asset": {
+        "url": "https://github.com/MasterRoshiHehe/Immersive-Shop-Hours/releases/download/v0.4.1/Immersive-Shop-Hours-0.4.1.zip",
+        "sha256": "9ee4fe93cb8442d92e5c09c8133cc2d00578d682d79b2ed0118a87a9d1ea9d7a",
+        "size": 117240
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "plugins/**",
+          "to": "{exe}/plugins/"
+        },
+        {
+          "from": "scripts/**",
+          "to": "{exe}/scripts/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "For Leonida 1.0.2.1 and VISE 1.2.1. Copy the `plugins` and `scripts` folders into your VISE folder.\n\nFirst public version. Locking and unlocking works in game. The way closed shops are emptied was changed in this version and has not been played yet.\n\n---\nVibecoded with Claude. Unofficial and not affiliated with the rightful copyright owners, who reserve all rights to the names and content. No game files are included.\n"
+      }
+    }
+  ]
+}

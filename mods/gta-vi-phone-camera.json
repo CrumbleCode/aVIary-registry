@@ -1,0 +1,66 @@
+{
+  "schema": 1,
+  "id": "gta-vi-phone-camera",
+  "name": "Phone Camera",
+  "author": "jinxlover",
+  "homepage": "https://github.com/jinxlover/gta-vi-phone-camera",
+  "license": "All rights reserved; using it and linking to it is allowed",
+  "kind": "mod",
+  "category": [
+    "camera"
+  ],
+  "summary": {
+    "en": "Photo shoots with your partner, more selfie faces and the phone camera in vehicles.",
+    "nl": "Fotoshoots met je partner, meer gezichten voor selfies en de telefooncamera in voertuigen."
+  },
+  "description": {},
+  "how_to_use": {
+    "en": "Open the camera on the phone. In a vehicle, hold D-pad right.",
+    "nl": "Open de camera op de telefoon. Houd in een voertuig D-pad rechts ingedrukt."
+  },
+  "images": [
+    "https://raw.githubusercontent.com/jinxlover/gta-vi-phone-camera/main/images/sitting-on-the-hood.png",
+    "https://raw.githubusercontent.com/jinxlover/gta-vi-phone-camera/main/images/lying-on-the-hood.png",
+    "https://raw.githubusercontent.com/jinxlover/gta-vi-phone-camera/main/images/with-your-partner.jpg"
+  ],
+  "claims": {
+    "files": [],
+    "hotkeys": []
+  },
+  "requires": [
+    {
+      "id": "vise",
+      "min": "0.9.0"
+    }
+  ],
+  "conflicts": [],
+  "versions": [
+    {
+      "version": "1.3.1",
+      "released": "2026-12-29",
+      "asset": {
+        "url": "https://github.com/jinxlover/gta-vi-phone-camera/releases/download/v1.3.1/GTA-VI-Phone-Camera-1.3.1.zip",
+        "sha256": "c71c62b7ada180d4f9e86c52f9c86f15ccc64299c03091b53781e75b1da0dbb5",
+        "size": 291194
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "plugins/**",
+          "to": "{exe}/plugins/"
+        },
+        {
+          "from": "scripts/**",
+          "to": "{exe}/scripts/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "**Your partner joins the photo shoot.** Is Jason or Lucia with you when you start one? They pose too, in their own clothes.\n\n- **13 poses for two:** hugs, hand in hand, arms crossed, showing off and more.\n- **Hold the left stick click** to send them away and pose alone. Hold it again to call them back.\n- The camera keeps both of you in the picture.\n\n![Two of the poses for two](https://raw.githubusercontent.com/jinxlover/gta-vi-phone-camera/main/images/with-your-partner.jpg)\n\n**Install:** get [VISE](https://github.com/letilav0/VISE/releases/latest), close the game, and extract the zip into the folder with your runner's .exe. Coming from 1.0? Extract it over the old one. Your settings and your Discord address stay.\n\nPlayed on Vodka Continued with VISE 0.7.1 and a PS5 controller. The partner poses were played as Jason with Lucia joining, not yet the other way round. Newer VISE, other runners and Xbox pads should work, but haven't been played yet.\n\n**Questions or complaints:** https://discord.gg/E8ymZpxKNc\n"
+      }
+    }
+  ]
+}

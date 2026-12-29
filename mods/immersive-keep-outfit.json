@@ -1,0 +1,58 @@
+{
+  "schema": 1,
+  "id": "immersive-keep-outfit",
+  "name": "Immersive Keep Outfit",
+  "author": "MasterRoshiHehe",
+  "homepage": "https://github.com/MasterRoshiHehe/Immersive-Keep-Outfit",
+  "license": "MIT",
+  "kind": "mod",
+  "category": [
+    "characters"
+  ],
+  "summary": {
+    "en": "Load a save and your character wears what they wore when you made it.",
+    "nl": "Laad een save en je personage draagt wat het droeg toen je opsloeg."
+  },
+  "description": {},
+  "how_to_use": {
+    "en": "Works by itself.",
+    "nl": "Werkt vanzelf."
+  },
+  "images": [],
+  "claims": {
+    "files": [],
+    "hotkeys": []
+  },
+  "requires": [
+    {
+      "id": "vise",
+      "min": "1.2.1"
+    }
+  ],
+  "conflicts": [],
+  "versions": [
+    {
+      "version": "0.3.0",
+      "released": "2026-12-29",
+      "asset": {
+        "url": "https://github.com/MasterRoshiHehe/Immersive-Keep-Outfit/releases/download/v0.3.0/Immersive-Keep-Outfit-0.3.0.zip",
+        "sha256": "57a0ac35b3a92d8d97e143b03eb1a2ffb478fe1ebfb03c70cf37b08601ab5e28",
+        "size": 7450
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "scripts/**",
+          "to": "{exe}/scripts/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "For Leonida 1.0.2.1 and VISE 1.2.1. Back up your save, then copy the `scripts` folder into your VISE folder.\n\nFirst public version. She wears after loading what she wore when you saved. Works in game. Not confirmed yet: coming back to the same clothes after a mission.\n\n---\nVibecoded with Claude. Unofficial and not affiliated with the rightful copyright owners, who reserve all rights to the names and content. No game files are included.\n"
+      }
+    }
+  ]
+}

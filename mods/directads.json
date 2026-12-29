@@ -1,0 +1,67 @@
+{
+  "schema": 1,
+  "id": "directads",
+  "name": "DirectADS",
+  "author": "WeiWuxianM",
+  "homepage": "https://github.com/WeiWuxianM/DirectADS",
+  "license": "MIT",
+  "kind": "mod",
+  "category": [
+    "weapons",
+    "camera"
+  ],
+  "summary": {
+    "en": "Aiming in first person goes straight to the sights.",
+    "nl": "In de eerste persoon mik je meteen door het vizier."
+  },
+  "description": {},
+  "how_to_use": {
+    "en": "Aim as usual. C switches to the other way of aiming.",
+    "nl": "Mik zoals altijd. Met C wissel je naar de andere manier van mikken."
+  },
+  "images": [],
+  "claims": {
+    "files": [],
+    "hotkeys": []
+  },
+  "requires": [
+    {
+      "id": "vicehook",
+      "min": "0.36.0"
+    }
+  ],
+  "conflicts": [
+    "no-forced-scope"
+  ],
+  "versions": [
+    {
+      "version": "2.5.1",
+      "released": "2026-12-28",
+      "asset": {
+        "url": "https://github.com/WeiWuxianM/DirectADS/releases/download/v2.5.1/DirectADS-2.5.1.zip",
+        "sha256": "bd0bb2df694c052314a188e56f0fdfa2f2c50c0d23f19fdfe128aa6adec9caf4",
+        "size": 31625
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "DirectADS.asi",
+          "to": "{mods}/"
+        },
+        {
+          "from": "DirectADS.ini",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [
+        "{mods}/DirectADS.ini"
+      ],
+      "changelog": {
+        "en": "First public release, for game build 1.0.2.1. Aiming in first person goes straight to the sights, C goes to the other aim, and the weapon and zoom move smoothly.\r\n\r\nYou need ViceHook. Close the game, then put DirectADS.asi and DirectADS.ini in your port's mods folder, next to ViceHook.dll. Tested with ViceHook 0.36.0 on VODKA-Continued."
+      }
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "schema": 1,
+  "id": "radio-haptics",
+  "name": "RadioHaptics",
+  "author": "davehornik",
+  "homepage": "https://github.com/davehornik/radio-haptics",
+  "license": "MIT",
+  "kind": "mod",
+  "category": [
+    "music"
+  ],
+  "summary": {
+    "en": "Feel the bass of the car radio in your DualSense controller.",
+    "nl": "Voel de bas van de autoradio in je DualSense-controller."
+  },
+  "description": {},
+  "how_to_use": {
+    "en": "Works by itself. The settings are in the VISE menu, under Extensions & Custom Menus.",
+    "nl": "Werkt vanzelf. De instellingen staan in het VISE-menu, onder Extensions & Custom Menus."
+  },
+  "images": [
+    "https://raw.githubusercontent.com/davehornik/radio-haptics/main/images/1-cover.jpg"
+  ],
+  "claims": {
+    "files": [],
+    "hotkeys": []
+  },
+  "requires": [
+    {
+      "id": "vise",
+      "min": "1.2.0"
+    }
+  ],
+  "conflicts": [],
+  "versions": [
+    {
+      "version": "1.0.0",
+      "released": "2026-12-29",
+      "asset": {
+        "url": "https://github.com/davehornik/radio-haptics/releases/download/v1.0.0/RadioHaptics-1.0.0.zip",
+        "sha256": "0f8707307e01889d2eb2f89979b4dec3f253e1867cfd823f301534680b4ee77d",
+        "size": 46023
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "plugins/**",
+          "to": "{exe}/plugins/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "First public release.\n\nThe bass of the car radio in the haptics of your DualSense, over USB and Bluetooth.\n\n**You need** GTA VI 1.0.2.1 on larp-more-better, VISE 1.2 or newer, and a DualSense.\n\n**Install:** close the game, copy `plugins` from the zip into `LarpMoreBetter/bin`, start the game.\n"
+      }
+    }
+  ]
+}

@@ -1,0 +1,68 @@
+{
+  "schema": 1,
+  "id": "burst-full-auto",
+  "name": "Burst Full-Auto",
+  "author": "THELASTWIBUPLAY",
+  "homepage": "https://github.com/THELASTWIBUPLAY/Burst-Full-Auto",
+  "license": "MIT",
+  "kind": "mod",
+  "category": [
+    "weapons"
+  ],
+  "summary": {
+    "en": "Lets burst weapons fire full-auto, with a choice of fire rates.",
+    "nl": "Laat burst-wapens volautomatisch schieten, met een keuze in vuursnelheid."
+  },
+  "description": {},
+  "how_to_use": {
+    "en": "Aim and press B. More settings are in the ViceHook menu (F4), under Burst Full-Auto Mod.",
+    "nl": "Mik en druk op B. Meer instellingen staan in het ViceHook-menu (F4), onder Burst Full-Auto Mod."
+  },
+  "images": [],
+  "claims": {
+    "files": [],
+    "hotkeys": []
+  },
+  "requires": [
+    {
+      "id": "vicehook",
+      "min": "0.12.0"
+    }
+  ],
+  "conflicts": [],
+  "versions": [
+    {
+      "version": "1.1.0",
+      "released": "2026-12-29",
+      "asset": {
+        "url": "https://github.com/THELASTWIBUPLAY/Burst-Full-Auto/releases/download/1.1.0/BurstFullAuto.zip",
+        "sha256": "20512e0a36655a38f61ee525ada8d064380f29ec9c496a538302bfb22e7caa1c",
+        "size": 99604
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "BurstFullAuto.asi",
+          "to": "{mods}/"
+        },
+        {
+          "from": "BurstFullAuto.ini",
+          "to": "{mods}/"
+        },
+        {
+          "from": "BurstFullAuto.manifest.ini",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [
+        "{mods}/BurstFullAuto.ini"
+      ],
+      "changelog": {
+        "en": "ES18 Update"
+      }
+    }
+  ]
+}

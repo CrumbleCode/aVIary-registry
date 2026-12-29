@@ -1,0 +1,64 @@
+{
+  "schema": 1,
+  "id": "phone-wallpaper",
+  "name": "Phone Wallpaper",
+  "author": "CodeChrisB",
+  "homepage": "https://github.com/CodeChrisB/PhoneWallpaperMod",
+  "license": "None given",
+  "kind": "mod",
+  "category": [
+    "menus"
+  ],
+  "summary": {
+    "en": "Put any picture on the in-game phone: a photo you took in the game or a file from your PC.",
+    "nl": "Zet elke foto op de telefoon in het spel: een foto uit het spel of een bestand van je pc."
+  },
+  "description": {},
+  "how_to_use": {
+    "en": "On the phone, open Settings > Wallpaper.",
+    "nl": "Open op de telefoon Instellingen > Achtergrond."
+  },
+  "images": [
+    "https://raw.githubusercontent.com/CodeChrisB/PhoneWallpaperMod/main/pictures/1-home-screen.jpg"
+  ],
+  "claims": {
+    "files": [],
+    "hotkeys": []
+  },
+  "requires": [
+    {
+      "id": "vise",
+      "min": "1.1.0"
+    }
+  ],
+  "conflicts": [],
+  "versions": [
+    {
+      "version": "1.0.0",
+      "released": "2026-12-28",
+      "asset": {
+        "url": "https://github.com/CodeChrisB/PhoneWallpaperMod/releases/download/v1.0.0/PhoneWallpaper-1.0.0.zip",
+        "sha256": "f9f400c660758a8cd2a7da36436ead80368f080fbccafd5f4da6599835e578e3",
+        "size": 483301
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "plugins/**",
+          "to": "{exe}/plugins/"
+        },
+        {
+          "from": "scripts/**",
+          "to": "{exe}/scripts/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "**Put any picture on your in-game phone.** Use a photo you took in Leonida or a file from your PC.\n\n## Features\n\n- Opens from the phone's own **Settings > Wallpaper**\n- **Select from Camera Roll:** your in-game photos\n- **Select from File Explorer:** jpg, png, bmp, gif, webp or tif from your PC\n- **Default Wallpapers:** the game's own list is still there\n- Move, zoom, rotate, crop or stretch the picture right on the phone\n- Your wallpaper stays after a restart\n\n## Controls\n\n| Action | Keyboard | Controller |\n|---|---|---|\n| Move | Arrow keys | Left stick / D-pad |\n| Select / save | Enter | A |\n| Back | Backspace | B |\n| Next / previous page in the camera roll | Page Down / Page Up | RB / LB |\n| Zoom | Page Up / Page Down | Right stick |\n| Rotate | Q / E | LB / RB |\n| Stretch or crop | X | X |\n\n## You need\n\n- Game build 1.0.2.1\n- VISE (tested with 1.1.0)\n\n## Install\n\nClose the game, then copy the `scripts` and `plugins` folders from the ZIP into your runner's folder, where VISE is installed. Start the game and open **Settings > Wallpaper** on the phone.\n\n## Good to know\n\n- The camera roll was tested with the VODKA runner. Other runners may show an empty roll.\n- Default Wallpapers removes your custom picture from the phone at once.\n- The file window opens on top of the game, so it is visible when you stream.\n- Single player only. Unofficial fan project, not connected to Rockstar.\n- Credits: VISE by letilav0. Drawing on the phone's screen follows Bundle Vice's vice_phone.luau (MIT).\n\nSHA-256 of `PhoneWallpaper-1.0.0.zip`: `f9f400c660758a8cd2a7da36436ead80368f080fbccafd5f4da6599835e578e3`\n"
+      }
+    }
+  ]
+}

@@ -1,0 +1,67 @@
+{
+  "schema": 1,
+  "id": "no-forced-scope",
+  "name": "No Forced Scope",
+  "author": "Peron4TheWin",
+  "homepage": "https://github.com/Peron4TheWin/NoForcedScope",
+  "license": "MIT",
+  "kind": "mod",
+  "category": [
+    "weapons",
+    "camera"
+  ],
+  "summary": {
+    "en": "Rifles with a scope aim in third person first, instead of straight through the scope.",
+    "nl": "Geweren met een richtkijker mikken eerst in de derde persoon, in plaats van meteen door de kijker."
+  },
+  "description": {},
+  "how_to_use": {
+    "en": "While aiming, press the right stick, C or the middle mouse button to look through the scope.",
+    "nl": "Druk tijdens het mikken op de rechterstick, C of de middelste muisknop om door de kijker te kijken."
+  },
+  "images": [
+    "https://raw.githubusercontent.com/Peron4TheWin/NoForcedScope/main/screenshots/cover.png"
+  ],
+  "claims": {
+    "files": [],
+    "hotkeys": []
+  },
+  "requires": [
+    {
+      "id": "vicehook",
+      "min": "0.28.1"
+    }
+  ],
+  "conflicts": [],
+  "versions": [
+    {
+      "version": "1.0.0",
+      "released": "2026-12-27",
+      "asset": {
+        "url": "https://github.com/Peron4TheWin/NoForcedScope/releases/download/v1.0.0/NoForcedScope.zip",
+        "sha256": "2acba7dd07b6de5dc123b9e1fb033441136802737fb68b7ade70aa9a969bc384",
+        "size": 88346
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "NoForcedScope.asi",
+          "to": "{mods}/"
+        },
+        {
+          "from": "NoForcedScope.ini",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [
+        "{mods}/NoForcedScope.ini"
+      ],
+      "changelog": {
+        "en": "**No Forced Scope 1.0.0** — scoped rifles in GTA VI story mode aim in third person by default, while the sights key still toggles the scope view.\n\nBuilt for the **Black Eagle Import M306 TMR**, whose long-range scope normally forces first person as soon as you aim.\n\n**What it does**\n- The M306 TMR aims over the shoulder in third person by default.\n- Press **R3 / right-stick click** (**C** or **middle mouse** on VODKA) while aiming to look through the scope; press again to return to third person.\n- Releasing aim resets to third person for the next aim.\n- Also fixes the other long-range scope feature (400).\n- Data-only patch: no game code is hooked or modified.\n\n**Install**\n1. Install ViceHook 0.28.1 or newer.\n2. Copy `NoForcedScope.asi` (and optionally `NoForcedScope.ini`) into your `mods` folder, next to `ViceHook.dll`.\n3. Start the game and equip the scoped rifle.\n\nCheck `NoForcedScope.log` in the `mods` folder; the active plugin logs `patched scope feature 250 ...` and `active: M306 TMR scope now uses third-person aim; R3/C still toggles the scope`.\n\n**Requirements**\n- GTA VI Xbox build 1.0.2.1 (PE timestamp 1794606036)\n- ViceHook 0.28.1+ (VODKA / VIctory / larp family), Story Mode\n- Tested on VODKA 0.9.1 with ViceHook 0.28.1\n\n**Notes**\n- Standalone ViceHook plugin: no VISE, no menu, no hotkeys.\n- `NoForcedScope.ini`: `Enabled=0` restores the game's default behaviour.\n- No hooks/code caves; runs alongside other ViceHook plugins. Sniper rifles with integral scopes are not affected.\n\nSource and full README: https://github.com/Peron4TheWin/NoForcedScope\n"
+      }
+    }
+  ]
+}

@@ -1,0 +1,63 @@
+{
+  "schema": 1,
+  "id": "car-names",
+  "name": "Car Names",
+  "author": "dsvipeer",
+  "homepage": "https://github.com/dsvipeer/Car-Names-GTA6",
+  "license": "All rights reserved; using it and linking to it is allowed",
+  "kind": "mod",
+  "category": [
+    "vehicles"
+  ],
+  "summary": {
+    "en": "Give any car the name you want, add-on cars too.",
+    "nl": "Geef elke auto de naam die je wilt, ook toegevoegde auto's."
+  },
+  "description": {},
+  "how_to_use": {
+    "en": "Write your names in scripts\\lib\\car_names_list.luau, one line per car.",
+    "nl": "Zet je namen in scripts\\lib\\car_names_list.luau, één regel per auto."
+  },
+  "images": [
+    "https://raw.githubusercontent.com/dsvipeer/Car-Names-GTA6/main/images/cover.jpg",
+    "https://raw.githubusercontent.com/dsvipeer/Car-Names-GTA6/main/images/in-game.jpg"
+  ],
+  "claims": {
+    "files": [],
+    "hotkeys": []
+  },
+  "requires": [
+    {
+      "id": "vise",
+      "min": "0.9.10"
+    }
+  ],
+  "conflicts": [],
+  "versions": [
+    {
+      "version": "1.0",
+      "released": "2026-12-28",
+      "asset": {
+        "url": "https://github.com/dsvipeer/Car-Names-GTA6/releases/download/v1.0/zVipeer-CarNames-v1.0.zip",
+        "sha256": "d1043bfe2860e29b752e94abe41326ea1344aa8121141d84ccd2ba885329e62a",
+        "size": 7966
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "scripts/**",
+          "to": "{exe}/scripts/"
+        }
+      ],
+      "keep_on_update": [
+        "{exe}/scripts/lib/car_names_list.luau"
+      ],
+      "changelog": {
+        "en": "First version. Give any car in GTA VI the name you want, add-on cars included.\n\n**Requirements**\n- GTA VI 1.0.2.1 on PC, single player\n- [VISE](https://github.com/letilav0/VISE/releases/latest) 0.9.10 or newer, with its Luau plugin\n\nUnzip and follow `README.txt`, or see the [install steps](https://github.com/dsvipeer/Car-Names-GTA6#install)."
+      }
+    }
+  ]
+}

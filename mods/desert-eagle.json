@@ -1,0 +1,68 @@
+{
+  "schema": 1,
+  "id": "desert-eagle",
+  "name": "Desert Eagle",
+  "author": "CodeChrisB",
+  "homepage": "https://github.com/CodeChrisB/DesertEagleMod",
+  "license": "None given",
+  "kind": "mod",
+  "category": [
+    "weapons"
+  ],
+  "summary": {
+    "en": "Turns the Fairview Kalinga .50 pistol into a chrome Desert Eagle, with its own model, sounds and stats.",
+    "nl": "Maakt van de Fairview Kalinga .50 een verchroomde Desert Eagle, met eigen model, geluid en eigenschappen."
+  },
+  "description": {},
+  "how_to_use": {
+    "en": "Buy or pick up the Fairview Kalinga .50. The changed stats can be switched off in the VISE menu.",
+    "nl": "Koop of vind de Fairview Kalinga .50. De aangepaste eigenschappen kun je uitzetten in het VISE-menu."
+  },
+  "images": [
+    "https://raw.githubusercontent.com/CodeChrisB/DesertEagleMod/main/docs/preview.png"
+  ],
+  "claims": {
+    "files": [],
+    "hotkeys": []
+  },
+  "requires": [
+    {
+      "id": "vise",
+      "min": "1.1.0"
+    }
+  ],
+  "conflicts": [],
+  "versions": [
+    {
+      "version": "0.1.2",
+      "released": "2026-12-29",
+      "asset": {
+        "url": "https://github.com/CodeChrisB/DesertEagleMod/releases/download/v0.1.2/DesertEagle-0.1.2.zip",
+        "sha256": "b272f3e50ad7ad973bf7285387816ff9d72291c92416ab7517eb95f8ae0e8396",
+        "size": 8425856
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "mods/**",
+          "to": "{exe}/mods/"
+        },
+        {
+          "from": "plugins/**",
+          "to": "{exe}/plugins/"
+        },
+        {
+          "from": "scripts/**",
+          "to": "{exe}/scripts/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "**Changed in 0.1.2:** the zip and the repository now contain a guide for the white gun problem (`white-texture-fix.md`): cause, fix and how to check it. The mod itself is the same as 0.1.1.\n\nTurns the game's \"Fairview Kalinga .50\" pistol into a chrome Desert Eagle .50 AE with moving slide and trigger, own name, menu icon, sounds and stats. Single player, game build 1.0.2.1, tested with VISE 1.1.0.\n\n**Install:** close the game, then copy the `mods`, `plugins` and `scripts` folders from the zip into your runner's folder, where VISE is installed. Details and known limits are in the README inside the zip.\n\n**Gun white?** Set `enable_plugin_watch = false` in `vise.ini` and restart the game.\n\n**With Chriss SBR 2:** replace `plugins\\kriss_store.asi` when asked, this one is newer and works for both.\n\n**Credits:**\n- Gun model: [\"desert eagle (FREE MODEL)\"](https://sketchfab.com/3d-models/desert-eagle-free-model-32838f1430494894911b077ab281b6a7) by javadbayat, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), changed\n- Shot: [The Free Firearm Sound Library](https://opengameart.org/content/the-free-firearm-sound-library) by Ben Jaszczak, Brian Nelson, Kevin Heras and team (CC0 1.0)\n- Reload: [Gun reload sounds](https://opengameart.org/content/gun-reload-sounds) by SpringySpringo (CC0 1.0)\n\nSHA-256 of `DesertEagle-0.1.2.zip`: `b272f3e50ad7ad973bf7285387816ff9d72291c92416ab7517eb95f8ae0e8396`\n"
+      }
+    }
+  ]
+}

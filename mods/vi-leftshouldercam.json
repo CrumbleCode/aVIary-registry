@@ -1,0 +1,55 @@
+{
+  "schema": 1,
+  "id": "vi-leftshouldercam",
+  "name": "VI Left Shoulder Cam",
+  "author": "C-Real-Em",
+  "homepage": "https://github.com/C-Real-Em/VI-LeftShoulderCam",
+  "license": "MIT",
+  "kind": "mod",
+  "category": [
+    "camera"
+  ],
+  "summary": {
+    "en": "Switch the camera between your left and right shoulder.",
+    "nl": "Wissel de camera tussen je linker- en rechterschouder."
+  },
+  "description": {},
+  "how_to_use": {
+    "en": "Press the right stick twice. Needs a controller.",
+    "nl": "Druk twee keer op de rechterstick. Je hebt een controller nodig."
+  },
+  "images": [],
+  "claims": {
+    "files": [],
+    "hotkeys": []
+  },
+  "requires": [
+    {
+      "id": "vicehook",
+      "min": "0.14.2"
+    }
+  ],
+  "conflicts": [],
+  "versions": [
+    {
+      "version": "1.0.0",
+      "released": "2026-12-27",
+      "asset": {
+        "url": "https://github.com/C-Real-Em/VI-LeftShoulderCam/releases/download/gta/VI-LeftShoudleCamMod.zip",
+        "sha256": "0e81da5c858fdffd0d870d81e1b5110964dd5f8a3936a5b532661c7365424b61",
+        "size": 28437
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "mods/VI-LeftShoulderCam.asi",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": []
+    }
+  ]
+}

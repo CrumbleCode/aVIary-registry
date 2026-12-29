@@ -1,0 +1,67 @@
+{
+  "schema": 1,
+  "id": "no-adrenaline-effect",
+  "name": "No Adrenaline Effect",
+  "author": "Joune61",
+  "homepage": "https://github.com/Joune61/No-Adrenaline-Effect",
+  "license": "None given",
+  "kind": "mod",
+  "category": [
+    "gameplay"
+  ],
+  "summary": {
+    "en": "Removes the yellow tint, blur and shaking after an adrenaline shot. The adrenaline itself still works.",
+    "nl": "Haalt de gele gloed, de waas en het trillen na een adrenalineprik weg. De adrenaline zelf blijft werken."
+  },
+  "description": {},
+  "how_to_use": {
+    "en": "Works by itself.",
+    "nl": "Werkt vanzelf."
+  },
+  "images": [
+    "https://raw.githubusercontent.com/Joune61/No-Adrenaline-Effect/main/resimler/kurulum-en.png",
+    "https://raw.githubusercontent.com/Joune61/No-Adrenaline-Effect/main/resimler/kurulum-tr.png"
+  ],
+  "claims": {
+    "files": [],
+    "hotkeys": []
+  },
+  "requires": [
+    {
+      "id": "vise",
+      "min": "1.0.0"
+    }
+  ],
+  "conflicts": [],
+  "versions": [
+    {
+      "version": "1.0.0",
+      "released": "2026-12-28",
+      "asset": {
+        "url": "https://github.com/Joune61/No-Adrenaline-Effect/releases/download/v1.0.0/No_Adrenaline_Effect-1.0.0.zip",
+        "sha256": "f45ff832f1088481096b391e72e8a3eab5f152915277990e77c3f805802f27ef",
+        "size": 238896
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "plugins/No_Adrenaline_Effect.asi",
+          "to": "{exe}/plugins/"
+        },
+        {
+          "from": "plugins/No_Adrenaline_Effect.ini",
+          "to": "{exe}/plugins/"
+        }
+      ],
+      "keep_on_update": [
+        "{exe}/plugins/No_Adrenaline_Effect.ini"
+      ],
+      "changelog": {
+        "en": "First release.\n\nRemoves the yellow tint, flash, blur, shaking colours and grain you get after an adrenaline shot. Adrenaline itself works as before, and other effects such as knockout and Focus are not touched.\n\n**Install:** download `No_Adrenaline_Effect-1.0.0.zip`, extract it, close the game, open `No_Adrenaline_Effect-Setup.exe` and click **INSTALL**. It finds your port and can download VISE if you do not have it. To install by hand, copy the two files in `plugins` into your port's `plugins` folder.\n\n**Settings:** `plugins/No_Adrenaline_Effect.ini` has `yellow` and `blur`, each `off`, `half` or `game`.\n\n**Needs:** GTA VI 1.0.2.1 and [VISE](https://github.com/letilav0/VISE).\n\nPlayed on VODKA. On other ports only the installation was tested. The installer is not signed, so Windows may show a warning. SHA-256 sums are in `SHA256SUMS.txt`.\n"
+      }
+    }
+  ]
+}

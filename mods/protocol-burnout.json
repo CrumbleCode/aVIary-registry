@@ -1,0 +1,56 @@
+{
+  "schema": 1,
+  "id": "protocol-burnout",
+  "name": "Protocol: Burnout",
+  "author": "fbxx0",
+  "homepage": "https://github.com/fbxx0/Protocol-Burnout",
+  "license": "GPL-3.0",
+  "kind": "mod",
+  "category": [
+    "vehicles",
+    "camera"
+  ],
+  "summary": {
+    "en": "Steering wheels with force feedback, manual gears, head tracking and adjustable mirrors.",
+    "nl": "Racesturen met force feedback, handmatig schakelen, head tracking en verstelbare spiegels."
+  },
+  "description": {},
+  "how_to_use": {
+    "en": "Press F9 (or RB + D-pad down) and set up your wheel under Controls.",
+    "nl": "Druk op F9 (of RB + D-pad omlaag) en stel je stuur in onder Controls."
+  },
+  "images": [],
+  "claims": {
+    "files": [],
+    "hotkeys": [
+      "F9"
+    ]
+  },
+  "requires": [],
+  "conflicts": [],
+  "versions": [
+    {
+      "version": "0.8",
+      "released": "2026-12-29",
+      "asset": {
+        "url": "https://github.com/fbxx0/Protocol-Burnout/releases/download/0.8/Protocol-Burnout-0.8.zip",
+        "sha256": "78ea5c66fc6f19c016f08b786d23eaeb5273d0bec3fc634ac515ccc41b72ab6c",
+        "size": 1034407
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "ProtocolBurnout.dll",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "## What's new\r\n\r\n- Redesigned interface and customizable digital HUD.\r\n- Integrated mirror adjustment with automatic per-vehicle saving.\r\n- Added Eco, Comfort, Standard, Sport and Drift driving profiles.\r\n- Added adjustable throttle response and Custom profile support.\r\n- Improved manual clutch engagement and vehicle coasting.\r\n- Added configurable menu keyboard shortcut.\r\n- Improved controller input handling and fixed indicator issues after closing the menu.\r\n\r\n## Installation\r\n\r\nDownload **Protocol-Burnout-0.8.zip**, close the game and launcher, then copy **ProtocolBurnout.dll** into your launcher's **mods** folder. Keep your existing INI files and vehicle profiles. Disable separate Camera Tools and Better Car Mirrors DLLs; their features are integrated.\r\n\r\nOpen the menu with **F9** or **RB/R1 + D-pad Down**. Configure devices in **Controls**. Manual installation only; no installer, companion app or VISE dependency. Targets game build **1.0.2.1 / Windows x64**; other launchers and hardware require compatible interfaces.\r\n\r\n## Preview\r\n\r\n![Interface](https://github.com/fbxx0/Protocol-Burnout/releases/download/0.8/Preview.png)\r\n\r\n![Digital HUD](https://github.com/fbxx0/Protocol-Burnout/releases/download/0.8/Preview-HUD.png)\r\n\r\n*Previews use the actual UI renderer; they are not in-game screenshots.*\r\n\r\n## Credits\r\n\r\nThis modification would not have been possible without **Wheel Bridge by maruyamajin** and **GTA6-Wheel by kipavy**.\r\n\r\n[Support FBX](https://buymeacoffee.com/fbxx)\r\n"
+      }
+    }
+  ]
+}

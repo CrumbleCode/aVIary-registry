@@ -1,0 +1,76 @@
+{
+  "schema": 1,
+  "id": "saddlegear",
+  "name": "SaddleGear",
+  "author": "banane-dev",
+  "homepage": "https://github.com/banane-dev/GTA6-SaddleGear-Motorcycle-Stash",
+  "license": "The author's own terms",
+  "kind": "mod",
+  "category": [
+    "vehicles",
+    "gameplay"
+  ],
+  "summary": {
+    "en": "Keep 2 to 10 stash bags on your motorcycle, and change outfits at it.",
+    "nl": "Bewaar 2 tot 10 tassen op je motor, en kleed je erbij om."
+  },
+  "description": {},
+  "how_to_use": {
+    "en": "Carry a bag to the tail of your parked motorcycle and press X. Empty the bike before you remove the mod.",
+    "nl": "Draag een tas naar de achterkant van je geparkeerde motor en druk op X. Maak de motor leeg voordat je de mod verwijdert."
+  },
+  "images": [
+    "https://raw.githubusercontent.com/banane-dev/GTA6-SaddleGear-Motorcycle-Stash/main/assets/SaddleGear-Cover.jpg",
+    "https://raw.githubusercontent.com/banane-dev/GTA6-SaddleGear-Motorcycle-Stash/main/assets/screenshots/SaddleGear-Stash-Bag.jpg",
+    "https://raw.githubusercontent.com/banane-dev/GTA6-SaddleGear-Motorcycle-Stash/main/assets/screenshots/SaddleGear-Bag-List.jpg",
+    "https://raw.githubusercontent.com/banane-dev/GTA6-SaddleGear-Motorcycle-Stash/main/assets/screenshots/SaddleGear-Bike-Marker.jpg"
+  ],
+  "claims": {
+    "files": [],
+    "hotkeys": []
+  },
+  "requires": [
+    {
+      "id": "vicehook",
+      "min": "0.35.0"
+    }
+  ],
+  "conflicts": [
+    "bikestash"
+  ],
+  "versions": [
+    {
+      "version": "1.0.1",
+      "released": "2026-12-29",
+      "asset": {
+        "url": "https://github.com/banane-dev/GTA6-SaddleGear-Motorcycle-Stash/releases/download/v1.0.1/SaddleGear-1.0.1-VODKA.zip",
+        "sha256": "cc61edba2bb5821c22cf6d05c1c65fa68ca2d1baa288c95e58df085e8b3d2264",
+        "size": 310183
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "SaddleGear.asi",
+          "to": "{mods}/"
+        },
+        {
+          "from": "SaddleGear.ini",
+          "to": "{mods}/"
+        },
+        {
+          "from": "Localization/SaddleGear/**",
+          "to": "{mods}/Localization/SaddleGear/"
+        }
+      ],
+      "keep_on_update": [
+        "{mods}/SaddleGear.ini"
+      ],
+      "changelog": {
+        "en": "## Changes in 1.0.1\n\nSaddleGear now finds its INI and translations in the plugin folder. Existing SaddleGear.bags files beside ViceHook.dll stay in use. If both locations contain a journal, the mod warns you and leaves both intact.\n\nThe ASI now declares its ViceHook dependency so loaders can identify it before startup.\n\n## Installation\n\nGTA VI Story Mode 1.0.2.1 (build 1794606036) on Windows x64. Use the ZIP for a full install. Close the game and keep a backup of your INI. Make a separate manual save before playing. Back up SaddleGear.bags as well.\n\n- **VISE with its ViceHook bridge** — put the mod in `plugins` beside the runner. LarpMoreBetter usually uses `bin\\plugins`. Use this layout for VODKA Continued with VISE.\n- **Standalone ViceHook** — use the active `mods` folder containing `ViceHook.dll`.\n\nInstall only one copy. Keep the ASI and INI together. Merge the Localization folder. Restart the game after updating.\n\n[Full guide](https://github.com/banane-dev/GTA6-SaddleGear-Motorcycle-Stash/blob/v1.0.1/README.md) · [Deutsch](https://github.com/banane-dev/GTA6-SaddleGear-Motorcycle-Stash/blob/v1.0.1/docs/Deutsch.md) · [Français](https://github.com/banane-dev/GTA6-SaddleGear-Motorcycle-Stash/blob/v1.0.1/docs/Francais.md)\n"
+      }
+    }
+  ]
+}

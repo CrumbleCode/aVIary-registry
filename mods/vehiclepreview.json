@@ -1,0 +1,76 @@
+{
+  "schema": 1,
+  "id": "vehiclepreview",
+  "name": "VehiclePreview",
+  "author": "banane-dev",
+  "homepage": "https://github.com/banane-dev/GTA6-VehiclePreview-Saved-Vehicles",
+  "license": "None given",
+  "kind": "mod",
+  "category": [
+    "vehicles",
+    "menus"
+  ],
+  "summary": {
+    "en": "Shows a photo and the stats of your saved vehicles in the Scooter Bros list on the phone.",
+    "nl": "Toont een foto en de eigenschappen van je opgeslagen voertuigen in de lijst van Scooter Bros op de telefoon."
+  },
+  "description": {},
+  "how_to_use": {
+    "en": "Stand still, open the vehicle list on the phone and leave a car selected for half a second. O shows or hides the photo.",
+    "nl": "Sta stil, open de voertuiglijst op de telefoon en laat een auto een halve seconde geselecteerd. O toont of verbergt de foto."
+  },
+  "images": [
+    "https://raw.githubusercontent.com/banane-dev/GTA6-VehiclePreview-Saved-Vehicles/main/assets/VehiclePreview-Cover.jpg",
+    "https://raw.githubusercontent.com/banane-dev/GTA6-VehiclePreview-Saved-Vehicles/main/assets/screenshots/02-scooter-bros-schafter-s.jpg",
+    "https://raw.githubusercontent.com/banane-dev/GTA6-VehiclePreview-Saved-Vehicles/main/assets/screenshots/01-scooter-bros-emerus.jpg",
+    "https://raw.githubusercontent.com/banane-dev/GTA6-VehiclePreview-Saved-Vehicles/main/assets/screenshots/03-workshop-pink-gin-tulip.jpg"
+  ],
+  "claims": {
+    "files": [],
+    "hotkeys": [
+      "O"
+    ]
+  },
+  "requires": [
+    {
+      "id": "vicehook",
+      "min": "0.35.0"
+    }
+  ],
+  "conflicts": [],
+  "versions": [
+    {
+      "version": "1.0.1",
+      "released": "2026-12-29",
+      "asset": {
+        "url": "https://github.com/banane-dev/GTA6-VehiclePreview-Saved-Vehicles/releases/download/v1.0.1/VehiclePreview-1.0.1-VODKA.zip",
+        "sha256": "e8ab363896a551ca27dadb490541387eb7cb96f1cdc1bfd4da2cca74d1ef955a",
+        "size": 454631
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "VehiclePreview.asi",
+          "to": "{mods}/"
+        },
+        {
+          "from": "VehiclePreview.ini",
+          "to": "{mods}/"
+        },
+        {
+          "from": "Localization/VehiclePreview/**",
+          "to": "{mods}/Localization/VehiclePreview/"
+        }
+      ],
+      "keep_on_update": [
+        "{mods}/VehiclePreview.ini"
+      ],
+      "changelog": {
+        "en": "## Changes in 1.0.1\n\nVehiclePreview now reads its INI, translations and photos from the plugin folder. Personal photos beside the previous ViceHook installation remain available, with local photos taking priority.\n\nThe ASI now declares its ViceHook dependency so loaders can identify it before startup.\n\n## Installation\n\nGTA VI Story Mode 1.0.2.1 (build 1794606036) on Windows x64. Use the ZIP for a full install. Close the game and keep a backup of your INI. Enable the overlay. Taking new photos requires Windows Graphics Capture.\n\n- **VISE with its ViceHook bridge** — put the mod in `plugins` beside the runner. LarpMoreBetter usually uses `bin\\plugins`. Use this layout for VODKA Continued with VISE.\n- **Standalone ViceHook** — use the active `mods` folder containing `ViceHook.dll`.\n\nInstall only one copy. Keep the ASI and INI together. Merge the Localization folder. Restart the game after updating.\n\n[Full guide](https://github.com/banane-dev/GTA6-VehiclePreview-Saved-Vehicles/blob/v1.0.1/README.md) · [Deutsch](https://github.com/banane-dev/GTA6-VehiclePreview-Saved-Vehicles/blob/v1.0.1/docs/Deutsch.md) · [Français](https://github.com/banane-dev/GTA6-VehiclePreview-Saved-Vehicles/blob/v1.0.1/docs/Francais.md)\n"
+      }
+    }
+  ]
+}

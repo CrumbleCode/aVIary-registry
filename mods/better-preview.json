@@ -1,0 +1,64 @@
+{
+  "schema": 1,
+  "id": "better-preview",
+  "name": "Better Preview",
+  "author": "clock-worked",
+  "homepage": "https://github.com/clock-worked/better-preview",
+  "license": "MIT",
+  "kind": "mod",
+  "category": [
+    "menus",
+    "characters"
+  ],
+  "summary": {
+    "en": "Shows outfits, hats, glasses and masks in the trunk's wheel before you put them on.",
+    "nl": "Toont outfits, hoeden, brillen en maskers in het wiel van de kofferbak voordat je ze aantrekt."
+  },
+  "description": {},
+  "how_to_use": {
+    "en": "Open the wheel at the trunk of your car.",
+    "nl": "Open het wiel bij de kofferbak van je auto."
+  },
+  "images": [
+    "https://raw.githubusercontent.com/clock-worked/better-preview/main/docs/images/thumbnail.jpg",
+    "https://raw.githubusercontent.com/clock-worked/better-preview/main/docs/images/wheel.jpg",
+    "https://raw.githubusercontent.com/clock-worked/better-preview/main/docs/images/outfits.jpg",
+    "https://raw.githubusercontent.com/clock-worked/better-preview/main/docs/images/items.jpg"
+  ],
+  "claims": {
+    "files": [],
+    "hotkeys": []
+  },
+  "requires": [
+    {
+      "id": "vise",
+      "min": "1.1.0"
+    }
+  ],
+  "conflicts": [],
+  "versions": [
+    {
+      "version": "1.0.0",
+      "released": "2026-12-28",
+      "asset": {
+        "url": "https://github.com/clock-worked/better-preview/releases/download/v1.0.0/Better-Preview-1.0.0.zip",
+        "sha256": "cd155544156cb941adc42fa6f8b72b94c2658fc6f25fc2af13d1a9678b5fe172",
+        "size": 44936397
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "packages/better_preview/**",
+          "to": "{exe}/packages/better_preview/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "See what an outfit looks like in the trunk's wheel before you put it on.\n\nExtract the zip into the folder with your launcher's `.exe` (VODKA: the folder with `vodka.exe`; LMB: the `bin` folder). Needs GTA VI build 1.0.2.1 and [VISE](https://github.com/letilav0/VISE/releases/latest) (made and tested with 1.1.0). Full steps are in the [README](https://github.com/clock-worked/better-preview#install).\n\n## What it does\n- A picture of the highlighted outfit in the middle of the Items wheel, for Jason and Lucia\n- Hats, glasses, masks and body armor: see-through while off, solid when worn\n- Clothes the way they are worn, such as tucked in, open or with the hood up\n- Your character's hairstyle and hair colour\n- The outfit's name and a checkmark in its tile\n\n## Good to know\n- About 150 items have no picture yet, mostly helmets, piercings and a few uniforms.\n- Clothes added by other mods are not shown.\n\nClothing pictures are drawn from those of [GTA Fits](https://gtafits.com).\n\nSHA-256: `cd155544156cb941adc42fa6f8b72b94c2658fc6f25fc2af13d1a9678b5fe172`\n"
+      }
+    }
+  ]
+}
