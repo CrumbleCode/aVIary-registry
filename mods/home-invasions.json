@@ -14,8 +14,8 @@
     "nl": "Breek in bij de huizen van VI Interiors: sluip langs de bewoners, neem mee wat je vindt en wees weg voor de politie er is."
   },
   "description": {
-    "en": "Works on the homes of VI Interiors; add 147 More Homes for most of them. Run at a locked door to break it open, which everybody hears, or open it quietly with the snap gun; the richest homes only give way to the snap gun. Jewels, cash or drugs lie on the furniture, picked up with the game's own button and carried in the game's own bag. Every home is different: in one they are terrified and hide, in the next they run, shout at you or fight back, and only in some homes somebody calls the police. A call can be stopped, and the alarm box by the door can be switched off in time. With VI Interiors 0.7.1-win.13 or newer there are also homes where nobody is in, and with 0.7.1-win.15 or newer squats with drugs and people who come at you.",
-    "nl": "Werkt op de huizen van VI Interiors; de meeste zitten in de toevoeging 147 More Homes. Ren tegen een deur op slot om ze open te breken, wat iedereen hoort, of open ze stil met de snap gun; de rijkste huizen gaan alleen met de snap gun open. Juwelen, cash of drugs liggen op de meubels; je raapt ze op met de knop van het spel zelf en draagt ze in de tas van het spel. Elk huis is anders: in het ene zijn ze doodsbang en verstoppen ze zich, in het andere vluchten ze, schreeuwen ze tegen je of vechten ze terug, en maar in sommige huizen belt iemand de politie. Een telefoontje kan je stoppen, en het alarmkastje bij de deur kan je op tijd uitschakelen. Met VI Interiors 0.7.1-win.13 of nieuwer zijn er ook huizen waar niemand thuis is, en met 0.7.1-win.15 of nieuwer kraakpanden met drugs en agressieve bewoners."
+    "en": "Works on the homes of VI Interiors; add 147 More Homes for most of them. Run at a locked door to break it open, which everybody hears, or open it quietly with the snap gun; the richest homes only give way to the snap gun. Jewels, cash or drugs lie on the furniture, picked up with the game's own button and carried in the game's own bag. Every home is different: in one they are terrified and hide, in the next they run, shout at you or fight back, and only in some homes somebody calls the police. A call can be stopped, and the alarm box by the door can be switched off in time. With VI Interiors 0.7.1-win.13 or newer there are also homes where nobody is in, and with 0.7.1-win.15 or newer squats with drugs and people who come at you. Some homes have a dog, a silent alarm, a strongbox or a safe: force it, or get the key or the code from whoever lives there.",
+    "nl": "Werkt op de huizen van VI Interiors; de meeste zitten in de toevoeging 147 More Homes. Ren tegen een deur op slot om ze open te breken, wat iedereen hoort, of open ze stil met de snap gun; de rijkste huizen gaan alleen met de snap gun open. Juwelen, cash of drugs liggen op de meubels; je raapt ze op met de knop van het spel zelf en draagt ze in de tas van het spel. Elk huis is anders: in het ene zijn ze doodsbang en verstoppen ze zich, in het andere vluchten ze, schreeuwen ze tegen je of vechten ze terug, en maar in sommige huizen belt iemand de politie. Een telefoontje kan je stoppen, en het alarmkastje bij de deur kan je op tijd uitschakelen. Met VI Interiors 0.7.1-win.13 of nieuwer zijn er ook huizen waar niemand thuis is, en met 0.7.1-win.15 of nieuwer kraakpanden met drugs en agressieve bewoners. Sommige huizen hebben een hond, een stil alarm, een brandkastje of een kluis: forceer die, of krijg de sleutel of de code van wie er woont."
   },
   "how_to_use": {
     "en": "Walk to the door of a home and stand still for a moment: you notice who is in and if there is an alarm. The settings are in HomeInvasions.ini.",
@@ -48,6 +48,45 @@
   ],
   "conflicts": [],
   "versions": [
+    {
+      "version": "0.5.0",
+      "released": "2026-12-29",
+      "asset": {
+        "url": "https://github.com/CrumbleCode/home-invasions/releases/download/v0.5.0/HomeInvasions-0.5.0.zip",
+        "sha256": "88a210661e13dab00d7ddf492d3bbda7377cbab5592de58cd7931c6335803d1e",
+        "size": 334118
+      },
+      "builds": {
+        "larp-more-better": "works",
+        "victory-bogdy": "untested",
+        "vodka": "works"
+      },
+      "install": [
+        {
+          "from": "mods/HomeInvasions.asi",
+          "to": "{mods}/"
+        },
+        {
+          "from": "mods/HomeInvasions.ini",
+          "to": "{mods}/"
+        },
+        {
+          "from": "mods/HomeInvasions/**",
+          "to": "{mods}/HomeInvasions/"
+        }
+      ],
+      "keep_on_update": [
+        "{mods}/HomeInvasions.ini"
+      ],
+      "reviewed": {
+        "by": "CrumbleCode",
+        "on": "2026-12-29"
+      },
+      "changelog": {
+        "en": "New: dogs, from a guard dog that bites to one that likes company; safes you force or open with the key or the code; strongboxes; silent alarms and more alarms. People react at once when you break the door, those who fight really hit now, and who is knocked out stays out. Switching off an alarm takes two seconds.",
+        "nl": "Nieuw: honden, van een waakhond die bijt tot een die graag gezelschap heeft; kluizen die je forceert of opent met de sleutel of de code; brandkastjes; stille alarmen en meer alarmen. Bewoners reageren meteen als je de deur openbreekt, wie vecht slaat nu echt, en wie bewusteloos is blijft liggen. Een alarm uitzetten duurt twee seconden."
+      }
+    },
     {
       "version": "0.4.0",
       "released": "2026-12-29",
