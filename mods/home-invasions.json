@@ -14,8 +14,8 @@
     "nl": "Breek in bij de huizen van VI Interiors: sluip langs de bewoners, neem mee wat je vindt en wees weg voor de politie er is."
   },
   "description": {
-    "en": "Works on the homes of VI Interiors; add 147 More Homes for most of them. Run at a locked door to break it open, which everybody hears, or open it quietly with the snap gun; the richest homes only give way to the snap gun. Jewels, cash or drugs lie on the furniture, picked up with the game's own button and carried in the game's own bag. Every home is different: in one they are terrified and hide, in the next they run, shout at you or fight back, and only in some homes somebody calls the police. A call can be stopped, and the alarm box by the door can be switched off in time. With VI Interiors 0.7.1-win.13 or newer there are also homes where nobody is in.",
-    "nl": "Werkt op de huizen van VI Interiors; de meeste zitten in de toevoeging 147 More Homes. Ren tegen een deur op slot om ze open te breken, wat iedereen hoort, of open ze stil met de snap gun; de rijkste huizen gaan alleen met de snap gun open. Juwelen, cash of drugs liggen op de meubels; je raapt ze op met de knop van het spel zelf en draagt ze in de tas van het spel. Elk huis is anders: in het ene zijn ze doodsbang en verstoppen ze zich, in het andere vluchten ze, schreeuwen ze tegen je of vechten ze terug, en maar in sommige huizen belt iemand de politie. Een telefoontje kan je stoppen, en het alarmkastje bij de deur kan je op tijd uitschakelen. Met VI Interiors 0.7.1-win.13 of nieuwer zijn er ook huizen waar niemand thuis is."
+    "en": "Works on the homes of VI Interiors; add 147 More Homes for most of them. Run at a locked door to break it open, which everybody hears, or open it quietly with the snap gun; the richest homes only give way to the snap gun. Jewels, cash or drugs lie on the furniture, picked up with the game's own button and carried in the game's own bag. Every home is different: in one they are terrified and hide, in the next they run, shout at you or fight back, and only in some homes somebody calls the police. A call can be stopped, and the alarm box by the door can be switched off in time. With VI Interiors 0.7.1-win.13 or newer there are also homes where nobody is in, and with 0.7.1-win.15 or newer squats with drugs and people who come at you.",
+    "nl": "Werkt op de huizen van VI Interiors; de meeste zitten in de toevoeging 147 More Homes. Ren tegen een deur op slot om ze open te breken, wat iedereen hoort, of open ze stil met de snap gun; de rijkste huizen gaan alleen met de snap gun open. Juwelen, cash of drugs liggen op de meubels; je raapt ze op met de knop van het spel zelf en draagt ze in de tas van het spel. Elk huis is anders: in het ene zijn ze doodsbang en verstoppen ze zich, in het andere vluchten ze, schreeuwen ze tegen je of vechten ze terug, en maar in sommige huizen belt iemand de politie. Een telefoontje kan je stoppen, en het alarmkastje bij de deur kan je op tijd uitschakelen. Met VI Interiors 0.7.1-win.13 of nieuwer zijn er ook huizen waar niemand thuis is, en met 0.7.1-win.15 of nieuwer kraakpanden met drugs en agressieve bewoners."
   },
   "how_to_use": {
     "en": "Walk to the door of a home and stand still for a moment: you notice who is in and if there is an alarm. The settings are in HomeInvasions.ini.",
@@ -48,6 +48,45 @@
   ],
   "conflicts": [],
   "versions": [
+    {
+      "version": "0.4.0",
+      "released": "2026-12-29",
+      "asset": {
+        "url": "https://github.com/CrumbleCode/home-invasions/releases/download/v0.4.0/HomeInvasions-0.4.0.zip",
+        "sha256": "357e29677d2e1550f890e7725b29cf829b411ab90948940bdb9a224ac503a081",
+        "size": 291542
+      },
+      "builds": {
+        "larp-more-better": "works",
+        "victory-bogdy": "works",
+        "vodka": "works"
+      },
+      "install": [
+        {
+          "from": "mods/HomeInvasions.asi",
+          "to": "{mods}/"
+        },
+        {
+          "from": "mods/HomeInvasions.ini",
+          "to": "{mods}/"
+        },
+        {
+          "from": "mods/HomeInvasions/**",
+          "to": "{mods}/HomeInvasions/"
+        }
+      ],
+      "keep_on_update": [
+        "{mods}/HomeInvasions.ini"
+      ],
+      "reviewed": {
+        "by": "CrumbleCode",
+        "on": "2026-12-29"
+      },
+      "changelog": {
+        "en": "Ready for the homes that VI Interiors furnishes anew in 0.7.1-win.15; it still works with older versions. Three of those are squats, with drugs and aggressive junkies. Loot no longer hangs in the air above bookshelves and washing machines. No more wrong message at the very first start that VI Interiors was not found.",
+        "nl": "Klaar voor de huizen die VI Interiors in 0.7.1-win.15 opnieuw inricht; oudere versies werken nog. Drie daarvan zijn kraakpanden, met drugs en agressieve junkies. Buit zweeft niet meer boven boekenkasten en wasmachines. Geen verkeerde melding meer bij de allereerste start dat VI Interiors niet gevonden is."
+      }
+    },
     {
       "version": "0.3.0",
       "released": "2026-12-27",
