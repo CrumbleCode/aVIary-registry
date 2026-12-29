@@ -45,6 +45,39 @@
   ],
   "versions": [
     {
+      "version": "0.7.1-win.16",
+      "released": "2026-12-29",
+      "asset": {
+        "url": "https://github.com/CrumbleCode/vi-interiors-win/releases/download/v0.7.1-win.16/vi-interiors-windows-0.7.1.zip",
+        "sha256": "13354bad7ea345b128d033ab45085b6f3b29c4f23ce3814de719628c2863dfc7",
+        "size": 8541184
+      },
+      "builds": {
+        "larp-more-better": "works",
+        "victory-bogdy": "works",
+        "vodka": "works"
+      },
+      "install": [
+        {
+          "from": "addon-packs.asi",
+          "to": "{mods}/"
+        },
+        {
+          "from": "addon-packs/recipes/**",
+          "to": "{mods}/addon-packs/recipes/"
+        }
+      ],
+      "keep_on_update": [],
+      "reviewed": {
+        "by": "CrumbleCode",
+        "on": "2026-12-29"
+      },
+      "changelog": {
+        "en": "The first start no longer gives up with \"could not prepare its buildings yet\" when the game keeps a few files in use where you are. It waits, and asks you to drive a few blocks away; then it goes on by itself. Your buildings stay as they are.",
+        "nl": "De eerste start geeft niet meer op met \"could not prepare its buildings yet\" als het spel een paar bestanden in gebruik houdt op de plek waar je bent. De mod wacht en vraagt je om een paar straten verder te rijden; daarna gaat hij vanzelf verder. Je gebouwen blijven zoals ze zijn."
+      }
+    },
+    {
       "version": "0.7.1-win.15",
       "released": "2026-12-29",
       "asset": {
