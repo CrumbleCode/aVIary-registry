@@ -222,6 +222,33 @@
       "changelog": {
         "en": "**PlayStation controllers work now, and Spotify Premium set-up no longer gets stuck at \"Not answering\".** With automatic updates on, this version comes by itself.\n\n**Fixed**\n\n- **DualShock 4 and DualSense.** The panel did not see them at all, and 0.10.0 did not fix that as we had hoped. Both have now been tried in the game on real controllers: a DualShock 4 over Bluetooth, a DualSense over USB and Bluetooth. The DualSense Edge is read the same way but has not been tried.\n- **PlayStation signs.** With one of these controllers the panel shows Cross, Circle, Square, Triangle, L1 and R1.\n- **Spotify Premium set-up.** Without a Soloist key the panel said \"Not answering\". It now asks for the key.\n"
       }
+    },
+    {
+      "version": "0.10.3",
+      "released": "2026-12-29",
+      "asset": {
+        "url": "https://github.com/MenfaMAN/auxvi/releases/download/v0.10.3/auxvi-0.10.3.zip",
+        "sha256": "62bc09b48f02ce9377b678fc85b234cca4ba6de4552b4dcf9dea1033085947b5",
+        "size": 2873228
+      },
+      "builds": {
+        "clancy": "untested",
+        "larp-more-better": "untested",
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "plugins/**",
+          "to": "{exe}/plugins/"
+        }
+      ],
+      "keep_on_update": [
+        "{exe}/plugins/spotify_radio.ini"
+      ],
+      "changelog": {
+        "en": "**AuxVI now works on Darner, and the phone shows only the app you use.** With automatic updates on, this version comes by itself.\n\n**New**\n\n- **Darner.** The station, the cover panel, songs and the phone app were tried in the game on Darner 2026.12.27.01 and 2026.12.28.01, with VISE 1.2.0 and 1.2.1, YouTube without an account, the keyboard and a scripted controller. The set-up program finds Darner too. Not tried there: a real controller, Spotify.\n- **Skip inside a song.** In the panel, hold `Y` and press `RT` to go 10 seconds on, or `LT` to go 10 seconds back. On the keyboard: `.` and `,`.\n- **One app on the phone.** With Spotify set up you see only the Spotify app, with YouTube only YouTube"
+      }
     }
   ]
 }

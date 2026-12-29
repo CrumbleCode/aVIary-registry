@@ -178,6 +178,35 @@
       "changelog": {
         "en": "## What's new in LeonidaFPV v1.3.0\n\n- **Zoom in Camera mode:** go from 1x to 10x with the D-pad's up and down, or `+` / `-`. Turning and tilting slow down as you get closer.\n- **Framing grid:** `CAMERA → Grid` draws 3x3 lines, diagonals or both in every flight mode. They stay out of your videos.\n- **Tilt on the triggers and the D-pad:** the D-pad's right and left tilt the camera in every mode, and the triggers do it in Camera mode. You can move tilt and zoom to other controls in `RADIO → CONTROL`.\n- **Leave your drone hovering:** `F2` in the air no longer drops it. Tap `F2` again to fly on.\n- **Water:** every drone splashes. The Mavic 3, Avata 2 and both wings sink, then come back in the air"
       }
+    },
+    {
+      "version": "1.3.1",
+      "released": "2026-12-29",
+      "asset": {
+        "url": "https://github.com/0x-denzel/LeonidaFPV/releases/download/v1.3.1/LeonidaFPV-v1.3.1.zip",
+        "sha256": "7874eb23931b8a07382caf43a044473c36086f1ceeded899e1eb213a20e3955d",
+        "size": 41149522
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "Larp/mods/LeonidaFPV.dll",
+          "to": "{mods}/"
+        },
+        {
+          "from": "Larp/mods/LeonidaFPV/**",
+          "to": "{mods}/LeonidaFPV/"
+        }
+      ],
+      "keep_on_update": [
+        "{mods}/LeonidaFPV/mods/leonida_fpv.toml"
+      ],
+      "changelog": {
+        "en": "## The big one: your drone stays put on the ground\n\n- **No more shaking after you land.** A landed drone now stands still with the throttle at zero, even while it's armed and on rough ground. It used to rock and make small hops.\n- **No more falling through the map.** If you landed far away and well below your character, the game stopped loading the ground there and the drone dropped through it. The ground now stays loaded under your drone.\n\n## New\n\n- **Tequila and Vodka Continued are supported**, and Setup finds both. Tequila's experimental native renderer works too, tested on Tequila 0.8.1.\n- **Your OSD stays on screen while you record without it.** With `OSD in video` off, you still see yo"
+      }
     }
   ]
 }

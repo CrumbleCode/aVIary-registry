@@ -80,6 +80,29 @@
       "changelog": {
         "en": "Repairs for Vice Coast Living 0.1.0. **Your homes, leases and saves are kept.**\r\n\r\n## Update\r\n\r\n1. Close the game.\r\n2. **With VCL Desktop:** run the new `VCL-Setup.exe`, or start the new portable copy, and let it update the mod in your game. **With the ZIP:** extract it, and run `install\\Install-VCL.cmd` over 0.1.0.\r\n3. Start the game again. Never change scripts while it runs.\r\n\r\n## Repaired\r\n\r\n- **Doors, people and objects that stopped answering after a while.** VCL used up places that the game shares between all scripts. It gives them back now.\r\n- **Interior doors** that opened and never closed. If you stand in the way, your character takes a step aside by himself.\r\n- **Fridge**: your char"
       }
+    },
+    {
+      "version": "0.1.3",
+      "released": "2026-12-29",
+      "asset": {
+        "url": "https://github.com/is2baad/Vice-Coast-Living/releases/download/v0.1.3/Vice-Coast-Living-0.1.3.zip",
+        "sha256": "194d8e3277f4f3eecf864ec864004ca5a992c0429a4cc3c0caa732c3edc90007",
+        "size": 5511130
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "Vice-Coast-Living-0.1.3/scripts/**",
+          "to": "{exe}/scripts/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "**Walk into an inner door and it opens.** Out of your way when you arrive, closed again behind you, and you can lock it. Your homes, leases and saves are kept as they are.\r\n\r\n## New in the game\r\n\r\n- **Doors you push.** Walk or run into an inner door: it opens away from you, from either side, and comes back by itself. `E` still opens it by hand, and leaves it open.\r\n- **A lock.** `G` locks a closed door, from either side, and unlocks it. A locked door gives way neither to your walk nor to `E`. The lock is kept in your save.\r\n\r\nA door does not give way when furniture is too close behind it: use `E` there. Doors that slide along the wall still open with `E`. The lock has no button on a gamepad "
+      }
     }
   ]
 }

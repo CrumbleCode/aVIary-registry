@@ -216,6 +216,28 @@
       "changelog": {
         "en": "## Android lock screen calls, messages and driving directions\n\n> [!WARNING]\n> **Stock Vodka on Radeon with Proton** — Opening the in-game phone just as the HUD appears can trigger GPU device loss (0x887A0005) and close the game. On an RX 7900 XTX running Vodka 0.9.0 with VISE, this happened both with and without iFruit Companion, even with frame generation off. The cause remains unresolved. As a precaution, save your progress and let gameplay settle before opening the phone.\n\n- See incoming game calls on your locked phone, with the contact picture and ringtone from your own game installation when available. Answer, decline or silence the call from Android.\n- Receive WhatUp messages and drivi"
       }
+    },
+    {
+      "version": "0.9.0",
+      "released": "2026-12-29",
+      "asset": {
+        "url": "https://github.com/iggut/gta6-ifruit-companion/releases/download/v0.9.0/ifruit-companion-vodka-vise.zip",
+        "sha256": "cf0739d97970b4ba6006a7f8260bcda6dba14c97773ba5cfdece5bd5e364fd4b",
+        "size": 6107802
+      },
+      "builds": {
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "plugins/ifruit-companion.asi",
+          "to": "{exe}/plugins/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "## Share an Android app on the in-game phone\n\nOpen **Android** on the game phone and press **Select** again. Scan the code within 60 seconds, check the PC address and tap **Pair this phone**. In **Share to game**, choose the one app you want to show. Keep controlling it on Android. Press Back in the game or use the Android notification to stop.\n\nUpdate both the desktop mod and Android app. Install the signed APK over your current app to keep settings. Existing web pairings still work for viewing. Sharing requires **Pair Android securely**. Desktop setup also lets you copy a private link, change ports and revoke access.\n\n- **Auto** tries encrypted UDP for moving pictures, switches to TLS over"
+      }
     }
   ]
 }

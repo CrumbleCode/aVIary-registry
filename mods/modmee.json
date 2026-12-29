@@ -750,6 +750,34 @@
       "changelog": {
         "en": "## F5 Studio\n\n**[Universal ZIP for Windows x64](https://github.com/Modmee/modmee-character-editor/releases/download/v0.43.7/ModmeeCharacterEditor-0.43.7-Universal.zip)** · [Install or upgrade](https://github.com/Modmee/modmee-character-editor/blob/v0.43.7/README.md#install) · [Studio guide](https://github.com/Modmee/modmee-character-editor/blob/v0.43.7/F5-STUDIO.md)\n\nBack up saves, profiles and the preload file. With the game and launcher closed, extract Universal to a fresh folder and run setup. Keep Defender enabled. Install VISE separately. Read the [LMB performance warning](https://github.com/Modmee/modmee-character-editor/blob/v0.43.7/EDITOR-GUIDE.md) before installing or repairing.\n\n##"
       }
+    },
+    {
+      "version": "0.43.8",
+      "released": "2026-12-29",
+      "asset": {
+        "url": "https://github.com/Modmee/modmee-character-editor/releases/download/v0.43.8/ModmeeCharacterEditor-0.43.8-Universal.zip",
+        "sha256": "9653fe935576b6983a50a16c2d3bd29a132bf4c6e68c0f8c8b9a781cfc1a391f",
+        "size": 6543208
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "payload/editor/plugins/**",
+          "to": "{exe}/plugins/"
+        },
+        {
+          "from": "payload/editor/plugins/modmee_core/modmee_garment.exe",
+          "to": "{exe}/plugins/modmee_core/",
+          "program": true
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "## Masks, watches and outfit confirmation\n\n**[Universal ZIP for Windows x64](https://github.com/Modmee/modmee-character-editor/releases/download/v0.43.8/ModmeeCharacterEditor-0.43.8-Universal.zip)** · [Install or upgrade](https://github.com/Modmee/modmee-character-editor/blob/v0.43.8/README.md#install) · [F5 Studio guide](https://github.com/Modmee/modmee-character-editor/blob/v0.43.8/F5-STUDIO.md)\n\nBack up saves, profiles and the preload file. Close the game and launcher, extract Universal into a fresh folder and run setup. Keep Defender enabled. Install VISE separately. Read the [LMB performance warning](https://github.com/Modmee/modmee-character-editor/blob/v0.43.8/EDITOR-GUIDE.md) before "
+      }
     }
   ]
 }

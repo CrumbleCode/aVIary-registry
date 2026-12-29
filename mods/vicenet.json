@@ -482,6 +482,38 @@
       "changelog": {
         "en": "## 2.3.2\r\n\r\n**Phone**\r\n- **Time in person doesn't bump chats.** Running into someone or spending time with them in person no longer moves their chat to the top of Messages. Only actual messages do. The grey \"In person\" note is still added to the thread.\r\n- **No count from in-person time.** In-person notes never add to a chat's unread number; they were already saved as read, and now they're excluded from the count as well. Only unread texts from the person show a number.\r\n\r\n**Zombix and Adrenaline (from #143)**\r\n- **Visible in the logs.** The plugin log now says how many Zombix and Adrenaline the game reports you carrying, every time that changes. If the game's carried-item count isn't availa"
       }
+    },
+    {
+      "version": "2.4.3",
+      "released": "2026-12-29",
+      "asset": {
+        "url": "https://github.com/trevaun23/ViceNET/releases/download/2.4.3/ViceNet-2.4.3-vise.zip",
+        "sha256": "a5559b66e1d07678a84c9380c13ce33200004ae1df1ec049d0f147d775f769fe",
+        "size": 16979627
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "ViceNet-2.4.3-vise/bin/plugins/ViceNet.asi",
+          "to": "{exe}/plugins/"
+        },
+        {
+          "from": "ViceNet-2.4.3-vise/bin/plugins/ViceNet/**",
+          "to": "{exe}/plugins/ViceNet/",
+          "program": true
+        },
+        {
+          "from": "ViceNet-2.4.3-vise/bin/scripts/lib/vicenet_phone_screen.luau",
+          "to": "{exe}/scripts/lib/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "# ViceNET 2.4.3 - The Business & World Expansion Update\r\n\r\n## Sever Enterprises & Business Ownership\r\n\r\n- Purchase existing businesses directly through conversations with their owners or managers.\r\n- Sell your businesses and properties to other NPCs through conversation.\r\n- New business purchase interface with Purchase and Cancel options.\r\n- Negotiate business purchase prices naturally through dialogue.\r\n- Purchase businesses independently of the buildings they operate in, or acquire both.\r\n- Purchased businesses are automatically registered under Sever Enterprises.\r\n- All businesses now have persistent owners and managers.\r\n- Employees know their respective managers and business owners.\r\n- "
+      }
     }
   ]
 }

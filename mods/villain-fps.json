@@ -329,6 +329,34 @@
       "changelog": {
         "en": "<p>\n  <a href=\"https://github.com/Villain-GH/Villain-FPV/releases/download/v1.4.7/Villain-FPV-v1.4.7-VODKA-LARP-plugin-windows-x64.zip\"><img src=\"https://img.shields.io/badge/download-Windows-b91c1c?style=for-the-badge\" alt=\"Download for Windows\"></a>\n  <a href=\"https://github.com/Villain-GH/Villain-FPV/releases/download/v1.4.7/Villain-FPV-v1.4.7-PengVIn-linux-x64.tar.gz\"><img src=\"https://img.shields.io/badge/download-Linux%20(PengVIn)-2f855a?style=for-the-badge\" alt=\"Download for Linux (PengVIn)\"></a>\n  <a href=\"https://ko-fi.com/villaininthisgame\"><img src=\"https://img.shields.io/badge/support%20me-1f1f2e?style=for-the-badge&logo=kofi&logoColor=ff5e5b\" alt=\"Support me on Ko-fi\"></a>\n</p>\n"
       }
+    },
+    {
+      "version": "1.5.1",
+      "released": "2026-12-28",
+      "asset": {
+        "url": "https://github.com/Villain-GH/Villain-FPV/releases/download/v1.5.1/villain_fpv.dll",
+        "sha256": "2d5e07d84f3f4fb3ea964e8ca8c18c1faa3966ab875de77cce75ab1d97ee63a6",
+        "size": 1379328
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "villain_fpv.dll",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [
+        "{mods}/villain_fpv.ini",
+        "{mods}/villain_fps.ini",
+        "{mods}/fp-drivecam.ini",
+        "{mods}/mirrors.ini"
+      ],
+      "changelog": {
+        "en": "## Villain-FPV v1.5.1\n\nMajor Force Feedback, physics-assist, surface-telemetry, and SimHub upgrade for GTA VI build `1.0.2.1` (Windows `.dll` & Linux `.so`, single drop-in file, zero external dependencies).\n\n### Steering Wheel & Real Tyre-Model Force Feedback (`WHEEL` tab)\n- **Real GTA VI Tyre-Model FFB (`Real Tyre (ikt)` default, plus `Classic Road`)**: Reads live per-wheel slip (`+0xb60`), peak slip (`+0xb70`), normal load (`+0xbbc`), road vs. off-road friction (`+0xae0`/`+0xae8`), tyre temperature (`+0xbd8`), FL-vs-FR suspension kerb kicks (`+0x80`), and real lateral tyre force (`N`) via read-only hook `0x4ea9610` for genuine pneumatic-trail SAT, braking weight transfer, and natural under"
+      }
     }
   ]
 }

@@ -117,6 +117,29 @@
       "changelog": {
         "en": "## What's Changed\n\n- **Eliminated per-tick `VirtualQuery` calls (Proton / VODKA FPS fix)**: Replaced runtime readability checks with a single-instruction VEH read probe (`rv_probe_byte`) plus a 250 ms per-thread cache for write checks, preventing contention on Wine/Proton's process-wide memory lock (inspired by `@7eventy7`'s fix on `GTA-VI-Minimap-Speedometer`).\n- **Native `ioPad` controller fallback**: Reads GTA VI's internal `ioPad` state alongside XInput so non-XInput / Proton controllers reliably trigger the `Y` volume cycle on the Radio Wheel.\n- **Radio-tab-only prompt gating**: Verifies `ACT_INVENTORY_AUDIO_MENU` and the radio wheel tray before displaying the volume prompt so it never "
       }
+    },
+    {
+      "version": "1.0.4",
+      "released": "2026-12-29",
+      "asset": {
+        "url": "https://github.com/nvianin/GTA-VI-Radio-Volume/releases/download/v1.0.4/GTA-VI-Radio-Volume-v1.0.4.zip",
+        "sha256": "4e2135f9241a0d397bb44172810426f4c8266c03564e2219ae0f1d8debcfbdab",
+        "size": 146099
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "gta_vi_radio_volume.asi",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "## What's Changed\n\n- **Reliable bottom-right prompt restoration (fixes #1 on Darner & tab/pause transitions):**\n  - Restores the button prompt strip using the symmetric `!want_left` condition instead of waiting solely on `!wheel_ui_open`, preventing prompts from getting stuck bottom-left when closing the radio wheel, switching tabs, pausing, or exiting a vehicle.\n  - Verifies that both `panPromptPosition` and `vbPrompts` are restored before clearing `anchored_left`, and invalidates the cached spacer pointer if either node is missing so the restore cleanly retries on the next tick.\n  - Thanks to **@Skipzzzzz** for diagnosing the Darner issue and sharing the fix!\n\n## Installation\n\nExtract `gta"
+      }
     }
   ]
 }

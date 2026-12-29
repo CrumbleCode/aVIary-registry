@@ -230,6 +230,37 @@
       "changelog": {
         "en": "Driving Overhaul 0.5.0\n\nEverything since 0.3.1 in one update. This supersedes 0.4.0, which was only published here on GitHub and never went to the mod sites - so if you are coming from 0.3.1, this release contains all of it.\n\nAdded\n- **TT cluster** HUD style, built from a real virtual-cockpit cluster photo: the tacho is a printed arc with no needle, so the revs are a fill along it, white to 9 and red above where the artwork prints red, with a marker on the leading edge so it reads as a pointer rather than a progress bar.\n- Speed and unit in the empty centre of that cluster with the gear under them, the fuel arc on the right-hand gauge (empty at its 00 mark, full at 100), the clock in the sma"
       }
+    },
+    {
+      "version": "0.6.0",
+      "released": "2026-12-28",
+      "asset": {
+        "url": "https://github.com/atef1995/gta6-driving-overhaul/releases/download/v0.6.0/DrivingOverhaul-v0.6.0.zip",
+        "sha256": "e1fb23a9401a9b25ad6cba0a0b705bd2e55eea86f177391092a6cce7ab3c39a3",
+        "size": 3993334
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "DrivingOverhaul.asi",
+          "to": "{mods}/"
+        },
+        {
+          "from": "dial_*.png",
+          "to": "{mods}/"
+        },
+        {
+          "from": "*_light*.png",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "## What's new\n\n**The assists now use the game's own handling data.** ViceHook exposes each car's brake force, brake split and low-speed traction loss per car, so a setting changes the car's physics instead of faking the effect.\n\n- **Brake strength** scales the car's real brake force. Measured from 100 km/h on one car: 21.4 m at stock, 18.4 m at 1.50. Past about 1.50 the tyres are the limit and more force makes the stop *longer*, so above that the old speed trim is back as **Brake boost** (on by default). Turn it off for authentic brakes: then 1.50 is the strongest setting.\n- **Launch grip** scales the car's own low-speed traction loss while a launch is armed, holding or launching. Measured o"
+      }
     }
   ]
 }

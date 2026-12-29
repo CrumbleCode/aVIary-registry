@@ -370,6 +370,53 @@
       "changelog": {
         "en": "## 0.23.1: The right page, every time\n\nA small fix for the Sunshine app, for those of you on native ports.\n\n> **Coming soon:** we're working on Rafi himself. He's getting a place of his own at Wild Hog Point, right by the water.\n\n### Fixed\n- **Old pages in the Sunshine app.** On some native ports, the app could show a page you'd already left, or a list that jumped back to the top, as you pressed buttons. Now it shows the page you're on. Thanks to everyone who reported it!\n\n### Tested on\nWe ran Sunshine on these ourselves, with VISE 1.2.0:\n\n| Runner | Sunshine |\n|---|---|\n| larp-more-better 0.8.1 | Works |\n| larp-more-better 0.9.1 | Works |\n| Darner Native v2026.12.27.01 | Works |\n| Tequila 0"
       }
+    },
+    {
+      "version": "0.25.0",
+      "released": "2026-12-29",
+      "asset": {
+        "url": "https://github.com/korpsicle/real-garages-vi/releases/download/v0.25.0/real-garages-vi-0.25.0.zip",
+        "sha256": "0eab033113778b46fcf2dda77887f0118ba961260f8277320eb5993616ef8f2b",
+        "size": 2164099
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "plugins/*.asi",
+          "to": "{exe}/plugins/"
+        },
+        {
+          "from": "plugins/real-garages-vi.ini",
+          "to": "{exe}/plugins/"
+        },
+        {
+          "from": "plugins/rgvi-phone/rgvi-phone-host.exe",
+          "to": "{exe}/plugins/rgvi-phone/",
+          "program": true
+        },
+        {
+          "from": "scripts/*.luau",
+          "to": "{exe}/scripts/"
+        },
+        {
+          "from": "scripts/lib/**",
+          "to": "{exe}/scripts/lib/"
+        },
+        {
+          "from": "scripts/real_garages_phone/**",
+          "to": "{exe}/scripts/real_garages_phone/",
+          "web": true
+        }
+      ],
+      "keep_on_update": [
+        "{exe}/plugins/real-garages-vi.ini"
+      ],
+      "changelog": {
+        "en": "## 0.25.0: Suit Up and Ride\n\nChange your whole outfit at the back of your motorcycle, then have your next ride waiting in a parking space nearby. And 85 standouts now go by their real names at Rafi's.\n\n> **Coming soon:** a brand-new lot, with room for the middle-sized collection: more than six cars, less than a raceway.\n\n### Highlights\n- **The full Loadout on motorcycles.** Change clothes at the back of your Sunshine motorcycle, not only guns.\n- **Deliveries come to better places.** Order in a parking lot and your car takes a parking space near you, picked the way the game's own delivery app does it.\n- **85 standouts by name at Rafi's.** From the Bloodless Jugular to the Holdout Sungrazer, a"
+      }
     }
   ]
 }

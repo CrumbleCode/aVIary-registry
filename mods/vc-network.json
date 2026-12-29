@@ -45,11 +45,11 @@
         "size": 144148075
       },
       "builds": {
-        "vodka": "works",
-        "larp-more-better-native": "works",
         "larp-more-better": "untested",
+        "larp-more-better-native": "works",
         "larpcity": "untested",
-        "victory-bogdy": "broken"
+        "victory-bogdy": "broken",
+        "vodka": "works"
       },
       "install": [
         {
@@ -62,6 +62,118 @@
       ],
       "changelog": {
         "en": "- Moving money from the Bank of Hialeah to BuckMe works again when BuckMe is almost empty.\n\nNew in 1.7.0:\n- Works with LarpMoreBetter 0.9.\n- Armed targets fight back, and a bar shows when they notice your gun.\n- One Hold Y at the buyer sells every stash bag you carry.\n- The Pegassi Penthouse needs the mod \"GTA: The World Is Yours\"."
+      }
+    },
+    {
+      "version": "1.8.0",
+      "released": "2026-12-29",
+      "asset": {
+        "url": "https://github.com/boink821-ux/VCnetwork/releases/download/v1.8.0/VC.Network.1.8.0.zip",
+        "sha256": "673d523e893fd94ffee542369128c0a6936830b98ea7f1dd91df13471362848d",
+        "size": 124909565
+      },
+      "builds": {
+        "larp-more-better": "untested",
+        "larp-more-better-native": "untested",
+        "larpcity": "untested",
+        "victory-bogdy": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "VC Network/mods/**",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [
+        "{mods}/pandamart.ini"
+      ],
+      "changelog": {
+        "en": "**The ultimate RP mod. Too many features to count.**\r\n\r\n**One zip for VODKA and LarpMoreBetter.** The biggest update yet: your own trap house, a dealer who works for you, drug flights up north, and a phone that runs on your real clock.\r\n\r\n## 🏚️ La Casita, your own trap house\r\nBuy it in **Underworld** for $60,000. You need any normal business first.\r\n- **Cook crack by hand.** Hold Y at the hot plates. A batch takes about 20 seconds and makes 28 grams. Pick it up from the tray and it goes in your stock.\r\n- **Supplies come from Juan.** Order 1, 5 or 10 batches on La Casita's page or by text ($600, $2,850 or $5,400). The first 3 batches are free.\r\n- **Tyrone sells for you.** Text him, or let him"
+      }
+    },
+    {
+      "version": "1.7.0",
+      "released": "2026-12-28",
+      "asset": {
+        "url": "https://github.com/boink821-ux/VCnetwork/releases/download/V1.7.0/VC.Network.1.7.0.zip",
+        "sha256": "12c719575b602f3b625b7fa254555617ec2ae8ebf290aa973056c2678545514d",
+        "size": 143746495
+      },
+      "builds": {
+        "larp-more-better": "untested",
+        "larp-more-better-native": "untested",
+        "larpcity": "untested",
+        "victory-bogdy": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "VC Network/mods/**",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [
+        "{mods}/pandamart.ini"
+      ],
+      "changelog": {
+        "en": "VC Network 1.7.0\r\n\r\nNEW\r\n- Armed targets notice your gun. A bar fills up, and when it's full they attack.\r\n- One Hold Y at the buyer sells every stash bag you carry.\r\n- Refuel the boat you're in from Garage, Boats.\r\n- Vice Millions takes $10,000 to $100,000 bets in the High Roller room.\r\n\r\nFIXED\r\n- Works on LarpMoreBetter 0.9.\r\n- Armed targets who stand still fight back.\r\n- The fire truck can be delivered.\r\n\r\nCHANGED\r\n- Selling a vehicle pays 70% instead of half. Auction vehicles still pay half.\r\n- 15 cars that were far too cheap cost more.\r\n- The Pegassi Penthouse now needs the mod \"GTA: The World Is Yours\". If you bought it without that mod, you get your money back.\r\n\r\nREMOVED\r\n- The cruis"
+      }
+    },
+    {
+      "version": "1.6.0",
+      "released": "2026-12-27",
+      "asset": {
+        "url": "https://github.com/boink821-ux/VCnetwork/releases/download/v1.6.0/VC.Network.1.6.0.zip",
+        "sha256": "b3d3d3a91d262a4d99cf6d49b5ba3e93f6a64bff6aa92ad88b38d789166e48b0",
+        "size": 144232782
+      },
+      "builds": {
+        "larp-more-better": "untested",
+        "larp-more-better-native": "untested",
+        "larpcity": "untested",
+        "victory-bogdy": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "VC Network/mods/**",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [
+        "{mods}/pandamart.ini"
+      ],
+      "changelog": {
+        "en": "**Your cars stay where you park them, and Brian's runs got serious.**\r\n\r\n## 🆕 NEW\r\n- 🚗 **Parking at Jason's house:** leave a car there and it's still there after you load your save. Up to 8 cars.\r\n- 🚤 **Six more boats in the Market:** Blade 500, Clarion, Nagasaki Tao, Dingus Garda, Rugger Cretacean, Inflatable Towring.\r\n\r\n## 🔁 CHANGED\r\n- 📦 **Brian's runs:** bales are spread out, some land on the shore, and you have one day. Any bale can bring the cops, and the Kingfishers come every time.\r\n- 🎯 **Assassination Market:** the Mile Zero air base targets are top tier now. **$50,000 to $75,000.**\r\n- 🗑️ The Sunrise RV Park Trailer business is gone. If you owned it, you get your money back.\r\n\r\n## Up"
+      }
+    },
+    {
+      "version": "1.5.0",
+      "released": "2026-12-27",
+      "asset": {
+        "url": "https://github.com/boink821-ux/VCnetwork/releases/download/v1.5.0/VC.Network.1.5.0.zip",
+        "sha256": "72b00f000aefaa0a0cb2a9edd14bee2009bd793b57c84c888d6e92cbcc3a2d2a",
+        "size": 144357103
+      },
+      "builds": {
+        "larp-more-better": "untested",
+        "larp-more-better-native": "untested",
+        "larpcity": "untested",
+        "victory-bogdy": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "VC Network/mods/**",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [
+        "{mods}/pandamart.ini"
+      ],
+      "changelog": {
+        "en": "**Go from broke to boss without leaving your phone.**\r\n\r\n## 🆕 NEW\r\n- 🎯 **Assassination Market:** open Underworld, pick a target, match the photo, get paid. **$5,000 to $75,000.** Bigger pay means guns, bodyguards and armor.\r\n- 🎰 **Vice Millions:** new casino slots with three jackpots that keep growing. The casino is built in now, no extra file.\r\n\r\n## 🔧 FIXED\r\n- Bank to BuckMe transfers now show up\r\n- Meth lab bags no longer stuck under the oven\r\n- A rare crash at start when Chapter 1 Forever is installed too\r\n\r\n## Also in\r\nHomes, cars, boats, aircraft, businesses, friends, weather.\r\n\r\n## Updating\r\nDelete the old `casino.dll` from `mods`, then copy the new files over. Skip `pandamart.ini` to "
       }
     }
   ]

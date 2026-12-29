@@ -118,6 +118,32 @@
       "changelog": {
         "en": "**New**\n\n- When there is a newer version of CanvasAPI, a notice on the right says so for ten seconds at the start. It is looked up on GitHub, once per start.\n- Other mods can use the same notice with one call.\n- \"Check for updates\" in the F11 menu switches it off, for all of them."
       }
+    },
+    {
+      "version": "1.2.0",
+      "released": "2026-12-28",
+      "asset": {
+        "url": "https://github.com/nfmous/CanvasAPI/releases/download/v1.2.0/CanvasAPI-1.2.0.zip",
+        "sha256": "b984a12d860bf13632c3960e88fc91dd7913ec01d007a3a748abea045e47600a",
+        "size": 389824
+      },
+      "builds": {
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "plugins/**",
+          "to": "{exe}/plugins/"
+        },
+        {
+          "from": "scripts/**",
+          "to": "{exe}/scripts/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "**New**\n\n- Ready-made messages: a mod gives a title and a text in one call, and CanvasAPI draws, places and removes the message. How: [README](https://github.com/nfmous/CanvasAPI/blob/main/README.md#ready-made-messages).\n- Move anything by hand: \"Move things\" in the F11 menu lists all that mods draw through VISE. Pick one, move it with the arrow keys or the D-pad, and it stays there, also after a restart.\n- Ignore single mods: \"Mods\" in the F11 menu lists everything that is loaded, also plugins of other loaders. An ignored mod is not moved, and nothing makes way for it.\n- Message history in the F11 menu: the last hundred messages since the start, with time and mod. Update notices are in it t"
+      }
     }
   ]
 }

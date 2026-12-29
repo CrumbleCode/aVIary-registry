@@ -101,6 +101,38 @@
       "changelog": {
         "en": "**Hotfix for 4.1.6.** If you have 4.1.6, please update.\r\n\r\n**Fixed**\r\n- Smoke could multiply by itself next to walls until it filled the place as a solid block. The mod mixed up two numbers it knows about a wall, so smoke that touched one got impossible speeds. It now uses the real direction of the wall.\r\n\r\nNothing else changed. Tires make as much smoke as before, and it still piles up at walls, slides along them and fills garages.\r\n\r\n**Black screen in 4.1.6:** part of the screen could turn black after such a smoke block. This fix removes the smoke block, which is the most likely cause. If you still see a black area in 4.1.7, turn the mod off, restart the game and please report it here.\r\n\r\n*"
       }
+    },
+    {
+      "version": "4.1.14",
+      "released": "2026-12-29",
+      "asset": {
+        "url": "https://github.com/itdoesntmatterwhoiam/fluid-smoke-dynamics/releases/download/v4.1.14/Fluid_Smoke_Dynamics_4.1.14_files_only.zip",
+        "sha256": "86fd093472b703001ab738a46e785bd17c9471ab1cc1f7d8f5139263312946f6",
+        "size": 1251474
+      },
+      "builds": {
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "Fluid Smoke Dynamics.asi",
+          "to": "{exe}/plugins/"
+        },
+        {
+          "from": "Fluid Smoke Dynamics Menu.asi",
+          "to": "{exe}/plugins/"
+        },
+        {
+          "from": "Fluid Smoke Dynamics.ini",
+          "to": "{exe}/plugins/"
+        }
+      ],
+      "keep_on_update": [
+        "{exe}/plugins/Fluid Smoke Dynamics.ini"
+      ],
+      "changelog": {
+        "en": "The game's own sun and moon now light the smoke, tire smoke, dirt, sand and snow each have their own preset, and tires throw up snow. This release holds everything since 4.1.7; the versions in between were never released.\r\n\r\n**New**\r\n- **Real sun and moon.** Direction, color, strength and shade come from the game itself. Smoke is bright in the sun, glows with the sun behind it, and is dark in the shade of houses, trees and cars. The old, guessed sun is gone.\r\n- **Separate presets** for Tire Smoke, Dirt Dust, Sand Dust and Snow. Changing one never changes the others. **All Presets** sets all four at once.\r\n- **Snow spray:** tires throw up white, heavy snow on snow and ice.\r\n- **Find Walls and"
+      }
     }
   ]
 }

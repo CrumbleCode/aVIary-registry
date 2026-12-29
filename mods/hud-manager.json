@@ -82,6 +82,29 @@
       "changelog": {
         "en": "First public version.\n\n- **On the HUD:** physique, cardio and focus levels, date, weather, distance left, engine revs, gear, speed, relationship, criminal profiles and the time left until you can switch characters.\n- **F3** opens the options: when each part shows, where it goes and how big it is.\n- **13 languages**, following the one your game is set to.\n\n**Install:** close the game and extract the ZIP into your VISE folder, the one with `vise_core.dll`. The step by step is on the [mod's page](https://github.com/pdkomito/hud-manager-gta6#install).\n\nFor GTA VI 1.0.2.1 and VISE 0.9.8. Story mode only.\n"
       }
+    },
+    {
+      "version": "1.1.1",
+      "released": "2026-12-29",
+      "asset": {
+        "url": "https://github.com/pdkomito/hud-manager-gta6/releases/download/v1.1.1/HUD-Manager-1.1.1.zip",
+        "sha256": "67c77acc4486c919db6499c916b9f08bcbbdfb0cf82184281c38477fec5fd73f",
+        "size": 1234895
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "scripts/**",
+          "to": "{exe}/scripts/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "- **Lines up with body armor on:** the armor bar pushes the game's bars down, and the physique, hunger, tiredness and level marks now move with them.\n- **Move on screen:** the name of the part you are moving no longer covers the parts around it.\n\n**Update:** close the game and extract the ZIP over the old version. Your options stay.\n\n**Install:** close the game and extract the ZIP into your VISE folder, the one with `vise_core.dll`. The step by step is on the [mod's page](https://github.com/pdkomito/hud-manager-gta6#install).\n\nFor GTA VI 1.0.2.1. Tested on VISE 1.1.0. Story mode only.\n"
+      }
     }
   ]
 }

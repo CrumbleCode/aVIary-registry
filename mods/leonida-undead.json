@@ -368,6 +368,33 @@
       "changelog": {
         "en": "## Leonida Undead v2.0.0 — Custom maps, Pack a Punch and perks\r\n\r\nThe biggest update since the mod came out.\r\n\r\n### 💬 The official Discord is open: https://discord.gg/pPHJhqWk2c\r\n**Custom maps are shared there, not here.** They are not in this zip and not on GitHub: to get maps made by the community, including classic zombies maps from other games, join the Discord and open the custom maps channel. It is also the place for help, bug reports and news.\r\n\r\n### Custom maps\r\n- **Play maps made by the community.** Put a map's folder in `mods\\ZombieMode\\custom map`, then **F4 > Custom map**. The line shows up when there is at least one map.\r\n- **What a map can have:** several rooms and floors, door"
       }
+    },
+    {
+      "version": "2.2.0",
+      "released": "2026-12-28",
+      "asset": {
+        "url": "https://github.com/ssyst3mfr/leonida-undead/releases/download/v2.2.0/LeonidaUndead-v2.2.0.zip",
+        "sha256": "71362b08f3f5f6f829003e96a6934fc0db6a1026a7972e2cf715d82b8337fea0",
+        "size": 41361849
+      },
+      "builds": {
+        "darner": "untested",
+        "larpcity": "untested",
+        "victory": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "LeonidaUndead-v2.2.0/mods/**",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [
+        "{mods}/ZombieMode.ini"
+      ],
+      "changelog": {
+        "en": "## Leonida Undead v2.2.0 — New zombie animations\r\n\r\n### New: the zombies have their own animations\r\n- **Walk, run and attack made for the mod**, on every zombie. No more ordinary walk, no more punches: they shamble, run at you, and claw with both hands.\r\n- **You can dodge.** The blow lands when the hands reach you. Step back or slip behind the zombie and it misses.\r\n- **You feel the hits:** your character flinches and the gamepad shakes. Each blow takes 5% of your starting health, so Juggernog and max health upgrades really help.\r\n- Dogs and the other animals have not changed.\r\n\r\nIf your version of the game refuses the animations, the old attack comes back by itself.\r\n\r\n### In this version\r\n"
+      }
     }
   ]
 }

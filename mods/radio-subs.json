@@ -64,6 +64,37 @@
       "changelog": {
         "en": "# radio-subs 0.2.1-beta — nota de release / release notes\n\n[Archivos de la versión / Release files](https://github.com/Kronik19/radio-subs/releases/tag/v0.2.1-beta)\n\n## Español\n\n### Arreglos de la 0.2.1-beta\n\n- `actualizar.cmd` vuelve a aceptar respuestas.\n- El actualizador y el instalador eligen el Runner Bundle oficial de VISE y comprueban su SHA-256 antes de copiarlo, sin pisar ficheros existentes. Si una dependencia falla, F4 y los datos de policía siguen disponibles.\n- **Si tienes la 0.2.0-beta**, su `actualizar.cmd` puede fallar al preguntar antes de descargar. Usa el instalador `.exe` o copia encima el `.rar` conservando `config.ini` y `estilo.ini`.\n\nSubtítulos para los podcasts de la radio de GTA VI y para la radio de policía\n(centralita y agentes) en ES/EN, como mod `.asi` independiente para VODKA: no\nmodifica VODKA ni el juego.\n\n### Características (breve)\n\n- Subtítulos de podcasts (llamadas de oyentes incluidas) en el coche y con\n  auriculares, y subtítulos de la radio de policía (centralita y agentes) en\n  español e inglés.\n- Menú propio F4 con paleta tropical, descripciones, ratón y mando; bloquea la\n  cámara y los controles del juego mientras está abierto.\n- Integración opcional con VISE (página de ajustes F6/F10) y vise-apps\n  (pestaña en los Ajustes del juego), activada según lo instalado y con aviso\n  si hay conflicto de tecla.\n- Anclaje por canal (Todos / Solo pódcast / Solo policía / Ninguno) con estilo\n  y posición independientes para el canal no anclado; "
       }
+    },
+    {
+      "version": "0.2.2-beta",
+      "released": "2026-12-29",
+      "asset": {
+        "url": "https://github.com/Kronik19/radio-subs/releases/download/v0.2.2-beta/radio-subs-0.2.2-beta.zip",
+        "sha256": "fede80eb115c5201b22129c8de79f2be761a8b019edc4c0bb30dbfee21a087de",
+        "size": 99398133
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "radio-subs.asi",
+          "to": "{mods}/"
+        },
+        {
+          "from": "radio-subs/**",
+          "to": "{mods}/radio-subs/"
+        }
+      ],
+      "keep_on_update": [
+        "{mods}/radio-subs/config.ini",
+        "{mods}/radio-subs/estilo.ini",
+        "{mods}/radio-subs/translate.txt"
+      ],
+      "changelog": {
+        "en": "# radio-subs 0.2.2-beta\n\n**ES.** Corrige un cierre al iniciar el juego si aparecía el aviso inicial por un conflicto de tecla con otro mod o porque faltaban extras de VISE ([#1](https://github.com/Kronik19/radio-subs/issues/1)). radio-subs añade subtítulos de pódcast y de la radio de policía, con menú F4 y VISE opcional. Con el juego cerrado, usa el instalador o `mods/radio-subs/actualizar.cmd`; si actualizas a mano, conserva `config.ini` y `estilo.ini`. En el aviso, usa ↑/↓ o cruceta, Intro/A para confirmar y Esc/B o Alt+F4 para elegir la última opción segura. Debe quedar `menu_aviso=1` o `menu_aviso_extras=1`, según el aviso.\n\n**¿Buscas más cobertura?** Recomendamos [Subtitles Plus](https:"
+      }
     }
   ]
 }

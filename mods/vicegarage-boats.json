@@ -176,6 +176,29 @@
       "changelog": {
         "en": "**No water near you? Your boat now comes by road.** Order it with Boat Hoes anywhere near a street, and a pickup in the Boat Hoes wrap brings it on its trailer. She stops at a clear spot close to you, unhitches the trailer with your boat on it and drives off. Near open water it still comes over the water, and it is $100 either way.\n\n![A pickup in the Boat Hoes wrap with a Squalo on its trailer, on a street in Port Gellhorn](https://raw.githubusercontent.com/vicegarage/ViceGarageBoats/v0.3.0/images/13-by-road.jpg)\n\nA pickup of your own with a tow hitch can take the trailer from there. 15 of the boats fit a trailer. For the others the app says that they are only delivered near water, and if th"
       }
+    },
+    {
+      "version": "0.4.0",
+      "released": "2026-12-28",
+      "asset": {
+        "url": "https://github.com/vicegarage/ViceGarageBoats/releases/download/v0.4.0/ViceGarageBoats-0.4.0.zip",
+        "sha256": "fcdb1b81a9e85041153d9ec978e8a0b5be1cd5056a5f0ab8188fd0c15e2d93a8",
+        "size": 9500595
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "ViceGarageBoats.asi",
+          "to": "{exe}/plugins/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "## Your boats are safe if you start without the mods\n\nUntil now, one save without the mods was enough to lose every boat in your marinas. This version can bring them back:\n\n1. **Every save has a list.** Each time the game saves, the mod's list of your boats and marinas goes into that save. How each boat looks is kept in `ViceGarageBoats boats (automatic).txt`, next to the mod.\n2. **The mod compares.** When you load a save, it checks the list against what the game still has.\n3. **You get asked.** If something is missing, a message says so, and the Boats tab of the ViceGarage app offers to bring it back. Your boats return with their paint and parts, to their old berths where those are free. It"
+      }
     }
   ]
 }
