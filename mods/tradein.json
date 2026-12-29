@@ -1,0 +1,74 @@
+{
+  "schema": 1,
+  "id": "tradein",
+  "name": "TradeIn",
+  "author": "banane-dev",
+  "homepage": "https://github.com/banane-dev/GTA6-TradeIn-Sell-Weapons",
+  "license": "None given",
+  "kind": "mod",
+  "category": [
+    "weapons",
+    "gameplay"
+  ],
+  "summary": {
+    "en": "Sell the weapons you carry at gun shops, for prices that change by the day.",
+    "nl": "Verkoop je wapens bij wapenwinkels, voor prijzen die per dag verschillen."
+  },
+  "description": {},
+  "how_to_use": {
+    "en": "At a gun shop, face the clerk and choose Sell weapons. Make a separate save first: a sale cannot be undone.",
+    "nl": "Ga in een wapenwinkel voor de verkoper staan en kies Sell weapons. Sla eerst apart op: een verkoop kun je niet terugdraaien."
+  },
+  "images": [
+    "https://raw.githubusercontent.com/banane-dev/GTA6-TradeIn-Sell-Weapons/main/assets/TradeIn-Cover.jpg",
+    "https://raw.githubusercontent.com/banane-dev/GTA6-TradeIn-Sell-Weapons/main/assets/screenshots/01-Weapon-Wheel.jpg",
+    "https://raw.githubusercontent.com/banane-dev/GTA6-TradeIn-Sell-Weapons/main/assets/screenshots/02-Sell-Weapons.jpg",
+    "https://raw.githubusercontent.com/banane-dev/GTA6-TradeIn-Sell-Weapons/main/assets/screenshots/03-Shop-Offers.jpg"
+  ],
+  "claims": {
+    "files": [],
+    "hotkeys": []
+  },
+  "requires": [
+    {
+      "id": "vicehook",
+      "min": "0.35.0"
+    }
+  ],
+  "conflicts": [],
+  "versions": [
+    {
+      "version": "1.0.1",
+      "released": "2026-12-29",
+      "asset": {
+        "url": "https://github.com/banane-dev/GTA6-TradeIn-Sell-Weapons/releases/download/v1.0.1/TradeIn-1.0.1-VODKA.zip",
+        "sha256": "c1594a2b3b6622b8b01cf85fb5ace93a7fccd0f68190a92e5a79310d6e7a6c06",
+        "size": 249676
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "TradeIn.asi",
+          "to": "{mods}/"
+        },
+        {
+          "from": "TradeIn.ini",
+          "to": "{mods}/"
+        },
+        {
+          "from": "Localization/TradeIn/**",
+          "to": "{mods}/Localization/TradeIn/"
+        }
+      ],
+      "keep_on_update": [
+        "{mods}/TradeIn.ini"
+      ],
+      "changelog": {
+        "en": "## Changes in 1.0.1\n\nMissing interaction prompts no longer disable TradeIn when a text overlay is available. The shop uses host HUD prompts or keyboard and controller hints. Inventory, wallet and menu checks still protect each sale.\n\nThe ASI now declares its ViceHook dependency so loaders can identify it before startup.\n\n## Installation\n\nGTA VI Story Mode 1.0.2.1 (build 1794606036) on Windows x64. Use the ZIP for a full install. Close the game and keep a backup of your INI. Make a separate manual save before playing. Enable the overlay for fallback labels.\n\n- **VISE with its ViceHook bridge** — put the mod in `plugins` beside the runner. LarpMoreBetter usually uses `bin\\plugins`. Use this layout for VODKA Continued with VISE.\n- **Standalone ViceHook** — use the active `mods` folder containing `ViceHook.dll`.\n\nInstall only one copy. Keep the ASI and INI together. Merge the Localization folder. Restart the game after updating.\n\n[Full guide](https://github.com/banane-dev/GTA6-TradeIn-Sell-Weapons/blob/v1.0.1/README.md) · [Deutsch](https://github.com/banane-dev/GTA6-TradeIn-Sell-Weapons/blob/v1.0.1/docs/Deutsch.md) · [Français](https://github.com/banane-dev/GTA6-TradeIn-Sell-Weapons/blob/v1.0.1/docs/Francais.md)\n"
+      }
+    }
+  ]
+}

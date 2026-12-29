@@ -1,0 +1,73 @@
+{
+  "schema": 1,
+  "id": "autostash",
+  "name": "AutoStash",
+  "author": "banane-dev",
+  "homepage": "https://github.com/banane-dev/GTA6-AutoStash-Trunk-Loot",
+  "license": "None given",
+  "kind": "mod",
+  "category": [
+    "gameplay"
+  ],
+  "summary": {
+    "en": "Packs marked bills and other loot into fewer stash bags in the same trunk.",
+    "nl": "Pakt gemerkte biljetten en andere buit in minder tassen in dezelfde kofferbak."
+  },
+  "description": {},
+  "how_to_use": {
+    "en": "Put two partly filled bags in one trunk and wait a few seconds.",
+    "nl": "Leg twee deels gevulde tassen in één kofferbak en wacht een paar seconden."
+  },
+  "images": [
+    "https://raw.githubusercontent.com/banane-dev/GTA6-AutoStash-Trunk-Loot/main/assets/AutoStash-Cover.jpg",
+    "https://raw.githubusercontent.com/banane-dev/GTA6-AutoStash-Trunk-Loot/main/assets/AutoStash-01-Before.jpg",
+    "https://raw.githubusercontent.com/banane-dev/GTA6-AutoStash-Trunk-Loot/main/assets/AutoStash-02-After.jpg",
+    "https://raw.githubusercontent.com/banane-dev/GTA6-AutoStash-Trunk-Loot/main/assets/AutoStash-Guide.jpg"
+  ],
+  "claims": {
+    "files": [],
+    "hotkeys": []
+  },
+  "requires": [
+    {
+      "id": "vicehook",
+      "min": "0.35.0"
+    }
+  ],
+  "conflicts": [],
+  "versions": [
+    {
+      "version": "1.0.1",
+      "released": "2026-12-29",
+      "asset": {
+        "url": "https://github.com/banane-dev/GTA6-AutoStash-Trunk-Loot/releases/download/v1.0.1/AutoStash-1.0.1-VODKA.zip",
+        "sha256": "02d70e1960baa5b09b00b5a7de6e54621dad3c7377127fa4153d083e31e0c820",
+        "size": 140169
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "AutoStash.asi",
+          "to": "{mods}/"
+        },
+        {
+          "from": "AutoStash.ini",
+          "to": "{mods}/"
+        },
+        {
+          "from": "Localization/AutoStash/**",
+          "to": "{mods}/Localization/AutoStash/"
+        }
+      ],
+      "keep_on_update": [
+        "{mods}/AutoStash.ini"
+      ],
+      "changelog": {
+        "en": "## Changes in 1.0.1\n\nFixes a startup path that could trigger Windows error 1114 when the loader opened AutoStash before ViceHook. Trunk packing now finds your INI and translations next to the installed ASI.\n\nThe ASI now declares its ViceHook dependency so loaders can identify it before startup.\n\n## Installation\n\nGTA VI Story Mode 1.0.2.1 (build 1794606036) on Windows x64. Use the ZIP for a full install. Close the game and keep a backup of your INI. Make a separate manual save before playing.\n\n- **VISE with its ViceHook bridge** — put the mod in `plugins` beside the runner. LarpMoreBetter usually uses `bin\\plugins`. Use this layout for VODKA Continued with VISE.\n- **Standalone ViceHook** — use the active `mods` folder containing `ViceHook.dll`.\n\nInstall only one copy. Keep the ASI and INI together. Merge the Localization folder. Restart the game after updating.\n\n[Full guide](https://github.com/banane-dev/GTA6-AutoStash-Trunk-Loot/blob/v1.0.1/README.md) · [Deutsch](https://github.com/banane-dev/GTA6-AutoStash-Trunk-Loot/blob/v1.0.1/docs/Deutsch.md) · [Français](https://github.com/banane-dev/GTA6-AutoStash-Trunk-Loot/blob/v1.0.1/docs/Francais.md)\n"
+      }
+    }
+  ]
+}

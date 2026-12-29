@@ -1,0 +1,68 @@
+{
+  "schema": 1,
+  "id": "leonida-maps",
+  "name": "Leonida Maps",
+  "author": "Luxbit666",
+  "homepage": "https://github.com/Luxbit666/Leonida-Maps",
+  "license": "MIT",
+  "kind": "mod",
+  "category": [
+    "gameplay",
+    "tools"
+  ],
+  "summary": {
+    "en": "A navigation app on the phone: compare buses, trains, walking, cycling and driving.",
+    "nl": "Een navigatie-app op de telefoon: vergelijk bus, trein, lopen, fietsen en rijden."
+  },
+  "description": {},
+  "how_to_use": {
+    "en": "Set a waypoint and open the app on the phone.",
+    "nl": "Zet een markering en open de app op de telefoon."
+  },
+  "images": [
+    "https://raw.githubusercontent.com/Luxbit666/Leonida-Maps/main/docs/images/elevator-route.jpg",
+    "https://raw.githubusercontent.com/Luxbit666/Leonida-Maps/main/docs/images/picks.jpg",
+    "https://raw.githubusercontent.com/Luxbit666/Leonida-Maps/main/docs/images/transit.jpg",
+    "https://raw.githubusercontent.com/Luxbit666/Leonida-Maps/main/docs/images/transit-line.jpg"
+  ],
+  "claims": {
+    "files": [],
+    "hotkeys": []
+  },
+  "requires": [
+    {
+      "id": "vise",
+      "min": "1.2.1"
+    }
+  ],
+  "conflicts": [],
+  "versions": [
+    {
+      "version": "0.2.0",
+      "released": "2026-12-29",
+      "asset": {
+        "url": "https://github.com/Luxbit666/Leonida-Maps/releases/download/v0.2.0/Leonida-Maps-v0.2.0.zip",
+        "sha256": "9a08905090cffa552163267a49c3f806062dea941106b19eb6f63335dcbcaca5",
+        "size": 2030097
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "plugins/**",
+          "to": "{exe}/plugins/"
+        },
+        {
+          "from": "scripts/**",
+          "to": "{exe}/scripts/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "**The app now speaks the language of your game.**\n\n### New\n- 13 languages: English, French, German, Italian, Polish, Portuguese (Brazil), Russian, Spanish (Spain), Spanish (Mexico), Simplified Chinese, Traditional Chinese, Japanese and Korean. The app follows the game language by itself.\n- Stops, lines and elevator floors use the game's own translations wherever it has them. The other text was translated by Claude Code; if something reads wrong, please open an issue.\n\n### Known issues\n- Japanese and Traditional Chinese have not been checked in the game yet.\n- After switching between Chinese, Japanese and Korean, the app may stay in English until you restart the game.\n- The rest is in the [README](https://github.com/Luxbit666/Leonida-Maps#known-issues).\n\n**Install or update:** close the game, extract `Leonida-Maps-v0.2.0.zip` into the folder of your VISE runner, where `scripts/` and `plugins/` already are, and start the game.\n\n**Made for:** GTA VI build 1.0.2.1 (Xbox Series version), VISE 1.2.1, VODKA 0.9.2. Other versions are untested. The development version was tested in the game; this zip was checked file by file but not on a clean install.\n\nSHA-256 of the zip: `9a08905090cffa552163267a49c3f806062dea941106b19eb6f63335dcbcaca5`\n"
+      }
+    }
+  ]
+}

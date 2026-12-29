@@ -1,0 +1,66 @@
+{
+  "schema": 1,
+  "id": "driveview",
+  "name": "DriveView",
+  "author": "netscaper-74",
+  "homepage": "https://github.com/netscaper-74/DriveView",
+  "license": "MIT",
+  "kind": "mod",
+  "category": [
+    "camera",
+    "vehicles"
+  ],
+  "summary": {
+    "en": "In first person the view turns into the corner. Also sets the field of view and more.",
+    "nl": "In de eerste persoon draait het beeld mee de bocht in. Stelt ook de kijkhoek en meer in."
+  },
+  "description": {},
+  "how_to_use": {
+    "en": "It is off at first: press F6 and set DriveView to On.",
+    "nl": "Het staat eerst uit: druk op F6 en zet DriveView op On."
+  },
+  "images": [
+    "https://raw.githubusercontent.com/netscaper-74/DriveView/main/docs/cover.png",
+    "https://raw.githubusercontent.com/netscaper-74/DriveView/main/docs/main-en.png",
+    "https://raw.githubusercontent.com/netscaper-74/DriveView/main/docs/corners-en.png",
+    "https://raw.githubusercontent.com/netscaper-74/DriveView/main/docs/fov-en.png"
+  ],
+  "claims": {
+    "files": [],
+    "hotkeys": [
+      "F6"
+    ]
+  },
+  "requires": [
+    {
+      "id": "vise",
+      "min": "1.1.0"
+    }
+  ],
+  "conflicts": [],
+  "versions": [
+    {
+      "version": "3.0.1",
+      "released": "2026-12-28",
+      "asset": {
+        "url": "https://github.com/netscaper-74/DriveView/releases/download/v3.0.1/DriveView-3.0.1.zip",
+        "sha256": "dd558df24eb2fe0ddc4d4ed1f9a392c007ab02acff3a01969743a46a023c9ec4",
+        "size": 192846
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "plugins/DriveView.asi",
+          "to": "{exe}/plugins/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "- Fixed: in third person, with **Looking into corners** on, hair and beards came loose from the head in a corner and floated beside the car, yours and everybody else's. The game places hair from its own camera, which DriveView does not move; hair now follows the picture\r\n- Camera centring had the same fault, by a few centimetres\r\n- Tested outside the game only: tell me if you still see it\r\n\r\nThanks to **skully172**, who found it and worked out exactly when it happens.\n\n### SHA-256\n\n```text\n7059a4653da9e3fcf33cf54007a1a2f8e824b37cb0fe02cf6d62933b1be59498  DriveView.asi\r\ndd558df24eb2fe0ddc4d4ed1f9a392c007ab02acff3a01969743a46a023c9ec4  DriveView-3.0.1.zip\n```\r\n"
+      }
+    }
+  ]
+}

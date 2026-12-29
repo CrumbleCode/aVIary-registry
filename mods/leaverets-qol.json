@@ -1,0 +1,70 @@
+{
+  "schema": 1,
+  "id": "leaverets-qol",
+  "name": "leaveret's QoL",
+  "author": "leaveret",
+  "homepage": "https://github.com/leaveret/leaverets-qol",
+  "license": "MIT",
+  "kind": "mod",
+  "category": [
+    "gameplay",
+    "tools"
+  ],
+  "summary": {
+    "en": "Unlimited map markers, more map zoom, a faster minimap, HUD parts that stay visible and more.",
+    "nl": "Onbeperkt markeringen, verder in- en uitzoomen op de kaart, een snellere minimap, vaste HUD-delen en meer."
+  },
+  "description": {},
+  "how_to_use": {
+    "en": "Works by itself. Choose what is on in plugins\\LeaveretsQoL\\LeaveretsQoL.json.",
+    "nl": "Werkt vanzelf. Kies wat aan staat in plugins\\LeaveretsQoL\\LeaveretsQoL.json."
+  },
+  "images": [],
+  "claims": {
+    "files": [],
+    "hotkeys": []
+  },
+  "requires": [
+    {
+      "id": "vise",
+      "min": "0.9.0"
+    }
+  ],
+  "conflicts": [],
+  "versions": [
+    {
+      "version": "2.6.1",
+      "released": "2026-12-28",
+      "asset": {
+        "url": "https://github.com/leaveret/leaverets-qol/releases/download/v2.6.1/LeaveretsQoL-v2.6.1.zip",
+        "sha256": "d7bd92577ede29bd16d610db42ef91b47c4e039bc15ec4df6ea63978b1a81c03",
+        "size": 384855
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "LeaveretsQoL.asi",
+          "to": "{exe}/plugins/"
+        },
+        {
+          "from": "LeaveretsQoL/**",
+          "to": "{exe}/plugins/LeaveretsQoL/"
+        }
+      ],
+      "keep_on_update": [
+        "{exe}/plugins/LeaveretsQoL/LeaveretsQoL.json",
+        "{exe}/plugins/LeaveretsQoL/background_eco/config.json",
+        "{exe}/plugins/LeaveretsQoL/custom_markers/config.json",
+        "{exe}/plugins/LeaveretsQoL/permanent_hud_elements/config.json",
+        "{exe}/plugins/LeaveretsQoL/responsive_minimap/config.json",
+        "{exe}/plugins/LeaveretsQoL/unlimited_map_zoom/config.json"
+      ],
+      "changelog": {
+        "en": "## What's Fixed\n\n- **Downward-stacking top-left notifications**: Newest notifications now appear at the top-left anchor and push older notifications downward (up to 4 visible simultaneously, deduplicated with `(xN)` counters).\n- **Active foreground frame timer**: Toast lifetimes now advance only via active rendered foreground frame delta (clamped per frame) instead of wall-clock time, so loading hitches, deferred overlay startup, and Alt-Tab no longer cut notifications short.\n- **Startup & update checker timing**: The startup loaded / update-available notification now waits until the screen has faded in, the game is in the foreground, and VISE's overlay init delay has passed, keeping update notifications visible for at least 7 seconds.\n\n## Install / Upgrade\n\nExtract `LeaveretsQoL.asi` and the `LeaveretsQoL\\` folder into your VISE `plugins\\` folder (or replace `LeaveretsQoL.asi` alone to keep all existing configs)."
+      }
+    }
+  ]
+}

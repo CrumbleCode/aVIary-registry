@@ -1,0 +1,65 @@
+{
+  "schema": 1,
+  "id": "drift-hud",
+  "name": "Drift HUD",
+  "author": "Yuskay0",
+  "homepage": "https://github.com/Yuskay0/Drift-HUD-GTA-VI",
+  "license": "MIT",
+  "kind": "mod",
+  "category": [
+    "vehicles",
+    "menus"
+  ],
+  "summary": {
+    "en": "Scores your drifts, with more than 35 tricks, combos and career ranks.",
+    "nl": "Geeft punten voor je drifts, met meer dan 35 trucs, combo's en rangen."
+  },
+  "description": {},
+  "how_to_use": {
+    "en": "Drift. F2 opens your stats and the settings.",
+    "nl": "Drift. F2 opent je statistieken en de instellingen."
+  },
+  "images": [
+    "https://raw.githubusercontent.com/Yuskay0/Drift-HUD-GTA-VI/main/assets/ingame_drift.jpg",
+    "https://raw.githubusercontent.com/Yuskay0/Drift-HUD-GTA-VI/main/assets/hud_showcase.png",
+    "https://raw.githubusercontent.com/Yuskay0/Drift-HUD-GTA-VI/main/assets/drift_hub.png"
+  ],
+  "claims": {
+    "files": [],
+    "hotkeys": [
+      "F2"
+    ]
+  },
+  "requires": [],
+  "conflicts": [],
+  "versions": [
+    {
+      "version": "1.0.0",
+      "released": "2026-12-29",
+      "asset": {
+        "url": "https://github.com/Yuskay0/Drift-HUD-GTA-VI/releases/download/v1.0.0/Drift-HUD-GTA-VI-v1.0.0.zip",
+        "sha256": "32311c80f4828920dba46277fa2a907621ac0e462acb8010d1eadd869f641695",
+        "size": 284861
+      },
+      "builds": {
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "drift_hud.asi",
+          "to": "{mods}/"
+        },
+        {
+          "from": "drift_hud.toml",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [
+        "{mods}/drift_hud.toml"
+      ],
+      "changelog": {
+        "en": "## Drift HUD v1.0.0 for GTA VI (Build 1.0.2.1 · VODKA / VISE / ViceHook)"
+      }
+    }
+  ]
+}

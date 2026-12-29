@@ -1,0 +1,58 @@
+{
+  "schema": 1,
+  "id": "immersive-hair-growth",
+  "name": "Immersive Hair Growth",
+  "author": "MasterRoshiHehe",
+  "homepage": "https://github.com/MasterRoshiHehe/Immersive-Hair-Growth",
+  "license": "MIT",
+  "kind": "mod",
+  "category": [
+    "characters"
+  ],
+  "summary": {
+    "en": "Lucia's and Jason's hair grows with the game's clock, and the barber cuts it short again.",
+    "nl": "Het haar van Lucia en Jason groeit mee met de klok van het spel, en de kapper knipt het weer kort."
+  },
+  "description": {},
+  "how_to_use": {
+    "en": "Works by itself. The times are in scripts\\.data\\hair_growth.json, which is made at the first start.",
+    "nl": "Werkt vanzelf. De tijden staan in scripts\\.data\\hair_growth.json, dat bij de eerste start wordt gemaakt."
+  },
+  "images": [],
+  "claims": {
+    "files": [],
+    "hotkeys": []
+  },
+  "requires": [
+    {
+      "id": "vise",
+      "min": "1.2.1"
+    }
+  ],
+  "conflicts": [],
+  "versions": [
+    {
+      "version": "0.3.4",
+      "released": "2026-12-29",
+      "asset": {
+        "url": "https://github.com/MasterRoshiHehe/Immersive-Hair-Growth/releases/download/v0.3.4/Immersive-Hair-Growth-0.3.4.zip",
+        "sha256": "115ed11835ac7433579481bf52e8256e17f62d3385561e45fb451cba93b56cf1",
+        "size": 20614
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "scripts/**",
+          "to": "{exe}/scripts/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "For Leonida 1.0.2.1 and VISE 1.2.1. Optional: Open RaceMenu Port 0.22.5 for the settings page, Immersive Bodies 1.5.3-r78 for pubic hair and your own style lists. Back up your save, then copy the `scripts` folder into your VISE folder.\n\nFirst public version. The growth cycle test works in game. A head hair length gained by just playing on for 14 game days is not confirmed yet.\n\n---\nVibecoded with Claude. Unofficial and not affiliated with the rightful copyright owners, who reserve all rights to the names and content. No game files are included.\n"
+      }
+    }
+  ]
+}

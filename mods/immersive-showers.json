@@ -1,0 +1,58 @@
+{
+  "schema": 1,
+  "id": "immersive-showers",
+  "name": "Immersive Showers",
+  "author": "MasterRoshiHehe",
+  "homepage": "https://github.com/MasterRoshiHehe/Immersive-Showers",
+  "license": "MIT",
+  "kind": "mod",
+  "category": [
+    "camera"
+  ],
+  "summary": {
+    "en": "A free camera in the shower, instead of the fixed one.",
+    "nl": "Een vrije camera onder de douche, in plaats van de vaste."
+  },
+  "description": {},
+  "how_to_use": {
+    "en": "Press the right stick to switch between the free camera and the game's own. Needs a controller.",
+    "nl": "Druk op de rechterstick om te wisselen tussen de vrije camera en die van het spel. Je hebt een controller nodig."
+  },
+  "images": [],
+  "claims": {
+    "files": [],
+    "hotkeys": []
+  },
+  "requires": [
+    {
+      "id": "vise",
+      "min": "1.0.0"
+    }
+  ],
+  "conflicts": [],
+  "versions": [
+    {
+      "version": "0.3.0",
+      "released": "2026-12-29",
+      "asset": {
+        "url": "https://github.com/MasterRoshiHehe/Immersive-Showers/releases/download/v0.3.0/Immersive-Showers-0.3.0.zip",
+        "sha256": "5e92beaf514cf8595d7e4483615d8b43bb4fa4402b7318470307b906aa5694f8",
+        "size": 12622
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "scripts/**",
+          "to": "{exe}/scripts/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "For Leonida 1.0.2.1 and VISE. Copy the `scripts` folder into your VISE folder. Contains nudity.\n\n**New since 0.2.1**\n- **Leave And Dress** is now **Put On Towel** for Lucia: she leaves in one of her four bath towels, picked at random. Plain **Leave** still keeps her undressed.\n\n**If you use [Immersive Bodies](https://github.com/MasterRoshiHehe/Immersive-Bodies), update it to 1.5.3-r84 as well.** Older builds put her clothes back on over the towel.\n\n**Not played yet:** the towel is tested outside the game only. The cameras have been played.\n\n---\nVibecoded with Claude. Unofficial and not affiliated with the rightful copyright owners, who reserve all rights to the names and content. No game files are included.\n"
+      }
+    }
+  ]
+}

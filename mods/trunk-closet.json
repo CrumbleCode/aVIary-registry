@@ -1,0 +1,65 @@
+{
+  "schema": 1,
+  "id": "trunk-closet",
+  "name": "Trunk Closet",
+  "author": "NxtGenOutlaw",
+  "homepage": "https://github.com/NxtGenOutlaw/Trunk-Closet",
+  "license": "All rights reserved; using it and linking to it is allowed",
+  "kind": "mod",
+  "category": [
+    "gameplay",
+    "characters"
+  ],
+  "summary": {
+    "en": "Change clothes at the trunk of your car or next to your motorcycle, in the game's own wardrobe.",
+    "nl": "Kleed je om bij de kofferbak van je auto of naast je motor, in de kledingkast van het spel."
+  },
+  "description": {},
+  "how_to_use": {
+    "en": "Stand at your trunk or motorcycle and press the key on the prompt.",
+    "nl": "Ga bij je kofferbak of motor staan en druk op de toets die in beeld staat."
+  },
+  "images": [],
+  "claims": {
+    "files": [],
+    "hotkeys": []
+  },
+  "requires": [
+    {
+      "id": "vise",
+      "min": "1.0.1"
+    }
+  ],
+  "conflicts": [],
+  "versions": [
+    {
+      "version": "1.2.0",
+      "released": "2026-12-29",
+      "asset": {
+        "url": "https://github.com/NxtGenOutlaw/Trunk-Closet/releases/download/v1.2.0/TrunkCloset-1.2.0.zip",
+        "sha256": "a088645f123ea731540bcd328f59732b852dc17ab4045358d54ff92949c41f22",
+        "size": 154809
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "TrunkCloset-1.2.0/TrunkCloset.asi",
+          "to": "{exe}/plugins/"
+        },
+        {
+          "from": "TrunkCloset-1.2.0/TrunkCloset.ini",
+          "to": "{exe}/plugins/"
+        }
+      ],
+      "keep_on_update": [
+        "{exe}/plugins/TrunkCloset.ini"
+      ],
+      "changelog": {
+        "en": "NEW IN 1.2.0\r\n- New: pick your own key for the wardrobe on the keyboard, in place of Space.\r\n- New: a key to hold with it, Shift or Ctrl. With Shift and Space, Space\r\n  alone jumps as usual, even right at your trunk or bike.\r\n- New: the prompt shows the keys you picked, in the style of the game's own\r\n  controller prompt.\r\nNothing changes until you pick something. Controllers work as before.\r\n\r\nUpdating: close the game and replace the old TrunkCloset.asi with the new\r\none.\r\nPlaying without Kerosene? Replace TrunkCloset.ini too, and set your choices\r\nin it again.\r\n\r\n\r\nNEW IN 1.1.0\r\n- New: your partner changes too. Pick a new outfit with your partner right\r\n  beside you, and they put on another outfit they own, picked at random.\r\n- New: switch that off, and your partner's own wardrobe comes up after yours\r\n  instead, so you can pick their clothes yourself. See SETTINGS.\r\n- Changed: your clothes now load only when you are on foot near one of your\r\n  vehicles, and are cleared from memory when you switch characters or stay\r\n  away. This uses less of the game's script memory in long sessions.\r\n\r\n\r\nNEW IN 1.0.2\r\n- Works with VISE now. The wardrobe didn't open there, because VISE can't\r\n  reach the game's own wardrobe for a mod. The mod does that itself now.\r\n- Fixed with VISE: stutter while you were near vehicles or walking around.\r\n  The mod looked for vehicles too often for VISE.\r\n\r\n\r\nNEW IN 1.0.1\r\n- Fixed: on the keyboard, opening a trunk or getting on a bike with E no\r\n  longer opens the wardrobe. Only the key on the prompt does.\r\n\r\n\r\nWHAT YOU NEED\r\n- GTA VI build 1.0.2.1. In any other version the mod switches itself off\r\n  and does nothing, until there is an update of the mod.\r\n- VISE        https://github.com/letilav0/VISE\r\n              1.0.1 or newer. The newest is best: 1.1.0 fixed stutter.\r\n- Optional: Kerosene, for the on/off switches in its menu. It comes with VISE.\r\n\r\nTested with VISE 1.2.0 and Kerosene 0.15.0 on Tequila 0.8.1 (classic).\r\nOther setups may work"
+      }
+    }
+  ]
+}

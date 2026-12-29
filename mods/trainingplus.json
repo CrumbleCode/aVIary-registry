@@ -1,0 +1,66 @@
+{
+  "schema": 1,
+  "id": "trainingplus",
+  "name": "TrainingPlus",
+  "author": "banane-dev",
+  "homepage": "https://github.com/banane-dev/GTA6-TrainingPlus-Fitness-Skills",
+  "license": "None given",
+  "kind": "mod",
+  "category": [
+    "gameplay"
+  ],
+  "summary": {
+    "en": "Keep your strength, cardio and focus without them dropping, or set them to the maximum.",
+    "nl": "Behoud je kracht, conditie en focus zonder dat ze zakken, of zet ze op het maximum."
+  },
+  "description": {},
+  "how_to_use": {
+    "en": "Works by itself. Choose how it works in TrainingPlus.ini.",
+    "nl": "Werkt vanzelf. Kies hoe het werkt in TrainingPlus.ini."
+  },
+  "images": [
+    "https://raw.githubusercontent.com/banane-dev/GTA6-TrainingPlus-Fitness-Skills/main/assets/TrainingPlus-Cover.jpg"
+  ],
+  "claims": {
+    "files": [],
+    "hotkeys": []
+  },
+  "requires": [
+    {
+      "id": "vicehook",
+      "min": "0.35.0"
+    }
+  ],
+  "conflicts": [],
+  "versions": [
+    {
+      "version": "1.0.1",
+      "released": "2026-12-29",
+      "asset": {
+        "url": "https://github.com/banane-dev/GTA6-TrainingPlus-Fitness-Skills/releases/download/v1.0.1/TrainingPlus-1.0.1-VODKA.zip",
+        "sha256": "88a372d16e850c6f9149e744603164c5a49f63f196ffff14173d6de9ae119434",
+        "size": 101368
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "TrainingPlus.asi",
+          "to": "{mods}/"
+        },
+        {
+          "from": "TrainingPlus.ini",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [
+        "{mods}/TrainingPlus.ini"
+      ],
+      "changelog": {
+        "en": "## Changes in 1.0.1\n\nTrainingPlus now reads your training mode and workout reminder preferences from the installed INI even when the loader runs a temporary ASI copy.\n\nThe ASI now declares its ViceHook dependency so loaders can identify it before startup.\n\n## Installation\n\nGTA VI Story Mode 1.0.2.1 (build 1794606036) on Windows x64. Use the ZIP for a full install. Close the game and keep a backup of your INI.\n\n- **VISE with its ViceHook bridge** — put the mod in `plugins` beside the runner. LarpMoreBetter usually uses `bin\\plugins`. Use this layout for VODKA Continued with VISE.\n- **Standalone ViceHook** — use the active `mods` folder containing `ViceHook.dll`.\n\nInstall only one copy. Keep the ASI and INI together. Restart the game after updating.\n\n[Full guide](https://github.com/banane-dev/GTA6-TrainingPlus-Fitness-Skills/blob/v1.0.1/README.md) · [Deutsch](https://github.com/banane-dev/GTA6-TrainingPlus-Fitness-Skills/blob/v1.0.1/docs/Deutsch.md) · [Français](https://github.com/banane-dev/GTA6-TrainingPlus-Fitness-Skills/blob/v1.0.1/docs/Francais.md)\n"
+      }
+    }
+  ]
+}

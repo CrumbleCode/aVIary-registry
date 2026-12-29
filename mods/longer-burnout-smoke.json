@@ -1,0 +1,61 @@
+{
+  "schema": 1,
+  "id": "longer-burnout-smoke",
+  "name": "Longer Burnout Smoke",
+  "author": "Agnaren",
+  "homepage": "https://github.com/Agnaren/longer-burnout-smoke",
+  "license": "All rights reserved; using it and linking to it is allowed",
+  "kind": "mod",
+  "category": [
+    "vehicles"
+  ],
+  "summary": {
+    "en": "Burnout smoke and wheel dust stay three times longer and are thicker.",
+    "nl": "Rook van burn-outs en stof achter je wielen blijven drie keer langer hangen en zijn dikker."
+  },
+  "description": {},
+  "how_to_use": {
+    "en": "Works by itself. The settings are in LongerBurnoutSmoke.ini.",
+    "nl": "Werkt vanzelf. De instellingen staan in LongerBurnoutSmoke.ini."
+  },
+  "images": [
+    "https://raw.githubusercontent.com/Agnaren/longer-burnout-smoke/main/images/longer-burnout-smoke.webp"
+  ],
+  "claims": {
+    "files": [],
+    "hotkeys": []
+  },
+  "requires": [],
+  "conflicts": [],
+  "versions": [
+    {
+      "version": "1.1",
+      "released": "2026-12-28",
+      "asset": {
+        "url": "https://github.com/Agnaren/longer-burnout-smoke/releases/download/v1.1/Longer-burnout-smoke-1.1.zip",
+        "sha256": "5b12c9c813965e2a4c540ffe202fcb0946ad584b7a981d3fcd50979ba059dce1",
+        "size": 121559
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "mods/LongerBurnoutSmoke.dll",
+          "to": "{mods}/"
+        },
+        {
+          "from": "mods/LongerBurnoutSmoke.ini",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [
+        "{mods}/LongerBurnoutSmoke.ini"
+      ],
+      "changelog": {
+        "en": "![Longer burnout smoke](https://raw.githubusercontent.com/Agnaren/longer-burnout-smoke/main/images/longer-burnout-smoke.webp)\n\n**New: longer dust on sand and dirt.**\n\n- **It stays 2.5 times longer** and is 1.25 times thicker, when you drive, slide or spin the wheels. Gravel and dry grass get it too.\n- **It has its own settings:** `DustOn`, `DustLonger` and `DustThicker` in `mods\\LongerBurnoutSmoke.ini`. You can change them while you play.\n- **Still the game's own dust.** The stones, grass, mud and water that wheels throw up stay the way they are.\n- The burnout smoke is the same as in 1.0.\n\n**Updating from 1.0:** close the game and replace `LongerBurnoutSmoke.dll` in your `mods` folder. Your settings file keeps its numbers and gets the lines for the dust by itself.\n\n**New here?** You need GTA VI on PC, version 1.0.2.1, single-player, and a mod loader that loads `.dll` files from a `mods` folder. Close the game, copy the `mods` folder from the zip into your game folder, and start the game.\n\nIf the game gets slow on sand or dirt, lower `DustThicker` first.\n"
+      }
+    }
+  ]
+}
