@@ -1,0 +1,48 @@
+{
+  "schema": 1,
+  "id": "epilogue-vi",
+  "name": "epilogue-vi",
+  "author": "aeternitas97",
+  "homepage": "https://github.com/aeternitas97/epilogue-vi",
+  "license": "MIT",
+  "kind": "mod",
+  "category": [],
+  "summary": {
+    "en": "Life after purgatory: finish the story, pick your safehouse and keep living in Leonida. A VISE script for GTA VI.",
+    "nl": "TODO: één eenvoudige zin over wat de mod doet."
+  },
+  "description": {},
+  "how_to_use": {
+    "en": "TODO: e.g. In the game, press F4.",
+    "nl": "TODO: bv. Druk in het spel op F4."
+  },
+  "images": [],
+  "claims": {
+    "files": [],
+    "hotkeys": []
+  },
+  "requires": [],
+  "conflicts": [],
+  "versions": [
+    {
+      "version": "0.4.1",
+      "released": "2026-12-29",
+      "asset": {
+        "url": "https://github.com/aeternitas97/epilogue-vi/releases/download/v0.4.1/EpilogueVI-0.4.1.zip",
+        "sha256": "3bd6142caacda0eb67272ede9aa32279aec14ccb94e5f84c8ac5432466a1cba5",
+        "size": 356473
+      },
+      "builds": {},
+      "install": [
+        {
+          "from": "EpilogueVI-0.4.1/scripts/**",
+          "to": "{exe}/scripts/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "**Lucia can sleep at Key Lento, whichever launcher you use.** Until now only the PengVIn version could do that.\n\n- She gets a REST prompt at the bed, lies down, and picks how long to sleep: until morning, noon, evening or night.\n- She wakes up with the same stamina boost Jason gets, and the game saves.\n- All versions of the mod now run the same script. Nothing in the game's memory is changed.\n\nTested on PengVIn (Linux) with game 1.0.2.1 and VISE 1.2.0. Windows and other launchers are not tested yet, so reports are welcome.\n\n**Updating:** close the game and replace `epilogue_vi.luau` with the one from `EpilogueVI-0.4.1.zip`. Keep only one copy in the folder. Your saves and switches stay as they are. The [install guide](https://github.com/aeternitas97/epilogue-vi/blob/main/docs/INSTALL.md) has the steps for each launcher.\n\nThanks to fb6cujo (Keys to the Keys) and Leering (PandaMart), whose work led the way.\n\n\n### File check\n\n- **VirusTotal:** [0 of 64 scanners flagged `EpilogueVI-0.4.1.zip`](https://www.virustotal.com/gui/file/3bd6142caacda0eb67272ede9aa32279aec14ccb94e5f84c8ac5432466a1cba5) (29 December 2026)\n- **SHA-256:** `3bd6142caacda0eb67272ede9aa32279aec14ccb94e5f84c8ac5432466a1cba5`\n"
+      }
+    }
+  ]
+}
