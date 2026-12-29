@@ -417,6 +417,41 @@
       "changelog": {
         "en": "## Apex F6 mouse and panel size fix\n\n- Fixes the duplicate cursor when Windows already shows its own pointer.\n- Fixes the mouse snapping to the centre when clicking the F6 panel on LMB. Hold **Ctrl** to look around and release it to return to the panel.\n- Restores the **354 x 580 px** preview size, including at 1440p and ultrawide resolutions. The panel only shrinks if the window is too small.\n\nValidated in game on LMB. The single Windows x64 ZIP includes the optional phone app and all matching pictures. Existing profiles, presets and binds remain compatible.\n\n### Installation\n\n1. Close the game. Use build **1.0.2.1** with [official VISE](https://github.com/letilav0/VISE/releases/tag/v0.9.1)"
       }
+    },
+    {
+      "version": "0.8.9-alpha.1",
+      "released": "2026-12-29",
+      "asset": {
+        "url": "https://github.com/embrayage/VI-Stance/releases/download/v0.8.9-alpha.1/VI-Stance-v0.8.9-alpha.1-windows-x64.zip",
+        "sha256": "10e07b15ed4a4c7474a1c001342794b422b1019c5712f08e97f8a7e950d347ba",
+        "size": 32948406
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "plugins/vi-stance.asi",
+          "to": "{exe}/plugins/"
+        },
+        {
+          "from": "plugins/vi-stance/**",
+          "to": "{exe}/plugins/vi-stance/"
+        },
+        {
+          "from": "scripts/lib/vise_stance_*",
+          "to": "{exe}/scripts/lib/"
+        },
+        {
+          "from": "scripts/lib/vi_stance_*",
+          "to": "{exe}/scripts/lib/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "## Native stutter fix and classic support\n\n- Fixes a recurring hitch on supported native conversions. VI-Stance verifies the game executable once rather than searching the entire process again at every half-second vehicle refresh.\n- Supports the native layouts tested with Tequila 0.8.2 and LMB Moonshot 0.9.0, alongside the classic 1.0.2.1 layout. Classic detection runs in small batches if the game loads after the plugin.\n- Keeps the existing vehicle safety checks. On an unsupported main image the plugin pauses vehicle updates instead of guessing addresses.\n\nProfiles, presets and bindings are unchanged. The single Windows x64 ZIP includes the F6 interface and optional phone app with its match"
+      }
     }
   ]
 }

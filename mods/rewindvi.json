@@ -21,7 +21,9 @@
     "en": "Z stops time, a tap on Alt starts slow motion and the arrow keys change its speed. \\ opens the settings and Delete puts everything back to normal.",
     "nl": "Z zet de tijd stil, een tik op Alt start slow motion en de pijltjes regelen de snelheid. \\ opent de instellingen en Delete zet alles weer normaal."
   },
-  "images": [],
+  "images": [
+    "https://raw.githubusercontent.com/thomasScratch/RewindVI/main/assets/cover/rewind_vi_cover.png"
+  ],
   "claims": {
     "files": [],
     "hotkeys": [
@@ -100,6 +102,41 @@
       "keep_on_update": [],
       "changelog": {
         "en": "**Full Changelog**: https://github.com/thomasScratch/RewindVI/commits/v1.0.0"
+      }
+    },
+    {
+      "version": "1.1.5",
+      "released": "2026-12-28",
+      "asset": {
+        "url": "https://github.com/thomasScratch/RewindVI/releases/download/v1.1.5/RewindVI-1.1.5.zip",
+        "sha256": "3f8d44a9ae1a4e530018d570a24beed34a02d40536ae5bb40e0efb1080ba4856",
+        "size": 699557
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "RewindVI/RewindVI_INI.asi",
+          "to": "{mods}/"
+        },
+        {
+          "from": "RewindVI/RewindVI_Rewind.asi",
+          "to": "{mods}/"
+        },
+        {
+          "from": "RewindVI/RewindVI.luau",
+          "to": "{mods}/scripts/"
+        },
+        {
+          "from": "RewindVI/lib/**",
+          "to": "{mods}/scripts/lib/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "# RewindVI v1.1.5 Release Notes\n\n## Highlights\n\nRewindVI `v1.1.5` replaces the legacy prototype rewind with a completely rewritten, unified rewind system enabled by default — no more `world` / `player` mode split, no `world_stream_enabled` toggle, and no `experimental = done` gate for Rewind.\n\n### Completely Rewritten Rewind Engine\n- **Modular native C++17 event engine (`src/rewind/` → `RewindVI_Rewind.asi`)** targeting GTA VI `1.0.2.1` (build `1794606036`) on ViceHook `0.28.1+`:\n  - `timeline` — per-entity variable-length tracks, ZXY Euler/quaternion blending, `droveOff` interpolation, `moved()` teleport guard, `standUp`, hierarchical `repairFor` (`0..1` and `0..1000` scales + inverted `loo"
       }
     }
   ]

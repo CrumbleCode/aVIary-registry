@@ -58,6 +58,31 @@
       "changelog": {
         "en": "Initial v1.0 release by kisskk: 53 weapons rebuilt (415 x 48kHz WAVs), real-time dynamic acoustics, authentic subsonic/supersonic suppressors, and vanilla audio-leak fix."
       }
+    },
+    {
+      "version": "1.1.0",
+      "released": "2026-12-29",
+      "asset": {
+        "url": "https://github.com/kisskk7645-cmyk/GTA6-Ultimate-Realistic-Gun-Sounds/releases/download/v1.1/GTA6-Ultimate-Realistic-Gun-Sounds-v1.1.zip",
+        "sha256": "f8aa1337c0d2283cda59f7a410f82fbc60a6cb63f9b55f05eabcf7011c18fc1d",
+        "size": 29807418
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "GTA6-Ultimate-Realistic-Gun-Sounds-v1.1/mods/**",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [
+        "{mods}/BGS - Better Gun Sounds.ini"
+      ],
+      "changelog": {
+        "en": "Fuller full-auto fire, clearer echo outdoors and indoors, sounds for the mounted .50 turrets, and clearer differences between calibers and suppressors."
+      }
     }
   ]
 }

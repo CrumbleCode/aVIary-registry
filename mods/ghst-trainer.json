@@ -180,6 +180,31 @@
       "changelog": {
         "en": "Fix for the instant crash when Traffic is switched off (solo, Vodka). Nothing here was tried in the game before\nrelease; Traffic and Pedestrians keep their orange star. No new rows, no hotkeys, and still only auto_repair is saved.\n\n- **Switching Traffic off no longer crashes the game** (fixed). The log of the crashed session ends on the line that\n  says Traffic went off, and the breadcrumb file never reached the sweep's first step. Between those two points the\n  only thing new in v0.5.8 was the part that switched the random trains, boats and parked-car generators off while\n  Traffic was off; the density settings before it and the start of the sweep after it are the same code v0.5.7 ran\n  wit"
       }
+    },
+    {
+      "version": "0.5.11",
+      "released": "2026-12-29",
+      "asset": {
+        "url": "https://github.com/ghstace/ghst-trainer/releases/download/v0.5.11/ghst-trainer.dll",
+        "sha256": "addb363bdaba609dc811cc0bffc4badf6cde9d1bfcba6cea3f661d6cd7d9ba05",
+        "size": 2322944
+      },
+      "builds": {
+        "darner": "untested",
+        "victory": "untested"
+      },
+      "install": [
+        {
+          "from": "ghst-trainer.dll",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [
+        "{mods}/ghst-trainer.ini"
+      ],
+      "changelog": {
+        "en": "## What's Changed\n* v0.5.11: fix the Driver Mod row pills drawn over the row names by @ghstace in https://github.com/ghstace/ghst-trainer/pull/33\n\n\n**Full Changelog**: https://github.com/ghstace/ghst-trainer/compare/v0.5.10...v0.5.11"
+      }
     }
   ]
 }

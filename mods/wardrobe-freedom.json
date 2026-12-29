@@ -30,7 +30,8 @@
   },
   "requires": [
     {
-      "id": "vise"
+      "id": "vise",
+      "min": "0.9.8"
     }
   ],
   "conflicts": [],
@@ -73,6 +74,34 @@
       "keep_on_update": [],
       "changelog": {
         "en": "Download **WardrobeFreedom-1.2.0.zip** below for the ready-to-install ASI.\n\nWardrobe Freedom 1.2.0 remembers what you took off and works without opening the wardrobe.\n\n- **Clothes are remembered.** Removed clothes are saved per character and outfit in `WardrobeFreedom.removed.txt` next to the ASI, also after a restart or a character switch.\n- **Toggle on foot.** Press **Num 7** for upper and **Num 9** for lower clothing anywhere outside a vehicle. Num Lock must be on.\n- **Real button icons.** With a controller, the wardrobe footer now shows the game's own **R3** icon next to **L3**. **U** and **O** still work on the keyboard.\n- **Other game builds.** On a build other than 1.0.2.1 the mod ins"
+      }
+    },
+    {
+      "version": "1.3.0",
+      "released": "2026-12-29",
+      "asset": {
+        "url": "https://github.com/RazerCodes/WardrobeFreedom/releases/download/v1.3.0/WardrobeFreedom-1.3.0.zip",
+        "sha256": "01302dc3e3fccf502034eb65244d6a376e3fda82f0bbca4d2eaa7f52bbb3aae0",
+        "size": 413287
+      },
+      "builds": {},
+      "install": [
+        {
+          "from": "plugins/WardrobeFreedom.asi",
+          "to": "{exe}/plugins/"
+        },
+        {
+          "from": "plugins/WardrobeFreedom/mirror.txt",
+          "to": "{exe}/plugins/WardrobeFreedom/"
+        },
+        {
+          "from": "plugins/WardrobeFreedom/Translations/*.lang",
+          "to": "{exe}/plugins/WardrobeFreedom/Translations/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "Clothing controls on the Outfit wheel, more saved outfit slots, salon and barber styles in the safehouse mirror, a shower camera and a settings page in the pause menu (VISE 1.2.0). English and German built in, five more languages included."
       }
     }
   ]

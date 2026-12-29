@@ -127,6 +127,33 @@
       "changelog": {
         "en": "- **The first release**: manual gears and an ignition key for cars, wheelies and a kickstart for bikes, rally stages with\r\n  pace notes, and a camera for helicopters and planes, in one mod with one menu.\r\n- **Take my older mods out first**: Vice Shift, Vice Wheelie, Vice Rally and Vice Flight are all built in. Copy your own\r\n  recorded stages (`stage-custom-*`) out of `scripts\\vice-rally` before you do.\r\n- **SDL3 is required for a PlayStation controller under VODKA**: install it in the launcher under *System > Runtimes*, then\r\n  set *Controls > Controller > PlayStation controller input* to **SDL**.\r\n- **No more middle finger with the mod's R1 buttons.** At the wheel or on a bike with no weap"
       }
+    },
+    {
+      "version": "1.6.0",
+      "released": "2026-12-29",
+      "asset": {
+        "url": "https://github.com/Claus-GS/ViceUnleashed/releases/download/v1.6.0/ViceUnleashed-1.6.0.zip",
+        "sha256": "19f892edb6f2f0cc24c07b22ccc2fb45bb08ea2f314ef96406d05ffffb400b65",
+        "size": 10514544
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "asi/ViceUnleashed.asi",
+          "to": "{mods}/"
+        },
+        {
+          "from": "scripts/viceunleashed/**",
+          "to": "{mods}/scripts/viceunleashed/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "\n- **Drag wheelies in cars**, in the menu under **Cars, Drag racing**. It is off until you switch it on. Standing still, hold\n  the brake and the throttle, then let the brake go: the car launches, its front comes up, and you hold it there on the\n  same balance dial the bikes have, with the throttle, the brake and the left stick. Works with manual gears and with the\n  game's automatic, and off the clutch too. The brake can be let go slowly.\n- It has its own **wheelie angle**, difficulty, steering and best distance. Too far back the front only drops; a switch\n  lets the car go over instead.\n- **A wheelie camera** for it: low and from the side, from the launch until the front is down. Your own "
+      }
     }
   ]
 }

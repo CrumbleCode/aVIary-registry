@@ -176,6 +176,29 @@
       "changelog": {
         "en": "**Pictures now work with Tequila's native PC renderer.** The mod turned itself off there, because the native version replaces two of the game's functions it uses. Now it accepts them. You need Tequila 0.7.2 or later for this: older versions don't load VISE in native mode.\n\n![The car delivery app in Tequila's native mode, with a picture of every car](https://raw.githubusercontent.com/vicegarage/ViceGaragePics/v0.3.4/images/native.jpg)\n\n**Fixed:**\n- One vehicle the mod didn't know could leave every car in the list without its picture. Now only that one has none. Thanks to Rune for the log.\n- When you opened the delivery app again with the phone still up, the mod could not find the list anew an"
       }
+    },
+    {
+      "version": "0.4.0",
+      "released": "2026-12-28",
+      "asset": {
+        "url": "https://github.com/vicegarage/ViceGaragePics/releases/download/v0.4.0/ViceGaragePics-0.4.0.zip",
+        "sha256": "379f50cd33c48016a1a150a49a7663ad722f11b4481d4d6f4f5a611314f45beb",
+        "size": 440720
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "ViceGaragePics.asi",
+          "to": "{exe}/plugins/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "**Your cars get a wash before their picture is taken.** The game puts some dirt on every car it makes, more or less by chance, and that brown film was in the pictures however clean your car was. It is washed off now. Only the copy in the photo booth is washed: your own car stays as it is, and rust and graffiti stay too, since they are part of the car.\n\n**A new light.** Narrow strips shine along the bodywork, as in a photo studio, so black and dark cars show their shape. The colors stay those of your car. Thanks to JGtm for the idea ([#7](https://github.com/vicegarage/ViceGaragePics/issues/7)).\n\n![The same cars before and now](https://raw.githubusercontent.com/vicegarage/ViceGaragePics/v0.4.0"
+      }
     }
   ]
 }

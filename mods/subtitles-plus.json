@@ -59,6 +59,31 @@
       "changelog": {
         "en": "First release.\n\n- `SubtitlesPlus-1.0.0.zip`: unpack it and run `Install.cmd`, or copy `SubtitlesPlus.asi` and the `SubtitlesPlus` folder into VISE's `plugins` folder.\n- `SubtitlesPlus-1.0.0-vise-manager.zip`: the same mod without the installer, for VISE Manager.\n\nNeeds GTA VI build 1.0.2.1 and VISE 0.9.10 or later. Subtitles have to be on in the game's settings.\n"
       }
+    },
+    {
+      "version": "1.1.0",
+      "released": "2026-12-29",
+      "asset": {
+        "url": "https://github.com/nemojinn/subtitles-plus/releases/download/v1.1.0/SubtitlesPlus-1.1.0.zip",
+        "sha256": "a6e2a39b4b5efb37a473acfa111a525ca1dbf247d009b065434e9958c79fcc26",
+        "size": 68477234
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "plugins/**",
+          "to": "{exe}/plugins/"
+        }
+      ],
+      "keep_on_update": [
+        "{exe}/plugins/SubtitlesPlus/SubtitlesPlus.ini"
+      ],
+      "changelog": {
+        "en": "## What's new\r\n\r\n- Subtitles in Spanish and Russian for the radio, podcasts, TV, phone videos and police radio. Street talk is still in English.\r\n- Subtitles follow the game's language, or the one chosen in the menu.\r\n\r\n**Supported languages:** English, Spanish, Russian\r\n\r\n## What's next\r\n\r\n- Street talk in Spanish and Russian.\r\n- More languages. Translations and corrections are welcome on GitHub.\r\n- Subtitles for Snapmatic videos.\r\n\r\n## Download\r\n\r\n- `SubtitlesPlus-1.1.0.zip`: unpack it and run `Install.cmd`, or copy `SubtitlesPlus.asi` and the `SubtitlesPlus` folder into VISE's `plugins` folder.\r\n- `SubtitlesPlus-1.1.0-vise-manager.zip`: the same mod without the installer, for VISE Manager"
+      }
     }
   ]
 }

@@ -200,6 +200,29 @@
       "changelog": {
         "en": "## What's new in 1.3.1\n\n- **The installer** tells you when LARP 0.9 cannot see VISE, and when the launcher is on drive G:, where car badges, signs and shoes cannot load.\n\n### Install\n1. Close the game.\n2. Extract the zip into a folder and double-click **Install.bat**.\n3. Press **Install** (or **Update** if an older version is there), then start the game.\n\nNeeds VISE 1.0.0 or newer.\n"
       }
+    },
+    {
+      "version": "1.3.3",
+      "released": "2026-12-29",
+      "asset": {
+        "url": "https://github.com/ZBGC/Real-iPhone/releases/download/v1.3.3/Real-iPhone-v1.3.3.zip",
+        "sha256": "c1f4be9423e79dce0de8e3990180c2aae0ad0f513292b96d41b7df9481f72cf0",
+        "size": 5067882
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "bin/mods/**",
+          "to": "{exe}/mods/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "## What's new in 1.3.3\n\n- **The installer** tells you when your VISE is older than 1.2.1. Version 1.1.0 turned the phone layout files down, 1.2.0 and newer accept them.\n\n### Install\n1. Close the game.\n2. Extract the zip into a folder and double-click **Install.bat**.\n3. Press **Install** (or **Update** if an older version is there), then start the game.\n\nWorks with VISE 1.0.0 or newer, but please use 1.2.1 or newer.\n"
+      }
     }
   ]
 }

@@ -63,6 +63,33 @@
       "changelog": {
         "en": "GTA VI has tennis courts, rackets and even a serve animation, but no tennis. So here's the rest of it.\n\n![A serve in the stadium](https://raw.githubusercontent.com/JCdaLord/tennis-anyone/v0.1.0/screenshots/match.jpg)\n\n- **Play tennis** at every court on the map, in the stadium in Courtland Park, or anywhere with about 25 flat metres: step into a yellow circle, or press **T**.\n- **Jason or Lucia**, against each other or against somebody from around here. Easy, medium, hard or pro.\n- **A match, a tournament or practice**, with real rules, from lets to tie-breaks.\n- **New stroke animations**: forehand, two-handed backhand, slices, lobs, low reaches, serve and smash, for men and women.\n- **A crowd** that follows the ball, an umpire, line judges, TV cameras, slow-motion replays of close balls and eight scoreboards.\n\n**Requires:** GTA VI 1.0.2.1 (story mode) and [VISE](https://github.com/letilav0/VISE/releases) 1.0.0 or newer. Made and played with VISE 1.0.0 on LarpMoreBetter 0.8.0; newer versions haven't been tried yet.\n\n**Install:** copy the folders `scripts` and `mods` into the folder with `vise.ini`, let them merge, and **restart the game**.\n\nBack up your save first, as with any mod. This is an early release: if something breaks, open an issue with the `[tennis]` lines from `vise.log`.\n"
       }
+    },
+    {
+      "version": "0.1.1",
+      "released": "2026-12-29",
+      "asset": {
+        "url": "https://github.com/JCdaLord/tennis-anyone/releases/download/v0.1.1/tennis-anyone-0.1.1.zip",
+        "sha256": "50134610319b27d28c785e9106d32f7576b95e185fa3d578689e7c368c971e87",
+        "size": 5230923
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "scripts/**",
+          "to": "{exe}/scripts/"
+        },
+        {
+          "from": "mods/**",
+          "to": "{exe}/mods/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "Tennis that moves and sounds like tennis.\n\n**New**\n- **Ready position:** while you or the other player wait for a ball, both hands are on the racket, the knees are bent and the eyes are on the net, with a little hop just before the other one hits.\n- **Footwork:** short side steps to a ball close by, and a real run to a far one, with the racket up in front.\n- **Real recordings** for the hits, bounces and swishes. Topspin, slices, lobs, serves and hits on the frame all sound different, and so does bad timing.\n\n**Fixed**\n- From the second match on, you could end up playing in your own clothes.\n- With some runners, keyboard players saw the controller's buttons in the tips. The tips now also chan"
+      }
     }
   ]
 }

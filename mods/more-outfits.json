@@ -21,7 +21,9 @@
     "en": "Open the wardrobe and go to Saved Outfits, as you always do.",
     "nl": "Open de kledingkast en ga naar de bewaarde outfits, zoals altijd."
   },
-  "images": [],
+  "images": [
+    "https://raw.githubusercontent.com/DarthPotato/more-outfits/main/docs/title.jpg"
+  ],
   "claims": {
     "files": [],
     "hotkeys": []

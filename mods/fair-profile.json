@@ -18,7 +18,9 @@
     "en": "Works by itself.",
     "nl": "Werkt vanzelf."
   },
-  "images": [],
+  "images": [
+    "https://raw.githubusercontent.com/DarthPotato/fair-profile/main/docs/title.jpg"
+  ],
   "claims": {
     "files": [],
     "hotkeys": []

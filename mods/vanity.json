@@ -198,6 +198,34 @@
       "changelog": {
         "en": "## VanIty v0.5.1 — Hotfix\r\n\r\nMoved the VanIty shortcut from **F8** to **Home** to avoid conflicts with other mods and improve compatibility with VISE."
       }
+    },
+    {
+      "version": "0.5.3",
+      "released": "2026-12-29",
+      "asset": {
+        "url": "https://github.com/properrrr/VanIty/releases/download/v0.5.3/VanIty-v0.5.3.zip",
+        "sha256": "b0cb0dad667927827452995d00d5cd31d4936a2ecfc31bcd69052195352c7b9d",
+        "size": 7232551
+      },
+      "builds": {
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "plugins/VanIty.asi",
+          "to": "{exe}/plugins/"
+        },
+        {
+          "from": "plugins/VanIty/**",
+          "to": "{exe}/plugins/VanIty/"
+        }
+      ],
+      "keep_on_update": [
+        "{exe}/plugins/VanIty.ini"
+      ],
+      "changelog": {
+        "en": "## VanIty v0.5.3\r\n\r\n### Performance Improvements\r\n- Reduced initial plate rendering stutter.\r\n- Optimized parked vehicle plate restoration.\r\n- Distributed background processing across frames.\r\n- Reduced redundant memory queries and configuration writes.\r\n- Added startup preloading for saved plate designs.\r\n- Updated to the VISE v1.2.1 SDK.\r\n\r\n### Compatibility\r\n- Retained all 52 plate designs and existing editor controls.\r\n\r\n### Installation\r\nExtract into your VODKA directory and replace existing files when prompted. Keep your existing VanIty.ini to preserve saved plates."
+      }
     }
   ]
 }

@@ -124,6 +124,29 @@
       "changelog": {
         "en": "# Route Arrows 0.9.2 (test release)\n\nRoute Arrows lays the game's own race arrows on the road along your GPS route in GTA VI, so you can follow the route\nwithout watching the minimap. It runs on [ViceHook](https://github.com/0x000NULL/vicehook) alone and needs no other\nmod.\n\n## What changed since 0.9.1\n\n- **Pulse follows the music.** The Pulse row has a new choice, Follows Music, and it is the new default: a wave leaves\n  the front of your car on the beat of the song on the radio and is 100 m ahead of you when the next one leaves. It\n  works with the radio's songs, not with talk or adverts. With no music playing the arrows pulse as with Follows\n  Speed.\n- **Synced rows.** Enter (A on a contr"
       }
+    },
+    {
+      "version": "0.10.0",
+      "released": "2026-12-29",
+      "asset": {
+        "url": "https://github.com/SpysyWeeb/route-arrows/releases/download/v0.10.0/RouteArrows-0.10.0.zip",
+        "sha256": "ee9275803eda6781c3abc1389bb8263e3d354c2fe7890b37848d4dff9e813bcb",
+        "size": 235477
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "RouteArrows.asi",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "Route Arrows lays the game's own race arrows on the road along your GPS route in GTA VI, so you can follow the route\nwithout watching the minimap. It runs on [ViceHook](https://github.com/0x000NULL/vicehook) or on PengVIn, and needs no\nother mod.\n\n## What changed since 0.9.2\n\n- **One linked line.** The part that lays and moves the arrows is written anew. When you change lanes, or the game moves\n  its route to another lane, the whole line slides across and no arrow is left behind.\n- **Lane Changes** is now Wave (one arrow after another), Smooth (all together) or Quick (almost at once).\n- **Lead Me Back** is a switch of its own. When you drive beside the route, the first arrows start in front "
+      }
     }
   ]
 }

@@ -75,6 +75,29 @@
       "changelog": {
         "en": "# Armor Over Jacket v1.1.1\n\nJacket Over Armor is now **Armor Over Jacket (AOJ)**. The DLL and log have been renamed. Gameplay is unchanged from v1.1.0.\n\n## Installation\n\n1. Close the game and loader.\n2. Remove `JacketOverArmor.dll`, `JacketArmorLayer.dll` and any previous AOJ DLL from `mods`. Remove Auto Jacket Restore if installed.\n3. Download **ArmorOverJacket.dll** below and place it in `mods`. Restart the game.\n\nThe new log is `ArmorOverJacket.log`. Use only one jacket mod at a time.\n"
       }
+    },
+    {
+      "version": "1.2.0",
+      "released": "2026-12-29",
+      "asset": {
+        "url": "https://github.com/kAly-59/armor-over-jacket/releases/download/v1.2.0/ArmorOverJacket.dll",
+        "sha256": "2cb8c0bc49114e3c614f699d6ccf8565b052723d1495c4c8ac681d658bec4a4b",
+        "size": 30208
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "ArmorOverJacket.dll",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "## What's new\r\n\r\nSupports all 12 standard Body Armor variants in VISE v1.2.0 (8 for Jason and 4 for Lucia).\r\n\r\n- Compatible with VISE v1.2.1.\r\n- Compatible with jackets from Leonida Outfitters v2.3.3.\r\n- VISE is optional for standard gameplay.\r\n\r\n> [!WARNING]\r\n> **Motocross Chest Guard** is unsupported. Equipping it through VISE may remove your jacket. Re-equip your saved outfit without armor and wait 5 seconds before equipping standard body armor again.\r\n\r\n## Installation\r\n\r\nClose the game and loader, then replace `ArmorOverJacket.dll` in your `mods` folder. Remove any older AOJ DLLs. Do not use AOJ and Auto Jacket Restore together."
+      }
     }
   ]
 }

@@ -186,13 +186,15 @@
         },
         {
           "from": "mods/ViceLiving/**",
-          "to": "{mods}/ViceLiving/"
+          "to": "{mods}/ViceLiving/",
+          "web": true
         }
       ],
       "keep_on_update": [],
       "changelog": {
         "en": "\n### New: running a business\n\n- **Delivery shifts.** At a door of a business you own, hold **E** / **D-pad right** to work a shift. You start with the first order: a red marker shows the customer's house, 0.3 to 1.5 km away. Get out at the driveway and press **E** to hand it over, then go back for the next one, five in a shift. Each order pays into the business's takings, with a 30% tip if you're early. Late orders pay half, and a customer gives up 5 minutes after the time. The food place delivers food, the gas station a can of fuel, the shop its shopping.\n- **A rating for every business**, 0 to 5 stars, 3 to start. It moves the business's income from 30% less to 20% more. Orders on time, re"
-      }
+      },
+      "available": false
     },
     {
       "version": "1.18",
@@ -212,13 +214,15 @@
         },
         {
           "from": "mods/ViceLiving/**",
-          "to": "{mods}/ViceLiving/"
+          "to": "{mods}/ViceLiving/",
+          "web": true
         }
       ],
       "keep_on_update": [],
       "changelog": {
         "en": "\r\n### New\r\n\r\n- **Tidy Up** (issue #9). Many homes come lived-in: clothes and shoes on the floor, litter, party leftovers, drugs. That mess belongs to the house itself, which is why it couldn't be picked up (the clothes in House 6, La Perle). In Rearrange House, press **T** (**View** on a controller, **Create** on a PlayStation pad) and it's cleared away, and it stays gone every time you come back. Press it again to bring it back. 11 of the game's home designs have mess to clear; a few small things that are part of the room itself stay.\r\n- **Wake up here** (issue #9). Hold **E** / **D-pad right** at the front door inside one of your homes, or at one of the house's own beds. You then start in "
-      }
+      },
+      "available": false
     },
     {
       "version": "1.19",
@@ -438,6 +442,50 @@
       "keep_on_update": [],
       "changelog": {
         "en": "Two new apps on the phone. **Career** turns everything the mod has into a story, from a bag and $500 to the whole city. **Underworld** makes money the other way, with the gang hideouts, gangs and street cars the game already has.\n\n### New: Career\n\n- **Eight chapters.** A motel room, a wreck to fix, a first home, a first business, and then somebody who wants what you have. Three or four goals each, and they are things you do in the other apps anyway. Every chapter pays, from $1,500 to $150,000, and any goal can be skipped.\n- **Start with what you have, or from nothing.** From nothing means $500 and your clothes. Your money is put aside, and what you own rests: no income, no bills, no loan pay"
+      }
+    },
+    {
+      "version": "1.25",
+      "released": "2026-12-29",
+      "asset": {
+        "url": "https://github.com/pictoe/vice-living/releases/download/v1.25/ViceLiving.zip",
+        "sha256": "85add1e5e0f4471b11ad9b5dcd3756f73a7263032bb7c8256c64659052f83dc5",
+        "size": 331005651
+      },
+      "builds": {
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "mods/ViceLiving.asi",
+          "to": "{mods}/"
+        },
+        {
+          "from": "mods/ViceLiving/**",
+          "to": "{mods}/ViceLiving/",
+          "web": true
+        },
+        {
+          "from": "mods/ViceLiving/phone/ViceLivingPhone.exe",
+          "to": "{mods}/ViceLiving/phone/",
+          "program": true
+        },
+        {
+          "from": "plugins/ViceLivingLink.asi",
+          "to": "{exe}/plugins/"
+        },
+        {
+          "from": "scripts/vice_living_phone.luau",
+          "to": "{exe}/scripts/"
+        },
+        {
+          "from": "scripts/vl_map_homes.png",
+          "to": "{exe}/scripts/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "Buy a home without its furniture and fill it your way, turn the TV on, make any piece the size you want, and spend a night outside.\n\n### New\n\n- **Buy a home empty, like in The Sims.** Choose \"Furniture: None\" before you buy: the home costs 10% less and the last owner takes everything along, from the sofa to the pictures on the walls. Kitchen, bathroom, doors and lamps on the ceiling stay. A home you already own can be cleared out too: **Empty This Home** under Home Designs, in Rearrange House. \"How it was before\" undoes that, and the old furniture of a home you bought empty can be bought back.\n- **TVs and arcade machines turn on.** E switches one on or off, holding E changes the channel or t"
       }
     }
   ]

@@ -131,6 +131,55 @@
       "changelog": {
         "en": "Automatic first-person view in vehicles and third-person view on foot for **Tequila Native + VISE 1.1.0** on Windows x64.\r\n\r\n### What's new in 1.1.0\r\n\r\n- **Page Up** toggles automatic switching. Each session starts ON.\r\n- A two-second English status indicator appears in the lower-right corner.\r\n- Switching OFF leaves your view alone. Switching ON syncs with your current vehicle state. F7 remains available for manual changes.\r\n\r\n### Install\r\n\r\nDownload **AutoDriveView-1.1.0-windows-x64.zip**, close the game and copy the included `plugins` folder into your Tequila folder. Start in **Native** mode. For upgrades, replace only `plugins/AutoDriveView.asi`.\r\n\r\nTequila Classic, VODKA and LMB are uns"
       }
+    },
+    {
+      "version": "1.3.0",
+      "released": "2026-12-29",
+      "asset": {
+        "url": "https://github.com/fjtb1989/AutoDriveView/releases/download/v1.3.0/AutoDriveView-1.3.0-windows-x64.zip",
+        "sha256": "8da9f94194cc55874a7e45d4e706db519c71e7993183b4c2d0da621b88a6c768",
+        "size": 13988
+      },
+      "builds": {
+        "anachronic": "broken",
+        "bandaid": "broken",
+        "clancy": "broken",
+        "ctavi": "broken",
+        "darner": "broken",
+        "delphinium": "broken",
+        "flint-vi": "broken",
+        "hyperport": "broken",
+        "jaxe": "broken",
+        "kelvaroq": "broken",
+        "larp-more-better": "broken",
+        "larp-more-better-native": "broken",
+        "larpcity": "broken",
+        "limberdev": "broken",
+        "miamivice": "broken",
+        "omega": "broken",
+        "palmline": "broken",
+        "revive": "broken",
+        "tequila": "works",
+        "vcrr": "broken",
+        "vdl-fsr": "broken",
+        "victory": "broken",
+        "victory-bogdy": "broken",
+        "victory-suspect": "broken",
+        "vigilante": "broken",
+        "vivid": "broken",
+        "vodka": "broken",
+        "yotikz": "broken"
+      },
+      "install": [
+        {
+          "from": "plugins/AutoDriveView.asi",
+          "to": "{exe}/plugins/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "**One Windows x64 ZIP includes all three controls.** Download **AutoDriveView-1.3.0-windows-x64.zip** below. The camera plugin now targets baseline x64 to improve CPU compatibility.\r\n\r\n| Key | Action | Requirement |\r\n| --- | --- | --- |\r\n| Page Up | Switch to first person on entry and third person on exit. Starts on. | AutoDriveView.asi via VISE 1.1.0 |\r\n| End | Follow turns in first-person vehicle view. Starts off. | AutoDriveView.asi via VISE 1.1.0 |\r\n| Page Down | Hide or restore the game HUD. Starts visible. | Tequila Native's built-in trainer and the included trainer.ini |\r\n\r\n### Install or upgrade\r\n\r\nTarget setup: Windows x64, Tequila 0.8.1 Native, game build 1.0.2.1 and VISE 1.1.0. Th"
+      }
     }
   ]
 }

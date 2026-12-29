@@ -78,6 +78,29 @@
       "changelog": {
         "en": "Initial public release - Car Slots v0.6.1 :\r\n- New application in the phone\r\n- Save / Unsave vehicles with any modifications (100 slots)\r\n- Call (spawn) / Recall (Despawn) vehicles\r\n- 13 languages available\r\n- \"Immersive registration\" option : if enabled, you'll have to pay the price of registration of the vehicle with your money.\r\n\r\nTested only with Vodka 0.8.1 & 0.9.0"
       }
+    },
+    {
+      "version": "1.0.0",
+      "released": "2026-12-28",
+      "asset": {
+        "url": "https://github.com/Megavigore33/CarSlots/releases/download/v1.0.0/Car-Slots-1.0.0.zip",
+        "sha256": "44510a409594c8aeee23d36256726f4e471bc1d9d12f32ae543b409c6229d53c",
+        "size": 389868
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "GarageLibre.asi",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "## English\r\n\r\n**Which car did you leave the loot in?** Open Car Slots after loading a save and look for **Manana (1977) - 1 bag in trunk**. You can check all 100 slots without calling a single vehicle. Select **Request vehicle** when you’re ready. The trunk comes with it.\r\n\r\n### What’s new since 0.8.1\r\n\r\n- **1.0.0 · Trunk counts in the phone app.** Each slot shows its saved bag count in your language. The count disappears when you remove the last bag and the trunk saves. The only status shown is **Out**. Stored cars no longer show a separate trunk label or vehicle number.\r\n- **0.9.4 · Faster access to temporary vehicles.** Recall and request a car even when the game remembers it as your last"
+      }
     }
   ]
 }

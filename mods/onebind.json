@@ -118,6 +118,32 @@
       "changelog": {
         "en": "### New\n\n- **Add a mod menu.** Put menus OneBind does not find in the list yourself, including ones from mods that do not use VISE. Press A in the list, type a name and press the key that opens the menu.\n- **Return after added menus.** OneBind tries to come back when you close a menu you added. It often can't tell if such a menu is open or closed, so if it doesn't return, press F6. You can set a different close key, or turn the return off, for each entry.\n\n### Fixed\n\n- **Long diagonal lines across the screen.** On some setups the small arrows in OneBind were stretched right across the picture.\n- Number pad keys showed as letters, and one you had set for a mod was saved as the wrong key. If y"
       }
+    },
+    {
+      "version": "1.2.1",
+      "released": "2026-12-28",
+      "asset": {
+        "url": "https://github.com/nfmous/OneBind/releases/download/v1.2.1/OneBind1.2.1.zip",
+        "sha256": "6ad66a6e0e86d456587e90e577514355384cef210b9a933a01038acd3790360d",
+        "size": 739342
+      },
+      "builds": {
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "plugins/**",
+          "to": "{exe}/plugins/"
+        },
+        {
+          "from": "scripts/**",
+          "to": "{exe}/scripts/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "### Fixed\n\n- **Scripts that open with Delete were missing from the list.** OneBind only recognized a few keys, written one way. It now also finds `\"DEL\"`, Page Up, Page Down, key codes and keys written straight into the script.\n- **Changing the key that opens OneBind.** In `plugins\\!!OneBind.ini`, lines such as `MenuKey=Delete`, without spaces, were ignored. Spaces, quotes and comments no longer matter. If OneBind can't read the key, it says so in `vise.log`.\n\nScripts that use the same key open together, so give each script its own key if you can.\n\n### Update\n\n1. Close the game.\n2. Open the `bin` folder that has `vise_core.dll` in it.\n3. Copy the `plugins` and `scripts` folders from `OneBind"
+      }
     }
   ]
 }

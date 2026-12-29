@@ -311,6 +311,29 @@
       "changelog": {
         "en": "Bug fixes for favorites, the Cars tab and the lots.\n\n**Fixed:**\n- A car you marked as a favorite got its star and its place at the top only after you had put the phone away and taken it out again.\n- Without the delivery app's Premium there was no Add to Favorites. While you have a car out, a stored car's page now has it in the place of Upgrade to Premium. The car you are using keeps the upgrade on its page.\n- With Tequila's native PC renderer (0.7.2), favorites were gone after a restart. They are now kept in `ViceGarage-favorites.txt`, next to the mod, as well as in your save, so keep that file if you play in native mode.\n- The Pegassi Tower lot could stay empty if you loaded a save and then"
       }
+    },
+    {
+      "version": "0.6.0",
+      "released": "2026-12-28",
+      "asset": {
+        "url": "https://github.com/vicegarage/vicegarage/releases/download/v0.6.0/ViceGarage-0.6.0.zip",
+        "sha256": "18860218f40198df9fe3805330b3bc9e5c74d9353c5268d46b6731244e24d617",
+        "size": 961421
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "ViceGarage.asi",
+          "to": "{exe}/plugins/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "## Your cars are safe if you start without the mods\n\nUntil now, one save without the mods was enough to lose every car in your lots. This version can bring them back:\n\n1. **Every save has a list.** Each time the game saves, the mod's list of your cars and lots goes into that save. How each car looks is kept in `ViceGarage cars (automatic).txt`, next to the mod.\n2. **The mod compares.** When you load a save, it checks the list against what the game still has.\n3. **You get asked.** If something is missing, a message says so, and the Cars tab of the ViceGarage app offers to bring it back. Your cars return with their paint and parts, to their old spaces where those are free. It costs nothing.\n\nS"
+      }
     }
   ]
 }

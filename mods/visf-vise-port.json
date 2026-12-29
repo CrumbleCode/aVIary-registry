@@ -183,6 +183,36 @@
       "changelog": {
         "en": "# VISF-VISE-Port 1.2.6\r\n\r\n> **18+ ONLY.** Explicit sexual content between fictional adults. Do not download it if you are under 18, or where such content is not allowed.\r\n\r\nAn unofficial fork of [VISF](https://github.com/fxceless/VISF) by fxceless (`v0.1.25-wip`) that starts and works next to VISE and Custom Radio. It is not supported by the author of VISF.\r\n\r\nThis version is about dances that started by accident, options in a car that were always on the screen, and the picture during the pole dance. **VISE is now required.** It also has what was made for 1.2.1 and 1.2.5: the Rhythm Minigame, the saved positions and the six languages.\r\n\r\n**In the zip:** the mod (`visf.dll`), 25 animation pac"
       }
+    },
+    {
+      "version": "1.2.7",
+      "released": "2026-12-28",
+      "asset": {
+        "url": "https://git.gtahub.st/froudump/VISF-VISE-Port/releases/download/v1.2.7/VISF-VISE-Port-1.2.7.zip",
+        "sha256": "5c2e95422fa38033cada36e7993cb41995a27b623282c038a0ae73a095f4255d",
+        "size": 74233091
+      },
+      "builds": {},
+      "install": [
+        {
+          "from": "mods/visf.dll",
+          "to": "{mods}/"
+        },
+        {
+          "from": "mods/intimacy/**",
+          "to": "{mods}/intimacy/"
+        },
+        {
+          "from": "mods.ini",
+          "to": "{exe}/"
+        }
+      ],
+      "keep_on_update": [
+        "{exe}/mods.ini"
+      ],
+      "changelog": {
+        "en": "# VISF-VISE-Port 1.2.7\r\n\r\n> **18+ ONLY.** Explicit sexual content between fictional adults. Do not download it if you are under 18, or where such content is not allowed.\r\n\r\nAn unofficial fork of [VISF](https://github.com/fxceless/VISF) by fxceless (`v0.1.25-wip`) that starts and works next to VISE and Custom Radio. It is not supported by the author of VISF.\r\n\r\nThis version is about the street clients, the dances and the questions of the strip club. **VISE is required**, as since 1.2.6. It also has what was made for the earlier versions, such as the options in a car that can be hidden, the saved positions, the six languages and the Rhythm Minigame.\r\n\r\n**In the zip:** the mod (`visf.dll`), 25 "
+      }
     }
   ]
 }

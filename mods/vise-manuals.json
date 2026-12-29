@@ -219,6 +219,33 @@
       "changelog": {
         "en": "# VISE Manuals 1.3.0\n\nA manual gearbox for GTA VI `1.0.2.1` on VISE that drives the game's own transmission instead of replacing it.\n\n## What's new in 1.3.0\n\n- **Redline shift indicator.** The HUD's small pink accent light is now a shift light driven by the gearbox's own RPM/redline values (`rpm` from engine speed, `redline` from the engine top speed):\n  - dim/dark lilac by default\n  - comes on steadily 500 rpm before redline\n  - flashes only right at redline (within 100 rpm, about 1%) at 2.5 Hz\n  - never flashes in top gear — it stays steadily on near the redline instead\n  - only the accent changes; the card border never flashes\n- **RPM/redline debug line.** The input-debug strip now shows "
       }
+    },
+    {
+      "version": "2.0.0",
+      "released": "2026-12-28",
+      "asset": {
+        "url": "https://github.com/garrisoneel/vise-manuals/releases/download/v2.0.0/vise_manuals-2.0.0-flat.zip",
+        "sha256": "d63c143fce76eea76e905eb90af7593b9b3f420edf7ebda7963700da15da6c93",
+        "size": 133169
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "bin/plugins/**",
+          "to": "{exe}/plugins/"
+        },
+        {
+          "from": "bin/scripts/**",
+          "to": "{exe}/scripts/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "# VISE Manuals 2.0.0\n\nA manual gearbox for GTA VI `1.0.2.1` on VISE that drives the game's own transmission instead of replacing it.\n\n## What's new in 2.0.0\n\n- **Full round HUD gauge (`hud_style = \"full\"`, new default).** A round analog tachometer (arc ring, redline band from the live redline, numbered thousand-RPM ticks, needle), a centre gear disc, one **MANUAL** / **AUTO** mode label, **MPH** on the right, a three-digit digital MPH readout in fixed digit slots with dimmed leading zeros, and curved **FUEL** / **ENGINE** condition bars with semitransparent rounded chips under the dial, in a muted GTA VI-leaning palette. It is shown in any vehicle, manual or automatic (including one-gear car"
+      }
     }
   ]
 }

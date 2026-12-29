@@ -151,6 +151,29 @@
       "changelog": {
         "en": "## GTA 6 Enhanced Save Manager **v3.1.0** (Single-File Native `.ASI` Release)\n\n**One `~840 KB` native C++20 `.asi` file — zero Python installation, zero installer scripts, zero external folders.**\n\n| In-Game Save Library & Decoded Save Info | 100% Silent Background Autosave (VISE) |\n| :---: | :---: |\n| ![Saves & Info](https://raw.githubusercontent.com/Observe-1/gta6-auto-n-save-manager/main/docs/screenshots/saves-and-info.png) | ![Silent Autosave](https://raw.githubusercontent.com/Observe-1/gta6-auto-n-save-manager/main/docs/screenshots/silent-autosave.png) |\n\n| Side-by-Side Save Compare / Diff | About & Version History (`v3.1.0`) |\n| :---: | :---: |\n| ![Save Diff](https://raw.githubusercont"
       }
+    },
+    {
+      "version": "4.3.0",
+      "released": "2026-12-28",
+      "asset": {
+        "url": "https://github.com/Observe-1/gta6-auto-n-save-manager/releases/download/v4.3.0/GTA6-Enhanced-Save-Manager-v4.3.0.zip",
+        "sha256": "d8f99b2d86c4f17e6f7d273a949fcd8024a555fe2006ccfa15fb331821d7915f",
+        "size": 538782
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "GTA6SaveManager.asi",
+          "to": "{exe}/plugins/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "## GTA 6 Enhanced Save Manager **v4.3.0**\n\n### What's New in v4.3.0\n- **Extended Autosave Intervals (Beyond 30 Minutes, Custom Up to 1 Year):**\n  - Expanded interval presets on the **Autosave** tab from `2–30m` to **`2m / 5m / 10m / 15m / 30m / 45m / 1h / 2h / 4h`**.\n  - Added custom stepper buttons (**`-15m` / `-1m` / `+1m` / `+15m` / `+1h`**) supporting any interval from `1 min` up to **`525,600 min` (1 year)** with clean `H:MM:SS` / `Dd HH:MM:SS` countdowns and 64-bit millisecond math (zero 32-bit overflow above 24.8 days).\n  - Added **`[autosave]`** section (`enabled`, `interval_min`) in `GTA6SaveManager.ini` synced with `library.json`.\n\n### Included from v4.2.0\n- **Toast Notification Se"
+      }
     }
   ]
 }

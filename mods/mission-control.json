@@ -220,6 +220,29 @@
       "changelog": {
         "en": "**Shops open again.** In 0.8.0 the shops stopped opening after you reloaded your plugins with Insert. They now keep working after a reload.\r\n\r\n**Two copies no longer clash.** If Nexus Toolkit is in two folders, such as `mods` and `plugins`, the second copy now does nothing. An older version in one of them still has to be deleted.\r\n\r\nIf a shop doesn't open right away, close the menu and it opens.\r\n\r\n**Antivirus warnings.** Some antivirus programs may flag these files. We believe these are false alarms: the files aren't signed, and the mod loads into the game and changes it while it runs, which can look suspicious to a scanner. All the code is on this page to read or build yourself. Only downl"
       }
+    },
+    {
+      "version": "0.8.2",
+      "released": "2026-12-29",
+      "asset": {
+        "url": "https://git.gtahub.st/VI-Nexus/Mission-Control/releases/download/v0.8.2/NexusToolkit.asi",
+        "sha256": "7f3bed5d4a816d60e0552f5db779d0d2c41f73ea2624c4f2e0c199c54b8ccef0",
+        "size": 3227136
+      },
+      "builds": {
+        "larp-more-better": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "NexusToolkit.asi",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "**Food & Drink.** Pick a hot dog, a donut, a soda, a beer and more in Items & Money, and it's in your hand. Eat, drink or drop it with the game's own buttons, and it feeds you. Pick another one to swap it.\r\n\r\n**Replay missions you haven't finished.** Turn on **Show Unfinished Missions (Spoilers)** in Replay a Mission.\r\n\r\n**Strangers and Freaks.** They have their own page in Replay a Mission. A few of them can get stuck: if one does, go back to your save and try again.\r\n\r\n**Play the endings in full.** Picking an ending now plays the last mission from its start. Turn on **Skip to the Choice** to jump ahead like before.\r\n\r\n**Better trips to a mission.** Go to Mission Start uses the game's own s"
+      }
     }
   ]
 }

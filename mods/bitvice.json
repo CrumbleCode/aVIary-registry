@@ -147,6 +147,33 @@
       "changelog": {
         "en": "**Choose what each rig mines.** Bitcoin, Dogecoin, Litecoin or Ethereum Classic, one per rig, on the phone or at the rig. The list shows what each would make in a day.\n\n- The difficulty of each coin changes every game day, so the best one to mine changes too. Changing coins loses the block in progress.\n- Graphics card prices follow the market, up to 20% up or down: new, used and repairs.\n\n**Fixed**\n\n- Putting the phone away and taking it out again right after no longer leaves the app dead.\n- If something knocks the phone out of your hand with the app open, the app goes back to the phone.\n- In a shop, changing tabs with E no longer opens the shop's own shelf underneath.\n- Closing a menu with "
       }
+    },
+    {
+      "version": "0.5.2",
+      "released": "2026-12-29",
+      "asset": {
+        "url": "https://github.com/pdkomito/bitvice-gta6/releases/download/v0.5.2/BitVice-0.5.2.zip",
+        "sha256": "bf6321964faa52c3f4f9df10a987f1d2cd0f421dc4c4de8649c66995b8be41e3",
+        "size": 4799338
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "plugins/bitvice.asi",
+          "to": "{exe}/plugins/"
+        },
+        {
+          "from": "mods/stream/addon/**",
+          "to": "{exe}/mods/stream/addon/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "**BitVice now listens to the game's own controller actions**, so it should work with any controller the game accepts, PlayStation ones included. With some of them the app opened, but Back did not return to the phone.\n\n- The buttons on screen are the ones of your controller, Xbox or PlayStation. You can go from keyboard to controller and back at any time.\n- **The app opens even when VISE loses sight of the phone.** A second after some openings VISE could forget the phone in your hand, and the BitVice icon did nothing until you put it away.\n- With a menu of BitVice open over the phone, the arrows no longer move the highlight of the phone behind it.\n- **Fewer hitches:** when the game loads, whe"
+      }
     }
   ]
 }

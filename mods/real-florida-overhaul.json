@@ -324,6 +324,32 @@
       "changelog": {
         "en": "## What's new in 3.2.1\n\n- **Real Miami Signs v2.3.2, Real Brands VI v1.15.0, Real iPhone v1.3.1, Real Apps VI v1.8.1, Real South Florida v1.11.4.**\n- **Randy's phone album:** the 18 car cards show the real cars with their real logos, for example Porsche 718 Cayman, Ferrari SF90 Stradale, Bugatti Divo and Dodge Viper. Idea, card list and texture keys by [retsamekohC](https://github.com/retsamekohC), thank you!\n- **Randy's WANTED board:** all 22 names on the whiteboard are the real cars, in his handwriting and in the same places. The names match the ones in the menus and on the map. Also by the plan of [retsamekohC](https://github.com/retsamekohC).\n- **640 pictures are sharper.** Red, orange a"
       }
+    },
+    {
+      "version": "3.2.3",
+      "released": "2026-12-29",
+      "asset": {
+        "url": "https://github.com/ZBGC/Real-Florida-Overhaul/releases/download/v3.2.3/Real-Florida-Overhaul-v3.2.3.zip",
+        "sha256": "ee1357d7648a8d182c29e57483ba0625cca68dc4466c452b21fae8eb7ab60a24",
+        "size": 1616850323
+      },
+      "builds": {},
+      "install": [
+        {
+          "from": "bin/mods/**",
+          "to": "{exe}/mods/"
+        },
+        {
+          "from": "bin/scripts/**",
+          "to": "{exe}/scripts/"
+        }
+      ],
+      "keep_on_update": [
+        "{exe}/scripts/lib/real_apps_vi_config.luau"
+      ],
+      "changelog": {
+        "en": "## What's new in 3.2.3\n\n- **Real Miami Signs v2.3.4, Real Brands VI v1.16.0, Real iPhone v1.3.3, Real Apps VI v1.8.3, Real South Florida v1.11.6.**\n- **Please update VISE to 1.2.1 or newer.** It fixes far buildings that turn black, and it should also help with signs and car badges that stay white. The installer tells you when your version is older.\n- **Car names in Simplified Chinese:** when the game runs in Simplified Chinese, 342 car and motorcycle names are shown in Chinese, for example 丰田 凯美瑞 and 福特 野马. Made by [Coalmeow](https://github.com/Coalmeow), thank you! To keep English names, set `Config.language = \"en\"` in `scripts/lib/user_real_brands_vi.luau`.\n- **Men's Air Jordan 1 and two m"
+      }
     }
   ]
 }
