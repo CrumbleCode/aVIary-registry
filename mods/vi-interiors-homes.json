@@ -22,9 +22,12 @@
     "nl": "Start het spel, laad je save en wacht tot de mod zegt dat het klaar is, na ongeveer een minuut. Herstart dan het spel: sluit het af en start het opnieuw. Elk huis heeft een deur op de kaart."
   },
   "images": [
-    "https://raw.githubusercontent.com/CrumbleCode/vi-interiors-win/main/windows/pictures/homes-4.jpg",
-    "https://raw.githubusercontent.com/CrumbleCode/vi-interiors-win/main/windows/pictures/homes-3.jpg",
-    "https://raw.githubusercontent.com/CrumbleCode/vi-interiors-win/main/windows/pictures/homes-2.jpg"
+    "https://raw.githubusercontent.com/CrumbleCode/vi-interiors-win/main/windows/pictures/tour_home_dinner.jpg",
+    "https://raw.githubusercontent.com/CrumbleCode/vi-interiors-win/main/windows/pictures/tour_home_living.jpg",
+    "https://raw.githubusercontent.com/CrumbleCode/vi-interiors-win/main/windows/pictures/tour_home_kitchen.jpg",
+    "https://raw.githubusercontent.com/CrumbleCode/vi-interiors-win/main/windows/pictures/tour_home_bedroom.jpg",
+    "https://raw.githubusercontent.com/CrumbleCode/vi-interiors-win/main/windows/pictures/tour_home_rattan.jpg",
+    "https://raw.githubusercontent.com/CrumbleCode/vi-interiors-win/main/windows/pictures/tour_home_orange.jpg"
   ],
   "claims": {
     "files": [],

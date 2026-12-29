@@ -22,11 +22,11 @@
     "nl": "Start het spel, laad je save en wacht tot de mod zegt dat het klaar is, na ongeveer een minuut. Herstart dan het spel: sluit het af en start het opnieuw. Zoek de deuren op de kaart, loop naar de eigen deur van het gebouw en duw ze open. Druk in het hotel op de knop naast de lift. De instellingen staan in addon-packs\\settings.ini, in de map plugins met VISE en anders in mods."
   },
   "images": [
-    "https://raw.githubusercontent.com/CrumbleCode/vi-interiors-win/main/windows/pictures/hotel.jpg",
-    "https://raw.githubusercontent.com/CrumbleCode/vi-interiors-win/main/windows/pictures/home_dinner.jpg",
-    "https://raw.githubusercontent.com/CrumbleCode/vi-interiors-win/main/windows/pictures/home_living.jpg",
-    "https://raw.githubusercontent.com/CrumbleCode/vi-interiors-win/main/windows/pictures/church.jpg",
-    "https://raw.githubusercontent.com/CrumbleCode/vi-interiors-win/main/windows/pictures/farmhouse.jpg"
+    "https://raw.githubusercontent.com/CrumbleCode/vi-interiors-win/main/windows/pictures/tour_base_dining.jpg",
+    "https://raw.githubusercontent.com/CrumbleCode/vi-interiors-win/main/windows/pictures/tour_base_trailer.jpg",
+    "https://raw.githubusercontent.com/CrumbleCode/vi-interiors-win/main/windows/pictures/tour_hotel.jpg",
+    "https://raw.githubusercontent.com/CrumbleCode/vi-interiors-win/main/windows/pictures/tour_church.jpg",
+    "https://raw.githubusercontent.com/CrumbleCode/vi-interiors-win/main/windows/pictures/tour_farmhouse.jpg"
   ],
   "claims": {
     "files": [],

@@ -22,8 +22,10 @@
     "nl": "Start het spel, laad je save en wacht tot de mod zegt dat de interieurs klaar zijn, binnen enkele minuten. Start het spel dan opnieuw. Elke zaak heeft een deur op de kaart."
   },
   "images": [
-    "https://raw.githubusercontent.com/CrumbleCode/vi-interiors-win/main/windows/pictures/shops-2.jpg",
-    "https://raw.githubusercontent.com/CrumbleCode/vi-interiors-win/main/windows/pictures/shops.jpg"
+    "https://raw.githubusercontent.com/CrumbleCode/vi-interiors-win/main/windows/pictures/tour_minimart.jpg",
+    "https://raw.githubusercontent.com/CrumbleCode/vi-interiors-win/main/windows/pictures/tour_cafe.jpg",
+    "https://raw.githubusercontent.com/CrumbleCode/vi-interiors-win/main/windows/pictures/tour_pizzeria.jpg",
+    "https://raw.githubusercontent.com/CrumbleCode/vi-interiors-win/main/windows/pictures/tour_supermarket.jpg"
   ],
   "claims": {
     "files": [],
