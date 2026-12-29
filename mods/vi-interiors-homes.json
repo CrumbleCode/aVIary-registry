@@ -18,8 +18,8 @@
     "nl": "Boerderijen, bungalows, trailers, paalwoningen en huizen aan het water, over heel Leonida. Vervangt 46 More Homes en 59 More Homes en bevat al hun huizen, plus 36 nieuwe in Key Lento. Werk aVIary bij naar 0.1.20, dan regelt die de overstap voor je. In de download zit niets van het spel: de mod maakt de huizen uit de bestanden van je eigen spel."
   },
   "how_to_use": {
-    "en": "Start the game, load your save and wait until the mod says that the interiors are ready, within a few minutes. Then start the game again. Every home has a door on the map.",
-    "nl": "Start het spel, laad je save en wacht tot de mod zegt dat de interieurs klaar zijn, binnen enkele minuten. Start het spel dan opnieuw. Elk huis heeft een deur op de kaart."
+    "en": "Start the game, load your save and wait until the mod says that it is done, in about a minute. Then restart the game: close it and start it again. Every home has a door on the map.",
+    "nl": "Start het spel, laad je save en wacht tot de mod zegt dat het klaar is, na ongeveer een minuut. Herstart dan het spel: sluit het af en start het opnieuw. Elk huis heeft een deur op de kaart."
   },
   "images": [
     "https://raw.githubusercontent.com/CrumbleCode/vi-interiors-win/main/windows/pictures/homes-4.jpg",
@@ -33,7 +33,7 @@
   "requires": [
     {
       "id": "vi-interiors",
-      "min": "0.7.1-win.7"
+      "min": "0.7.1-win.15"
     },
     {
       "id": "vicehook",
@@ -49,6 +49,35 @@
     "vi-interiors-homes-3"
   ],
   "versions": [
+    {
+      "version": "1.2.0",
+      "released": "2026-12-29",
+      "asset": {
+        "url": "https://github.com/CrumbleCode/vi-interiors-win/releases/download/homes/vi-interiors-homes-1.2.0.zip",
+        "sha256": "e716ef0a28097e1a109f879c81e00b0436ec779963a36ab077cc388d24d827d4",
+        "size": 25848981
+      },
+      "builds": {
+        "larp-more-better": "works",
+        "victory-bogdy": "works",
+        "vodka": "works"
+      },
+      "install": [
+        {
+          "from": "addon-packs/recipes/**",
+          "to": "{mods}/addon-packs/recipes/"
+        }
+      ],
+      "keep_on_update": [],
+      "reviewed": {
+        "by": "CrumbleCode",
+        "on": "2026-12-29"
+      },
+      "changelog": {
+        "en": "144 of the 147 homes are made again: better rooms, with the people and hobbies that belong there, more real front doors that open, neat curtains and skirting boards, and furniture that stands where it should.",
+        "nl": "144 van de 147 huizen zijn opnieuw gemaakt: betere kamers, met de bewoners en hobby's die er passen, meer echte voordeuren die opengaan, nette gordijnen en plinten, en meubels die staan waar ze horen."
+      }
+    },
     {
       "version": "1.1.0",
       "released": "2026-12-27",
