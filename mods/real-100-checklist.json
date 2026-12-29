@@ -33,7 +33,7 @@
   "requires": [
     {
       "id": "vise",
-      "min": "0.9.0"
+      "min": "1.2.0"
     }
   ],
   "conflicts": [],
@@ -199,6 +199,14 @@
         {
           "from": "gta6-checklist/scripts/save_sync/*.json",
           "to": "{exe}/scripts/save_sync/"
+        },
+        {
+          "from": "gta6-checklist/scripts/checklist_photos/**",
+          "to": "{exe}/scripts/checklist_photos/"
+        },
+        {
+          "from": "gta6-checklist/scripts/checklist_map/**",
+          "to": "{exe}/scripts/checklist_map/"
         }
       ],
       "keep_on_update": [],

@@ -122,6 +122,10 @@
           "to": "{mods}/"
         },
         {
+          "from": "RewindVI/RewindVI_Rewind.asi",
+          "to": "{mods}/"
+        },
+        {
           "from": "RewindVI/RewindVI.luau",
           "to": "{mods}/scripts/"
         },

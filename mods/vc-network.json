@@ -76,7 +76,7 @@
         "larp-more-better": "untested",
         "larp-more-better-native": "untested",
         "larpcity": "untested",
-        "victory-bogdy": "untested",
+        "victory-bogdy": "broken",
         "vodka": "untested"
       },
       "install": [
@@ -104,7 +104,7 @@
         "larp-more-better": "untested",
         "larp-more-better-native": "untested",
         "larpcity": "untested",
-        "victory-bogdy": "untested",
+        "victory-bogdy": "broken",
         "vodka": "untested"
       },
       "install": [
@@ -130,9 +130,9 @@
       },
       "builds": {
         "larp-more-better": "untested",
-        "larp-more-better-native": "untested",
+        "larp-more-better-native": "broken",
         "larpcity": "untested",
-        "victory-bogdy": "untested",
+        "victory-bogdy": "broken",
         "vodka": "untested"
       },
       "install": [
@@ -158,9 +158,9 @@
       },
       "builds": {
         "larp-more-better": "untested",
-        "larp-more-better-native": "untested",
+        "larp-more-better-native": "broken",
         "larpcity": "untested",
-        "victory-bogdy": "untested",
+        "victory-bogdy": "broken",
         "vodka": "untested"
       },
       "install": [

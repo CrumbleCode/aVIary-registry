@@ -2,8 +2,8 @@
   "schema": 1,
   "id": "individual-accessories",
   "name": "Individual Accessories",
-  "author": "amatheusrrrf-wq",
-  "homepage": "https://github.com/amatheusrrrf-wq/Individual-Accessories",
+  "author": "matheuszita",
+  "homepage": "https://github.com/matheuszita/Individual-Accessories",
   "license": "None given",
   "kind": "mod",
   "category": [
@@ -19,7 +19,7 @@
     "nl": "Met een controller: open het itemwiel, kies de hoed of bril en druk op A om te bevestigen. Toetsenbord en muis werken nog niet."
   },
   "images": [
-    "https://raw.githubusercontent.com/amatheusrrrf-wq/Individual-Accessories/main/banner.png"
+    "https://raw.githubusercontent.com/matheuszita/Individual-Accessories/main/banner.png"
   ],
   "claims": {
     "files": [],
@@ -37,7 +37,7 @@
       "version": "1.1.0",
       "released": "2026-12-22",
       "asset": {
-        "url": "https://github.com/amatheusrrrf-wq/Individual-Accessories/releases/download/v1.1.0/Individual-Accessories-v1.1.0-EN.zip",
+        "url": "https://github.com/matheuszita/Individual-Accessories/releases/download/v1.1.0/Individual-Accessories-v1.1.0-EN.zip",
         "sha256": "572353b8a5d23af2d8f95cefe509ea96424f89754f6e4109805d7c1704c40fc5",
         "size": 107321
       },
@@ -57,7 +57,7 @@
       "version": "1.2.0",
       "released": "2026-12-24",
       "asset": {
-        "url": "https://github.com/amatheusrrrf-wq/Individual-Accessories/releases/download/v1.2.0/Individual-Accessories-v1.2.0-EN.zip",
+        "url": "https://github.com/matheuszita/Individual-Accessories/releases/download/v1.2.0/Individual-Accessories-v1.2.0-EN.zip",
         "sha256": "f0d75438ceae75f047f511abeafd4f4b8b8fbf9b78542ddb0ae84096baee5f76",
         "size": 103721
       },
@@ -71,6 +71,26 @@
       "keep_on_update": [],
       "changelog": {
         "en": "**English**\r\n\r\nAdded keyboard and mouse support to the accessory wheel. Use Individual or Both mode to equip or remove hats and glasses for Jason and Lucia without a controller.\r\n\r\n**Installation:** Enable VISE and download only one ZIP (EN or PT-BR). Extract `RodaHUD.asi` to the **VISE plugins folder**, not the VISE scripts folder or the native mods folder.\r\n\r\n**Português (Brasil)**\r\n\r\nAdicionado suporte a teclado e mouse na roda de acessórios. Use o modo Individual ou Dupla para equipar ou remover bonés e óculos de Jason e Lucia sem precisar de controle.\r\n\r\n**Instalação:** Ative o VISE e baixe apenas um ZIP (EN ou PT-BR). Extraia `RodaHUD.asi` para a pasta de plugins do VISE (**VISE plugin"
+      }
+    },
+    {
+      "version": "1.2.1",
+      "released": "2026-12-28",
+      "asset": {
+        "url": "https://github.com/matheuszita/Individual-Accessories/releases/download/v1.2.1/Individual-Accessories-v1.2.1-EN.zip",
+        "sha256": "d5aad8beb7bf24839ddb5fd64ac443d4eac2b11e3bdedb3ef320af84a80d1f85",
+        "size": 104548
+      },
+      "builds": {},
+      "install": [
+        {
+          "from": "RodaHUD.asi",
+          "to": "{exe}/plugins/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "Wheel detection and partner protection work again after the LarpMoreBetter update."
       }
     }
   ]
