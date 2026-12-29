@@ -240,6 +240,34 @@
       ]
     },
     {
+      "id": "mandy",
+      "name": "Mandy",
+      "family": "victory",
+      "exe": [
+        "leonida.exe"
+      ],
+      "mods_dirs": [
+        "{exe}/mods",
+        "{root}/mods",
+        "{localappdata}/leonida/mods"
+      ],
+      "processes": [
+        "leonida.exe",
+        "leonida-native-game.exe"
+      ],
+      "play": {
+        "kind": "file",
+        "path": "{exe}/mandy-launcher.exe"
+      },
+      "detect": {
+        "files_near_exe": [
+          "mandy-launcher.exe"
+        ],
+        "repo": "MandyFR/mandy"
+      },
+      "no_mods_env": "LEONIDA_NO_MODS"
+    },
+    {
       "id": "jaxe",
       "name": "Jaxe",
       "exe": [
