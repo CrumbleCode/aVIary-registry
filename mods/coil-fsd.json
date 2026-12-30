@@ -202,7 +202,8 @@
       "keep_on_update": [],
       "changelog": {
         "en": "### Install\n1. Download **`CoilFSD-v2.3.0.zip`** below.\n2. Extract it directly into your VISE **`bin`** folder (`plugins/fsd-radar.asi`, `scripts/fsd.luau`, `scripts/lib/fsd_ui.luau`, `scripts/lib/fsd_boat.luau`, `scripts/lib/fsd_air.luau`).\n\n### Optional: Glass Car Screen Dashboard App\nIf you use **[Glass Car Screen](https://github.com/VantageXV/glass-car-screen)**, the optional `coil-fsd` folder is already included inside `CoilFSD-v2.3.0.zip` (under `Optional - Glass Car Screen/`) and also available standalone as **`CoilFSD-GlassCarScreen-v2.3.0.zip`**. Copy `coil-fsd` into `car-screen/apps/`. If you don't use Glass Car Screen, skip it — everything works identically without it.\n\n### What's"
-      }
+      },
+      "available": false
     },
     {
       "version": "2.4.0",

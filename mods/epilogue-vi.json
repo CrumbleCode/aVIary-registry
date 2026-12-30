@@ -1,0 +1,62 @@
+{
+  "schema": 1,
+  "id": "epilogue-vi",
+  "name": "Epilogue VI",
+  "author": "aeternitas97",
+  "homepage": "https://github.com/aeternitas97/epilogue-vi",
+  "license": "MIT",
+  "kind": "mod",
+  "category": [
+    "story"
+  ],
+  "summary": {
+    "en": "Finish the story, pick your safehouse and keep living in Leonida.",
+    "nl": "Maak het verhaal uit, kies je safehouse en leef verder in Leonida."
+  },
+  "description": {
+    "en": "Takes the last missions off the map once the story is over. It changes your save, so back up your saves first. An early release: its author has only tested it on Linux. Before you remove it, switch Epilogue off in its menu and save.",
+    "nl": "Haalt de laatste missies van de kaart zodra het verhaal uit is. De mod verandert je save, dus maak eerst een back-up van je saves. Een vroege versie: de maker heeft hem alleen op Linux getest. Zet Epilogue uit in het menu van de mod en sla op voordat je hem verwijdert."
+  },
+  "how_to_use": {
+    "en": "Back up your saves. Finish the story (or load a finished save) and walk a few steps: the mod asks where life should go on and which safehouse you want. Settings: VISE Menu > Extensions & Custom Menus > Epilogue VI.",
+    "nl": "Maak een back-up van je saves. Maak het verhaal uit (of laad een save waarin het uit is) en loop een paar stappen: de mod vraagt waar het leven verdergaat en welk safehouse je wilt. Instellingen: VISE Menu > Extensions & Custom Menus > Epilogue VI."
+  },
+  "images": [
+    "https://raw.githubusercontent.com/aeternitas97/epilogue-vi/main/images/epilogue-vi.jpg",
+    "https://raw.githubusercontent.com/aeternitas97/epilogue-vi/main/images/menu.jpg"
+  ],
+  "claims": {
+    "files": [],
+    "hotkeys": []
+  },
+  "requires": [
+    {
+      "id": "vise",
+      "min": "1.2.0"
+    }
+  ],
+  "conflicts": [
+    "home-sweet-home"
+  ],
+  "versions": [
+    {
+      "version": "0.4.2",
+      "released": "2026-12-29",
+      "asset": {
+        "url": "https://github.com/aeternitas97/epilogue-vi/releases/download/v0.4.2/EpilogueVI-0.4.2.zip",
+        "sha256": "e0884391243f929e03dc163542d36b83023752ef33447a0e085e069846e1f4dc",
+        "size": 357191
+      },
+      "builds": {
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "EpilogueVI-0.4.2/scripts/epilogue_vi.luau",
+          "to": "{exe}/scripts/"
+        }
+      ],
+      "keep_on_update": []
+    }
+  ]
+}

@@ -61,7 +61,8 @@
       "keep_on_update": [],
       "changelog": {
         "en": "## Homestead RC21\n\nThis update focuses on cars that disappeared when you switched vehicles and garages that stayed off the map after purchase.\n\n### Parking at home\n\n* Each marked space can keep one car. Driving away keeps the record, and parking the same car in another free space moves it there.\n* If the game removes an unregistered car, Homestead can recreate it and checks that its saved parts are fitted.\n* When you call another car for the same character, the game can send the first one to storage. If Homestead confirms it is in a regular garage, a driveable stand-in can appear in its reserv"
-      }
+      },
+      "available": false
     },
     {
       "version": "0.2.0-rc.25",
@@ -117,7 +118,8 @@
       "keep_on_update": [],
       "changelog": {
         "en": "## Homestead RC20\n\nPay for the furniture you add, light your home at night, keep a **farm animal** in the yard and edit the yard with your editor key.\n\n### Furnishing\n\n* **Furniture prices** are on. Pieces you add in the editor cost money from checking, shown on each card. Homestead takes the visit's total in one payment when you close the editor. Moving pieces is free. Turn off **Settings → Economy → Furniture prices** for free furniture. See [paying for furniture](https://git.gtahub.st/seven/homestead/src/branch/main/GUIDE.md#paying-for-furniture).\n\n* Press your editor key (default **H**) outdoors on your home's own lot to edit the yard. Move garden furniture, planters and other loose obje"
-      }
+      },
+      "available": false
     },
     {
       "version": "0.2.0-rc.19",
@@ -145,7 +147,8 @@
       "keep_on_update": [],
       "changelog": {
         "en": "## Homestead RC19\n\nBuy and furnish **20 garages**, and change outfits at home using the game's own wardrobe.\n\n### Garages and phone\n\n* Pause and open **Homestead → Garages**. Choose from 18 singles and two doubles, priced from $4,400 to $75,000. Garages owned by either character show as **Owned**.\n\n* Press your editor key (default **H**) inside to furnish a garage.\n\n* On your phone, page right from **Listings** to **My garages** and **For sale**. Set a waypoint or quick warp to a garage you own.\n\n### At home\n\n* Preview and wear outfits at a wardrobe or tall chest of drawers. Wardrobe Studio is optional. If it's running, its clothing page still opens.\n\n* Sleep until **7 AM** and wake up reste"
-      }
+      },
+      "available": false
     },
     {
       "version": "0.2.0-rc.18",
@@ -173,7 +176,8 @@
       "keep_on_update": [],
       "changelog": {
         "en": "## Homestead RC18\n\nThe **Homestead** phone app now works on more launchers. In free roam, look for the purple and orange **H**. Your closest home comes up first. Open a home to set a waypoint or quick warp there on foot.\n\nWith VISE, check **Next Page** if you have other phone apps. If the icon is missing, pause in free roam and press **H**. See [On the phone](https://git.gtahub.st/seven/homestead/src/branch/main/GUIDE.md#on-the-phone).\n\n## Updating\n\nClose the game and back up your save folder first. Try the release on a copy.\n\n- **RC16 or RC17** · Open your existing **Homestead.exe** and choose **Update** beside your game or **Update all**. The desktop app hasn't changed.\n- **New install or "
-      }
+      },
+      "available": false
     },
     {
       "version": "0.3.0",

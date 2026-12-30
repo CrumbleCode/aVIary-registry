@@ -57,7 +57,8 @@
       "keep_on_update": [],
       "changelog": {
         "en": "🏢 Leonida Properties v0.4.3 | Primera versión\r\n\r\nPresentamos Leonida Properties, un mod que amplía la experiencia del modo historia de GTA VI mediante un sistema de inversión inmobiliaria y gestión de negocios directamente desde el móvil del juego.\r\n\r\n✨ Características principales\r\n- 511 negocios disponibles para adquirir.\r\n- Sistema de ingresos pasivos diarios.\r\n- Compra y venta de propiedades.\r\n- Interfaz integrada en el móvil y traducida al español.\r\n- Gestión de ingresos y rentabilidad de cada negocio.\r\n- Localización de establecimientos cercanos.\r\n- Sistema de ocupaciones por bandas.\r\n-…"
-      }
+      },
+      "available": false
     },
     {
       "version": "0.5.1",

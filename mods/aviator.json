@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "id": "aviator",
+  "name": "AVIator",
+  "author": "larrys-systems",
+  "homepage": "https://github.com/larrys-systems/AVIator",
+  "license": "MIT",
+  "kind": "mod",
+  "category": [
+    "vehicles"
+  ],
+  "summary": {
+    "en": "Realistic helicopters: rotor physics, wind, engine failures, a glass cockpit and a cockpit voice.",
+    "nl": "Realistische helikopters: rotorfysica, wind, motorstoringen, een glazen cockpit en een cockpitstem."
+  },
+  "description": {
+    "en": "An early version: expect bugs and changing settings. Everything can be adjusted or switched off in the menu, from arcade to real life.",
+    "nl": "Een vroege versie: reken op bugs en instellingen die nog veranderen. Alles is in het menu aan te passen of uit te zetten, van arcade tot levensecht."
+  },
+  "how_to_use": {
+    "en": "Get into a helicopter and press F1 for the settings (controller: hold LB + RB, then D-pad down). F2 changes the flight display, F3 switches the physics on or off, B is auto hover.",
+    "nl": "Stap in een helikopter en druk op F1 voor de instellingen (controller: houd LB + RB ingedrukt, dan D-pad omlaag). F2 wisselt het vluchtscherm, F3 zet de fysica aan of uit, B is automatisch zweven."
+  },
+  "images": [
+    "https://raw.githubusercontent.com/larrys-systems/AVIator/main/docs/glass_cockpit.png",
+    "https://raw.githubusercontent.com/larrys-systems/AVIator/main/docs/engine_out.png"
+  ],
+  "claims": {
+    "files": [],
+    "hotkeys": [
+      "F1",
+      "F2",
+      "F3",
+      "B",
+      "N"
+    ]
+  },
+  "requires": [
+    {
+      "id": "vicehook",
+      "min": "0.3.2"
+    }
+  ],
+  "conflicts": [],
+  "versions": [
+    {
+      "version": "0.19.2",
+      "released": "2026-12-24",
+      "asset": {
+        "url": "https://github.com/larrys-systems/AVIator/releases/download/v0.19.2/AVIator-0.19.2.zip",
+        "sha256": "97da906707e769614a5c45c57360da7bfb826274aec2927367d3e8e4f410fee8",
+        "size": 7338345
+      },
+      "builds": {
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "AVIator.asi",
+          "to": "{mods}/"
+        },
+        {
+          "from": "AVIator/**",
+          "to": "{mods}/AVIator/"
+        }
+      ],
+      "keep_on_update": [
+        "{mods}/AVIator/AVIator.ini"
+      ]
+    }
+  ]
+}
