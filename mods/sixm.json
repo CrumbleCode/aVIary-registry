@@ -579,6 +579,31 @@
           "to": "{mods}/"
         }
       ],
+      "keep_on_update": [],
+      "available": false
+    },
+    {
+      "version": "p11.20261230.1346",
+      "released": "2026-12-30",
+      "asset": {
+        "url": "https://fastermp.app/downloads/sixm-mod-p11.zip",
+        "sha256": "022404afe5e40f6d772d8fde51262dd84f267c559ed7a7ffe51bf03e9db663d6",
+        "size": 20961392
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "sixm.dll",
+          "to": "{mods}/"
+        },
+        {
+          "from": "sixm_host.dll",
+          "to": "{mods}/"
+        }
+      ],
       "keep_on_update": []
     }
   ]
