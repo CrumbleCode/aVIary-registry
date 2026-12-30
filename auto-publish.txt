@@ -1,0 +1,5 @@
+# Mods whose new versions go into the list without a curator looking at the file first (the hourly
+# Watch run). Only for a mod with one fixed link on its own website (sites.json): when its maker
+# replaces the file, nobody can install it until the list knows the new one.
+# One id per line. Decided by the maintainer for FasterMP on 2026-12-30.
+sixm
