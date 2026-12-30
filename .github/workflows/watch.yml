@@ -68,6 +68,23 @@ jobs:
             git push -f origin bot/new-versions
           fi
           echo "changed=yes" >> "$GITHUB_OUTPUT"
+      - name: Publish the mods that may go by themselves
+        # See auto-publish.txt. What it refuses stays on the branch above for a curator.
+        continue-on-error: true
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          git config user.name "aviary-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          new=$(git rev-parse HEAD)
+          git fetch -q origin main
+          ids=$(bash scripts/auto-publish.sh "$GITHUB_SHA" "$new" origin/main)
+          if [ -n "$ids" ]; then
+            git push -q origin auto-publish:main
+            # A push by this token starts no workflow, so the signed list is asked for here.
+            gh workflow run publish.yml --repo "${{ github.repository }}" --ref main
+            echo "Published: $ids"
+          fi
       - name: Report
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
