@@ -592,7 +592,8 @@
       },
       "builds": {
         "larpcity": "untested",
-        "vodka": "untested"
+        "vodka": "untested",
+        "suspect-native": "broken"
       },
       "install": [
         {
