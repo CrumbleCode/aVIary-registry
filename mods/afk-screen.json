@@ -1,0 +1,52 @@
+{
+  "schema": 1,
+  "id": "afk-screen",
+  "name": "afk-screen",
+  "author": "davehornik",
+  "homepage": "https://github.com/davehornik/afk-screen",
+  "license": "MIT",
+  "kind": "mod",
+  "category": [],
+  "summary": {
+    "en": "Neon idle screen with your stats for GTA VI on PC (VISE mod for larp-more-better)",
+    "nl": "TODO: één eenvoudige zin over wat de mod doet."
+  },
+  "description": {},
+  "how_to_use": {
+    "en": "TODO: e.g. In the game, press F4.",
+    "nl": "TODO: bv. Druk in het spel op F4."
+  },
+  "images": [],
+  "claims": {
+    "files": [],
+    "hotkeys": []
+  },
+  "requires": [],
+  "conflicts": [],
+  "versions": [
+    {
+      "version": "1.0.1",
+      "released": "2026-12-30",
+      "asset": {
+        "url": "https://github.com/davehornik/afk-screen/releases/download/v1.0.1/AFK-Screen-1.0.1.zip",
+        "sha256": "7aff5e7f4d3ae7ebd2d27414b6e0d5123a43394907c2781f37261d3f03fca441",
+        "size": 242690
+      },
+      "builds": {},
+      "install": [
+        {
+          "from": "plugins/**",
+          "to": "{exe}/plugins/"
+        },
+        {
+          "from": "scripts/**",
+          "to": "{exe}/scripts/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "Updated public release.\r\n\r\nA neon idle screen for GTA VI: your session, the whole story of Jason & Lucia, and your milestones.\r\n\r\nYou need GTA VI 1.0.2.1 on larp-more-better, and VISE 1.2 or newer.\r\n\r\nInstall: close the game, copy scripts and plugins from the zip into LarpMoreBetter/bin, start the game.\r\n\r\n**Full Changelog**: https://github.com/davehornik/afk-screen/compare/v1.0.0...v1.0.1"
+      }
+    }
+  ]
+}
