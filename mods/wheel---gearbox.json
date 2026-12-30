@@ -1,0 +1,48 @@
+{
+  "schema": 1,
+  "id": "wheel---gearbox",
+  "name": "Wheel---gearbox",
+  "author": "DrDraxon-420",
+  "homepage": "https://github.com/DrDraxon-420/Wheel---gearbox",
+  "license": "GPL-3.0",
+  "kind": "mod",
+  "category": [],
+  "summary": {
+    "en": "TODO: one plain sentence about what the mod does.",
+    "nl": "TODO: één eenvoudige zin over wat de mod doet."
+  },
+  "description": {},
+  "how_to_use": {
+    "en": "TODO: e.g. In the game, press F4.",
+    "nl": "TODO: bv. Druk in het spel op F4."
+  },
+  "images": [],
+  "claims": {
+    "files": [],
+    "hotkeys": []
+  },
+  "requires": [],
+  "conflicts": [],
+  "versions": [
+    {
+      "version": "update10",
+      "released": "2026-12-27",
+      "asset": {
+        "url": "https://github.com/DrDraxon-420/Wheel---gearbox/releases/download/update10/wheel-gearbox-0.59.1.zip",
+        "sha256": "a7abde84ca21794652e5181907c540a984b2134e23307f00d2f01b082d89a727",
+        "size": 2086212
+      },
+      "builds": {},
+      "install": [
+        {
+          "from": "wheel_gearbox.dll",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "**Wheel + Gearbox 0.59.0**\r\nNew since 0.56.1:\r\n\r\n**Force feedback**\r\n- Goes straight to your wheel through DirectInput. Fixes force cutting out after about 35 seconds on Simagic wheels. Big thanks to Biqjunior for the testing!\r\n\r\n**Starting the car**\r\n- Auto start: the engine starts when you get in. Off: press the gas to start it\r\n- Prefer to do it yourself? Turn on Ignition button, then hold the brake or clutch and press it\r\n\r\n**Shifting**\r\n- The shift mode button now goes through automatic, H-shifter, H-shifter with clutch and manual with paddles\r\n\r\n**Tyres (off by default)**\r\n- Tyre heat: sliding heats your tyres, hot ones lose grip, and they burst if you keep pushing\r\n- Set how long they last in seconds, and repair them from the menu or a wheel button\r\n\r\n**Gauges**\r\n- Drag the gauge anywhere with the mouse, or snap it to a grid\r\n\r\nPress F5 for the menu. If something breaks, send your wheel-gearbox.log."
+      }
+    }
+  ]
+}
