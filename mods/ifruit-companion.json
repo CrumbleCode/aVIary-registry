@@ -17,7 +17,7 @@
     "en": "Stream the native iFruit to Android or a browser while playing in third person. Single VISE plugin for stock Vodka with built-in QR pairing, touch, gyro aiming and camera controls."
   },
   "how_to_use": {
-    "en": "Use stock Vodka with SDL3. Close other phone mods. Start the game, open http://127.0.0.1:18767/ on the PC and scan the QR on a trusted LAN. Return focus to the game. Restart after changing plugins."
+    "en": "Use stock Vodka with SDL3 and VISE. Disable Phone2D, other phone companions and competing camera plugins. Compatible VISE apps can stay enabled. Start the game and open http://127.0.0.1:18767/ on the PC. Install or update the Android app, then choose Pair Android securely and scan the new code on a trusted LAN. Return focus to the game. Restart after changing plugins."
   },
   "images": [
     "https://raw.githubusercontent.com/iggut/gta6-ifruit-companion/main/docs/images/android-setup.png",
@@ -240,12 +240,12 @@
       }
     },
     {
-      "version": "1.0.0-rc.1",
-      "released": "2026-12-29",
+      "version": "1.0.0",
+      "released": "2026-12-30",
       "asset": {
-        "url": "https://github.com/iggut/gta6-ifruit-companion/releases/download/v1.0.0-rc.1/ifruit-companion-vodka-vise.zip",
-        "sha256": "e033e49bae05a108eb596ca178d742a21831700a20cb88ef01c364c5eaa0975b",
-        "size": 6201467
+        "url": "https://github.com/iggut/gta6-ifruit-companion/releases/download/v1.0.0/ifruit-companion-vodka-vise.zip",
+        "sha256": "92743dd8d9681f76a9f4ae3abaa9fdb82764242585b506be64cc329d50c86183",
+        "size": 6285019
       },
       "builds": {
         "vodka": "untested"
@@ -258,7 +258,7 @@
       ],
       "keep_on_update": [],
       "changelog": {
-        "en": "PRERELEASE 1.0.0-rc.1 for stock Vodka. Keep 0.9.0 for stable use. Live testing on Vodka is pending. Back up saves and update the plugin and Android app together. The matching APK shows 1.0.0, build 63.\n\nAdds a driving dashboard, Fold7 layouts and Camera Pro with stabilization and silent recording. Video can pause. The optional PC copy only helps when the PC captured extra frames. Clips are saved in shared Android media.\n\nOn Radeon with Proton, opening the phone as the HUD appears can cause GPU device loss with or without iFruit. Wait for the HUD to settle. A fresh Proton profile also timed out once before plugin loading was confirmed. Native Windows remains unverified."
+        "en": "Driving directions, Camera Pro and VISE Apps support. Install the bundled Android update. The manager installs only the plugin. The optional Apps, Palmshift and TRAP touch helpers require the separate checked installer."
       }
     }
   ]
