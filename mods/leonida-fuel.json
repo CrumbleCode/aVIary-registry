@@ -1,0 +1,48 @@
+{
+  "schema": 1,
+  "id": "leonida-fuel",
+  "name": "leonida-fuel",
+  "author": "Paradox101",
+  "homepage": "https://github.com/Paradox101/leonida-fuel",
+  "license": "",
+  "kind": "mod",
+  "category": [],
+  "summary": {
+    "en": "Refuel boats, helicopters and planes in GTA VI story mode: fuel truck, helipads, boat pumps and emergency fuel. VISE Luau mod.",
+    "nl": "TODO: één eenvoudige zin over wat de mod doet."
+  },
+  "description": {},
+  "how_to_use": {
+    "en": "TODO: e.g. In the game, press F4.",
+    "nl": "TODO: bv. Druk in het spel op F4."
+  },
+  "images": [],
+  "claims": {
+    "files": [],
+    "hotkeys": []
+  },
+  "requires": [],
+  "conflicts": [],
+  "versions": [
+    {
+      "version": "0.1.0",
+      "released": "2026-12-30",
+      "asset": {
+        "url": "https://github.com/Paradox101/leonida-fuel/releases/download/v0.1.0/leonida-fuel-0.1.0.zip",
+        "sha256": "743ce9dc3df5361920f0e56519728233e43f39fdaaa6befdf06535bb5a288fe6",
+        "size": 469114
+      },
+      "builds": {},
+      "install": [
+        {
+          "from": "native/plugins/leonida-hose.asi",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "![Leonida Fuel](https://raw.githubusercontent.com/Paradox101/leonida-fuel/v0.1.0/images/cover.jpg)\n\n**New**\n- **A mechanic.** The driver of the fuel truck gets out, walks to your aircraft with the nozzle, refuels it with pump sound and drives off again\n- **A real hose** on the ground, from the trailer to the nozzle. This uses the small plugin `leonida-hose.asi`. Without it everything else still works\n- **A smarter fuel truck.** It finds its way around buildings, fences and parked vehicles, and backs up and tries again when it gets stuck. The trailer now swings through the bends\n- **More settings** in `brandstof.luau`: `EXTRA_FUEL` for a tank that lasts longer, `PRICES` to make everything cheaper, dearer or free, and switches for the truck, warnings, map icons, emergency fuel and sound\n\n**Changed**\n- Refueling with the truck takes about 20 seconds, whatever the amount (`TRUCK_SECONDS`)\n- The stop button ignores the first second, so one press no longer starts and stops\n\n**Install or update**\n1. Back up your save and close the game. You need GTA VI story mode 1.0.2.1 and VISE Luau.\n2. Download `leonida-fuel-0.1.0.zip` below and unpack it.\n3. Find your VISE folder: the one that contains `vise.log`. On Tequila Native that is the `native` folder, on other ports usually the folder of the program that runs the game.\n4. Copy the `scripts` and `plugins` folders from the zip into it and merge them with the ones that are there. This resets your settings in `brandstof.luau`.\n\n**Using Yacht Life: Extended?** Use version [0.0.5](https://github.com/Paradox101/yacht-life-extended/releases/tag/v0.0.5) or newer, or you could pay twice.\n\nThis is an early version, tested on one PC, on Tequila Native. It should work on every port that VISE supports. The mechanic has been tested with helicopters, not yet with planes. Controls, settings and help are in the [README](https://github.com/Paradox101/leonida-fuel#readme).\n\nHelipad locations by GTA6MAP.IO, used with permission. Airfield and marin"
+      }
+    }
+  ]
+}
