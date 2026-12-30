@@ -1318,6 +1318,70 @@
           "plugins": "{exe}/plugins/"
         }
       ]
+    },
+    {
+      "version": "1.2.2",
+      "released": "2026-12-30",
+      "asset": {
+        "url": "https://github.com/letilav0/VISE/releases/download/v1.2.2/VISE-Runner-Bundle-1.2.2-windows-x64.zip",
+        "sha256": "06f92c6684e45f3eb51930889db33a2e8033fbecb0dd18bd5c2ab4086c249cdd",
+        "size": 19569618
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "VISE-Runner-Bundle-1.2.2-windows-x64/xinput1_4.dll",
+          "to": "{exe}/"
+        },
+        {
+          "from": "VISE-Runner-Bundle-1.2.2-windows-x64/vise_core.dll",
+          "to": "{exe}/"
+        },
+        {
+          "from": "VISE-Runner-Bundle-1.2.2-windows-x64/ViceHook.dll",
+          "to": "{exe}/"
+        },
+        {
+          "from": "VISE-Runner-Bundle-1.2.2-windows-x64/vise.ini",
+          "to": "{exe}/"
+        },
+        {
+          "from": "VISE-Runner-Bundle-1.2.2-windows-x64/vise-bundle.json",
+          "to": "{exe}/"
+        },
+        {
+          "from": "VISE-Runner-Bundle-1.2.2-windows-x64/plugins/*.asi",
+          "to": "{exe}/plugins/"
+        },
+        {
+          "from": "VISE-Runner-Bundle-1.2.2-windows-x64/profiles/**",
+          "to": "{exe}/profiles/"
+        },
+        {
+          "from": "VISE-Runner-Bundle-1.2.2-windows-x64/scripts/lib/**",
+          "to": "{exe}/scripts/lib/"
+        },
+        {
+          "from": "VISE-Runner-Bundle-1.2.2-windows-x64/plugins/locales/*.json",
+          "to": "{exe}/plugins/locales/"
+        }
+      ],
+      "keep_on_update": [
+        "{exe}/vise.ini"
+      ],
+      "changelog": {
+        "en": "# VISE v1.2.2\n\nRelease date: 2026-12-30\n\n## Highlights\n\n- **Antivirus False-Positive Fix & Installer Reliability (#629, #631, #632, #633, #643, #661, #663):** fixed a CMake/MSVC resource-linking bug (`1 VERSIONINFO` numeric ID + direct `.res` linker input) so all 10 shipping Windows DLLs and ASIs embed valid Win32 `VS_VERSION_INFO` metadata (`ProductName = VISE`, `FileVersion = 1.2.2`), restored `-ExecutionPolicy Bypass` on `Install-VISE.cmd`, and clarified `SHA256SUMS.txt` mismatch recovery in `Install-VISE.ps1`.\n- **Tequila Native, Clancy 3.1.4 Native & Darner Native Compatibility (#630, #644, #645, #650, #652, #653, #660, #662):**\n  - **Tequila Native:** chained existing `E9` detours on `"
+      },
+      "provides": [
+        {
+          "id": "vicehook",
+          "version": "0.34.0",
+          "plugins": "{exe}/plugins/"
+        }
+      ]
     }
   ]
 }

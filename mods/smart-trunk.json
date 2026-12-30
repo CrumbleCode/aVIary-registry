@@ -150,6 +150,29 @@
       "changelog": {
         "en": "Smart Trunk now works with LarpMoreBetter 0.9.\n\n- **Fixed:** LarpMoreBetter 0.9 changes the game's size in memory, and 1.1.0 did not recognise it. On Kerosene the prompt behind the car was missing, and on VISE you could have to get into your car first.\n\nNothing else changed. If you are on LarpMoreBetter 0.8 and 1.1.0 works for you, there is no need to update.\n\n### Downloads\nInstall only one of the two, on GTA VI 1.0.2.1. Save your game before using it for the first time.\n\n| File | For | Install |\n|---|---|---|\n| `smart_trunk-1.1.1.zip` | [VISE](https://github.com/letilav0/VISE) (tested with 1.0.0 and 1.1.0) | Extract into the folder that holds VISE's `scripts` folder and replace the old file"
       }
+    },
+    {
+      "version": "1.3.0",
+      "released": "2026-12-30",
+      "asset": {
+        "url": "https://github.com/jnsdias/smart-trunk/releases/download/v1.3.0/smart_trunk-1.3.0.zip",
+        "sha256": "7d0ba4383c60e80b40fa2bc5b2c5626118dd2fe5ab3cc89118540519e35b676f",
+        "size": 59878
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "scripts/smart_trunk.luau",
+          "to": "{exe}/scripts/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "The screen of **Manage the bags** now looks like the game's own.\n\n- **New look, with the game's own pictures** of the bags, the loot and the animals. A panel shows how full the bag is and what its narcotics, jewelry and marked bills are worth.\n- **The game's own words:** \"Stow bag\", or \"Stow bags\" if you carry two.\n- **Fixed: an unconscious person could not be taken out of the trunk** while \"Manage the bags\" was on. **X** (**Square**) is the game's again as long as somebody lies in it.\n- **Fixed: an animal could be shown twice,** and after taking it out something of it could stay in the trunk, which could become a second animal. An animal left over by an older version is still there: take it"
+      }
     }
   ]
 }

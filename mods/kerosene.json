@@ -547,6 +547,49 @@
       "changelog": {
         "en": "**KERO Radio with your own songs, a Handling Tuner, a better Police Siren, your own license plate, a screenshot button, police heat that clears again, and more launchers.** Twenty-one pull requests from twelve contributors are in this one, and addon makers get addon API 1.4.\n\n## ✨ Highlights\n\n### 📻 KERO Radio\n*Vehicle > KERO Radio*\n\n- **Your own songs as a station on the car radio**: drop MP3, WAV, FLAC, M4A, WMA or AAC files in `mods\\Kerosene\\radio`. It has its own icon on the radio wheel. The idea is from [akarakalp](https://github.com/akarakalp)…"
       }
+    },
+    {
+      "version": "0.15.5-alpha",
+      "released": "2026-12-30",
+      "asset": {
+        "url": "https://github.com/ACDevkit/Kerosene/releases/download/v0.15.5-alpha/Kerosene-0.15.5-alpha-larp.zip",
+        "sha256": "d8c1159554286f4cb423ab3f9dc8732b1d1e8a0ceef175598af71cc74eb6534f",
+        "size": 13324806
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "mods/Kerosene.asi",
+          "to": "{mods}/"
+        },
+        {
+          "from": "mods/Kerosene/*.txt",
+          "to": "{mods}/Kerosene/"
+        },
+        {
+          "from": "mods/Kerosene/banner.png",
+          "to": "{mods}/Kerosene/"
+        },
+        {
+          "from": "mods/Kerosene/locales/**",
+          "to": "{mods}/Kerosene/locales/"
+        },
+        {
+          "from": "mods/Kerosene/themes/**",
+          "to": "{mods}/Kerosene/themes/"
+        },
+        {
+          "from": "mods/Kerosene/xmas/**",
+          "to": "{mods}/Kerosene/xmas/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "**The game's own barber, tattoo parlour, clothes shop and mod shop right where you stand, a personal vehicle of your choice, guns that stay after a save, and nine more launchers.** Work from twenty-seven pull requests by seventeen contributors is in this one.\n\n## ✨ Highlights\n\n### 💈 The game's own shops, anywhere (EXP)\n*Player > Wardrobe > Anywhere, and Vehicle > Mod Shop Anywhere*\n\n- **Barber, Nails, Tattoo, Clothes and Mod Shop Anywhere**: the game's real shop menus where you stand, free of charge, as Jason or Lucia (Nails: Lucia only). By [D-E-N-U](https://github.com/D-E-N-U) ([#446](https://github.com/ACDevkit/Kerosene/pull/446))\n- **Tattoos come off again**: Remove in Tattoo Anywhere, a"
+      }
     }
   ]
 }

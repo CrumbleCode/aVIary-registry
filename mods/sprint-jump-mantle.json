@@ -87,6 +87,29 @@
       "changelog": {
         "en": "Sprint, jump and mantle beyond Pegassi Towers. Use the original weapon and gear wheels in restricted areas, including the safehouse lobby and penthouse. Show or hide your parachute and body armor, or put on and take off your bandana. You still need to own the items.\n\n## What changed\n\n- FreeAlways is now part of SprintJumpMantle. Keep only one ASI installed.\n- The mod pauses during story missions by default. Set `Missions = 1` to keep it active.\n- Larger, bold notifications stay visible for 3.5 seconds. Adjust `NotificationSize` in the INI.\n- **Ctrl+F9** toggles the mod. **Ctrl+Shift+F9** logs your position.\n\n## Install or upgrade\n\nRequires [VISE 0.8.0](https://github.com/letilav0/VISE/releas"
       }
+    },
+    {
+      "version": "2.2.0",
+      "released": "2026-12-30",
+      "asset": {
+        "url": "https://github.com/timmyty/pegassi-towers-free-movement/releases/download/v2.2.0/SprintJumpMantle-2.2.0.zip",
+        "sha256": "7d4038dae31170dd4fb5db0b45dcc28d697d39cc32c8600a2c1df5c18c0a1b95",
+        "size": 181717
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "plugins/SprintJumpMantle.asi",
+          "to": "{exe}/plugins/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "Sprint, jump and mantle beyond Pegassi Towers, and use your weapons, scopes and gear in places the game normally blocks them, through the game's original wheels. You must own the items you select.\r\n\r\n## What's new since 2.1.0\r\n\r\n- **Parachute:** take out pistols and longarms under an open parachute. RB fires, L3 looks through the scope or binoculars. A message on the left shows this each time you take out a longarm. The weapon is put away just before you land.\r\n- **Helicopter pilot:** take out and fire pistols and longarms. The helicopter hovers while a longarm, binoculars or the flashlight is out. Hold LT to look through the sight.\r\n- **Cars, trucks and boats:** with a longarm or binoculars"
+      }
     }
   ]
 }

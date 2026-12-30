@@ -71,6 +71,39 @@
       "changelog": {
         "en": "## Changes in 1.0.1\n\nVehiclePreview now reads its INI, translations and photos from the plugin folder. Personal photos beside the previous ViceHook installation remain available, with local photos taking priority.\n\nThe ASI now declares its ViceHook dependency so loaders can identify it before startup.\n\n## Installation\n\nGTA VI Story Mode 1.0.2.1 (build 1794606036) on Windows x64. Use the ZIP for a full install. Close the game and keep a backup of your INI. Enable the overlay. Taking new photos requires Windows Graphics Capture.\n\n- **VISE with its ViceHook bridge** — put the mod in `plugins` beside the runner. LarpMoreBetter usually uses `bin\\plugins`. Use this layout for VODKA Continued with VISE.\n- **Standalone ViceHook** — use the active `mods` folder containing `ViceHook.dll`.\n\nInstall only one copy. Keep the ASI and INI together. Merge the Localization folder. Restart the game after updating.\n\n[Full guide](https://github.com/banane-dev/GTA6-VehiclePreview-Saved-Vehicles/blob/v1.0.1/README.md) · [Deutsch](https://github.com/banane-dev/GTA6-VehiclePreview-Saved-Vehicles/blob/v1.0.1/docs/Deutsch.md) · [Français](https://github.com/banane-dev/GTA6-VehiclePreview-Saved-Vehicles/blob/v1.0.1/docs/Francais.md)\n"
       }
+    },
+    {
+      "version": "1.0",
+      "released": "2026-12-28",
+      "asset": {
+        "url": "https://github.com/banane-dev/GTA6-VehiclePreview-Saved-Vehicles/releases/download/v1.0/VehiclePreview-1.0-VODKA.zip",
+        "sha256": "18e69da55a477e09ae997046879df5a2c3ffaaab8c0a6344e81f6825ceef086c",
+        "size": 447598
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "VehiclePreview.asi",
+          "to": "{mods}/"
+        },
+        {
+          "from": "VehiclePreview.ini",
+          "to": "{mods}/"
+        },
+        {
+          "from": "Localization/VehiclePreview/**",
+          "to": "{mods}/Localization/VehiclePreview/"
+        }
+      ],
+      "keep_on_update": [
+        "{mods}/VehiclePreview.ini"
+      ],
+      "changelog": {
+        "en": "![Schafter S selected in Scooter Bros with its saved photo, full stats and comparison bars](https://raw.githubusercontent.com/banane-dev/GTA6-VehiclePreview-Saved-Vehicles/v1.0/assets/VehiclePreview-Cover.jpg)\n\n[**Download v1.0 (ZIP)**](https://github.com/banane-dev/GTA6-VehiclePreview-Saved-Vehicles/releases/download/v1.0/VehiclePreview-1.0-VODKA.zip) · [ASI only](https://github.com/banane-dev/GTA6-VehiclePreview-Saved-Vehicles/releases/download/v1.0/VehiclePreview.asi) · [SHA-256](https://github.com/banane-dev/GTA6-VehiclePreview-Saved-Vehicles/releases/download/v1.0/SHA256SUMS.txt)\n\n**See which car you're calling in.** Highlight a vehicle in Scooter Bros to see its saved paint and parts a"
+      }
     }
   ]
 }

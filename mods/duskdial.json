@@ -60,6 +60,64 @@
       "changelog": {
         "en": "### Added\n- Third dial style **Coastline**: minimal sunset arc with a large speed number. A gear digit (1-6, N, R) follows the estimated gear and can be switched off in the panel.\n- Gear changes in Coastline fade and slide in; the Windows \"reduce animations\" setting turns the slide into a plain fade.\n\n### Changed\n- The speedometer now hides while the game's own menus are open (pause, map, phone, shop); it comes back with a short fade. Mod menus (Kerosene, VODKA) do not hide it.\n- **Esc no longer closes the settings panel** (it leaked to the game and opened the pause menu). Close it with Page Up, Backspace or `B` on the gamepad.\n\n### Fixed\n- First Page Up after a menu sometimes showed no panel.\n- The panel could keep the game's keyboard blocked after closing.\n- Reverse \"R\" flickering at very low speed in Nightrun.\n- Text copies in the plugin now truncate instead of aborting the game on unexpectedly long values (hand-edited ini, long update tags).\n- Optional diagnostics: `[Debug] log=1` in `DuskDial.ini` writes menu-gate lines to `ViceHook.log` (off by default).\r\n\n---\nDownload **DuskDial-Setup-v0.2.1.exe** to install (double-click). DuskDial-v*.zip is the plugin package used by the in-game updater and for manual install.\nSHA-256 of DuskDial.asi: `617bd60d5e857f3401b2ca633efa02cfe00693296724275fd12e408c04e84876`\nSHA-256 of the installer: `6a22226b84b74f01028ca79f0fe01b27dd179736ca66ca2848b1f20ef22e9331`\nBuilt on win22 / 20261213.394.1; cmake version 3.31.6; set(CMAKE_CXX_COMPILER_VERSION \"19.44.35230.0\")\r\n"
       }
+    },
+    {
+      "version": "0.2.0",
+      "released": "2026-12-28",
+      "asset": {
+        "url": "https://github.com/edinhograno/DuskDial/releases/download/v0.2.0/DuskDial-v0.2.0.zip",
+        "sha256": "b1e96e9b9bbd0f388470e85da32c45c8f0a2cba4a5f133ea74c2cd53d6e3a58a",
+        "size": 260911
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "DuskDial.asi",
+          "to": "{mods}/"
+        },
+        {
+          "from": "DuskDial.ini",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [
+        "{mods}/DuskDial.ini"
+      ],
+      "changelog": {
+        "en": "### Added\n- Second dial style **Nightrun**: neon-blue tachometer with red zone, speed readout and gear digit. RPM and gear are estimated from the vehicle speed (the game does not expose them).\n- Style picker in the settings panel (General tab, first row): cycle between **Dusk** and **Nightrun** with Left/Right or the d-pad; applies instantly, Ctrl+Z undoes it, the choice is saved as `skin=` in `DuskDial.ini`. An unknown saved style falls back to Dusk with a notice.\n- English README as the main page; Portuguese README moved to `README.pt-BR.md`.\n\n### Changed\n- Settings that a style does not use (colour rows, ring thickness, needle smoothing, second line) are hidden while Nightrun is selected."
+      }
+    },
+    {
+      "version": "0.1.0",
+      "released": "2026-12-28",
+      "asset": {
+        "url": "https://github.com/edinhograno/DuskDial/releases/download/v0.1.0/DuskDial-v0.1.0.zip",
+        "sha256": "57744e28c5c99efa4f69276176a5dedf7f32ee7465996e9c9078f4f61fd5167f",
+        "size": 247383
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "DuskDial.asi",
+          "to": "{mods}/"
+        },
+        {
+          "from": "DuskDial.ini",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [
+        "{mods}/DuskDial.ini"
+      ],
+      "changelog": {
+        "en": "### Added\n- First public release: round dial speedometer (km/h or mph), in-game settings panel (keyboard and gamepad), DuskDial branding.\n- Easy installer `DuskDial-Setup-vX.Y.Z.exe` (double-click, PT/EN, no admin): finds the game and its mods folder by itself (running processes, Windows registry and shortcuts, launcher data, bounded drive scan), backs up the previous version, keeps `DuskDial.ini`, verifies the file hash before replacing it, rolls back on failure, and uninstalls. Published next to the plugin zip; the in-game updater still uses only `DuskDial-vX.Y.Z.zip`.\n- In-game update check via GitHub Releases; every update is verified against a signed SHA-256 manifest (ed25519) before in"
+      }
     }
   ]
 }

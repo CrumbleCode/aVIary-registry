@@ -116,6 +116,33 @@
       "changelog": {
         "en": "Now for ViceHook too.\n\n- There is a version for ViceHook. Nothing changes on VISE.\n- For the settings on ViceHook use [Nosee Mod Menu](https://github.com/NoseeMods/nosee-mod-menu) 1.5, the ViceHook version.\n\nYour settings are kept.\n\n**Download**\n\n- `Nosee-Flash-to-Pass-6.7-VISE.zip` if you use VISE\n- `Nosee-Flash-to-Pass-6.7-ViceHook.zip` if you use ViceHook\n\nEach zip has a README with the installation and the keys. Install only one of them.\n\n**Needs** GTA VI 1.0.2.1 and one of these: VISE 0.6.2, or ViceHook 0.28.1 or newer.\n"
       }
+    },
+    {
+      "version": "6.10",
+      "released": "2026-12-30",
+      "asset": {
+        "url": "https://github.com/NoseeMods/nosee-flash-to-pass/releases/download/v6.10/Nosee-Flash-to-Pass-6.10-VISE.zip",
+        "sha256": "db9b3d9ba4824c319f03ec2975872abaa837ec183e9234ac6657e30560605c2a",
+        "size": 159065
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "scripts/**",
+          "to": "{exe}/scripts/"
+        },
+        {
+          "from": "plugins/**",
+          "to": "{exe}/plugins/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "**Available for both VISE and ViceHook.** Install only one of them.\n\n- **ViceHook.** Three checks never worked there: whether a car is on the road, and the two camera checks. They are fixed, but I have not played this version on ViceHook myself, so please tell me if something is wrong.\n- **ViceHook next to VISE.** With both in the launcher's folder, the mod did not notice that your phone is out.\n- If the mod is installed in two places, the second copy stays off and the log says so.\n- If your settings cannot be saved, the log says so.\n\nYour settings are kept.\n\n**Download**\n\n- `Nosee-Flash-to-Pass-6.10-VISE.zip` if you use VISE\n- `Nosee-Flash-to-Pass-6.10-ViceHook.zip` if you use ViceHook\n\nEac"
+      }
     }
   ]
 }

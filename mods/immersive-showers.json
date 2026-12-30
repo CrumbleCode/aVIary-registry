@@ -53,6 +53,60 @@
       "changelog": {
         "en": "For Leonida 1.0.2.1 and VISE. Copy the `scripts` folder into your VISE folder. Contains nudity.\n\n**New since 0.2.1**\n- **Leave And Dress** is now **Put On Towel** for Lucia: she leaves in one of her four bath towels, picked at random. Plain **Leave** still keeps her undressed.\n\n**If you use [Immersive Bodies](https://github.com/MasterRoshiHehe/Immersive-Bodies), update it to 1.5.3-r84 as well.** Older builds put her clothes back on over the towel.\n\n**Not played yet:** the towel is tested outside the game only. The cameras have been played.\n\n---\nVibecoded with Claude. Unofficial and not affiliated with the rightful copyright owners, who reserve all rights to the names and content. No game files are included.\n"
       }
+    },
+    {
+      "version": "0.5.1",
+      "released": "2026-12-29",
+      "asset": {
+        "url": "https://github.com/MasterRoshiHehe/Immersive-Showers/releases/download/v0.5.1/Immersive-Showers-0.5.1.zip",
+        "sha256": "3b84459ea465982bca45791a41fbb0aad57b29f2cf623d4dcfe85d6c8838ec91",
+        "size": 72718
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "scripts/**",
+          "to": "{exe}/scripts/"
+        },
+        {
+          "from": "plugins/immersive_showers_voice.asi",
+          "to": "{exe}/plugins/"
+        },
+        {
+          "from": "mods/stream/**",
+          "to": "{exe}/mods/stream/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "For Leonida 1.0.2.1 and VISE. Copy the `plugins`, `scripts` and `mods` folders into your VISE folder. Contains nudity.\n\n**New since 0.3.0**\n- **Lucia talks in the shower.** Now and then she says one of 23 of her own lines on the way in, while washing or on the way out, with a face that fits. The game plays its own recordings, none are in the download. `voice = false` at the top of the script turns it off.\n- **The towel waits its turn.** She stays bare until the game has walked her out of the shower, and then puts the towel on. With Immersive Undress (not published yet) she does that with an animation, made from one by **[Ragingkitttyx](https://www.patreon.com/ragingkitttyx/posts/new-ww-anima"
+      }
+    },
+    {
+      "version": "0.2.1",
+      "released": "2026-12-28",
+      "asset": {
+        "url": "https://github.com/MasterRoshiHehe/Immersive-Showers/releases/download/v0.2.1/Immersive-Showers-0.2.1.zip",
+        "sha256": "78ba752e2a812aa04ff4b9c450c89108dbf773db4048a9fb961a14ccaf356f4a",
+        "size": 9853
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "scripts/**",
+          "to": "{exe}/scripts/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "For Leonida 1.0.2.1 and VISE 1.0.0. Copy the `scripts` folder into your VISE folder. Contains nudity.\n\nNot confirmed in play yet: plain Leave in this version, and use without the body mod it was made next to.\n\n---\nVibecoded with Claude. Unofficial and not affiliated with the rightful copyright owners, who reserve all rights to the names and content. No game files are included.\n"
+      }
     }
   ]
 }

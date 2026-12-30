@@ -84,6 +84,56 @@
       "changelog": {
         "en": "## What's new\r\n\r\n- Subtitles in Spanish and Russian for the radio, podcasts, TV, phone videos and police radio. Street talk is still in English.\r\n- Subtitles follow the game's language, or the one chosen in the menu.\r\n\r\n**Supported languages:** English, Spanish, Russian\r\n\r\n## What's next\r\n\r\n- Street talk in Spanish and Russian.\r\n- More languages. Translations and corrections are welcome on GitHub.\r\n- Subtitles for Snapmatic videos.\r\n\r\n## Download\r\n\r\n- `SubtitlesPlus-1.1.0.zip`: unpack it and run `Install.cmd`, or copy `SubtitlesPlus.asi` and the `SubtitlesPlus` folder into VISE's `plugins` folder.\r\n- `SubtitlesPlus-1.1.0-vise-manager.zip`: the same mod without the installer, for VISE Manager"
       }
+    },
+    {
+      "version": "1.2.0",
+      "released": "2026-12-30",
+      "asset": {
+        "url": "https://github.com/nemojinn/subtitles-plus/releases/download/v1.2.0/SubtitlesPlus-1.2.0.zip",
+        "sha256": "c9cce92f794602acfb117e2eb2bf3b5b03d9a97e8565c3bf68f1bc1502a7aab3",
+        "size": 70834553
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "plugins/**",
+          "to": "{exe}/plugins/"
+        }
+      ],
+      "keep_on_update": [
+        "{exe}/plugins/SubtitlesPlus/SubtitlesPlus.ini"
+      ],
+      "changelog": {
+        "en": "## What's new in 1.2\r\n\r\n**New**\r\n\r\n- French for the radio, podcasts, police radio, and most of the TV and phone videos.\r\n- 90 more videos with subtitles: Snapmatic, Weazel News and Megamundo News reports, shows and ads.\r\n- Spanish for the short lines that people in the street say most, about 51,000, and for the GPS voice.\r\n- Options for the size, background, edge and position of the mod's subtitles. Auto, the default, follows the game's settings.\r\n- Cutoff distances in meters for TVs, people, shouts and the police radio.\r\n- A note when the game's own subtitles are off or mission-only, since nothing shows then.\r\n- A note when the mod starts, and one when a new version is out. The mod asks Git"
+      }
+    },
+    {
+      "version": "1.0.2",
+      "released": "2026-12-28",
+      "asset": {
+        "url": "https://github.com/nemojinn/subtitles-plus/releases/download/v1.0.2/SubtitlesPlus-1.0.2.zip",
+        "sha256": "8827b1e23440cb9fdf20899722c3e64ed7e681ad3f9029bb01d3098a7dc00ef5",
+        "size": 65021905
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "plugins/**",
+          "to": "{exe}/plugins/"
+        }
+      ],
+      "keep_on_update": [
+        "{exe}/plugins/SubtitlesPlus/SubtitlesPlus.ini"
+      ],
+      "changelog": {
+        "en": "## What's new\r\n\r\n- Support for Tequila 0.8.1.\r\n- After changing the channel on a TV, the subtitles of the previous channel no longer stay on.\r\n\r\n## What's next\r\n\r\n- Tequila's native version: support is included in this release but still untested. Feedback is welcome.\r\n- More languages, starting with Spanish and Russian.\r\n- Subtitles for Snapmatic videos.\r\n\r\n## Download\r\n\r\n- `SubtitlesPlus-1.0.2.zip`: unpack it and run `Install.cmd`, or copy `SubtitlesPlus.asi` and the `SubtitlesPlus` folder into VISE's `plugins` folder.\r\n- `SubtitlesPlus-1.0.2-vise-manager.zip`: the same mod without the installer, for VISE Manager.\r\n\r\nIf you already have 1.0.0, install it the same way over the old one. Your "
+      }
     }
   ]
 }

@@ -487,6 +487,50 @@
       "changelog": {
         "en": "Buy a home without its furniture and fill it your way, turn the TV on, make any piece the size you want, and spend a night outside.\n\n### New\n\n- **Buy a home empty, like in The Sims.** Choose \"Furniture: None\" before you buy: the home costs 10% less and the last owner takes everything along, from the sofa to the pictures on the walls. Kitchen, bathroom, doors and lamps on the ceiling stay. A home you already own can be cleared out too: **Empty This Home** under Home Designs, in Rearrange House. \"How it was before\" undoes that, and the old furniture of a home you bought empty can be bought back.\n- **TVs and arcade machines turn on.** E switches one on or off, holding E changes the channel or t"
       }
+    },
+    {
+      "version": "1.27.1",
+      "released": "2026-12-30",
+      "asset": {
+        "url": "https://github.com/pictoe/vice-living/releases/download/v1.27.1/ViceLiving.zip",
+        "sha256": "648dec6bd5ebbcdc96aef3fc4c1b1d40682f8d04956c49fbabf29e55fabd6e6c",
+        "size": 344207819
+      },
+      "builds": {
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "mods/ViceLiving.asi",
+          "to": "{mods}/"
+        },
+        {
+          "from": "mods/ViceLiving/**",
+          "to": "{mods}/ViceLiving/",
+          "web": true
+        },
+        {
+          "from": "mods/ViceLiving/phone/ViceLivingPhone.exe",
+          "to": "{mods}/ViceLiving/phone/",
+          "program": true
+        },
+        {
+          "from": "plugins/ViceLivingLink.asi",
+          "to": "{exe}/plugins/"
+        },
+        {
+          "from": "scripts/vice_living_phone.luau",
+          "to": "{exe}/scripts/"
+        },
+        {
+          "from": "scripts/vl_map_homes.png",
+          "to": "{exe}/scripts/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "A small update with fixes only. If your homes disappeared after you switched runners, or your controller does nothing at your safe or stove, this one is for you.\n\n### Fixed\n\n- **Controllers that did nothing at home** ([#49](https://github.com/pictoe/vice-living/issues/49)). Some of them, PlayStation ones over Bluetooth for example, reached the game but never the mod. Vice Living now listens to them itself: D-pad right does the first thing on offer, X or Square the second.\n- **Homes gone after switching runners** ([#49](https://github.com/pictoe/vice-living/issues/49)). If your new game folder is empty and there's a copy of what you had, Real Estate offers it at the top: **Bring My Things Ove"
+      }
     }
   ]
 }

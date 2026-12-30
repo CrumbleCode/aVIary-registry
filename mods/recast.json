@@ -21,7 +21,12 @@
     "en": "Press F3 (controller: hold LB and press D-pad left). The game almost stops while the menu is open. Back up your saves first.",
     "nl": "Druk op F3 (controller: hou LB in en druk D-pad links). Het spel staat bijna stil zolang het menu open is. Maak eerst een back-up van je saves."
   },
-  "images": [],
+  "images": [
+    "https://raw.githubusercontent.com/Chaneklaus/ReCast/main/docs/screenshots/raul-baeluxe.jpg",
+    "https://raw.githubusercontent.com/Chaneklaus/ReCast/main/docs/screenshots/drequan-vicki.jpg",
+    "https://raw.githubusercontent.com/Chaneklaus/ReCast/main/docs/screenshots/cal-kat.jpg",
+    "https://raw.githubusercontent.com/Chaneklaus/ReCast/main/docs/screenshots/vicki.jpg"
+  ],
   "claims": {
     "files": [],
     "hotkeys": [
@@ -90,6 +95,29 @@
       "changelog": {
         "en": "Play the GTA VI story as any of its characters: 84 women for Lucia's place and 224 men for Jason's. Each one is picked in the mod's menu and dressed for each scene.\n\n## Read this first\n\n> [!WARNING]\n> **DO NOT USE MANDY'S RELOVE AND RECAST TOGETHER. USE ONLY ONE. REMOVE THE FILES OF MANDY'S RELOVE BEFORE YOU INSTALL RECAST.**\n\nThis is the first public version, and **many of its functions have not been tested on most of the characters**. Some may look wrong, and the game may crash. **Back up your saves before you try it.**\n\nIf something fails, please open an issue here with the character's name, what you were doing, a screenshot and the file `protagonist-swap.log`, which is in the `plugins` f"
       }
+    },
+    {
+      "version": "1.1.1",
+      "released": "2026-12-29",
+      "asset": {
+        "url": "https://github.com/Chaneklaus/ReCast/releases/download/v1.1.1/ReCast-1.1.1-Windows.zip",
+        "sha256": "62adacbe3cd101838fdea01ca1c838eb69d7e28e7132fd9102dd0c5140bc5b45",
+        "size": 26578137
+      },
+      "builds": {
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "plugins/recast.asi",
+          "to": "{exe}/plugins/"
+        },
+        {
+          "from": "scripts/**",
+          "to": "{exe}/scripts/"
+        }
+      ],
+      "keep_on_update": []
     }
   ]
 }

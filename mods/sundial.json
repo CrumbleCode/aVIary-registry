@@ -71,6 +71,26 @@
       "changelog": {
         "en": "First public release.\n\nSundial makes sunsets last three times longer in GTA VI story mode. You can also slow down the day, the night or both, or stop the clock.\n\n**Needs:** GTA VI 1.0.2.1 with VODKA, and ViceHook 0.9.0. Native Settings is optional: it adds a Sundial tab to the game's Settings.\n\n**Install:** with the game closed, copy the zip's `mods` folder next to `vodka.exe`. The [README](https://github.com/JGtm/Sundial#install) explains how to add the menu.\n"
       }
+    },
+    {
+      "version": "0.4.0",
+      "released": "2026-12-30",
+      "asset": {
+        "url": "https://github.com/JGtm/Sundial/releases/download/v0.4.0/Sundial-0.4.0.zip",
+        "sha256": "1c8cdb2c2a805286d1ffb165f6e6cd7739043bc49e5d1aa05b12310ec79d8ed0",
+        "size": 188208
+      },
+      "builds": {},
+      "install": [
+        {
+          "from": "mods/Sundial.asi",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "**New**\n\n- **Time speed** replaces \"Slow down time\": up to 20x slower as before, and now up to 10x faster.\n- **Set the time**: pick any hour, or 18:30 for the sunset. The clock jumps there once, then time goes on, and the setting goes back to Off by itself.\n\n**Update:** with the game closed, replace `Sundial.asi` where you installed it (`mods` or `plugins`). To get the new rows in the game's menu, replace the Sundial part of `NativeSettings.xml` with the one in the zip's `menu` folder. Your settings are kept.\n\n**Good to know:** don't set the time during a mission. The faster speed and the hour change were tested in game with VISE 1.2.1. The automatic return to Off was only tested outside the"
+      }
     }
   ]
 }

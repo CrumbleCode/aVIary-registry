@@ -170,6 +170,34 @@
       "changelog": {
         "en": "<div align=\"center\">\n\n## GTA VI Türkçe Yama — v1.0.3\n\n**Larp More Better (LMB) desteği** · Çeviriler v1.0.2 ile aynı.\n\n[**⬇️ GTA6-TR-Yama.zip dosyasını indir**](https://github.com/emretascii/gta6-tr-yama/releases/download/v1.0.3/GTA6-TR-Yama.zip)\n\n</div>\n\n---\n\n### ✨ Yenilikler\n\n- **Larp More Better (LMB) desteği.** LMB modları oyun açıldıktan sonra yüklediği için yama orada devreye girmiyordu. Yama artık oyundan sonra yüklendiğinde de çalışıyor. Kurulum: [README → Larp More Better](https://github.com/emretascii/gta6-tr-yama#larp-more-better-lmb)\n- **Diğer portlarda değişiklik yok.** LarpCity, VODKA ve diğer portlarda yama eskisi gibi çalışıyor. Yeni sürüm LarpCity'de denendi.\n\nBu değişikliği"
       }
+    },
+    {
+      "version": "1.0.4",
+      "released": "2026-12-29",
+      "asset": {
+        "url": "https://github.com/emretascii/gta6-tr-yama/releases/download/v1.0.4/GTA6-TR-Yama.zip",
+        "sha256": "b8e0b317f3f0e7c3943db8c8f0ca6ff7ba048f28d0a8bf279eba03d9c7206568",
+        "size": 12585441
+      },
+      "builds": {
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "winmm.dll",
+          "to": "{mods}/"
+        },
+        {
+          "from": "tr_yama/**",
+          "to": "{mods}/tr_yama/"
+        }
+      ],
+      "keep_on_update": [
+        "{mods}/tr_yama/tr_yama.ini"
+      ],
+      "changelog": {
+        "en": "<p align=\"center\">\n  <img src=\"https://raw.githubusercontent.com/emretascii/gta6-tr-yama/main/.github/assets/surum-1.0.4.png\" width=\"100%\" alt=\"GTA VI Türkçe Yama v1.0.4, WingVIn desteği\">\n</p>\n\n<p align=\"center\">\n  <b>WingVIn için ayrı paket geldi. Yama artık Visual C++ paketi istemiyor.</b><br>\n  Çeviriler v1.0.3 ile aynı.\n</p>\n\n### 📦 Hangi dosyayı indirmelisiniz?\n\nDosyalar sayfanın altındaki **Assets** bölümünde.\n\n| Portunuz | Dosya |\n| :--- | :--- |\n| LarpCity, VODKA, Tequila, LMB, Suspect ve [diğer portlar](https://github.com/emretascii/gta6-tr-yama#portunuzu-seçin) | `GTA6-TR-Yama.zip` |\n| **WingVIn** (Windows) | `GTA6-TR-Yama-WingVIn-Windows.zip` |\n| **PengVIn** (Linux) | `GTA6-TR-Yam"
+      }
     }
   ]
 }

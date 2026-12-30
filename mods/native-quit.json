@@ -319,6 +319,35 @@
       "changelog": {
         "en": "This release is a **convenient packaged build** of what is in the repo, not the only way to use NativeQuit.\n\n> [!NOTE]\n> Prefer not to trust a binary? [Clone the source](https://github.com/0xAuro/NativeQuit), run `cargo build --release --locked`, rename `NativeQuit.dll` -> `NativeQuit.asi`, and copy `NativeQuit.ini.example` beside it.\n\n## Install\n\n* Download `NativeQuit-v0.5.1.zip` from the assets below and extract `NativeQuit.asi` and `NativeQuit.ini` into the host **`plugins/`** folder (alongside other VISE modules).\n\n## Changelog\n\n### Bug Fixes\r\n\r\n* make the native quit screen work reliably with Frame Generation Safe Mode and multi-threaded renderers on updated VISE builds ([e63e414](http"
       }
+    },
+    {
+      "version": "0.6.0",
+      "released": "2026-12-29",
+      "asset": {
+        "url": "https://github.com/0xAuro/NativeQuit/releases/download/v0.6.0/NativeQuit-v0.6.0.zip",
+        "sha256": "b06bf4fe73ddbbf6fa5f5c43a53508354e94d8316e6c5f6be7938cf4778e10b5",
+        "size": 311813
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "NativeQuit.asi",
+          "to": "{exe}/plugins/"
+        },
+        {
+          "from": "NativeQuit.ini",
+          "to": "{exe}/plugins/"
+        }
+      ],
+      "keep_on_update": [
+        "{exe}/plugins/NativeQuit.ini"
+      ],
+      "changelog": {
+        "en": "This release is a **convenient packaged build** of what is in the repo, not the only way to use NativeQuit.\n\n> [!NOTE]\n> Prefer not to trust a binary? [Clone the source](https://github.com/0xAuro/NativeQuit), run `cargo build --release --locked`, rename `NativeQuit.dll` -> `NativeQuit.asi`, and copy `NativeQuit.ini.example` beside it.\n\n## Install\n\n* Download `NativeQuit-v0.6.0.zip` from the assets below and extract `NativeQuit.asi` and `NativeQuit.ini` into the host **`plugins/`** folder (alongside other VISE modules).\n\n## Changelog\n\n### Features\r\n\r\n* add a Native Quit settings page under VISE Plugins in the Pause Menu (pending an upcoming VISE update to appear; for now, configure options in"
+      }
     }
   ]
 }

@@ -131,6 +131,26 @@
       "changelog": {
         "en": "## gVIro Aim (`GyroAim`) v0.4.0\r\n\r\nSet up button remapping inside the game, and a first native Linux version for the PengVIn layer. The remapping menu is by [Sandhu-Saabji](https://github.com/Sandhu-Saabji/gVIro-Aim).\r\n\r\n> **Linux is experimental:** the PengVIn version passes its automated tests, but has not been tried in the game yet. Please report what works and what doesn't.\r\n\r\n### What's New\r\n- **Button Remapping menu:** open the overlay (`F4` or RB + D-pad down) and choose **Button Remapping** at the bottom. Press the button, grip or trackpad you want to remap, then pick what it does and where. Trackpad, mouse and haptic settings are there too. Changes save to `GyroRemap.ini` right away"
       }
+    },
+    {
+      "version": "0.5.0",
+      "released": "2026-12-29",
+      "asset": {
+        "url": "https://github.com/SixEyedVixen/gVIro-Aim/releases/download/v0.5.0/GyroAim-v0.5.0-win64.zip",
+        "sha256": "398893e25a826303f8af24703b43db3f77b2d0b1f0485ac0c759b60c28e119f2",
+        "size": 415054
+      },
+      "builds": {},
+      "install": [
+        {
+          "from": "GyroAim.dll",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "## gVIro Aim (`GyroAim`) v0.5.0\r\n\r\nSeparate gyro sensitivity for sniper rifles, and an option to invert left and right.\r\n\r\n### What's New\r\n- **Sniper sensitivity:** new **Sniper Horizontal** and **Sniper Vertical** rows in the overlay (`F4` or RB + D-pad down) set the gyro speed while you aim a sniper rifle with L2 / LT. All other guns, and walking around with a sniper rifle, keep your normal sensitivity. In `GyroAim.ini` these are `sniper_sensitivity_x` and `sniper_sensitivity_y`. Suggested by [jucaTHOR](https://github.com/SixEyedVixen/gVIro-Aim/issues/6).\r\n- **Invert Horizontal:** reverses left and right gyro aiming, next to the existing **Invert Vertical**. In `GyroAim.ini` this is `inver"
+      }
     }
   ]
 }

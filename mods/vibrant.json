@@ -187,6 +187,31 @@
       "changelog": {
         "en": "## ⚠️ Important Installation Notes\r\n\r\n**Disable Ray Reconstruction** in VODKA's graphics settings for the best strobe lighting experience. Ray Reconstruction can cause ghosting, abnormal lighting and inconsistent perceived flash speeds. DLSS and Frame Generation can remain enabled.\r\n\r\n**Remove standalone Make Way** before installing VIbrant. Traffic yielding is already integrated.\r\n\r\n## 🚨 What's New\r\n\r\n### Private Lightbar System\r\n- Supported player vehicles now receive their own private lighting data.\r\n- Custom flash patterns can remain active near AI police vehicles.\r\n- Improved isolation to prevent interference with AI emergency lights.\r\n- Reduced reliance on factory pattern fallback.\r\n\r\n"
       }
+    },
+    {
+      "version": "0.15.10",
+      "released": "2026-12-29",
+      "asset": {
+        "url": "https://github.com/properrrr/VIbrant/releases/download/v0.15.10/VIbrant-v0.15.10.zip",
+        "sha256": "87fa5efeaa737fdd259046553561d662ab928afb59c1304ee57974570a4918ef",
+        "size": 1545216
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "plugins/**",
+          "to": "{exe}/plugins/"
+        }
+      ],
+      "keep_on_update": [
+        "{exe}/plugins/VIbrant.ini"
+      ],
+      "changelog": {
+        "en": "## ⚠️ Important Installation Notes\r\n\r\n**Disable Ray Reconstruction** for the best strobe lighting experience. Ray Reconstruction can cause ghosting and abnormal emergency lighting behavior. DLSS and Frame Generation can remain enabled.\r\n\r\n**Remove standalone Make Way** before installing VIbrant. Traffic yielding is already integrated.\r\n\r\n## 🚨 What's New\r\n\r\n### VODKA Continued — Native Renderer Support\r\n\r\n- Fixed an issue preventing VIbrant from initializing with the new native renderer.\r\n- Restored controller HUD functionality, custom lighting patterns and custom sirens on supported native renderer configurations.\r\n- Retained compatibility with the legacy renderer.\r\n- Improved startup compat"
+      }
     }
   ]
 }

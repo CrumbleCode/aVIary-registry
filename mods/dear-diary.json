@@ -128,6 +128,29 @@
       "changelog": {
         "en": "**Use [3.8.1](https://github.com/githmagl/dear-diary/releases/tag/v3.8.1) instead.** The PengVIn file of this release did not load on most Linux distributions and was removed.\n\nGTA VI still contains Rockstar's own mission replay, but the retail game has no menu entry that opens it. I reverse engineered\nit and switched it back on, then added the choice of the checkpoint and resuming in the story.\n\n- **Savegame+**: save during a mission, close the game, come back later: the mission restarts from that checkpoint in your story.\n- **Mission Replay**: replay finished missions from any of their checkpoints, with character and loadout.\n- **Save Vault**: saves and autosaves without a slot limit, with"
       }
+    },
+    {
+      "version": "3.8.4",
+      "released": "2026-12-30",
+      "asset": {
+        "url": "https://github.com/githmagl/dear-diary/releases/download/v3.8.4/DearDiary-3.8.4-Kerosene.zip",
+        "sha256": "fea18485138851ef072d166c92b8ade1e8e3b5db67fcb9c2e333c48242aa5c09",
+        "size": 1274692
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "mods/**",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "# Dear Diary 3.8.4\n\nThis version keeps saves complete when another mod adds data to them, and starts on runners that convert the game exe. If you use the Save Vault, please update.\n\n**Fixed**\n\n- **Saves with extra data from another mod.** The Vault could show raw ids and wrong dates for them, and put incomplete copies back into the slots. It now keeps every part of a save. Copies that are already incomplete in the Vault can't be repaired. If the slot still holds the full save, it is copied again. (#4)\n- **\"Inactive (unsupported build)\" on LMB 0.9.** Dear Diary now accepts an exe with sections added at the end, as long as the original ones are all in place. (#2) Tequila's native mode should b"
+      }
     }
   ]
 }

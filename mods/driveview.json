@@ -61,6 +61,98 @@
       "changelog": {
         "en": "- Fixed: in third person, with **Looking into corners** on, hair and beards came loose from the head in a corner and floated beside the car, yours and everybody else's. The game places hair from its own camera, which DriveView does not move; hair now follows the picture\r\n- Camera centring had the same fault, by a few centimetres\r\n- Tested outside the game only: tell me if you still see it\r\n\r\nThanks to **skully172**, who found it and worked out exactly when it happens.\n\n### SHA-256\n\n```text\n7059a4653da9e3fcf33cf54007a1a2f8e824b37cb0fe02cf6d62933b1be59498  DriveView.asi\r\ndd558df24eb2fe0ddc4d4ed1f9a392c007ab02acff3a01969743a46a023c9ec4  DriveView-3.0.1.zip\n```\r\n"
       }
+    },
+    {
+      "version": "3.1.0",
+      "released": "2026-12-30",
+      "asset": {
+        "url": "https://github.com/netscaper-74/DriveView/releases/download/v3.1.0/DriveView-3.1.0.zip",
+        "sha256": "15e8653b78b45f8c640ed21c30b6f6a8f6114a20a9e0373122eaf5c0ca6661ff",
+        "size": 194871
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "plugins/DriveView.asi",
+          "to": "{exe}/plugins/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "Two pieces of feedback made this version. I take all of it, so keep it coming.\r\n\r\n- Fixed: in third person, **Back behind the car** could swing over to the other side and come back, once or twice in a row. The game adds that movement to what its own camera is already doing after a bend. DriveView now waits until the bend is over and the camera has settled, and a short way back takes a little longer instead of snapping\r\n- Fixed: small jolts of the view in **Looking into corners**, in first and third person: when pictures come unevenly, when the game skips an answer for a picture, and when the view changes sides. **Smoothness** hardly helped against those\r\n- New, on the **Camera centring** pag"
+      }
+    },
+    {
+      "version": "3.0.0",
+      "released": "2026-12-28",
+      "asset": {
+        "url": "https://github.com/netscaper-74/DriveView/releases/download/v3.0.0/DriveView-3.0.0.zip",
+        "sha256": "cb17994e671f085b846a7ff36e0ec08076cc798851cfc97696230d4744b9b9a3",
+        "size": 191939
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "plugins/DriveView.asi",
+          "to": "{exe}/plugins/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "A new number for the third big step of DriveView: first the driving camera, then the camera centring, now the third person camera. The mod itself is the same as 0.1.4, so there is no need to update if you already have that one.\r\n\r\nWhat came with this step, thanks to **Benbass** and their feedback:\r\n\r\n- Looking into corners from outside: the camera swings around the car, up to 25 degrees\r\n- Back behind the car: the camera comes back by itself once you let go of the right stick or the mouse\r\n- Braking from outside: the narrower view has its own switch, and the view can dip a little\r\n\r\nStill tested outside the game only for these. I take all feedback, so keep it coming.\n\n### SHA-256\n\n```text\na5"
+      }
+    },
+    {
+      "version": "0.1.4",
+      "released": "2026-12-28",
+      "asset": {
+        "url": "https://github.com/netscaper-74/DriveView/releases/download/v0.1.4/DriveView-0.1.4.zip",
+        "sha256": "eeac2e504a0403ac13a845d0cc50d1d2c523f35b3c8178d3010dd82cfa64b5f6",
+        "size": 191781
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "plugins/DriveView.asi",
+          "to": "{exe}/plugins/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "- Braking in third person has its own two lines on the **Third person camera** page: the narrower view, on or off apart from the one with speed, and the small dip of the view, until now for first person only\r\n- Nothing changes until you touch them: the narrower view stays as you had it, and the dip is off\r\n- Still tested outside the game only. Thanks again to **Benbass**: I take all feedback, so keep it coming\n\n### SHA-256\n\n```text\n4f0ed585e99ab95b9021cfa0f7ccec235b75db9ee6c6ad50462f285e1b48c886  DriveView.asi\r\neeac2e504a0403ac13a845d0cc50d1d2c523f35b3c8178d3010dd82cfa64b5f6  DriveView-0.1.4.zip\n```\r\n"
+      }
+    },
+    {
+      "version": "0.1.3",
+      "released": "2026-12-28",
+      "asset": {
+        "url": "https://github.com/netscaper-74/DriveView/releases/download/v0.1.3/DriveView-0.1.3.zip",
+        "sha256": "f4508e77908a0b591fba2f92713ed33d8f3f1642b8d781ecb48870bf690e77f8",
+        "size": 191132
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "plugins/DriveView.asi",
+          "to": "{exe}/plugins/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "Thanks to **Benbass** for the feedback behind this version. I read and take all feedback, so keep it coming.\r\n\r\n- New page, **Third person camera**\r\n- Looking into corners from outside: the camera swings around the car, up to 25 degrees, and the car stays where it is on the screen\r\n- Back behind the car: once you let go of the right stick or the mouse, the camera comes back by itself, after 0.5 to 5 seconds and at the speed you choose\r\n- Both are off by default. They are tested outside the game only so far: tell me how it goes\n\n### SHA-256\n\n```text\n30263e12796ac8c957597ed99fd1446dff8866a37b84bed00c9a4a0eed5e2e7f  DriveView.asi\r\nf4508e77908a0b591fba2f92713ed33d8f3f1642b8d781ecb48870bf690e77f8"
+      }
     }
   ]
 }

@@ -233,6 +233,34 @@
       "changelog": {
         "en": "1.重点性能问题大幅优化\r\n2.修复多目标来回选的问题\r\n3.现在电击枪击倒的目标不会起身逮捕，而是就地呼叫救护车\r\n4.现在没有火情不允许呼叫消防车\r\n5.修复偶尔对非致命目标直接开枪的问题"
       }
+    },
+    {
+      "version": "1.57",
+      "released": "2026-12-30",
+      "asset": {
+        "url": "https://github.com/Frost-Flash/PoliceEcologyOptimize/releases/download/1.57/PEO1.57_VISE.Ver.zip",
+        "sha256": "c459826218cd0fe8ead2df30c5da8f63a83cc12c15b9b1bb0d8c4ab2d846c618",
+        "size": 3724533
+      },
+      "builds": {
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "放入VODKA根目录/plugins/**",
+          "to": "{exe}/plugins/"
+        }
+      ],
+      "keep_on_update": [
+        "{exe}/plugins/ArrestNPC.ini",
+        "{exe}/plugins/callVCPD.ini",
+        "{exe}/plugins/NpcCrimeReport.ini",
+        "{exe}/plugins/PoliceAiFix.ini",
+        "{exe}/plugins/PursuitDispatch.ini"
+      ],
+      "changelog": {
+        "en": "1.新增游戏内暂停菜单原生设置页（“警察生态优化”），支持直接热修改各项参数，并提供严格模式与一键总日志开关（默认关闭）。\r\n\r\n2.前置框架同步升级至最新版 VISE 1.2.2\r\n\r\n3.修复开启 Mod 后世界贴图与远景 LOD 加载变慢的问题，优化远距保活默认配置，并修复保活目标与测试车辆跨脚本无法安全卸载的残留泄漏。\r\n\r\n4.NPC 通缉圈与脱离警察视野后的地图搜索圈改为调用游戏原生双层红圈，同时支持 3D 地图高楼建筑正常遮挡，效果与玩家原生通缉圈一致。\r\n\r\n5.精简报案屏幕提示，仅保留游戏原生 HUD 提示与关闭两档开关，并将提示文案调整为“他人犯罪行为已被上报”。\r\n\r\n6.修复被通缉路人在玩家跑远后会停在原地发呆不动的问题。\r\n\r\n7.修复警察击倒嫌疑人后叫来的救护车只把尸体放地上就开走、不播抬担架带走动画的问题。\r\n\r\n8.修复 NPC 被打倒（布娃娃硬直）时被误清通缉的问题，改为仅击倒失能或死亡才清除。\r\n\r\n9.修复警察与帮派大规模火拼结束后，可能卡死后续 NPC 通缉与路人报警的问题。\r\n\r\n10.大幅优化多模块扫描开销，减少不必要的实体轮询，缓解帧数波动与掉帧。\r\n\r\n11.重做 PageDown 测试生成功能,现在会生成一名无敌持枪NPC无差别攻击所有目标方便测试，同时可以看看在PEO加持下的警察会如何应对，再按一次取消无敌后即可重新生成。"
+      }
     }
   ]
 }

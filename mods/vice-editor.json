@@ -152,6 +152,29 @@
       "changelog": {
         "en": "The first build you can install without compiling anything. It's an early test release: expect rough edges, and keep copies of anything you care about.\n\n## Install\n\n1. You need your own copy of GTA VI (1.0.2.1) running on VODKA, with [VISE](https://github.com/letilav0/VISE) 0.9.5 or later.\n2. Download **ViceEditor.asi** below.\n3. Close the game and drag the file into `%LOCALAPPDATA%\\VODKA\\plugins`.\n4. Start the game. Press **F5**, or hold **RB + D-pad Right**, to start and stop recording. Then open **Vice Editor** from the pause menu.\n\nVideo export also needs `ffmpeg.exe` in the `ViceEditor` folder that appears next to the plugin. PNG sequences work without it. All the controls are in the [R"
       }
+    },
+    {
+      "version": "0.1.5",
+      "released": "2026-12-29",
+      "asset": {
+        "url": "https://github.com/ttolerantss/ViceEditor/releases/download/v0.1.5/ViceEditor.asi",
+        "sha256": "b053f86d1775ece1c5acdcef0575f869c776432f2f4842d2b2fae18b0b528f0f",
+        "size": 1650176
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "ViceEditor.asi",
+          "to": "{exe}/plugins/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "This release adds support for the Tequila launcher, fixes the mouse with display scaling above 100%, and records how faces move.\n\n**The finished 0.1.5 hasn't been run in the game yet.** Its test builds have loaded in the game, and an early one recorded and exported on Tequila Classic. The newest parts, marked below, have only passed offline tests. If something goes wrong, [0.1.4](https://github.com/ttolerantss/ViceEditor/releases/tag/v0.1.4) still works on VODKA with the same clips and projects. Keep copies of anything you care about.\n\n## Fixed\n\n- **Spinning camera:** with Windows display scaling at 125% or more, moving the mouse in Edit Camera spun the camera toward the ground. The menu poi"
+      }
     }
   ]
 }

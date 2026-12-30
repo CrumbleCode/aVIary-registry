@@ -140,6 +140,32 @@
       "changelog": {
         "en": "# Redline 1.0.9 | Elegy R34, volume controls and exhaust heat\r\n\r\n[**Redline Manager 1.0.2**](https://github.com/ywsav/redline-suite/releases/download/v1.0.9/Redline-Manager-1.0.2.exe) · [**Full install**](https://github.com/ywsav/redline-suite/releases/download/v1.0.9/Redline-1.0.9-FULL.zip) · [**Update from complete 1.0.8**](https://github.com/ywsav/redline-suite/releases/download/v1.0.9/Redline-1.0.9-UPDATE-from-1.0.8.zip) · [Discord](https://discord.gg/Pkmt8JjHfd)\r\n\r\n> **Missed the full 1.0.8 download?** Its full ZIP never finished uploading here, so that link did not work. Sorry about that. The full install below has everything from 1.0.8, including the 11 reworked cars.\r\n\r\n## What's new"
       }
+    },
+    {
+      "version": "1.1.0",
+      "released": "2026-12-30",
+      "asset": {
+        "url": "https://github.com/ywsav/redline-suite/releases/download/v1.1.0/Redline-1.1.0-FULL.zip",
+        "sha256": "bc4b7a2eb555695c8a84088767bec3d63fbb461dd98509fc6dc93883dbe46a9e",
+        "size": 1219380196
+      },
+      "builds": {},
+      "install": [
+        {
+          "from": "plugins/**",
+          "to": "{exe}/plugins/"
+        },
+        {
+          "from": "scripts/**",
+          "to": "{exe}/scripts/"
+        }
+      ],
+      "keep_on_update": [
+        "{exe}/plugins/Spool.ini"
+      ],
+      "changelog": {
+        "en": "# Redline 1.1.0 | Engine Audio Overhaul, Part 2\r\n\r\n**Part 1 started with 11 cars. Part 2 brings the new engine playback system to all 149 combustion profiles in Redline**, from everyday cars and pickups to supercars, motorcycles and an ATV. The eight electric profiles stay separate.\r\n\r\n[**Redline Manager 1.0.5**](https://github.com/ywsav/redline-suite/releases/download/v1.1.0/Redline-Manager-1.0.5.exe) · [**Full install**](https://github.com/ywsav/redline-suite/releases/download/v1.1.0/Redline-1.1.0-FULL.zip) · [**Update from complete 1.0.9**](https://github.com/ywsav/redline-suite/releases/download/v1.1.0/Redline-1.1.0-UPDATE-from-1.0.9.zip) · [Discord](https://discord.gg/Pkmt8JjHfd)\r\n\r\n> *"
+      }
     }
   ]
 }

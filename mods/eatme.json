@@ -94,6 +94,33 @@
       "changelog": {
         "en": "Your fridge can run out now.\n\n**Fixed**\n- Food in your safehouses never ran out: you could take the same item forever. What you take is now gone, in the fridge and in the kitchen cupboard (#3)\n- Back (B or circle on a controller) closed the whole phone. It now goes back one page\n- Homestead: its fridge now shows your food. Its free drinks only show when you have nothing at home\n\n**New**\n- Two more price settings: 80% and 200% more than in the shops (#2)\n- In safehouses with a cupboard, chips and bars are in the cupboard and drinks are in the fridge\n\nTo update: close the game, extract the zip and run `Install.cmd` again. Your orders and settings are kept.\n\nPlayed on LMB 0.8.1 with VISE 1.0.0 "
       }
+    },
+    {
+      "version": "1.1.0",
+      "released": "2026-12-29",
+      "asset": {
+        "url": "https://github.com/Vausito/eatme/releases/download/v1.1.0/EatMe-1.1.0.zip",
+        "sha256": "e8464ae923a516d02a4d3e2c684b029cdbd069fab586ad683dc6283fcc0bdc1c",
+        "size": 1410242
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "EatMe/plugins/**",
+          "to": "{exe}/plugins/"
+        },
+        {
+          "from": "EatMe/scripts/**",
+          "to": "{exe}/scripts/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "The biggest EatMe update so far, and most of it is by JGtm.\n\n**New**\n- French! EatMe follows the game's language, or pick one in You, Settings. You can add yours too: the README says how (#5)\n- Look at the courier to say hello, take your order and pay, with a tip or without. They talk back (#10)\n- On a controller, eat and throw away with the game's own prompts, and open your basket with Y (#8)\n- Couriers find you from farther away and have their own name on the map (#9)\n- \"Put Away Groceries\" is now the first row of the fridge (#11)\n- The game shows what you spend, like it does for everything else (#9)\n\n**Fixed**\n- After loading a save with the phone out, the page could stay open and block t"
+      }
     }
   ]
 }

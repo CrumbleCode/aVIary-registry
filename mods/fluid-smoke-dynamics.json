@@ -133,6 +133,38 @@
       "changelog": {
         "en": "The game's own sun and moon now light the smoke, tire smoke, dirt, sand and snow each have their own preset, and tires throw up snow. This release holds everything since 4.1.7; the versions in between were never released.\r\n\r\n**New**\r\n- **Real sun and moon.** Direction, color, strength and shade come from the game itself. Smoke is bright in the sun, glows with the sun behind it, and is dark in the shade of houses, trees and cars. The old, guessed sun is gone.\r\n- **Separate presets** for Tire Smoke, Dirt Dust, Sand Dust and Snow. Changing one never changes the others. **All Presets** sets all four at once.\r\n- **Snow spray:** tires throw up white, heavy snow on snow and ice.\r\n- **Find Walls and"
       }
+    },
+    {
+      "version": "4.1.15",
+      "released": "2026-12-30",
+      "asset": {
+        "url": "https://github.com/itdoesntmatterwhoiam/fluid-smoke-dynamics/releases/download/v4.1.15/Fluid_Smoke_Dynamics_4.1.15_files_only.zip",
+        "sha256": "d68e6381173631e0c3a92c19d931eed3416d6a2b6a006a086426270b719eb2e7",
+        "size": 1251789
+      },
+      "builds": {
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "Fluid Smoke Dynamics.asi",
+          "to": "{exe}/plugins/"
+        },
+        {
+          "from": "Fluid Smoke Dynamics Menu.asi",
+          "to": "{exe}/plugins/"
+        },
+        {
+          "from": "Fluid Smoke Dynamics.ini",
+          "to": "{exe}/plugins/"
+        }
+      ],
+      "keep_on_update": [
+        "{exe}/plugins/Fluid Smoke Dynamics.ini"
+      ],
+      "changelog": {
+        "en": "The menu is reorganized, so the settings most players change are all on one page. The smoke is the same as in 4.1.14.\r\n\r\n**Downloaded 4.1.15 before December 30?** Please download it again. The first files had two menu groups that should not be there. Your settings are kept.\r\n\r\n## Changed\r\n\r\n- **The Simple page** holds what most players change: Main, Presets, Smoke Look, Dust and Snow, Light, Other Vehicles.\r\n- **The Advanced page** holds everything else.\r\n- **Descriptions** say EXPERIMENTAL for settings that can cause trouble, and LITTLE EFFECT for settings that hardly change the smoke.\r\n- **Restore Defaults** still resets only its own page, so it now covers the settings that moved to that p"
+      }
     }
   ]
 }

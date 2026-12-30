@@ -514,6 +514,38 @@
       "changelog": {
         "en": "# ViceNET 2.4.3 - The Business & World Expansion Update\r\n\r\n## Sever Enterprises & Business Ownership\r\n\r\n- Purchase existing businesses directly through conversations with their owners or managers.\r\n- Sell your businesses and properties to other NPCs through conversation.\r\n- New business purchase interface with Purchase and Cancel options.\r\n- Negotiate business purchase prices naturally through dialogue.\r\n- Purchase businesses independently of the buildings they operate in, or acquire both.\r\n- Purchased businesses are automatically registered under Sever Enterprises.\r\n- All businesses now have persistent owners and managers.\r\n- Employees know their respective managers and business owners.\r\n- "
       }
+    },
+    {
+      "version": "2.5.2",
+      "released": "2026-12-30",
+      "asset": {
+        "url": "https://github.com/trevaun23/ViceNET/releases/download/2.5.2/ViceNet-2.5.2-vise.zip",
+        "sha256": "c4e3f892700d62932f4ad29b8650c2f7a42df02bc63fe805b9899f4722c1b04f",
+        "size": 17314208
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "ViceNet-2.5.2-vise/bin/plugins/ViceNet.asi",
+          "to": "{exe}/plugins/"
+        },
+        {
+          "from": "ViceNet-2.5.2-vise/bin/plugins/ViceNet/**",
+          "to": "{exe}/plugins/ViceNet/",
+          "program": true
+        },
+        {
+          "from": "ViceNet-2.5.2-vise/bin/scripts/lib/vicenet_phone_screen.luau",
+          "to": "{exe}/scripts/lib/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "# ViceNet 2.5.2\r\n\r\nThis release consolidates all changes after **2.4.9**, including 2.5.0, 2.5.1 and 2.5.2. It brings a persistent property and business identity system, smarter employee placement, Fish Audio integration and major performance improvements for large saves.\r\n\r\n## 🏢 Property & Business Registry\r\n\r\n- Properties and businesses now have permanent IDs. Alternate names, location-catalogue entries and native game records resolve to the same place, including existing references from saves, quests, rent, ownership, staff, dashboard edits and external mods.\r\n- Duplicate detection uses verified IDs, known aliases, coordinates, height and property type, not AI or fuzzy name matching. Dist"
+      }
     }
   ]
 }

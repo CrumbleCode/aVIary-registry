@@ -226,6 +226,34 @@
       "changelog": {
         "en": "## VanIty v0.5.3\r\n\r\n### Performance Improvements\r\n- Reduced initial plate rendering stutter.\r\n- Optimized parked vehicle plate restoration.\r\n- Distributed background processing across frames.\r\n- Reduced redundant memory queries and configuration writes.\r\n- Added startup preloading for saved plate designs.\r\n- Updated to the VISE v1.2.1 SDK.\r\n\r\n### Compatibility\r\n- Retained all 52 plate designs and existing editor controls.\r\n\r\n### Installation\r\nExtract into your VODKA directory and replace existing files when prompted. Keep your existing VanIty.ini to preserve saved plates."
       }
+    },
+    {
+      "version": "0.6.1",
+      "released": "2026-12-30",
+      "asset": {
+        "url": "https://github.com/properrrr/VanIty/releases/download/v0.6.1/VanIty-v0.6.1.zip",
+        "sha256": "a8e8f98ffcc91348d1bc6e286f317421cf100f38b87a2d41569b65c9189f7f7c",
+        "size": 8047955
+      },
+      "builds": {
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "plugins/VanIty.asi",
+          "to": "{exe}/plugins/"
+        },
+        {
+          "from": "plugins/VanIty/**",
+          "to": "{exe}/plugins/VanIty/"
+        }
+      ],
+      "keep_on_update": [
+        "{exe}/plugins/VanIty.ini"
+      ],
+      "changelog": {
+        "en": "## What's New in v0.6.1\r\n\r\n### Automatic Registration Repair\r\n- Integrated automatic BOB RU license plate repair directly into VanIty.\r\n- Automatically detects and repairs placeholder registrations during vehicle storage and retrieval.\r\n- Preserves existing valid registrations.\r\n- Fixed an issue preventing the editor from opening on vehicles with placeholder registrations.\r\n- Added support for recovering previously saved custom plates after registration repair.\r\n- No additional plate repair mods required.\r\n\r\n### Performance Improvements\r\n- Reduced unnecessary background vehicle inspections.\r\n- Optimized memory checks and parked vehicle processing.\r\n- Reduced diagnostic logging overhead.\r\n- I"
+      }
     }
   ]
 }

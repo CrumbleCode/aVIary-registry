@@ -395,6 +395,33 @@
       "changelog": {
         "en": "## Leonida Undead v2.2.0 — New zombie animations\r\n\r\n### New: the zombies have their own animations\r\n- **Walk, run and attack made for the mod**, on every zombie. No more ordinary walk, no more punches: they shamble, run at you, and claw with both hands.\r\n- **You can dodge.** The blow lands when the hands reach you. Step back or slip behind the zombie and it misses.\r\n- **You feel the hits:** your character flinches and the gamepad shakes. Each blow takes 5% of your starting health, so Juggernog and max health upgrades really help.\r\n- Dogs and the other animals have not changed.\r\n\r\nIf your version of the game refuses the animations, the old attack comes back by itself.\r\n\r\n### In this version\r\n"
       }
+    },
+    {
+      "version": "2.4.1",
+      "released": "2026-12-30",
+      "asset": {
+        "url": "https://github.com/ssyst3mfr/leonida-undead/releases/download/v2.4.1/LeonidaUndead-v2.4.1.zip",
+        "sha256": "ce60431123db5e6df1af877c964a9a5a786e936b1b6149a414795c298f8c5a80",
+        "size": 117376050
+      },
+      "builds": {
+        "darner": "untested",
+        "larpcity": "untested",
+        "victory": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "LeonidaUndead-v2.4.1/mods/**",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [
+        "{mods}/ZombieMode.ini"
+      ],
+      "changelog": {
+        "en": "## Leonida Undead v2.4.1 — Small text fixes\n\n- **The start message shows your own menu key.** It always said F4, even with another key set in `ZombieMode.ini`.\n- **Better Brazilian Portuguese**, thanks to @glestvargas-create (#12): On / Off is now *Ligado / Desligado*, and KILLS is now *ABATES*.\n- If you made your own language file: the line `Survive as long as you can. F4: shop.` is now `Survive as long as you can. %s: shop.` (`%s` is the key). Update it in your file, or it stays in English.\n\nNothing else changes in the game. Tested outside the game only.\n\n### Install / update\nClose the game, open `LeonidaUndead-Setup.exe`, click **Install** or **Update**. Windows may warn about an unknown "
+      }
     }
   ]
 }

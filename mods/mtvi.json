@@ -125,6 +125,35 @@
       "changelog": {
         "en": "First public release.\r\n\r\nInstall: close the game, unzip everything, run INSTALL_MTVI.bat. Needs Kerosene 0.10.0 or newer and ViceHook in the game's mods folder.\r\n\r\nTested on a MOZA R3. Other wheels are not tested yet, reports are welcome in Issues."
       }
+    },
+    {
+      "version": "1.0.4",
+      "released": "2026-12-30",
+      "asset": {
+        "url": "https://github.com/MART1NVNNNN/MTVI/releases/download/v1.0.4/MTVI_1.0.4.zip",
+        "sha256": "3a6ca03979e5d484989b9766201d8ce00f69dd58daece235fb69c9906375c17a",
+        "size": 8033311
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "MTVI_1.0.4/files/MTVI.asi",
+          "to": "{mods}/"
+        },
+        {
+          "from": "MTVI_1.0.4/files/skins/**",
+          "to": "{mods}/MTVI/skins/"
+        }
+      ],
+      "keep_on_update": [
+        "{mods}/MTVI/mt6.ini"
+      ],
+      "changelog": {
+        "en": "MTVI 1.0.4\r\n\r\nFixed\r\n\r\n- \r\nA hitch every 5 seconds when you play without a wheel plugged in (controller or keyboard). MTVI kept searching for a wheel and the game stopped for a moment each time. It now searches a few times in the first 30 seconds, then only when you plug a controller or wheel in.\r\n- \r\nA wheel plugged in while the game runs is still picked up. If yours is not, open the Wheel page of the MTVI panel and it searches again.\r\n- \r\nA wheel plugged in right after a controller was unplugged is now found too.\r\n\r\nYour settings and the driving feel stay the same.\r\n\r\nUpdate: MTVI panel > Tools > Update MTVI, or extract the zip and run INSTALL_MTVI.bat.\r\n\r\n\r\nTIẾNG VIỆT\r\n==========\r\nMTVI 1."
+      }
     }
   ]
 }

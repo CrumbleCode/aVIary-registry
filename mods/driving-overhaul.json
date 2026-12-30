@@ -261,6 +261,37 @@
       "changelog": {
         "en": "## What's new\n\n**The assists now use the game's own handling data.** ViceHook exposes each car's brake force, brake split and low-speed traction loss per car, so a setting changes the car's physics instead of faking the effect.\n\n- **Brake strength** scales the car's real brake force. Measured from 100 km/h on one car: 21.4 m at stock, 18.4 m at 1.50. Past about 1.50 the tyres are the limit and more force makes the stop *longer*, so above that the old speed trim is back as **Brake boost** (on by default). Turn it off for authentic brakes: then 1.50 is the strongest setting.\n- **Launch grip** scales the car's own low-speed traction loss while a launch is armed, holding or launching. Measured o"
       }
+    },
+    {
+      "version": "0.6.1",
+      "released": "2026-12-29",
+      "asset": {
+        "url": "https://github.com/atef1995/gta6-driving-overhaul/releases/download/v0.6.1/DrivingOverhaul-v0.6.1.zip",
+        "sha256": "d1695d6fbea6fa36b1a279a7059cfc0fa58b4a1c2413dce9cac0a782d9ff02f8",
+        "size": 4003573
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "DrivingOverhaul.asi",
+          "to": "{mods}/"
+        },
+        {
+          "from": "dial_*.png",
+          "to": "{mods}/"
+        },
+        {
+          "from": "*_light*.png",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "## What's new\n\n**The hood camera works on motorbikes.** A bike carries none of the car body parts the camera used to hang from, so it fell through to a generic spot in front of the bars. It now mounts on the bike's own screen, handlebars or the tops of the forks, whichever that model has, and the log names the one it found:\n\n`Driving Overhaul: hood camera hood bone handlebars (+0.44 m from centre)`\n\n- Looking back still uses the fixed spot behind the bike; a bike has no rear part to hang from.\n- The view leans with the bike the way a helmet camera does, because the rotation is copied from the vehicle.\n\n## Fixed\n\n**The hood camera no longer breaks up and comes back at low frame rates.** Three"
+      }
     }
   ]
 }

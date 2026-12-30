@@ -107,6 +107,29 @@
       "changelog": {
         "en": "Windows · GTA VI 1.0.2.1 · [Full VISE 1.0.0 runner](https://github.com/letilav0/VISE/releases/tag/v1.0.0) required separately\n\n## What's changed\n\n- **Quick Phone Access** opens RydeME when you open the phone online. Press Back from RydeME Home to use the native menu until you close the phone. Offline access stays the same. The shortcut defaults on and remembers your choice. To turn it off, end your shift and go to **Settings → Configuration → Quick Phone Access**. Thanks for the suggestion in [#8](https://github.com/diskondire/RydeME-Partner/issues/8).\n- **Vehicle eligibility** now includes the Aleutian and Cavalcade XL in the larger SUV and MPV category. Regular bookings still carry up to t"
       }
+    },
+    {
+      "version": "0.7.1",
+      "released": "2026-12-30",
+      "asset": {
+        "url": "https://github.com/diskondire/RydeME-Partner/releases/download/v0.7.1/RydeMe.v0.7.1.zip",
+        "sha256": "471dfac482bddbf51e4004b1d0d6e0142020b6953c0eecf0643262b4a8d3efbf",
+        "size": 6377561
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "scripts/**",
+          "to": "{exe}/scripts/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "RydeME now logs the original response, streak and failed check when a booking is withdrawn. This helps diagnose #10. The cause on Victory Bogdy 3.4.1 remains unconfirmed. Existing booking and payment safeguards are unchanged.\n\n**Manual installation** — Download RydeMe.v0.7.1.zip and verify it against SHA256SUMS.txt. Close the game, back up your scripts, and merge the extracted scripts folder into the game folder. Preserve scripts/.data, profiles and settings.\n\nOffline regression tests and six isolated VISE MCP checks passed. The checks used a live vehicle with simulated inputs, save responses and trip outcomes. Full gameplay and payouts were not tested on this build.\n\n## Known issue — bookin"
+      }
     }
   ]
 }

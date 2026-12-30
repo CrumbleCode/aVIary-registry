@@ -201,6 +201,42 @@
       "changelog": {
         "en": "**New: find the nearest, auto drive, undo, and names for your routes.**\n\n- **Find the nearest:** a new tab in the map window for 20 kinds of places, from gun stores to gas stations. It only knows places you have already discovered. Click to go there, or use the **+** to make it your first stop.\n- **Auto drive:** set a route, click **Auto drive** and close the map. The game drives along your route, without the cinematic camera. Steer, hold the brake, pull the handbrake or get out to take over.\n- **Trip total:** see how long the whole trip is, in distance and time.\n- **Undo:** takes back your last change to the route, up to 20 of them.\n- **Name your saved routes:** click the pen next to a save"
       }
+    },
+    {
+      "version": "1.7.0",
+      "released": "2026-12-29",
+      "asset": {
+        "url": "https://github.com/Broekmans/GPS-Tools/releases/download/v1.7.0/GPS-Tools-1.7.0.zip",
+        "sha256": "5bf070b2b81721ee2a236eee3d937b4cc5ceb29cbf4e44bbcf2afc1b3fcf52d2",
+        "size": 452657
+      },
+      "builds": {
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "plugins/GpsTools.asi",
+          "to": "{exe}/plugins/"
+        },
+        {
+          "from": "plugins/GpsTools.ini",
+          "to": "{exe}/plugins/"
+        },
+        {
+          "from": "scripts/gps_tools_ui.luau",
+          "to": "{exe}/scripts/"
+        },
+        {
+          "from": "scripts/gps_tools_live.luau",
+          "to": "{exe}/scripts/"
+        }
+      ],
+      "keep_on_update": [
+        "{exe}/plugins/GpsTools.ini"
+      ],
+      "changelog": {
+        "en": "![GPS Tools](https://raw.githubusercontent.com/Broekmans/GPS-Tools/main/docs/images/hero.jpg)\n\n# The big update is here\n\n**The biggest GPS Tools update so far.** Routes made for you, trips that bring you back, full controller support and an auto drive that really gets going.\n\n![Four stops on the map with one route past all of them](https://raw.githubusercontent.com/Broekmans/GPS-Tools/main/docs/images/stops.jpg)\n\n## Highlights\n\n### Auto drive, on and off whenever you like\nPress **B** and the car drives your route. Press it again, or just steer, and you have the wheel back. On a controller: press the left stick in and hold **A** (Cross).\n\n![On the left you drive, on the right the car drives]("
+      }
     }
   ]
 }

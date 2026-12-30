@@ -101,6 +101,29 @@
       "changelog": {
         "en": "## English\r\n\r\n**Which car did you leave the loot in?** Open Car Slots after loading a save and look for **Manana (1977) - 1 bag in trunk**. You can check all 100 slots without calling a single vehicle. Select **Request vehicle** when you’re ready. The trunk comes with it.\r\n\r\n### What’s new since 0.8.1\r\n\r\n- **1.0.0 · Trunk counts in the phone app.** Each slot shows its saved bag count in your language. The count disappears when you remove the last bag and the trunk saves. The only status shown is **Out**. Stored cars no longer show a separate trunk label or vehicle number.\r\n- **0.9.4 · Faster access to temporary vehicles.** Recall and request a car even when the game remembers it as your last"
       }
+    },
+    {
+      "version": "1.0.5",
+      "released": "2026-12-30",
+      "asset": {
+        "url": "https://github.com/Megavigore33/CarSlots/releases/download/v1.0.5/Car-Slots-1.0.5.zip",
+        "sha256": "b38366687df63e332eaaa629dec1e481898b84448721e9789394143d8d5bc4b4",
+        "size": 399658
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "GarageLibre.asi",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "## English\r\n\r\n**Car Slots can recognize a car parked at home after you reload a save, before you get in with more reliability.** The search starts with the phone closed. Once Car Slots confirms a match, the vehicle shows **Out** in the app.\r\n\r\n### What’s changed since 1.0.2\r\n\r\n- If the game still protects the parked car, Car Slots blocks a second delivery and leaves the car and its trunk untouched. You can recall it once the game releases it and Car Slots confirms the match.\r\n- If the parking record is missing or out of date, Car Slots can check nearby vehicles against the parts you saved. It skips ambiguous matches.\r\n- The custom phone icon now has a fallback for Vodka-continued’s **Native*"
+      }
     }
   ]
 }

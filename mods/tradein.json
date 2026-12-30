@@ -69,6 +69,39 @@
       "changelog": {
         "en": "## Changes in 1.0.1\n\nMissing interaction prompts no longer disable TradeIn when a text overlay is available. The shop uses host HUD prompts or keyboard and controller hints. Inventory, wallet and menu checks still protect each sale.\n\nThe ASI now declares its ViceHook dependency so loaders can identify it before startup.\n\n## Installation\n\nGTA VI Story Mode 1.0.2.1 (build 1794606036) on Windows x64. Use the ZIP for a full install. Close the game and keep a backup of your INI. Make a separate manual save before playing. Enable the overlay for fallback labels.\n\n- **VISE with its ViceHook bridge** — put the mod in `plugins` beside the runner. LarpMoreBetter usually uses `bin\\plugins`. Use this layout for VODKA Continued with VISE.\n- **Standalone ViceHook** — use the active `mods` folder containing `ViceHook.dll`.\n\nInstall only one copy. Keep the ASI and INI together. Merge the Localization folder. Restart the game after updating.\n\n[Full guide](https://github.com/banane-dev/GTA6-TradeIn-Sell-Weapons/blob/v1.0.1/README.md) · [Deutsch](https://github.com/banane-dev/GTA6-TradeIn-Sell-Weapons/blob/v1.0.1/docs/Deutsch.md) · [Français](https://github.com/banane-dev/GTA6-TradeIn-Sell-Weapons/blob/v1.0.1/docs/Francais.md)\n"
       }
+    },
+    {
+      "version": "1.0",
+      "released": "2026-12-28",
+      "asset": {
+        "url": "https://github.com/banane-dev/GTA6-TradeIn-Sell-Weapons/releases/download/v1.0/TradeIn-1.0-VODKA.zip",
+        "sha256": "a015ff6993a60625011da2a78d4bf0797a2141c01aae58d83154f79677aaf769",
+        "size": 243132
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "TradeIn.asi",
+          "to": "{mods}/"
+        },
+        {
+          "from": "TradeIn.ini",
+          "to": "{mods}/"
+        },
+        {
+          "from": "Localization/TradeIn/**",
+          "to": "{mods}/Localization/TradeIn/"
+        }
+      ],
+      "keep_on_update": [
+        "{mods}/TradeIn.ini"
+      ],
+      "changelog": {
+        "en": "![Weapon wheel value and two gun shop offers for the Scorpio Akulus and Survival Knife](https://raw.githubusercontent.com/banane-dev/GTA6-TradeIn-Sell-Weapons/v1.0/assets/TradeIn-Cover.jpg)\n\n[**Download v1.0 (ZIP)**](https://github.com/banane-dev/GTA6-TradeIn-Sell-Weapons/releases/download/v1.0/TradeIn-1.0-VODKA.zip) · [ASI only](https://github.com/banane-dev/GTA6-TradeIn-Sell-Weapons/releases/download/v1.0/TradeIn.asi) · [TradeIn.ini](https://github.com/banane-dev/GTA6-TradeIn-Sell-Weapons/releases/download/v1.0/TradeIn.ini) · [SHA-256](https://github.com/banane-dev/GTA6-TradeIn-Sell-Weapons/releases/download/v1.0/SHA256SUMS.txt)\n\nTradeIn adds **Sell weapons** to gun counters in GTA 6 Story"
+      }
     }
   ]
 }

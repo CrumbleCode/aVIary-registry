@@ -357,6 +357,34 @@
       "changelog": {
         "en": "## Villain-FPV v1.5.1\n\nMajor Force Feedback, physics-assist, surface-telemetry, and SimHub upgrade for GTA VI build `1.0.2.1` (Windows `.dll` & Linux `.so`, single drop-in file, zero external dependencies).\n\n### Steering Wheel & Real Tyre-Model Force Feedback (`WHEEL` tab)\n- **Real GTA VI Tyre-Model FFB (`Real Tyre (ikt)` default, plus `Classic Road`)**: Reads live per-wheel slip (`+0xb60`), peak slip (`+0xb70`), normal load (`+0xbbc`), road vs. off-road friction (`+0xae0`/`+0xae8`), tyre temperature (`+0xbd8`), FL-vs-FR suspension kerb kicks (`+0x80`), and real lateral tyre force (`N`) via read-only hook `0x4ea9610` for genuine pneumatic-trail SAT, braking weight transfer, and natural under"
       }
+    },
+    {
+      "version": "1.5.2",
+      "released": "2026-12-30",
+      "asset": {
+        "url": "https://github.com/Villain-GH/Villain-FPV/releases/download/v1.5.2/villain_fpv.dll",
+        "sha256": "63824f24d0dd4e790fd60dc1d23c1515f586557d81af483b69b6aa562133bd98",
+        "size": 1540608
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "villain_fpv.dll",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [
+        "{mods}/villain_fpv.ini",
+        "{mods}/villain_fps.ini",
+        "{mods}/fp-drivecam.ini",
+        "{mods}/mirrors.ini"
+      ],
+      "changelog": {
+        "en": "## Villain-FPV v1.5.2\n\nAdds GPS routing and turn-by-turn, indicator lamps, a smarter speedometer, boat speeds in knots, Clear Wanted & Heat, Register Vehicle, Remove All Trackers and Fair Races. Windows `.dll` and Linux `.so`, one drop-in file, for GTA VI build `1.0.2.1`. This rolls up `v1.5.2-beta.1` to `beta.7`.\n\n### Vehicle tab\n- **Fair Races (on by default):** removes the game's race catch-up so gaps come only from driving. Cars behind you get no speed boost, cars ahead are not held back, and the pack-bunching that holds leaders back is off. It applies to every paced race car, yours included. Turn it off with **Fair Races** in the VEHICLE tab or `fair_races = false`. If another mod alrea"
+      }
     }
   ]
 }

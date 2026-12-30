@@ -51,6 +51,25 @@
         }
       ],
       "keep_on_update": []
+    },
+    {
+      "version": "1.1.0",
+      "released": "2026-12-30",
+      "asset": {
+        "url": "https://git.gtahub.st/Nexomorph/wallpapers-expanded/releases/download/v1.1.0/WallpapersExpanded-1.1.0.zip",
+        "sha256": "f32de6b6d22d4e17cffe90c840525b3664d9281ba5a63af5a1e9c99cdc6c3398",
+        "size": 1910624
+      },
+      "builds": {
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "WallpapersExpanded-1.1.0/plugins/WallpapersExpanded.asi",
+          "to": "{exe}/plugins/"
+        }
+      ],
+      "keep_on_update": []
     }
   ]
 }

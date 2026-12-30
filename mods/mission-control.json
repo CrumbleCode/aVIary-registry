@@ -243,6 +243,29 @@
       "changelog": {
         "en": "**Food & Drink.** Pick a hot dog, a donut, a soda, a beer and more in Items & Money, and it's in your hand. Eat, drink or drop it with the game's own buttons, and it feeds you. Pick another one to swap it.\r\n\r\n**Replay missions you haven't finished.** Turn on **Show Unfinished Missions (Spoilers)** in Replay a Mission.\r\n\r\n**Strangers and Freaks.** They have their own page in Replay a Mission. A few of them can get stuck: if one does, go back to your save and try again.\r\n\r\n**Play the endings in full.** Picking an ending now plays the last mission from its start. Turn on **Skip to the Choice** to jump ahead like before.\r\n\r\n**Better trips to a mission.** Go to Mission Start uses the game's own s"
       }
+    },
+    {
+      "version": "0.8.6",
+      "released": "2026-12-30",
+      "asset": {
+        "url": "https://git.gtahub.st/VI-Nexus/Mission-Control/releases/download/v0.8.6/NexusToolkit.asi",
+        "sha256": "3bb72375cbbfb396c6aa08e958d3933873935ecd95de9b4f27937ee78b49bdf3",
+        "size": 3262464
+      },
+      "builds": {
+        "larp-more-better": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "NexusToolkit.asi",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "**Body codes.** Copy a body code from Save Garage (it starts with `SGBODY1-`), then press **Use a Body Code**. It shapes who you're playing, and it's saved with your game. **Take the Body Code Off** turns every body slider off again. Save by hand before your first try.\r\n\r\n**Made for the new Kerosene.** Kerosene 0.15.5 has its own shops, item spawner and saved places, so ours step aside when you have it. What it doesn't have is on a new page, **Codes & Piercings**: outfit codes, body codes and the body piercings. That page also tells you where to find the shops in Kerosene's menu. With an older Kerosene, or without it, everything of ours is still there.\r\n\r\n**NPC hair and clothes.** With the n"
+      }
     }
   ]
 }

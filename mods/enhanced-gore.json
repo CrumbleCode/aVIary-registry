@@ -205,6 +205,30 @@
       "changelog": {
         "en": "**New: real intestines**\r\n\r\n- Open bellies are filled with intestines made for this mod, instead of pieces of the game's own flesh. There are several ways they lie, so not everybody looks the same\r\n- Some of them hang out. They swing while a person moves, and lie still on the clothes when somebody is down or dead\r\n- Sometimes the large bowel is torn through and its end hangs loose\r\n- A wound in the back shows small bowel only\r\n\r\n**New: wounds open bit by bit**\r\n\r\n- The first hit shows a little of what is inside, the next one more, the third all of it, whatever the gun. Every place that is hit shows a little of its own. The switch is \"Opens Bit by Bit\"\r\n- A stab with a blade leaves a small cu"
       }
+    },
+    {
+      "version": "1.5.1",
+      "released": "2026-12-29",
+      "asset": {
+        "url": "https://github.com/ChuangHoward902/gta6-enhanced-gore/releases/download/v1.5.1/EnhancedGore-1.5.1.zip",
+        "sha256": "9d1f221b3d3ec205fffe3a4daee4965837874eb9e9d0845ba87275b1da44fdd1",
+        "size": 13387803
+      },
+      "builds": {
+        "larp-more-better": "untested",
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "mods/EnhancedGore.asi",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "**Fixed**\r\n\r\n- **LarpMoreBetter 0.9.1**: the game did not start when the mod was in the `mods` folder together with VISE\r\n- Clothes, hats and glasses no longer float beside you in free fall\r\n\r\n**New: an updater**\r\n\r\n- `EnhancedGore-update.cmd` is in the download. Put it beside `EnhancedGore.asi`, and later double-click it with the game closed: it gets the newest version from GitHub, checks it and replaces the plugin. The old file and your settings stay. It is optional\r\n- To get this version you still have to download it by hand\r\n\r\n**No longer supported**\r\n\r\n- **ReVIctory** and **vodka-rdna**: I do not test there any more\r\n\r\nTested on one PC with an RX 9070 XT. The native versions are not tes"
+      }
     }
   ]
 }

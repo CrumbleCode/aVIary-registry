@@ -59,6 +59,29 @@
       "changelog": {
         "en": "See what an outfit looks like in the trunk's wheel before you put it on.\n\nExtract the zip into the folder with your launcher's `.exe` (VODKA: the folder with `vodka.exe`; LMB: the `bin` folder). Needs GTA VI build 1.0.2.1 and [VISE](https://github.com/letilav0/VISE/releases/latest) (made and tested with 1.1.0). Full steps are in the [README](https://github.com/clock-worked/better-preview#install).\n\n## What it does\n- A picture of the highlighted outfit in the middle of the Items wheel, for Jason and Lucia\n- Hats, glasses, masks and body armor: see-through while off, solid when worn\n- Clothes the way they are worn, such as tucked in, open or with the hood up\n- Your character's hairstyle and hair colour\n- The outfit's name and a checkmark in its tile\n\n## Good to know\n- About 150 items have no picture yet, mostly helmets, piercings and a few uniforms.\n- Clothes added by other mods are not shown.\n\nClothing pictures are drawn from those of [GTA Fits](https://gtafits.com).\n\nSHA-256: `cd155544156cb941adc42fa6f8b72b94c2658fc6f25fc2af13d1a9678b5fe172`\n"
       }
+    },
+    {
+      "version": "1.0.1",
+      "released": "2026-12-29",
+      "asset": {
+        "url": "https://github.com/clock-worked/better-preview/releases/download/v1.0.1/Better-Preview-1.0.1.zip",
+        "sha256": "ff1a3c504d7435fba2e4adb3d4bc37890848b1990744d930ad37af8d736b28f0",
+        "size": 44937853
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "packages/better_preview/**",
+          "to": "{exe}/packages/better_preview/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "Fixes the preview staying on every page of the wheel, over the names, with some launchers.\n\nExtract the zip into the folder with your launcher's `.exe` (VODKA: the folder with `vodka.exe`; LMB: the `bin` folder). Needs GTA VI build 1.0.2.1 and [VISE](https://github.com/letilav0/VISE/releases/latest) 1.0.0 or newer, best the latest. Full steps are in the [README](https://github.com/clock-worked/better-preview#install).\n\n**Updating from 1.0.0:** close the game, delete `packages/better_preview`, then extract the new version.\n\n## New in 1.0.1\n- The plugin now finds the wheel's data with launchers that keep it in another place. Before, the preview stayed on every page there. If it still cannot fi"
+      }
     }
   ]
 }

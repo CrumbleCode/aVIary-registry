@@ -57,6 +57,30 @@
       "keep_on_update": [],
       "changelog": {
         "en": "🏢 Leonida Properties v0.4.3 | Primera versión\r\n\r\nPresentamos Leonida Properties, un mod que amplía la experiencia del modo historia de GTA VI mediante un sistema de inversión inmobiliaria y gestión de negocios directamente desde el móvil del juego.\r\n\r\n✨ Características principales\r\n- 511 negocios disponibles para adquirir.\r\n- Sistema de ingresos pasivos diarios.\r\n- Compra y venta de propiedades.\r\n- Interfaz integrada en el móvil y traducida al español.\r\n- Gestión de ingresos y rentabilidad de cada negocio.\r\n- Localización de establecimientos cercanos.\r\n- Sistema de ocupaciones por bandas.\r\n-…"
+      },
+      "available": false
+    },
+    {
+      "version": "0.5.1",
+      "released": "2026-12-30",
+      "asset": {
+        "url": "https://github.com/Viztay/Leonida-Properties/releases/download/0.5.1/Leonida-Properties-0.5.1.zip",
+        "sha256": "36c4d0de38db771303dd3552a4b17fd48095addc024be5ddd4a1d200658c94bf",
+        "size": 2848014
+      },
+      "builds": {
+        "victory-suspect": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "scripts/**",
+          "to": "{exe}/scripts/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "**511 negocios, dos formas de pago y una ciudad por descubrir.** Elige un local desde el móvil, marca la ruta y decide si pagas en efectivo o con tu cuenta bancaria.\r\n\r\n### Novedades\r\n- El instalador distingue Classic y Native. Pulsa **A** para consultar las versiones de Suspect, VISE y el mod en GitHub. Pulsa **R** para volver a detectar las carpetas.\r\n- La opción **1** revisa los seis archivos y el registro de VISE. La **2** instala o actualiza con copia de seguridad y la **3** deshace la instalación.\r\n- La lista del móvil se adapta al límite gráfico del juego. **F7** abre Propiedades con el móvil desplegado y **Mayús+F7** queda libre para Real Badges 2.6.\r\n\r\n### Pruebas con Suspect 3.2.0 "
       }
     }
   ]
