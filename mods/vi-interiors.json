@@ -23,6 +23,7 @@
   },
   "images": [
     "https://raw.githubusercontent.com/CrumbleCode/vi-interiors-win/main/windows/pictures/tour_base_yellow.jpg",
+    "https://raw.githubusercontent.com/CrumbleCode/vi-interiors-win/main/windows/pictures/map_darker.jpg",
     "https://raw.githubusercontent.com/CrumbleCode/vi-interiors-win/main/windows/pictures/tour_hotel.jpg",
     "https://raw.githubusercontent.com/CrumbleCode/vi-interiors-win/main/windows/pictures/tour_suburb.jpg",
     "https://raw.githubusercontent.com/CrumbleCode/vi-interiors-win/main/windows/pictures/tour_base_living.jpg",
@@ -44,6 +45,40 @@
     "vi-interiors-shops"
   ],
   "versions": [
+    {
+      "version": "0.7.1-win.18",
+      "released": "2026-12-30",
+      "asset": {
+        "url": "https://github.com/CrumbleCode/vi-interiors-win/releases/download/v0.7.1-win.18/vi-interiors-windows-0.7.1.zip",
+        "sha256": "49c55a946a77a8cdc906611258bc5f34d6da4d38e70fedaa5927cdd206da5710",
+        "size": 7711592
+      },
+      "builds": {
+        "larp-more-better": "works",
+        "suspect-native": "works",
+        "victory-bogdy": "works",
+        "vodka": "works"
+      },
+      "install": [
+        {
+          "from": "addon-packs.asi",
+          "to": "{mods}/"
+        },
+        {
+          "from": "addon-packs/recipes/**",
+          "to": "{mods}/addon-packs/recipes/"
+        }
+      ],
+      "keep_on_update": [],
+      "reviewed": {
+        "by": "CrumbleCode",
+        "on": "2026-12-30"
+      },
+      "changelog": {
+        "en": "The map shows where you can go in: every building of the mod and its extensions has the darker colour that the game gives buildings you can enter. Rather a map without the doors? Set map_markers = 0, and the darker buildings still show the way. After the first start the mod asks you to restart the game once.",
+        "nl": "De kaart toont waar je binnen kunt: elk gebouw van de mod en de uitbreidingen heeft de donkerdere kleur die het spel geeft aan gebouwen waar je in kunt. Liever een kaart zonder de deuren? Zet map_markers = 0, en de donkere gebouwen wijzen nog altijd de weg. Na de eerste start vraagt de mod om het spel een keer opnieuw te starten."
+      }
+    },
     {
       "version": "0.7.1-win.17",
       "released": "2026-12-30",
