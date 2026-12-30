@@ -1,0 +1,48 @@
+{
+  "schema": 1,
+  "id": "aviator",
+  "name": "AVIator",
+  "author": "larrys-systems",
+  "homepage": "https://github.com/larrys-systems/AVIator",
+  "license": "MIT",
+  "kind": "mod",
+  "category": [],
+  "summary": {
+    "en": "AVIator: realistic helicopter mod for GTA 6 (GTA VI) story mode. Rotor physics, glass cockpit, failures, cockpit voice. A ViceHook plugin.",
+    "nl": "TODO: één eenvoudige zin over wat de mod doet."
+  },
+  "description": {},
+  "how_to_use": {
+    "en": "TODO: e.g. In the game, press F4.",
+    "nl": "TODO: bv. Druk in het spel op F4."
+  },
+  "images": [],
+  "claims": {
+    "files": [],
+    "hotkeys": []
+  },
+  "requires": [],
+  "conflicts": [],
+  "versions": [
+    {
+      "version": "0.19.2",
+      "released": "2026-12-24",
+      "asset": {
+        "url": "https://github.com/larrys-systems/AVIator/releases/download/v0.19.2/AVIator-0.19.2.zip",
+        "sha256": "97da906707e769614a5c45c57360da7bfb826274aec2927367d3e8e4f410fee8",
+        "size": 7338345
+      },
+      "builds": {},
+      "install": [
+        {
+          "from": "AVIator.asi",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "A small update with two fixes for first person.\n\n> **Early version, not stable yet.** It passes all offline tests, and both fixes have been tried in the game. Expect bugs, and expect handling and settings to change.\n\n## Fixed\n\n- **Field of view in big helicopters.** In a Cargobob, the field of view and the position of the eye did nothing in first person. Now they work there too.\n- **The phone after a reload.** If ViceHook's plugins were reloaded while you were in first person, the game could stay stuck in the outside view, and the phone couldn't switch to first person.\n\n## Good to know\n\n- The first fix was tried in the Cargobob. Other big helicopters should work the same way, but weren't tried.\n- If the view from outside shakes or sways even with AVIator's camera vibration at 0 %, that is the game's own camera shake. You can switch it off in the game's camera settings, under Comfort.\n- Everything else is as in [0.19.1](https://github.com/larrys-systems/AVIator/releases/tag/v0.19.1).\n\n## Install or update\n\nYou need GTA 6 (GTA VI) build 1.0.2.1 and [ViceHook](https://github.com/0x000NULL/vicehook) 0.3.2 or newer.\n\n1. Download `AVIator-0.19.2.zip` below.\n2. Unpack it into the folder that contains `ViceHook.dll`. To keep your settings when updating, keep your own `AVIator/AVIator.ini`.\n3. Start the game, get into a helicopter and press F1 for the settings.\n\nUse it in offline story mode only. Keys and details are in the [README](https://github.com/larrys-systems/AVIator#readme), all changes in the [changelog](https://github.com/larrys-systems/AVIator/blob/main/CHANGELOG.md).\n"
+      }
+    }
+  ]
+}
