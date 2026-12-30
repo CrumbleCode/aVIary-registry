@@ -49,6 +49,43 @@
   "conflicts": [],
   "versions": [
     {
+      "version": "0.6.0",
+      "released": "2026-12-30",
+      "asset": {
+        "url": "https://github.com/CrumbleCode/home-invasions/releases/download/v0.6.0/HomeInvasions-0.6.0.zip",
+        "sha256": "1f92ecb235aa841d95f3f45cbc7296325186cc90a65ad5e0269b5b6534df1b10",
+        "size": 371291
+      },
+      "builds": {
+        "suspect-native": "works"
+      },
+      "install": [
+        {
+          "from": "mods/HomeInvasions.asi",
+          "to": "{mods}/"
+        },
+        {
+          "from": "mods/HomeInvasions.ini",
+          "to": "{mods}/"
+        },
+        {
+          "from": "mods/HomeInvasions/**",
+          "to": "{mods}/HomeInvasions/"
+        }
+      ],
+      "keep_on_update": [
+        "{mods}/HomeInvasions.ini"
+      ],
+      "reviewed": {
+        "by": "CrumbleCode",
+        "on": "2026-12-30"
+      },
+      "changelog": {
+        "en": "Somebody asleep stays asleep when you point a gun at them, and gets up by themselves if you keep it on them from close by. The doors VI Interiors puts on the map are hidden, so you find out for yourself where you can get in (door_icons=1 brings them back; needs VI Interiors 0.7.1-win.18). Loot, dogs, safes and ways out fit the homes VI Interiors furnished anew.",
+        "nl": "Wie slaapt, blijft slapen als je een wapen op ze richt, en staat vanzelf op als je van dichtbij blijft richten. De deuren die VI Interiors op de kaart zet zijn verborgen, zodat je zelf ontdekt waar je binnen kunt (door_icons=1 zet ze terug; vraagt VI Interiors 0.7.1-win.18). Buit, honden, kluizen en uitwegen passen bij de huizen die VI Interiors opnieuw heeft ingericht."
+      }
+    },
+    {
       "version": "0.5.0",
       "released": "2026-12-29",
       "asset": {
