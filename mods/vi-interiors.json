@@ -23,8 +23,9 @@
   },
   "images": [
     "https://raw.githubusercontent.com/CrumbleCode/vi-interiors-win/main/windows/pictures/tour_base_yellow.jpg",
+    "https://raw.githubusercontent.com/CrumbleCode/vi-interiors-win/main/windows/pictures/tour_hotel.jpg",
+    "https://raw.githubusercontent.com/CrumbleCode/vi-interiors-win/main/windows/pictures/tour_suburb.jpg",
     "https://raw.githubusercontent.com/CrumbleCode/vi-interiors-win/main/windows/pictures/tour_base_living.jpg",
-    "https://raw.githubusercontent.com/CrumbleCode/vi-interiors-win/main/windows/pictures/tour_base_trailer.jpg",
     "https://raw.githubusercontent.com/CrumbleCode/vi-interiors-win/main/windows/pictures/tour_base_bedroom.jpg"
   ],
   "claims": {
@@ -43,6 +44,40 @@
     "vi-interiors-shops"
   ],
   "versions": [
+    {
+      "version": "0.7.1-win.17",
+      "released": "2026-12-30",
+      "asset": {
+        "url": "https://github.com/CrumbleCode/vi-interiors-win/releases/download/v0.7.1-win.17/vi-interiors-windows-0.7.1.zip",
+        "sha256": "e0a79c9383c77515e42788f84be17c4b7826468dead584244b02db736028b856",
+        "size": 7613645
+      },
+      "builds": {
+        "larp-more-better": "works",
+        "suspect-native": "works",
+        "victory-bogdy": "works",
+        "vodka": "works"
+      },
+      "install": [
+        {
+          "from": "addon-packs.asi",
+          "to": "{mods}/"
+        },
+        {
+          "from": "addon-packs/recipes/**",
+          "to": "{mods}/addon-packs/recipes/"
+        }
+      ],
+      "keep_on_update": [],
+      "reviewed": {
+        "by": "CrumbleCode",
+        "on": "2026-12-30"
+      },
+      "changelog": {
+        "en": "Fixed: the game could close beside some buildings, mostly in Key Lento. It works on Suspect Native now, and chairs stay where they are. The hotel, the motel, the church, the farmhouses and the house in the suburb are finished or made new. There is room for many more buildings now. New setting: map_markers_within shows only the doors near you on the map.",
+        "nl": "Opgelost: het spel kon naast sommige gebouwen wegvallen, vooral in Key Lento. De mod werkt nu ook op Suspect Native, en stoelen blijven staan. Het hotel, het motel, de kerk, de boerderijen en het huis in de buitenwijk zijn afgewerkt of nieuw gemaakt. Er is nu plaats voor veel meer gebouwen. Nieuwe instelling: map_markers_within toont alleen de deuren in je buurt op de kaart."
+      }
+    },
     {
       "version": "0.7.1-win.16",
       "released": "2026-12-29",
