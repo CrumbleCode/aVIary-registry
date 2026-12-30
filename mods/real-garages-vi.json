@@ -417,6 +417,53 @@
       "changelog": {
         "en": "## 0.25.0: Suit Up and Ride\n\nChange your whole outfit at the back of your motorcycle, then have your next ride waiting in a parking space nearby. And 85 standouts now go by their real names at Rafi's.\n\n> **Coming soon:** a brand-new lot, with room for the middle-sized collection: more than six cars, less than a raceway.\n\n### Highlights\n- **The full Loadout on motorcycles.** Change clothes at the back of your Sunshine motorcycle, not only guns.\n- **Deliveries come to better places.** Order in a parking lot and your car takes a parking space near you, picked the way the game's own delivery app does it.\n- **85 standouts by name at Rafi's.** From the Bloodless Jugular to the Holdout Sungrazer, a"
       }
+    },
+    {
+      "version": "0.30.3",
+      "released": "2026-12-30",
+      "asset": {
+        "url": "https://github.com/korpsicle/real-garages-vi/releases/download/v0.30.3/real-garages-vi-0.30.3.zip",
+        "sha256": "7eb1f01edde62d4040cd38b5dadb555f28c58ff92e2c0c00ad50f5b265d5c75c",
+        "size": 3629952
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "plugins/*.asi",
+          "to": "{exe}/plugins/"
+        },
+        {
+          "from": "plugins/real-garages-vi.ini",
+          "to": "{exe}/plugins/"
+        },
+        {
+          "from": "plugins/rgvi-phone/rgvi-phone-host.exe",
+          "to": "{exe}/plugins/rgvi-phone/",
+          "program": true
+        },
+        {
+          "from": "scripts/*.luau",
+          "to": "{exe}/scripts/"
+        },
+        {
+          "from": "scripts/lib/**",
+          "to": "{exe}/scripts/lib/"
+        },
+        {
+          "from": "scripts/real_garages_phone/**",
+          "to": "{exe}/scripts/real_garages_phone/",
+          "web": true
+        }
+      ],
+      "keep_on_update": [
+        "{exe}/plugins/real-garages-vi.ini"
+      ],
+      "changelog": {
+        "en": "## 0.30.3: Sunshine, back on your phone\n\nNo Sunshine app on your phone, though everything was installed right? If you use VIper's mod manager, this fixes it.\n\n> **Coming soon:** Linux! The next version for PengVIn is being tested right now, made together with @gw1337x and @ARLeviss.\n\n### Fixed\n- **No Sunshine app with VIper.** VIper turns on a VISE setting that runs plugins from another folder, and the mod then couldn't find its own phone app. Now it does, with that setting on or off. Thank you for the report and the logs, @I-Want-Ninja! #18\n- **Your settings and pictures, too.** With that same setting on, `real-garages-vi.ini` was ignored, and your vehicles could show icons instead of their"
+      }
     }
   ]
 }

@@ -257,6 +257,37 @@
       "changelog": {
         "en": "**New**\r\n- Sinfrontera heist: key cards, guards and staff who react, an alarm box on the roof, a server room and a basement vault you blow open.\r\n- Up to $1.4 million in marked bills. One press takes a whole stack, and a bag holds a lot more at this bank.\r\n- After a robbery the bank stays closed for 3 game days.\r\n- Your own music in the vault: the installer asks for a song. The mod brings none.\r\n- Loot in the small lockers, criminal profile points and card payment at Yasmani's.\r\n- Two optional minigames for the 8 banks.\r\n- English, German, French and Spanish.\r\n- A short guide on the first start, and more switches in VISE's menu.\r\n\r\n**Fixed**\r\n- The vault door closes again after a robbery.\r\n-"
       }
+    },
+    {
+      "version": "1.1.5",
+      "released": "2026-12-30",
+      "asset": {
+        "url": "https://github.com/SIEMIPIER/Bank-Heist-Mod/releases/download/v1.1.5/BankHeistMod-1.1.5.zip",
+        "sha256": "2c07a7d52a70e21c5bcb4f1b18a90631e9655a402fa02018aea1e1d56e404a8c",
+        "size": 8522169
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "BankHeistMod-1.1.5/bin/plugins/bhm-alarm-guard.asi",
+          "to": "{exe}/plugins/"
+        },
+        {
+          "from": "BankHeistMod-1.1.5/bin/plugins/bhm-heist.asi",
+          "to": "{exe}/plugins/"
+        },
+        {
+          "from": "BankHeistMod-1.1.5/bin/scripts/**",
+          "to": "{exe}/scripts/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "## New\r\n- 9 new banks on top of the 8 banks and the Sinfrontera heist: $100,000 to $225,000 each, back after 3 game days.\r\n- Map cards of the new banks show the vault, the money, and a check mark while it is empty.\r\n- Easier vault drilling and realistic drill sounds, both optional, by felipecipher (#6).\r\n- Simplified Chinese, by weihu2 (#13).\r\n- Jason can drill too (optional), and you can switch between the two during a robbery.\r\n\r\n## Fixed\r\n- A crash: the mod now only deletes what it made itself (#14).\r\n- Loading a save resets the banks. Guards no longer shoot on sight (#16).\r\n- A guard who is down no longer calls the alarm (#15).\r\n- The bigger bag only works at the Sinfrontera bank (#17).\r"
+      }
     }
   ]
 }

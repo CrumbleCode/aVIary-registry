@@ -103,6 +103,52 @@
       "changelog": {
         "en": "**Walk into an inner door and it opens.** Out of your way when you arrive, closed again behind you, and you can lock it. Your homes, leases and saves are kept as they are.\r\n\r\n## New in the game\r\n\r\n- **Doors you push.** Walk or run into an inner door: it opens away from you, from either side, and comes back by itself. `E` still opens it by hand, and leaves it open.\r\n- **A lock.** `G` locks a closed door, from either side, and unlocks it. A locked door gives way neither to your walk nor to `E`. The lock is kept in your save.\r\n\r\nA door does not give way when furniture is too close behind it: use `E` there. Doors that slide along the wall still open with `E`. The lock has no button on a gamepad "
       }
+    },
+    {
+      "version": "0.2.0",
+      "released": "2026-12-30",
+      "asset": {
+        "url": "https://github.com/is2baad/Vice-Coast-Living/releases/download/v0.2.0/Vice-Coast-Living-0.2.0.zip",
+        "sha256": "7f2e8b8fbb19abc21643933d4c4600967146db41d87e8506d7651648c37f00a8",
+        "size": 6977882
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "Vice-Coast-Living-0.2.0/scripts/**",
+          "to": "{exe}/scripts/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "**Your cars now have a home too.** Drive into the parking under your building, leave your car on your place, take the lift, walk to your door. After a restart, it is still there. Your homes, leases and saves are kept as they are.\r\n\r\n## New in the game\r\n\r\n- **A parking or a private garage for each of the twelve furnished homes.** More places to buy, and about 145 cars at most in one story.\r\n- **Cars that stay**, with their plate, paint, rims, parts, dirt, fuel and damage.\r\n- **Work on them by hand**: repair, paint, change the rims, wash. You try a new look for free, and pay with the last gesture.\r\n- **Lifts and lobbies.** The lift goes to the lobby of your floor. At Ocean Drive Penthouse it o"
+      }
+    },
+    {
+      "version": "0.1.2",
+      "released": "2026-12-28",
+      "asset": {
+        "url": "https://github.com/is2baad/Vice-Coast-Living/releases/download/v0.1.2/Vice-Coast-Living-0.1.2.zip",
+        "sha256": "4bd873c325c67506191c34d4081b89f9b3ac53301c95f5b77949a26cdb6752c2",
+        "size": 5507221
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "Vice-Coast-Living-0.1.2/scripts/**",
+          "to": "{exe}/scripts/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "**VCL Desktop can now update itself.** Press **Update**, and it does the rest. The mod and the Studio are those of 0.1.1, unchanged: your homes, leases and saves are not touched.\r\n\r\n## New in VCL Desktop\r\n\r\n- **\"Update\" button.** VCL Desktop downloads the new version from this page, checks that the file is exactly the published one, closes, replaces itself and opens again. The mod in your game goes along if the game is closed.\r\n- **If it fails, you keep the version you had.**\r\n- **You decide.** VCL asks once whether it may look for new versions, once a day at most. Nothing connects before you say yes, and nothing is downloaded before you press Update.\r\n\r\n## Update to 0.1.2\r\n\r\n**Do this one b"
+      }
     }
   ]
 }

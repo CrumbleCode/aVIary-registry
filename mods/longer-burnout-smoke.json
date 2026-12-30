@@ -56,6 +56,35 @@
       "changelog": {
         "en": "![Longer burnout smoke](https://raw.githubusercontent.com/Agnaren/longer-burnout-smoke/main/images/longer-burnout-smoke.webp)\n\n**New: longer dust on sand and dirt.**\n\n- **It stays 2.5 times longer** and is 1.25 times thicker, when you drive, slide or spin the wheels. Gravel and dry grass get it too.\n- **It has its own settings:** `DustOn`, `DustLonger` and `DustThicker` in `mods\\LongerBurnoutSmoke.ini`. You can change them while you play.\n- **Still the game's own dust.** The stones, grass, mud and water that wheels throw up stay the way they are.\n- The burnout smoke is the same as in 1.0.\n\n**Updating from 1.0:** close the game and replace `LongerBurnoutSmoke.dll` in your `mods` folder. Your settings file keeps its numbers and gets the lines for the dust by itself.\n\n**New here?** You need GTA VI on PC, version 1.0.2.1, single-player, and a mod loader that loads `.dll` files from a `mods` folder. Close the game, copy the `mods` folder from the zip into your game folder, and start the game.\n\nIf the game gets slow on sand or dirt, lower `DustThicker` first.\n"
       }
+    },
+    {
+      "version": "1.0",
+      "released": "2026-12-28",
+      "asset": {
+        "url": "https://github.com/Agnaren/longer-burnout-smoke/releases/download/v1.0/Longer-burnout-smoke-1.0.zip",
+        "sha256": "87af7929fd4633f7c45c3d18d3f99937da7409d63734fce196e0a0a60b5739d0",
+        "size": 118583
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "mods/LongerBurnoutSmoke.dll",
+          "to": "{mods}/"
+        },
+        {
+          "from": "mods/LongerBurnoutSmoke.ini",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [
+        "{mods}/LongerBurnoutSmoke.ini"
+      ],
+      "changelog": {
+        "en": "![Longer burnout smoke](https://raw.githubusercontent.com/Agnaren/longer-burnout-smoke/main/images/longer-burnout-smoke.webp)\n\n**Burnout smoke that stays longer and is thicker.** This is the first version.\n\n- **Longer:** the smoke stays 3 times longer. You can go up to 10 times.\n- **Thicker:** 1.5 times as many puffs, and each one is a quarter bigger. You can go up to 4 times as many.\n- **Still the game's own smoke,** on cars and bikes. Drift and skid smoke stays the way it is.\n- **Change it while you play** in `mods\\LongerBurnoutSmoke.ini`. Save the file, and the smoke follows in a few seconds.\n\n**You need** GTA VI on PC, version 1.0.2.1, single-player, and a mod loader that loads `.dll` fi"
+      }
     }
   ]
 }

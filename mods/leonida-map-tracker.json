@@ -679,6 +679,29 @@
       "changelog": {
         "en": "**Leonida-Map-Tracker 1.48** — édition française de Leonida Interactive Map, par Dimouch-Mod. Version dérivée non officielle de [LeonidaInteractiveMap 1.0.0](https://github.com/dimouch-design/Leonida-Map-Tracker/blob/main/docs/README-upstream.md) (MIT).\n\n> Build du jeu `1794606036` (Xbox Series 1.0.2.1) uniquement. VODKA avec **[VISE](https://github.com/letilav0/VISE) 1.2.0 (conseillé)**, ou ViceHook 0.10.0 / 0.3.3. Testé sur une seule machine. À utiliser à vos risques.\n\n## Nouveau dans la 1.48\n\n- **Quartiers sur la carte : les noms et pourcentages s'affichent enfin.** Sur certains écrans, ils n'apparaissaient pas, même carte dézoomée. Ils sont maintenant visibles dès que la carte montre au "
       }
+    },
+    {
+      "version": "1.50",
+      "released": "2026-12-29",
+      "asset": {
+        "url": "https://github.com/dimouch-design/Leonida-Map-Tracker/releases/download/v1.50/Leonida-Map-Tracker-1.50.zip",
+        "sha256": "06e3e975ee2723c0f3e357b641aeb144ca65998bb6daf483775fa0145daf80cf",
+        "size": 8646457
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "Leonida-Map-Tracker-1.50/mods/**",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "**Leonida-Map-Tracker 1.50** — édition française de Leonida Interactive Map, par Dimouch-Mod. Version dérivée non officielle de [LeonidaInteractiveMap 1.0.0](https://github.com/dimouch-design/Leonida-Map-Tracker/blob/main/docs/README-upstream.md) (MIT).\n\n> Build du jeu `1794606036` (Xbox Series 1.0.2.1) uniquement. VODKA avec **[VISE](https://github.com/letilav0/VISE) 1.2.0 (conseillé)**, ou ViceHook 0.10.0 / 0.3.3. Testé sur une seule machine. À utiliser à vos risques.\n\n## Nouveau dans la 1.50\n\n- **Des photos dans les fiches** : 36 marqueurs montrent maintenant l'endroit en image, surtout des cartes à collectionner et des lieux à scanner. Votre propre photo passe toujours avant. Avec le cer"
+      }
     }
   ]
 }

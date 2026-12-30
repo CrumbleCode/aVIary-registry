@@ -63,7 +63,8 @@
         },
         {
           "from": "WheelBridge-0.9.2-beta/WheelBridge/**",
-          "to": "{mods}/WheelBridge/"
+          "to": "{mods}/WheelBridge/",
+          "web": true
         }
       ],
       "keep_on_update": [
@@ -95,7 +96,8 @@
         },
         {
           "from": "WheelBridge-0.6.0-beta/WheelBridge/**",
-          "to": "{mods}/WheelBridge/"
+          "to": "{mods}/WheelBridge/",
+          "web": true
         }
       ],
       "keep_on_update": [
@@ -159,7 +161,8 @@
         },
         {
           "from": "WheelBridge-0.8.0-beta/WheelBridge/**",
-          "to": "{mods}/WheelBridge/"
+          "to": "{mods}/WheelBridge/",
+          "web": true
         }
       ],
       "keep_on_update": [
@@ -195,7 +198,8 @@
         },
         {
           "from": "WheelBridge-0.9.0-beta/WheelBridge/**",
-          "to": "{mods}/WheelBridge/"
+          "to": "{mods}/WheelBridge/",
+          "web": true
         }
       ],
       "keep_on_update": [
@@ -231,7 +235,8 @@
         },
         {
           "from": "WheelBridge-0.9.3-beta/WheelBridge/**",
-          "to": "{mods}/WheelBridge/"
+          "to": "{mods}/WheelBridge/",
+          "web": true
         }
       ],
       "keep_on_update": [
@@ -267,7 +272,8 @@
         },
         {
           "from": "WheelBridge-0.9.4.1-beta/WheelBridge/**",
-          "to": "{mods}/WheelBridge/"
+          "to": "{mods}/WheelBridge/",
+          "web": true
         }
       ],
       "keep_on_update": [
@@ -303,7 +309,8 @@
         },
         {
           "from": "WheelBridge-0.9.5-beta/WheelBridge/**",
-          "to": "{mods}/WheelBridge/"
+          "to": "{mods}/WheelBridge/",
+          "web": true
         }
       ],
       "keep_on_update": [
@@ -312,6 +319,40 @@
       "changelog": {
         "en": "🏁 **Wheel Bridge 0.9.5 beta is out: Nothing in between**\r\n\r\n🦶 **Rev-matched shifts:** get the revs right and skip the clutch\r\n🙌 **Driver sits still:** only your hands move, no more arm on the window\r\n🎯 **Simagic bases finally have a real centre** (thanks Sphainktaire!)\r\n🎮 **DualSense:** triggers, shift light, manual gears, gyro steering\r\n🎛️ **Profiles:** Easy drive, Drift ready, Racing ready or your own\r\n📟 **Build your own speedometer**, or use the new Minimal one\r\n\r\nSimagic owners: stand still and let go of the wheel for 3 seconds the first time.\r\nUpdating? Keep your own INI.\r\n\r\n⬇️ https://github.com/maruyamajin/wheel-bridge/releases/tag/0.9.5-beta"
       }
+    },
+    {
+      "version": "0.9.6-beta",
+      "released": "2026-12-30",
+      "asset": {
+        "url": "https://github.com/maruyamajin/wheel-bridge/releases/download/0.9.6-beta/WheelBridge-0.9.6-beta.zip",
+        "sha256": "eca5e1ca569f515a19123736d26ccf33acbad265e0ea933b281b8e2be1ea0af7",
+        "size": 6717068
+      },
+      "builds": {
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "WheelBridge-0.9.6-beta/WheelBridge.asi",
+          "to": "{mods}/"
+        },
+        {
+          "from": "WheelBridge-0.9.6-beta/WheelBridge.ini",
+          "to": "{mods}/"
+        },
+        {
+          "from": "WheelBridge-0.9.6-beta/WheelBridge.manifest.ini",
+          "to": "{mods}/"
+        },
+        {
+          "from": "WheelBridge-0.9.6-beta/WheelBridge/**",
+          "to": "{mods}/WheelBridge/",
+          "web": true
+        }
+      ],
+      "keep_on_update": [
+        "{mods}/WheelBridge.ini"
+      ]
     }
   ]
 }

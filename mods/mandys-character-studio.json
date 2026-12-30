@@ -175,6 +175,32 @@
       "changelog": {
         "en": "## Mandy's Character Studio v0.1.63\n\n### English\n\n- Each fixed model (Mandy, original Lucia, Vicki, Bailey) and all 30 custom slots now remember their own original-game clothing, hairstyle, make-up, nails, tattoos, and removable accessories.\n- Before switching models, the current appearance is saved for the model being left; after switching, only the target model's own remembered appearance is restored.\n- A first-time model starts from its native outfit instead of inheriting the previous model's appearance.\n- Player appearance recovery now covers the complete look and preserves unclassified original garments.\n- Overwriting or deleting a custom slot clears the previous occupant's original-look record.\n- Validation: 321 Rust tests passed; release build and package checks completed.\n\n### 简体中文\n\n- Mandy、原版露西亚、Vicki、Bailey 以及全部 30 个自定义槽位，现在会分别保存各自的原版衣服、发型、妆容、指甲、纹身和可拆卸饰品。\n- 切换模型前先保存离开角色的当前外观，切换后只恢复目标角色自己的原版外观记忆。\n- 首次使用的模型从自身原版服装开始，不再继承上一个模型的外观。\n- 读档时的玩家外观恢复覆盖完整造型，并保留未分类的原版服装。\n- 覆盖或删除自定义槽时，会清除上一个角色留下的原版外观记录。\n- 验证：321 项 Rust 测试通过，正式构建与安装包校验完成。\n\n### Download / 下载\n\n- Asset: `MandysCharacterStudio-v0.1.63.zip`\n- SHA-256: `22899fe974b3d2f62a82cd35a921ebac47d423466cf31ed896678e35157bbe20`\n- Install: extract the archive, close the game and VODKA, then run `install\\Install-Mandy.bat` and select the folder containing `vodka.exe`.\n- 安装：解压压缩包，完全关闭游戏和 VODKA，运行 `install\\Install-Mandy.bat`，选择包含 `vodka.exe` 的目录。"
       }
+    },
+    {
+      "version": "0.1.82",
+      "released": "2026-12-29",
+      "asset": {
+        "url": "https://github.com/ALter-114514/MandysCharacterStudio/releases/download/v0.1.82/MandysCharacterStudio-v0.1.82.zip",
+        "sha256": "40752f7af2d9b75e79a3905abbbb07759df0bd986c35b8438762b384618d8b3b",
+        "size": 20347309
+      },
+      "builds": {
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "bin/MandyLovePlusPlus/mandy-love.dll",
+          "to": "{mods}/"
+        },
+        {
+          "from": "scripts/*.luau",
+          "to": "{exe}/scripts/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "## English\n\n- Device-aware controller detection for Xbox, PlayStation and Nintendo Switch\n- Native controller button prompts and both-stick wheel navigation\n- Transparent pure radial wheel UI with pointer-following focus\n- Continuous outfit browsing, custom-slot workflow fixes and appearance compatibility updates\n\n## 中文\n\n- 自动识别 Xbox、PlayStation、Nintendo Switch 手柄并显示对应按键\n- 左右摇杆均可控制轮盘与列表\n- 透明纯轮盘界面，鼠标悬停即时高亮\n- 服装完整列表连续轮换、自定义槽与外观兼容修复\n\n**Download / 下载：** `MandysCharacterStudio-v0.1.82.zip`  \n**SHA-256：** `40752F7AF2D9B75E79A3905ABBBB07759DF0BD986C35B8438762B384618D8B3B`"
+      }
     }
   ]
 }

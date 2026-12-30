@@ -105,6 +105,28 @@
       "changelog": {
         "en": "The first release.\n\n1. Install [ViceHook](https://github.com/0x000NULL/vicehook/releases).\n2. Download `nocat.menu-0.1.zip` below and copy its `mods` folder over the one with `ViceHook.dll` in it.\n3. Take `Kerosene.asi` out if it's there, back up your saves, start the game and press **F4**.\n\nGame build 1.0.2.1. Story mode only. What's in it: [features](https://github.com/VisaHolder/nocat.menu#features).\n\nSHA-256 of the zip: `655ac75f691fc2dadbb3bcf5995e585372cf25ada1eeffe1ca3bc2258a1d187b`\n"
       }
+    },
+    {
+      "version": "0.5",
+      "released": "2026-12-30",
+      "asset": {
+        "url": "https://github.com/VisaHolder/nocat.menu/releases/download/v0.5/nocat.menu-0.5.zip",
+        "sha256": "bcca8f161fa327c2978c4e2ab1268a77bffa61cc91a445b5f11d41dd513a358f",
+        "size": 15015026
+      },
+      "builds": {
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "mods/**",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "\n**New on Fun**\n- Zombie City Survival: endless waves in the zombie city. You start with a pistol, earn points for hits and kills, and spend them at shops on the street. Normal, Hard and Nightmare, each with its own best run, from wave 1, 5 or 10. The menu's cheats are off during a run. Your guns, your settings and your place in the world come back after it.\n- Skybase: a lounge high over the bay. The game saves nothing until you leave.\n  - Gun shop: every gun, its versions, kits, parts and finishes, and bundles. Free.\n  - Clothes shop: all clothes that fit you, with masks and matching sets. Rest on a piece to try it on. Free.\n  - Locker: put guns and looks away and take them out again.\n  - A"
+      }
     }
   ]
 }

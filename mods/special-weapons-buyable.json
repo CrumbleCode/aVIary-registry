@@ -67,6 +67,93 @@
       "changelog": {
         "en": "Buy **ten special weapons** natively in GTA VI's own gun shops. New: Homing Launcher, Speargun, Molotov, Flash Grenade, two bats, Machete and Pool Cue.\n\n**Requires** GTA VI 1.0.2.1 (offline) and [VISE](https://github.com/letilav0/VISE). Tested with VISE 0.9.10 on Anachronic 1.0.3.\n\n## Changelog\n\n### 1.1.0\n\nEight more weapons, and melee weapons you can really keep.\n\n**New in the gun shop**\n\n- **Homing Launcher**, $22,000. It fires homing rockets only, $400 each\n- **Speargun**, $150, with spears for $3 each\n- **Molotov**, $75 each, and **Flash Grenade**, $30 each, on the page with the grenades\n- **Baseball Bat** $50, **Aluminum Bat** $25, **Machete** $50 and **Pool Cue** $50\n\n**Melee weapons**\n\n- Bats, machete and pool cue can be put away like a knife. The game itself drops them (`stowable`)\n- Carry several melee weapons at once and switch between them in the weapon wheel. The game itself allows one (`carry` in `[melee]`). This also applies to knives and the other melee weapons of the game\n- The weapon locker lets you equip and unequip melee weapons one by one. Before, choosing one put down all others\n\n**Also**\n\n- Speargun, Homing Launcher, Machete and Pool Cue are added to the weapon locker. The other new weapons are there already\n- Each new weapon has its own section in the settings and can be switched off. An old `.ini` still works, missing sections use the defaults\n- Homing rockets are sold one by one for $400 instead of five for $25, the game's placeholder price\n\n### Good to know\n\n- The shop may show the Homing Launcher with the name of the normal RPG. You can tell it by the price. Refill it at the launcher itself, homing rockets are not on the ammo page\n- The game treats the Speargun as diving gear and can take it away, for example when you get into a vehicle in the diving suit\n\nOlder versions: [CHANGELOG.md](https://github.com/Solilord/special-weapons-buyable/blob/main/CHANGELOG.md)\n\n## Install\n\nClose the game and copy both files from `plugins` in the ZIP into "
       }
+    },
+    {
+      "version": "1.3.0",
+      "released": "2026-12-29",
+      "asset": {
+        "url": "https://github.com/Solilord/special-weapons-buyable/releases/download/v1.3.0/Special-Weapons-Buyable-1.3.0.zip",
+        "sha256": "44620e416350116e895f5829697a645bcdb33f955256f909bd9430178c494cc4",
+        "size": 110671
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "plugins/special-weapons-buyable.asi",
+          "to": "{exe}/plugins/"
+        },
+        {
+          "from": "plugins/special-weapons-buyable.ini",
+          "to": "{exe}/plugins/"
+        }
+      ],
+      "keep_on_update": [
+        "{exe}/plugins/special-weapons-buyable.ini"
+      ],
+      "changelog": {
+        "en": "**New: non-lethal ammo** for GTA VI's pistols, assault rifle, shotgun and sniper rifle, sold natively in the gun shops next to 22 special weapons. You switch with the game's own function in the weapon wheel.\n\n**Requires** GTA VI 1.0.2.1 (offline) and [VISE](https://github.com/letilav0/VISE). Tested with VISE 0.9.10 on Anachronic 1.0.3. A user confirmed an earlier version with VISE 1.2.1 on Tequila 0.8.2.\n\n## Changelog\n\n### 1.3.0\n\n**Non-lethal ammo.** Take enemies down without killing them, with ammo from the gun shop and the game's own switch in the weapon wheel.\n\n**New in the gun shop: four kinds of non-lethal ammo**\n\n| Ammo | Works only in | Price | You can carry |\n|---|---|---|---|\n| **Ru"
+      }
+    },
+    {
+      "version": "1.0.2",
+      "released": "2026-12-28",
+      "asset": {
+        "url": "https://github.com/Solilord/special-weapons-buyable/releases/download/v1.0.2/Special-Weapons-Buyable-1.0.2.zip",
+        "sha256": "4e0d2229dfa78c5a8845e44b74ca61228d1817376b4dac6a072dba3868cae85a",
+        "size": 95213
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "plugins/special-weapons-buyable.asi",
+          "to": "{exe}/plugins/"
+        },
+        {
+          "from": "plugins/special-weapons-buyable.ini",
+          "to": "{exe}/plugins/"
+        }
+      ],
+      "keep_on_update": [
+        "{exe}/plugins/special-weapons-buyable.ini"
+      ],
+      "changelog": {
+        "en": "Buy the **Coil Shocker** and the **Flare Gun**, with ammo, natively in GTA VI's own gun shops. Successor of [Coil Shocker Shop](https://github.com/Solilord/coil-shocker-shop).\n\n**Requires** GTA VI 1.0.2.1 (offline) and [VISE](https://github.com/letilav0/VISE). Tested with VISE 0.9.10 on Anachronic 1.0.3.\n\n## Changelog\n\n**1.0.2**\n- New: if an old plugin (`coil-shocker.asi` or `flare-gun.asi`) is still in the `plugins` folder, a notice in the game shows the full path of the file to delete. It shows for about a minute. Before, only `vise.log` said why this mod was switched off\n\n**1.0.1**\n- The Flare Gun now also appears in the weapon locker\n- Fixed: after a full restart of the game, ammo was cu"
+      }
+    },
+    {
+      "version": "1.0.1",
+      "released": "2026-12-28",
+      "asset": {
+        "url": "https://github.com/Solilord/special-weapons-buyable/releases/download/v1.0.1/Special-Weapons-Buyable-1.0.1.zip",
+        "sha256": "d62e293676fc2db20db5c7ba655d12df8a7b647da25c1d595d5e722bfa4735b7",
+        "size": 93220
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "plugins/special-weapons-buyable.asi",
+          "to": "{exe}/plugins/"
+        },
+        {
+          "from": "plugins/special-weapons-buyable.ini",
+          "to": "{exe}/plugins/"
+        }
+      ],
+      "keep_on_update": [
+        "{exe}/plugins/special-weapons-buyable.ini"
+      ],
+      "changelog": {
+        "en": "Buy the **Coil Shocker** and the **Flare Gun**, with ammo, natively in GTA VI's own gun shops. Successor of [Coil Shocker Shop](https://github.com/Solilord/coil-shocker-shop).\n\n**Requires** GTA VI 1.0.2.1 (offline) and [VISE](https://github.com/letilav0/VISE). Tested with VISE 0.9.10 on Anachronic 1.0.3.\n\n## Changelog\n\n**1.0.1**\n- The Flare Gun now also appears in the weapon locker\n- Fixed: after a full restart of the game, ammo was cut down to the game's own limits (12 and 6 rounds). Ammo that was already lost does not come back: load an older save or buy it again\n\n**1.0.0** (never released publicly)\n- New: Flare Gun ($375) with ammo in the gun shop\n- Coil Shocker and Flare Gun in one plugi"
+      }
     }
   ]
 }

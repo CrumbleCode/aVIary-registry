@@ -63,6 +63,69 @@
       "changelog": {
         "en": "ES18 Update"
       }
+    },
+    {
+      "version": "1.1.1",
+      "released": "2026-12-30",
+      "asset": {
+        "url": "https://github.com/THELASTWIBUPLAY/Burst-Full-Auto/releases/download/1.1.1/BurstFullAuto.zip",
+        "sha256": "e618031ce43cc5fc85f3a8678a3e957d4c9b7db496b177dbbfe23fe451b0bf87",
+        "size": 104131
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "BurstFullAuto.asi",
+          "to": "{mods}/"
+        },
+        {
+          "from": "BurstFullAuto.ini",
+          "to": "{mods}/"
+        },
+        {
+          "from": "BurstFullAuto.manifest.ini",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [
+        "{mods}/BurstFullAuto.ini"
+      ],
+      "changelog": {
+        "en": "## What's New in v1.1.1\r\n\r\n### Per-Weapon Full-Auto ROF Presets for Girardi ES18\r\nYou can now customize the **Full-Auto** fire rate of the **Girardi ES18** independently via **ViceMenu** (`Burst Full-Auto Mod -> ES18 Full-Auto ROF`) or `BurstFullAuto.ini`, without modifying any `.rpf` files.\r\n\r\n- **Available ES18 Full-Auto ROF Presets:**\r\n  - `Stock ROF` *(native Full-Auto pistol cadence — 1200 RPM)*\r\n  - `375 RPM` *(`0.1600s`)*\r\n  - `450 RPM` *(`0.1333s`)*\r\n  - `600 RPM` *(`0.1000s`)*\r\n  - `750 RPM` *(`0.0800s`)*\r\n  - `900 RPM` *(`0.0667s`)*\r\n  - `1000 RPM` *(`0.0600s`)*\r\n  - `1200 RPM` *(`0.0500s`)*\r\n- **New `BurstFullAuto.ini` Options:**\r\n  - `Es18RpmPreset=0` (`0 = Stock`, `1 = 375 RPM`,"
+      }
+    },
+    {
+      "version": "1.0.0",
+      "released": "2026-12-27",
+      "asset": {
+        "url": "https://github.com/THELASTWIBUPLAY/Burst-Full-Auto/releases/download/1.0.0/BurstFullAuto.zip",
+        "sha256": "d63d5944d3575eae4e0767a924771ef1e3a04ec632a20fdbdf31bb9cf9e71b5f",
+        "size": 97742
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "BurstFullAuto.asi",
+          "to": "{mods}/"
+        },
+        {
+          "from": "BurstFullAuto.ini",
+          "to": "{mods}/"
+        },
+        {
+          "from": "BurstFullAuto.manifest.ini",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [
+        "{mods}/BurstFullAuto.ini"
+      ]
     }
   ]
 }

@@ -156,6 +156,31 @@
       "changelog": {
         "en": "## Fixed\n- **The game could freeze while it starts** when DriveHUD runs beside ViceHook, or another mod that hooks into the game the same way. The picture stood still and the game closed after about a minute. It happened now and then, and starting again helped. If you use ViceHook, please update.\n\nTested with vodka v0.9.0 and larp-more-better v0.8.1, with all the mods on the README's list running.\n\n## Install or update\nDownload `evail-drivehud-v2.1.1.zip`, unzip it and run `install.cmd`. Your settings are kept.\n"
       }
+    },
+    {
+      "version": "3.0.0",
+      "released": "2026-12-30",
+      "asset": {
+        "url": "https://github.com/evaildev/DriveHUD/releases/download/v3.0.0/evail-drivehud-v3.0.0.zip",
+        "sha256": "6e8af0559f9d1dddb80348035aa8217530c5cd3cdbc6de7bb299ec71fdad6a08",
+        "size": 814217
+      },
+      "builds": {
+        "larp-more-better": "untested",
+        "larp-more-better-native": "untested",
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "evail-drivehud-v3.0.0/files/drivehud.dll",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "## New\n- **Put the speedometer where you like.** Look > Move in the F3 menu, then the arrow keys, the D-pad or the left stick. Enter (A) keeps the place. It can't end up outside the picture.\n- **More ports.** Tested in larp-more-better, Vodka Continued (its native renderer too), Suspect, clancy-larp and Victory Bogdy. DriveHUD finds out by itself which port it runs in, and `install.cmd` finds a lot more of them.\n- **Electric cars** have OFF, P, D and R, a battery, and power in percent instead of gears and revs.\n- **Petrol and engine in every style but Minimal**, and nitrous in Windshield too.\n- **Lamps for an open door and a flat tyre.** All the lamps follow the car itself now, also when the"
+      }
     }
   ]
 }

@@ -68,6 +68,39 @@
       "changelog": {
         "en": "## Changes in 1.0.1\n\nFixes a startup path that could trigger Windows error 1114 when the loader opened AutoStash before ViceHook. Trunk packing now finds your INI and translations next to the installed ASI.\n\nThe ASI now declares its ViceHook dependency so loaders can identify it before startup.\n\n## Installation\n\nGTA VI Story Mode 1.0.2.1 (build 1794606036) on Windows x64. Use the ZIP for a full install. Close the game and keep a backup of your INI. Make a separate manual save before playing.\n\n- **VISE with its ViceHook bridge** — put the mod in `plugins` beside the runner. LarpMoreBetter usually uses `bin\\plugins`. Use this layout for VODKA Continued with VISE.\n- **Standalone ViceHook** — use the active `mods` folder containing `ViceHook.dll`.\n\nInstall only one copy. Keep the ASI and INI together. Merge the Localization folder. Restart the game after updating.\n\n[Full guide](https://github.com/banane-dev/GTA6-AutoStash-Trunk-Loot/blob/v1.0.1/README.md) · [Deutsch](https://github.com/banane-dev/GTA6-AutoStash-Trunk-Loot/blob/v1.0.1/docs/Deutsch.md) · [Français](https://github.com/banane-dev/GTA6-AutoStash-Trunk-Loot/blob/v1.0.1/docs/Francais.md)\n"
       }
+    },
+    {
+      "version": "1.0",
+      "released": "2026-12-28",
+      "asset": {
+        "url": "https://github.com/banane-dev/GTA6-AutoStash-Trunk-Loot/releases/download/v1.0/AutoStash-1.0-VODKA.zip",
+        "sha256": "36c4e46eb983725a18d5e4e80fa7aee6bf67731c32079b16efa33c37ec65ee36",
+        "size": 136003
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "AutoStash.asi",
+          "to": "{mods}/"
+        },
+        {
+          "from": "AutoStash.ini",
+          "to": "{mods}/"
+        },
+        {
+          "from": "Localization/AutoStash/**",
+          "to": "{mods}/Localization/AutoStash/"
+        }
+      ],
+      "keep_on_update": [
+        "{mods}/AutoStash.ini"
+      ],
+      "changelog": {
+        "en": "![One trunk bag with $1,160 in jewelry and $2,000 in marked bills](https://raw.githubusercontent.com/banane-dev/GTA6-AutoStash-Trunk-Loot/v1.0/assets/AutoStash-Cover.jpg)\n\n[**Download v1.0 (ZIP)**](https://github.com/banane-dev/GTA6-AutoStash-Trunk-Loot/releases/download/v1.0/AutoStash-1.0-VODKA.zip) · [ASI only](https://github.com/banane-dev/GTA6-AutoStash-Trunk-Loot/releases/download/v1.0/AutoStash.asi) · [SHA-256](https://github.com/banane-dev/GTA6-AutoStash-Trunk-Loot/releases/download/v1.0/SHA256SUMS.txt)\n\n**Fewer bags. Same loot.** AutoStash packs marked bills and other compatible goods into fewer stash bags in GTA 6 Story Mode. Put two partly filled bags in the same trunk and give it "
+      }
     }
   ]
 }

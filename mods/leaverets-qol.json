@@ -65,6 +65,142 @@
       "changelog": {
         "en": "## What's Fixed\n\n- **Downward-stacking top-left notifications**: Newest notifications now appear at the top-left anchor and push older notifications downward (up to 4 visible simultaneously, deduplicated with `(xN)` counters).\n- **Active foreground frame timer**: Toast lifetimes now advance only via active rendered foreground frame delta (clamped per frame) instead of wall-clock time, so loading hitches, deferred overlay startup, and Alt-Tab no longer cut notifications short.\n- **Startup & update checker timing**: The startup loaded / update-available notification now waits until the screen has faded in, the game is in the foreground, and VISE's overlay init delay has passed, keeping update notifications visible for at least 7 seconds.\n\n## Install / Upgrade\n\nExtract `LeaveretsQoL.asi` and the `LeaveretsQoL\\` folder into your VISE `plugins\\` folder (or replace `LeaveretsQoL.asi` alone to keep all existing configs)."
       }
+    },
+    {
+      "version": "2.8.0",
+      "released": "2026-12-29",
+      "asset": {
+        "url": "https://github.com/leaveret/leaverets-qol/releases/download/v2.8.0/LeaveretsQoL-v2.8.0.zip",
+        "sha256": "2bf82daa41580a1d112000c73509ca77b0b2d571d83249a59f26fc39d0a984d2",
+        "size": 398759
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "LeaveretsQoL.asi",
+          "to": "{exe}/plugins/"
+        },
+        {
+          "from": "LeaveretsQoL/**",
+          "to": "{exe}/plugins/LeaveretsQoL/"
+        }
+      ],
+      "keep_on_update": [
+        "{exe}/plugins/LeaveretsQoL/LeaveretsQoL.json",
+        "{exe}/plugins/LeaveretsQoL/background_eco/config.json",
+        "{exe}/plugins/LeaveretsQoL/custom_markers/config.json",
+        "{exe}/plugins/LeaveretsQoL/permanent_hud_elements/config.json",
+        "{exe}/plugins/LeaveretsQoL/responsive_minimap/config.json",
+        "{exe}/plugins/LeaveretsQoL/unlimited_map_zoom/config.json"
+      ],
+      "changelog": {
+        "en": "## What's New\n\n### Reduce UI Blur (`reduce_ui_blur`)\n- **Configurable wheel & switch blur (`blur_strength`, default `0.35`):** Tones down the heavy fullscreen scene blur during the Weapon Wheel, Radio Wheel, Character Switch, and HUD wheels while keeping slow-motion, vignette/desaturation, fade curves, Pause Menu blur, and gameplay effects (damage, drugs, nitrous, underwater) completely untouched.\n- **Optional UI panel backdrop blur (`ui_backdrop_blur_strength`, default `1.0`):** Independently scales the frosted-glass blur rendered behind UI panels (`0.0` to `1.0`).\n- **Live hot-reload & zero-touch when disabled:** Both multipliers and the main `reduce_ui_blur` toggle update live ~1.5 s afte"
+      }
+    },
+    {
+      "version": "2.6.0",
+      "released": "2026-12-28",
+      "asset": {
+        "url": "https://github.com/leaveret/leaverets-qol/releases/download/v2.6.0/LeaveretsQoL-v2.6.0.zip",
+        "sha256": "42d0a725344904db66398733db09b6a99a784343faf300ccd6616b3cf5e03808",
+        "size": 383416
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "LeaveretsQoL.asi",
+          "to": "{exe}/plugins/"
+        },
+        {
+          "from": "LeaveretsQoL/**",
+          "to": "{exe}/plugins/LeaveretsQoL/"
+        }
+      ],
+      "keep_on_update": [
+        "{exe}/plugins/LeaveretsQoL/LeaveretsQoL.json",
+        "{exe}/plugins/LeaveretsQoL/background_eco/config.json",
+        "{exe}/plugins/LeaveretsQoL/custom_markers/config.json",
+        "{exe}/plugins/LeaveretsQoL/permanent_hud_elements/config.json",
+        "{exe}/plugins/LeaveretsQoL/responsive_minimap/config.json",
+        "{exe}/plugins/LeaveretsQoL/unlimited_map_zoom/config.json"
+      ],
+      "changelog": {
+        "en": "## What's New\n\n- **Permanent HUD Elements (`permanent_hud_elements`)**: Keep any chosen native GTA VI HUD elements permanently visible during gameplay without drawing any custom overlay.\n  - Defaults to `[\"minimap_clock\"]` in `LeaveretsQoL\\permanent_hud_elements\\config.json` (live hot-reload), keeping only the native minimap clock visible whenever the minimap is shown while leaving health, stamina, cash, Dynamic Minimap, and `Z` tap/hold completely untouched.\n  - Includes a full reference table in `LeaveretsQoL\\permanent_hud_elements\\elements.txt` covering 17 verified elements by key name or numeric ID (`minimap_clock` `116`, `corner_clock` `76` for a standalone bottom-right clock even when "
+      }
+    },
+    {
+      "version": "2.5.0",
+      "released": "2026-12-28",
+      "asset": {
+        "url": "https://github.com/leaveret/leaverets-qol/releases/download/v2.5.0/LeaveretsQoL-v2.5.0.zip",
+        "sha256": "4c9dc43c50acee0d2d9a57972376ce5fc701a97a2fcc8bdf7a9d1306b92846e9",
+        "size": 371862
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "LeaveretsQoL.asi",
+          "to": "{exe}/plugins/"
+        },
+        {
+          "from": "LeaveretsQoL/**",
+          "to": "{exe}/plugins/LeaveretsQoL/"
+        }
+      ],
+      "keep_on_update": [
+        "{exe}/plugins/LeaveretsQoL/LeaveretsQoL.json",
+        "{exe}/plugins/LeaveretsQoL/background_eco/config.json",
+        "{exe}/plugins/LeaveretsQoL/custom_markers/config.json",
+        "{exe}/plugins/LeaveretsQoL/permanent_hud_elements/config.json",
+        "{exe}/plugins/LeaveretsQoL/responsive_minimap/config.json",
+        "{exe}/plugins/LeaveretsQoL/unlimited_map_zoom/config.json"
+      ],
+      "changelog": {
+        "en": "## What's New\n\n- **Responsive Minimap Rotation (`responsive_minimap`)**: Tightens GTA VI's damped minimap heading spring so minimap rotation keeps up smoothly with camera turns on foot and in vehicles.\n  - Configurable `responsiveness` from `0.0` (stock smooth) to `1.0` (instant zero-lag 1:1 lock) in `LeaveretsQoL\\responsive_minimap\\config.json` (default `0.75`, live hot-reload).\n  - Patches only the minimap-exclusive heading spring call site, keeping North-Up mode, script-locked minimap angles, look-behind behavior, and character movement steering untouched.\n  - Startup-disabled (`false` in `LeaveretsQoL.json`) installs zero hooks and zero patches.\n  - See [docs/responsive-minimap.md](docs/"
+      }
+    },
+    {
+      "version": "2.4.0",
+      "released": "2026-12-28",
+      "asset": {
+        "url": "https://github.com/leaveret/leaverets-qol/releases/download/v2.4.0/LeaveretsQoL-v2.4.0.zip",
+        "sha256": "c9f65400573b31bfe49291416da2ec07ee00a2b95fece53168554a591246b34d",
+        "size": 354370
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "LeaveretsQoL.asi",
+          "to": "{exe}/plugins/"
+        },
+        {
+          "from": "LeaveretsQoL/**",
+          "to": "{exe}/plugins/LeaveretsQoL/"
+        }
+      ],
+      "keep_on_update": [
+        "{exe}/plugins/LeaveretsQoL/LeaveretsQoL.json",
+        "{exe}/plugins/LeaveretsQoL/background_eco/config.json",
+        "{exe}/plugins/LeaveretsQoL/custom_markers/config.json",
+        "{exe}/plugins/LeaveretsQoL/permanent_hud_elements/config.json",
+        "{exe}/plugins/LeaveretsQoL/responsive_minimap/config.json",
+        "{exe}/plugins/LeaveretsQoL/unlimited_map_zoom/config.json"
+      ],
+      "changelog": {
+        "en": "## What's New\n- **Top-Left Notifications**: Notifications now render in a sleek top-left overlay card so they no longer overlap the minimap HUD or Kerosene notifications (falls back to `showNotification` if 2D overlay drawing is unavailable).\n- **Clean Startup Notice & GitHub Update Checker**: Startup toast now shows a clean `leaveret's QoL loaded` message and appends `Update available (vX.Y.Z)` when a newer GitHub Release exists. Controlled via `general.check_for_updates` in `LeaveretsQoL.json` (zero network calls or `winhttp.dll` load when disabled).\n- **Commented, Auto-Backfilling Configs**: All config files now include concise `//` comments explaining each option, and existing user confi"
+      }
     }
   ]
 }

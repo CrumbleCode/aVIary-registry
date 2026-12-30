@@ -92,6 +92,26 @@
       "changelog": {
         "en": "Wheel detection and partner protection work again after the LarpMoreBetter update."
       }
+    },
+    {
+      "version": "1.2.2",
+      "released": "2026-12-29",
+      "asset": {
+        "url": "https://github.com/Matheuszita/Individual-Accessories/releases/download/v1.2.2/Individual-Accessories-v1.2.2-EN.zip",
+        "sha256": "15b4eec94a06f54754e21d4edb2f8f49a74e8b2fa8cc18d5c3b62007157a6f1f",
+        "size": 104696
+      },
+      "builds": {},
+      "install": [
+        {
+          "from": "RodaHUD.asi",
+          "to": "{exe}/plugins/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "## English\r\n### Fixed in v1.2.2 — Darner with VISE 1.2.0\r\n\r\n- **What players saw.** After restarting from the F1 menu, the hat and glasses submenu could disappear. VISE still loaded RodaHUD.asi, but the mod could no longer identify the highlighted card or prevent the game from copying an accessory to the other character.\r\n- **Why it happened.** With the same Darner build, VISE reported the original game image on startup and the native Darner image after the restart. The two sizes differ. v1.2.1 rejected the second one and logged `RodaGuard unsupported target`.\r\n- **What changed.** v1.2.2 recognizes both images when reading wheel focus and checking outfits. The four function checks still run "
+      }
     }
   ]
 }

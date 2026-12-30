@@ -53,6 +53,75 @@
       "changelog": {
         "en": "CHANGELOG\r\n2.0.0\r\n- New: works in bars and on the beach too. Wherever the game shows RT to dance,\r\n  you can now ask people to dance with you.\r\n- New: Kerosene is no longer needed. The mod works with only VISE. If you have\r\n  Kerosene, it is still used for the settings.\r\n- At a bar or on the beach, people go back to what they were doing after the\r\n  dance. In a club they keep dancing, as before.\r\n- DANCE shows from further away, as soon as you hold LT on someone.\r\n- DANCE no longer stays on the screen when you pause the game.\r\n- More people at work are left alone: bouncers, DJs, waiters and shop staff.\r\n1.1.1\r\n- Works with VISE, with new install steps for it.\r\n- Fixed with VISE in Tequila: they didn't dance close with you.\r\n- They start dancing sooner when you only hold RT.\r\n1.1.0\r\n- New: a second style for the close dance, the one from Nine1Nine and The\r\n  Vault. Switch between the two while you dance, in any of the three clubs.\r\n- New: a pink dot on the map and above your partner, so you don't lose them in\r\n  a full club. It goes away when the dance is over.\r\n- Fixed: bartenders showed DANCE, and you couldn't order drinks or tip. They\r\n  are left alone now.\r\n1.0.0\r\n- First release.\r\n\r\nUpdating: close the game and replace the old DanceWithMe.asi with the new one.\r\nYour keys in Kerosene stay as they were.\r\n\r\n\r\nWHAT YOU NEED\r\n- GTA VI build 1.0.2.1. In any other version the mod switches itself off\r\n  and does nothing, until there is an update of the mod.\r\n- VISE        https://github.com/letilav0/VISE\r\n              1.1.0 or newer. The newest is best.\r\n- Optional: Kerosene, for changing the keys in its menu. It comes with VISE.\r\n\r\nTested with VISE 1.2.0 on Tequila 0.8.1 (classic), with Kerosene 0.15.0 and\r\nwithout it, with Xbox and PS5 controllers and with keyboard and mouse.\r\nOther setups may work but were not tried.\r\n\r\n\r\nINSTALL\r\n1. Close the game. Back up your save.\r\n2. Get VISE from https://github.com/letilav0/VISE and install it in the\r\n   folder of your launche"
       }
+    },
+    {
+      "version": "1.1.1",
+      "released": "2026-12-27",
+      "asset": {
+        "url": "https://github.com/NxtGenOutlaw/Dance-With-Me/releases/download/v1.1.1/DanceWithMe-1.1.1.zip",
+        "sha256": "76e3bd1001e543f6931acdbf47bbce2dc28e39e9a46bfa4c3466c947d3f49f8c",
+        "size": 112167
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "DanceWithMe-1.1.1/DanceWithMe.asi",
+          "to": "{exe}/plugins/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "CHANGELOG\r\n1.1.1\r\n- Works with VISE, with new install steps for it.\r\n- Fixed with VISE in Tequila: they didn't dance close with you.\r\n- They start dancing sooner when you only hold RT.\r\n1.1.0\r\n- New: a second style for the close dance, the one from Nine1Nine and The\r\n  Vault. Switch between the two while you dance, in any of the three clubs.\r\n- New: a pink dot on the map and above your partner, so you don't lose them in\r\n  a full club. It goes away when the dance is over.\r\n- Fixed: bartenders showed DANCE, and you couldn't order drinks or tip. They\r\n  are left alone now.\r\n1.0.0\r\n- First release.\r\n\r\nUpdating: close the game and replace the old DanceWithMe.asi with the new one.\r\n\r\n\r\nWHAT YOU N"
+      }
+    },
+    {
+      "version": "1.1.0",
+      "released": "2026-12-27",
+      "asset": {
+        "url": "https://github.com/NxtGenOutlaw/Dance-With-Me/releases/download/v1.1.0/DanceWithMe-1.1.0.zip",
+        "sha256": "39a92c296ab7a98ac17066c6766f07281c47c5cba49855e520af119fd9fec206",
+        "size": 115425
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "DanceWithMe-1.1.0/DanceWithMe.asi",
+          "to": "{exe}/plugins/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "CHANGELOG\r\n1.1.0\r\n- New: a second style for the close dance, the one from Nine1Nine and The\r\n  Vault. Switch between the two while you dance, in any of the three clubs.\r\n- New: a pink dot on the map and above your partner, so you don't lose them in\r\n  a full club. It goes away when the dance is over.\r\n- Fixed: bartenders showed DANCE, and you couldn't order drinks or tip. They\r\n  are left alone now.\r\n1.0.0\r\n- First release.\r\n\r\nUpdating: close the game and replace the old DanceWithMe.asi with the new one.\r\n\r\n\r\nWHAT YOU NEED\r\n- GTA VI build 1.0.2.1. In any other version the mod switches itself off\r\n  and does nothing, until there is an update of the mod.\r\n- ViceHook    https://github.com/0x000"
+      }
+    },
+    {
+      "version": "1.0.0",
+      "released": "2026-12-27",
+      "asset": {
+        "url": "https://github.com/NxtGenOutlaw/Dance-With-Me/releases/download/v1.0.0/DanceWithMe-1.0.0.zip",
+        "sha256": "3a3299dc685dc0ab1077c4579547e13c5b8a6f8db76933107debf2c063422081",
+        "size": 368864
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "DanceWithMe-1.0.0/DanceWithMe.asi",
+          "to": "{exe}/plugins/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "DANCE WITH ME 1.0.0\r\nby nxtgenoutlaw\r\n\r\nA mod for GTA VI on PC. Story mode only.\r\n\r\nAsk people in a club to dance. If they say yes, they follow you, dance with\r\nyou, and dance close with you the way Jason and Lucia do.\r\n\r\n\r\nWHAT YOU NEED\r\n- GTA VI build 1.0.2.1. In any other version the mod switches itself off\r\n  and does nothing, until there is an update of the mod.\r\n- ViceHook    https://github.com/0x000NULL/vicehook  (0.19 or newer)\r\n              or BBC Mods, which has its own\r\n- Kerosene    https://github.com/ACDevkit/Kerosene  (0.13.5 or newer)\r\n              The mod doesn't work without it.\r\n\r\nMade and tested with VODKA 0.9.2, BBC Mods and Kerosene 0.14.5, with an Xbox\r\ncontroller by "
+      }
     }
   ]
 }

@@ -159,6 +159,30 @@
       "changelog": {
         "en": "The buttons have moved next to the game's own, you can choose which part of your route shows, and there is a first support for Linux.\n\n![The replay, with the buttons at the bottom right](https://raw.githubusercontent.com/JGtm/Retrace/main/docs/replay.gif)\n\n- **Buttons at the bottom right**, above the game's own on the map, in the same look.\n- **Hold Y (Triangle)** to show the route, play it, and hide it at the end. A short press of Y goes to the game again: some missions use it to take your partner along. During the replay, a short press still pauses, holding Y speeds up and holding X (Square) slows down. On the keyboard, it is T and G.\n- **Part of the route shown:** everything (as before), "
       }
+    },
+    {
+      "version": "0.17.1",
+      "released": "2026-12-29",
+      "asset": {
+        "url": "https://github.com/JGtm/Retrace/releases/download/v0.17.1/Retrace-0.17.1.zip",
+        "sha256": "661cf97d9ca04042bdbe33fe4cf4bcbb900628ff71ceac6a87bac3b709cc99d6",
+        "size": 533569
+      },
+      "builds": {},
+      "install": [
+        {
+          "from": "mods/Retrace.asi",
+          "to": "{mods}/"
+        },
+        {
+          "from": "plugins/RetraceMap.asi",
+          "to": "{exe}/plugins/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "The route no longer covers the game's own panels on the map, and routes that no save needs any more are put away by themselves.\n\n**On the map**\n- The line stops under the bar at the top, and beside the icons on the left. Move the map, and it shows again.\n- During the replay, when the figure is under one of them, a dot at the edge says where it is.\n- The words of the game's buttons, at the bottom right, have no background: the line can still pass over them.\n\n**Routes without a save** (new since 0.16.0)\n- **A story whose saves are all gone,** erased or written over: its route goes to a `Retrace-set-aside` folder, next to the other routes.\n- **Put one of its saves back,** and the route comes ba"
+      }
     }
   ]
 }

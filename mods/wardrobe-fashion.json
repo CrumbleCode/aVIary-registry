@@ -133,6 +133,31 @@
       "changelog": {
         "en": "Wardrobe Fashion is called **Leonida Fashion** now. Close the game, unzip the download and put `LeonidaFashion.asi` into `vodka\\mods` (or VISE's `plugins` folder), then press **F3**. Delete the old `WardrobeFashion.asi`; your looks and settings come along by themselves. Or double-click `Install Leonida Fashion.bat`, which does all of that for VODKA.\n\n**New**\n\n- **One store.** What only NPCs wear is on the same pages as the clothes Jason and Lucia can buy.\n- **My outfits.** Save all you have on, hair and tattoos too, and put it on again with one press. **Recently worn** has what you took off.\n- **Hair, beards and chains stay on.** When the game drops one, the mod puts it back.\n- **Body shape."
       }
+    },
+    {
+      "version": "0.9.0",
+      "released": "2026-12-30",
+      "asset": {
+        "url": "https://github.com/morechaoskev/leonida-fashion/releases/download/v0.9.0/leonida-fashion-0.9.0.zip",
+        "sha256": "0f0bc1677034661769bc42055284f8e24fbcfc0a2f72f8453b2425573ce3842f",
+        "size": 5141844
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "LeonidaFashion.asi",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [
+        "{mods}/LeonidaFashion.toml"
+      ],
+      "changelog": {
+        "en": "**Download `leonida-fashion-0.9.0.zip`, choose Extract All, and start `Install.bat`.** It finds your launcher, puts the mod into the right folder and tells you when the game runs it. Then press **F3**.\n\n### New since 0.6.1\n\n- **Anyone's look on Jason or Lucia.** Take somebody's face, body or whole look and stay Jason or Lucia. Your clothes stay on when you switch.\n- **See your grills.** Your character shows their teeth while you choose.\n- **A new menu look, with sounds.**\n- **Put clothes in the game's own wardrobe,** and give your saved outfits names.\n- **Easier to install.** `Install.bat` finds the launcher, `Check.bat` says what is wrong if the menu doesn't open, `Update.bat` gets the newe"
+      }
     }
   ]
 }

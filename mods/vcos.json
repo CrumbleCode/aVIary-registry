@@ -168,6 +168,38 @@
       "changelog": {
         "en": "Natural RC Drive (real top speeds, speed-damped high-speed steering, coasting/reverse turning), vehicle surf crash ragdoll ejection, ZeroDay Contract Target red banner & Blue/Red AOE ring, custom SFX, and simplified README."
       }
+    },
+    {
+      "version": "1.1.0",
+      "released": "2026-12-30",
+      "asset": {
+        "url": "https://github.com/lethaltoast/vcOS/releases/download/v1.1.0/vcOS-v1.1.0.zip",
+        "sha256": "4ff94d851a06b23c8cd9a7681fcf92a58ecd169d996184603b5ab10949ef9d7d",
+        "size": 1315504
+      },
+      "builds": {},
+      "install": [
+        {
+          "from": "payload/plugins/vcos-overlay.asi",
+          "to": "{exe}/plugins/"
+        },
+        {
+          "from": "payload/scripts/vcos.luau",
+          "to": "{exe}/scripts/"
+        },
+        {
+          "from": "payload/scripts/vcos_data/**",
+          "to": "{exe}/mods/vcOS/data/"
+        },
+        {
+          "from": "payload/scripts/vcos_sfx/**",
+          "to": "{exe}/mods/vcOS/sfx/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "Requires VISE v1.2.0+ (ABI 1.11).\n\n### What's New\n- Screen-center cursor targeting + smart vehicle magnetism\n- Zero-lag native RC Drive with temporary NPC driver hijack/resume, surf detach fix, and free D-Pad Down minimap access\n- Purple scaled Vehicle Link diamonds & jagged pelvis signal tether\n- 0-damage Shock Phone & Panic gunshot physics\n- Native Pause -> VISE PLUGINS -> vcOS Profiler page + City Blackout & Vehicle Durability hacks\n- Multi-runner installer/uninstaller supporting LMB bin/, Vodka, VIctory-Bogdy, and PengVIn"
+      }
     }
   ]
 }

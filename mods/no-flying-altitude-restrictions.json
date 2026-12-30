@@ -55,6 +55,29 @@
       "changelog": {
         "en": "![A fighter jet breaks through a red altitude line above a coastal city](https://raw.githubusercontent.com/inerthel-agi/no-flying-altitude-restrictions/be41db258f7987777c8aa21ea8315ba534121579/banner.png)\n\nPlanes and helicopters climb to 5000 m instead of 875 m in GTA VI story mode, Xbox build 1.0.2.1. The plugin works with any launcher that loads [VISE](https://github.com/letilav0/VISE), with plugin interface 1.6 or later.\n\n**Install.** Close the game, copy `no-flying-altitude-restrictions.asi` into VISE's `plugins` folder, and start the game again. See the [installation guide](https://github.com/inerthel-agi/no-flying-altitude-restrictions/blob/main/INSTALL.md) for step-by-step instructions and troubleshooting. The [README](https://github.com/inerthel-agi/no-flying-altitude-restrictions/blob/v1.0.5/README.md) has the settings and the limits, and the [changelog](https://github.com/inerthel-agi/no-flying-altitude-restrictions/blob/v1.0.5/CHANGELOG.md) has the details.\n\nThe file is not signed, so Windows or an antivirus may ask about it. Its SHA-256:\n\n`60e021eef49631a744a52151ce852207c29f6a05e2ecb3c71e6097db5b6dcfd0`\n\nMIT license. The plugin is built with `vise.h` from VISE, also under the MIT license.\n"
       }
+    },
+    {
+      "version": "1.0.6",
+      "released": "2026-12-30",
+      "asset": {
+        "url": "https://github.com/inerthel-agi/no-flying-altitude-restrictions/releases/download/v1.0.6/no-flying-altitude-restrictions.asi",
+        "sha256": "35dcdc920cc46d777d58dffbfec9576ddc9a1db78d0bf9d95e90ad1cf1577459",
+        "size": 181760
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "no-flying-altitude-restrictions.asi",
+          "to": "{exe}/plugins/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "![A fighter jet breaks through a red altitude line above a coastal city](https://raw.githubusercontent.com/inerthel-agi/no-flying-altitude-restrictions/be41db258f7987777c8aa21ea8315ba534121579/banner.png)\n\nPlanes and helicopters climb to 5000 m instead of 875 m in GTA VI story mode, Xbox build 1.0.2.1. The plugin works with any launcher that loads [VISE](https://github.com/letilav0/VISE), with plugin interface 1.6 or later.\n\n**New in 1.0.6.** The plugin also works with launchers that start a copy of the game with sections added at its end. It used to stay off there.\n\n**Install.** Close the game, copy `no-flying-altitude-restrictions.asi` into VISE's `plugins` folder, and start the game again"
+      }
     }
   ]
 }

@@ -110,6 +110,43 @@
         "en": "**GTA VI starts more than twice as fast: you play after about 12 seconds. Now also on Tequila (ViceLauncher).**\n\n**New in 1.2.0**\n- Works on Tequila, the version ViceLauncher starts. You play after about 12 seconds instead of 30 (tested with Tequila 0.7.2).\n- Tequila: the \"Controller disconnected\" message no longer stops the start. Until the world is loaded it is skipped, after that it works as always.\n- The download now has one folder for each launcher. Copy what is inside the folder of yours.\n- Nothing new for VODKA and larp-more-better: if you have 1.1.0 there, you do not need to update.\n\n**Install:** close the game, unpack `Faster-Startup-1.2.0.zip`, open the folder with the name of your launcher and copy everything in it into the folder of your launcher, start the game as always.\n\nFor GTA VI 1.0.2.1, tested with Tequila 0.7.2 and VISE 0.9.10. The files for VODKA 0.9.1 and larp-more-better 0.8.1 were tested with 1.1.0 and VISE 0.9.0. More in the [README](https://github.com/Zlizz3R/faster-startup#readme)\n"
       },
       "available": false
+    },
+    {
+      "version": "1.2.4",
+      "released": "2026-12-30",
+      "asset": {
+        "url": "https://github.com/Zlizz3R/faster-startup/releases/download/v1.2.4/Faster-Startup-1.2.4.zip",
+        "sha256": "4853100f3fb7b5536fe0b2554978137cd286ed42a39500b393f51a78d9c63779",
+        "size": 370732
+      },
+      "builds": {
+        "larp-more-better": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "plugins/faster-startup.asi",
+          "to": "{exe}/plugins/"
+        },
+        {
+          "from": "plugins/faster-startup.ini",
+          "to": "{exe}/plugins/"
+        },
+        {
+          "from": "mods/faster-startup-early.dll",
+          "to": "{mods}/"
+        },
+        {
+          "from": "mods/xinput1_1.dll",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [
+        "{exe}/plugins/faster-startup.ini"
+      ],
+      "changelog": {
+        "en": "**GTA VI in 10 to 14 seconds instead of 40 to 48, on all seven big launchers.** With the launcher's own \"skip intro\" switched on it would be 25 to 34. One download for all of them.\n\n**New in 1.2.4**\n- Tested with Tequila 1.0.0, the Classic engine and, new, the Native engine too. Native has a faster startup of its own, made after this mod, but it does not leave out the camera flight yet: with it you play after 30 seconds, with this mod after 15. The two get along, Tequila's stays out by itself when this mod is there.\n- New switch in faster-startup.ini, off: step_aside=1 turns this mod off by itself wherever the launcher's own faster startup is on.\n- A little more careful: it now checks the tw"
+      }
     }
   ]
 }

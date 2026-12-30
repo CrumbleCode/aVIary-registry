@@ -63,6 +63,33 @@
       "changelog": {
         "en": "**The app now speaks the language of your game.**\n\n### New\n- 13 languages: English, French, German, Italian, Polish, Portuguese (Brazil), Russian, Spanish (Spain), Spanish (Mexico), Simplified Chinese, Traditional Chinese, Japanese and Korean. The app follows the game language by itself.\n- Stops, lines and elevator floors use the game's own translations wherever it has them. The other text was translated by Claude Code; if something reads wrong, please open an issue.\n\n### Known issues\n- Japanese and Traditional Chinese have not been checked in the game yet.\n- After switching between Chinese, Japanese and Korean, the app may stay in English until you restart the game.\n- The rest is in the [README](https://github.com/Luxbit666/Leonida-Maps#known-issues).\n\n**Install or update:** close the game, extract `Leonida-Maps-v0.2.0.zip` into the folder of your VISE runner, where `scripts/` and `plugins/` already are, and start the game.\n\n**Made for:** GTA VI build 1.0.2.1 (Xbox Series version), VISE 1.2.1, VODKA 0.9.2. Other versions are untested. The development version was tested in the game; this zip was checked file by file but not on a clean install.\n\nSHA-256 of the zip: `9a08905090cffa552163267a49c3f806062dea941106b19eb6f63335dcbcaca5`\n"
       }
+    },
+    {
+      "version": "0.1.1",
+      "released": "2026-12-28",
+      "asset": {
+        "url": "https://github.com/Luxbit666/Leonida-Maps/releases/download/v0.1.1/Leonida-Maps-v0.1.1.zip",
+        "sha256": "e8033fd1ec5de564f3d47bbb6225ad3392149be520fe07117f05871f3729e4b6",
+        "size": 1869517
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "plugins/**",
+          "to": "{exe}/plugins/"
+        },
+        {
+          "from": "scripts/**",
+          "to": "{exe}/scripts/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "**First public release.**\n\nA navigation app for the in-game phone: buses, trains, coaches, walking, cycling and driving, with live arrival times and guidance along the way.\n\n**Install:** close the game, extract `Leonida-Maps-v0.1.1.zip` into the folder of your VISE runner, where `scripts/` and `plugins/` already are, and start the game.\n\n**Made for:** GTA VI build 1.0.2.1 (Xbox Series version), VISE 1.0.0, VODKA 0.9.2. Other versions are untested.\n\n**Known issues:** see the [README](https://github.com/Luxbit666/Leonida-Maps#known-issues).\n\nSHA-256 of the zip: `e8033fd1ec5de564f3d47bbb6225ad3392149be520fe07117f05871f3729e4b6`\n"
+      }
     }
   ]
 }

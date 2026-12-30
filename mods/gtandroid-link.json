@@ -90,6 +90,93 @@
       "changelog": {
         "en": "\n- Backspace now performs the app-level Back action in the list, detail and settings screens. In the reply composer it remains the text-delete key; Escape still cancels the composer.\n- Phone focus is checked against the game's current focused app every frame, so the GTAndroid Link name label is cleared when focus moves to another tile instead of relying only on optional event JSON.\n- Showing a newly arrived text-message card no longer silently marks the notification read. M / X now has an unread item to act on.\n- Tightened the app's safe area, widened and clipped the expanded message bubble, reduced its line pitch, and moved the footer hint up from the phone's clipped bottom edge.\n- Correcte"
       }
+    },
+    {
+      "version": "1.2.10",
+      "released": "2026-12-29",
+      "asset": {
+        "url": "https://github.com/ChrissNeo/GTAndroid-Link/releases/download/v1.2.10/GTAndroidLink-1.2.10.zip",
+        "sha256": "2738dd3c9499acce098df8ed235c6ac9f150b38338c0c549c4f6b9b60defa467",
+        "size": 188633
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "GTAndroidLink.asi",
+          "to": "{mods}/"
+        },
+        {
+          "from": "GTAndroidLink-tile.png",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [
+        "{mods}/GTAndroidLink.ini"
+      ],
+      "changelog": {
+        "en": "\n- **The release file now holds the conversation fixes.** The 1.2.9 zip was published before the grouping and phone-control changes were merged, so an install from Palm or PortWatch still had the 1.2.8 screen: one row per notification, no conversation view and no Select on the list. This release carries them. The plugin's log line and file properties say 1.2.10, so a report can name the build it is about.\n- **The list holds one row per conversation.** The newest notification from each sender in each app is the row, with the time of that message and, when more than one is waiting, a count of them. Select (Space, Enter or A) opens the conversation with all of that sender's messages, newest at "
+      }
+    },
+    {
+      "version": "1.2.8",
+      "released": "2026-12-28",
+      "asset": {
+        "url": "https://github.com/ChrissNeo/GTAndroid-Link/releases/download/v1.2.8/GTAndroidLink-1.2.8.zip",
+        "sha256": "d0fb419c44b00ae70b5d54acddaca018e48b539f133eefa75b00abea29a97e9d",
+        "size": 181119
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "GTAndroidLink.asi",
+          "to": "{mods}/"
+        },
+        {
+          "from": "GTAndroidLink-tile.png",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [
+        "{mods}/GTAndroidLink.ini"
+      ],
+      "changelog": {
+        "en": "\n- Replaced the generic Android-and-bell SVG with the supplied Neon City artwork. The repository/manager SVG and the phone-app SVG now use a true circular crop, matching GTA VI's native phone app icons.\n- Re-rendered the in-game 128×128 tile with a transparent circular alpha mask. The README and Palm cover now use a high-resolution 16:9 SVG cover built from the same artwork.\n- Corrected the PortWatch asset mismatch: the canonical `GTAndroidLink-1.2.8.zip` is also published as the byte-identical `GTAL-1.2.8.zip` named by `portwatch.json`. Packaging checks verify that both files match.\n- Updated the plugin's displayed/crash-note version, Windows `ProductVersion`, and current install manifests "
+      }
+    },
+    {
+      "version": "1.2.6",
+      "released": "2026-12-28",
+      "asset": {
+        "url": "https://github.com/ChrissNeo/GTAndroid-Link/releases/download/v1.2.6/GTAndroidLink-1.2.6.zip",
+        "sha256": "463322f568f164613b9e96d7ae829cc19756aec8c831bf6ac3730b82d0a71b2e",
+        "size": 180304
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "GTAndroidLink.asi",
+          "to": "{mods}/"
+        },
+        {
+          "from": "GTAndroidLink-tile.png",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [
+        "{mods}/GTAndroidLink.ini"
+      ],
+      "changelog": {
+        "en": "\n- Replaced the previous generic Android artwork with the supplied Neon City artwork.\n- The build derives the repository/manager icon and the rounded, transparent-corner in-game tile from the same artwork, keeping the tile in the game's native rounded-square style.\n- Bumped the plugin's Windows `ProductVersion`, `mod.json`, `vicemod.json` and PortWatch metadata together to `1.2.6`. Palm can read the installed `.asi` version from its Windows version resource, while the GitHub release tag supplies the update version.\n\n# Changelog\n\n"
+      }
     }
   ]
 }

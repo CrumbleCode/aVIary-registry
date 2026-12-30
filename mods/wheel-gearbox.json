@@ -1,0 +1,59 @@
+{
+  "schema": 1,
+  "id": "wheel-gearbox",
+  "name": "Wheel + Gearbox",
+  "author": "DrDraxon-420",
+  "homepage": "https://github.com/DrDraxon-420/Wheel---gearbox",
+  "license": "GPL-3.0",
+  "kind": "mod",
+  "category": [
+    "vehicles"
+  ],
+  "summary": {
+    "en": "Force feedback from the car's own tyres, a manual gearbox with paddles, clutch and H-shifter, and gauges.",
+    "nl": "Force feedback van de banden van de auto zelf, een handbak met flippers, koppeling en H-schakelaar, en meters."
+  },
+  "description": {
+    "en": "Made and tested on Jaxe; players ran older versions on VODKA and larp-more-better. Out of the box the force feedback is at half strength and Sim steering is off: tune it to your wheel. Drift score, tyre heat, 3D tyre smoke and more are in the menu.",
+    "nl": "Gemaakt en getest op Jaxe; spelers gebruikten oudere versies op VODKA en larp-more-better. Standaard staat de force feedback op halve kracht en Sim steering uit: stel het af op je eigen stuur. Driftscore, bandenwarmte, 3D-bandenrook en meer staan in het menu."
+  },
+  "how_to_use": {
+    "en": "Get in a car and press F5. On the Controls page pick Everything to set up wheel, pedals and shifter. Then set your wheel's rotation (Steering) and its maximum torque (Force feedback) and switch Sim steering on.",
+    "nl": "Stap in een auto en druk op F5. Kies op de pagina Controls voor Everything om stuur, pedalen en schakelaar in te stellen. Stel daarna de draaihoek (Steering) en het maximale koppel (Force feedback) van je stuur in en zet Sim steering aan."
+  },
+  "images": [],
+  "claims": {
+    "files": [],
+    "hotkeys": [
+      "F5"
+    ]
+  },
+  "requires": [],
+  "conflicts": [
+    "gta6-wheel",
+    "wheel-bridge",
+    "wheel-ffb"
+  ],
+  "versions": [
+    {
+      "version": "0.66.1",
+      "released": "2026-12-30",
+      "asset": {
+        "url": "https://github.com/DrDraxon-420/Wheel---gearbox/releases/download/update11/wheel-gearbox-0.66.1.zip",
+        "sha256": "90fda395923cde82223abcad12035619c3069354973fa32221653c2dd3f75158",
+        "size": 3604691
+      },
+      "builds": {
+        "jaxe": "works",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "wheel_gearbox.dll",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": []
+    }
+  ]
+}

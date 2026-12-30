@@ -79,6 +79,29 @@
       "changelog": {
         "en": "**[Download RubbleRollback-0.9.3.zip](https://github.com/BJ-Hawk/RubbleRollback/releases/download/v0.9.3/RubbleRollback-0.9.3.zip)** · Windows x64 · GTA VI 1.0.2.1 · Built with VISE 0.9.10\n\n### Hydraulic bed sounds\n\nThe hydraulic pump runs as you raise or lower the bed. Its pitch changes with the direction, speed and load. You’ll hear a short valve release when the bed stops. Holding the control at either end keeps the pump quiet.\n\nThanks to nfcintra for suggesting bed sounds in [issue #1](https://github.com/BJ-Hawk/RubbleRollback/issues/1). Bed controls and cylinder behaviour are unchanged.\n\n### Install or update\n\nClose the game and copy `plugins/RubbleRollback.asi` from the ZIP into the VI"
       }
+    },
+    {
+      "version": "0.9.4",
+      "released": "2026-12-29",
+      "asset": {
+        "url": "https://github.com/BJ-Hawk/RubbleRollback/releases/download/v0.9.4/RubbleRollback-0.9.4.zip",
+        "sha256": "8e5dc0d273a9d02b2a0e5ef85e80144b0d757835e41e1f82e754e2df7d42f1ec",
+        "size": 594792
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "plugins/RubbleRollback.asi",
+          "to": "{exe}/plugins/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "**[Download RubbleRollback-0.9.4.zip](https://github.com/BJ-Hawk/RubbleRollback/releases/download/v0.9.4/RubbleRollback-0.9.4.zip)** · Windows x64 · GTA VI 1.0.2.1\n\n### Hotwiring\n\nThe left stick can move smoothly through the hotwiring arc again. Bed controls and prompts stay inactive during entry and hotwiring, and while the truck’s engine is off. Thanks to [lNKU](https://github.com/lNKU) for the detailed report in [#4](https://github.com/BJ-Hawk/RubbleRollback/issues/4).\n\nOnce the engine starts, let the stick return to centre or release the arm keys. The bed uses the game’s articulated arm action and follows your bindings. You can still drive a car onto a parked carrier and use Hook with th"
+      }
     }
   ]
 }

@@ -140,6 +140,28 @@
       "changelog": {
         "en": "Indépendant Money safe."
       }
+    },
+    {
+      "version": "2.36",
+      "released": "2026-12-30",
+      "asset": {
+        "url": "https://github.com/TUE-HOT/gta6-arms-dealer-mod/releases/download/2.36/vente_armes_2.36.zip",
+        "sha256": "aacc0f2462b15ac358e7e23090b4fb6669f95df4f2c3edc92ad3effa74ef424c",
+        "size": 4657117
+      },
+      "builds": {
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "scripts/**",
+          "to": "{exe}/scripts/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "HELP HIDEN,  controller PS and Larp More Better."
+      }
     }
   ]
 }

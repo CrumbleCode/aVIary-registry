@@ -60,6 +60,31 @@
       "changelog": {
         "en": "**Browse the real internet on your in-game phone.** Search, watch videos, chat and scroll through reels while you walk or drive in Leonida.\n\n## Features\n\n- Opens real websites, with tabs, bookmarks and history\n- **New in 0.9.6:** a tidier menu with site icons, removable bookmarks, \"Delete all\" for the history and a controls page that follows your controller or keyboard\n- Zoom in and out on any page\n- Type with your keyboard, or use a controller\n- Join a Discord call and **stream your gameplay with sound**\n- **Leave & keep browser:** put the phone away while your call and stream keep running\n- Upload photos from the phone's camera roll\n\n## Controls\n\n| Action | Keyboard | Controller |\n|---|---|---|\n| Move the cursor | Arrow keys | Left stick / D-pad |\n| Click | Enter | A |\n| Scroll | Page Up / Page Down | Right stick |\n| **Zoom in** | Ctrl and + | RB |\n| **Zoom out** | Ctrl and - | LB |\n| Go back | Backspace | Tap B |\n| Menu (tabs, bookmarks, history) | Home | Tap Y |\n| Close the browser | End | Hold B |\n| **Leave & keep browser running** | Hold Y | Hold Y |\n| Select text | - | Hold A and move the left stick |\n| New tab / close tab | Ctrl+T / Ctrl+W | In the menu |\n| Address bar | Ctrl+L | Click it |\n| Reload | F5 | - |\n| Copy / paste | Ctrl+C / Ctrl+V | - |\n\n## Stream your gameplay in Discord\n\n1. Open discord.com in the browser and join a call.\n2. Press **Share Your Screen** for gameplay with sound, or turn on the camera and choose **GTA VI Gameplay** for the picture only.\n3. Allow it in the address bar if the browser asks.\n4. Hold **Y** to put the phone away and keep playing.\n\nThis part is new, so please report problems as a GitHub issue.\n\n## You need\n\n- Game build 1.0.2.1\n- VISE (tested with 0.9.9)\n- Microsoft Edge WebView2 Runtime (already on Windows 11)\n\n## Good to know\n\n- Signing in to Google doesn't work, because Google blocks embedded browsers.\n- Bookmark icons come from Google, which gets the site names of your bookmarks (like \"reddit.com\"), not the full addr"
       }
+    },
+    {
+      "version": "0.9.8",
+      "released": "2026-12-29",
+      "asset": {
+        "url": "https://github.com/CodeChrisB/BrowserMod/releases/download/v0.9.8/RealWebBrowser-0.9.8.zip",
+        "sha256": "8035fe024195ff57ab94e5a9aa703c8289d269cfca5fe4481a86f17de55a0370",
+        "size": 9970833
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "plugins/**",
+          "to": "{exe}/plugins/"
+        },
+        {
+          "from": "scripts/**",
+          "to": "{exe}/scripts/",
+          "web": true
+        }
+      ],
+      "keep_on_update": []
     }
   ]
 }
