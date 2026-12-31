@@ -14,8 +14,8 @@
     "nl": "Loop 36 gebouwen binnen die in het spel dicht zijn: een hotel met een werkende lift, een kerk, een motel, een asylum en 32 huizen, met mensen erin."
   },
   "description": {
-    "en": "With the extensions 147 More Homes and Shops you can enter 215 buildings, some with an upper floor. Real doors, no loading screen, and a door on the map at every interior. In the houses people cook, eat, watch television and sleep at night; the hotel has guests on every floor. The Windows version of PhialsBasement's mod for Linux, with 28 homes of its own. The download holds nothing of the game: at the first start the mod makes the interiors out of your own game's files.",
-    "nl": "Met de uitbreidingen 147 More Homes en Shops kun je 215 gebouwen in, sommige met een bovenverdieping. Echte deuren, geen laadscherm, en een deur op de kaart bij elk interieur. In de huizen koken en eten mensen, kijken ze tv en slapen ze 's nachts; het hotel heeft gasten op elke verdieping. De Windows-versie van de mod van PhialsBasement voor Linux, met 28 eigen huizen erbij. In de download zit niets van het spel: bij de eerste start maakt de mod de interieurs uit de bestanden van je eigen spel."
+    "en": "With the extensions 161 More Homes and Shops you can enter 229 buildings, from trailers to mansions. Real doors, no loading screen, and a door on the map at every interior. In the houses people cook, eat, watch television and sleep at night; the hotel has guests on every floor. The Windows version of PhialsBasement's mod for Linux, with 28 homes of its own. The download holds nothing of the game: at the first start the mod makes the interiors out of your own game's files.",
+    "nl": "Met de uitbreidingen 161 More Homes en Shops kun je 229 gebouwen in, van trailers tot mansions. Echte deuren, geen laadscherm, en een deur op de kaart bij elk interieur. In de huizen koken en eten mensen, kijken ze tv en slapen ze 's nachts; het hotel heeft gasten op elke verdieping. De Windows-versie van de mod van PhialsBasement voor Linux, met 28 eigen huizen erbij. In de download zit niets van het spel: bij de eerste start maakt de mod de interieurs uit de bestanden van je eigen spel."
   },
   "how_to_use": {
     "en": "Start the game, load your save and wait until the mod says that it is done, in about a minute. Then restart the game: close it and start it again. Look for the doors on the map, walk up to the building's own door and push it open. In the hotel, press the button beside the lift. The settings are in addon-packs\\settings.ini, in the plugins folder with VISE and else in mods.",
@@ -45,6 +45,41 @@
     "vi-interiors-shops"
   ],
   "versions": [
+    {
+      "version": "0.7.1-win.19",
+      "released": "2026-12-31",
+      "asset": {
+        "url": "https://github.com/CrumbleCode/vi-interiors-win/releases/download/v0.7.1-win.19/vi-interiors-windows-0.7.1.zip",
+        "sha256": "3810f856438dce135855f7e0f35ec5ad2188ab819c1f3490ae8ea327f8f2f475",
+        "size": 7731077
+      },
+      "builds": {
+        "darner": "works",
+        "larp-more-better": "works",
+        "suspect-native": "works",
+        "victory-bogdy": "works",
+        "vodka": "works"
+      },
+      "install": [
+        {
+          "from": "addon-packs.asi",
+          "to": "{mods}/"
+        },
+        {
+          "from": "addon-packs/recipes/**",
+          "to": "{mods}/addon-packs/recipes/"
+        }
+      ],
+      "keep_on_update": [],
+      "reviewed": {
+        "by": "CrumbleCode",
+        "on": "2026-12-31"
+      },
+      "changelog": {
+        "en": "Ready for sixteen villas and mansions, in the extension 161 More Homes. Fixed: the game could close when you went quickly between large villas, the mod could come too late on a slow start, and some walls turned green up close. The first start makes everything again, so start the game twice.",
+        "nl": "Klaar voor zestien villa's en mansions, in de uitbreiding 161 More Homes. Opgelost: het spel kon wegvallen als je snel tussen grote villa's reisde, de mod kon bij een trage start te laat komen, en sommige muren werden groen van dichtbij. De eerste start maakt alles opnieuw, dus start het spel twee keer."
+      }
+    },
     {
       "version": "0.7.1-win.18",
       "released": "2026-12-30",
