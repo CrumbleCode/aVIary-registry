@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "id": "vi-interiors-homes",
-  "name": "VI Interiors: 147 More Homes",
+  "name": "VI Interiors: 161 More Homes",
   "author": "CrumbleCode",
   "homepage": "https://github.com/CrumbleCode/vi-interiors-win/releases/tag/homes",
   "license": "GPL-3.0",
@@ -10,24 +10,24 @@
     "gameplay"
   ],
   "summary": {
-    "en": "An addition to VI Interiors: 147 more homes to walk into, 17 of them with an upper floor, with people who live there.",
-    "nl": "Een uitbreiding voor VI Interiors: nog 147 huizen om binnen te lopen, 17 met een bovenverdieping, met mensen die er wonen."
+    "en": "An addition to VI Interiors: 161 more homes to walk into, sixteen of them large villas and mansions, with people who live there.",
+    "nl": "Een uitbreiding voor VI Interiors: nog 161 huizen om binnen te lopen, waarvan zestien grote villa's en mansions, met mensen die er wonen."
   },
   "description": {
-    "en": "Farmhouses, bungalows, trailers, houses on stilts and houses at the water, all over Leonida. It takes the place of 46 More Homes and 59 More Homes and has all their homes, with 36 new ones in Key Lento. Update aVIary to 0.1.20 and it makes the switch for you. The download holds nothing of the game: the mod makes the homes out of your own game's files.",
-    "nl": "Boerderijen, bungalows, trailers, paalwoningen en huizen aan het water, over heel Leonida. Vervangt 46 More Homes en 59 More Homes en bevat al hun huizen, plus 36 nieuwe in Key Lento. Werk aVIary bij naar 0.1.20, dan regelt die de overstap voor je. In de download zit niets van het spel: de mod maakt de huizen uit de bestanden van je eigen spel."
+    "en": "Villas, mansions, farmhouses, bungalows, trailers, houses on stilts and houses at the water, all over Leonida. It takes the place of 46 More Homes and 59 More Homes and has all their homes, with 36 new ones in Key Lento. Update aVIary to 0.1.20 and it makes the switch for you. The download holds nothing of the game: the mod makes the homes out of your own game's files.",
+    "nl": "Villa's, mansions, boerderijen, bungalows, trailers, paalwoningen en huizen aan het water, over heel Leonida. Vervangt 46 More Homes en 59 More Homes en bevat al hun huizen, plus 36 nieuwe in Key Lento. Werk aVIary bij naar 0.1.20, dan regelt die de overstap voor je. In de download zit niets van het spel: de mod maakt de huizen uit de bestanden van je eigen spel."
   },
   "how_to_use": {
     "en": "Start the game, load your save and wait until the mod says that it is done, in about a minute. Then restart the game: close it and start it again. Every home has a door on the map.",
     "nl": "Start het spel, laad je save en wacht tot de mod zegt dat het klaar is, na ongeveer een minuut. Herstart dan het spel: sluit het af en start het opnieuw. Elk huis heeft een deur op de kaart."
   },
   "images": [
+    "https://raw.githubusercontent.com/CrumbleCode/vi-interiors-win/main/windows/pictures/tour_villa_living.jpg",
+    "https://raw.githubusercontent.com/CrumbleCode/vi-interiors-win/main/windows/pictures/tour_villa_hall.jpg",
+    "https://raw.githubusercontent.com/CrumbleCode/vi-interiors-win/main/windows/pictures/tour_villa_kitchen.jpg",
+    "https://raw.githubusercontent.com/CrumbleCode/vi-interiors-win/main/windows/pictures/tour_villa_dining.jpg",
     "https://raw.githubusercontent.com/CrumbleCode/vi-interiors-win/main/windows/pictures/tour_home_dinner.jpg",
-    "https://raw.githubusercontent.com/CrumbleCode/vi-interiors-win/main/windows/pictures/tour_home_living.jpg",
-    "https://raw.githubusercontent.com/CrumbleCode/vi-interiors-win/main/windows/pictures/tour_home_kitchen.jpg",
-    "https://raw.githubusercontent.com/CrumbleCode/vi-interiors-win/main/windows/pictures/tour_home_bedroom.jpg",
-    "https://raw.githubusercontent.com/CrumbleCode/vi-interiors-win/main/windows/pictures/tour_home_rattan.jpg",
-    "https://raw.githubusercontent.com/CrumbleCode/vi-interiors-win/main/windows/pictures/tour_home_orange.jpg"
+    "https://raw.githubusercontent.com/CrumbleCode/vi-interiors-win/main/windows/pictures/tour_home_living.jpg"
   ],
   "claims": {
     "files": [],
@@ -36,7 +36,7 @@
   "requires": [
     {
       "id": "vi-interiors",
-      "min": "0.7.1-win.17"
+      "min": "0.7.1-win.19"
     },
     {
       "id": "vicehook",
@@ -52,6 +52,37 @@
     "vi-interiors-homes-3"
   ],
   "versions": [
+    {
+      "version": "1.4.0",
+      "released": "2026-12-31",
+      "asset": {
+        "url": "https://github.com/CrumbleCode/vi-interiors-win/releases/download/homes/vi-interiors-homes-1.4.0.zip",
+        "sha256": "3c1b25e971e331903c55c3acf0063845dd42973040b0201e99ad6792c8874276",
+        "size": 41556908
+      },
+      "builds": {
+        "darner": "works",
+        "larp-more-better": "works",
+        "suspect-native": "works",
+        "victory-bogdy": "works",
+        "vodka": "works"
+      },
+      "install": [
+        {
+          "from": "addon-packs/recipes/**",
+          "to": "{mods}/addon-packs/recipes/"
+        }
+      ],
+      "keep_on_update": [],
+      "reviewed": {
+        "by": "CrumbleCode",
+        "on": "2026-12-31"
+      },
+      "changelog": {
+        "en": "Sixteen villas and mansions: fourteen new ones, and two designed anew, with high halls, broad staircases and kitchens with an island. In the other homes, half blocked doors and walls that turned green up close are repaired.",
+        "nl": "Zestien villa's en mansions: veertien nieuwe en twee die opnieuw ontworpen zijn, met hoge hallen, brede trappen en keukens met een eiland. In de andere huizen zijn half geblokkeerde deuren en muren die groen werden van dichtbij hersteld."
+      }
+    },
     {
       "version": "1.3.0",
       "released": "2026-12-30",
