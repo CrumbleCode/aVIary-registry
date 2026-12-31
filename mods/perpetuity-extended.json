@@ -1,0 +1,81 @@
+{
+  "schema": 1,
+  "id": "perpetuity-extended",
+  "name": "Perpetuity Extended",
+  "author": "Bessv2",
+  "homepage": "https://github.com/Bessv2/Perpetuity-Extended",
+  "license": "MIT",
+  "kind": "mod",
+  "category": [
+    "gameplay"
+  ],
+  "summary": {
+    "en": "A big expansion of wShimp's Perpetuity: contracts by text, targets you can follow or talk to, drug runs, a crew and gang territory.",
+    "nl": "Grote uitbreiding van Perpetuity van wShimp: opdrachten per sms, doelwitten die je kunt volgen of aanspreken, drugsritten, een crew en bendegebied."
+  },
+  "description": {},
+  "how_to_use": {
+    "en": "Load a story save and play in free roam. John Dog texts you a job. Page Down opens the menu (controller: hold R3 and tap D-pad up). This is a beta: back up your saves first. Use this or the original Perpetuity, not both.",
+    "nl": "Laad een save van het verhaal en speel vrij rond. John Dog sms’t je een opdracht. Page Down opent het menu (controller: houd R3 in en tik D-pad omhoog). Dit is een bèta: maak eerst een back-up van je saves. Gebruik deze of de originele Perpetuity, niet allebei."
+  },
+  "images": [
+    "https://raw.githubusercontent.com/Bessv2/Perpetuity-Extended/main/assets/perpetuity-extended.png"
+  ],
+  "claims": {
+    "files": [],
+    "hotkeys": [
+      "PageDown"
+    ]
+  },
+  "requires": [
+    {
+      "id": "vise",
+      "min": "0.9.7"
+    }
+  ],
+  "conflicts": [
+    "perpetuity"
+  ],
+  "versions": [
+    {
+      "version": "1.0.0-rc28",
+      "released": "2026-12-31",
+      "asset": {
+        "url": "https://github.com/Bessv2/Perpetuity-Extended/releases/download/v1.0.0-rc28/Perpetuity-Extended-1.0.0-RC28.zip",
+        "sha256": "655ac2c126076425db6923cbfe6311cf74b435b1de81f2e9f8b5c69c6bbc64fb",
+        "size": 1378803
+      },
+      "builds": {},
+      "install": [
+        {
+          "from": "scripts/**",
+          "to": "{exe}/scripts/"
+        }
+      ],
+      "keep_on_update": [],
+      "ini": [
+        {
+          "file": "{exe}/vise.ini",
+          "section": "luau",
+          "key": "max_storage_bytes",
+          "value": "1048576"
+        },
+        {
+          "file": "{exe}/vise.ini",
+          "section": "vise",
+          "key": "text_label_max_overrides",
+          "value": "4096"
+        },
+        {
+          "file": "{exe}/vise.ini",
+          "section": "vise",
+          "key": "text_label_store_kib",
+          "value": "2048"
+        }
+      ],
+      "changelog": {
+        "en": "First version in aVIary."
+      }
+    }
+  ]
+}

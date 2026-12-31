@@ -296,6 +296,10 @@
         {
           "from": "lang/**",
           "to": "{mods}/lpdfr/lang/"
+        },
+        {
+          "from": "cards/**",
+          "to": "{mods}/lpdfr/cards/"
         }
       ],
       "keep_on_update": [],

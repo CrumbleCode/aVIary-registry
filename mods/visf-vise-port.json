@@ -235,10 +235,15 @@
         {
           "from": "mods.ini",
           "to": "{exe}/"
+        },
+        {
+          "from": "intimacy-keys.ini",
+          "to": "{exe}/"
         }
       ],
       "keep_on_update": [
-        "{exe}/mods.ini"
+        "{exe}/mods.ini",
+        "{exe}/intimacy-keys.ini"
       ],
       "changelog": {
         "en": "# VISF-VISE-Port 1.2.8 for Larp More Better (LMB) and VODKA\r\n\r\n> **18+ ONLY.** Explicit sexual content between fictional adults. Do not download it if you are under 18, or where such content is not allowed.\r\n\r\nAn unofficial fork of [VISF](https://github.com/fxceless/VISF) by fxceless (`v0.1.25-wip`). It is not supported by the author of VISF, nor by the authors of LMB or VODKA.\r\n\r\n**One zip for both launchers:** Larp More Better 0.9.1 and VODKA. The steps are not the same: see [Installation](#installation). **VISE is required.** 1.2.8 has not been played with VODKA yet: if you use it there, please tell us how it goes.\r\n\r\n**In the zip:** the complete mod. `visf.dll`, 25 animation packs with 1"

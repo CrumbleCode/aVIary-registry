@@ -26,6 +26,9 @@
   "requires": [
     {
       "id": "kerosene"
+    },
+    {
+      "id": "vicehook"
     }
   ],
   "conflicts": [],

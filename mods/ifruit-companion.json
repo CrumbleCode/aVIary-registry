@@ -17,7 +17,7 @@
     "en": "Stream the native iFruit to Android or a browser while playing in third person. Single VISE plugin for stock Vodka with built-in QR pairing, touch, gyro aiming and camera controls."
   },
   "how_to_use": {
-    "en": "Use stock Vodka with SDL3. Close other phone mods. Start the game, open http://127.0.0.1:18767/ on the PC and scan the QR on a trusted LAN. Return focus to the game. Restart after changing plugins."
+    "en": "Use stock Vodka with SDL3 and VISE. Disable Phone2D, other phone companions and competing camera plugins. Compatible VISE apps can stay enabled. Start the game and open http://127.0.0.1:18767/ on the PC. Install or update the Android app, then choose Pair Android securely and scan the new code on a trusted LAN. Return focus to the game. Restart after changing plugins."
   },
   "images": [
     "https://raw.githubusercontent.com/iggut/gta6-ifruit-companion/main/docs/images/android-setup.png",
@@ -258,7 +258,7 @@
       ],
       "keep_on_update": [],
       "changelog": {
-        "en": "# iFruit Companion 1.0.0 · Driving dashboard, Camera Pro and phone mods\n\nUpdate the desktop plugin and Android app together. If you tested RC1, check the Android build number. RC1 shipped build 63 and used 1.0.0 in its manifests. This release uses **build 73**. Back up your saves and keep your old archives for rollback.\n\nWe tested an in-place upgrade from signed 0.9.0 build 16 on a disposable Android 16 emulator. The app reconnected with its existing pairing. Physical gameplay checks used a separate REDMAGIC preview with the same code and resources. Keep your existing app installed when updating and back up your desktop files before changing mods.\n\n## Choose one desktop package\n\n- On **PengV"
+        "en": "Driving directions, Camera Pro and VISE Apps support. Install the bundled Android update. The manager installs only the plugin. The optional Apps, Palmshift and TRAP touch helpers require the separate checked installer."
       }
     }
   ]

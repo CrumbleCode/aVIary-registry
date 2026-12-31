@@ -235,6 +235,30 @@
       "changelog": {
         "en": "For GTA VI build 1.0.2.1 (Xbox Series) with ViceHook. Developed on vodka.\n\n![The cover of the song that's playing on the wheel, with the ring in its color](https://raw.githubusercontent.com/qub3d2/gta6-radio-wheel/3883158dbb7c327f13680f1a8742e07345f2d027/docs/images/album-cover.jpg)\n\n![The same with black and white logos, on foot](https://raw.githubusercontent.com/qub3d2/gta6-radio-wheel/3883158dbb7c327f13680f1a8742e07345f2d027/docs/images/album-cover-black-and-white.jpg)\n\n**New: Spotify on the wheel**\n- **Works with [GTA VI Spotify Radio](https://github.com/c4k3ss/GTA-VI-Spotify-Radio)** by c4k3ss: its Spotify station is on the ring with its own icon, the song and the artists.\n- **Album cov"
       }
+    },
+    {
+      "version": "0.13.0",
+      "released": "2026-12-31",
+      "asset": {
+        "url": "https://github.com/qub3d2/gta6-radio-wheel/releases/download/v0.13.0/RadioWheel-v0.13.0.zip",
+        "sha256": "5d3ca14268d046e44a647d1e0aaa05df437f7613fe6a43f5332e8a8c6eec16f3",
+        "size": 465224
+      },
+      "builds": {
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "mods/RadioWheel.asi",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [
+        "{mods}/RadioWheel.ini"
+      ],
+      "changelog": {
+        "en": "New version by the author, see the release page."
+      }
     }
   ]
 }

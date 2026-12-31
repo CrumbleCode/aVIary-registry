@@ -81,15 +81,16 @@
       "keep_on_update": [],
       "changelog": {
         "en": "**511 negocios, dos formas de pago y una ciudad por descubrir.** Elige un local desde el móvil, marca la ruta y decide si pagas en efectivo o con tu cuenta bancaria.\r\n\r\n### Novedades\r\n- El instalador distingue Classic y Native. Pulsa **A** para consultar las versiones de Suspect, VISE y el mod en GitHub. Pulsa **R** para volver a detectar las carpetas.\r\n- La opción **1** revisa los seis archivos y el registro de VISE. La **2** instala o actualiza con copia de seguridad y la **3** deshace la instalación.\r\n- La lista del móvil se adapta al límite gráfico del juego. **F7** abre Propiedades con el móvil desplegado y **Mayús+F7** queda libre para Real Badges 2.6.\r\n\r\n### Pruebas con Suspect 3.2.0 "
-      }
+      },
+      "available": false
     },
     {
-      "version": "0.6.0",
-      "released": "2026-12-30",
+      "version": "0.7.0",
+      "released": "2026-12-31",
       "asset": {
-        "url": "https://github.com/Viztay/Leonida-Properties/releases/download/0.6.0/Leonida-Properties-0.6.0.zip",
-        "sha256": "8b3bd6cfdfcc4ddb0b8985927c43c4cfd5a2fae48ad04b7c180d5383a2511185",
-        "size": 451043
+        "url": "https://github.com/Viztay/Leonida-Properties/releases/download/0.7.0/Leonida-Properties-0.7.0.zip",
+        "sha256": "f40adfb314cb387517f9b55d5279847a7c9d7187a2dc30b7b814980ff5d2f573",
+        "size": 614384
       },
       "builds": {
         "victory-suspect": "untested",
@@ -103,7 +104,7 @@
       ],
       "keep_on_update": [],
       "changelog": {
-        "en": "**¿Has cambiado de port?** El nuevo launcher encuentra instalaciones y te ayuda a comprobar dónde está activo el mod. Elige entre **511 negocios**, paga con efectivo o banco y sigue tus rentas desde el móvil.\r\n\r\n## Novedades para Windows\r\n- Interfaz en español, inglés, portugués, francés e italiano.\r\n- Detección local de nuevas versiones y consulta opcional de GitHub para Classic, Native, VISE y el mod. Puedes añadir carpetas y repositorios de otros ports.\r\n- Revisión de los seis archivos, lectura del último registro de VISE y restauración por instalación.\r\n\r\n## Cómo empezar\r\nDescarga **Leonida-Properties-0.6.0.zip** en Assets, extrae el ZIP fuera del juego y abre **Instalar.cmd**. Cierra el"
+        "en": "New version by the author, see the release page."
       }
     }
   ]

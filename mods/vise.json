@@ -1431,6 +1431,10 @@
         {
           "from": "VISE-Runner-Bundle-1.2.5-windows-x64/plugins/locales/*.json",
           "to": "{exe}/plugins/locales/"
+        },
+        {
+          "from": "VISE-Runner-Bundle-1.2.5-windows-x64/plugins/vise_table_merge.dll",
+          "to": "{exe}/plugins/"
         }
       ],
       "keep_on_update": [
@@ -1442,7 +1446,7 @@
       "provides": [
         {
           "id": "vicehook",
-          "version": "0.34.0",
+          "version": "0.38.1",
           "plugins": "{exe}/plugins/"
         }
       ]

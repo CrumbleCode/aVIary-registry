@@ -36,7 +36,9 @@
       "min": "0.9.7"
     }
   ],
-  "conflicts": [],
+  "conflicts": [
+    "perpetuity-extended"
+  ],
   "versions": [
     {
       "version": "0.5.16-alpha",

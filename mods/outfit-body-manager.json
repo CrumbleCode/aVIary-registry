@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "id": "outfit-body-manager",
-  "name": "Outfit & Body Manager",
+  "name": "SolaceVI",
   "author": "relevant3131",
   "homepage": "https://github.com/relevant3131/outfit-body-manager",
   "license": "MIT",
@@ -176,6 +176,26 @@
       "keep_on_update": [],
       "changelog": {
         "en": "**Download `OutfitBodyManager-<version>-Setup.exe`**, close the game and run it. Its first page asks for the mods folder\r\nyour runner loads mods from: everything goes in there. If you don't have [ViceHook](https://github.com/0x000NULL/vicehook)\r\nyet, it offers to download it and put it in that folder for you. In game hold **R3** and press **d-pad Left** (or press **F3**).\r\n(Portable: the `-portable.zip`, then `install.bat`. Already installed? Run `update.bat`. Linux and Steam Deck: the\r\n`-portable.zip`, then `bash install.sh`.)\r\n\r\n## New in 1.4.3: a crash fix\r\n\r\nA quick one, because the menu could close your game. Everything from 1.4.2 is in it too.\r\n\r\n- **Fixed: the game could close about a"
+      }
+    },
+    {
+      "version": "2.0.0",
+      "released": "2026-12-31",
+      "asset": {
+        "url": "https://github.com/relevant3131/outfit-body-manager/releases/download/v2.0.0/OutfitBodyManager-2.0.0-portable.zip",
+        "sha256": "4d07f4e9726fb5372add5133686698636efae7ac35e11fa998f35a6e5d7f88a1",
+        "size": 22599041
+      },
+      "builds": {},
+      "install": [
+        {
+          "from": "SolaceVI/SolaceVI.asi",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "Now called SolaceVI. Your outfits, body types and settings are copied to the new SolaceVI folder by the mod; the old folder stays as a backup."
       }
     }
   ]
