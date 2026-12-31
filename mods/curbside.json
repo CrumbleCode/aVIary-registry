@@ -1,0 +1,52 @@
+{
+  "schema": 1,
+  "id": "curbside",
+  "name": "Curbside",
+  "author": "HoodRaticus",
+  "homepage": "https://github.com/HoodRaticus/Curbside",
+  "license": "GPL-3.0",
+  "kind": "mod",
+  "category": [],
+  "summary": {
+    "en": "Buy and sell cars in GTA 6 story mode, on your phone or at the game's own dealerships. Needs VISE.",
+    "nl": "TODO: één eenvoudige zin over wat de mod doet."
+  },
+  "description": {},
+  "how_to_use": {
+    "en": "TODO: e.g. In the game, press F4.",
+    "nl": "TODO: bv. Druk in het spel op F4."
+  },
+  "images": [],
+  "claims": {
+    "files": [],
+    "hotkeys": []
+  },
+  "requires": [],
+  "conflicts": [],
+  "versions": [
+    {
+      "version": "1.0",
+      "released": "2026-12-31",
+      "asset": {
+        "url": "https://github.com/HoodRaticus/Curbside/releases/download/v1.0/Curbside-1.0.zip",
+        "sha256": "6282260b7b168066a0ea6b83c263928f3130d57a0aa0569ff5035189b549602d",
+        "size": 374188
+      },
+      "builds": {},
+      "install": [
+        {
+          "from": "plugins/**",
+          "to": "{exe}/plugins/"
+        },
+        {
+          "from": "scripts/**",
+          "to": "{exe}/scripts/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "The first public release of Curbside: buy and sell cars in GTA 6 story mode, on your phone or at 11 dealerships around Leonida.\n\n**Back up your story saves first.** Curbside spends your game money and sells cars for good.\n\n### What's in it\n- A phone app with 158 new cars and used cars that change every game day\n- 11 dealerships where you can buy the car in front of you\n- Free delivery the next morning, or rush delivery for $250\n- Selling to the dealer, or to private buyers you meet in the city\n- Settings: your own keys, how fast buyers come, how often robberies happen, map icons on or off\n- Car history, GPS trackers, and buyers you may not want to trust\n\n### Install\nClose the game, unpack `Curbside-1.0.zip`, and copy its `plugins` and `scripts` folders into the folder that has `vise_core.dll` in it. The README in the zip has the details.\n\n### Tested with\nGame build 1.0.2.1, VISE 1.2.2 and 1.2.5, Vodka Continued 1.1.4 and 1.1.5, Larp More Better 0.8.1.\n\nLarp More Better 0.9 is not tested yet. If you try it, please [open an issue](../../issues) and say how it went.\n"
+      }
+    }
+  ]
+}
