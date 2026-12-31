@@ -1,0 +1,77 @@
+{
+  "schema": 1,
+  "id": "ostimgta",
+  "name": "OStimGTA (18+)",
+  "author": "charleskleinman",
+  "homepage": "https://github.com/charleskleinman/OStimGTA",
+  "license": "GPL-3.0",
+  "kind": "mod",
+  "category": [
+    "gameplay"
+  ],
+  "summary": {
+    "en": "18+: the OStim animation framework from Skyrim for GTA VI, with scenes between fictional adults, a photo mode and a free camera.",
+    "nl": "18+: het animatieframework OStim uit Skyrim voor GTA VI, met scènes tussen fictieve volwassenen, een fotomodus en een vrije camera."
+  },
+  "description": {
+    "en": "The mod comes without animations. Its own program, OStimGTA Installer, downloads the free OStimNG animations from GitHub and converts them; you can add more packs there. The mod only accepts adult, living people. When you remove it, aVIary takes out the mod and the program. The OStimGTA folder with the animations stays in your mods folder (plugins with VISE); delete it yourself if you no longer need it.",
+    "nl": "De mod komt zonder animaties. Het eigen programma, OStimGTA Installer, downloadt de gratis animaties van OStimNG van GitHub en zet ze om; je kunt er ook meer pakketten toevoegen. De mod laat alleen volwassen, levende personen toe. Bij het verwijderen haalt aVIary de mod en het programma weg. De map OStimGTA met de animaties blijft in je modsmap staan (plugins met VISE); verwijder die zelf als je hem niet meer nodig hebt."
+  },
+  "how_to_use": {
+    "en": "Adults only. Close the game and press Open OStimGTA Installer. Check that the folder is the one with OStimGTA.asi, untick updating OStimGTA.asi (aVIary does that) and press Install / Update. In the game, press ; or LB + RB on a controller to open the menu.",
+    "nl": "Alleen voor volwassenen. Sluit het spel en klik op OStimGTA Installer openen. Controleer of de map die met OStimGTA.asi is, vink het bijwerken van OStimGTA.asi uit (dat doet aVIary) en klik op Install / Update. Druk in het spel op ; of op LB + RB op een controller om het menu te openen."
+  },
+  "images": [],
+  "claims": {
+    "files": [],
+    "hotkeys": []
+  },
+  "requires": [
+    {
+      "id": "vicehook",
+      "min": "0.3.2"
+    }
+  ],
+  "conflicts": [],
+  "versions": [
+    {
+      "version": "6.0.0.1",
+      "released": "2026-12-31",
+      "asset": {
+        "url": "https://github.com/charleskleinman/OStimGTA/releases/download/v6.0.0.1/OStimGTA_v6.0.0.1.zip",
+        "sha256": "d56f422871aee98e02b696c3ba9f54aac00ea654fc10685dbf36ae8a839425d8",
+        "size": 36253836
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "works"
+      },
+      "install": [
+        {
+          "from": "OStimGTA.asi",
+          "to": "{mods}/"
+        },
+        {
+          "from": "OStimGTA_Installer.exe",
+          "to": "{mods}/",
+          "program": true
+        },
+        {
+          "from": "_installer/**",
+          "to": "{mods}/_installer/",
+          "program": true
+        }
+      ],
+      "keep_on_update": [],
+      "launch": [
+        {
+          "from": "OStimGTA_Installer.exe",
+          "label": {
+            "en": "Open OStimGTA Installer",
+            "nl": "OStimGTA Installer openen"
+          }
+        }
+      ]
+    }
+  ]
+}
