@@ -127,6 +127,28 @@
       "changelog": {
         "en": "\n**New on Fun**\n- Zombie City Survival: endless waves in the zombie city. You start with a pistol, earn points for hits and kills, and spend them at shops on the street. Normal, Hard and Nightmare, each with its own best run, from wave 1, 5 or 10. The menu's cheats are off during a run. Your guns, your settings and your place in the world come back after it.\n- Skybase: a lounge high over the bay. The game saves nothing until you leave.\n  - Gun shop: every gun, its versions, kits, parts and finishes, and bundles. Free.\n  - Clothes shop: all clothes that fit you, with masks and matching sets. Rest on a piece to try it on. Free.\n  - Locker: put guns and looks away and take them out again.\n  - A"
       }
+    },
+    {
+      "version": "0.6",
+      "released": "2026-12-31",
+      "asset": {
+        "url": "https://github.com/VisaHolder/nocat.menu/releases/download/v0.6/nocat.menu-0.6.zip",
+        "sha256": "dc84aae80c48a1de7f8277451db28f2135947614fb7e53252f9cca1a9ab41215",
+        "size": 15235181
+      },
+      "builds": {
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "mods/**",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "**The new Skybase**\n- A two-storey base of its own, high over Vice Beach. You find it on Fun.\n- Gun shop, clothes shop, barber and tattooist with real clerks. The game's own store screens open, and everything is free. A gun you never owned counts on the game's 100 % page, as it does from the menu's weapon page.\n- Seven custom cars you can drive off the ramp, with a booster at the end.\n- Seven portals to Port Gellhorn, Mount Kalaga, Vice Beach, Key Lento, Downtown, Ambrosia and Grassrivers.\n- Upstairs: a bar with a bartender and guests, a pool table, a jukebox that plays the radio stations, and a TV with games.\n- Gun locker with the game's own weapon locker, an ammo crate and parachutes. A he"
+      }
     }
   ]
 }

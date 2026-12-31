@@ -83,6 +83,29 @@
       "keep_on_update": [],
       "changelog": {
         "en": "Update of the trainer menu. F8 opens it; the text in the menu shows the keys."
+      },
+      "available": false
+    },
+    {
+      "version": "2026.12.30",
+      "released": "2026-12-30",
+      "asset": {
+        "url": "https://git.gtahub.st/WorldSmith/WorldSmithTrainerVI/releases/download/v2026.12.30/worldsmith-2026-12-30-39ebb6b.zip",
+        "sha256": "4f90af350c62e0a0d1d0a95325c47e68f6469659f926f21f3560bb6c33c52b8d",
+        "size": 19574543
+      },
+      "builds": {
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "worldsmith/worldsmith.asi",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "New version by the author, see the release page."
       }
     }
   ]

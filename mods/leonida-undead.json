@@ -422,6 +422,33 @@
       "changelog": {
         "en": "## Leonida Undead v2.4.1 — Small text fixes\n\n- **The start message shows your own menu key.** It always said F4, even with another key set in `ZombieMode.ini`.\n- **Better Brazilian Portuguese**, thanks to @glestvargas-create (#12): On / Off is now *Ligado / Desligado*, and KILLS is now *ABATES*.\n- If you made your own language file: the line `Survive as long as you can. F4: shop.` is now `Survive as long as you can. %s: shop.` (`%s` is the key). Update it in your file, or it stays in English.\n\nNothing else changes in the game. Tested outside the game only.\n\n### Install / update\nClose the game, open `LeonidaUndead-Setup.exe`, click **Install** or **Update**. Windows may warn about an unknown "
       }
+    },
+    {
+      "version": "2.6.0",
+      "released": "2026-12-30",
+      "asset": {
+        "url": "https://github.com/ssyst3mfr/leonida-undead/releases/download/v2.6.0/LeonidaUndead-v2.6.0.zip",
+        "sha256": "ccdbdb1b86b86f9a97dbbe7d68a81731a8309f97399f36a688e5694543ab57a2",
+        "size": 507629958
+      },
+      "builds": {
+        "darner": "untested",
+        "larpcity": "untested",
+        "victory": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "LeonidaUndead-v2.6.0/mods/**",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [
+        "{mods}/ZombieMode.ini"
+      ],
+      "changelog": {
+        "en": "## Leonida Undead v2.6.0 — Hellfire pack\r\n\r\n**Every 5th round now belongs to the dogs.** The mixed animal rounds are gone: a pack of burning dogs comes for you instead.\r\n\r\n- **They burn as they run**, and burst into a small flash of flames when they die. Nothing is left on the ground.\r\n- **Two body shots each**, whatever the round.\r\n- **At most 5 at once**, but you must kill them all to move on: 20 at round 5, 24 at round 10, 28 at round 15, up to 40.\r\n- **Bigger than normal dogs**, with a lighter bite.\r\n- The round still ends with a **Full Ammo**.\r\n\r\n**Also new**\r\n- **Fewer runners in normal rounds**: 10% at round 1, then 5% more each round (it was 15%, then 10% more).\r\n- Dogs are kept on t"
+      }
     }
   ]
 }

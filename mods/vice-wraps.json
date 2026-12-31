@@ -56,6 +56,34 @@
       "keep_on_update": [],
       "changelog": {
         "en": "# Vice Wraps: Free Gun Wraps You Change Live\r\n\r\n**Version 1.0 | By [Yosemiteclam1] | Story mode only | Needs VODKA and VISE**\r\n\r\nPut a new look on your guns without a trip to the gun store. Vice Wraps gives you 46 designs made from patterns in the game's own files. Pick one in the menu and watch it change on the gun in your hand.\r\n\r\n---\r\n\r\n## Features\r\n\r\n- **46 designs:** flowers, camo, animal print, skulls, flames, plaid, stars and stripes and more.\r\n- **Not the gun store's wraps.** I compared the designs with the game's own gun wraps and took out the ones that were the same.\r\n- **Changes live.** Flip through the designs while you hold the gun. No restart, no loading.\r\n- **Free.** Nothing to buy and nothing to unlock.\r\n- **Each gun has its own design.** Your pistol can have one and your shotgun another.\r\n- **Only the guns you pick.** A gun you buy, spawn or pick up stays stock until you choose a design for it, even if it's the same model.\r\n- **Remembers your picks** after a restart.\r\n- **Lists 55 guns by name:** pistols, revolvers, SMGs, rifles, shotguns, snipers and more.\r\n- **Doesn't change what you own.** Take the wrap off and the gun's own look is back.\r\n\r\n---\r\n\r\n## Requirements\r\n\r\n- GTA VI build **1.0.2.1** running on **VODKA** (made and tested with 0.9.2)\r\n- **VISE** (made and tested with 1.1.0)\r\n- Windows 10 or 11\r\n- **Story mode only.** Do not use it online.\r\n\r\n---\r\n\r\n## Installation\r\n\r\n1. **Close the game completely.**\r\n2. Download the Vice Wraps zip and extract it.\r\n3. Press **Windows + R**, paste this and press Enter:\r\n\r\n   `%LOCALAPPDATA%\\VODKA`\r\n\r\n4. Drag the **scripts** and **plugins** folders from the download into that window. If Windows asks to merge folders, say yes.\r\n5. Check that the files ended up here:\r\n\r\n```\r\nVODKA\r\n├── plugins\r\n│   └── vice_wraps.asi\r\n└── scripts\r\n    └── vice_wraps.luau\r\n```\r\n\r\n6. Start the game and load story mode.\r\n\r\n---\r\n\r\n## How to use it\r\n\r\n1. Take out a gun.\r\n2. Press **Insert** or **F4** to open the VISE menu, then g"
+      },
+      "available": false
+    },
+    {
+      "version": "1.2.0",
+      "released": "2026-12-29",
+      "asset": {
+        "url": "https://github.com/YosemiteClam/Vice-Wraps-/releases/download/gameplay/Vice.Wraps.1.2.zip",
+        "sha256": "cd6892ceefed85275019e89398e99c7d54394ac34e31b51e4b511c20e190d5b6",
+        "size": 180114
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "plugins/**",
+          "to": "{exe}/plugins/"
+        },
+        {
+          "from": "scripts/**",
+          "to": "{exe}/scripts/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "107 designs, twelve of them made for this mod."
       }
     }
   ]

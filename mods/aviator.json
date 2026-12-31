@@ -67,6 +67,118 @@
       "keep_on_update": [
         "{mods}/AVIator/AVIator.ini"
       ]
+    },
+    {
+      "version": "0.19.1",
+      "released": "2026-12-24",
+      "asset": {
+        "url": "https://github.com/larrys-systems/AVIator/releases/download/v0.19.1/AVIator-0.19.1.zip",
+        "sha256": "317e0018072f354cb1cce90395e62f0edc4b41cfd61853150c008419b1dc406a",
+        "size": 7337559
+      },
+      "builds": {
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "AVIator.asi",
+          "to": "{mods}/"
+        },
+        {
+          "from": "AVIator/**",
+          "to": "{mods}/AVIator/"
+        }
+      ],
+      "keep_on_update": [
+        "{mods}/AVIator/AVIator.ini"
+      ],
+      "changelog": {
+        "en": "A small update: the preset \"Real life\" now brings first person and the cold start with it.\n\n> **Early version, not stable yet.** It passes all offline tests, but this change hasn't been tried in the game yet. Expect bugs, and expect handling and settings to change.\n\n## New\n\n- **Real life switches on first person and the cold start.** You can switch either off again and it stays Real life. Picking another preset puts both back to what they were.\n\n## Good to know\n\n- If you already fly with Real life, updating changes nothing by itself. Pick another preset and then Real life again, or switch the two on in the menu.\n- If you pick it in the air, the engine keeps running. The cold start begins the"
+      }
+    },
+    {
+      "version": "0.19.0",
+      "released": "2026-12-24",
+      "asset": {
+        "url": "https://github.com/larrys-systems/AVIator/releases/download/v0.19.0/AVIator-0.19.0.zip",
+        "sha256": "8c6c2db0029e6de53e977dc78b5c67d7bf70bc6f4ae982e4ed9148bad5b72b06",
+        "size": 7336069
+      },
+      "builds": {
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "AVIator.asi",
+          "to": "{mods}/"
+        },
+        {
+          "from": "AVIator/**",
+          "to": "{mods}/AVIator/"
+        }
+      ],
+      "keep_on_update": [
+        "{mods}/AVIator/AVIator.ini"
+      ],
+      "changelog": {
+        "en": "First person, full gamepad support, battle damage and a cold start by hand.\n\n> **Early version, not stable yet.** It passes all offline tests. First person, the cold start and rotors that come off were tried in the game. Other new parts have had little or no flying yet. Expect bugs, and expect handling and settings to change.\n\n## New\n\n- **First person.** Press N (gamepad: LB + RB, then B) to see through your character's eyes. You can set the field of view and the position of your eyes on the menu page VIEW. The view stays still in the cockpit instead of swaying with the head.\n- **Gamepad.** Sticks and triggers are read directly, pedals are on LB and RB, and LB + RB with a button reaches AVIa"
+      }
+    },
+    {
+      "version": "0.18.0",
+      "released": "2026-12-23",
+      "asset": {
+        "url": "https://github.com/larrys-systems/AVIator/releases/download/v0.18.0/AVIator-0.18.0.zip",
+        "sha256": "1045323281f2f06f99b54702cb4e5697058edae53e0c836d72588146a0413607",
+        "size": 4607952
+      },
+      "builds": {
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "AVIator.asi",
+          "to": "{mods}/"
+        },
+        {
+          "from": "AVIator/**",
+          "to": "{mods}/AVIator/"
+        }
+      ],
+      "keep_on_update": [
+        "{mods}/AVIator/AVIator.ini"
+      ],
+      "changelog": {
+        "en": "Real cockpit sounds, real bird strikes and a real engine fire.\n\n> **Early version, not stable yet.** It passes all offline tests, and the new sounds and bird strikes worked in a first flight in the game. Expect bugs, and expect handling and settings to change.\n\n## New\n\n- **Cockpit sounds like in real helicopters.** A chime comes before failure warnings, a different one for serious and for lesser faults. \"Check height\" sounds when you sink through a height you choose (40 m by default). The rotor has its own tones for too slow and too fast.\n- **Real bird strikes.** One only happens when one of the game's own birds goes through your main rotor, no longer at random.\n- **A real engine fire.** The"
+      }
+    },
+    {
+      "version": "0.17.1",
+      "released": "2026-12-23",
+      "asset": {
+        "url": "https://github.com/larrys-systems/AVIator/releases/download/v0.17.1/AVIator-0.17.1.zip",
+        "sha256": "452269bcaa206fc3867b95367a44e9cb37f8820d8360e81f8a856e0f07d9a13f",
+        "size": 4680789
+      },
+      "builds": {
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "AVIator.asi",
+          "to": "{mods}/"
+        },
+        {
+          "from": "AVIator/**",
+          "to": "{mods}/AVIator/"
+        }
+      ],
+      "keep_on_update": [
+        "{mods}/AVIator/AVIator.ini"
+      ],
+      "changelog": {
+        "en": "The first release of AVIator: a realistic helicopter mod for GTA 6 (GTA VI) story mode.\n\n> **Early version, not stable yet.** It passes all offline tests, but this build has not been flown in the real game yet. Expect bugs, and expect handling and settings to change.\n\n## What it does\n\n- Rotor flight model for all nine helicopters, with presets from arcade to real life\n- Glass cockpit or a display in the game's own style, with a cockpit voice\n- Obstacle radar, traffic warnings and landing guidance to your waypoint\n- Engine, tail rotor, hydraulics and other failures, and help with landing without an engine\n- Fuel, engine heat, wind, rain, ice and birds\n- Every setting in an in-game menu (F1)\n\n"
+      }
     }
   ]
 }

@@ -17,7 +17,7 @@
     "en": "Stream the native iFruit to Android or a browser while playing in third person. Single VISE plugin for stock Vodka with built-in QR pairing, touch, gyro aiming and camera controls."
   },
   "how_to_use": {
-    "en": "Use stock Vodka with SDL3. Close other phone mods. Start the game, open http://127.0.0.1:18767/ on the PC and scan the QR on a trusted LAN. Return focus to the game. Restart after changing plugins."
+    "en": "Use stock Vodka with SDL3 and VISE. Disable Phone2D, other phone companions and competing camera plugins. Compatible VISE apps can stay enabled. Start the game and open http://127.0.0.1:18767/ on the PC. Install or update the Android app, then choose Pair Android securely and scan the new code on a trusted LAN. Return focus to the game. Restart after changing plugins."
   },
   "images": [
     "https://raw.githubusercontent.com/iggut/gta6-ifruit-companion/main/docs/images/android-setup.png",
@@ -237,6 +237,28 @@
       "keep_on_update": [],
       "changelog": {
         "en": "Share a selected Android app on the in-game Android tile. Install the matching Android 0.9.0 app, choose Pair Android securely and confirm the PC address. Auto uses encrypted UDP for moving pictures and falls back to TCP. Update both ends for sharing.\n\nStock Vodka on Radeon with Proton can close with GPU device loss if the phone opens just as the HUD appears. This has happened with and without iFruit. Wait until the HUD settles before opening the phone."
+      }
+    },
+    {
+      "version": "1.0.0",
+      "released": "2026-12-30",
+      "asset": {
+        "url": "https://github.com/iggut/gta6-ifruit-companion/releases/download/v1.0.0/ifruit-companion-vodka-vise.zip",
+        "sha256": "92743dd8d9681f76a9f4ae3abaa9fdb82764242585b506be64cc329d50c86183",
+        "size": 6285019
+      },
+      "builds": {
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "plugins/ifruit-companion.asi",
+          "to": "{exe}/plugins/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "Driving directions, Camera Pro and VISE Apps support. Install the bundled Android update. The manager installs only the plugin. The optional Apps, Palmshift and TRAP touch helpers require the separate checked installer."
       }
     }
   ]

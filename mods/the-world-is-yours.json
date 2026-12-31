@@ -68,6 +68,37 @@
       "keep_on_update": [],
       "changelog": {
         "en": "- Moving money from the Bank of Hialeah to BuckMe works now, through VC Network 1.7.1. The mod and its save are the same as in 1.0.0."
+      },
+      "available": false
+    },
+    {
+      "version": "1.0.1.1",
+      "released": "2026-12-28",
+      "asset": {
+        "url": "https://github.com/boink821-ux/TheWorldIsYours/releases/download/v1.0.1/The.World.Is.Yours.1.0.1_1.zip",
+        "sha256": "1c913688d63e9c6a2081140587ce6749949d00cc15685056199403dd026ba794",
+        "size": 151262121
+      },
+      "builds": {
+        "vodka": "works",
+        "larpcity": "untested",
+        "larp-more-better": "untested",
+        "larp-more-better-native": "untested",
+        "victory-bogdy": "broken"
+      },
+      "install": [
+        {
+          "from": "The World Is Yours 1.0.1/mods/TheWorldIsYours.dll",
+          "to": "{mods}/"
+        },
+        {
+          "from": "The World Is Yours 1.0.1/mods/TheWorldIsYours.save",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "The same version, uploaded again by the author."
       }
     }
   ]

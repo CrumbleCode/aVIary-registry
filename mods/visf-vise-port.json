@@ -213,6 +213,41 @@
       "changelog": {
         "en": "# VISF-VISE-Port 1.2.7\r\n\r\n> **18+ ONLY.** Explicit sexual content between fictional adults. Do not download it if you are under 18, or where such content is not allowed.\r\n\r\nAn unofficial fork of [VISF](https://github.com/fxceless/VISF) by fxceless (`v0.1.25-wip`) that starts and works next to VISE and Custom Radio. It is not supported by the author of VISF.\r\n\r\nThis version is about the street clients, the dances and the questions of the strip club. **VISE is required**, as since 1.2.6. It also has what was made for the earlier versions, such as the options in a car that can be hidden, the saved positions, the six languages and the Rhythm Minigame.\r\n\r\n**In the zip:** the mod (`visf.dll`), 25 "
       }
+    },
+    {
+      "version": "1.2.8",
+      "released": "2026-12-30",
+      "asset": {
+        "url": "https://git.gtahub.st/froudump/VISF-VISE-Port/releases/download/v1.2.8/VISF-VISE-Port-1.2.8.zip",
+        "sha256": "b5781cdeed56e0e168bdb0034823d6d01547376c07713b23332a32c141ae65da",
+        "size": 74355888
+      },
+      "builds": {},
+      "install": [
+        {
+          "from": "mods/visf.dll",
+          "to": "{mods}/"
+        },
+        {
+          "from": "mods/intimacy/**",
+          "to": "{mods}/intimacy/"
+        },
+        {
+          "from": "mods.ini",
+          "to": "{exe}/"
+        },
+        {
+          "from": "intimacy-keys.ini",
+          "to": "{exe}/"
+        }
+      ],
+      "keep_on_update": [
+        "{exe}/mods.ini",
+        "{exe}/intimacy-keys.ini"
+      ],
+      "changelog": {
+        "en": "# VISF-VISE-Port 1.2.8 for Larp More Better (LMB) and VODKA\r\n\r\n> **18+ ONLY.** Explicit sexual content between fictional adults. Do not download it if you are under 18, or where such content is not allowed.\r\n\r\nAn unofficial fork of [VISF](https://github.com/fxceless/VISF) by fxceless (`v0.1.25-wip`). It is not supported by the author of VISF, nor by the authors of LMB or VODKA.\r\n\r\n**One zip for both launchers:** Larp More Better 0.9.1 and VODKA. The steps are not the same: see [Installation](#installation). **VISE is required.** 1.2.8 has not been played with VODKA yet: if you use it there, please tell us how it goes.\r\n\r\n**In the zip:** the complete mod. `visf.dll`, 25 animation packs with 1"
+      }
     }
   ]
 }

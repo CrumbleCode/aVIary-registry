@@ -164,6 +164,39 @@
       "changelog": {
         "en": "## Kuro MDRenu v0.2.3\n\n### Highlights\n- **Do Not Disturb (Live, Tools & Unlocks)**: Promoted out of DevMode into standard **Tools & Unlocks** with automatic [General] phoneDnd INI persistence (default \false). Uses the game's official incoming-call goal context (\u0000x61C1B6BF) with **zero binary hooks** and live ON/OFF toggling without restarting—suppressing incoming calls in free roam while keeping phone apps, camera, texts, and outgoing calls working, and automatically disengaging under Story Lock. *(Regular incoming calls live-verified; forced-call edge cases remain unverified.)*\n- **Register High-End Car & Stale Slot 0 Protection**: Promoted **Register High-End Car** (locked-tracker strip + "
       }
+    },
+    {
+      "version": "0.2.4",
+      "released": "2026-12-31",
+      "asset": {
+        "url": "https://github.com/ChuuniGuild/Kuro-MDRenu/releases/download/v0.2.4/KuroMDRenu-v0.2.4.zip",
+        "sha256": "93bec0202dd2d89e6601c2a1879a6b9f6b9994416449ef4347d11b9f935aa948",
+        "size": 1461638
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "KuroMDRenu.asi",
+          "to": "{exe}/plugins/"
+        },
+        {
+          "from": "KuroMDRenu.ini",
+          "to": "{exe}/plugins/"
+        },
+        {
+          "from": "assets/**",
+          "to": "{exe}/plugins/assets/"
+        }
+      ],
+      "keep_on_update": [
+        "{exe}/plugins/KuroMDRenu.ini"
+      ],
+      "changelog": {
+        "en": "## Kuro MDRenu v0.2.4\n\n### Highlights\n- **VISE v1.2.2 (C ABI 1.11) & liquor worm Native PC Renderer Support**: Upgraded SDK headers to VISE v1.2.2 with automatic ABI 1.1–1.11 host negotiation (backward-compatible down to VISE v0.3.2). Updated all six target-image consumers to use VISE `host->target_image()` (and HUSTLER2 `.pcdata` original-size metadata fallback) for expanded mapped images (`SizeOfImage > 0x0B06D000`), restoring Do Not Disturb (Story Lock), No Forced Cam, Vehicle Registration, Unlocks, and DevMode traces under Native PC Renderer.\n- **VISE `native_items` Hook-Overlap Hardening**: Decoupled the optional DevMode `UNLOCK_IS_UNLOCKED` (`0x01500390`) poll observer from the 17 core"
+      }
     }
   ]
 }

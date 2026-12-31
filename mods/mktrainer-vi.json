@@ -314,6 +314,31 @@
       "changelog": {
         "en": "## Highlights\n\n- **Vehicle previews** — Highlight a model in **Spawn Vehicle** to see an original drawing in your menu colours. Each model keeps the same illustration. Bodywork, paint and parts can differ when you spawn it.\n- **Police search** — Type `police` or `cop` to see the full selection. You can also search by the base vehicle name when available.\n- **Local lists** — Vehicles and NPCs appear after a background scan. Props and buildings appear as you explore. **Find Song** adds tracks as you listen. Some entries show IDs or station numbers until a label is available.\n- **Menu choices** — Police vehicles and weapon presets have short descriptions. The workshop lists parts for your curre"
       }
+    },
+    {
+      "version": "0.3.1",
+      "released": "2026-12-31",
+      "asset": {
+        "url": "https://github.com/mikakod/MKTrainerVI/releases/download/v0.3.1/MKTrainerV0.3.1.zip",
+        "sha256": "bd27baf6fe756b899bd092c2bcbb36563d97290519db34bd11b444d03815d63d",
+        "size": 2931642
+      },
+      "builds": {
+        "darner": "untested",
+        "larpcity": "untested",
+        "victory": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "mktrainervi.dll",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "## Highlights\n\n- **Live Preview** — Scroll through parts, liveries and paint. Press Enter to keep a change or Back to cancel. Paint Studio adds Restore Original Paint.\n- **Share codes** — Copy saved vehicles, outfits, scenes and themes to the clipboard. Check saved names before sharing.\n- **Custom Radio** — Use Headphones Mode on foot and across vehicles. Choose from six EQ presets or adjust ten bands. Spotify Alt-Tab Pause is optional.\n- **World controls** — Set the clock in five-minute steps or sync to your PC. Adjust Visual Mood, darken distant lights and unlock nearby doors. Mission-Safe Weather restores your choices in free roam.\n- **Teleport and save guards** — Trips requested on the m"
+      }
     }
   ]
 }

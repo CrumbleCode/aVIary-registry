@@ -373,6 +373,69 @@
       "changelog": {
         "en": "The biggest update so far: Leonida orders fish from you.\r\n\r\n- Fish orders: a new app on Jason's phone. 28 restaurants, bars and shops pin notes to your board. Accept up to 3, catch the fish, deliver them and get the stamp. Regular customers give stars and pay more.\r\n- Accepted orders hang on your screen: what is missing, how much time is left, what the buyer asks for.\r\n- Fish Book: all 49 species with photo, place, time and your record.\r\n- Order book, map with navigation, and a pocket watch for night orders.\r\n- 30 fish buyers instead of 7, and you can sell to the staff: hold L2 at a waiter, bartender or shopkeeper.\r\n- The cooler comes right beside you or onto your boat, and can be put away w"
       }
+    },
+    {
+      "version": "1.8.1",
+      "released": "2026-12-30",
+      "asset": {
+        "url": "https://github.com/Patasnijak/fish-basket/releases/download/v1.8.1/FishBasket-1.8.1.zip",
+        "sha256": "b4b0d548c89da9c57377606e9d184d3a5f20e2d8eda9ff59d0b15018cd22ddc7",
+        "size": 18109219
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "FishBasket/Patasnijak_FishBasket.luau",
+          "to": "{exe}/scripts/"
+        },
+        {
+          "from": "FishBasket/Patasnijak_FishBasket_parts.luau",
+          "to": "{exe}/scripts/lib/"
+        },
+        {
+          "from": "FishBasket/Patasnijak_FishBasket_text.luau",
+          "to": "{exe}/scripts/lib/"
+        },
+        {
+          "from": "FishBasket/Patasnijak_FishBasket_glow.png",
+          "to": "{exe}/scripts/"
+        },
+        {
+          "from": "FishBasket/Patasnijak_FishBasket_button.png",
+          "to": "{exe}/scripts/"
+        },
+        {
+          "from": "FishBasket/Patasnijak_FishBasket_cross.png",
+          "to": "{exe}/scripts/"
+        },
+        {
+          "from": "FishBasket/Patasnijak_FishBasket_circle.png",
+          "to": "{exe}/scripts/"
+        },
+        {
+          "from": "FishBasket/Patasnijak_FishBasket/**",
+          "to": "{exe}/scripts/Patasnijak_FishBasket/"
+        },
+        {
+          "from": "FishBasket/plugins/Patasnijak_FishScale.asi",
+          "to": "{exe}/plugins/"
+        },
+        {
+          "from": "FishBasket/Patasnijak_FishBasket_book.luau",
+          "to": "{exe}/scripts/lib/"
+        },
+        {
+          "from": "FishBasket/Patasnijak_FishBasket_orders.luau",
+          "to": "{exe}/scripts/lib/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "Small fixes from your reports. Thank you!\r\n\r\n- Fixed: your stash bag could disappear when you took the cooler while carrying it. Jason now asks you to put the bag down first (#5).\r\n- Fixed: standing right at the cooler, its button could stay away until you walked off and came back.\r\n- Fixed: PlayStation buttons with an Xbox controller after installing by hand. The two files for PlayStation prompts are now in a folder of their own, PlayStation-buttons (#6).\r\n- TURN_BUTTON = \"A\" or \"X\" now also counts for the app on the phone.\r\n\r\nNeeds VISE 1.1.0 or newer. Tested with VISE 1.2.1 on Larp More Better 0.8.1.\r\n\r\nInstall or update: close the game, unpack the zip and run Install-Patasnijak.cmd → 1. "
+      }
     }
   ]
 }

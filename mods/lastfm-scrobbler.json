@@ -139,6 +139,27 @@
         }
       ],
       "keep_on_update": []
+    },
+    {
+      "version": "1.5.0",
+      "released": "2026-12-31",
+      "asset": {
+        "url": "https://github.com/dumpsabfuck/gta6-lastfm/releases/download/v1.5.0/gta6-lastfm.zip",
+        "sha256": "beb0b3cb75bb4eade769cbbac4a718ae98c8eb80e4b33e829ee594b6c654c0a2",
+        "size": 1048509
+      },
+      "builds": {},
+      "install": [
+        {
+          "from": "packages/**",
+          "to": "{exe}/packages/"
+        },
+        {
+          "from": "plugins/lastfm-lock.asi",
+          "to": "{exe}/plugins/"
+        }
+      ],
+      "keep_on_update": []
     }
   ]
 }

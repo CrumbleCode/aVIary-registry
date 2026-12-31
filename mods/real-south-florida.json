@@ -197,6 +197,33 @@
       "changelog": {
         "en": "## What's new in 1.11.6\n\n- **The installer** tells you when your VISE is older than 1.2.1.\n\n### Install\n1. Close the game.\n2. Extract the zip into a folder and double-click **Install.bat**.\n3. Press **Install** (or **Update** if an older version is there), then start the game.\n\nWorks with VISE 0.9.5 or newer, but please use 1.2.1 or newer.\n"
       }
+    },
+    {
+      "version": "1.11.7",
+      "released": "2026-12-30",
+      "asset": {
+        "url": "https://github.com/ZBGC/Real-South-Florida/releases/download/v1.11.7/Real-South-Florida-v1.11.7.zip",
+        "sha256": "2c9231d336ce7360757e2f28e26d4ad39e063cb456b4e272cc4819334db7d5d2",
+        "size": 11421241
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "bin/mods/**",
+          "to": "{exe}/mods/"
+        },
+        {
+          "from": "bin/scripts/**",
+          "to": "{exe}/scripts/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "## What's new in 1.11.7\n\n- **Installer in Chinese:** the installer window has a language menu now (English and Simplified Chinese). Made by [Coalmeow](https://github.com/Coalmeow), thank you!\n\n### Install\n1. Close the game.\n2. Extract the zip into a folder and double-click **Install.bat**.\n3. Press **Install** (or **Update** if an older version is there), then start the game.\n\nWorks with VISE 0.9.5 or newer, but please use 1.2.2.\n"
+      }
     }
   ]
 }

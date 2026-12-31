@@ -344,6 +344,32 @@
       "changelog": {
         "en": "## What's new in 1.8.3\n\n- **The installer** tells you when your VISE is older than 1.2.1.\n\n### Install\n1. Close the game.\n2. Extract the zip into a folder and double-click **Install.bat**.\n3. Press **Install** (or **Update** if an older version is there), then start the game.\n\nWorks with VISE 0.9.5 or newer, but please use 1.2.1 or newer.\n"
       }
+    },
+    {
+      "version": "1.8.4",
+      "released": "2026-12-30",
+      "asset": {
+        "url": "https://github.com/ZBGC/Real-Apps-VI/releases/download/v1.8.4/Real-Apps-VI-v1.8.4.zip",
+        "sha256": "5005ecf6fb1d8dc00be3a4ab9064cb4220c716f050244af10c8d7286b5dd64f8",
+        "size": 3578897
+      },
+      "builds": {},
+      "install": [
+        {
+          "from": "bin/scripts/**",
+          "to": "{exe}/scripts/"
+        },
+        {
+          "from": "bin/mods/**",
+          "to": "{exe}/mods/"
+        }
+      ],
+      "keep_on_update": [
+        "{exe}/scripts/lib/real_apps_vi_config.luau"
+      ],
+      "changelog": {
+        "en": "## What's new in 1.8.4\n\n- **Installer in Chinese:** the installer window has a language menu now (English and Simplified Chinese). Made by [Coalmeow](https://github.com/Coalmeow), thank you!\n\n### Install\n1. Close the game.\n2. Extract the zip into a folder and double-click **Install.bat**.\n3. Press **Install** (or **Update** if an older version is there), then start the game.\n\nWorks with VISE 0.9.5 or newer, but please use 1.2.2.\n"
+      }
     }
   ]
 }

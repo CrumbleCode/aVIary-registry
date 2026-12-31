@@ -63,6 +63,33 @@
       "changelog": {
         "en": "The first release of Ofhorse. GTA VI has horses, saddles and a whole state to ride across; now it has riding too.\n\n**What's in it**\n\n- **Call a horse** with H (D-pad left). It's brought to you, or comes back if it wandered off.\n- **Get on and off** with F (Triangle / Y): a foot in the stirrup and a swing up into the saddle, then the same thing backwards. Borrowed from the game's quad bike. The horse hasn't noticed.\n- **Walk, trot and gallop** with WASD or the left stick; hold sprint to gallop.\n- **The game's own saddle and blanket**, a bridle fitted to the horse's head in seven sizes, and reins that follow your hands.\n- **A rider who rides**: he breathes when you stop, sways at a walk, sits the trot and leans into the gallop.\n- **Camera bob** that moves with the horse's stride.\n- **P (D-pad right)** puts you in the game's other seats, the quad bike or the back of a motorbike. Nobody asked for this.\n\n**Install**\n\nYou need GTA VI 1.0.2.1 and [VISE](https://github.com/letilav0/VISE) v0.9.0 or newer. Unzip `Ofhorse-1.0.0.zip` into your game folder (it holds `scripts/horseride.luau` and the tack and animations in `mods/stream/addon/`), then start or restart the game.\n\n**Known quirks**\n\n- The horse steers itself where you point, so it takes tight corners like it's thinking about it.\n- Jason rides each gait at the right rhythm but not always on the same beat as the hooves. First lesson.\n"
       }
+    },
+    {
+      "version": "1.0.1",
+      "released": "2026-12-30",
+      "asset": {
+        "url": "https://github.com/keiranross/Ofhorse/releases/download/v1.0.1/Ofhorse-1.0.1.zip",
+        "sha256": "633bd67856160e992c0fcaec9d383420311ba1d3706133cd6fff7e9a0e5cffe9",
+        "size": 7742035
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "scripts/horseride.luau",
+          "to": "{exe}/scripts/"
+        },
+        {
+          "from": "mods/stream/addon/**",
+          "to": "{exe}/mods/stream/addon/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "Ofhorse 1.0.1: the horse no longer gets involved while you're in a car.\n\n**Fixed**\n\n- **H, D-pad left and F in a vehicle.** Those are the car's headlights, radio and door, but Ofhorse also took them as \"call a horse\" or \"get on\", which broke your controls. In a vehicle they're now only the car's. On foot nothing has changed.\n\nThanks to **@gw1337x** for finding it and working out the fix.\n\n**Update**\n\nUnzip `Ofhorse-1.0.1.zip` into your game folder and let it replace the old files. Only `scripts/horseride.luau` has changed since 1.0.0, so that file alone is enough if you already have Ofhorse.\n\nYou need GTA VI 1.0.2.1 and [VISE](https://github.com/letilav0/VISE) v0.9.0 or newer.\n"
+      }
     }
   ]
 }

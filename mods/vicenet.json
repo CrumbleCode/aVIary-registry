@@ -546,6 +546,38 @@
       "changelog": {
         "en": "# ViceNet 2.5.2\r\n\r\nThis release consolidates all changes after **2.4.9**, including 2.5.0, 2.5.1 and 2.5.2. It brings a persistent property and business identity system, smarter employee placement, Fish Audio integration and major performance improvements for large saves.\r\n\r\n## 🏢 Property & Business Registry\r\n\r\n- Properties and businesses now have permanent IDs. Alternate names, location-catalogue entries and native game records resolve to the same place, including existing references from saves, quests, rent, ownership, staff, dashboard edits and external mods.\r\n- Duplicate detection uses verified IDs, known aliases, coordinates, height and property type, not AI or fuzzy name matching. Dist"
       }
+    },
+    {
+      "version": "2.5.6",
+      "released": "2026-12-31",
+      "asset": {
+        "url": "https://github.com/trevaun23/ViceNET/releases/download/2.5.5/ViceNet-2.5.6-vise.zip",
+        "sha256": "20f0395f9c96a8d533d74aaf3e806d6d70cc2fd6b94c48420a71648e1be5172f",
+        "size": 18091626
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "ViceNet-2.5.6-vise/bin/plugins/ViceNet.asi",
+          "to": "{exe}/plugins/"
+        },
+        {
+          "from": "ViceNet-2.5.6-vise/bin/plugins/ViceNet/**",
+          "to": "{exe}/plugins/ViceNet/",
+          "program": true
+        },
+        {
+          "from": "ViceNet-2.5.6-vise/bin/scripts/lib/vicenet_phone_screen.luau",
+          "to": "{exe}/scripts/lib/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "New version by the author, see the release page."
+      }
     }
   ]
 }

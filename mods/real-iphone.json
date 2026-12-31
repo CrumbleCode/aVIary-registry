@@ -223,6 +223,29 @@
       "changelog": {
         "en": "## What's new in 1.3.3\n\n- **The installer** tells you when your VISE is older than 1.2.1. Version 1.1.0 turned the phone layout files down, 1.2.0 and newer accept them.\n\n### Install\n1. Close the game.\n2. Extract the zip into a folder and double-click **Install.bat**.\n3. Press **Install** (or **Update** if an older version is there), then start the game.\n\nWorks with VISE 1.0.0 or newer, but please use 1.2.1 or newer.\n"
       }
+    },
+    {
+      "version": "1.3.4",
+      "released": "2026-12-30",
+      "asset": {
+        "url": "https://github.com/ZBGC/Real-iPhone/releases/download/v1.3.4/Real-iPhone-v1.3.4.zip",
+        "sha256": "29f7ae71b1a9927b4297f33848329dd07d72e249660b7097b471219033ed5da5",
+        "size": 5076789
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "bin/mods/**",
+          "to": "{exe}/mods/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "## What's new in 1.3.4\n\n- **Installer in Chinese:** the installer window has a language menu now (English and Simplified Chinese). Made by [Coalmeow](https://github.com/Coalmeow), thank you!\n\n### Install\n1. Close the game.\n2. Extract the zip into a folder and double-click **Install.bat**.\n3. Press **Install** (or **Update** if an older version is there), then start the game.\n\nWorks with VISE 1.0.0 or newer, but please use 1.2.2.\n"
+      }
     }
   ]
 }

@@ -292,6 +292,29 @@
       "changelog": {
         "en": "## What's new\n\n**The hood camera works on motorbikes.** A bike carries none of the car body parts the camera used to hang from, so it fell through to a generic spot in front of the bars. It now mounts on the bike's own screen, handlebars or the tops of the forks, whichever that model has, and the log names the one it found:\n\n`Driving Overhaul: hood camera hood bone handlebars (+0.44 m from centre)`\n\n- Looking back still uses the fixed spot behind the bike; a bike has no rear part to hang from.\n- The view leans with the bike the way a helmet camera does, because the rotation is copied from the vehicle.\n\n## Fixed\n\n**The hood camera no longer breaks up and comes back at low frame rates.** Three"
       }
+    },
+    {
+      "version": "0.7.0",
+      "released": "2026-12-30",
+      "asset": {
+        "url": "https://github.com/atef1995/gta6-driving-overhaul/releases/download/v0.7.0/DrivingOverhaul-v0.7.0.zip",
+        "sha256": "06051a3627cd91c9102aee5f829caebd50bba8fa6a2a008d5bfc89f2e408b865",
+        "size": 260217
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "DrivingOverhaul.asi",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "Three camera views (F10 bonnet, F8 seat, F5 interior) that also work on bikes, boats, planes and helicopters, and a menu in groups."
+      }
     }
   ]
 }

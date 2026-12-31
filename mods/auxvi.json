@@ -249,6 +249,33 @@
       "changelog": {
         "en": "**AuxVI now works on Darner, and the phone shows only the app you use.** With automatic updates on, this version comes by itself.\n\n**New**\n\n- **Darner.** The station, the cover panel, songs and the phone app were tried in the game on Darner 2026.12.27.01 and 2026.12.28.01, with VISE 1.2.0 and 1.2.1, YouTube without an account, the keyboard and a scripted controller. The set-up program finds Darner too. Not tried there: a real controller, Spotify.\n- **Skip inside a song.** In the panel, hold `Y` and press `RT` to go 10 seconds on, or `LT` to go 10 seconds back. On the keyboard: `.` and `,`.\n- **One app on the phone.** With Spotify set up you see only the Spotify app, with YouTube only YouTube"
       }
+    },
+    {
+      "version": "0.10.4",
+      "released": "2026-12-30",
+      "asset": {
+        "url": "https://github.com/MenfaMAN/auxvi/releases/download/v0.10.4/auxvi-0.10.4.zip",
+        "sha256": "d2897677fbfe17a3c127065bac389702a47175383bbc16eec18e53aa4bcdfba1",
+        "size": 2873842
+      },
+      "builds": {
+        "clancy": "untested",
+        "larp-more-better": "untested",
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "plugins/**",
+          "to": "{exe}/plugins/"
+        }
+      ],
+      "keep_on_update": [
+        "{exe}/plugins/spotify_radio.ini"
+      ],
+      "changelog": {
+        "en": "**Controllers now work with AuxVI on native larp-more-better and native Clancy.** With automatic updates on, this version comes by itself.\n\n**Fixed**\n\n- **PlayStation controllers on native larp-more-better 0.9.x did nothing in the panel.** AuxVI looked for the controller in the wrong file there. The native mode of Clancy 3.1 had the same fault.\n- In both, presses in the panel also reached the game, from any controller and from the keyboard.\n- Your Spotify name is no longer written to `vise.log`. Logs from older versions can still hold it, and any log can list songs you played.\n\n**Tried and not tried**\n\n- Native larp-more-better 0.9.1 with VISE 1.2.2 was tried in the game, with a scripted con"
+      }
     }
   ]
 }

@@ -31,6 +31,9 @@
     {
       "id": "kerosene",
       "min": "0.10.0-alpha"
+    },
+    {
+      "id": "vicehook"
     }
   ],
   "conflicts": [],

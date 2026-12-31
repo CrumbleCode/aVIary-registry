@@ -265,6 +265,29 @@
       "changelog": {
         "en": "# ⚠️ NOT TESTED IN THE GAME YET\n\n**Because of technical problems on my PC I could not test 5.2.0 in the game itself.** The automatic tests of the mod passed, but Route and Tour have not been tried in real play. If something does not work, please tell me in the [issues](https://github.com/Kindeeer/Local-Interactive/issues), any feedback is welcome!\n\nIf you want the version that was tested in the game, stay on [5.1.1](https://github.com/Kindeeer/Local-Interactive/releases/tag/v5.1.1).\n\n## Local-Interactive 5.2.0\n\n**Route and Tour: the GPS now goes from one missing thing to the next by itself.**\n\n![A route through what is still missing](https://raw.githubusercontent.com/Kindeeer/Local-Interacti"
       }
+    },
+    {
+      "version": "6.0.0",
+      "released": "2026-12-30",
+      "asset": {
+        "url": "https://github.com/Kindeeer/Local-Interactive/releases/download/v6.0.0/local-interactive-6.0.0.zip",
+        "sha256": "c8a3a55221747e82a489d5b463e35ecdc86d48fd9aa8cfeb78442f37e22c1089",
+        "size": 52033111
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "mods/**",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "## Local-Interactive 6.0.0\n\n**Icon and window themes, Better GPS, an album, teleport and over 2,300 new places.**\n\nLocal-Interactive started as an achievements mod. It has grown since then, and today it is mostly a checklist and map for a 100% playthrough. If your port already has its own achievements, you can turn ours off in the settings.\n\n- **Eight looks for the icons and the windows**: Cyberpunk, Pixel art, Brutalism, Sunset, Comic, Stamp, Glass and Minimal. The usual one stays until you pick another. Make the icons smaller or larger (70% to 150%) and more or less see-through, and choose how many show on the minimap: 5, 10, 20 or all that fit.\n- **Better GPS.** Arrows on the road, turn s"
+      }
     }
   ]
 }

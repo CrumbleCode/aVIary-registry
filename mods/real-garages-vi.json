@@ -464,6 +464,53 @@
       "changelog": {
         "en": "## 0.30.3: Sunshine, back on your phone\n\nNo Sunshine app on your phone, though everything was installed right? If you use VIper's mod manager, this fixes it.\n\n> **Coming soon:** Linux! The next version for PengVIn is being tested right now, made together with @gw1337x and @ARLeviss.\n\n### Fixed\n- **No Sunshine app with VIper.** VIper turns on a VISE setting that runs plugins from another folder, and the mod then couldn't find its own phone app. Now it does, with that setting on or off. Thank you for the report and the logs, @I-Want-Ninja! #18\n- **Your settings and pictures, too.** With that same setting on, `real-garages-vi.ini` was ignored, and your vehicles could show icons instead of their"
       }
+    },
+    {
+      "version": "0.34.0",
+      "released": "2026-12-31",
+      "asset": {
+        "url": "https://github.com/korpsicle/real-garages-vi/releases/download/v0.34.0/real-garages-vi-0.34.0.zip",
+        "sha256": "ab03fb48c41f838629dadd84979f9a39b6639dc1afbc1813ff4b53f5ad84c86d",
+        "size": 3863616
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "plugins/*.asi",
+          "to": "{exe}/plugins/"
+        },
+        {
+          "from": "plugins/real-garages-vi.ini",
+          "to": "{exe}/plugins/"
+        },
+        {
+          "from": "plugins/rgvi-phone/rgvi-phone-host.exe",
+          "to": "{exe}/plugins/rgvi-phone/",
+          "program": true
+        },
+        {
+          "from": "scripts/*.luau",
+          "to": "{exe}/scripts/"
+        },
+        {
+          "from": "scripts/lib/**",
+          "to": "{exe}/scripts/lib/"
+        },
+        {
+          "from": "scripts/real_garages_phone/**",
+          "to": "{exe}/scripts/real_garages_phone/",
+          "web": true
+        }
+      ],
+      "keep_on_update": [
+        "{exe}/plugins/real-garages-vi.ini"
+      ],
+      "changelog": {
+        "en": "## 0.34.0: Paint It Your Way | 随心涂装\n\nRafi's whole menu has been reworked, so you can finally find things. Parts are sorted into clear sections, and they say what they are instead of \"Tint 11\". And his new Livery Studio has about 5 million combinations to flip through, right on your vehicle.\n\n> **Coming soon:** the inside of your car. Rafi's interior pages and his stickers are next to get the same overhaul.\n\n### Highlights\n- **A menu you can read.** Browsing at Rafi's is so much easier now:\n  - **Wheels & Tires in sections:** Rims, Tires, Size & Stance and Brakes. Rims are split up the way the game's shops do it, tires by brand and style.\n  - **Real names, not numbers.** Tints, interiors, tri"
+      }
     }
   ]
 }

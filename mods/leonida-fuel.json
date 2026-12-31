@@ -1,0 +1,66 @@
+{
+  "schema": 1,
+  "id": "leonida-fuel",
+  "name": "Leonida Fuel",
+  "author": "Paradox101",
+  "homepage": "https://github.com/Paradox101/leonida-fuel",
+  "license": "GPL-3.0",
+  "kind": "mod",
+  "category": [
+    "gameplay",
+    "vehicles"
+  ],
+  "summary": {
+    "en": "Refuel boats, helicopters and planes: a fuel truck with a mechanic at airfields, helipads and boat pumps.",
+    "nl": "Tank boten, helikopters en vliegtuigen: een tankwagen met monteur op vliegvelden, helipads en bootpompen."
+  },
+  "description": {},
+  "how_to_use": {
+    "en": "Land on a helipad or at an airfield, or moor at a marina pump, and stand still. Press E (D-pad right) to refuel, left arrow (D-pad left) for the amount. Settings are at the top of scripts/brandstof.luau.",
+    "nl": "Land op een helipad of vliegveld, of leg aan bij een pomp in een jachthaven, en sta stil. Druk op E (D-pad rechts) om te tanken, pijl links (D-pad links) voor de hoeveelheid. Instellingen staan bovenaan in scripts/brandstof.luau."
+  },
+  "images": [
+    "https://raw.githubusercontent.com/Paradox101/leonida-fuel/main/images/cover.jpg",
+    "https://raw.githubusercontent.com/Paradox101/leonida-fuel/main/images/features.jpg",
+    "https://raw.githubusercontent.com/Paradox101/leonida-fuel/main/images/fuel-truck-arrived.jpg",
+    "https://raw.githubusercontent.com/Paradox101/leonida-fuel/main/images/mechanic-refueling.jpg"
+  ],
+  "claims": {
+    "files": [],
+    "hotkeys": []
+  },
+  "requires": [
+    {
+      "id": "vise"
+    }
+  ],
+  "conflicts": [],
+  "versions": [
+    {
+      "version": "0.2.2",
+      "released": "2026-12-31",
+      "asset": {
+        "url": "https://github.com/Paradox101/leonida-fuel/releases/download/v0.2.2/leonida-fuel-0.2.2.zip",
+        "sha256": "9930a412d63de5034934a50957c46f5baaad4e3cd11a007d273bb99ac38698e2",
+        "size": 506268
+      },
+      "builds": {},
+      "install": [
+        {
+          "from": "native/scripts/**",
+          "to": "{exe}/scripts/"
+        },
+        {
+          "from": "native/plugins/leonida-hose.asi",
+          "to": "{exe}/plugins/"
+        }
+      ],
+      "keep_on_update": [
+        "{exe}/scripts/brandstof.luau"
+      ],
+      "changelog": {
+        "en": "First version in aVIary."
+      }
+    }
+  ]
+}

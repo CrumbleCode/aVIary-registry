@@ -483,6 +483,38 @@
       "changelog": {
         "en": "### Highlights\r\n\r\n- Fixed bent knees and standing on tiptoe while playing as another character\r\n\r\nRestart needed: yes\r\n\r\n### Bug Fixes\r\n\r\n- **Play as**\r\n  - <details><summary>Fixed bent knees and standing on tiptoe while playing as another character</summary>\r\n    <sub><i>The height of the character was not applied after some game starts. Taller characters then stood too low\r\n    and bent their knees, smaller ones stood on tiptoe.</i></sub>\r\n    </details>\r\n\n<!-- virustotal -->\n### VirusTotal\n\n| File | Engines reporting it | |\n|---|---|---|\n| `ExtendedShops-1.3.4.zip` | 1 / 68 | [report](https://www.virustotal.com/gui/file/4b41f1b96f8d7eb04132e4158f0318c85a897e5f5390ca669e3ea8de1ddcf240) |\n|"
       }
+    },
+    {
+      "version": "1.3.5",
+      "released": "2026-12-31",
+      "asset": {
+        "url": "https://github.com/iMex6K/ExtendedShops/releases/download/v1.3.5/ExtendedShops-1.3.5.zip",
+        "sha256": "5b5e74cbf72d95047fd81b1cf68360b0446c38349c5ffec307a2666959a8b57d",
+        "size": 22067708
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "ExtendedShops-1.3.5/bin/plugins/**",
+          "to": "{exe}/plugins/"
+        },
+        {
+          "from": "ExtendedShops-1.3.5/bin/plugins/ExtendedShops/converter/esconvert.exe",
+          "to": "{exe}/plugins/ExtendedShops/converter/",
+          "program": true
+        },
+        {
+          "from": "ExtendedShops-1.3.5/bin/scripts/**",
+          "to": "{exe}/scripts/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "### Highlights\r\n\r\n- Play as is no longer limited to about 200 story characters: you can also be people from the street, shop staff, police or gang members, close to 2,000 kinds of people\r\n- New preview in the Play as list: you see a character before you select it\r\n- Hugs, kisses and other scenes with a second person line up when you play as someone taller or shorter\r\n- Belly button and nipple piercings in the tattoo studio\r\n- Jason and Lucia can wear each other's flat shoes and baseball jerseys\r\n- The names of NPC styles and NPC clothing can be translated, German is complete\r\n- New buttons in the mod's menu take off NPC clothing, all of it or one kind\r\n- Hold the key for colors and hairstyle"
+      }
     }
   ]
 }

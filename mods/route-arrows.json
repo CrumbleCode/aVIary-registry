@@ -147,6 +147,29 @@
       "changelog": {
         "en": "Route Arrows lays the game's own race arrows on the road along your GPS route in GTA VI, so you can follow the route\nwithout watching the minimap. It runs on [ViceHook](https://github.com/0x000NULL/vicehook) or on PengVIn, and needs no\nother mod.\n\n## What changed since 0.9.2\n\n- **One linked line.** The part that lays and moves the arrows is written anew. When you change lanes, or the game moves\n  its route to another lane, the whole line slides across and no arrow is left behind.\n- **Lane Changes** is now Wave (one arrow after another), Smooth (all together) or Quick (almost at once).\n- **Lead Me Back** is a switch of its own. When you drive beside the route, the first arrows start in front "
       }
+    },
+    {
+      "version": "0.10.1",
+      "released": "2026-12-31",
+      "asset": {
+        "url": "https://github.com/SpysyWeeb/route-arrows/releases/download/v0.10.1/RouteArrows-0.10.1.zip",
+        "sha256": "300a08fa2cb59cdd99cbbda19a453d3ea26a4102f379728001b7ed04e5f45d56",
+        "size": 244079
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "RouteArrows.asi",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "# Route Arrows 0.10.1 (test release)\n\nRoute Arrows lays the game's own race arrows on the road along your GPS route in GTA VI, so you can follow the route\nwithout watching the minimap. It runs on [ViceHook](https://github.com/0x000NULL/vicehook) or on PengVIn, and needs no\nother mod.\n\n## What changed since 0.10.0\n\n- **Lead Me Back works like a chain now.** The line starts at your front bumper and runs straight to where it meets the\n  route. Past that point your driving no longer moves the arrows, so a corner ahead stays put when you swing out wide.\n- **Far off the route, the line starts farther ahead.** More than about 14 m off, the arrows between you and the route go\n  away. They fill in up"
+      }
     }
   ]
 }

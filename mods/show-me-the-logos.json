@@ -76,6 +76,28 @@
       "changelog": {
         "en": "- Rewrite size validations to support executables of various sizes (native runners)\r\n- Ensure Tequila compatiblity (needs more testing) (PR #2 @SixEyedVixen)\r\n\r\n# Installing\r\n### Easy/Automated Install\r\n\r\nDownload the plugin through [vise.website's](https://vise.website/mod/show-me-the-logos) mod hub introduced with VISE 1.0.0, available in the Vise Manager app.\r\n\r\n### Manual Install\r\n\r\nDownload show-me-the-logos.asi from the latest [Release](https://github.com/rubidadium/show-me-the-logos/releases) and place it into your VISE /plugins folder."
       }
+    },
+    {
+      "version": "1.0.2",
+      "released": "2026-12-31",
+      "asset": {
+        "url": "https://github.com/rubidadium/show-me-the-logos/releases/download/1.0.2/show-me-the-logos.asi",
+        "sha256": "1683b44d1992f0edaa528ee9afe95c114a3cae2324909778c8573256b6e2b545",
+        "size": 168960
+      },
+      "builds": {
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "show-me-the-logos.asi",
+          "to": "{exe}/plugins/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "- Changed replay behavior to *not* occur after leaving a store, implementing a memory method similar to [district-logos-always](https://github.com/clemthohere/district-logos-always)\r\n\r\n# Installing\r\n### Easy/Automated Install\r\n\r\nDownload the plugin through [vise.website's](https://vise.website/mod/show-me-the-logos) mod hub introduced with VISE 1.0.0, available in the Vise Manager app.\r\n\r\n### Manual Install\r\n\r\nDownload show-me-the-logos.asi from the latest [Release](https://github.com/rubidadium/show-me-the-logos/releases) and place it into your VISE /plugins folder."
+      }
     }
   ]
 }

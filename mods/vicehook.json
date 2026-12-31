@@ -777,6 +777,51 @@
       "changelog": {
         "en": "For the Xbox Series build v1.0.2.1 (PE timestamp 1794606036).\r\n\r\n**Install / upgrade:** download `ViceHook-0.38.0-windows-x64.zip`, unzip it and double-click **install.bat** (close the game first). If it asks for a menu, Enter picks Kerosene. On Linux or a Mac, run `sh install.sh` in the unzipped folder. By hand: copy bin/ViceHook.dll, bin/ViceLua.asi, bin/ViceLuau.asi, bin/ViceJS.asi, bin/ViceModSdk.asi and, if you want it, bin/ViceMenu.asi into your layer's mods folder.\r\n\r\n**You can change the console key and the plugin reload key in ViceMenu.** They are on the Keys page. Select one, press the new key, and it's saved. Delete turns the key off, and one row puts both back. A key that can't b"
       }
+    },
+    {
+      "version": "0.38.1",
+      "released": "2026-12-30",
+      "asset": {
+        "url": "https://github.com/0x000NULL/vicehook/releases/download/v0.38.1/ViceHook-0.38.1-windows-x64.zip",
+        "sha256": "7c1ad35883c9d06b59e9238a6772ce161a09c485adcce8e7097673f35210977e",
+        "size": 25061114
+      },
+      "builds": {
+        "darner": "untested",
+        "larpcity": "untested",
+        "victory": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "bin/ViceHook.dll",
+          "to": "{mods}/"
+        },
+        {
+          "from": "bin/ViceMenu.asi",
+          "to": "{mods}/"
+        },
+        {
+          "from": "bin/ViceLua.asi",
+          "to": "{mods}/"
+        },
+        {
+          "from": "bin/ViceLuau.asi",
+          "to": "{mods}/"
+        },
+        {
+          "from": "bin/ViceJS.asi",
+          "to": "{mods}/"
+        },
+        {
+          "from": "bin/ViceModSdk.asi",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "For the Xbox Series build v1.0.2.1 (PE timestamp 1794606036).\n\n**Install / upgrade:** download `ViceHook-0.38.1-windows-x64.zip`, unzip it and double-click **install.bat** (close the game first). If it asks for a menu, Enter picks Kerosene. On Linux or a Mac, run `sh install.sh` in the unzipped folder. By hand: copy bin/ViceHook.dll, bin/ViceLua.asi, bin/ViceLuau.asi, bin/ViceJS.asi, bin/ViceModSdk.asi and, if you want it, bin/ViceMenu.asi into your layer's mods folder.\n\nThis is 0.38.0 with one crash fix and newer vicerpf files. Nothing else changed.\n\n**The game could close when you loaded a save after a mod's spawn had failed.** It needs a mod that spawns something the game doesn't have or "
+      }
     }
   ]
 }

@@ -127,6 +127,26 @@
       "changelog": {
         "en": "v1.1.1 replaces v1.1.0: the speedometer HUD is redrawn with original materials and SIL OFL fonts, and the release now bundles third-party notices (THIRD-PARTY.md, FONT-OFL.txt). Please replace any copy of v1.1.0."
       }
+    },
+    {
+      "version": "1.1.2",
+      "released": "2026-12-30",
+      "asset": {
+        "url": "https://github.com/RoCk3T-L/horizon/releases/download/v1.1.2/Horizon.asi",
+        "sha256": "c58e12814f9c752b57d54bd05984623fdf892e5652a1a3342fd812a106df461c",
+        "size": 2142720
+      },
+      "builds": {},
+      "install": [
+        {
+          "from": "Horizon.asi",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "GTA VI (1.0.2.1) vehicle tuning menu. See the [README](https://github.com/RoCk3T-L/horizon#readme) for install steps, controls and building.\n\n**In this release**\n- The game's bottom-right UI now lifts above the speedometer while the gauge is shown and returns when it hides\n- Prompt strips, interaction prompts and bottom-right layout containers move together, with their layout reflowing correctly\n- Native UI appears at the lifted height on its first frame, without overlapping the speedometer\n- Offsets stay stable across HUD rebuilds and repeated speedometer style, size, offset and settings changes\n- The digital speedometer reserves only its drawn height, keeping native UI closer to the gauge\n"
+      }
     }
   ]
 }

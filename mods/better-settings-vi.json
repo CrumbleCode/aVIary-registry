@@ -25,7 +25,12 @@
     "files": [],
     "hotkeys": []
   },
-  "requires": [],
+  "requires": [
+    {
+      "id": "vise",
+      "min": "1.2.2"
+    }
+  ],
   "conflicts": [],
   "versions": [
     {
@@ -141,6 +146,29 @@
       "keep_on_update": [],
       "changelog": {
         "en": "Improved game perfomance while using animated wallpapers by locking gif to 15 fps and stopping then from running while using a native app from the phone.\r\n\r\nTo install/update, simply place the DLL in your launcher's mod folder."
+      }
+    },
+    {
+      "version": "0.5.0",
+      "released": "2026-12-31",
+      "asset": {
+        "url": "https://github.com/Nagatito/bsvi/releases/download/v0.5.0/BetterSettings.asi",
+        "sha256": "fa85f8f52d920f99b8a7ea88eb53723e8b3de0c1b85399ecd66576eef5c2ee42",
+        "size": 28057600
+      },
+      "builds": {
+        "clancy": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "BetterSettings.asi",
+          "to": "{exe}/plugins/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "Rewritten as a VISE plugin; needs VISE 1.2.2. To keep your wallpapers and ringtones, move the BSVI folder from mods to plugins."
       }
     }
   ]

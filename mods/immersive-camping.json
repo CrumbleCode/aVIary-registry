@@ -89,6 +89,33 @@
       "changelog": {
         "en": "Walk into the campers of GTA VI, sleep in them, change your clothes, and put up a camp beside them that you furnish yourself.\n\n**Install:** close the game, unpack the zip and copy the two folders `scripts` and `plugins` into `%LOCALAPPDATA%\\VODKA`.\n\nYou need GTA VI 1.0.2.1, VODKA (tested with 0.9.1) and VISE 0.9.0 or newer (tested with 0.9.10). Do not run it together with *Working Campers* or *Sleeping Around – RV Camper*.\n\nWhat it can do and what does not work yet: see the [README](https://github.com/Zlizz3R/Immersive-Camping#readme).\n"
       }
+    },
+    {
+      "version": "1.1.0",
+      "released": "2026-12-30",
+      "asset": {
+        "url": "https://github.com/Zlizz3R/Immersive-Camping/releases/download/v1.1.0/Immersive-Camping-1.1.0.zip",
+        "sha256": "3038a2e34c1aa8920f2efd0dacc9723a6b23d29b24b51e7468d37f07f4f1033f",
+        "size": 177142811
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "plugins/besitz.asi",
+          "to": "{exe}/plugins/"
+        },
+        {
+          "from": "scripts/**",
+          "to": "{exe}/scripts/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "**New in 1.1.0**\n\n- **A workshop at your camp,** with a menu like the game's own tuning shops: suspension kits, 319 paints sorted by colour, wraps, wheels, performance, rolling coal, and things for the roof and the rear. For all four campers, and you see it before you pay.\n- **Towing:** with a tow hitch a motorhome pulls the caravan.\n- **Register your camper** at Pay 'n' Spray, and Scooter Bros. deliver it.\n- **Conversations with choices:** 48 campers, 27 rangers, the police and passers-by, all of it spoken in English.\n- **Seven finished camps** to choose from, and new menus: a manual, a real catalog, a travel diary, a notice board at the shelter.\n- **Many fixes, most of them from your repor"
+      }
     }
   ]
 }

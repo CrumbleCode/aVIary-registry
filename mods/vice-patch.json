@@ -250,6 +250,28 @@
       "changelog": {
         "en": "Vice Patch 1.3.1 fixes the controller in the native mode of launchers, and a case where Mods and Exit game did not show in the pause menu.\n\n## What is fixed\n\n- In a launcher's native mode (the one that makes its own Windows program from the game), the controller got no response on the Mods page or on the Exit game question, and the presses reached the game behind them.\n- In native mode, the title screen could stay up or the game could say the controller was disconnected, and the pause menu could have two Exit rows.\n- The mod could attach to a copy of the game in memory instead of the running one, so Mods and Exit game did not show in the pause menu (#81).\n\nIn native mode, the mod turns off t"
       }
+    },
+    {
+      "version": "1.4.0",
+      "released": "2026-12-30",
+      "asset": {
+        "url": "https://github.com/HexAbyss/vice-patch/releases/download/v1.4.0/VicePatch.zip",
+        "sha256": "ac0b800737072b72b37678ec0704c2d3c4229689539babac626ca606118e3279",
+        "size": 535249
+      },
+      "builds": {
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "VicePatch.dll",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "Vice Patch 1.4.0 brings Exit game and the Mods page onto the game's own screens, adds Save and quit, and follows the language set in the game.\n\n## What is new\n\n- Exit game asks on the game's own alert screen: **Save and quit**, **Cancel**, or **Quit without saving** (held). Save and quit closes the game only after the save is confirmed on disk.\n- The Mods page is now a native screen of the game. It works with and without a script extender.\n\n## What is fixed\n\n- The mod follows the language set in the game. Before, it guessed from the words on the menu, so Traditional Chinese was taken for Japanese (#88).\n- Mods and Exit game open even while the game greys out a row of the pause menu, such as "
+      }
     }
   ]
 }

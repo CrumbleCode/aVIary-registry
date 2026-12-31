@@ -171,6 +171,29 @@
       "changelog": {
         "en": "Sorry Officer! 1.3.1: ambulances and fire trucks no longer pull you over.\n\n## Fixes\n\n- **Only police make traffic stops.** Ambulances and fire trucks were seeing you speed and chasing you like police cars. Now a car only counts as police with a cop at the wheel.\n\n## Update\n\nUse **[VISE](https://github.com/letilav0/VISE) v0.9.0** or newer.\n\nDownload **`sorryofficer.luau`** below and copy it over your old one in the `scripts` folder. If you changed any settings, set them again in the new file.\n"
       }
+    },
+    {
+      "version": "1.3.2",
+      "released": "2026-12-30",
+      "asset": {
+        "url": "https://github.com/keiranross/SorryOfficer/releases/download/v1.3.2/sorryofficer.luau",
+        "sha256": "afb826ba55fcadfdc55a5810e698fe703f84e0c0e5821444c1e1ece30c4b17fa",
+        "size": 182804
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "sorryofficer.luau",
+          "to": "{exe}/scripts/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "Sorry Officer! 1.3.2: no more wrong-side tickets in your own lane, and police should leave you alone once your stars are gone.\n\n## Fixes\n\n- **Wrong side of the road.** You could get a ticket while driving in the right lane. Now you have to be over the centre line of a two-way road for it to count.\n- **Police following you without stars.** When you lose your stars, or the game holds a wanted score against you for a minute without giving you any, the police stand down and the extra patrols go back to driving around.\n\n## Changed\n\n- Driving the wrong way down a **one-way road** no longer gets you a ticket. The game doesn't say clearly enough which way those roads go.\n\nThanks to **@hugoalves6** f"
+      }
     }
   ]
 }

@@ -1382,6 +1382,74 @@
           "plugins": "{exe}/plugins/"
         }
       ]
+    },
+    {
+      "version": "1.2.5",
+      "released": "2026-12-31",
+      "asset": {
+        "url": "https://github.com/letilav0/VISE/releases/download/v1.2.5/VISE-Runner-Bundle-1.2.5-windows-x64.zip",
+        "sha256": "060867d6dd20eacb64e6b5ac77b8efaa1f78482935c7a5521ff3dd65cc79ad53",
+        "size": 20660367
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "VISE-Runner-Bundle-1.2.5-windows-x64/xinput1_4.dll",
+          "to": "{exe}/"
+        },
+        {
+          "from": "VISE-Runner-Bundle-1.2.5-windows-x64/vise_core.dll",
+          "to": "{exe}/"
+        },
+        {
+          "from": "VISE-Runner-Bundle-1.2.5-windows-x64/ViceHook.dll",
+          "to": "{exe}/"
+        },
+        {
+          "from": "VISE-Runner-Bundle-1.2.5-windows-x64/vise.ini",
+          "to": "{exe}/"
+        },
+        {
+          "from": "VISE-Runner-Bundle-1.2.5-windows-x64/vise-bundle.json",
+          "to": "{exe}/"
+        },
+        {
+          "from": "VISE-Runner-Bundle-1.2.5-windows-x64/plugins/*.asi",
+          "to": "{exe}/plugins/"
+        },
+        {
+          "from": "VISE-Runner-Bundle-1.2.5-windows-x64/profiles/**",
+          "to": "{exe}/profiles/"
+        },
+        {
+          "from": "VISE-Runner-Bundle-1.2.5-windows-x64/scripts/lib/**",
+          "to": "{exe}/scripts/lib/"
+        },
+        {
+          "from": "VISE-Runner-Bundle-1.2.5-windows-x64/plugins/locales/*.json",
+          "to": "{exe}/plugins/locales/"
+        },
+        {
+          "from": "VISE-Runner-Bundle-1.2.5-windows-x64/plugins/vise_table_merge.dll",
+          "to": "{exe}/plugins/"
+        }
+      ],
+      "keep_on_update": [
+        "{exe}/vise.ini"
+      ],
+      "changelog": {
+        "en": "# VISE v1.2.5\n\nRelease date: 2026-12-31\n\n## Highlights\n\n- **D3D12 In-Place UI Picture Updates & Crash-Safe Logs (#717 — credit: Shrike / TuataraXalda):** updates eligible Game UI pictures in-place on D3D12 via `CopyTextureRegion` with hook validation, rollback, and submit gating (~4.8x faster UI picture uploads: `~1.9 ms -> ~0.37 ms`), adds soft-raster row-span fast paths, and flushes queued log lines with crash stage & exception info when the game crashes.\n- **ViceHook 0.38.1 Parity & Bundled Kerosene v0.15.5-alpha:** full `0.38.1` C ABI (`0x002601`, 363 exports including `gravitySet`/`gravityReset`/`gravityGet`, `getHookKeyName`/`getHookKeyDefault`/`resetHookKeys`/`passHookKeys`, and `flow"
+      },
+      "provides": [
+        {
+          "id": "vicehook",
+          "version": "0.38.1",
+          "plugins": "{exe}/plugins/"
+        }
+      ]
     }
   ]
 }

@@ -172,6 +172,34 @@
       "changelog": {
         "en": "![ViceX 2.2](https://git.gtahub.st/Draco/ViceX/raw/branch/main/branding/png/banner-2.2.png)\r\n\r\n**ViceX 2.2.1 is an update focused on fixes and the menu's overall functionality.** The installer puts ViceX in your game again. It has no new options: what 2.2.0 brought is in [its own notes](https://git.gtahub.st/Draco/ViceX/releases/tag/v2.2.0).\r\n\r\n**On Windows, download `ViceX-2.2.1.zip` below, under Assets.** `SHA256SUMS.txt` has the checksums. The \"Source code\" files are only the source.\r\n\r\n**Fixed**\r\n- **`install.bat` 2.2.0 stopped with a red `Split-Path` error** when it looked for your game. It finds it again.\r\n- It also finds a game that is right on a drive, with no folder of its own.\r\n\r\n*"
       }
+    },
+    {
+      "version": "2.2.2",
+      "released": "2026-12-31",
+      "asset": {
+        "url": "https://git.gtahub.st/Draco/ViceX/releases/download/v2.2.2/ViceX-2.2.2.zip",
+        "sha256": "3269440618aac6772996bacb3d8d50304acc06c89a0dbc6e60cffab02d498a48",
+        "size": 6508887
+      },
+      "builds": {
+        "darner": "untested",
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "mods/vicex.dll",
+          "to": "{mods}/"
+        },
+        {
+          "from": "mods/vicex/**",
+          "to": "{mods}/vicex/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "![ViceX 2.2](https://git.gtahub.st/Draco/ViceX/raw/branch/main/branding/png/banner-2.2.png)\r\n\r\n**ViceX 2.2.2 is about reliability: the game builds that changed under ViceX, and the options players told us didn't do what they say.**\r\n\r\n**On Windows, download `ViceX-2.2.2.zip` below, under Assets.** `SHA256SUMS.txt` has the checksums. The \"Source code\" files are only the source.\r\n\r\n**The menu opened with no options? Fixed for**\r\n- **Tequila** and its native renderer, and **Suspect 3**, both engines. Players tried them.\r\n- **vodka-continued** with its Native renderer, and **MERLIN**. We haven't been able to try these two in the game: tell us how it goes.\r\n\r\n**Fixed**\r\n- **Fly mode** and **Free "
+      }
     }
   ]
 }

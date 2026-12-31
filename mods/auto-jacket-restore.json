@@ -147,6 +147,30 @@
       "changelog": {
         "en": "## Compatibility and reliability\r\n\r\n- Added Tequila support.\r\n- Improved jacket restoration during accessory changes, rapid armor changes and character switching, including companion restoration.\r\n- Tested in-game on VODKA Continued v1.1.3, LMB v0.9.1 and Tequila v0.8.1.\r\n- Darner v2026.12.27.01 remains compatible; not retested with this update.\r\n\r\n**Installation:** Replace any older AJR DLL in your loader's `mods` folder with `AutoJacketRestore.dll`, then restart the game."
       }
+    },
+    {
+      "version": "1.2.1",
+      "released": "2026-12-30",
+      "asset": {
+        "url": "https://github.com/kAly-59/auto-jacket-restore/releases/download/v1.2.1/AutoJacketRestore.dll",
+        "sha256": "0e03753a2a6e47f7edfbf1fb04873718103bec0f6407c2a59cb169ee1f4016ce",
+        "size": 43008
+      },
+      "builds": {
+        "larp-more-better-native": "untested",
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "AutoJacketRestore.dll",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "## Improved restoration reliability\r\n\r\n- Improved jacket restoration when adding, removing or changing accessories and equipment.\r\n- Fixed jacket memory loss during interrupted armor changes.\r\n\r\n**Installation:** Replace your existing `AutoJacketRestore.dll` and restart the game.\r\n"
+      }
     }
   ]
 }

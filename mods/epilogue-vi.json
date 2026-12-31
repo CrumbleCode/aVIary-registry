@@ -57,6 +57,50 @@
         }
       ],
       "keep_on_update": []
+    },
+    {
+      "version": "0.5.3",
+      "released": "2026-12-31",
+      "asset": {
+        "url": "https://github.com/aeternitas97/epilogue-vi/releases/download/v0.5.3/EpilogueVI-0.5.3.zip",
+        "sha256": "50dd2cef0000530ad8e7d7735e65552d1653b7c9a5800cccc46a27cc4d210358",
+        "size": 1219413
+      },
+      "builds": {
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "EpilogueVI-0.5.3/scripts/epilogue_vi.luau",
+          "to": "{exe}/scripts/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "**You wake up at the home you picked, Lucia goes to bed with her own movements, and the two talk like people who live there.**\n\nFixed:\n\n- **Loading a save at the wrong safehouse.** When the game finds no place near your save where you can wake up, it takes the story's own home, such as the\n  Penthouse, whichever one you picked. You now wake up at your home instead. With the optional library the game is never sent there at all; with only the\n  script you are brought home while the picture is dark. Reported by **DBCooper** on GTA6-Mods.fr. Load Where Saved keeps working: if it is installed, it\n  decides where you wake up.\n- **The Chapter 2 motel stayed boarded up** and its door locked when it "
+      }
+    },
+    {
+      "version": "0.4.1",
+      "released": "2026-12-29",
+      "asset": {
+        "url": "https://github.com/aeternitas97/epilogue-vi/releases/download/v0.4.1/EpilogueVI-0.4.1.zip",
+        "sha256": "3bd6142caacda0eb67272ede9aa32279aec14ccb94e5f84c8ac5432466a1cba5",
+        "size": 356473
+      },
+      "builds": {
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "EpilogueVI-0.4.1/scripts/epilogue_vi.luau",
+          "to": "{exe}/scripts/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "**Lucia can sleep at Key Lento, whichever launcher you use.** Until now only the PengVIn version could do that.\n\n- She gets a REST prompt at the bed, lies down, and picks how long to sleep: until morning, noon, evening or night.\n- She wakes up with the same stamina boost Jason gets, and the game saves.\n- All versions of the mod now run the same script. Nothing in the game's memory is changed.\n\nTested on PengVIn (Linux) with game 1.0.2.1 and VISE 1.2.0. Windows and other launchers are not tested yet, so reports are welcome.\n\n**Updating:** close the game and replace `epilogue_vi.luau` with the one from `EpilogueVI-0.4.1.zip`. Keep only one copy in the folder. Your saves and switches stay as th"
+      }
     }
   ]
 }

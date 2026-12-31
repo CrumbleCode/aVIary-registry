@@ -130,6 +130,29 @@
       "changelog": {
         "en": "RydeME now logs the original response, streak and failed check when a booking is withdrawn. This helps diagnose #10. The cause on Victory Bogdy 3.4.1 remains unconfirmed. Existing booking and payment safeguards are unchanged.\n\n**Manual installation** — Download RydeMe.v0.7.1.zip and verify it against SHA256SUMS.txt. Close the game, back up your scripts, and merge the extracted scripts folder into the game folder. Preserve scripts/.data, profiles and settings.\n\nOffline regression tests and six isolated VISE MCP checks passed. The checks used a live vehicle with simulated inputs, save responses and trip outcomes. Full gameplay and payouts were not tested on this build.\n\n## Known issue — bookin"
       }
+    },
+    {
+      "version": "0.8",
+      "released": "2026-12-31",
+      "asset": {
+        "url": "https://github.com/diskondire/RydeME-Partner/releases/download/v0.8/RydeMe.v0.8.0.zip",
+        "sha256": "8b2d536dba1a1a7ef611e3632df6141431007065c1e765e170bd15a9d133975c",
+        "size": 21132982
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "scripts/**",
+          "to": "{exe}/scripts/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "# RydeME Partner v0.8 Alpha\r\n\r\nRydeTaxi adds app bookings, taxi stands, street hails and fare negotiation. Rent a taxi from the phone or a rental office. The first 30 minutes are prepaid. Cancel before pickup for a refund.\r\n\r\n## Repairs and returns\r\n\r\n- Both engine and body health must be at least 85% for rental service.\r\n- A workshop repair costs $250. Auto Repair is off by default for each rental. Enable it in Rentals for $325 per repair. The damage waiver covers repairs at 50-84% health.\r\n- Go offline, close the phone and park in the driver's seat without passengers for two seconds. Payment follows repair verification.\r\n- Return at a hub for free or request collection for $100. Park clear"
+      }
     }
   ]
 }

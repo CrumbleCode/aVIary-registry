@@ -51,7 +51,8 @@
       "install": [
         {
           "from": "GameSubOverlay/**",
-          "to": "{mods}/GameSubOverlay/"
+          "to": "{mods}/GameSubOverlay/",
+          "web": true
         },
         {
           "from": "GameSubOverlay/GameSubOverlay.exe",
@@ -97,7 +98,8 @@
       "install": [
         {
           "from": "GameSubOverlay/**",
-          "to": "{mods}/GameSubOverlay/"
+          "to": "{mods}/GameSubOverlay/",
+          "web": true
         },
         {
           "from": "GameSubOverlay/GameSubOverlay.exe",
@@ -146,7 +148,8 @@
       "install": [
         {
           "from": "GameSubOverlay/**",
-          "to": "{mods}/GameSubOverlay/"
+          "to": "{mods}/GameSubOverlay/",
+          "web": true
         },
         {
           "from": "GameSubOverlay/GameSubOverlay.exe",

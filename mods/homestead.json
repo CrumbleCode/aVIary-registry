@@ -430,6 +430,34 @@
       "changelog": {
         "en": "## Homestead 0.5.7\n\nGarage properties doors fixed.\n\nVodka Continued's Native renderer, Suspect Native and Tequila's native version should start again. They stopped with \"other code at +7a4150\".\n\n**Windows installer downloads and updates are paused.** Microsoft Defender flagged\n`Homestead.exe` 1.4.0 and 1.3.1. Leave the installer closed and\n[read the notice](https://git.gtahub.st/seven/homestead-installer).\n\nBack up your saves, then extract the ZIP over the old files in `mods`. The [guide](https://git.gtahub.st/seven/homestead/src/branch/main/GUIDE.md#windows-without-the-app) has the steps, and a note for Darner."
       }
+    },
+    {
+      "version": "0.5.8",
+      "released": "2026-12-30",
+      "asset": {
+        "url": "https://git.gtahub.st/seven/homestead/releases/download/v0.5.8/Homestead-0.5.8.zip",
+        "sha256": "5e09446d0459b5ab9b2d74b5db704959250ffe80b8517e4f05ad554d87a801c4",
+        "size": 103388887
+      },
+      "builds": {
+        "larpcity": "untested",
+        "victory": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "homestead.dll",
+          "to": "{mods}/"
+        },
+        {
+          "from": "Homestead/**",
+          "to": "{mods}/Homestead/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "## Homestead 0.5.8\n\n**Two new homes, over 8,000 new pieces to decorate with, and what you remove now stays removed.**\n\n![Kelly County Bungalow and Key Lento Cottage](https://git.gtahub.st/seven/homestead/releases/download/v0.5.8/bungalow-and-cottage.jpg)\n\n### New homes\n\n- **Kelly County Bungalow, $125,000:** two bedrooms, a garage, a drive and a lawn behind a white picket fence. Bikers lived there with their dogs. Take out the dog gate, the mess, the banner and the stains with **H**, or keep them. The beds, dressers, shower, fridge and TV work from the first day.\n- **Key Lento Cottage, $175,000:** a house on stilts by the bay, with two bedrooms, two bathrooms, a deck, a garage underneath, tw"
+      }
     }
   ]
 }

@@ -202,6 +202,30 @@
       "changelog": {
         "en": "### Added\r\n\r\n- **Floating arrows over turns.** A bigger arrow floats over each turn ahead on your route, up to\r\n  150 m away, pointing left or right; at a fork or an exit it points half up to the side to keep to.\r\n  They are in the route arrows' colour, and can be on with the arrows on the road off (#17).\r\n- **Automatic turn signals.** Your vehicle signals by itself before a turn, a fork, an exit or a\r\n  U-turn on the route, four seconds ahead (30 to 150 m), and stops once you are through it.\r\n\r\n  Both follow the game's own directions for the route, a mission's included when *On mission\r\n  routes* is on. Where the game keeps those directions was learnt from GPS HUD by garuspl.\r\n\r\n### Changed"
       }
+    },
+    {
+      "version": "0.5.0",
+      "released": "2026-12-30",
+      "asset": {
+        "url": "https://github.com/Alexr03/x3GPS/releases/download/v0.5.0/x3GPS-v0.5.0.zip",
+        "sha256": "5fd49c39c867cfe17874facb2547da0e5f1024e039d9ca0e8893714b6c27b835",
+        "size": 2880574
+      },
+      "builds": {
+        "larpcity": "untested"
+      },
+      "install": [
+        {
+          "from": "x3GPS.dll",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [
+        "{mods}/x3gps.ini"
+      ],
+      "changelog": {
+        "en": "### Added\r\n\r\n- **Several stops on one route.** Click the map again to add a stop, up to eight; hold the mouse button to\r\n  put it where it makes the least detour; click a stop to take it off. The new Stops tab can sort them into\r\n  the shortest order, clear the route, and make clicks add stops only with T held, or not at all.\r\n- **Routes round the police.** Round red wanted areas, and the circle the police search in while you\r\n  are out of sight, unless that is far longer. *Avoid the police* in the Routes tab, on to start with.\r\n- **Find the nearest.** Gun store, gas station, garage and sixteen more: go to the nearest, or\r\n  add the one with the least detour to your route. Only places the ga"
+      }
     }
   ]
 }
