@@ -187,6 +187,28 @@
       "changelog": {
         "en": "Three new options for your card, all added by [@Smiiiles](https://github.com/Smiiiles). Thank you!\n\n- **Hide the character picture** ([#2](https://github.com/IkBrian/VI-Presence/pull/2)): under *Options → Character picture* in the F12 window (or `CharacterPicture=no`), the Jason or Lucia picture leaves the corner of the game logo.\n- **Story % without the decimal** ([#3](https://github.com/IkBrian/VI-Presence/pull/3)): show *46% complete* instead of *45.5% complete*. The choice appears under the line in the *Lines* tab while Story % is on it (or `ProgressDecimal=no`).\n- **Build part** ([#4](https://github.com/IkBrian/VI-Presence/pull/4)): add **Build** to a line to show the PC port you play o"
       }
+    },
+    {
+      "version": "1.6.1",
+      "released": "2026-12-31",
+      "asset": {
+        "url": "https://github.com/IkBrian/VI-Presence/releases/download/v1.6.1/VI-Presence.dll",
+        "sha256": "05d38629825571930d71719e25b71b2cb553eda746d1bd7dc4515067643f8d7a",
+        "size": 1996288
+      },
+      "builds": {
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "VI-Presence.dll",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "Better support for more PC ports, all added by [@Smiiiles](https://github.com/Smiiiles). Thank you!\n\n- **Live info on more native ports** ([#6](https://github.com/IkBrian/VI-Presence/pull/6)): on ports that add their own code to the game file, like LarpMoreBetter 0.9.1, the card no longer stays stuck on *Playing GTA VI*.\n- **Better port names** ([#7](https://github.com/IkBrian/VI-Presence/pull/7)): the Build part now also reads the product name of the programs next to the game. If the name it finds is wrong, type your own with `BuildName=` in `VI-Presence.ini`.\n- **Version info in the DLL:** its file properties now show the name, version and author.\n\n**Antivirus warnings:** several scanners "
+      }
     }
   ]
 }

@@ -275,6 +275,33 @@
       "changelog": {
         "en": "> [!IMPORTANT]\n> ## Update ViceHook first\n> **LPDFR 0.9.11 needs the newest ViceHook: 0.36.0 or newer.** It is **not** in this download, and you need it even if you already have an older one.\n>\n> 1. **[Download ViceHook here](https://github.com/0x000NULL/vicehook/releases/latest)**: the file `ViceHook-<version>-windows-x64.zip`.\n> 2. Close the game, and copy `bin\\ViceHook.dll` from it into your `mods` folder, over the old one.\n> 3. Then install LPDFR.\n>\n> Not sure which one you have? The first line of `mods\\ViceHook.log` says it. With an old one the menu blinks and the plate reader shows made-up plates.\n\n## What's new in LPDFR 0.9.11\n\n### Career mode has consequences\n- When you hurt a bystan"
       }
+    },
+    {
+      "version": "0.9.13",
+      "released": "2026-12-31",
+      "asset": {
+        "url": "https://github.com/LPDFRMOD/LPDFR/releases/download/v0.9.13/LPDFR-0.9.13.zip",
+        "sha256": "d225dcb9f59aa621a1e2006139874cd19037e32a9e7f5b49e624a802aed9b020",
+        "size": 7034071
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "LPDFR.asi",
+          "to": "{mods}/"
+        },
+        {
+          "from": "lang/**",
+          "to": "{mods}/lpdfr/lang/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "> [!IMPORTANT]\n> ## Update ViceHook first\n> **LPDFR 0.9.13 needs the newest ViceHook: 0.36.0 or newer.** It is **not** in this download. If you already updated it for 0.9.12, you're set.\n>\n> 1. **[Download ViceHook here](https://github.com/0x000NULL/vicehook/releases/latest)**: the file `ViceHook-<version>-windows-x64.zip`.\n> 2. Close the game, and copy `bin\\ViceHook.dll` from it into your `mods` folder, over the old one.\n> 3. Then install LPDFR.\n>\n> Not sure which one you have? The first line of `mods\\ViceHook.log` says it.\n\n## A quick fix for 0.9.12. Please update.\n\n- **Fixed: LPDFR crashed when you opened the police menu on foot next to the car of somebody you'd stopped or arrested.** It "
+      }
     }
   ]
 }

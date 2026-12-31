@@ -102,6 +102,29 @@
       "changelog": {
         "en": "**[Download RubbleRollback-0.9.4.zip](https://github.com/BJ-Hawk/RubbleRollback/releases/download/v0.9.4/RubbleRollback-0.9.4.zip)** · Windows x64 · GTA VI 1.0.2.1\n\n### Hotwiring\n\nThe left stick can move smoothly through the hotwiring arc again. Bed controls and prompts stay inactive during entry and hotwiring, and while the truck’s engine is off. Thanks to [lNKU](https://github.com/lNKU) for the detailed report in [#4](https://github.com/BJ-Hawk/RubbleRollback/issues/4).\n\nOnce the engine starts, let the stick return to centre or release the arm keys. The bed uses the game’s articulated arm action and follows your bindings. You can still drive a car onto a parked carrier and use Hook with th"
       }
+    },
+    {
+      "version": "0.9.5",
+      "released": "2026-12-30",
+      "asset": {
+        "url": "https://github.com/BJ-Hawk/RubbleRollback/releases/download/v0.9.5/RubbleRollback-0.9.5.zip",
+        "sha256": "962751066bc2f38f2ddad93eb9c9223d81c2e6b69b0632ef4d902d88369f0d60",
+        "size": 595125
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "plugins/RubbleRollback.asi",
+          "to": "{exe}/plugins/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "## Vodka Native startup fix\n\nRubbleRollback 0.9.5 fixes the `unsupported game image` error on GTA VI 1.0.2.1 with Vodka Native. The plugin recognizes both the Legacy and Native image sizes and still checks the build timestamp and game code. Bed movement, controls, automatic Hook, tie-downs and hydraulic sounds are unchanged.\n\n## Upgrade\n\n1. Close the game and [download RubbleRollback-0.9.5.zip](https://github.com/BJ-Hawk/RubbleRollback/releases/download/v0.9.5/RubbleRollback-0.9.5.zip).\n2. Replace `plugins/RubbleRollback.asi` in your VISE installation. Keep your existing `RubbleRollback.ini` if you have one.\n3. Start the game and look for `RubbleRollback | 0.9.5 ready` and `Carrier handoff r"
+      }
     }
   ]
 }

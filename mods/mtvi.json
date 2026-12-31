@@ -154,6 +154,35 @@
       "changelog": {
         "en": "MTVI 1.0.4\r\n\r\nFixed\r\n\r\n- \r\nA hitch every 5 seconds when you play without a wheel plugged in (controller or keyboard). MTVI kept searching for a wheel and the game stopped for a moment each time. It now searches a few times in the first 30 seconds, then only when you plug a controller or wheel in.\r\n- \r\nA wheel plugged in while the game runs is still picked up. If yours is not, open the Wheel page of the MTVI panel and it searches again.\r\n- \r\nA wheel plugged in right after a controller was unplugged is now found too.\r\n\r\nYour settings and the driving feel stay the same.\r\n\r\nUpdate: MTVI panel > Tools > Update MTVI, or extract the zip and run INSTALL_MTVI.bat.\r\n\r\n\r\nTIẾNG VIỆT\r\n==========\r\nMTVI 1."
       }
+    },
+    {
+      "version": "1.0.5",
+      "released": "2026-12-31",
+      "asset": {
+        "url": "https://github.com/MART1NVNNNN/MTVI/releases/download/V1.0.5/MTVI_1.0.5.zip",
+        "sha256": "d90ad20d800ea653e33ec1124e2e124d1f495f7faf136fce66f56d0b908c950a",
+        "size": 8033308
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "MTVI_1.0.5/files/MTVI.asi",
+          "to": "{mods}/"
+        },
+        {
+          "from": "MTVI_1.0.5/files/skins/**",
+          "to": "{mods}/MTVI/skins/"
+        }
+      ],
+      "keep_on_update": [
+        "{mods}/MTVI/mt6.ini"
+      ],
+      "changelog": {
+        "en": "**MTVI has its own Discord now.** Press Join Discord in the panel for help, bug reports and ideas, in English and in Vietnamese. **The car no longer revs up when your wheel is switched off.**\r\n\r\n### New\r\n\r\n- \r\n**Join Discord:** a button at the bottom of the MTVI panel, on every page.\r\n- \r\n**Report page:** packs your log and copies a filled-in form. MTVI sends nothing by itself.\r\n- \r\n**Rim buttons on their own road:** the horn no longer sets off the G key of another mod.\r\n- \r\n**D-pad on the rim moves the camera:** pan (default), glance or off.\r\n- \r\n**Look straight through corners:** on the Camera page, off by default.\r\n- \r\n**Throttle and brake on one shared axis** now work. Run the step-by-st"
+      }
     }
   ]
 }

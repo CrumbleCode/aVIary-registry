@@ -116,6 +116,32 @@
       "changelog": {
         "en": "## What's New in v1.1.1\n\n### Added\n- **ViceGarage & ViceGaragePics compatibility:** Resolved VISE hook collisions with `ViceGarage.asi` by moving internal hooks to non-conflicting core callees and expanded internal garage card / cache capacities (up to 512 cards) for expanded garages. Works seamlessly both with and without ViceGarage installed.\n\n### Improved\n- **Pay 'n' Spray stats panel:** Removed the empty collapsed 3rd page so `R3` / `C` cycles directly between the 2 data pages (Stats <-> Specs, 2-dot indicator), and ensured the panel always opens expanded on Page 1 by default.\n\n### Fixed\n- Fixed Scooter Bros vehicle stats panel leaking into unrelated Picker menus (such as street race sel"
       }
+    },
+    {
+      "version": "1.2.0",
+      "released": "2026-12-30",
+      "asset": {
+        "url": "https://github.com/Says24/WainkScanner/releases/download/v1.2.0/WainkScanner-v1.2.0.zip",
+        "sha256": "292cf1af6448c2eca34f5b0d2cfb400da7a4150778f74171cd0203d0165db3b1",
+        "size": 274210
+      },
+      "builds": {
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "plugins/WainkScanner.asi",
+          "to": "{exe}/plugins/"
+        },
+        {
+          "from": "scripts/**",
+          "to": "{exe}/scripts/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "## What's New in v1.2.0\n\n### Added\n- **Weapon comparison in the weapon wheel & trunk:** compares firearms against your weapon in hand (and against the slot's initial weapon while browsing the trunk with `LT` / `RT`).\n- **Weapon comparison in gun shops & Modify:** compares catalog and display-case firearms against your equipped weapon of the same class, adds magazine capacity difference on page 2, and shows the effect of installed parts in **Modify**.\n- **Y Hotel vehicle delivery:** call vehicles from your garage via the hotel phone or concierge menu, complete with the native stats panel.\n- **Trunk bags & loot value:** displays bag count and estimated loot value in WAiNK, Scooter Bros, Y Hote"
+      }
     }
   ]
 }

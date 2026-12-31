@@ -119,6 +119,29 @@
       "changelog": {
         "en": "**The big presence update:** what you're doing, the vehicle you're in, the radio station you're listening to, Jason or Lucia, your wanted stars, settings for what the presence shows, and the presence in French.\r\n\r\n- **What you're doing:** Exploring, Driving, Riding (motorbikes and scooters), Cycling, Flying, Sailing or Swimming, before the place: \"Driving through Stockyard, Vice City\".\r\n- **The vehicle's name:** maker and model, from the game's own text: \"Riding a Nagasaki SFB 1000 through Decor District\". The mod still ships no game text.\r\n- **The radio station** you're listening to in a vehicle, in the street's place: \"♪ AfroBank FM\". On [GTA VI Spotify Radio](https://github.com/c4k3ss/GTA"
       }
+    },
+    {
+      "version": "0.5.1",
+      "released": "2026-12-31",
+      "asset": {
+        "url": "https://github.com/c4k3ss/GTA-VI-RPC/releases/download/v0.5.1/vi_rpc.zip",
+        "sha256": "6017bd1f50f829ae39548251a43c595b279206ef988d166fa68cb3370dffa1bd",
+        "size": 294377
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "vi_rpc.asi",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "**Shorter presence lines, and a setting to turn the log off** (#5).\r\n\r\n### Shorter lines\r\n\r\nDiscord cuts a long line in the small profile card, so \"Driving a '90 Annis Elegy through Stockyard, Vice City\" lost\r\nmost of its place. Now each line is short and starts with what matters most:\r\n\r\n- **First line:** what you do and where, \"Driving through Stockyard\". On foot in a building it's still \"In *building*, *area*\".\r\n- **Second line:** the vehicle first, then the station or street, the time, the wanted stars and Jason or Lucia, \"'90 Annis Elegy · ♪ V-Rock · 5:05 PM · Jason\".\r\n- **The city** moved to the game picture: hover it to see \"Stockyard, Vice City\". With `show_city = off` it says \"Grand"
+      }
     }
   ]
 }

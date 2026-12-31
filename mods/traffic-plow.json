@@ -63,6 +63,29 @@
       "changelog": {
         "en": "First alpha in aVIary: five strengths, parked cars and speed recovery while you hold W."
       }
+    },
+    {
+      "version": "0.6.2-alpha",
+      "released": "2026-12-31",
+      "asset": {
+        "url": "https://github.com/3150214587/gta6-traffic-plow/releases/download/v0.6.2-alpha/Traffic-Plow-0.6.2-alpha.zip",
+        "sha256": "f8f2587940eb0cf062af36bcf33b75891079ca5a156d98189e97a16f7a0b29a1",
+        "size": 1943812
+      },
+      "builds": {
+        "victory-bogdy": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "scripts/**",
+          "to": "{exe}/scripts/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "## Traffic Plow 0.6.2-alpha\n\n**Preview for offline free roam. In-game frame rates and the cause of post-impact stutter still need testing.** The changes reduce work in the script. No change to launch strength, player handling or scoring rules.\n\n- Frequent scores and multipliers use fewer image calls. Two script ticks longer than 120 ms within a second briefly suppress collision effects.\n- Career progress updates immediately in memory. Saves are combined after 0.45 seconds of quiet or about three seconds of continuous scoring. The menu, disabling the mod and normal unload also flush pending progress. An abrupt exit can lose the last few seconds.\n- Open settings with `Ctrl + \\`. Numpad 8/2 sel"
+      }
     }
   ]
 }

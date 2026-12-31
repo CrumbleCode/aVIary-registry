@@ -82,6 +82,29 @@
       "changelog": {
         "en": "Fixes the preview staying on every page of the wheel, over the names, with some launchers.\n\nExtract the zip into the folder with your launcher's `.exe` (VODKA: the folder with `vodka.exe`; LMB: the `bin` folder). Needs GTA VI build 1.0.2.1 and [VISE](https://github.com/letilav0/VISE/releases/latest) 1.0.0 or newer, best the latest. Full steps are in the [README](https://github.com/clock-worked/better-preview#install).\n\n**Updating from 1.0.0:** close the game, delete `packages/better_preview`, then extract the new version.\n\n## New in 1.0.1\n- The plugin now finds the wheel's data with launchers that keep it in another place. Before, the preview stayed on every page there. If it still cannot fi"
       }
+    },
+    {
+      "version": "1.1.2",
+      "released": "2026-12-31",
+      "asset": {
+        "url": "https://github.com/clock-worked/better-preview/releases/download/v1.1.2/Better-Preview-1.1.2.zip",
+        "sha256": "0739c8cdacd9e8454b0dfb022b4c562a9fdb9b801aa424a8755ab4f415eebaa0",
+        "size": 45415776
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "packages/better_preview/**",
+          "to": "{exe}/packages/better_preview/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "The preview now shows whether your parachute is on your back or hidden. This version also has everything from 1.1.0 and 1.1.1.\n\nExtract the zip into the folder with your launcher's `.exe` (Suspect: the folder with `suspect-native.exe` or `suspect-classic.exe`; LMB: the `bin` folder; VODKA: the folder with `vodka.exe`). Needs GTA VI build 1.0.2.1 and [VISE](https://github.com/letilav0/VISE/releases/latest) 1.0.0 or newer, best the latest. Full steps are in the [README](https://github.com/clock-worked/better-preview#install).\n\n**Updating:** close the game, delete `packages/better_preview`, then extract the new version.\n\n## New in 1.1.2\n- **Parachute:** solid while it is on your back, see-throu"
+      }
     }
   ]
 }

@@ -590,6 +590,49 @@
       "changelog": {
         "en": "**The game's own barber, tattoo parlour, clothes shop and mod shop right where you stand, a personal vehicle of your choice, guns that stay after a save, and nine more launchers.** Work from twenty-seven pull requests by seventeen contributors is in this one.\n\n## ✨ Highlights\n\n### 💈 The game's own shops, anywhere (EXP)\n*Player > Wardrobe > Anywhere, and Vehicle > Mod Shop Anywhere*\n\n- **Barber, Nails, Tattoo, Clothes and Mod Shop Anywhere**: the game's real shop menus where you stand, free of charge, as Jason or Lucia (Nails: Lucia only). By [D-E-N-U](https://github.com/D-E-N-U) ([#446](https://github.com/ACDevkit/Kerosene/pull/446))\n- **Tattoos come off again**: Remove in Tattoo Anywhere, a"
       }
+    },
+    {
+      "version": "0.15.6-alpha",
+      "released": "2026-12-31",
+      "asset": {
+        "url": "https://github.com/ACDevkit/Kerosene/releases/download/v0.15.6-alpha/Kerosene-0.15.6-alpha-larp.zip",
+        "sha256": "d5939128c350caaef0a663e2f0640976e5e2b472497ea755ed08a469c24d61b0",
+        "size": 13336416
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "mods/Kerosene.asi",
+          "to": "{mods}/"
+        },
+        {
+          "from": "mods/Kerosene/*.txt",
+          "to": "{mods}/Kerosene/"
+        },
+        {
+          "from": "mods/Kerosene/banner.png",
+          "to": "{mods}/Kerosene/"
+        },
+        {
+          "from": "mods/Kerosene/locales/**",
+          "to": "{mods}/Kerosene/locales/"
+        },
+        {
+          "from": "mods/Kerosene/themes/**",
+          "to": "{mods}/Kerosene/themes/"
+        },
+        {
+          "from": "mods/Kerosene/xmas/**",
+          "to": "{mods}/Kerosene/xmas/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "**A small update with fixes: Mod Shop Anywhere opens on Tequila 1.0 and no longer drops your FPS, the weather you pick stays, and training locks no longer wear out your health and stamina.** Four contributors have work in it.\n\n## 🛠️ Fixed\n\n### 🔧 Mod Shop Anywhere\n- **It opens on Tequila 1.0**, and on other launchers where it said \"doesn't work here\". By [vulcan-raven](https://github.com/vulcan-raven) ([#646](https://github.com/ACDevkit/Kerosene/pull/646)), reported by [jonaaa20](https://github.com/jonaaa20) ([#638](https://github.com/ACDevkit/Kerosene/issues/638))\n- **No more \"Kerosene was just reloaded\" at every try**, in all five Anywhere menus. It came from a second copy of Kerosene in th"
+      }
     }
   ]
 }

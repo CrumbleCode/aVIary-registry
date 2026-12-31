@@ -213,6 +213,35 @@
       "changelog": {
         "en": "**Choose your own keys.** Every keyboard key and every controller button Deep Pockets uses can be changed, so it no longer clashes with other mods. Already using N for something else? This is for you.\n\n- **In the game:** the cog at the top right → **Keys** or **Controller buttons**. Pick an action and press the new key or button. If another action already has it, the two swap. **Back to the usual ones** resets a page.\n- **Before starting the game:** add a line to `DeepPockets.ini` next to the mod, for example `key open F7` (open with F7 instead of N) or `pad hold LB` (open with LB + down instead of RB + down).\n- The hints on screen show your own keys, with PlayStation names on a PlayStation "
       }
+    },
+    {
+      "version": "1.7.1",
+      "released": "2026-12-30",
+      "asset": {
+        "url": "https://github.com/tv7/DeepPockets/releases/download/v1.7.1/DeepPockets-1.7.1.zip",
+        "sha256": "92ee98738a76e9348c49fb38d87e227e1060b5317468d013f218097351b9bb8b",
+        "size": 1757519
+      },
+      "builds": {
+        "larpcity": "untested"
+      },
+      "install": [
+        {
+          "from": "DeepPockets-1.7.1/mods/DeepPockets.asi",
+          "to": "{mods}/"
+        },
+        {
+          "from": "DeepPockets-1.7.1/mods/DeepPockets/DeepPocketsPictures.exe",
+          "to": "{mods}/DeepPockets/",
+          "program": true
+        }
+      ],
+      "keep_on_update": [
+        "{mods}/DeepPockets.ini"
+      ],
+      "changelog": {
+        "en": "**Works with Vodka Continued's Native renderer, and Loadouts bring back the whole look.**\n\n- **Clothes work again on Native.** On Vodka Continued 1.1.4 with the Native renderer, changing clothes did nothing and the log said \"needs game build 1.0.2.1\". Fixed.\n- **The controller and the mouse stay with the screen on Native too:** Xbox and PlayStation controllers no longer move your character or the camera while Deep Pockets is open.\n- **One tap is one step.** With a PlayStation controller and a recent ViceHook, a quick press of R1 or the d-pad could skip a tab or an item.\n- **Loadouts remember the whole look**, also pieces another mod (such as Kerosene) put on you. Before, those pieces were le"
+      }
     }
   ]
 }

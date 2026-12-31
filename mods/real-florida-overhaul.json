@@ -350,6 +350,32 @@
       "changelog": {
         "en": "## What's new in 3.2.3\n\n- **Real Miami Signs v2.3.4, Real Brands VI v1.16.0, Real iPhone v1.3.3, Real Apps VI v1.8.3, Real South Florida v1.11.6.**\n- **Please update VISE to 1.2.1 or newer.** It fixes far buildings that turn black, and it should also help with signs and car badges that stay white. The installer tells you when your version is older.\n- **Car names in Simplified Chinese:** when the game runs in Simplified Chinese, 342 car and motorcycle names are shown in Chinese, for example 丰田 凯美瑞 and 福特 野马. Made by [Coalmeow](https://github.com/Coalmeow), thank you! To keep English names, set `Config.language = \"en\"` in `scripts/lib/user_real_brands_vi.luau`.\n- **Men's Air Jordan 1 and two m"
       }
+    },
+    {
+      "version": "3.2.4",
+      "released": "2026-12-30",
+      "asset": {
+        "url": "https://github.com/ZBGC/Real-Florida-Overhaul/releases/download/v3.2.4/Real-Florida-Overhaul-v3.2.4.zip",
+        "sha256": "b4ce81af70889dffe0a3540661e3f0ddbe902bc624ffe2dd9a93cedb772cd776",
+        "size": 1653367353
+      },
+      "builds": {},
+      "install": [
+        {
+          "from": "bin/mods/**",
+          "to": "{exe}/mods/"
+        },
+        {
+          "from": "bin/scripts/**",
+          "to": "{exe}/scripts/"
+        }
+      ],
+      "keep_on_update": [
+        "{exe}/scripts/lib/real_apps_vi_config.luau"
+      ],
+      "changelog": {
+        "en": "## What's new in 3.2.4\n\n- **Real Miami Signs v2.3.5, Real Brands VI v1.16.1, Real iPhone v1.3.4, Real Apps VI v1.8.4, Real South Florida v1.11.7.**\n- **Car badges no longer flicker:** on the Porsche Macan and a few other cars the letters could flash quickly. Every changed car part now has exactly the size the game expects.\n- **Real badges on four more cars:** Range Rover, Range Rover Sport, Porsche 718 Cayman (Vanessa's car) and Chrysler 300C. The Mercedes G-Class now has the star at the back too, and the Ram trucks are cleaner.\n- **Old names no longer come back from a distance:** nine cars still had the game's letters on their far copy, for example VAPID on Jason's Ranchero.\n- **7-Eleven:**"
+      }
     }
   ]
 }

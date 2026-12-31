@@ -85,6 +85,35 @@
       "changelog": {
         "en": "![Longer burnout smoke](https://raw.githubusercontent.com/Agnaren/longer-burnout-smoke/main/images/longer-burnout-smoke.webp)\n\n**Burnout smoke that stays longer and is thicker.** This is the first version.\n\n- **Longer:** the smoke stays 3 times longer. You can go up to 10 times.\n- **Thicker:** 1.5 times as many puffs, and each one is a quarter bigger. You can go up to 4 times as many.\n- **Still the game's own smoke,** on cars and bikes. Drift and skid smoke stays the way it is.\n- **Change it while you play** in `mods\\LongerBurnoutSmoke.ini`. Save the file, and the smoke follows in a few seconds.\n\n**You need** GTA VI on PC, version 1.0.2.1, single-player, and a mod loader that loads `.dll` fi"
       }
+    },
+    {
+      "version": "1.2",
+      "released": "2026-12-31",
+      "asset": {
+        "url": "https://github.com/Agnaren/longer-burnout-smoke/releases/download/v1.2/Longer-burnout-smoke-1.2.zip",
+        "sha256": "601679eccf091a513039c1f7649ff8fdda4e0d74b3dfbb5b18f80fbd08b2a2b2",
+        "size": 122316
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "mods/LongerBurnoutSmoke.dll",
+          "to": "{mods}/"
+        },
+        {
+          "from": "mods/LongerBurnoutSmoke.ini",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [
+        "{mods}/LongerBurnoutSmoke.ini"
+      ],
+      "changelog": {
+        "en": "![Longer burnout smoke](https://raw.githubusercontent.com/Agnaren/longer-burnout-smoke/main/images/longer-burnout-smoke.webp)\n\n**Now for more loaders.**\n\n- **\"Looked at 0 effects\":** some loaders keep the game's memory in another way, and the mod found nothing there. Now it looks there too.\n- **\"This isn't game version 1.0.2.1\":** some loaders add parts to the game's program, and the mod didn't recognise it any more. Now it does.\n- On those loaders the smoke and dust can take about a minute to change after the game starts.\n- If it worked for you before, nothing changes. The smoke and dust are the same as in 1.1.\n\n**Updating:** close the game and replace `LongerBurnoutSmoke.dll` in your `mods"
+      }
     }
   ]
 }

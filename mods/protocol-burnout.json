@@ -74,6 +74,52 @@
       "changelog": {
         "en": "- Added day/night HUD modes and new HUD positions.\r\n- Improved native renderer support and screenshot capture.\r\n- Fixed controller input, stalk indicators and camera initialization.\r\n- Smoothed tyre feedback during braking."
       }
+    },
+    {
+      "version": "0.9",
+      "released": "2026-12-30",
+      "asset": {
+        "url": "https://github.com/fbxx0/Protocol-Burnout/releases/download/0.9/Protocol-Burnout-0.9.zip",
+        "sha256": "c7cf9abffc76bddf194878dc7ef09599b8fc1c1ea73760550d077a62a7033e2a",
+        "size": 1202885
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "ProtocolBurnout.dll",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "- Redesigned interface and HUD with reorganized categories and improved day/night readability.\r\n- Added parking sensors with visual and audible warnings, plus a silent blind-spot monitor.\r\n- Improved automatic transmission creep and low-speed control.\r\n- Added five-level driving adjustments, a profile diagram and a persistent Custom profile.\r\n- Added selective settings import/export, including camera and mirror profiles.\r\n- Added live pedal, steering and controller-button monitoring.\r\n- Added optional reverse mirror tilt and default mirror adjustments for unconfigured vehicles.\r\n- Added an option to hide the driver in cockpit view.\r\n- Improved engine start/stop handling and HUD power-state b"
+      }
+    },
+    {
+      "version": "0.8.1",
+      "released": "2026-12-29",
+      "asset": {
+        "url": "https://github.com/fbxx0/Protocol-Burnout/releases/download/0.8.1/Protocol-Burnout-0.8.1.zip",
+        "sha256": "7a876cf83a67490c13f01d8b9ca22998c624d49be3e8805dc405efa1ddf53fd9",
+        "size": 1033717
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "ProtocolBurnout.dll",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "## Changes\r\n\r\n- Camera turns right while adjusting the right mirror and restores the normal view afterward.\r\n- Menu background transparency is fixed at 10%; transparency adjustment affects only the HUD.\r\n- Status notifications are enabled by default and show gearbox modes rather than PRND changes.\r\n\r\n## Installation\r\n\r\nClose the game and launcher, then copy **ProtocolBurnout.dll** from **Protocol-Burnout-0.8.1.zip** into your launcher's **mods** folder. Keep existing INI files and vehicle profiles. Existing preferences are preserved; the new status default applies to fresh configurations.\r\n\r\nMenu: **F9** or **RB/R1 + D-pad Down**. Manual installation; no VISE dependency. Corresponding source"
+      }
     }
   ]
 }

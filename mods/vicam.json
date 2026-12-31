@@ -64,6 +64,34 @@
       "changelog": {
         "en": "<img width=\"286\" height=\"374\" alt=\"cat-clapping-ai-cat-clapping\" src=\"https://github.com/user-attachments/assets/9ac91c76-eb6f-40aa-aef6-6787c45fffaf\" />"
       }
+    },
+    {
+      "version": "3.1",
+      "released": "2026-12-30",
+      "asset": {
+        "url": "https://github.com/corderoooooo/VICam/releases/download/3.1/VICam-v3.1.zip",
+        "sha256": "3e0d38698e22bebcad5dfd1a390cb1b642a643e1a49590f5c99359b97835c1e1",
+        "size": 132475
+      },
+      "builds": {
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "FirstPersonPlus.asi",
+          "to": "{mods}/"
+        },
+        {
+          "from": "FirstPersonPlus.ini",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [
+        "{mods}/FirstPersonPlus.ini"
+      ],
+      "changelog": {
+        "en": "<img width=\"466\" height=\"480\" alt=\"giphy-downsized-large\" src=\"https://github.com/user-attachments/assets/09f2aa2c-945d-4780-924a-f0c65ea775b2\" />\r\n"
+      }
     }
   ]
 }

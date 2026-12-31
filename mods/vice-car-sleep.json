@@ -76,6 +76,26 @@
       "changelog": {
         "en": "**Full Changelog**: https://github.com/eeoonf/ViceCarSleep/compare/v0.1.0...v0.1.1"
       }
+    },
+    {
+      "version": "0.2.1",
+      "released": "2026-12-30",
+      "asset": {
+        "url": "https://github.com/eeoonf/ViceCarSleep/releases/download/v0.2.1/CarSleep-v0.2.1.zip",
+        "sha256": "39749a80d60881d1b02f6711d68a455e5bc21ea519a0afb7b198e669efb40626",
+        "size": 185714
+      },
+      "builds": {},
+      "install": [
+        {
+          "from": "CarSleep.asi",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "**Full Changelog**: https://github.com/eeoonf/ViceCarSleep/compare/v0.2.0...v0.2.1"
+      }
     }
   ]
 }

@@ -54,6 +54,29 @@
         }
       ],
       "keep_on_update": []
+    },
+    {
+      "version": "update12",
+      "released": "2026-12-31",
+      "asset": {
+        "url": "https://github.com/DrDraxon-420/Wheel---gearbox/releases/download/update12/wheel-gearbox-0.71.1.zip",
+        "sha256": "94f3de7bc4051fb4ae0f7d8a27eb91ac5b3dee6e5657c0119986674fa702e69a",
+        "size": 3737593
+      },
+      "builds": {
+        "jaxe": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "wheel_gearbox.dll",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "**Wheel + Gearbox 0.71.1**\r\nNew since 0.66.1:\r\n\r\n**The big one**\r\n- On my wheel the steering force kept dropping out for a split second, several times a second. It felt notchy, mostly going straight. That's fixed. I had it, not sure if anyone else did, so if your wheel felt notchy too, tell me if this helps\r\n- The force goes out at a steady beat now. If you had Force smoothing turned up, try it at 0\r\n\r\n**In the wheel**\r\n- Road and ground: you feel an uneven road now, and grass, dirt and gravel come through a lot stronger\r\n- Left/right tug: the wheel pulls to one side when one front tyre grips harder, like one wheel on the grass. Off until you switch it on (Road & car effects)\r\n- Fill in the "
+      }
     }
   ]
 }

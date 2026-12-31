@@ -201,6 +201,32 @@
       "changelog": {
         "en": "## English\n\n- Device-aware controller detection for Xbox, PlayStation and Nintendo Switch\n- Native controller button prompts and both-stick wheel navigation\n- Transparent pure radial wheel UI with pointer-following focus\n- Continuous outfit browsing, custom-slot workflow fixes and appearance compatibility updates\n\n## 中文\n\n- 自动识别 Xbox、PlayStation、Nintendo Switch 手柄并显示对应按键\n- 左右摇杆均可控制轮盘与列表\n- 透明纯轮盘界面，鼠标悬停即时高亮\n- 服装完整列表连续轮换、自定义槽与外观兼容修复\n\n**Download / 下载：** `MandysCharacterStudio-v0.1.82.zip`  \n**SHA-256：** `40752F7AF2D9B75E79A3905ABBBB07759DF0BD986C35B8438762B384618D8B3B`"
       }
+    },
+    {
+      "version": "0.1.85",
+      "released": "2026-12-31",
+      "asset": {
+        "url": "https://github.com/ALter-114514/MandysCharacterStudio/releases/download/v0.1.85/MandysCharacterStudio-v0.1.85.zip",
+        "sha256": "2de060410ea498a9d0e728dd256e0cb118082502808a4a1e59dddf5988bc3e0e",
+        "size": 20406960
+      },
+      "builds": {
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "bin/MandyLovePlusPlus/mandy-love.dll",
+          "to": "{mods}/"
+        },
+        {
+          "from": "scripts/*.luau",
+          "to": "{exe}/scripts/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "## English\n\n- Switching models back now restores the original outfit worn before the switch instead of leaving the model's native clothes; refused applications retry automatically.\n- Original-game fingernails, toenails and tattoos persist across model switches and game restarts.\n- Mix-and-match and panel presets no longer block original Lucia clothing; stale startup/panel ownership is cleared and native outfits are remembered per model.\n- Original outfit compatibility, hair, make-up and accessory retention fixes.\n\n**Download / 下载:** `MandysCharacterStudio-v0.1.85.zip`  \n**SHA-256:** `2DE060410EA498A9D0E728DD256E0CB118082502808A4A1E59DDDF5988BC3E0E`\n\n## 中文\n\n- 修复切换模型后再切回来变回模型自带衣服的问题：切换前穿着的原版衣服"
+      }
     }
   ]
 }

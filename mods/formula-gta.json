@@ -42,9 +42,9 @@
         "size": 1616748
       },
       "builds": {
+        "larp-more-better": "works",
         "larpcity": "untested",
-        "vodka": "works",
-        "larp-more-better": "works"
+        "vodka": "works"
       },
       "install": [
         {
@@ -58,6 +58,33 @@
       ],
       "changelog": {
         "en": "The first public version, a release candidate for 1.0.\n\n- Opponents in road races drive for themselves, with practised lines on 17 courses. They learn other road courses while you\n  race there.\n- The game's catch-up can be switched off.\n- Four difficulty levels, sliders for pace and aggression, and Verstappen mode.\n- Settings window on F12, with a switch that records a race for a problem report. The mod itself sends nothing.\n- For game build 1.0.2.1 on VODKA and LMB.\n"
+      }
+    },
+    {
+      "version": "1.1.0-rc.1",
+      "released": "2026-12-30",
+      "asset": {
+        "url": "https://github.com/pancakeofwallst/formulagta/releases/download/v1.1.0-rc.1/FormulaGTA-1.1.0-rc.1.zip",
+        "sha256": "4e9f4824c0e87b8aa50f17b29e4861e38fb29029e6753275a7c56e9e1a3ac6ab",
+        "size": 1653355
+      },
+      "builds": {
+        "larp-more-better": "untested",
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "mods/**",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [
+        "{mods}/race_ai/live_controls.json",
+        "{mods}/race_ai/car_grip.json"
+      ],
+      "changelog": {
+        "en": "A release candidate for 1.1.0, for game build 1.0.2.1. New are Fun mode, crash reports and room for other mods. The rest\nfixes what could crash or freeze the game.\n\n- Fun mode, off unless you switch it on: drivers ahead of you ease off until you catch them, those far ahead twice as\n  much, so that you can come back from a crash. Those behind keep the pace of the difficulty. Nobody gets extra speed or\n  grip. Races driven with it are left out when the mod judges whether its drivers are quick enough on a course it\n  learned, and eased corners are left out of what it learns about a car's grip.\n- When the game crashes, the mod writes down what happened and where. At the next start it packs that "
       }
     }
   ]

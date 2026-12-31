@@ -90,6 +90,33 @@
       "changelog": {
         "en": "**First public release.**\n\nA navigation app for the in-game phone: buses, trains, coaches, walking, cycling and driving, with live arrival times and guidance along the way.\n\n**Install:** close the game, extract `Leonida-Maps-v0.1.1.zip` into the folder of your VISE runner, where `scripts/` and `plugins/` already are, and start the game.\n\n**Made for:** GTA VI build 1.0.2.1 (Xbox Series version), VISE 1.0.0, VODKA 0.9.2. Other versions are untested.\n\n**Known issues:** see the [README](https://github.com/Luxbit666/Leonida-Maps#known-issues).\n\nSHA-256 of the zip: `e8033fd1ec5de564f3d47bbb6225ad3392149be520fe07117f05871f3729e4b6`\n"
       }
+    },
+    {
+      "version": "0.3.0",
+      "released": "2026-12-30",
+      "asset": {
+        "url": "https://github.com/Luxbit666/Leonida-Maps/releases/download/v0.3.0/Leonida-Maps-v0.3.0.zip",
+        "sha256": "212093c25d47c733d4b5ec32f2e6420db97260ad47a825c588f0c76f080c0b0b",
+        "size": 2751530
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "plugins/**",
+          "to": "{exe}/plugins/"
+        },
+        {
+          "from": "scripts/**",
+          "to": "{exe}/scripts/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "**A new look, more routes to choose from, and fewer false \"your train is here\" messages.**\n\n### New\n- New home page: a seaside picture that changes with the time of day, a large game clock, and the next bus, train or coach at a stop near you.\n- Coloured line badges on the Picks and Transit pages. A trip is now drawn as a timeline, from the first walk to the last.\n- The Transit page lists up to five routes instead of three. The selected one shows a time bar for walking, waiting and riding.\n- During a trip, **Other routes** shows up to four alternatives. Your trip goes on until you choose one.\n- Waiting times also show real time, for example \"Next train in 9 min (49 s real time)\".\n\n### Fixed\n-"
+      }
     }
   ]
 }

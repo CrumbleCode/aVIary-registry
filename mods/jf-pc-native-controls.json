@@ -266,6 +266,30 @@
       "changelog": {
         "en": "- `Shift` now fires KERS in electric cars, the same way it fires nitrous (issue #63).\r\n- The mod now supports Coroq (v1.5.1). Coroq needs a few settings and a small file documented in the readme.\r\n- The mod now supports Tequila (v0.7.2), both the classic and the native version (issues #84, #91 and #93). The mod's menu, the mouse and Tequila's own `F10` menu all work. Two lines need changing in Tequila's `bindings.ini`, documented in the readme. Thanks to KHudson4207 for PR #99.\r\n- larp-more-better 0.9: HDR and SDL controller support work again with the mod in, and the game no longer takes 10 seconds longer to start (issues #49 and #96). Thanks to CFinley for PR #101.\r\n- `W` `A` `S` `D` now a"
       }
+    },
+    {
+      "version": "1.6.0",
+      "released": "2026-12-31",
+      "asset": {
+        "url": "https://git.gtahub.st/jfmmm/jf-pc-native-controls/releases/download/v1.6.0/jf-pc-native-controls-1.6.0.zip",
+        "sha256": "9219bad757bcb6f2fb29625ca367f2f85b71b9d794011d114069ca166c8ca249",
+        "size": 2529887
+      },
+      "builds": {
+        "larp-more-better": "untested",
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "mods/native_input.dll",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "> **Info**\n> The walking and biking pace feature still needs some ironing around the edges and was taken out of this release and moved to 1.7.0-rc.1.\n\n**1.6.0 in short**\n\n- **Key profiles:** save whole sets of keys and switch between them.\n- **ATMs work with the mouse**, the same way as the phone (issue #12).\n- **The weapon wheel works with the mouse buttons.**\n- **Eating and cover are now two separate actions**, so you can bind eat in car to `Y` and keep radio on `Q` (issue #52).\n- **First-person field of view slider**, and a separate mouse sensitivity for aiming a gun.\n- **Works with Suspect (Classic and Native), VIctory Bogdy's NVIDIA version and Vodka Continued's Native renderer.**\n\n---\n"
+      }
     }
   ]
 }

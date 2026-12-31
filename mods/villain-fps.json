@@ -385,6 +385,34 @@
       "changelog": {
         "en": "## Villain-FPV v1.5.2\n\nAdds GPS routing and turn-by-turn, indicator lamps, a smarter speedometer, boat speeds in knots, Clear Wanted & Heat, Register Vehicle, Remove All Trackers and Fair Races. Windows `.dll` and Linux `.so`, one drop-in file, for GTA VI build `1.0.2.1`. This rolls up `v1.5.2-beta.1` to `beta.7`.\n\n### Vehicle tab\n- **Fair Races (on by default):** removes the game's race catch-up so gaps come only from driving. Cars behind you get no speed boost, cars ahead are not held back, and the pack-bunching that holds leaders back is off. It applies to every paced race car, yours included. Turn it off with **Fair Races** in the VEHICLE tab or `fair_races = false`. If another mod alrea"
       }
+    },
+    {
+      "version": "1.5.3",
+      "released": "2026-12-30",
+      "asset": {
+        "url": "https://github.com/Villain-GH/Villain-FPV/releases/download/v1.5.3/villain_fpv.dll",
+        "sha256": "2b63044fdaf9b72e00b11889c6fb04c51255e99550958ba8648aa0dd3147f1a3",
+        "size": 1560576
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "villain_fpv.dll",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [
+        "{mods}/villain_fpv.ini",
+        "{mods}/villain_fps.ini",
+        "{mods}/fp-drivecam.ini",
+        "{mods}/mirrors.ini"
+      ],
+      "changelog": {
+        "en": "## What's New in v1.5.3\n\n- **Boost gauge:** a small round turbo gauge with an analog needle and a digital readout, drawn beside the dial speedometers (Classic, Forza and NFS), bottom edges level. The needle follows the engine's live turbo level: it sits in vacuum at idle and swings to boost under throttle. It shows only in road cars whose engine data has a turbo. Turn it off with **Boost Gauge** in the HUD tab or `speedometer_boost = false`.\n  - The game has no pressure unit, so the face is a calibration: full vacuum reads -30 inHg and the game's full boost reads `speedometer_boost_psi` (default 20, range 5 to 30). The needle is the real level.\n  - If a turbo car shows no gauge, turn on **Bo"
+      }
     }
   ]
 }

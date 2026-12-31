@@ -158,6 +158,31 @@
       "changelog": {
         "en": "**Download `leonida-fashion-0.9.0.zip`, choose Extract All, and start `Install.bat`.** It finds your launcher, puts the mod into the right folder and tells you when the game runs it. Then press **F3**.\n\n### New since 0.6.1\n\n- **Anyone's look on Jason or Lucia.** Take somebody's face, body or whole look and stay Jason or Lucia. Your clothes stay on when you switch.\n- **See your grills.** Your character shows their teeth while you choose.\n- **A new menu look, with sounds.**\n- **Put clothes in the game's own wardrobe,** and give your saved outfits names.\n- **Easier to install.** `Install.bat` finds the launcher, `Check.bat` says what is wrong if the menu doesn't open, `Update.bat` gets the newe"
       }
+    },
+    {
+      "version": "0.9.6",
+      "released": "2026-12-31",
+      "asset": {
+        "url": "https://github.com/morechaoskev/leonida-fashion/releases/download/v0.9.6/leonida-fashion-0.9.6.zip",
+        "sha256": "33a81e725828f4edb07c49a0baf47a70d8ba6b0e1904c46b31f003b3de34fd97",
+        "size": 6933285
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "LeonidaFashion.asi",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [
+        "{mods}/LeonidaFashion.toml"
+      ],
+      "changelog": {
+        "en": "**Download `leonida-fashion-0.9.6.zip`, choose Extract All, and start `Install.bat`.** Already have the mod? Start `Update.bat` instead. Then press **F3** in the game.\n\n### New since 0.9.0\n\n- **A new menu made of liquid glass.** Big icons like on a phone, in color or clear glass, in three sizes.\n- **Works with a controller.** The menu shows the buttons of what you use, and you can search with letters on the screen.\n- **New sounds.** Three sets in the settings, or off.\n- **New keys.** The arrows go from icon to icon. Shift with the arrows (or the triggers) changes the color, Ctrl with the arrows (or LB and RB) changes the tab, and `/` searches.\n\n### Fixed\n\n- Somebody else's look on Jason or L"
+      }
     }
   ]
 }

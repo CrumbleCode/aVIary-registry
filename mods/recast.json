@@ -118,6 +118,32 @@
         }
       ],
       "keep_on_update": []
+    },
+    {
+      "version": "1.2.0",
+      "released": "2026-12-31",
+      "asset": {
+        "url": "https://github.com/Chaneklaus/ReCast/releases/download/v1.2.0/ReCast-1.2.0-Windows.zip",
+        "sha256": "3fe017a23c7064f7c2bb10a5c29dabc0ed85853eccb22d0d4a365b5c43b98675",
+        "size": 62261904
+      },
+      "builds": {
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "plugins/recast.asi",
+          "to": "{exe}/plugins/"
+        },
+        {
+          "from": "scripts/**",
+          "to": "{exe}/scripts/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "Play the GTA VI story as any of its characters: 84 women for Lucia's place and 224 men for Jason's. Each one is picked in the mod's menu and dressed for each scene. See the [full list of characters](https://github.com/Chaneklaus/ReCast/blob/main/CHARACTERS.md).\n\n**Works on Windows with VISE, and on Linux with PengVIn.** Linux support is experimental.\n\n## Screenshots\n\n| | |\n|---|---|\n| ![Raul and Bae-Luxe](https://raw.githubusercontent.com/Chaneklaus/ReCast/main/docs/screenshots/raul-baeluxe.jpg) | ![Dre'Quan and Vicki](https://raw.githubusercontent.com/Chaneklaus/ReCast/main/docs/screenshots/drequan-vicki.jpg) |\n| ![Cal and Kat](https://raw.githubusercontent.com/Chaneklaus/ReCast/main/docs/s"
+      }
     }
   ]
 }
