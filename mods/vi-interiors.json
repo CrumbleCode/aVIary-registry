@@ -46,6 +46,41 @@
   ],
   "versions": [
     {
+      "version": "0.7.1-win.20",
+      "released": "2026-12-31",
+      "asset": {
+        "url": "https://github.com/CrumbleCode/vi-interiors-win/releases/download/v0.7.1-win.20/vi-interiors-windows-0.7.1.zip",
+        "sha256": "23015ca41e29e243ff3846b7b6fa128d3cc7a307350268f61af04fdf28e0388c",
+        "size": 7736951
+      },
+      "builds": {
+        "darner": "works",
+        "larp-more-better": "works",
+        "suspect-native": "works",
+        "victory-bogdy": "works",
+        "vodka": "works"
+      },
+      "install": [
+        {
+          "from": "addon-packs.asi",
+          "to": "{mods}/"
+        },
+        {
+          "from": "addon-packs/recipes/**",
+          "to": "{mods}/addon-packs/recipes/"
+        }
+      ],
+      "keep_on_update": [],
+      "reviewed": {
+        "by": "CrumbleCode",
+        "on": "2026-12-31"
+      },
+      "changelog": {
+        "en": "A locked home is locked at every door now. In the version before, the villas were never locked, and in many other homes only a part of the doors was. Want every home open? Set locked_homes = 0.",
+        "nl": "Een huis op slot is nu aan elke deur op slot. In de vorige versie gingen de villa's nooit op slot, en bij veel andere huizen maar een deel van de deuren. Liever alles open? Zet locked_homes = 0."
+      }
+    },
+    {
       "version": "0.7.1-win.19",
       "released": "2026-12-31",
       "asset": {
