@@ -1,0 +1,48 @@
+{
+  "schema": 1,
+  "id": "perpetuity-extended",
+  "name": "Perpetuity-Extended",
+  "author": "Bessv2",
+  "homepage": "https://github.com/Bessv2/Perpetuity-Extended",
+  "license": "MIT",
+  "kind": "mod",
+  "category": [],
+  "summary": {
+    "en": "A huge improvement package for wShimp's Perpetuity, a GTA VI Story Mode mod. Text John Dog, talk to targets, run a crew and take territory. Public beta.",
+    "nl": "TODO: één eenvoudige zin over wat de mod doet."
+  },
+  "description": {},
+  "how_to_use": {
+    "en": "TODO: e.g. In the game, press F4.",
+    "nl": "TODO: bv. Druk in het spel op F4."
+  },
+  "images": [],
+  "claims": {
+    "files": [],
+    "hotkeys": []
+  },
+  "requires": [],
+  "conflicts": [],
+  "versions": [
+    {
+      "version": "1.0.0-rc24",
+      "released": "2026-12-30",
+      "asset": {
+        "url": "https://github.com/Bessv2/Perpetuity-Extended/releases/download/v1.0.0-rc24/Perpetuity-Extended-1.0.0-RC24.zip",
+        "sha256": "36ff66cd85e1f0ff641bc2cb66a21fbc99c374091ac17bac936fc475763a6b9f",
+        "size": 1342886
+      },
+      "builds": {},
+      "install": [
+        {
+          "from": "scripts/**",
+          "to": "{exe}/scripts/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "In five of John Dog's 50 jobs, the person he names turns out to be the one in danger.\r\n\r\n## What's new\r\n\r\n### Sometimes John has half the story\r\n- The men around the target aren't his bodyguards. They came to kill him.\r\n- Watch for a few seconds and John texts you that he got it wrong. Your step, the map and the health bar change to protecting the target.\r\n- Stop the attackers and you get the full fee, a new lead and a different closing letter.\r\n- If you take too long, one of them goes for him. If he dies, there is no fee and the story goes on.\r\n- If you kill him before John knows, he pays you and owns the mistake.\r\n- John doesn't say which five jobs. He doesn't know either.\r\n\r\n### For mod makers\r\n- `job_finished` now carries `saved` when the player protected the target.\r\n\r\n### Known problems\r\n- This version passes the simulated tests but has not been played in the game yet. Please report what you see.\r\n- You can't talk to those five targets or lure them away.\r\n- GTA's phone keeps 16 of his texts readable at a time. After a long chat he says good-bye until you put the phone away.\r\n\r\nRC24 also includes everything from RC21, RC22 and RC23, which were not released on their own: the turf war fixes, one talk button, the first features from Perpetuity 0.6.0, the new John Dog with his own story, and every job playable from the phone and map.\r\n\r\n## Download\r\n\r\nGet both files below and keep them in the same folder. Don't unpack the ZIP. Close the game, double-click the setup file and choose **1**.\r\n\r\nYou need [VISE](https://github.com/letilav0/VISE) 0.9.7 or newer, already working. Back up your saves first. In the game, press **Page Down**.\r\n\r\nBuilt on [Perpetuity](https://github.com/wShimp/Perpetuity) by wShimp, who created John Dog. The John Dog in Extended is a different character with his own story. Please report problems with this version [here](https://github.com/Bessv2/Perpetuity-Extended/issues) or on [Discord](https://discord.gg/AeqJnJYCZU), not to the original auth"
+      }
+    }
+  ]
+}
