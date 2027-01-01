@@ -6,6 +6,11 @@ on:
   schedule:
     - cron: "17 4 * * *" # daily refresh of download counts
   workflow_dispatch:
+    inputs:
+      stats:
+        description: Ask GitHub for fresh download counts (slow)
+        type: boolean
+        default: true
 
 permissions:
   contents: write
@@ -28,7 +33,15 @@ jobs:
       - name: Build index
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-        run: registry-tools build-index . --out dist --stats
+          STATS: ${{ inputs.stats == false && github.event_name == 'workflow_dispatch' && 'no' || 'yes' }}
+        run: |
+          if [ "$STATS" = yes ]; then more=--stats; else more=; fi
+          registry-tools build-index . --out dist $more
+          # Numbers that were not asked for, or that GitHub did not give, stay as they were.
+          if git fetch -q --depth 1 origin published; then
+            git show FETCH_HEAD:index.json > /tmp/published.json
+            python3 scripts/keep_stats.py dist/index.json /tmp/published.json
+          fi
       - name: Sign
         env:
           AVIARY_SIGNING_KEY: ${{ secrets.AVIARY_SIGNING_KEY }}

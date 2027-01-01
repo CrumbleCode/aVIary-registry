@@ -1,6 +1,7 @@
 # Adding a mod to aVIary
 
-aVIary shows players only mods a curator has looked at. This file says what gets in and how.
+Every mod in aVIary was looked at by a curator when it was added. This file says what gets in and how,
+and how new versions follow.
 
 ## The easy way
 
@@ -78,6 +79,21 @@ changed. Only curators change `sites.json`; CI refuses it in other pull requests
 
 `{mods}` is the build's mods folder, `{exe}` the folder with the game program. Builds that keep the
 game program in the game folder (Darner, VIctory) do not accept `{exe}` files at all.
+
+## New versions
+
+A bot looks for new releases every hour. A release goes into the list by itself, usually within about
+an hour, when nothing but the version changed: it comes from the same repository, its files go to the
+same places, it has no new files that no rule places, it passes every check and a virus scan (ClamAV)
+finds nothing. No curator looks at such a version first. Keep the names in your zip the same from
+release to release, and your updates will not have to wait.
+
+A curator looks first when the files changed, when a mod has programs, its own installer or extra
+parts, when its repository moved or was made again, and for the mods in `manual-review.txt`.
+
+Found a bad version? Curators take it out with the action **Pull a version** (Actions tab): it marks
+the version unavailable, publishes the list and lets the mod's next versions wait for a curator.
+Players who already have the version keep it until they remove it.
 
 ## Removing a mod
 

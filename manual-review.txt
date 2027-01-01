@@ -1,0 +1,14 @@
+# Mods whose new versions always wait for a curator. All others publish by themselves when nothing
+# but the version changed (the hourly Watch run; the rules are in scripts/auto_publish.py).
+# One id per line. The action "Pull a version" adds the mod it is used on.
+
+# Their releases belong together and come with a pull request of their own.
+home-invasions
+vi-interiors
+vi-interiors-homes
+vi-interiors-homes-2
+vi-interiors-homes-3
+vi-interiors-shops
+# New versions are experimental and move the player's saves.
+perpetuity
+perpetuity-extended

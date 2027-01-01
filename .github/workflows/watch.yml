@@ -1,14 +1,21 @@
 name: Watch
-# Every hour: add new releases of listed mods whose files fit the existing rules, screenshots for
-# mods without any, and mark mods whose repository is gone (deleted, private or taken down) as
-# unavailable, on the branch bot/new-versions. GitHub often skips scheduled runs, so each run also
-# starts the next one about an hour later (the job "next"); the schedule is only a backup. Reports in an issue in THIS repo with a link
-# to open the pull request; a curator reviews it as any other. Releases that do not fit the rules
-# are listed in the issue for a curator to look at.
+# Every hour: find new releases of the listed mods, screenshots for mods without any, and mods whose
+# repository is gone (deleted, private or taken down).
+# - A new version that changes nothing but the version goes into the list by itself, after a virus
+#   scan (the rules are in scripts/auto_publish.py; manual-review.txt names the mods that never do).
+# - The rest waits on the branch bot/new-versions, with an issue in THIS repo that says why and
+#   links to the pull request to open; a curator reviews it as any other.
+# GitHub often skips scheduled runs, so each run also starts the next one about an hour later (the
+# job "next"); the schedule is only a backup. With `dry_run` nothing is pushed or posted.
 on:
   schedule:
     - cron: "23 * * * *"
   workflow_dispatch:
+    inputs:
+      dry_run:
+        description: Only show what would happen
+        type: boolean
+        default: false
 
 permissions:
   contents: write
@@ -16,10 +23,12 @@ permissions:
   actions: write
 
 concurrency:
-  group: watch
+  group: watch${{ inputs.dry_run && '-dry' || '' }}
   cancel-in-progress: false
 
 env:
+  # A dry run also works on a branch whose scripts are not on main yet.
+  MAIN: ${{ inputs.dry_run && github.sha || 'origin/main' }}
   TOOLS_REV: 298476fe3861f8a41b2625f4d7ed27fc829e3ef4
 
 jobs:
@@ -28,114 +37,128 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - uses: ./.github/actions/setup-tools
+      - name: What the last runs saw
+        uses: actions/cache/restore@v4
+        with:
+          path: ~/watch-state
+          key: watch-state-${{ github.run_id }}
+          restore-keys: watch-state-
       - name: Check for new releases
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
-          registry-tools images . > images.txt
-          # Pictures a curator turned down stay out (first, so the steps below keep their changes).
-          for id in $(grep -vE '^(#|$)' no-images.txt); do
-            git checkout -- "mods/$id.json"
-            sed -i "/^$id: /d" images.txt
-          done
-          registry-tools watch . --mark-gone > report.md
-          registry-tools versions . --max 5 > versions.txt
-          cat report.md versions.txt images.txt
-      - name: Put the changes on a branch
-        id: branch
-        run: |
-          if git diff --quiet -- mods; then echo "changed=no" >> "$GITHUB_OUTPUT"; exit 0; fi
+          mkdir -p ~/watch-state
+          git fetch -q --depth 1 origin published && git show FETCH_HEAD:index.json > ~/published.json || true
+          python3 scripts/find_updates.py --state ~/watch-state/state.json --published ~/published.json --report ~/versions.txt
+          cat ~/versions.txt
           # One bad change must not hold back the rest: undo the files that fail and report them.
-          if ! registry-tools validate . > validate.txt 2>&1; then
-            cat validate.txt
-            for f in $(grep -oE '^mods/[a-z0-9-]+\.json' validate.txt | sort -u); do
+          if ! registry-tools validate . > ~/validate.txt 2>&1; then
+            cat ~/validate.txt
+            for f in $(grep -oE '^mods/[a-z0-9-]+\.json' ~/validate.txt | sort -u); do
               git checkout -- "$f"
-              why=$(grep -A1 "^$f:" validate.txt | tail -1 | sed 's/^ *- //')
-              echo "$(basename "$f" .json): new release needs a curator ($why)" >> versions.txt
+              why=$(grep -F -A1 "$f:" ~/validate.txt | tail -1 | sed 's/^ *- //')
+              echo "$(basename "$f" .json): new release needs a curator ($why)" >> ~/versions.txt
             done
             registry-tools validate .
           fi
-          if git diff --quiet -- mods; then echo "changed=no" >> "$GITHUB_OUTPUT"; exit 0; fi
+      - name: Remember what was seen
+        if: ${{ !inputs.dry_run }}
+        uses: actions/cache/save@v4
+        with:
+          path: ~/watch-state
+          key: watch-state-${{ github.run_id }}
+      - name: Today's date
+        id: date
+        run: echo "day=$(date +%F)" >> "$GITHUB_OUTPUT"
+      - name: Virus lists (saved once a day, brought up to date every scan)
+        uses: actions/cache@v4
+        with:
+          path: ~/clamdb
+          key: clamdb-${{ steps.date.outputs.day }}
+          restore-keys: clamdb-
+      - name: Publish the versions that may go by themselves
+        # When this fails nothing is published: everything stays on the branch below for a curator.
+        id: publish
+        continue-on-error: true
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          DRY_RUN: ${{ inputs.dry_run }}
+        run: |
           git config user.name "aviary-bot"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git checkout -B bot/new-versions
+          echo "new=$(git rev-parse HEAD)" >> "$GITHUB_OUTPUT"
+          if git diff --quiet -- mods; then exit 0; fi
           git add mods
           git commit -q -m "New versions and screenshots $(date +%F)"
+          new=$(git rev-parse HEAD)
+          echo "new=$new" >> "$GITHUB_OUTPUT"
+          git fetch -q origin main
+          python3 scripts/auto_publish.py --base "$GITHUB_SHA" --new "$new" --main "$MAIN" --report ~/versions.txt --out ~/try.json
+          cat ~/try.json
+          if [ "$(jq '.published | length' ~/try.json)" -gt 0 ]; then
+            git show --stat --format=%B HEAD
+            if [ "$DRY_RUN" != true ]; then
+              git push -q origin auto-publish:main
+              # A push by this token starts no workflow, so the signed list is asked for here.
+              gh workflow run publish.yml --repo "${{ github.repository }}" --ref main -f stats=false
+            fi
+          fi
+          mv ~/try.json ~/results.json
+      - name: Put the rest on a branch
+        id: branch
+        env:
+          NEW: ${{ steps.publish.outputs.new }}
+          DRY_RUN: ${{ inputs.dry_run }}
+        run: |
+          if [ "$(git rev-parse "$NEW")" = "$GITHUB_SHA" ]; then echo "changed=no" >> "$GITHUB_OUTPUT"; exit 0; fi
+          [ -f ~/results.json ] || echo '{"published": [], "held": {}}' > ~/results.json
+          git reset -q --hard
+          git fetch -q origin main
+          git checkout -q -B bot/new-versions "$MAIN"
+          for f in $(git diff --name-only "$GITHUB_SHA" "$NEW" -- mods); do
+            id=$(basename "$f" .json)
+            jq -e --arg id "$id" '.published | index($id)' ~/results.json > /dev/null && continue
+            # Changed on main since the check started: the next run looks again.
+            git diff --quiet "$GITHUB_SHA" "$MAIN" -- "$f" || continue
+            git checkout -q "$NEW" -- "$f"
+          done
+          if git diff --cached --quiet -- mods; then echo "changed=no" >> "$GITHUB_OUTPUT"; exit 0; fi
+          echo "changed=yes" >> "$GITHUB_OUTPUT"
+          git commit -q -m "New versions and screenshots $(date +%F)"
+          git show --stat --format=%s HEAD
+          if [ "$DRY_RUN" = true ]; then exit 0; fi
           # Same changes as already on the branch: leave it (and any open pull request) alone.
           if git fetch -q origin bot/new-versions 2>/dev/null && git diff --quiet FETCH_HEAD HEAD -- mods; then
             echo "Branch already up to date."
           else
             git push -f origin bot/new-versions
           fi
-          echo "changed=yes" >> "$GITHUB_OUTPUT"
-      - name: Publish the mods that may go by themselves
-        # See auto-publish.txt. What it refuses stays on the branch above for a curator.
-        continue-on-error: true
-        env:
-          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-        run: |
-          git config user.name "aviary-bot"
-          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          new=$(git rev-parse HEAD)
-          git fetch -q origin main
-          ids=$(bash scripts/auto-publish.sh "$GITHUB_SHA" "$new" origin/main versions.txt)
-          if [ -n "$ids" ]; then
-            git push -q origin auto-publish:main
-            # A push by this token starts no workflow, so the signed list is asked for here.
-            gh workflow run publish.yml --repo "${{ github.repository }}" --ref main
-            echo "Published: $ids"
-          fi
       - name: Report
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          DRY_RUN: ${{ inputs.dry_run }}
         run: |
-          {
-            if [ "${{ steps.branch.outputs.changed }}" = yes ]; then
-              echo "## Ready to review"
-              echo
-              echo "New versions and screenshots are on the branch \`bot/new-versions\`:"
-              echo
-              grep -h ": repo gone" report.md | sed 's/^/- **Gone:** /' || true
-              grep -h ": added\|image(s)" versions.txt images.txt | sed 's/^/- /' || true
-              echo
-              echo "**[Open the pull request](https://github.com/${{ github.repository }}/compare/main...bot/new-versions?expand=1)** (CI checks every download)."
-              echo
-              if grep -q ": new files are not" versions.txt; then
-                echo "### Check before merging"
-                echo
-                echo "These releases have new files that the copied install rules skip. Add a rule if the mod needs them:"
-                echo
-                grep -h ": new files are not" versions.txt | sed 's/^/- /' || true
-                echo
-              fi
-            fi
-            if grep -q ": new release needs a curator" versions.txt; then
-              echo "## Needs a curator"
-              echo
-              grep -h ": new release needs a curator" versions.txt | sed 's/^/- /' || true
-            fi
-          } > issue.md
-          if [ ! -s issue.md ]; then
-            echo "Nothing new."
-            exit 0
-          fi
-          # One open report at a time: unchanged news is not posted again, changed news replaces it.
           repo="${{ github.repository }}"
+          python3 scripts/report.py --report ~/versions.txt --results ~/results.json --repo "$repo" --branch "${{ steps.branch.outputs.changed }}" > ~/issue.md
+          cat ~/issue.md
+          if [ "$DRY_RUN" = true ]; then exit 0; fi
+          # One open report at a time: unchanged news is not posted again, changed news replaces it.
           open=$(gh issue list --repo "$repo" --label update --state open --search "Mod updates in:title" --json number,body)
-          if [ "$(echo "$open" | jq -r '.[0].body // ""')" = "$(cat issue.md)" ]; then
+          if [ -s ~/issue.md ] && [ "$(echo "$open" | jq -r '.[0].body // ""')" = "$(cat ~/issue.md)" ]; then
             echo "Same as the open report."
             exit 0
           fi
           for n in $(echo "$open" | jq -r '.[].number'); do
             gh issue close "$n" --repo "$repo" --reason "not planned" || true
           done
-          gh issue create --repo "$repo" --title "Mod updates $(date '+%F %H:%M') UTC" --label update --body-file issue.md
+          if [ ! -s ~/issue.md ]; then echo "Nothing left to do."; exit 0; fi
+          gh issue create --repo "$repo" --title "Mod updates $(date '+%F %H:%M') UTC" --label update --body-file ~/issue.md
 
   next:
     # Keeps the hourly rhythm when GitHub drops scheduled runs. A run that is still waiting replaces
     # an older waiting one (concurrency above), so this never piles up.
     needs: watch
-    if: always()
+    if: ${{ always() && !inputs.dry_run }}
     runs-on: ubuntu-latest
     timeout-minutes: 70
     steps:
