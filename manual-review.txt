@@ -12,3 +12,5 @@ vi-interiors-shops
 # New versions are experimental and move the player's saves.
 perpetuity
 perpetuity-extended
+# 7.0.0: ClamAV reports GoRat, probably a false alarm. Waits for the answer of the maker.
+local-achievements
