@@ -493,6 +493,18 @@
         {
           "from": "FishBasket/Patasnijak_FishBasket_orders.luau",
           "to": "{exe}/scripts/lib/"
+        },
+        {
+          "from": "FishBasket/Patasnijak_FishBasket_cjk.luau",
+          "to": "{exe}/scripts/lib/"
+        },
+        {
+          "from": "FishBasket/Patasnijak_FishBasket_zh.luau",
+          "to": "{exe}/scripts/lib/"
+        },
+        {
+          "from": "FishBasket/Patasnijak_FishBasket_zht.luau",
+          "to": "{exe}/scripts/lib/"
         }
       ],
       "keep_on_update": [],

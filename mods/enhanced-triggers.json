@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "id": "enhanced-triggers",
-  "name": "Enhanced Triggers",
+  "name": "Enhanced DualSense",
   "author": "kGierek",
   "homepage": "https://github.com/kGierek/enhanced-triggers",
   "license": "GPL-3.0",
@@ -11,12 +11,12 @@
     "tools"
   ],
   "summary": {
-    "en": "Realistic DualSense adaptive triggers for guns, cars and more.",
-    "nl": "Realistische adaptieve triggers voor de DualSense bij wapens, auto's en meer."
+    "en": "Adaptive triggers, haptic feedback and light bar effects for the DualSense, with five presets.",
+    "nl": "Adaptieve triggers, trillingen en lichteffecten voor de DualSense, met vijf voorinstellingen."
   },
   "description": {
-    "en": "Each gun, the gas and brake pedals, starting a car or motorbike and more get their own trigger feel on a DualSense or DualSense Edge, with an in-game menu: 5 colour themes, size and position.",
-    "nl": "Elk wapen, het gas- en rempedaal, het starten van een auto of motor en meer krijgen een eigen gevoel in de triggers van een DualSense of DualSense Edge, met een menu in het spel: 5 kleurthema's, grootte en positie."
+    "en": "Called Enhanced Triggers before. Each gun, the pedals and much more get their own feel on a DualSense or DualSense Edge. Haptic feedback works over USB: set the vibration in the game's menu to 0 and turn it off in your launcher, or you feel everything twice. The menu is in English.",
+    "nl": "Heette eerst Enhanced Triggers. Elk wapen, de pedalen en nog veel meer krijgen een eigen gevoel op een DualSense of DualSense Edge. De trillingen werken via USB: zet de trilling in het menu van het spel op 0 en zet ze uit in je launcher, anders voel je alles dubbel. Het menu is in het Engels."
   },
   "how_to_use": {
     "en": "Connect a DualSense and start the game. Press F3 (controller: hold R1 and press D-pad down) for the menu.",
@@ -166,6 +166,28 @@
       "keep_on_update": [],
       "changelog": {
         "en": "0.3.0\r\n* New: compatibility with mods that change how guns fire, such as Berserk and Selector: R2 shakes at the gun's new fire rate, and stops when a burst or a single shot is over\r\n* New: holding hands: a heartbeat on the light bar (off by default)\r\n* New: haptic feedback over USB, left to your launcher by default. I only added it because it supports snow, and as the base for a separate haptic feedback mod I plan to make later. If you use another haptic feedback mod, leave it at \"launcher's\"\r\n* New: footsteps you can feel, left and right; they crunch in snow and splash in puddles\r\n* New: rain and falling snow on you, on the roof of a car, in an open convertible and on a motorcycle\r\n* New: a"
+      }
+    },
+    {
+      "version": "1.0.0",
+      "released": "2026-12-31",
+      "asset": {
+        "url": "https://github.com/kGierek/enhanced-triggers/releases/download/1.0.0/Enhanced-DualSense-1.0.zip",
+        "sha256": "ea4b6c4f94f9842d38eae3bf83391a5f20c7012ef60eb910519d9048d3aea2d9",
+        "size": 2242596
+      },
+      "builds": {
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "EnhancedTriggers.asi",
+          "to": "{exe}/plugins/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "- New name: Enhanced DualSense. Your settings are kept, and the menu asks once whether you want the new default settings.\n- Five presets and profiles you can save and share.\n- New haptic feedback for shots, crashes, drifts, rain and much more (over USB).\n- Trigger effects for each kind of gun and vehicle.\n- New light bar effects."
       }
     }
   ]

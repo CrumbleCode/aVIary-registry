@@ -155,7 +155,8 @@
       ],
       "changelog": {
         "en": "## OStimGTA v6.0.0 — Native Smartphone App, UI/UX Overhaul, Next-Gen Contact IK & Physics, 13 Languages (incl. Turkish) & Community Bugfixes\n\n> ♥ **Support development (Tribute):** [International (EN)](https://web.tribute.tg/d/XCl) · [Карты РФ (RU)](https://web.tribute.tg/d/XCn)\n\n### What's New (EN)\n- **Native GTA VI Smartphone App, Contacts, Companion AI & RMB/LT Instant Invite Prompt:**\n  - Added a native in-game GTA VI smartphone app with a custom runtime branded icon (via RDS5 hook), persistent contact book (`OStimGTA/contacts.ini`), contextual Summon / Dismiss companion actions, and Companion AI so summoned contacts walk with you to a scene location.\n  - Added a native GTA VI `HUD::_UI_"
-      }
+      },
+      "available": false
     },
     {
       "version": "5.8.0.3",

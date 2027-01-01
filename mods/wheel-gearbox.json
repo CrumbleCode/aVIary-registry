@@ -56,7 +56,7 @@
       "keep_on_update": []
     },
     {
-      "version": "update12",
+      "version": "0.71.1",
       "released": "2026-12-31",
       "asset": {
         "url": "https://github.com/DrDraxon-420/Wheel---gearbox/releases/download/update12/wheel-gearbox-0.71.1.zip",
@@ -79,7 +79,7 @@
       }
     },
     {
-      "version": "update13",
+      "version": "0.73.0",
       "released": "2026-12-31",
       "asset": {
         "url": "https://github.com/DrDraxon-420/Wheel---gearbox/releases/download/update13/wheel-gearbox-0.73.0.zip",
@@ -102,7 +102,7 @@
       }
     },
     {
-      "version": "update10",
+      "version": "0.59.1",
       "released": "2026-12-27",
       "asset": {
         "url": "https://github.com/DrDraxon-420/Wheel---gearbox/releases/download/update10/wheel-gearbox-0.59.1.zip",

@@ -14,8 +14,8 @@
     "nl": "Vrij rondlopen als Jason na Honest Abe: geen verhaalmissies of verhaaltelefoontjes meer, en een penthouse om voor te werken."
   },
   "description": {
-    "en": "Adds a ready save with about $20,000 to an empty slot, once. Your own saves stay as they are, but the game has only one autosave: save your own game in a slot before you play this one. You play as Jason only. It also works on your own saves after Honest Abe; the penthouse is locked there too until you buy or rent it in VC Network. The maker asks you to turn VISE off. It is a beta, and the download is about 151 MB because it also holds VC Network.",
-    "nl": "Zet één keer een kant-en-klare save met ongeveer $20.000 in een leeg slot. Je eigen saves blijven zoals ze zijn, maar het spel heeft maar één autosave: sla je eigen spel eerst op in een slot voordat je deze speelt. Je speelt alleen als Jason. Het werkt ook op je eigen saves na Honest Abe; ook daar is het penthouse op slot tot je het koopt of huurt in VC Network. De maker vraagt om VISE uit te zetten. Het is een beta, en de download is ongeveer 151 MB omdat VC Network er ook in zit."
+    "en": "Adds a ready save with about $20,000 to an empty slot, once. Your own saves stay as they are, but the game has only one autosave: save your own game in a slot before you play this one. You play as Jason only. It also works on your own saves after Honest Abe; the penthouse is locked there too until you buy or rent it in VC Network. The maker asks you to turn VISE off. It is a beta, and the download is about 164 MB because it also holds VC Network.",
+    "nl": "Zet één keer een kant-en-klare save met ongeveer $20.000 in een leeg slot. Je eigen saves blijven zoals ze zijn, maar het spel heeft maar één autosave: sla je eigen spel eerst op in een slot voordat je deze speelt. Je speelt alleen als Jason. Het werkt ook op je eigen saves na Honest Abe; ook daar is het penthouse op slot tot je het koopt of huurt in VC Network. De maker vraagt om VISE uit te zetten. Het is een beta, en de download is ongeveer 164 MB omdat VC Network er ook in zit."
   },
   "how_to_use": {
     "en": "Start the game, open the load menu and load \"The World Is Yours\". Not in the list? Close the game and start it once more. Settings are in TheWorldIsYours.ini in the mods folder after the first start.",
@@ -33,7 +33,7 @@
     },
     {
       "id": "vc-network",
-      "min": "1.7.1"
+      "min": "1.9.0"
     }
   ],
   "conflicts": [
@@ -99,6 +99,36 @@
       "keep_on_update": [],
       "changelog": {
         "en": "The same version, uploaded again by the author."
+      }
+    },
+    {
+      "version": "1.0.8",
+      "released": "2026-12-31",
+      "asset": {
+        "url": "https://github.com/boink821-ux/TheWorldIsYours/releases/download/v1.0.8/The.World.Is.Yours.1.0.8.zip",
+        "sha256": "e4a51d45a6d3b59cd3edaf2529db965289986560f9662ee3a2dc0eabe27f7bd5",
+        "size": 163821462
+      },
+      "builds": {
+        "vodka": "works",
+        "larpcity": "untested",
+        "larp-more-better": "untested",
+        "larp-more-better-native": "untested",
+        "victory-bogdy": "broken"
+      },
+      "install": [
+        {
+          "from": "The World Is Yours 1.0.8/mods/TheWorldIsYours.dll",
+          "to": "{mods}/"
+        },
+        {
+          "from": "The World Is Yours 1.0.8/mods/TheWorldIsYours.save",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "- A new start: you begin in the Leonida Keys Trailer with about $20,000. Jason's old house is for sale for $250,000. A save you already play keeps it for free.\n- Needs VC Network 1.9.0.\n- Lucia texts Jason, once.\n- Load a save from the Y Hotel suite and you stay there.\n- Fixed: renting the penthouse threw you in front of Jason's house.\n- Gone: \"spawn where you saved\"."
       }
     }
   ]
