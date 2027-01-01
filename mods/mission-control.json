@@ -289,6 +289,29 @@
       "changelog": {
         "en": "**A new installer.** Rebuilt from scratch in VI Nexus's look, with everything the old one could do. It also shows which version each port has, tells you when a game is still open, updates all your ports with one button, remembers folders you add, shows what's new, and can copy a report for when you need help.\r\n\r\n**The mod isn't packed inside the installer any more.** That's the most likely reason some antivirus programs flagged it. It now downloads the mod from this page when you press Install, and checks it's the right file. No internet on that PC? Put `NexusToolkit.asi` beside the installer.\r\n\r\n**The full menu.** If you use Nexus Toolkit's own menu, free items and saved spots are always th"
       }
+    },
+    {
+      "version": "0.9.1",
+      "released": "2027-01-01",
+      "asset": {
+        "url": "https://git.gtahub.st/VI-Nexus/Mission-Control/releases/download/v0.9.1/NexusToolkit.asi",
+        "sha256": "d0b989bc9394e75ed014c041ce0693937c58dc5500cebeaf55027c362e4fb16a",
+        "size": 3264512
+      },
+      "builds": {
+        "larp-more-better": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "NexusToolkit.asi",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "**Now called Nexus Toolkit Standalone.** This is the full version, with its own menu, the shops and everything else. There's also a smaller Nexus Toolkit for Kerosene's Workshop, without the parts Kerosene has itself. You only need one of the two. Your settings and copies of saves stay where they are.\r\n\r\n**Skip Checkpoint can't be spammed any more.** Pressing it again and again used to line up more skips and could break the mission. Now one skip runs at a time. Extra presses do nothing, and a message tells you a skip is underway. Skip Cutscene waits for it too.\r\n\r\n**Antivirus warnings.** Some antivirus programs may still flag these files. We believe these are false alarms: the files aren't s"
+      }
     }
   ]
 }

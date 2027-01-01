@@ -111,6 +111,33 @@
       "changelog": {
         "en": "Trailer Hoes: a phone app for GTA VI 1.0.2.1 that lets you buy, keep and use trailers. Runs on VISE 0.4.0.\r\n\r\n## What it does\r\n\r\n- **Phone app \"Trailer Hoes\"**: take out your phone and press **RB** (keyboard: Page Up)\r\n- **Buy trailers**: 11 models, delivered to you, or bought in person from the trailer dealer on the map\r\n- **My trailers**: they stay where you park them, also after a restart or loading a save; have one delivered to you or sell it\r\n- **Trailer storage**: stand behind your trailer and press **X** to stow your stash bag or take one out, with the game's own trunk animation. Capacity is set per model (`storage_spaces`)\r\n- English, German, French, Spanish, Italian, Portuguese, Pol"
       }
+    },
+    {
+      "version": "0.4.5",
+      "released": "2027-01-01",
+      "asset": {
+        "url": "https://github.com/bagelshootingvertigo/vise-trailer/releases/download/v0.4.5/vise-trailer-0.4.5.zip",
+        "sha256": "6dafdf1ac822ce9a59438ca09a6c9c884f22df9b5f83b93e507b86508e2f7391",
+        "size": 1254353
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "bin/plugins/**",
+          "to": "{exe}/plugins/"
+        },
+        {
+          "from": "bin/scripts/**",
+          "to": "{exe}/scripts/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "Trailer Hoes 0.4.5: a hotfix for a crash when the game saves.\n\n## Fixed\n\n- **Crash at the first autosave on some runners**: if your save held no trailers, the game could close as soon as it saved. VISE then tries to delete the app's empty part of the save, and a runner without that function ends the game. The app now stores an empty list right after loading, so nothing has to be deleted. Seen on cnf, where the autosave now goes through.\n- **App took no buttons although VISE reported a controller** (for example a DualSense next to a virtual pad): the game's own menu buttons now count whenever VISE reads no press itself. Whether they reach the app depends on the runner.\n\n`vise.log` now also sa"
+      }
     }
   ]
 }

@@ -212,6 +212,35 @@
       "changelog": {
         "en": "# 🚀 MTVI 1.0.6 is out\r\n**New**\r\n🤖 **Self-driving, rebuilt:** follows your GPS line, up to 200 km/h\r\n🚦 **Three styles:** Calm, Quick, Rush\r\n🦶 **Only gas or brake** takes the car back, so you can use your phone\r\n📏 **Front distance alert:** its own slider, 1 to 8 m, warns sooner at speed\r\n✈️ **Fly by tilting a DualSense** (trial, off by default)\r\n💬 **Join Discord** button in the panel\r\n🐞 **Report page:** packs your log and fills in the form\r\n📯 **Rim buttons on their own:** no more clashes with other mods\r\n🕹️ **D-pad camera:** pan or glance from the rim\r\n👀 **Straight view** through corners\r\n\r\n**Fixed**\r\n🛑 **Wheel switched off?** The car no longer revs up by itself\r\n🔌 **Wheel back on?** MTVI pick"
       }
+    },
+    {
+      "version": "1.0.7",
+      "released": "2027-01-01",
+      "asset": {
+        "url": "https://github.com/MART1NVNNNN/MTVI/releases/download/v1.0.7/MTVI_1.0.7.zip",
+        "sha256": "06fa4571330cfe6a1e3ce2788c3c109af9eb8cb1c19ba98fb1b0a6041331cb55",
+        "size": 8102427
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "MTVI_1.0.7/files/MTVI.asi",
+          "to": "{mods}/"
+        },
+        {
+          "from": "MTVI_1.0.7/files/skins/**",
+          "to": "{mods}/MTVI/skins/"
+        }
+      ],
+      "keep_on_update": [
+        "{mods}/MTVI/mt6.ini"
+      ],
+      "changelog": {
+        "en": "**The MTVI panel now shows when you play with VISE and no Kerosene.** Before, the panel opened and held your keys, but nothing was drawn on the screen.\r\n\r\n### Fixed\r\n\r\n- **Invisible panel with VISE**, seen on VODKA Continued 1.1.5 with frame generation. VISE did not know that MTVI needed to draw, so it skipped the panel. MTVI now tells it. VISE may switch frame generation off while it does this.\r\n- Still no panel? Open `vise.ini` next to the game and set `frame_gen_compat = auto`. With `safe`, VISE never draws panels of ViceHook mods.\r\n\r\n### Better\r\n\r\n- **You can no longer get stuck in the panel:** hold W, A, S, D or the left stick for about a second and it closes by itself.\r\n- **New install"
+      }
     }
   ]
 }

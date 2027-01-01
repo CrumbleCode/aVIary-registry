@@ -280,6 +280,37 @@
       "changelog": {
         "en": "## Leonida Account 1.1\r\n\r\nEvery bank now has its own pin on the map, and there is an optional extra for carrying a lot more money.\r\n\r\n| | |\r\n|---|---|\r\n| **Version** | 1.1 |\r\n| **Game** | GTA VI 1.0.2.1, offline story mode |\r\n| **Tested on** | VODKA 1.1.3, VISE 1.2.1, Vice Living 1.25, Xbox controller |\r\n| **Needs** | VISE 0.9.8 or newer |\r\n\r\n### What's new since 1.0\r\n- **A pin for every bank:** six banks, each with its own colours and building on the map.\r\n- **First-time notification only once:** \"Open the bank app on your phone\" no longer comes back every time you start the game. Thanks for the suggestion!\r\n- **OPTIONAL BUCKME:** a separate folder in the zip with an extra plugin. BuckMe ho"
       }
+    },
+    {
+      "version": "1.1.1",
+      "released": "2027-01-01",
+      "asset": {
+        "url": "https://github.com/wnonymoux-rgb/leonida-account/releases/download/1.1.1/Leonida-Account-1.1.1.zip",
+        "sha256": "224638b0f8704ceb2f747e40b4efe243dcb9386c05901f8c766422040dee5b55",
+        "size": 1790581
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "scripts/leonida_account.luau",
+          "to": "{exe}/scripts/"
+        },
+        {
+          "from": "scripts/leonida_account/*.png",
+          "to": "{exe}/scripts/leonida_account/"
+        },
+        {
+          "from": "scripts/lib/leonida_list_menu.luau",
+          "to": "{exe}/scripts/lib/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "## Leonida Account 1.1.1\r\n\r\nA small update: no more banking with dead tellers, and a change to OPTIONAL BUCKME for native builds.\r\n\r\n| | |\r\n|---|---|\r\n| **Version** | 1.1.1 |\r\n| **Game** | GTA VI 1.0.2.1, offline story mode |\r\n| **Tested on** | Vodka Continued 1.1.3 to 1.1.5 (Legacy), VISE 1.2.1 to 1.2.5, Vice Living 1.25 to 1.28, Xbox controller |\r\n| **Needs** | VISE 0.9.8 or newer, the latest is best |\r\n\r\n### What's new since 1.1\r\n- **Fix:** a dead teller no longer shows the BANK ACCOUNT prompt. The bank also closes if the teller dies while you are using it.\r\n- **OPTIONAL BUCKME 1.2:** the plugin switched itself off on native builds because their game file has another size. It now accepts "
+      }
     }
   ]
 }

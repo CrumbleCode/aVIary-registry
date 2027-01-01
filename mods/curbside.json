@@ -49,8 +49,8 @@
       },
       "builds": {
         "larp-more-better": "works",
-        "vodka": "works",
-        "larpcity": "untested"
+        "larpcity": "untested",
+        "vodka": "works"
       },
       "install": [
         {
@@ -63,6 +63,118 @@
         }
       ],
       "keep_on_update": []
+    },
+    {
+      "version": "1.3",
+      "released": "2027-01-01",
+      "asset": {
+        "url": "https://github.com/HoodRaticus/Curbside/releases/download/v1.3/Curbside-1.3.zip",
+        "sha256": "97a2558d21a4a9b7dd73446ce9d7337443b85fc01864b4c20e1213bd7a95b156",
+        "size": 449196
+      },
+      "builds": {
+        "larp-more-better": "untested",
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "plugins/**",
+          "to": "{exe}/plugins/"
+        },
+        {
+          "from": "scripts/**",
+          "to": "{exe}/scripts/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "**Back up your story saves first.** Curbside spends your game money and sells cars for good.\n\n### New\n- **Motorcycles.** 18 of them, on their own page under New Cars, from the little Nimbe to the Carbon RS. Sell them like a car, including stolen ones you registered at Pay 'n' Spray.\n- **Four more languages.** German, French, Spanish and Portuguese. Curbside follows your game's language, or pick one under Settings, General.\n- **Advanced GPS tracker.** $2,500, and it finds your ride more often than the normal one. Already have the normal one? Upgrade for $1,500.\n- **Bring a bigger gun.** Getting a stolen ride back can now mean up to three people waiting for you. Or just one. You won't know unt"
+      }
+    },
+    {
+      "version": "1.1.1",
+      "released": "2027-01-01",
+      "asset": {
+        "url": "https://github.com/HoodRaticus/Curbside/releases/download/v1.1.1/Curbside-1.1.1.zip",
+        "sha256": "547266caf4d37b24f18d688c91b4953f24d205254c1ae4b8d66db316ec139ccb",
+        "size": 380441
+      },
+      "builds": {
+        "larp-more-better": "untested",
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "plugins/**",
+          "to": "{exe}/plugins/"
+        },
+        {
+          "from": "scripts/**",
+          "to": "{exe}/scripts/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "**Back up your story saves first.** Curbside spends your game money and sells cars for good.\n\n### Fixed\n- A sold car's icon could stay on the map, and the sold car could block your next car request. On some PCs this happened after every sale until you restarted the game.\n\n### Updating\nClose the game, unpack `Curbside-1.1.1.zip`, and copy its `plugins` and `scripts` folders over the old ones. Your cars, listings and settings stay. If an old icon is still on the map, it is gone after the game starts again.\n"
+      }
+    },
+    {
+      "version": "1.1",
+      "released": "2026-12-31",
+      "asset": {
+        "url": "https://github.com/HoodRaticus/Curbside/releases/download/v1.1/Curbside-1.1.zip",
+        "sha256": "e5a1ce629ad20b6701b9adf2bec5f77464fc4b7b4f6e8791a8f613cd35edf041",
+        "size": 380160
+      },
+      "builds": {
+        "larp-more-better": "untested",
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "plugins/**",
+          "to": "{exe}/plugins/"
+        },
+        {
+          "from": "scripts/**",
+          "to": "{exe}/scripts/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "**Back up your story saves first.** Curbside spends your game money and sells cars for good.\n\n### New\n- Robbers no longer all carry the same pistol. You never quite know what comes out of that pocket.\n- Next to your buyer, the app opens straight on the deal.\n- The map now says who is waiting: \"Car buyer: Bravado Bogan\" instead of \"Objective\". A stolen car's mark has its name too.\n- Fit a GPS tracker from My Listings, without going back to Sell a Car.\n- Car pages show the facts first, with everything you can pick together below them.\n\n### Updating from 1.0\nClose the game, unpack `Curbside-1.1.zip`, and copy its `plugins` and `scripts` folders over the old ones. Your cars, listings and setting"
+      }
+    },
+    {
+      "version": "1.0",
+      "released": "2026-12-31",
+      "asset": {
+        "url": "https://github.com/HoodRaticus/Curbside/releases/download/v1.0/Curbside-1.0.zip",
+        "sha256": "6282260b7b168066a0ea6b83c263928f3130d57a0aa0569ff5035189b549602d",
+        "size": 374188
+      },
+      "builds": {
+        "larp-more-better": "untested",
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "plugins/**",
+          "to": "{exe}/plugins/"
+        },
+        {
+          "from": "scripts/**",
+          "to": "{exe}/scripts/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "The first public release of Curbside: buy and sell cars in GTA 6 story mode, on your phone or at 11 dealerships around Leonida.\n\n**Back up your story saves first.** Curbside spends your game money and sells cars for good.\n\n### What's in it\n- A phone app with 158 new cars and used cars that change every game day\n- 11 dealerships where you can buy the car in front of you\n- Free delivery the next morning, or rush delivery for $250\n- Selling to the dealer, or to private buyers you meet in the city\n- Settings: your own keys, how fast buyers come, how often robberies happen, map icons on or off\n- Car history, GPS trackers, and buyers you may not want to trust\n\n### Install\nClose the game, unpack `C"
+      }
     }
   ]
 }

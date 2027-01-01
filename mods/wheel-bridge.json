@@ -353,6 +353,43 @@
       "keep_on_update": [
         "{mods}/WheelBridge.ini"
       ]
+    },
+    {
+      "version": "0.9.7-beta",
+      "released": "2027-01-01",
+      "asset": {
+        "url": "https://github.com/maruyamajin/wheel-bridge/releases/download/0.9.7-beta/WheelBridge-0.9.7-beta.zip",
+        "sha256": "5d4d6e3d0712fbd2141d2d149ca32d8b9c80231fcfd31ff0ac5cda53e35e2eeb",
+        "size": 6735591
+      },
+      "builds": {
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "WheelBridge-0.9.7-beta/WheelBridge.asi",
+          "to": "{mods}/"
+        },
+        {
+          "from": "WheelBridge-0.9.7-beta/WheelBridge.ini",
+          "to": "{mods}/"
+        },
+        {
+          "from": "WheelBridge-0.9.7-beta/WheelBridge.manifest.ini",
+          "to": "{mods}/"
+        },
+        {
+          "from": "WheelBridge-0.9.7-beta/WheelBridge/**",
+          "to": "{mods}/WheelBridge/",
+          "web": true
+        }
+      ],
+      "keep_on_update": [
+        "{mods}/WheelBridge.ini"
+      ],
+      "changelog": {
+        "en": "**Wheel fixes, and your own car setup.**\r\n\r\n### Fixed\r\n- **Force feedback stays on** after you hold full lock. Before, it could go missing until a restart.\r\n- **A damaged car leaves your wheel alone** when it's parked.\r\n- **The Futo stays in one piece,** with the seat and hands in the right place.\r\n- **Direct input** stays on after a hard crash.\r\n\r\n### New\r\n- **Car setup** (Driving > Car setup, test, off by default): brakes, handbrake, grip and gear length, kept for each car. Needs ViceHook 0.30 or newer. Off in multiplayer.\r\n- **Cars without fixed gears** drive as automatics by themselves.\r\n- **On/off switch** at the top of the menu. Replays work while it's off.\r\n- **The menu shows your but"
+      }
     }
   ]
 }

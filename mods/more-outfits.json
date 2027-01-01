@@ -112,6 +112,31 @@
       "changelog": {
         "en": "New in 0.4.1:\n- Fixed: after deleting an outfit from 11 up while you wore it, the wardrobe locked all clothes and couldn't save until you put on a saved outfit. If your save is stuck like that, it is put right when you load it.\n- Fixed: on Anachronic, the RENAME window didn't work with a controller, and typing also moved the list behind it.\n\n**Never start the game without the mod once you use outfits 11 and up.** Without it the game drops them at its next autosave. The mod keeps backups in case that happens, but still back up your saves.\n\nTested on Anachronic 1.0.1 (VISE 1.1.0, Kerosene 0.13.1). The controller was a virtual Xbox one; PlayStation controllers may not work in the RENAME window "
       }
+    },
+    {
+      "version": "0.5.0",
+      "released": "2027-01-01",
+      "asset": {
+        "url": "https://github.com/DarthPotato/more-outfits/releases/download/v0.5.0/more-outfits-0.5.0.zip",
+        "sha256": "5f3a8d4a54041121bd721fc7488624fde1be2e0f7499339f0228c8eb17cf59ed",
+        "size": 230143
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "asi/MoreOutfits.asi",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [
+        "{mods}/MoreOutfits.ini"
+      ],
+      "changelog": {
+        "en": "- Empty extra slots now give back their outfit records after loading. You keep all your slots and the wardrobe has more room for previews and clothing changes.\r\n- RENAME accepts controller input even if you were holding another button or leaning on the stick when it opened.\r\n- An interrupted rename no longer captures unrelated item checks.\r\n\r\nOn a copy of a save in VODKA 0.9.2 with VISE 1.1.0, 0.5.0 released 100 empty records. All 26 saved outfits matched after an autosave and restart, including slots 11, 31, 32 and 64 for both characters. The controller and keyboard changes passed offline tests. Earlier playtests passed without a jewelry lock, but we have yet to confirm a fix for that speci"
+      }
     }
   ]
 }

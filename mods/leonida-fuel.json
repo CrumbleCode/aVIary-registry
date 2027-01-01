@@ -139,6 +139,32 @@
       "changelog": {
         "en": "![Leonida Fuel](https://raw.githubusercontent.com/Paradox101/leonida-fuel/v0.1.0/images/cover.jpg)\n\n**New**\n- **A mechanic.** The driver of the fuel truck gets out, walks to your aircraft with the nozzle, refuels it with pump sound and drives off again\n- **A real hose** on the ground, from the trailer to the nozzle. This uses the small plugin `leonida-hose.asi`. Without it everything else still works\n- **A smarter fuel truck.** It finds its way around buildings, fences and parked vehicles, and backs up and tries again when it gets stuck. The trailer now swings through the bends\n- **More settings** in `brandstof.luau`: `EXTRA_FUEL` for a tank that lasts longer, `PRICES` to make everything che"
       }
+    },
+    {
+      "version": "0.2.4",
+      "released": "2027-01-01",
+      "asset": {
+        "url": "https://github.com/Paradox101/leonida-fuel/releases/download/v0.2.4/leonida-fuel-0.2.4.zip",
+        "sha256": "25c4f8e793eaf1435473c6c5a11326c73c06ca7fafe9e290fd159fe81947260d",
+        "size": 520557
+      },
+      "builds": {},
+      "install": [
+        {
+          "from": "native/scripts/**",
+          "to": "{exe}/scripts/"
+        },
+        {
+          "from": "native/plugins/leonida-hose.asi",
+          "to": "{exe}/plugins/"
+        }
+      ],
+      "keep_on_update": [
+        "{exe}/scripts/brandstof.luau"
+      ],
+      "changelog": {
+        "en": "![Leonida Fuel](https://raw.githubusercontent.com/Paradox101/leonida-fuel/v0.2.4/images/cover.jpg)\n\n**New**\n- **Repairs.** Fix your damaged boat, helicopter or plane at every airfield, helipad and boat pump. Press the amount button until it says \"Choose: repair\", or fill up first. You pay for the damage: at most $750 for a boat, $1500 for a helicopter, $2500 for a plane or yacht\n- **Your language.** The mod follows the language of the game: English, French, German, Italian, Spanish (Spain and Mexico), Brazilian Portuguese, Polish, Russian, Korean, Japanese and Chinese (simplified and traditional)\n- Settings `REPAIR`, `REPAIR_SECONDS` and `LANGUAGE` in `brandstof.luau`\n\n**Good to know**\n- Rep"
+      }
     }
   ]
 }

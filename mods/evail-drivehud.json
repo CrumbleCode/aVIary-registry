@@ -181,6 +181,31 @@
       "changelog": {
         "en": "## New\n- **Put the speedometer where you like.** Look > Move in the F3 menu, then the arrow keys, the D-pad or the left stick. Enter (A) keeps the place. It can't end up outside the picture.\n- **More ports.** Tested in larp-more-better, Vodka Continued (its native renderer too), Suspect, clancy-larp and Victory Bogdy. DriveHUD finds out by itself which port it runs in, and `install.cmd` finds a lot more of them.\n- **Electric cars** have OFF, P, D and R, a battery, and power in percent instead of gears and revs.\n- **Petrol and engine in every style but Minimal**, and nitrous in Windshield too.\n- **Lamps for an open door and a flat tyre.** All the lamps follow the car itself now, also when the"
       }
+    },
+    {
+      "version": "3.0.1",
+      "released": "2027-01-01",
+      "asset": {
+        "url": "https://github.com/evaildev/DriveHUD/releases/download/v3.0.1/evail-drivehud-v3.0.1.zip",
+        "sha256": "2d6beaab4325496d9fafd9d3df072fa86cb0b7b491eda2c0873b1c156c105c0f",
+        "size": 814826
+      },
+      "builds": {
+        "larp-more-better": "untested",
+        "larp-more-better-native": "untested",
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "evail-drivehud-v3.0.1/files/drivehud.dll",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "## Fixed\n- **Half the speedometer could be missing in Vodka Continued** (new in v3.0.0), on a PC with an NVIDIA card.\n- **A rare fault when the resolution changed or HDR was switched** while the speedometer was showing. I found it in a test, nobody has reported it.\n\n## Also\n- `drivehud.dll` now tells its name, version and maker under Properties > Details in Windows.\n\nTested in Vodka Continued v1.1.6 Beta 1 (1440p and 4K) and larp-more-better v0.9.1 (1440p), and briefly in Vodka Continued v1.1.4, Suspect, clancy-larp and Victory Bogdy. All on an NVIDIA RTX 5070. Not tested on AMD or Intel graphics cards, and HDR only in my own test program.\n\n## Install or update\nDownload `evail-drivehud-v3.0."
+      }
     }
   ]
 }

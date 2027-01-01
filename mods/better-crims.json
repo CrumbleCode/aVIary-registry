@@ -152,6 +152,29 @@
       "changelog": {
         "en": "First public version.\n\n- Preferred guns: set one long gun per slot for each character. Your partner takes theirs when you take yours.\n- Quick equip: take out both preferred guns with one press in the trunk wheel.\n- Clean clothes: your partner changes into an outfit the police don't know when you do.\n- Masks: your partner adds a hat and glasses to their gaiter or bandana when you wear a full mask.\n- Full bags: you hand a full stash bag to your partner.\n- Bags in the trunk: your partner puts their bags in when you do.\n\nPut `better_crims.asi` in your launcher's `plugins` folder with the game closed. Needs GTA VI 1.0.2.1 and VISE 0.9.9.\n\nSHA-256: `b90fefd1d706d28ecbd378b1404661b60c05b4ca2fbf629e"
       }
+    },
+    {
+      "version": "1.13.0",
+      "released": "2027-01-01",
+      "asset": {
+        "url": "https://github.com/OHHIM/Better-Crims/releases/download/v1.13.0/better_crims.asi",
+        "sha256": "44229e617808e7b99b08e1179f3f655d7231ed0a1f33d2ca4f7e1c706a1e3a29",
+        "size": 1943040
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "better_crims.asi",
+          "to": "{exe}/plugins/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "The full release after 1.10.0. Your partner can now switch off the security of a store, take out guards, open doors and empty the tills.\n\n**Every feature is off when you install the mod, so you have to set it up yourself.** Open the pause menu, choose Better Crims and turn on what you want. [Which switches you need](https://github.com/OHHIM/Better-Crims#set-it-up)\n\nNew since 1.10.0:\n\n- The Crims page: press R2 in your partner's menu for all orders of this mod.\n- Disable security: your partner switches off the alarm and takes the tape of the cameras.\n- Choose what to disable: pick the alarm, the tape or the guards.\n- Take out the guards: your partner takes about half of them, warns them, and "
+      }
     }
   ]
 }

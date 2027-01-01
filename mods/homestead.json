@@ -486,6 +486,34 @@
       "changelog": {
         "en": "## Homestead 0.6.0\n\n**Fly smuggling jobs from your own hangar, and a download that is almost a quarter smaller.**\n\n![Four of the five hangars](https://git.gtahub.st/seven/homestead/releases/download/v0.6.0/hangars.jpg)\n\n### Before you update\n\nClose the game and back up your saves. **If you update by hand from 0.5.8 or older, do this once:**\n\n1. Open the `Homestead` folder in your launcher's `mods` folder.\n2. If you put pictures of your own in there, copy them somewhere else first.\n3. Delete the folders `pictures`, `properties` and `pets`. Leave everything else in `Homestead` where it is.\n4. Extract the new ZIP over the old files in `mods` and replace them.\n\nThe pictures are one file now. The"
       }
+    },
+    {
+      "version": "0.6.1",
+      "released": "2027-01-01",
+      "asset": {
+        "url": "https://git.gtahub.st/seven/homestead/releases/download/v0.6.1/Homestead-0.6.1.zip",
+        "sha256": "8783fdca5db97ec736a3a6ef4d83e5ce07c798e09a42536ef37efe2bee4efb86",
+        "size": 79050825
+      },
+      "builds": {
+        "larpcity": "untested",
+        "victory": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "homestead.dll",
+          "to": "{mods}/"
+        },
+        {
+          "from": "Homestead/**",
+          "to": "{mods}/Homestead/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "## Homestead 0.6.1\n\n**Fly your own LAZER without the police after you, keep your goods in a stash that fills up, and add 36 free New Year pieces.**\n\n![The P-996 LAZER over Vice City, with no stars](https://git.gtahub.st/seven/homestead/releases/download/v0.6.1/lazer.jpg)\n\n### Before you update\n\nClose the game and back up your saves. With [Homestead Installer](https://git.gtahub.st/seven/homestead-installer/releases/latest), just open it. **If you update by hand from 0.5.8 or older, do this once:** delete the folders `pictures`, `properties` and `pets` inside `mods/Homestead`, nothing else, then extract the new ZIP. Copy pictures of your own somewhere else first.\n\nOn Linux, replace the `homes"
+      }
     }
   ]
 }
