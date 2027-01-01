@@ -118,6 +118,34 @@
       "changelog": {
         "en": "Octane 2.2.0 is for GTA VI story mode, game build **1.0.2.1**. It runs on [ViceHook](https://github.com/0x000NULL/vicehook) 0.9.0, which is included. It has only been tried on jaxe.\r\n\r\n## New\r\n\r\n- **Rewind** (Player > Movement): hold a button and you, or the vehicle you drive, go back the way you came, up to 30 seconds. Let go and you carry on from there, as fast as you were. Pick its key, or R1 (RB) + a button, first. Only you and the vehicle go back, not the traffic or the police. It is off in missions and races.\r\n- **Suppressor and Attachments** (Weapons): scopes, magazines, barrels, grips, stocks, lights and more for the gun in your hands, on 55 guns. Octane remembers them for each gun a"
       }
+    },
+    {
+      "version": "2.3.0",
+      "released": "2027-01-01",
+      "asset": {
+        "url": "https://github.com/isolyrc/Octane/releases/download/v2.3.0/Octane-2.3.0.zip",
+        "sha256": "bb4b5cdd5d939428a5fce3dfb322b62dff240d3c6ad9a90601044cb343f61f16",
+        "size": 2415806
+      },
+      "builds": {
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "mods/Octane.dll",
+          "to": "{mods}/"
+        },
+        {
+          "from": "mods/Octane/**",
+          "to": "{mods}/Octane/"
+        }
+      ],
+      "keep_on_update": [
+        "{mods}/Octane/settings.ini"
+      ],
+      "changelog": {
+        "en": "Octane 2.3.0 is for GTA VI story mode, game build **1.0.2.1**. It runs on [ViceHook](https://github.com/0x000NULL/vicehook) 0.18.0, which is included. It has only been tried on jaxe.\r\n\r\n## New\r\n\r\n- **Ghost** (Street Races): your fastest run of a race drives along as a see-through car you can't bump into. Races you did before 2.3.0 get theirs the next time you finish them.\r\n- **Rivals** (Street Races): race against one to five other drivers, in the same car as yours or in sports cars, at three levels of skill. They learn the road from your fastest run, so finish a race once first. They wait for GO, drive round the traffic or brake for it, and still crash now and then. They are off until you c"
+      }
     }
   ]
 }

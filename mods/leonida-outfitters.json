@@ -248,6 +248,48 @@
         "en": "**A small update with two important fixes.** Everything else is the same as in [2.1.0](https://github.com/SirReborn/leonida-outfitters/releases/tag/v2.1.0).\n\n### Fixed\n- In both Immersive versions, clothes you wear indoors now become yours for free, so you can save the outfit. Before, saving could stop with a message that some of the clothes don't belong to you.\n- Install.bat no longer stops with \"UnicodeEncodeError\" when a folder name has letters such as Cyrillic, Chinese or Polish ones.\n\n### Do I need it?\n- You play one of the Immersive versions: yes.\n- Install.bat stopped with that error: yes.\n- Everything works for you with the Wardrobe Studio version: you can stay on 2.1.0.\n\n### How to "
       },
       "available": false
+    },
+    {
+      "version": "2.4.1",
+      "released": "2026-12-31",
+      "asset": {
+        "url": "https://github.com/SirReborn/leonida-outfitters/releases/download/v2.4.1/leonida-outfitters-2.4.1.zip",
+        "sha256": "47e45446ef212924a1dc9e70bb9113c7f9c650c19fd4ffebedbad627a909a565",
+        "size": 264463062
+      },
+      "builds": {
+        "larp-more-better": "untested",
+        "larpcity": "untested",
+        "victory": "untested",
+        "vodka": "untested"
+      },
+      "install": [],
+      "keep_on_update": [],
+      "installer": {
+        "file": "setup/python/python.exe",
+        "install_args": [
+          "-I",
+          "-B",
+          "-c",
+          "import os,sys,runpy\nsys.argv=['easy.py','install']\n[os.chmod(os.path.join(r,f),128) for r,_,fs in os.walk(os.path.abspath('../..')) for f in fs]\ntry: runpy.run_path(os.path.abspath('../easy.py'),run_name='__main__')\nfinally: input('\\nPress Enter to close this window. ')"
+        ],
+        "uninstall_args": [
+          "-I",
+          "-B",
+          "-c",
+          "import os,sys,runpy\nsys.argv=['easy.py','uninstall']\n[os.chmod(os.path.join(r,f),128) for r,_,fs in os.walk(os.path.abspath('../..')) for f in fs]\ntry: runpy.run_path(os.path.abspath('../easy.py'),run_name='__main__')\nfinally: input('\\nPress Enter to close this window. ')"
+        ],
+        "uninstall_help": {
+          "en": "First take the extra clothes off in the game and save. Then answer yes in the window.",
+          "nl": "Trek eerst in het spel de extra kleding uit en sla op. Antwoord daarna met yes in het venster."
+        },
+        "placed": [
+          "{mods}/WardrobeStudio-setup-state.json"
+        ]
+      },
+      "changelog": {
+        "en": "A hotfix for 2.4.0.\n\n**Fixed**\n- **Lost unlocks come back:** versions 2.2.0 to 2.3.3 could drop unlocks from your save, such as registering cars with trackers. 2.4.0 stopped that, and 2.4.1 gives back what was lost.\n- **Updating** no longer stops with \"657 of the 657 model files could not be made\" when another mod had changed files of an earlier version of ours.\n- Our clothing list is now also protected when another mod changes the same part of the game.\n- The installer window shows the right version number. In 2.4.0 it still said \"beta 5\".\n\n**Getting your unlocks back**\n1. Install 2.4.1 and load your save with the mod on.\n2. Wait about 20 seconds.\n3. Save the game once.\n\nIt only gives back "
+      }
     }
   ]
 }

@@ -110,6 +110,29 @@
       "changelog": {
         "en": "Sprint, jump and mantle beyond Pegassi Towers, and use your weapons, scopes and gear in places the game normally blocks them, through the game's original wheels. You must own the items you select.\r\n\r\n## What's new since 2.1.0\r\n\r\n- **Parachute:** take out pistols and longarms under an open parachute. RB fires, L3 looks through the scope or binoculars. A message on the left shows this each time you take out a longarm. The weapon is put away just before you land.\r\n- **Helicopter pilot:** take out and fire pistols and longarms. The helicopter hovers while a longarm, binoculars or the flashlight is out. Hold LT to look through the sight.\r\n- **Cars, trucks and boats:** with a longarm or binoculars"
       }
+    },
+    {
+      "version": "2.2.1",
+      "released": "2026-12-31",
+      "asset": {
+        "url": "https://github.com/timmyty/pegassi-towers-free-movement/releases/download/v2.2.1/SprintJumpMantle-2.2.1.zip",
+        "sha256": "3bc359f30adae46d38e1e94f3f11c7f7a8fab63864eae434f7026d8cd1d6e535",
+        "size": 182212
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "plugins/SprintJumpMantle.asi",
+          "to": "{exe}/plugins/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "A small update to 2.2.0: SprintJumpMantle now works on Tequila.\r\n\r\n## What's new since 2.2.0\r\n\r\n- **Works on Tequila.** Tested in game on Tequila 1.1.0 Classic. The Native versions of Tequila and VODKA are not tested yet.\r\n- `SprintJumpMantle.ini` is found when VISE runs plugins from its `.vise-hot` folder. Before, changes to it had no effect there.\r\n- `vise.log` now says when the mod is active, and why if it cannot start.\r\n- Existing 2.x settings are kept.\r\n\r\n## Requirements and installation\r\n\r\nSingle-player GTA VI, Xbox Series build 1.0.2.1 under VODKA or Tequila, Windows x64, and VISE (tested with 1.2.1 and 1.2.2). ViceHook is not required. Close the game, remove duplicate SprintJumpMantl"
+      }
     }
   ]
 }

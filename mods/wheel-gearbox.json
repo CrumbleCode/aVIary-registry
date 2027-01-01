@@ -77,6 +77,52 @@
       "changelog": {
         "en": "**Wheel + Gearbox 0.71.1**\r\nNew since 0.66.1:\r\n\r\n**The big one**\r\n- On my wheel the steering force kept dropping out for a split second, several times a second. It felt notchy, mostly going straight. That's fixed. I had it, not sure if anyone else did, so if your wheel felt notchy too, tell me if this helps\r\n- The force goes out at a steady beat now. If you had Force smoothing turned up, try it at 0\r\n\r\n**In the wheel**\r\n- Road and ground: you feel an uneven road now, and grass, dirt and gravel come through a lot stronger\r\n- Left/right tug: the wheel pulls to one side when one front tyre grips harder, like one wheel on the grass. Off until you switch it on (Road & car effects)\r\n- Fill in the "
       }
+    },
+    {
+      "version": "update13",
+      "released": "2026-12-31",
+      "asset": {
+        "url": "https://github.com/DrDraxon-420/Wheel---gearbox/releases/download/update13/wheel-gearbox-0.73.0.zip",
+        "sha256": "05c4b6e474f117160a9b6deb1ff35cb68f807b0b282be0264e4e2ce73bb3f2ef",
+        "size": 3785712
+      },
+      "builds": {
+        "jaxe": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "wheel_gearbox.dll",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "\r\n**Wheel + Gearbox 0.73.0**\r\nNew since 0.71.1:\r\n\r\n**Biqjunior asked for these two**\r\n- Automatic off the wheel: drive in manual, grab the keyboard or a controller, and the gearbox goes to automatic by itself. Use the wheel again and you're back in manual. Off until you switch it on (Gearbox)\r\n- Reset this page: messed up your settings? Put just that one page back to default. It asks first. Your buttons and wheel setup stay\r\n\r\nI haven't really tested coming back to manual with an H-shifter yet, so if you have one, tell me if it lands in the right gear\r\n\r\n**In the wheel**\r\n- Road feel: one effect for the whole road now, instead of Road and ground plus Kerbs and bumps. Your higher setting of t"
+      }
+    },
+    {
+      "version": "update10",
+      "released": "2026-12-27",
+      "asset": {
+        "url": "https://github.com/DrDraxon-420/Wheel---gearbox/releases/download/update10/wheel-gearbox-0.59.1.zip",
+        "sha256": "a7abde84ca21794652e5181907c540a984b2134e23307f00d2f01b082d89a727",
+        "size": 2086212
+      },
+      "builds": {
+        "jaxe": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "wheel_gearbox.dll",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "**Wheel + Gearbox 0.59.0**\r\nNew since 0.56.1:\r\n\r\n**Force feedback**\r\n- Goes straight to your wheel through DirectInput. Fixes force cutting out after about 35 seconds on Simagic wheels. Big thanks to Biqjunior for the testing!\r\n\r\n**Starting the car**\r\n- Auto start: the engine starts when you get in. Off: press the gas to start it\r\n- Prefer to do it yourself? Turn on Ignition button, then hold the brake or clutch and press it\r\n\r\n**Shifting**\r\n- The shift mode button now goes through automatic, H-shifter, H-shifter with clutch and manual with paddles\r\n\r\n**Tyres (off by default)**\r\n- Tyre heat: sliding heats your tyres, hot ones lose grip, and they burst if you keep pushing\r\n- Set how long they"
+      }
     }
   ]
 }

@@ -281,6 +281,31 @@
       "changelog": {
         "en": "I didn't want to release it yet, but people were complaining about LMB, Tequila and Darner, so it is what it is. More polish for the snow is coming tomorrow.\r\n\r\n**Important: start the game twice after you install it.** The first start prepares the snow, the second one has all of it."
       }
+    },
+    {
+      "version": "0.9.6",
+      "released": "2026-12-31",
+      "asset": {
+        "url": "https://github.com/kGierek/dynamic-weather-seasons/releases/download/0.9.6/DynamicWeatherSeasons-0.9.6.zip",
+        "sha256": "14c224f2695160c60d4e2082648f6b6fc0b702fdef0d6f21fee4ecb8d40b2b82",
+        "size": 4974278
+      },
+      "builds": {
+        "darner": "untested",
+        "larpcity": "untested",
+        "victory": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "DynamicWeatherSeasons.asi",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "New\r\n- Rare weather (experimental): 16 weathers the game does not have. A solar eclipse, northern lights, shooting stars, stars that slowly circle the North Star, silent lightning, a lightning storm, a green sky with hail, the eye of a hurricane, a blood moon, ghost fog, dust from the Sahara, wildfire smoke, a sun shower with a rainbow, three suns, thundersnow and a whiteout. You can start each from the weather preview, the last two only with snow turned on. They do not come by themselves until you turn that on: then one comes now and then, in its season, at its own time of day and out of a weather it goes with. You choose which ones and how often, or let them come in any season.\r\n- A new me"
+      }
     }
   ]
 }

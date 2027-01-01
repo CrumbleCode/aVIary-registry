@@ -200,6 +200,34 @@
       "changelog": {
         "en": "![ViceX 2.2](https://git.gtahub.st/Draco/ViceX/raw/branch/main/branding/png/banner-2.2.png)\r\n\r\n**ViceX 2.2.2 is about reliability: the game builds that changed under ViceX, and the options players told us didn't do what they say.**\r\n\r\n**On Windows, download `ViceX-2.2.2.zip` below, under Assets.** `SHA256SUMS.txt` has the checksums. The \"Source code\" files are only the source.\r\n\r\n**The menu opened with no options? Fixed for**\r\n- **Tequila** and its native renderer, and **Suspect 3**, both engines. Players tried them.\r\n- **vodka-continued** with its Native renderer, and **MERLIN**. We haven't been able to try these two in the game: tell us how it goes.\r\n\r\n**Fixed**\r\n- **Fly mode** and **Free "
       }
+    },
+    {
+      "version": "2.2.3",
+      "released": "2026-12-31",
+      "asset": {
+        "url": "https://git.gtahub.st/Draco/ViceX/releases/download/v2.2.3/ViceX-2.2.3.zip",
+        "sha256": "eb5c8678c757ab4b31d51157e17c988aa69ae78951770fc784257d4df29cc91c",
+        "size": 6948348
+      },
+      "builds": {
+        "darner": "untested",
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "mods/vicex.dll",
+          "to": "{mods}/"
+        },
+        {
+          "from": "mods/vicex/**",
+          "to": "{mods}/vicex/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "![ViceX 2.2](https://git.gtahub.st/Draco/ViceX/raw/branch/main/branding/png/banner-2.2.png)\r\n\r\n**ViceX 2.2.3 brings 43 more vehicles, a Fly mode that goes through everything, and a switch to turn the menu's sounds off.** Most of it comes from what players asked for.\r\n\r\n**On Windows, download `ViceX-2.2.3.zip` below, under Assets.** `SHA256SUMS.txt` has the checksums. The \"Source code\" files are only the source.\r\n\r\n**New**\r\n- **43 more vehicles**, 326 in all, each with its picture: the P-996 LAZER, the Valkyrie, the Police Maverick, the APC and others. We spawned every one of them in the game.\r\n- **Settings > Menu sounds** turns off the little sounds of the menu. The game's own sound stays as"
+      }
     }
   ]
 }

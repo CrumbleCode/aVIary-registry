@@ -356,6 +356,35 @@
       "changelog": {
         "en": "Thank you to the supporters on Ko-fi: **Willy Tha Pooh**, **tongtong525**\r\n\r\nPolice tracking can now be switched off, and falling, landing and lifting cars got a round of fixes.\r\n\r\n## New\r\n- New switch in the menu: \"Police tracking at 5 stars\". Turn it off and you can escape the police at 5 stars and above. It is on by default, so nothing changes unless you want it to.\r\n\r\n## Fixed\r\n- Turning the powers off or on during fast flight no longer stops him dead in mid-air. He keeps his speed and falls.\r\n- Long falls: he goes limp again, and taking off no longer leaves him stuck in the skydive pose.\r\n- He no longer tries to get up while he is still falling.\r\n- Lifting a car while crouched no longer"
       }
+    },
+    {
+      "version": "1.4.1",
+      "released": "2027-01-01",
+      "asset": {
+        "url": "https://github.com/iDannyMZ/SuperGTA/releases/download/v1.4.1/SuperGTA-v1.4.1-by-DannyMZ.zip",
+        "sha256": "b4d96969ceb934ee1989cbfc6f7b5466c66f2f4cd26c54ed7ac3f30272e9eedb",
+        "size": 34567843
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "packages/**",
+          "to": "{exe}/packages/"
+        },
+        {
+          "from": "mods/**",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [
+        "{mods}/superman_settings.ini"
+      ],
+      "changelog": {
+        "en": "Thank you to the supporters on Ko-fi: **Willy Tha Pooh**, **tongtong525**\r\n\r\nSlow motion as a power, cars that bounce off him, and a fix for dragging people.\r\n\r\n## New\r\n- Slow motion is a power now. Press 4, or RB + D-pad down on a controller, to slow everything down, and again to go back. You can change the key and the button in the menu.\r\n- New switch under Health and abilities: \"Cars bounce off him\". A car that drives into him is thrown back, and he stays where he is. It is off by default.\r\n\r\n## Fixed\r\n- Dragging someone across the ground could leave both of them standing stiff with their arms out. The dragging animations are now always loaded first.\r\n\r\n## Installer\r\n- INSTALL.cmd finds m"
+      }
     }
   ]
 }

@@ -436,6 +436,69 @@
       "changelog": {
         "en": "Small fixes from your reports. Thank you!\r\n\r\n- Fixed: your stash bag could disappear when you took the cooler while carrying it. Jason now asks you to put the bag down first (#5).\r\n- Fixed: standing right at the cooler, its button could stay away until you walked off and came back.\r\n- Fixed: PlayStation buttons with an Xbox controller after installing by hand. The two files for PlayStation prompts are now in a folder of their own, PlayStation-buttons (#6).\r\n- TURN_BUTTON = \"A\" or \"X\" now also counts for the app on the phone.\r\n\r\nNeeds VISE 1.1.0 or newer. Tested with VISE 1.2.1 on Larp More Better 0.8.1.\r\n\r\nInstall or update: close the game, unpack the zip and run Install-Patasnijak.cmd → 1. "
       }
+    },
+    {
+      "version": "1.9.0",
+      "released": "2026-12-31",
+      "asset": {
+        "url": "https://github.com/Patasnijak/fish-basket/releases/download/v1.9.0/FishBasket-1.9.0.zip",
+        "sha256": "04eb96e891d68df7c3500365c21ebcd2042f6ebb61d21d6d02b24a5ac1b4273b",
+        "size": 22417369
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "FishBasket/Patasnijak_FishBasket.luau",
+          "to": "{exe}/scripts/"
+        },
+        {
+          "from": "FishBasket/Patasnijak_FishBasket_parts.luau",
+          "to": "{exe}/scripts/lib/"
+        },
+        {
+          "from": "FishBasket/Patasnijak_FishBasket_text.luau",
+          "to": "{exe}/scripts/lib/"
+        },
+        {
+          "from": "FishBasket/Patasnijak_FishBasket_glow.png",
+          "to": "{exe}/scripts/"
+        },
+        {
+          "from": "FishBasket/Patasnijak_FishBasket_button.png",
+          "to": "{exe}/scripts/"
+        },
+        {
+          "from": "FishBasket/Patasnijak_FishBasket_cross.png",
+          "to": "{exe}/scripts/"
+        },
+        {
+          "from": "FishBasket/Patasnijak_FishBasket_circle.png",
+          "to": "{exe}/scripts/"
+        },
+        {
+          "from": "FishBasket/Patasnijak_FishBasket/**",
+          "to": "{exe}/scripts/Patasnijak_FishBasket/"
+        },
+        {
+          "from": "FishBasket/plugins/Patasnijak_FishScale.asi",
+          "to": "{exe}/plugins/"
+        },
+        {
+          "from": "FishBasket/Patasnijak_FishBasket_book.luau",
+          "to": "{exe}/scripts/lib/"
+        },
+        {
+          "from": "FishBasket/Patasnijak_FishBasket_orders.luau",
+          "to": "{exe}/scripts/lib/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "- Equipment: take the fishing rod or the harpoon from Jason's phone, wherever you are.\r\n- Settings in the app: other keys for the keyboard, kept when you update. 13 help pages.\r\n- PlayStation or Xbox prompts: the mod follows your runner (Larp More Better, VODKA) within a second, or choose in the app.\r\n- Chinese: Simplified by @MYAOAYM (#7), Traditional and the official names by @jermaineho (#6). Thank you!\r\n- Harpoon with or without the rope: always, never or ask.\r\n- Weights like on the game's catch screen, new pictures in the app.\r\n- Fixed: in the mission Recalibration the fish in Cal's cooler was taken for a second catch.\r\n- Real time in the app is now T instead of M on the keyboard.\r\n\r\nNe"
+      }
     }
   ]
 }

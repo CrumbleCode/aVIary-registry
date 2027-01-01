@@ -288,6 +288,37 @@
       "changelog": {
         "en": "## New\r\n- 9 new banks on top of the 8 banks and the Sinfrontera heist: $100,000 to $225,000 each, back after 3 game days.\r\n- Map cards of the new banks show the vault, the money, and a check mark while it is empty.\r\n- Easier vault drilling and realistic drill sounds, both optional, by felipecipher (#6).\r\n- Simplified Chinese, by weihu2 (#13).\r\n- Jason can drill too (optional), and you can switch between the two during a robbery.\r\n\r\n## Fixed\r\n- A crash: the mod now only deletes what it made itself (#14).\r\n- Loading a save resets the banks. Guards no longer shoot on sight (#16).\r\n- A guard who is down no longer calls the alarm (#15).\r\n- The bigger bag only works at the Sinfrontera bank (#17).\r"
       }
+    },
+    {
+      "version": "1.1.6",
+      "released": "2027-01-01",
+      "asset": {
+        "url": "https://github.com/SIEMIPIER/Bank-Heist-Mod/releases/download/v1.1.6/BankHeistMod-1.1.6.zip",
+        "sha256": "48374ba6e77e044d8ca77c44567c0a21daa77d4611cc445e4379520705a22796",
+        "size": 8525494
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "BankHeistMod-1.1.6/bin/plugins/bhm-alarm-guard.asi",
+          "to": "{exe}/plugins/"
+        },
+        {
+          "from": "BankHeistMod-1.1.6/bin/plugins/bhm-heist.asi",
+          "to": "{exe}/plugins/"
+        },
+        {
+          "from": "BankHeistMod-1.1.6/bin/scripts/**",
+          "to": "{exe}/scripts/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "Bank Heist Mod 1.1.6\r\n\r\nNEW\r\n- Low-spec PC switch in VISE's menu (off by default): the vault money comes one table at a time. Turn it on if the game crashes in a vault.\r\n- Focus Mode lights up the key cards at the Sinfrontera bank. Thanks to La2yShe3p.\r\n- Better Chinese texts. Thanks to La2yShe3p.\r\n\r\nFIXED\r\n- Crashes at the Sinfrontera vault money: the mod now leaves more room for the game and for other mods, and remembers it if your PC crashed there.\r\n- Guards you put down stay down and no longer call the alarm.\r\n- Binoculars, a camera, a fishing rod or a flashlight no longer count as a weapon.\r\n- A key card that could not appear, for example after loading a save, is tried again.\r\n- A vault"
+      }
     }
   ]
 }

@@ -175,6 +175,34 @@
       "changelog": {
         "en": "**Go from broke to boss without leaving your phone.**\r\n\r\n## 🆕 NEW\r\n- 🎯 **Assassination Market:** open Underworld, pick a target, match the photo, get paid. **$5,000 to $75,000.** Bigger pay means guns, bodyguards and armor.\r\n- 🎰 **Vice Millions:** new casino slots with three jackpots that keep growing. The casino is built in now, no extra file.\r\n\r\n## 🔧 FIXED\r\n- Bank to BuckMe transfers now show up\r\n- Meth lab bags no longer stuck under the oven\r\n- A rare crash at start when Chapter 1 Forever is installed too\r\n\r\n## Also in\r\nHomes, cars, boats, aircraft, businesses, friends, weather.\r\n\r\n## Updating\r\nDelete the old `casino.dll` from `mods`, then copy the new files over. Skip `pandamart.ini` to "
       }
+    },
+    {
+      "version": "1.9.0",
+      "released": "2026-12-31",
+      "asset": {
+        "url": "https://github.com/boink821-ux/VCnetwork/releases/download/v1.9.0/VC.Network.1.9.0.zip",
+        "sha256": "bc1699c4d58a1bcd349f0c99e4479b69b8e79012c8160b5b689b405353585ae9",
+        "size": 154656029
+      },
+      "builds": {
+        "larp-more-better": "untested",
+        "larp-more-better-native": "untested",
+        "larpcity": "untested",
+        "victory-bogdy": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "VC Network/mods/**",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [
+        "{mods}/pandamart.ini"
+      ],
+      "changelog": {
+        "en": "The ultimate RP mod. Too many features to count.\r\n\r\nOne zip for VODKA and LarpMoreBetter. This one has harder police, hurricanes that flood the streets, a real computer to run your empire from, getting properly drunk, and new places to live.\r\n\r\n🚓 Harder police\r\n\r\nDrive like you mean it. Speeding (15 mph over), driving the wrong way or running a red light gives you a star, if a cop sees it.\r\nLong chases get worse. Keep running in their sight and you go up to 3 stars. Hiding takes longer too.\r\nCops keep up. Police cars don't fall far behind in a chase any more.\r\nThey only know what they saw. Your face and clothes are known once a cop has really seen you.\r\nGetting busted costs you: a fine, a sh"
+      }
     }
   ]
 }

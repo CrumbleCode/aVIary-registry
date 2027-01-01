@@ -72,6 +72,174 @@
           }
         }
       ]
+    },
+    {
+      "version": "6.0.1.2",
+      "released": "2026-12-31",
+      "asset": {
+        "url": "https://github.com/charleskleinman/OStimGTA/releases/download/v6.0.1.2/OStimGTA_v6.0.1.2.zip",
+        "sha256": "98d281ccad0b10e80f5e7bfff271a8c96ac3359baafea520d8e50891952d1372",
+        "size": 36276384
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "OStimGTA.asi",
+          "to": "{mods}/"
+        },
+        {
+          "from": "OStimGTA_Installer.exe",
+          "to": "{mods}/",
+          "program": true
+        },
+        {
+          "from": "_installer/**",
+          "to": "{mods}/_installer/",
+          "program": true
+        }
+      ],
+      "keep_on_update": [],
+      "launch": [
+        {
+          "from": "OStimGTA_Installer.exe",
+          "label": {
+            "en": "Open OStimGTA Installer",
+            "nl": "OStimGTA Installer openen"
+          }
+        }
+      ],
+      "changelog": {
+        "en": "## OStimGTA v6.0.1.2 — Linux / PengVIn 3D-Projected OCum Overlay Renderer (#22)\n\n> ♥ **Support development (Tribute):** [International (EN)](https://web.tribute.tg/d/XCl) · [Карты РФ (RU)](https://web.tribute.tg/d/XCn)\n\n### What's New (EN)\n- **Linux / PengVIn 3D-Projected OCum Overlay Renderer (#22):**\n  - Replaced the broken `code_core:ped_blood_drips` PTFX fallback on Linux/PengVIn (which kept a dark brownish blood tint and spawned detached falling droplets) with a native **3D-projected OCum overlay mesh renderer** built on PengVIn's `canvas_create` + `draw_mesh` API (rendered cleanly underneath the in-game UI/menus).\n  - Projects live bone-tracked skin splats/streaks (with backface cullin"
+      }
+    },
+    {
+      "version": "6.0.0",
+      "released": "2026-12-31",
+      "asset": {
+        "url": "https://github.com/charleskleinman/OStimGTA/releases/download/v6.0.0/OStimGTA_v6.0.0.zip",
+        "sha256": "757c51de1ba4cb32e97f53e8f2b871a39aaf3e3106bb560cea344ed64d7ff270",
+        "size": 36251538
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "OStimGTA.asi",
+          "to": "{mods}/"
+        },
+        {
+          "from": "OStimGTA_Installer.exe",
+          "to": "{mods}/",
+          "program": true
+        },
+        {
+          "from": "_installer/**",
+          "to": "{mods}/_installer/",
+          "program": true
+        }
+      ],
+      "keep_on_update": [],
+      "launch": [
+        {
+          "from": "OStimGTA_Installer.exe",
+          "label": {
+            "en": "Open OStimGTA Installer",
+            "nl": "OStimGTA Installer openen"
+          }
+        }
+      ],
+      "changelog": {
+        "en": "## OStimGTA v6.0.0 — Native Smartphone App, UI/UX Overhaul, Next-Gen Contact IK & Physics, 13 Languages (incl. Turkish) & Community Bugfixes\n\n> ♥ **Support development (Tribute):** [International (EN)](https://web.tribute.tg/d/XCl) · [Карты РФ (RU)](https://web.tribute.tg/d/XCn)\n\n### What's New (EN)\n- **Native GTA VI Smartphone App, Contacts, Companion AI & RMB/LT Instant Invite Prompt:**\n  - Added a native in-game GTA VI smartphone app with a custom runtime branded icon (via RDS5 hook), persistent contact book (`OStimGTA/contacts.ini`), contextual Summon / Dismiss companion actions, and Companion AI so summoned contacts walk with you to a scene location.\n  - Added a native GTA VI `HUD::_UI_"
+      }
+    },
+    {
+      "version": "5.8.0.3",
+      "released": "2026-12-29",
+      "asset": {
+        "url": "https://github.com/charleskleinman/OStimGTA/releases/download/v5.8.0.3/OStimGTA_v5.8.0.3.zip",
+        "sha256": "a5ac1052e800ab45f8bda2796bbd8a12f79678a016170158c1748d44efd6dc6e",
+        "size": 35777879
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "OStimGTA.asi",
+          "to": "{mods}/"
+        },
+        {
+          "from": "OStimGTA_Installer.exe",
+          "to": "{mods}/",
+          "program": true
+        },
+        {
+          "from": "_installer/**",
+          "to": "{mods}/_installer/",
+          "program": true
+        }
+      ],
+      "keep_on_update": [],
+      "launch": [
+        {
+          "from": "OStimGTA_Installer.exe",
+          "label": {
+            "en": "Open OStimGTA Installer",
+            "nl": "OStimGTA Installer openen"
+          }
+        }
+      ],
+      "changelog": {
+        "en": "## OStimGTA v5.8.0.3 — Mouse-Look Compatibility Fix (No DirectInput8) & External API Scene Anchors\n\n> ♥ **Support development (Tribute):** [International (EN)](https://web.tribute.tg/d/XCl) · [Карты РФ (RU)](https://web.tribute.tg/d/XCn)\n\n### What's New (EN)\n- **Mouse-Look / Camera Rotation Compatibility Fix (`truekeys`, `larp-more-better`, `suspect` — `hook_stub.h`):**\n  - Completely removed the `DirectInput8` (`dinput8.dll`) mouse-wheel poller introduced in `v5.8.0.2`. Calling `Acquire()` on `GUID_SysMouse` internally invoked `RegisterRawInputDevices` (`DIEmWin`), hijacking process-wide Raw Input mouse delivery and breaking mouse camera rotation alongside `truekeys`, `larp-more-better`, an"
+      }
+    },
+    {
+      "version": "5.8.0.2",
+      "released": "2026-12-29",
+      "asset": {
+        "url": "https://github.com/charleskleinman/OStimGTA/releases/download/v5.8.0.2/OStimGTA_v5.8.0.2.zip",
+        "sha256": "7ee98eeca72a57a2bb5f661cd5bf757d5b63f2b82f525f8a5e2d039e5463d1ac",
+        "size": 35775133
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "OStimGTA.asi",
+          "to": "{mods}/"
+        },
+        {
+          "from": "OStimGTA_Installer.exe",
+          "to": "{mods}/",
+          "program": true
+        },
+        {
+          "from": "_installer/**",
+          "to": "{mods}/_installer/",
+          "program": true
+        }
+      ],
+      "keep_on_update": [],
+      "launch": [
+        {
+          "from": "OStimGTA_Installer.exe",
+          "label": {
+            "en": "Open OStimGTA Installer",
+            "nl": "OStimGTA Installer openen"
+          }
+        }
+      ],
+      "changelog": {
+        "en": "## OStimGTA v5.8.0.2 — Antivirus False-Positive Fix (DirectInput8 Wheel), Verified Redress, Smooth Stage Transitions & Incremental Installer\n\n> ♥ **Support development (Tribute):** [International (EN)](https://web.tribute.tg/d/XCl) · [Карты РФ (RU)](https://web.tribute.tg/d/XCn)\n\n### What's New (EN)\n- **Windows Defender / Antivirus False-Positive Fix — DirectInput8 Wheel Fallback (`hook_stub.h`):**\n  - Replaced the global `SetWindowsHookExW(WH_MOUSE_LL)` mouse-wheel fallback hook and its background message-loop thread (introduced after `v5.0.0.1` for compatibility with input mods like `vi-emotes-pose`) with a process-local, hot-reload-safe DirectInput8 (`dinput8.dll`) non-exclusive mouse pol"
+      }
     }
   ]
 }

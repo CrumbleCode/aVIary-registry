@@ -372,6 +372,46 @@
       "changelog": {
         "en": "- 调整本地音乐暂停方式，恢复时从原进度继续播放，减少关闭地图后意外跳歌的情况。\n- 修复 Native 模式下操作自电台菜单时，按键同时触发游戏操作的问题。"
       }
+    },
+    {
+      "version": "0.7.2",
+      "released": "2026-12-31",
+      "asset": {
+        "url": "https://github.com/Rxdey/radio-subtitles-mod/releases/download/v0.7.2/radio-subtitles-v0.7.2.zip",
+        "sha256": "bc142333acbc4efd090c743981e684427508d6d6e2271c5aad5daaa802c3a1f6",
+        "size": 13463514
+      },
+      "builds": {
+        "larpcity": "untested"
+      },
+      "install": [
+        {
+          "from": "mods/radio-subtitles.asi",
+          "to": "{mods}/"
+        },
+        {
+          "from": "mods/self-radio/*.tsv",
+          "to": "{mods}/self-radio/"
+        },
+        {
+          "from": "mods/self-radio/*.txt",
+          "to": "{mods}/self-radio/"
+        },
+        {
+          "from": "mods/self-radio/*.md",
+          "to": "{mods}/self-radio/"
+        },
+        {
+          "from": "mods/self-radio/*.png",
+          "to": "{mods}/self-radio/"
+        }
+      ],
+      "keep_on_update": [
+        "{mods}/self-radio/config.ini"
+      ],
+      "changelog": {
+        "en": "新增独立音频解码器，修复部分 FLAC 歌曲暂停后恢复播放时自动跳到下一首的问题。"
+      }
     }
   ]
 }

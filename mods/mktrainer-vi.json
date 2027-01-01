@@ -339,6 +339,31 @@
       "changelog": {
         "en": "## Highlights\n\n- **Live Preview** — Scroll through parts, liveries and paint. Press Enter to keep a change or Back to cancel. Paint Studio adds Restore Original Paint.\n- **Share codes** — Copy saved vehicles, outfits, scenes and themes to the clipboard. Check saved names before sharing.\n- **Custom Radio** — Use Headphones Mode on foot and across vehicles. Choose from six EQ presets or adjust ten bands. Spotify Alt-Tab Pause is optional.\n- **World controls** — Set the clock in five-minute steps or sync to your PC. Adjust Visual Mood, darken distant lights and unlock nearby doors. Mission-Safe Weather restores your choices in free roam.\n- **Teleport and save guards** — Trips requested on the m"
       }
+    },
+    {
+      "version": "0.3.2",
+      "released": "2026-12-31",
+      "asset": {
+        "url": "https://github.com/mikakod/MKTrainerVI/releases/download/v0.3.2/MKTrainerV0.3.2.zip",
+        "sha256": "8ba17eaf2c680d662f84d286bcf2089461d59c2a169391cc36565c832bca5ce4",
+        "size": 3045322
+      },
+      "builds": {
+        "darner": "untested",
+        "larpcity": "untested",
+        "victory": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "mktrainervi.dll",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "## Highlights\n\n- **Vehicle spawner** — Your existing list refreshes automatically when you enter the world. The spawner can find vehicles you haven't encountered yet and keeps your custom names (#24).\n- **Vehicle and weapon names** — The trainer looks up names in the running game, including individual weapon variants. Some trailers get a readable label from their model identifier. Short labels or IDs may still appear.\n- **Translations** — All 16 non-English menus now cover the latest vehicle preview, share code, Custom Radio and weather controls, plus save warnings.\n\n## Fixes\n\n- Clarified weather, wetness and police pursuit labels.\n- Updated vehicle search examples and clarified that Backspa"
+      }
     }
   ]
 }

@@ -61,6 +61,84 @@
       "changelog": {
         "en": "First version in aVIary."
       }
+    },
+    {
+      "version": "0.2.1",
+      "released": "2026-12-31",
+      "asset": {
+        "url": "https://github.com/Paradox101/leonida-fuel/releases/download/v0.2.1/leonida-fuel-0.2.1.zip",
+        "sha256": "fc33d3dff379829902fa51000c51cd735fb3d961faaa0aa3fbc32d8c3f848e44",
+        "size": 505835
+      },
+      "builds": {},
+      "install": [
+        {
+          "from": "native/scripts/**",
+          "to": "{exe}/scripts/"
+        },
+        {
+          "from": "native/plugins/leonida-hose.asi",
+          "to": "{exe}/plugins/"
+        }
+      ],
+      "keep_on_update": [
+        "{exe}/scripts/brandstof.luau"
+      ],
+      "changelog": {
+        "en": "![Leonida Fuel](https://raw.githubusercontent.com/Paradox101/leonida-fuel/v0.2.1/images/cover.jpg)\n\n**Fixed**\n- The fuel truck could be called from houses and roads around an airfield. All 11 airfields on land now have their real outline instead of a circle\n\n**Install or update**\n1. Back up your save and close the game. You need GTA VI story mode 1.0.2.1 and VISE Luau.\n2. Download `leonida-fuel-0.2.1.zip` below and unpack it.\n3. Find your VISE folder: the one that contains `vise.log`. On Tequila Native that is the `native` folder, on other ports usually the folder of the program that runs the game.\n4. Copy the `scripts` and `plugins` folders from the zip's `native` folder into it and merge t"
+      }
+    },
+    {
+      "version": "0.2.0",
+      "released": "2026-12-31",
+      "asset": {
+        "url": "https://github.com/Paradox101/leonida-fuel/releases/download/v0.2.0/leonida-fuel-0.2.0.zip",
+        "sha256": "d7b301f288b3bf97d14b1f7492b31123ac72676580146fcb3482551522a15a1e",
+        "size": 491972
+      },
+      "builds": {},
+      "install": [
+        {
+          "from": "native/scripts/**",
+          "to": "{exe}/scripts/"
+        },
+        {
+          "from": "native/plugins/leonida-hose.asi",
+          "to": "{exe}/plugins/"
+        }
+      ],
+      "keep_on_update": [
+        "{exe}/scripts/brandstof.luau"
+      ],
+      "changelog": {
+        "en": "![Leonida Fuel](https://raw.githubusercontent.com/Paradox101/leonida-fuel/v0.2.0/images/cover.jpg)\n\n**New**\n- **A new hose.** It unrolls from the reel on the trailer, lies on the ground in natural curves, and rolls up again when the mechanic walks back\n- **A new fuel truck** with a real tow hitch, and the trailer is properly hitched to it\n- **Big planes.** The truck drives under the wing and stops close to the plane, and the mechanic walks up to it\n- **A better route.** The truck uses roads, runways and taxiways where it can, and avoids low obstacles\n\n**Fixed**\n- No route for the fuel truck next to a very large plane\n- The hose slowly faded in while it was unrolled\n\n**Install or update**\n1. "
+      }
+    },
+    {
+      "version": "0.1.0",
+      "released": "2026-12-30",
+      "asset": {
+        "url": "https://github.com/Paradox101/leonida-fuel/releases/download/v0.1.0/leonida-fuel-0.1.0.zip",
+        "sha256": "743ce9dc3df5361920f0e56519728233e43f39fdaaa6befdf06535bb5a288fe6",
+        "size": 469114
+      },
+      "builds": {},
+      "install": [
+        {
+          "from": "native/scripts/**",
+          "to": "{exe}/scripts/"
+        },
+        {
+          "from": "native/plugins/leonida-hose.asi",
+          "to": "{exe}/plugins/"
+        }
+      ],
+      "keep_on_update": [
+        "{exe}/scripts/brandstof.luau"
+      ],
+      "changelog": {
+        "en": "![Leonida Fuel](https://raw.githubusercontent.com/Paradox101/leonida-fuel/v0.1.0/images/cover.jpg)\n\n**New**\n- **A mechanic.** The driver of the fuel truck gets out, walks to your aircraft with the nozzle, refuels it with pump sound and drives off again\n- **A real hose** on the ground, from the trailer to the nozzle. This uses the small plugin `leonida-hose.asi`. Without it everything else still works\n- **A smarter fuel truck.** It finds its way around buildings, fences and parked vehicles, and backs up and tries again when it gets stuck. The trailer now swings through the bends\n- **More settings** in `brandstof.luau`: `EXTRA_FUEL` for a tank that lasts longer, `PRICES` to make everything che"
+      }
     }
   ]
 }

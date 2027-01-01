@@ -276,6 +276,33 @@
       "changelog": {
         "en": "**Controllers now work with AuxVI on native larp-more-better and native Clancy.** With automatic updates on, this version comes by itself.\n\n**Fixed**\n\n- **PlayStation controllers on native larp-more-better 0.9.x did nothing in the panel.** AuxVI looked for the controller in the wrong file there. The native mode of Clancy 3.1 had the same fault.\n- In both, presses in the panel also reached the game, from any controller and from the keyboard.\n- Your Spotify name is no longer written to `vise.log`. Logs from older versions can still hold it, and any log can list songs you played.\n\n**Tried and not tried**\n\n- Native larp-more-better 0.9.1 with VISE 1.2.2 was tried in the game, with a scripted con"
       }
+    },
+    {
+      "version": "0.10.5",
+      "released": "2026-12-31",
+      "asset": {
+        "url": "https://github.com/MenfaMAN/auxvi/releases/download/v0.10.5/auxvi-0.10.5.zip",
+        "sha256": "79dc464ea8c458ade142a3d768cf898f9d73915b38e4d12e96a8c79641a422da",
+        "size": 2874269
+      },
+      "builds": {
+        "clancy": "untested",
+        "larp-more-better": "untested",
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "plugins/**",
+          "to": "{exe}/plugins/"
+        }
+      ],
+      "keep_on_update": [
+        "{exe}/plugins/spotify_radio.ini"
+      ],
+      "changelog": {
+        "en": "**The panel now works with Vodka Continued's Native renderer**, which is the default there since 1.1.4. You no longer have to switch to Legacy for AuxVI. With automatic updates on, this version comes by itself.\n\n**Fixed on Vodka Continued, Native renderer**\n\n- **The panel flickered or looked open twice.** It could keep showing an old page after you had moved on.\n- **Moving in the panel also moved the radio.** AuxVI looked for the controller and keyboard in the wrong file there.\n\nThanks to HailDean, who found out that it was the Native renderer.\n\n**Tried and not tried**\n\n- Vodka Continued 1.1.5 with the Native renderer and VISE 1.2.2 was tried in the game, with a scripted controller and YouTu"
+      }
     }
   ]
 }

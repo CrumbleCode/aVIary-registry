@@ -101,6 +101,50 @@
       "changelog": {
         "en": "**Lucia can sleep at Key Lento, whichever launcher you use.** Until now only the PengVIn version could do that.\n\n- She gets a REST prompt at the bed, lies down, and picks how long to sleep: until morning, noon, evening or night.\n- She wakes up with the same stamina boost Jason gets, and the game saves.\n- All versions of the mod now run the same script. Nothing in the game's memory is changed.\n\nTested on PengVIn (Linux) with game 1.0.2.1 and VISE 1.2.0. Windows and other launchers are not tested yet, so reports are welcome.\n\n**Updating:** close the game and replace `epilogue_vi.luau` with the one from `EpilogueVI-0.4.1.zip`. Keep only one copy in the folder. Your saves and switches stay as th"
       }
+    },
+    {
+      "version": "0.5.2",
+      "released": "2026-12-31",
+      "asset": {
+        "url": "https://github.com/aeternitas97/epilogue-vi/releases/download/v0.5.2/EpilogueVI-0.5.2.zip",
+        "sha256": "9561e2e3ac7ddef6a9b7c09add3b4965ede96c87a480ab6f83c76712fc20a9e3",
+        "size": 1139808
+      },
+      "builds": {
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "EpilogueVI-0.5.2/scripts/epilogue_vi.luau",
+          "to": "{exe}/scripts/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "**Every safehouse of the story now opens properly.** The story locks doors and elevator floors behind you, and earlier versions of Epilogue VI didn't undo all of that. Pick a safehouse, or switch on **All safehouses**, and you can walk in:\n\n| Safehouse | In 0.5.2 |\n| --- | --- |\n| Key Lento | Open once it is rebuilt, as before |\n| Starlet Motel | The room's door is unlocked |\n| Bayside | The flat's doors are unlocked |\n| Y Hotel | The lobby elevators go up to the 7th floor again, and the suite's door is unlocked, also after a restart inside the suite |\n| Penthouse | Its own pair of elevators in the lobby goes up to its floors, and 13 locked doors upstairs are open |\n\n**Now tested on Windows "
+      }
+    },
+    {
+      "version": "0.5.1",
+      "released": "2026-12-30",
+      "asset": {
+        "url": "https://github.com/aeternitas97/epilogue-vi/releases/download/v0.5.1/EpilogueVI-0.5.1.zip",
+        "sha256": "9cb78481162582ea6d65be681817e70e0bc4cd195b7a297d90acdbc60482fb70",
+        "size": 389697
+      },
+      "builds": {
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "EpilogueVI-0.5.1/scripts/epilogue_vi.luau",
+          "to": "{exe}/scripts/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "**Nothing changes in the game.** If you have 0.5.0, you can keep it. For what is new since 0.4.2 (your partner at home, your cars, Bayside, feeding Dolores), see [0.5.0](https://github.com/aeternitas97/epilogue-vi/releases/tag/v0.5.0).\n\n- The PengVIn part of the mod now lives in this repository, in the folder [`pengvin`](https://github.com/aeternitas97/epilogue-vi/tree/main/pengvin). PengVIn's mod catalog can link straight to it, so updates get there sooner. Thanks to gw1337x for the idea.\n- For PengVIn there is a ready-made package beside the ZIP.\n\n**Which file?**\n\n| File | For |\n| --- | --- |\n| `EpilogueVI-0.5.1.zip` | Every launcher. This is the one you want |\n| `epilogue-vi-0.5.1-pengvin"
+      }
     }
   ]
 }

@@ -71,6 +71,36 @@
       "changelog": {
         "en": "VINCØ 1.0 Preview Alpha: hook, loader, drawing, Lua host, 3D part and much of the menu written anew. Not finished: much of it has only run in an automatic test in the game. Older versions (0.3.4 to 0.10.0) are superseded."
       }
+    },
+    {
+      "version": "1.1.0",
+      "released": "2026-12-31",
+      "asset": {
+        "url": "https://github.com/BattleOnTheRock/VINCO/releases/download/v1.1.0/VINCO-1.1.0-win64.zip",
+        "sha256": "566fe2f8332682b6b1a37a3b1ab4bbaaa698b0fde2e993adc4a080f48cdb8883",
+        "size": 432915838
+      },
+      "builds": {
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "mods/VINCOHook.dll",
+          "to": "{mods}/"
+        },
+        {
+          "from": "mods/VINCO/**",
+          "to": "{mods}/VINCO/"
+        },
+        {
+          "from": "mods/scripts/**",
+          "to": "{mods}/scripts/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "# VINCØ 1.1 (1.1.0)\n\n**English** · [Deutsch](https://github.com/BattleOnTheRock/VINCO/blob/main/docs/releases/1.1.0.de.md) · [Español](https://github.com/BattleOnTheRock/VINCO/blob/main/docs/releases/1.1.0.es.md)\n\n> [!CAUTION]\n> **Before you download: some virus scanners flag this version.** Windows Defender may block or delete files of it. We think these are false alarms; that is our assessment, not a proof. **The files are already submitted to Microsoft, and we are waiting for the answer.** What is flagged, what we did and what Microsoft answers: **[ticket #17](https://github.com/BattleOnTheRock/VINCO/issues/17)**.\n> **Read [Before you download](https://github.com/BattleOnTheRock/VINCO/blo"
+      }
     }
   ]
 }

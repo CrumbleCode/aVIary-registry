@@ -147,6 +147,26 @@
       "changelog": {
         "en": "GTA VI (1.0.2.1) vehicle tuning menu. See the [README](https://github.com/RoCk3T-L/horizon#readme) for install steps, controls and building.\n\n**In this release**\n- The game's bottom-right UI now lifts above the speedometer while the gauge is shown and returns when it hides\n- Prompt strips, interaction prompts and bottom-right layout containers move together, with their layout reflowing correctly\n- Native UI appears at the lifted height on its first frame, without overlapping the speedometer\n- Offsets stay stable across HUD rebuilds and repeated speedometer style, size, offset and settings changes\n- The digital speedometer reserves only its drawn height, keeping native UI closer to the gauge\n"
       }
+    },
+    {
+      "version": "1.2.0",
+      "released": "2026-12-31",
+      "asset": {
+        "url": "https://github.com/RoCk3T-L/horizon/releases/download/v1.2.0/Horizon.asi",
+        "sha256": "8fa8fbc3e184ccdfa7aa53c9cc98d4df18f23fd806210a52ecd2a22713720807",
+        "size": 2347520
+      },
+      "builds": {},
+      "install": [
+        {
+          "from": "Horizon.asi",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "GTA VI (1.0.2.1) vehicle tuning menu. See the [README](https://github.com/RoCk3T-L/horizon#readme) for install steps, controls and building.\n\n**In this release**\n- Speedometer shows FH6-style ABS, LC and TCR assist badges on both Analogue and Digital layouts\n- New driver assists in Settings: ABS switch and global front braking bias, traction control (slip limit and power cut) and launch control (target RPM)\n- Global settings (language, speedometer, assists) moved to settings.txt; tunes stay per car model in tunes.txt and named presets in presets.txt\n- Existing tunes and settings migrate automatically on first launch; legacy per-car ABS bias folds into one global value\n- Presets exclude the c"
+      }
     }
   ]
 }

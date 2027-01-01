@@ -183,6 +183,35 @@
       "changelog": {
         "en": "**MTVI has its own Discord now.** Press Join Discord in the panel for help, bug reports and ideas, in English and in Vietnamese. **The car no longer revs up when your wheel is switched off.**\r\n\r\n### New\r\n\r\n- \r\n**Join Discord:** a button at the bottom of the MTVI panel, on every page.\r\n- \r\n**Report page:** packs your log and copies a filled-in form. MTVI sends nothing by itself.\r\n- \r\n**Rim buttons on their own road:** the horn no longer sets off the G key of another mod.\r\n- \r\n**D-pad on the rim moves the camera:** pan (default), glance or off.\r\n- \r\n**Look straight through corners:** on the Camera page, off by default.\r\n- \r\n**Throttle and brake on one shared axis** now work. Run the step-by-st"
       }
+    },
+    {
+      "version": "1.0.6",
+      "released": "2026-12-31",
+      "asset": {
+        "url": "https://github.com/MART1NVNNNN/MTVI/releases/download/V1.0.6/MTVI_1.0.6.zip",
+        "sha256": "027533f8bc732f52f9921318d064bbb349a5e0dd909c6c833b8007ac1d7c8ebc",
+        "size": 8088671
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "MTVI_1.0.6/files/MTVI.asi",
+          "to": "{mods}/"
+        },
+        {
+          "from": "MTVI_1.0.6/files/skins/**",
+          "to": "{mods}/MTVI/skins/"
+        }
+      ],
+      "keep_on_update": [
+        "{mods}/MTVI/mt6.ini"
+      ],
+      "changelog": {
+        "en": "# 🚀 MTVI 1.0.6 is out\r\n**New**\r\n🤖 **Self-driving, rebuilt:** follows your GPS line, up to 200 km/h\r\n🚦 **Three styles:** Calm, Quick, Rush\r\n🦶 **Only gas or brake** takes the car back, so you can use your phone\r\n📏 **Front distance alert:** its own slider, 1 to 8 m, warns sooner at speed\r\n✈️ **Fly by tilting a DualSense** (trial, off by default)\r\n💬 **Join Discord** button in the panel\r\n🐞 **Report page:** packs your log and fills in the form\r\n📯 **Rim buttons on their own:** no more clashes with other mods\r\n🕹️ **D-pad camera:** pan or glance from the rim\r\n👀 **Straight view** through corners\r\n\r\n**Fixed**\r\n🛑 **Wheel switched off?** The car no longer revs up by itself\r\n🔌 **Wheel back on?** MTVI pick"
+      }
     }
   ]
 }

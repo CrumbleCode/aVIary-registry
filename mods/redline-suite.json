@@ -192,6 +192,32 @@
       "changelog": {
         "en": "**The Skyline turbo has been reworked.** Big flames fire more reliably, and Redline now has its own phone app.\r\n\r\n[**Redline Manager 1.0.7**](https://github.com/ywsav/redline-suite/releases/download/v1.1.2/Redline-Manager-1.0.7.exe) · [**Full install, 1.22 GB**](https://github.com/ywsav/redline-suite/releases/download/v1.1.2/Redline-1.1.2-FULL.zip) · [**Update from complete 1.1.1 only, 6.8 MB**](https://github.com/ywsav/redline-suite/releases/download/v1.1.2/Redline-1.1.2-UPDATE-from-1.1.1.zip) · [**Discord**](https://discord.gg/Pkmt8JjHfd)\r\n\r\n## What changed\r\n\r\n- **Annis Elegy (Skyline) turbo.** Fit a turbo, then ease off, snap the throttle shut or shift under boost. Each one sounds differe"
       }
+    },
+    {
+      "version": "1.1.3",
+      "released": "2026-12-31",
+      "asset": {
+        "url": "https://github.com/ywsav/redline-suite/releases/download/v1.1.3/Redline-1.1.3-FULL.zip",
+        "sha256": "7a59f6b3ec2dd4719be79e6b8c07f0783eeecc1fcf9289b6b55570beb6350cc2",
+        "size": 1147092458
+      },
+      "builds": {},
+      "install": [
+        {
+          "from": "plugins/**",
+          "to": "{exe}/plugins/"
+        },
+        {
+          "from": "scripts/**",
+          "to": "{exe}/scripts/"
+        }
+      ],
+      "keep_on_update": [
+        "{exe}/plugins/Spool.ini"
+      ],
+      "changelog": {
+        "en": "**This update is about what happens between the sounds you already know.** Cars start, lift off and shift with more detail, and the 2019 Charger and BMW M4 sounds are now built in.\r\n\r\n[**Redline Manager 1.0.9**](https://github.com/ywsav/redline-suite/releases/download/v1.1.3/Redline-Manager-1.0.9.exe) · [**Full install, 1.15 GB**](https://github.com/ywsav/redline-suite/releases/download/v1.1.3/Redline-1.1.3-FULL.zip) · [**Update from complete 1.1.2 only, 218 MB**](https://github.com/ywsav/redline-suite/releases/download/v1.1.3/Redline-1.1.3-UPDATE-from-1.1.2.zip) · [**Discord**](https://discord.gg/Pkmt8JjHfd)\r\n\r\n## What changed\r\n\r\n- **Fuller lift-offs and shifts** on 23 vehicle profiles.\r\n- "
+      }
     }
   ]
 }
