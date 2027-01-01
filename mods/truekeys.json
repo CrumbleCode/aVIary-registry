@@ -243,6 +243,33 @@
       "changelog": {
         "en": "## What's Changed\r\n\r\n**Fixes**\r\n- VODKA started by another launcher (Americas Launcher for example): truekeys now finds the `bindings.ini` VODKA really uses and switches VODKA's own keyboard mode off there. This is the \"E and the mouse buttons do nothing\" problem. truekeys may ask for one restart the first time. (#299)\r\n- Bins, trunks and drops: left click at a bin, or holding R to unload or drop, no longer adds a punch or a kick. (#214)\r\n- Knife: left click swings, aim and click throws. Molotovs, grenades and sticky bombs use the game's normal throw. (#204, #295)\r\n- Break In prompts: one left click opens the door. (#282)\r\n- Nitrous on B and the horn on G no longer get mixed up. (#281)\r\n- Co"
       }
+    },
+    {
+      "version": "0.7.1",
+      "released": "2027-01-01",
+      "asset": {
+        "url": "https://github.com/FiveNine/truekeys/releases/download/v0.7.1/truekeys-0.7.1-windows.zip",
+        "sha256": "fd2eb4fe96f0f1903ef9c1253a994a957379428f7087c7e15d85adf07c7ce3de",
+        "size": 4573615
+      },
+      "builds": {
+        "darner": "untested",
+        "larpcity": "untested",
+        "victory": "untested",
+        "vodka": "untested"
+      },
+      "install": [],
+      "keep_on_update": [],
+      "installer": {
+        "file": "truekeys-0.7.1/truekeys.exe",
+        "uninstall_help": {
+          "en": "In the installer, press Uninstall.",
+          "nl": "Druk in de installer op Uninstall."
+        }
+      },
+      "changelog": {
+        "en": "## What's Changed\n* Show the working car attack key instead of the radio key in the tractor prompt by @cxy0072019-sketch in https://github.com/FiveNine/truekeys/pull/309\n* Separate deliberate grapple release from grab and reload by @cxy0072019-sketch in https://github.com/FiveNine/truekeys/pull/284\n* Bundle the matching Windows DLL with the installer in CI by @cxy0072019-sketch in https://github.com/FiveNine/truekeys/pull/310\n* Leave occupied staging files alone when saving from the editor by @cxy0072019-sketch in https://github.com/FiveNine/truekeys/pull/311\n* Keep the active INI in place until a legacy upgrade is ready by @cxy0072019-sketch in https://github.com/FiveNine/truekeys/pull/312\n"
+      }
     }
   ]
 }

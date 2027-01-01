@@ -345,6 +345,35 @@
       "changelog": {
         "en": "## Mango Menu 1.1.0-beta.28\n\n**[Download the Windows x64 ZIP](https://github.com/Lorkydey/MangoMenu/releases/download/v1.1.0-beta.28/MangoMenu-1.1.0-beta.28-win64.zip)** · [Installation](https://github.com/Lorkydey/MangoMenu/blob/v1.1.0-beta.28/INSTALL.md)\n\n### Try a look before you wear it\n\nOpen **Player → Outfit Studio** and highlight a look. Browse clothes, hair, colors, nails and tattoos in the same place. Confirm to wear it or press Back to cancel. The fitting camera checks for walls in tight spaces.\n\nNew **Unlock All** grants keep salon services in Mango so the game won’t mark every choice as applied. This cannot repair a save that already has those flags. Keep a backup before changing"
       }
+    },
+    {
+      "version": "1.1.0-beta.29",
+      "released": "2027-01-01",
+      "asset": {
+        "url": "https://github.com/Lorkydey/MangoMenu/releases/download/v1.1.0-beta.29/MangoMenu-1.1.0-beta.29-win64.zip",
+        "sha256": "48233994fefe50a2317779b88aeede68fc1564bb496b791fe13294a914f37c17",
+        "size": 26476661
+      },
+      "builds": {
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "mods/**",
+          "to": "{mods}/"
+        },
+        {
+          "from": "mods/MangoMenu/MangoPreviewCache.exe",
+          "to": "{mods}/MangoMenu/",
+          "program": true
+        }
+      ],
+      "keep_on_update": [
+        "{mods}/MangoMenu/settings.ini"
+      ],
+      "changelog": {
+        "en": "## Mango Manager is here\n\n**[Download Mango Menu + Mango Manager for Windows x64](https://github.com/Lorkydey/MangoMenu/releases/download/v1.1.0-beta.29/MangoMenu-1.1.0-beta.29-with-Manager-win64.zip)** · [Menu only](https://github.com/Lorkydey/MangoMenu/releases/download/v1.1.0-beta.29/MangoMenu-1.1.0-beta.29-win64.zip) · [Installation guide](https://github.com/Lorkydey/MangoMenu/blob/v1.1.0-beta.29/INSTALL.md)\n\nBuild a loadout on Windows, share it as a `.mango` pack and find it in story mode. Open **Mango Manager** from F11 to use the same Workshop over the game in windowed or borderless mode.\n\n### What's new\n\n- **Library** lets you turn individual Mango modules on or off. Search with **Ct"
+      }
     }
   ]
 }

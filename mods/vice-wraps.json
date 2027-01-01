@@ -10,13 +10,13 @@
     "weapons"
   ],
   "summary": {
-    "en": "46 designs for your guns that you change live, without a trip to the gun shop.",
-    "nl": "46 ontwerpen voor je wapens die je meteen wisselt, zonder langs de wapenwinkel te gaan."
+    "en": "107 wraps and 21 metals for your guns, at a spot of its own in the gun stores.",
+    "nl": "107 ontwerpen en 21 metaalsoorten voor je wapens, op een eigen plek in de wapenwinkels."
   },
   "description": {},
   "how_to_use": {
-    "en": "Open the VISE menu (Insert or F4) and go to Lua mods > Vice Wraps with a gun in your hand.",
-    "nl": "Open het VISE-menu (Insert of F4) en ga naar Lua mods > Vice Wraps met een wapen in je hand."
+    "en": "Walk into a gun store, follow the VW on the minimap and press the Vice Wraps button. Pick a gun, a wrap and a metal, then press Select to keep it.",
+    "nl": "Loop een wapenwinkel in, volg de VW op de minimap en druk op de knop van Vice Wraps. Kies een wapen, een ontwerp en een metaal, en druk op Select om het te bewaren."
   },
   "images": [],
   "claims": {
@@ -26,7 +26,7 @@
   "requires": [
     {
       "id": "vise",
-      "min": "1.1.0"
+      "min": "1.2.6"
     }
   ],
   "conflicts": [],
@@ -84,6 +84,34 @@
       "keep_on_update": [],
       "changelog": {
         "en": "107 designs, twelve of them made for this mod."
+      },
+      "available": false
+    },
+    {
+      "version": "2.0.0",
+      "released": "2027-01-01",
+      "asset": {
+        "url": "https://github.com/YosemiteClam/Vice-Wraps-/releases/download/gameplay/Vice.Wraps.2.0.zip",
+        "sha256": "38016cde6adab280b04ab36629a397c9a3ad4173c5c28b0860402959c82c2c04",
+        "size": 203093
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "plugins/**",
+          "to": "{exe}/plugins/"
+        },
+        {
+          "from": "scripts/**",
+          "to": "{exe}/scripts/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "# Vice Wraps 2.0: Free Gun Wraps, Chrome and Gold, Changed Live\n\n**Version 2.0 | By [Yosemiteclam1] | Story mode only | Needs VODKA and VISE**\n\nWalk into a gun store, step up to the Vice Wraps spot and build the look you want. Pick from 107 wraps and 21 metals like chrome, gold and silver, put them on any part of the gun, and watch it change in your hand. It's all free.\n\n---\n\n## Features\n\n- **Its own spot in 24 gun stores.** A pink and blue **VW** shows on the minimap when you walk in. It's only there while you're in the store.\n- **See it before you keep it.** The menu shows your own gun up close, and it changes as you scroll. Nothing is saved until you press Select.\n- **Three parts, any look.** Change the **body**, the **metal** and the **small parts** (grip, handguard and stock) on their own. Every one of them takes every wrap and every metal.\n- **21 metals with real reflections:** chrome, gold, silver, copper, brass, bronze, iridescent and more. Most come polished, satin or matte.\n- **107 wraps:** flowers, camo, animal print, skulls, flames, plaid, aliens, circuits, stickers and more. 12 of them were made for this mod.\n- **Not the gun store's wraps.** I compared the designs with the game's own gun wraps and took out the ones that were the same.\n- **Only the guns you pick.** A gun you buy, spawn or pick up stays stock until you change it, even if it's the same model.\n- **Shows on your back too.** Guns you carry keep their look when you put them away.\n- **Remembers everything** after a restart, and when you drop a gun and pick it up again.\n- **Lists 55 guns by name:** pistols, revolvers, SMGs, rifles, shotguns, snipers and more.\n- **Easy to undo.** Choose None and the gun's own look is back.\n\n---\n\n## Requirements\n\n- GTA VI build **1.0.2.1** running on **VODKA** (made and tested with 0.9.2)\n- **VISE 1.2.6** or newer. I made and tested 2.0 with 1.2.6, and older versions may not have what the store menu needs.\n- Windows 10 or 11\n- **Story mode only.** Do not use it online.\n\n---\n\n## Installation\n\n1. **Close the game completely.**\n2. Download the Vice Wraps zip and extract it.\n3. Press **Windows + R**, paste this and press Enter:\n\n   `%LOCALAPPDATA%\\VODKA`\n\n4. Drag the **scripts** and **plugins** folders from the download into that window. If Windows asks to merge folders, say yes.\n5. Check that the files ended up here:\n\n```\nVODKA\n├── plugins\n│   └── vice_wraps.asi\n└── scripts\n    ├── vice_wraps.luau\n    └── lib\n        ├── vice_wraps_store.luau\n        └── vice_wraps_icon.png\n```\n\n6. Start the game and load story mode.\n\n---\n\n## How to use it\n\nEverything happens in the gun stores. There's no other menu.\n\n1. Walk into a gun store and follow the **VW** on the minimap.\n2. Press the **Vice Wraps** button at the spot.\n3. Pick a gun, then go through the tabs: **Wrap**, **Metal** and **Small Parts**.\n4. Press **Select** to save a look. If you leave without that, the gun goes back to how it was.\n\nTip: press **up** from None to jump to the end of a list. In Wrap that's where the metals are, and in Metal and Small Parts it's the wraps.\n\n| Control | What it does |\n|---|---|\n| Up and down | Goes through the list, and the gun changes with it |\n| LB and RB | Goes to the next tab |\n| Select | Saves the look on your gun |\n| Right stick, or W A S D | Turns the view and moves it closer |\n| Back | Leaves the menu |\n\n---\n\n## What's new in 2.0\n\n- **Gun store menu** in 24 stores, with a live view of your gun. It replaces the page in the VISE menu, which is gone.\n- **21 metals** with real shine, like chrome, gold and silver.\n- **Metal and small parts** can be changed too, each with any wrap or metal.\n- **Guns on your back** show their look.\n- **Dropped guns** keep their metal and small parts, not just the wrap.\n\nUpdating from an older version: close the game and copy the new files over the old ones. Your designs are kept, and you change them in a gun store from now on.\n\n---\n\n## The metals\n\nChrome; Gold; Gold, satin; Gold, matte; Silver; Silver, satin; Silver, matte; Copper; Copper, satin; Copper, matte; Brass; Brass, satin; Brass, matte; Bronze; Bronze, satin; Bronze, matte; Titanium Gold; Nickel; Blued Steel; Black Oxide; Iridescent\n\n---\n\n## The designs\n\nHibiscus, Palm Shadows, Pool Flamingo, Lionfish, Octopus, Leopard Flowers, Football Helmets, Postage Stamps, Roosters, Aliens, Neon Leaves, Angry Veggies, Chrome Skulls, Patriot Skulls, Praying Hands, Flames, Molten Camo, Burning Skulls, Black Barbed Wire, Warped Checkers, Orange Shards, Green Slash, Patriot Splash, Bold Stars, Midnight Stars, Pink Digital Camo, Snow Digital Camo, Rose Camo, Cheetah, Red Plaid, Buffalo Check, Pink Argyle, Dollar Signs, Gold Monogram, White Monogram, Royal Baroque, Golden Tigers, Liquid Waves, Pixel Rain, Purple Swirl, Bubblegum Marble, Retro Arches, Paper Shapes, Soft Paint, Cartoon Eyes, Chrome Chaos, Alien Space, UFO Files, Pineapples, Bowling Night, Fried Chicken, Patriot Beer, Beer Label, Flamingos, Dolphin Club, Street Stickers, Skull Pile, Pixel Skulls, Zombie Face, Pink Danger, Trigger Words, Rifles, Bullet Rain, Cowhide, Black Cow, Wild Stripes, Pink Tiger, Night Leaves, Midnight Palms, Deer Diamonds, Tree Bark, Black Bark, Cracked Ice, Slime Digital, Blue Digital, Night Digital, Pink Gun Camo, Painted Bark, Big Stars, White Stars, Worn Flag, Island Flags, Yellow Shards, Ice Shards, Blue Shards, Toxic Splatter, Vaporwave, Gold Circuit, Copper Circuit, Retro Tiles, Static, Tire Tracks, Strawberry Waves, Cream Plaid, Dark Plaid, Blackout, Snow White, Vice Pink, Miami Teal, Blood Red, Royal Purple, Miami Sunset, Cotton Candy, Ocean Fade, Toxic Fade, Fire Fade, Carbon Fiber\n\n---\n\n## The guns\n\nAdB FRA, AdB M350, AdB PD-90, Arras Bullhead, Arras Flasher, BZI Vatra, Deever Tech DSG, Deever Tech GLR40, Duke 1922, Duke 556, Duke Mustang .357, Fairview FF-50, Fairview FF-SR, Fairview Kalinga .50, Fortune & Son Gorse 425, Fortune & Son Laird 350, Fortune & Son Moreland 850, Girardi AZ1200, Girardi ES18, Girardi ES9, Girardi Super400"
       }
     }
   ]
