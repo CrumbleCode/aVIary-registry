@@ -108,6 +108,10 @@ class Find(unittest.TestCase):
         for line in ("b: added 1.1", "b 1.1: new release needs a curator (x)", "b: HTTP 500", "b: 2 image(s)"):
             self.assertFalse(find_updates.settled([line]))
 
+    def test_left_out(self):
+        self.assertFalse(find_updates.wanted("b 1.1: new release needs a curator (x)", {"b 1.1"}))
+        self.assertTrue(find_updates.wanted("b 1.1.1: new release needs a curator (x)", {"b 1.1"}))
+
     def test_due(self):
         today = datetime.date(2027, 1, 20)
         self.assertFalse(find_updates.due("b", "2027-01-16", today))

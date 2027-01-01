@@ -1,0 +1,68 @@
+{
+  "schema": 1,
+  "id": "immersive-bodies",
+  "name": "Immersive Bodies",
+  "author": "MasterRoshiHehe",
+  "homepage": "https://github.com/MasterRoshiHehe/Immersive-Bodies",
+  "license": "GPL-3.0",
+  "kind": "mod",
+  "category": [
+    "characters"
+  ],
+  "summary": {
+    "en": "18+: CBBE body presets and nude bodies with body physics, as a VISE plugin.",
+    "nl": "18+: CBBE-lichaamspresets en naakte lichamen met bewegende lichaamsdelen, als VISE-plugin."
+  },
+  "description": {
+    "en": "A changed version of VI CBBE Body Studio that runs on VISE. Use one of the two, and not BBC Mods. Soft breasts and tops that press in need an extra step with Python, described on the mod's page. Update it together with Immersive Clothing.",
+    "nl": "Een aangepaste versie van VI CBBE Body Studio die op VISE draait. Gebruik een van de twee, en niet BBC Mods. Zachte borsten en strakke tops die indrukken vragen een extra stap met Python; die staat op de pagina van de mod. Werk de mod samen met Immersive Clothing bij."
+  },
+  "how_to_use": {
+    "en": "Adults only. Open the wardrobe and choose the Body Studio tab. The sliders and the other options are described on the mod's page.",
+    "nl": "Alleen voor volwassenen. Open de kledingkast en kies het tabblad Body Studio. De schuifjes en de andere opties staan op de pagina van de mod."
+  },
+  "images": [],
+  "claims": {
+    "files": [],
+    "hotkeys": []
+  },
+  "requires": [
+    {
+      "id": "vise",
+      "min": "1.0.0"
+    }
+  ],
+  "conflicts": [
+    "bbc-mods",
+    "vicbbe"
+  ],
+  "versions": [
+    {
+      "version": "1.5.3-r99",
+      "released": "2026-12-30",
+      "asset": {
+        "url": "https://github.com/MasterRoshiHehe/Immersive-Bodies/releases/download/v1.5.3-r99/Immersive-Bodies-1.5.3-r99.zip",
+        "sha256": "b923cc499c4c7ed1789c257989f220976e8be46e329e19e5a4e14cd3874e4170",
+        "size": 2812490
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "plugins/vi_body.asi",
+          "to": "{exe}/plugins/"
+        },
+        {
+          "from": "mods/body_studio/**",
+          "to": "{exe}/mods/body_studio/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "For Leonida 1.0.2.1 and VISE. Based on [VICBBE 1.5.3](https://github.com/Fkuloff/VICBBE) by fxceless, who does not support this version. Contains nudity.\n\nCopy the `plugins` and `mods` folders into your VISE folder. Soft breasts and tops that press in need one more step, described in the README.\n\n**Update these together with it:** [Immersive Clothing](https://github.com/MasterRoshiHehe/Immersive-Clothing) **0.3.33**. The list of clothes still needs [Open RaceMenu Port](https://github.com/MasterRoshiHehe/Open-RaceMenu-Port) **0.23.0** or newer.\n\n**New since build 98**\n- **Bikinis**, at the smallest Top Size: narrower cups centred on the nipples, and the breasts pressed further to the middle.\n"
+      }
+    }
+  ]
+}

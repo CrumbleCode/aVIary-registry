@@ -1,0 +1,62 @@
+{
+  "schema": 1,
+  "id": "focusloot",
+  "name": "FocusLoot",
+  "author": "khalil-soul",
+  "homepage": "https://github.com/khalil-soul/FocusLoot",
+  "license": "None given",
+  "kind": "mod",
+  "category": [
+    "gameplay"
+  ],
+  "summary": {
+    "en": "See cash, safes, drugs and valuables through walls while you are in Focus Mode.",
+    "nl": "Zie geld, kluizen, drugs en kostbaarheden door muren heen zolang je in Focus Mode bent."
+  },
+  "description": {
+    "en": "Marks loot within 20 meters, even when a wall hides it completely. Works with ViceHook alone; with Kerosene you can change the settings while you play. Made for VODKA. In English and Chinese.",
+    "nl": "Markeert buit binnen 20 meter, ook als een muur hem helemaal verbergt. Werkt met alleen ViceHook; met Kerosene wijzig je de instellingen tijdens het spelen. Gemaakt voor VODKA. In het Engels en Chinees."
+  },
+  "how_to_use": {
+    "en": "Turn on Focus Mode. Press End to switch the markers off and on. With Kerosene: F4, Addons, FocusLoot.",
+    "nl": "Zet Focus Mode aan. Druk op End om de markeringen uit en aan te zetten. Met Kerosene: F4, Addons, FocusLoot."
+  },
+  "images": [],
+  "claims": {
+    "files": [],
+    "hotkeys": [
+      "End"
+    ]
+  },
+  "requires": [
+    {
+      "id": "vicehook",
+      "min": "0.14.2"
+    }
+  ],
+  "conflicts": [],
+  "versions": [
+    {
+      "version": "3.1.3",
+      "released": "2026-12-24",
+      "asset": {
+        "url": "https://github.com/khalil-soul/FocusLoot/releases/download/v3.1.3/FocusLoot-v3.1.3-win64.zip",
+        "sha256": "224a6523b5768a3aade446b995e01ff699d76a81ca94517bef135f29076918d7",
+        "size": 117344
+      },
+      "builds": {
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "FocusLoot.asi",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "## FocusLoot v3.1.3\n\n### 更新内容\n- **修复之前有时无法隔墙识别物品的问题**：新增 `WallQuery`（默认 `1`），开启专注模式时每 `150 ms` 主动查询玩家周围 `20 m` 内最多 `512` 个已加载物体，补查无原生高亮提交的战利品（现金、药物、已确认保险箱/锁箱、珠宝、收藏品）。\n- **自动去重与拾取清除**：补查结果与原生高亮自动去重；每次快照刷新会自动移除已拾取或已卸载的物品。\n- **安全降级**：启动校验新增 3 处短距查询函数指纹（共 27 处）；若可选查询校验未通过，自动回退为纯原生高亮模式。\n- **开关说明**：在 `FocusLoot.ini` 中设置 `WallQuery=0` 并按 `Insert` 重载插件，即可切回纯原生高亮模式。\n- **中文默认文档**：仓库默认说明 `README.md` 已为简体中文（含 ViceHook / Kerosene 前置安装教程），英文文档位于 `README.en.md`。\n\n### Changes (English)\n- **Fixed a bug where loot sometimes couldn't be detected through walls (`WallQuery=1`)**: During Focus Mode, polls up to `512` loaded objects within `20 m` every `150 ms` to mark cash, drugs, confirmed safes/lockboxes, jewel"
+      }
+    }
+  ]
+}

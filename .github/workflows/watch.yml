@@ -158,7 +158,7 @@ jobs:
     # Keeps the hourly rhythm when GitHub drops scheduled runs. A run that is still waiting replaces
     # an older waiting one (concurrency above), so this never piles up.
     needs: watch
-    if: ${{ always() && !inputs.dry_run }}
+    if: ${{ !cancelled() && !inputs.dry_run }}
     runs-on: ubuntu-latest
     timeout-minutes: 70
     steps:

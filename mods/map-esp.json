@@ -54,7 +54,8 @@
           "from": "mods/**",
           "to": "{mods}/"
         }
-      ]
+      ],
+      "available": false
     }
   ]
 }

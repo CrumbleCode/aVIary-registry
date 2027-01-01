@@ -1,0 +1,76 @@
+{
+  "schema": 1,
+  "id": "forzavice",
+  "name": "ForzaVICE",
+  "author": "t12lve",
+  "homepage": "https://github.com/t12lve/ForzaVICE",
+  "license": "GPL-3.0-or-later",
+  "kind": "mod",
+  "category": [
+    "vehicles"
+  ],
+  "summary": {
+    "en": "Skill chains and a score multiplier like in Forza Horizon, with an app on your phone.",
+    "nl": "Stuntreeksen en een scorevermenigvuldiger zoals in Forza Horizon, met een app op je telefoon."
+  },
+  "description": {
+    "en": "Drift, near misses, jumps and stunts build up points for perks and records. aVIary switches on the overlay of VISE, which the mod needs. The separate companion program for the online leaderboard is not installed. Made for Tequila; in English and French.",
+    "nl": "Driften, rakelings passeren, sprongen en stunts leveren punten op voor voordelen en records. aVIary zet de overlay van VISE aan, want die heeft de mod nodig. Het losse programma voor het online klassement wordt niet geïnstalleerd. Gemaakt voor Tequila; in het Engels en Frans."
+  },
+  "how_to_use": {
+    "en": "Press O (controller: RB + D-pad down) to switch it on or off. Take out your phone and open Horizon for the perks, records and settings.",
+    "nl": "Druk op O (controller: RB + D-pad omlaag) om de mod aan of uit te zetten. Pak je telefoon en open Horizon voor de voordelen, records en instellingen."
+  },
+  "images": [
+    "https://raw.githubusercontent.com/t12lve/ForzaVICE/main/docs/media/01_forza_drift_chain.jpg",
+    "https://raw.githubusercontent.com/t12lve/ForzaVICE/main/docs/media/02_forza_nearmiss_speed.jpg",
+    "https://raw.githubusercontent.com/t12lve/ForzaVICE/main/docs/media/03_forza_jump_air.jpg",
+    "https://raw.githubusercontent.com/t12lve/ForzaVICE/main/docs/media/05_native_phone_perks.jpg"
+  ],
+  "claims": {
+    "files": [],
+    "hotkeys": [
+      "O"
+    ]
+  },
+  "requires": [
+    {
+      "id": "vise",
+      "min": "1.2.0"
+    }
+  ],
+  "conflicts": [],
+  "versions": [
+    {
+      "version": "2.2.0",
+      "released": "2026-12-31",
+      "asset": {
+        "url": "https://github.com/t12lve/ForzaVICE/releases/download/v2.2.0/ForzaVICE.zip",
+        "sha256": "55534eea3612a3852da36aeba49ea93361345bb7bda1edcbc9958590ffb816de",
+        "size": 771583
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "ForzaVICE/mod/forzavice/**",
+          "to": "{exe}/packages/forzavice/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "# ForzaVICE v2.2.0\n\n---\n\n## English\n\nForzaVICE v2.2.0 introduces **Police Pursuit Mode** (red & blue flashing HUD with a live `×1.5` multiplier bonus), an **optional native Rust Companion app** for the **monthly Top 100 online leaderboard**, **2-tab Drivers rankings** (*Total Score* & *Best Chain*), and two new VIP drivers (**Amnesia** and **Kushamne**, forever pinned last at `12`).\n\n### Added\n- **Police Pursuit Mode (`telemetry.luau`, `scoring.luau`, `ring_canvas.luau`, `hud.luau`)**: while wanted (`GET_PLAYER_WANTED_LEVEL` / `LAW::GET_WANTED_SCORE` polled read-only at 4 Hz), the entire in-game HUD switches from Forza Yellow to a counter-flashing **Red & Blue LED siren strobe** (fixed font "
+      },
+      "ini": [
+        {
+          "file": "{exe}/vise.ini",
+          "section": "vise",
+          "key": "enable_overlay",
+          "value": "true"
+        }
+      ]
+    }
+  ]
+}

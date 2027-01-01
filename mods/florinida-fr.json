@@ -371,6 +371,49 @@
       "changelog": {
         "en": "## Florinida FR 1.0.0\n\nFFR now covers all of Leonida, with 17 departments to work for. Use **FlorinidaFR-Setup-1.0.0.exe** to install or update on Windows x64. **Florinida-FR-1.0.0.zip** is the manual package. Both include the matching HUD and VIbrant FR. Your settings and records are kept.\n\n## Highlights\n\n- **17 departments.** City police, four county sheriffs, Highway Patrol and Park Rangers, each with its own officers, uniforms, marked cars and station.\n- **Calls anywhere on the map**, 200 m to 1.25 km from you, with street fights, suspicious people, and hit and run.\n- **Police motorcycles**, with a rider's uniform and motorcycle backup.\n- **MDC on the car's laptop.** Look up the driver a"
       }
+    },
+    {
+      "version": "1.1.0",
+      "released": "2027-01-01",
+      "asset": {
+        "url": "https://github.com/ItsMK1/florinida-fr/releases/download/v1.1.0/Florinida-FR-1.1.0.zip",
+        "sha256": "60926c3e404db1e5e402bdea1d33fd917749cd63df3abcb919055e838643b987",
+        "size": 99138191
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "Florinida FR.dll",
+          "to": "{mods}/"
+        },
+        {
+          "from": "FlorinidaHud.renderer",
+          "to": "{mods}/"
+        },
+        {
+          "from": "VIbrantFR.asi",
+          "to": "{mods}/"
+        },
+        {
+          "from": "Florinida FR.ini",
+          "to": "{mods}/"
+        },
+        {
+          "from": "Florinida FR-station.ini",
+          "to": "{mods}/"
+        },
+        {
+          "from": "Florinida FR-streets.ini",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "## Florinida FR 1.1.0\n\nMore to do on patrol, 13 new calls, an AI partner, a siren box, six languages and support for more launchers. Use **FlorinidaFR-Setup-1.1.0.exe** to install or update on Windows x64. **Florinida-FR-1.1.0.zip** is the manual package. Both include the matching HUD and VIbrant FR. Your settings and records are kept.\n\n## Highlights\n\n- **13 new calls:** officer down, man with a machine gun, pursuit, traffic stop and felony stop assists, drug deal, domestic, welfare check, person in crisis, crash with a trapped driver, road rage, street robbery and carjacking.\n- **Bad drivers on patrol:** speeding, red lights, weaving, wrong-way driving, illegal U-turns, flat tires and more,"
+      }
     }
   ]
 }

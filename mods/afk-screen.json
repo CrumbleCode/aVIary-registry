@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "id": "afk-screen",
+  "name": "AFK Screen",
+  "author": "davehornik",
+  "homepage": "https://github.com/davehornik/gtaVI-mods",
+  "license": "MIT",
+  "kind": "mod",
+  "category": [
+    "gameplay"
+  ],
+  "summary": {
+    "en": "A neon sign with your stats when you leave the controller alone for a while.",
+    "nl": "Een neonbord met je statistieken als je de controller even laat liggen."
+  },
+  "description": {
+    "en": "Shows your session, the story so far for Jason and Lucia, and milestones. It only reads statistics and does not change your save. The game is not paused, so leave your character somewhere safe.",
+    "nl": "Toont je sessie, het verhaal tot nu toe van Jason en Lucia, en mijlpalen. De mod leest alleen statistieken en verandert je save niet. Het spel staat niet op pauze, dus zet je personage op een veilige plek."
+  },
+  "how_to_use": {
+    "en": "Wait 45 seconds without touching anything. The settings are in the VISE menu, under Extensions & Custom Menus, AFK Screen.",
+    "nl": "Wacht 45 seconden zonder iets aan te raken. De instellingen staan in het VISE-menu, bij Extensions & Custom Menus, AFK Screen."
+  },
+  "images": [
+    "https://raw.githubusercontent.com/davehornik/gtaVI-mods/main/afk-screen/images/cover.jpg",
+    "https://raw.githubusercontent.com/davehornik/gtaVI-mods/main/afk-screen/images/1-this-session.jpg",
+    "https://raw.githubusercontent.com/davehornik/gtaVI-mods/main/afk-screen/images/2-jason-and-lucia.jpg",
+    "https://raw.githubusercontent.com/davehornik/gtaVI-mods/main/afk-screen/images/3-as-jason.jpg",
+    "https://raw.githubusercontent.com/davehornik/gtaVI-mods/main/afk-screen/images/4-milestone.jpg"
+  ],
+  "claims": {
+    "files": [],
+    "hotkeys": []
+  },
+  "requires": [
+    {
+      "id": "vise",
+      "min": "1.2.0"
+    }
+  ],
+  "conflicts": [],
+  "versions": [
+    {
+      "version": "1.0.2",
+      "released": "2026-12-31",
+      "asset": {
+        "url": "https://github.com/davehornik/gtaVI-mods/releases/download/afk-screen-v1.0.2/AFK-Screen-1.0.2.zip",
+        "sha256": "a63060d7dad1dbd7b948993909b86efad45229abdf2c0e8e1bd8bc8a38ba7307",
+        "size": 242655
+      },
+      "builds": {
+        "larp-more-better": "untested",
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "plugins/AFKScreenMenu.asi",
+          "to": "{exe}/plugins/"
+        },
+        {
+          "from": "scripts/**",
+          "to": "{exe}/scripts/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "A neon idle screen for GTA VI: your session, the whole story of Jason & Lucia, and your milestones.\n\nSame as 1.0.1, with the right version number inside. The mod has moved to this repository.\n\nYou need GTA VI 1.0.2.1 on larp-more-better, and VISE 1.2 or newer.\n\nInstall: close the game, copy the folders scripts and plugins from the zip into LarpMoreBetter/bin, start the game."
+      }
+    }
+  ]
+}

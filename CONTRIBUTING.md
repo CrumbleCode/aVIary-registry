@@ -88,6 +88,8 @@ same places, it has no new files that no rule places, it passes every check and 
 finds nothing. No curator looks at such a version first. Keep the names in your zip the same from
 release to release, and your updates will not have to wait.
 
+Releases that a curator looked at and left out are in `left-out.txt`.
+
 A curator looks first when the files changed, when a mod has programs, its own installer or extra
 parts, when its repository moved or was made again, and for the mods in `manual-review.txt`.
 

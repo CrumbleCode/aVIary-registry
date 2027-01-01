@@ -57,7 +57,8 @@
       ],
       "keep_on_update": [
         "{mods}/Kerosene/addons/io.github.atatotata.lootesp/loot.txt"
-      ]
+      ],
+      "available": false
     }
   ]
 }

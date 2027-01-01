@@ -1,0 +1,65 @@
+{
+  "schema": 1,
+  "id": "immersive-clothing",
+  "name": "Immersive Clothing",
+  "author": "MasterRoshiHehe",
+  "homepage": "https://github.com/MasterRoshiHehe/Immersive-Clothing",
+  "license": "GPL-3.0",
+  "kind": "mod",
+  "category": [
+    "characters"
+  ],
+  "summary": {
+    "en": "Keeps Lucia's clothes out of her body and out of each other, with moving cloth on some pieces.",
+    "nl": "Houdt de kleren van Lucia uit haar lichaam en uit elkaar, met bewegende stof op sommige kledingstukken."
+  },
+  "description": {
+    "en": "Works on whatever she wears, without changed clothes files. It needs Immersive Bodies, which is 18+. Update both together.",
+    "nl": "Werkt op alles wat ze draagt, zonder aangepaste kledingbestanden. De mod heeft Immersive Bodies nodig, en die is 18+. Werk beide samen bij."
+  },
+  "how_to_use": {
+    "en": "It works by itself. The setting Top Size is in Immersive Bodies.",
+    "nl": "Werkt vanzelf. De instelling Top Size staat in Immersive Bodies."
+  },
+  "images": [],
+  "claims": {
+    "files": [],
+    "hotkeys": []
+  },
+  "requires": [
+    {
+      "id": "vise",
+      "min": "1.0.0"
+    },
+    {
+      "id": "immersive-bodies",
+      "min": "1.5.3-r99"
+    }
+  ],
+  "conflicts": [],
+  "versions": [
+    {
+      "version": "0.3.33",
+      "released": "2026-12-30",
+      "asset": {
+        "url": "https://github.com/MasterRoshiHehe/Immersive-Clothing/releases/download/v0.3.33/Immersive-Clothing-0.3.33.zip",
+        "sha256": "2ee15ee6e35e4d45a964fd9409cd58e4f97b31e53533eba5113ac558f164c1ab",
+        "size": 1508267
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "plugins/ogc-cloth.asi",
+          "to": "{exe}/plugins/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "For Leonida 1.0.2.1 and VISE. **Needs [Immersive Bodies](https://github.com/MasterRoshiHehe/Immersive-Bodies) 1.5.3-r99**: update both together. Copy the `plugins` folder into your VISE folder.\n\n**New since 0.3.28**\n- **Cloth also works on Lucia while you play Jason.** Before, it only worked on the person you play, so beside Jason her bra and other clothes kept the game's shape. She has to be in view.\n- **Bikinis**, at the smallest Top Size: narrower cups centred on the nipples, and the breasts pressed further to the middle.\n- **Bath towel**: it now hangs as one sheet from the breasts and swings when she moves.\n- A skirt slid down by the test key (number pad 3) moves with her legs.\n\nNot trie"
+      }
+    }
+  ]
+}
