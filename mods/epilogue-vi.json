@@ -165,6 +165,10 @@
         {
           "from": "EpilogueVI-0.5.5/scripts/epilogue_vi_tomas.luau",
           "to": "{exe}/scripts/"
+        },
+        {
+          "from": "EpilogueVI-0.5.5/optional/epilogue_vi_home.asi",
+          "to": "{exe}/plugins/"
         }
       ],
       "keep_on_update": [],
