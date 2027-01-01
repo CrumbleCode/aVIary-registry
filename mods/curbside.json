@@ -175,6 +175,34 @@
       "changelog": {
         "en": "The first public release of Curbside: buy and sell cars in GTA 6 story mode, on your phone or at 11 dealerships around Leonida.\n\n**Back up your story saves first.** Curbside spends your game money and sells cars for good.\n\n### What's in it\n- A phone app with 158 new cars and used cars that change every game day\n- 11 dealerships where you can buy the car in front of you\n- Free delivery the next morning, or rush delivery for $250\n- Selling to the dealer, or to private buyers you meet in the city\n- Settings: your own keys, how fast buyers come, how often robberies happen, map icons on or off\n- Car history, GPS trackers, and buyers you may not want to trust\n\n### Install\nClose the game, unpack `C"
       }
+    },
+    {
+      "version": "1.4",
+      "released": "2027-01-01",
+      "asset": {
+        "url": "https://github.com/HoodRaticus/Curbside/releases/download/v1.4/Curbside-1.4.zip",
+        "sha256": "44741135a10de4a542aff5ee4692637448da82c3e382630e0c5599e9761fdd91",
+        "size": 460727
+      },
+      "builds": {
+        "larp-more-better": "untested",
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "plugins/**",
+          "to": "{exe}/plugins/"
+        },
+        {
+          "from": "scripts/**",
+          "to": "{exe}/scripts/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "**Back up your story saves first.** Curbside spends your game money and sells cars for good.\n\n### New: trade-ins\nTrade your ride for another one and only pay the difference.\n\n- **On the phone.** Park your old one close by, open the page of a new or used car or motorcycle, and pick **Trade in your ride**. It comes as a rush delivery, for $250.\n- **At a dealership.** Hold **Y** next to a car that is for sale and pick **Trade it in**. No extra fee.\n- **Trade down, too.** If yours is worth more, the rest goes into your bank account.\n- You get a bit more than Sell With A Click pays. Crashes lower it, and dealers don't take stolen vehicles.\n\nYou see what you get and what you pay before you say yes"
+      }
     }
   ]
 }

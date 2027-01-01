@@ -315,6 +315,29 @@
       "changelog": {
         "en": "Three camera views (F10 bonnet, F8 seat, F5 interior) that also work on bikes, boats, planes and helicopters, and a menu in groups."
       }
+    },
+    {
+      "version": "0.8.0",
+      "released": "2027-01-01",
+      "asset": {
+        "url": "https://github.com/atef1995/gta6-driving-overhaul/releases/download/v0.8.0/DrivingOverhaul-v0.8.0.zip",
+        "sha256": "f35d6d2ce28688aaa895a654790e4a9c8471a4867eca79b97feff5d87f7a3597",
+        "size": 4013367
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "DrivingOverhaul.asi",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "## What's new\r\n\r\n**Three more cameras.** The bonnet view had the car's lid bones to hang from; the rest of the cabin did not exist as a view at all. Now every one of them does, each with its own key and its own saved placement for every car you use it in.\r\n\r\n- **Seat view (F8)** puts the eye in the driver's seat. The game is switched into its own first-person mode, which is what draws the dashboard and puts your hands on the wheel, and the head bone is shrunk so braking cannot lean his face into the lens. The view stops at the seat's back, because the player's chest is there.\r\n- **Interior view (F5)** is the same cabin, placed wherever you want it: a camera on the console, the mirror, the mi"
+      }
     }
   ]
 }

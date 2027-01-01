@@ -303,6 +303,33 @@
       "changelog": {
         "en": "**The panel now works with Vodka Continued's Native renderer**, which is the default there since 1.1.4. You no longer have to switch to Legacy for AuxVI. With automatic updates on, this version comes by itself.\n\n**Fixed on Vodka Continued, Native renderer**\n\n- **The panel flickered or looked open twice.** It could keep showing an old page after you had moved on.\n- **Moving in the panel also moved the radio.** AuxVI looked for the controller and keyboard in the wrong file there.\n\nThanks to HailDean, who found out that it was the Native renderer.\n\n**Tried and not tried**\n\n- Vodka Continued 1.1.5 with the Native renderer and VISE 1.2.2 was tried in the game, with a scripted controller and YouTu"
       }
+    },
+    {
+      "version": "0.11.0",
+      "released": "2027-01-01",
+      "asset": {
+        "url": "https://github.com/MenfaMAN/auxvi/releases/download/v0.11.0/auxvi-0.11.0.zip",
+        "sha256": "c53cb462d4d6302762be3ccbe64c8b913980e1f027c5b1f71cf572b633ab462d",
+        "size": 2917703
+      },
+      "builds": {
+        "clancy": "untested",
+        "larp-more-better": "untested",
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "plugins/**",
+          "to": "{exe}/plugins/"
+        }
+      ],
+      "keep_on_update": [
+        "{exe}/plugins/spotify_radio.ini"
+      ],
+      "changelog": {
+        "en": "**SoundCloud and Apple Music on the car radio, and your car keeps the station when you get out.** With automatic updates on, this version comes by itself.\n\n**New**\n\n- **SoundCloud.** Choose it under *Music from* and play something in the SoundCloud app on your PC. It plays in the car, with the cover, pause and next in the panel.\n- **Apple Music.** The same way, with the Apple Music app. Still being tested: see below.\n- **The car keeps your station.** Get out with the engine running and the music plays on, quieter as you walk away. Switch the engine off and it stops, as with the game's own stations. Get back in and it is still on your station.\n- **What it uses.** A page beside *Is it working?"
+      }
     }
   ]
 }
