@@ -1,0 +1,52 @@
+name: Pull a version
+# The emergency brake: takes a version of a mod out of the list at once, and lets the mod's next
+# versions wait for a curator. Players who already have it keep it.
+on:
+  workflow_dispatch:
+    inputs:
+      mod:
+        description: Id of the mod (the file name in mods/, without .json)
+        required: true
+      version:
+        description: The version to take out, or "all"
+        required: true
+      reason:
+        description: Why (goes in manual-review.txt, which is public)
+        required: true
+
+permissions:
+  contents: write
+  actions: write
+
+env:
+  TOOLS_REV: 298476fe3861f8a41b2625f4d7ed27fc829e3ef4
+
+jobs:
+  pull:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: ./.github/actions/setup-tools
+      - name: Take it out and publish
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          MOD: ${{ inputs.mod }}
+          VERSION: ${{ inputs.version }}
+          REASON: ${{ inputs.reason }}
+        run: |
+          git config user.name "aviary-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          # Again when someone else pushed in between.
+          for try in 1 2 3; do
+            git fetch -q origin main && git reset -q --hard origin/main
+            python3 scripts/pull_version.py "$MOD" "$VERSION" "$REASON"
+            registry-tools validate .
+            git add mods manual-review.txt
+            git diff --cached --stat
+            git diff --cached --quiet || git commit -q -m "Pull $MOD $VERSION"
+            if git push -q origin HEAD:main; then ok=yes; break; fi
+          done
+          [ "${ok:-}" = yes ]
+          gh workflow run publish.yml --repo "${{ github.repository }}" --ref main -f stats=false
