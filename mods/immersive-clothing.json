@@ -152,6 +152,29 @@
       "changelog": {
         "en": "For Leonida 1.0.2.1 and VISE. **Needs [Immersive Bodies](https://github.com/MasterRoshiHehe/Immersive-Bodies) 1.5.3-r78**: update both together. Copy the `plugins` folder into your VISE folder.\n\n**New since 0.3.9**\n- 0.3.12: no more black spikes on her clothes when the camera cuts to another view.\n- 0.3.11: any top in a small size moves in with her body and follows the pressed skin.\n- 0.3.11: no more creases at the outer side of open jackets, and a fix for clothes that twitch or start over.\n- 0.3.10: much less skin through tops while she moves. Open jackets lie as wide open as the game made them.\n\n**0.3.11 and 0.3.12 are tested outside the game only so far.** Known gaps are in the README.\n\n-"
       }
+    },
+    {
+      "version": "0.3.78",
+      "released": "2027-01-01",
+      "asset": {
+        "url": "https://github.com/MasterRoshiHehe/Immersive-Clothing/releases/download/v0.3.78/Immersive-Clothing-0.3.78.zip",
+        "sha256": "20a62063972682381670b92bcbea2e60db9815e684e9b26f225c17939300d545",
+        "size": 1646600
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "plugins/ogc-cloth.asi",
+          "to": "{exe}/plugins/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "For Leonida 1.0.2.1 and VISE. **Needs [Immersive Bodies](https://github.com/MasterRoshiHehe/Immersive-Bodies) 1.5.3-r100**: update both together. Copy the `plugins` folder into your VISE folder.\n\n**New: bug report button for testers** (optional, `clip-report-tester-0.4.0.zip` below). Press Scroll Lock and send one file. See the README.\n\n**New since 0.3.33**\n- **Skirt physics** for all of Lucia's skirt models. Arms and hands no longer push skirts, so a hand can pass into one.\n- **Small tops** can be set per top (with Immersive Bodies). Short shirts go up in front and sit close at the hem.\n- **String bikinis** and the **bath towel** are reworked. The towel costs much less time per frame.\n- The"
+      }
     }
   ]
 }

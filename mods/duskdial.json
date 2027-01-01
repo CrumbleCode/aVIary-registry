@@ -118,6 +118,35 @@
       "changelog": {
         "en": "### Added\n- First public release: round dial speedometer (km/h or mph), in-game settings panel (keyboard and gamepad), DuskDial branding.\n- Easy installer `DuskDial-Setup-vX.Y.Z.exe` (double-click, PT/EN, no admin): finds the game and its mods folder by itself (running processes, Windows registry and shortcuts, launcher data, bounded drive scan), backs up the previous version, keeps `DuskDial.ini`, verifies the file hash before replacing it, rolls back on failure, and uninstalls. Published next to the plugin zip; the in-game updater still uses only `DuskDial-vX.Y.Z.zip`.\n- In-game update check via GitHub Releases; every update is verified against a signed SHA-256 manifest (ed25519) before in"
       }
+    },
+    {
+      "version": "0.3.0",
+      "released": "2027-01-01",
+      "asset": {
+        "url": "https://github.com/edinhograno/DuskDial/releases/download/v0.3.0/DuskDial-v0.3.0.zip",
+        "sha256": "f6f15e424431041bbca54cb39ee4f6df1b2c36aec947c5eeb5294e2dcb943f4d",
+        "size": 272389
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "DuskDial.asi",
+          "to": "{mods}/"
+        },
+        {
+          "from": "DuskDial.ini",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [
+        "{mods}/DuskDial.ini"
+      ],
+      "changelog": {
+        "en": "### Added\n- **Show speedometer** switch, first row of the General tab: turns the dial off in the game without removing the plugin. The panel still opens (Page Up) with the preview, so it can be turned back on. Saved as `enabled=` in `DuskDial.ini`; on by default.\n\r\n\n---\nDownload **DuskDial-Setup-v0.3.0.exe** to install (double-click). DuskDial-v*.zip is the plugin package used by the in-game updater and for manual install.\nSHA-256 of DuskDial.asi: `9a4661dd78476545fe975ca4ad0b71e3085f7ae56ecee41c82e1fb68f5d91933`\nSHA-256 of the installer: `3b53cc845d921bdda729989f33338b615f047d75bcc00f3c3d7499e067870e97`\nBuilt on win22 / 20261213.394.1; cmake version 3.31.6; set(CMAKE_CXX_COMPILER_VERSION \"1"
+      }
     }
   ]
 }

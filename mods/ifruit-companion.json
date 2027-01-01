@@ -290,6 +290,28 @@
       "changelog": {
         "en": "Install Android build 103 alongside the updated plugin. Open the interactive GPS map from standby, save places, follow routes through vehicle changes and use the updated Camera Pro and Gallery controls. The lock screen waits for the wallpaper before revealing iFruit. The manager installs only the plugin. Optional touch helpers use the separate installer. Let the HUD settle before opening the phone on Proton. Native Windows remains unverified."
       }
+    },
+    {
+      "version": "1.1.1",
+      "released": "2027-01-01",
+      "asset": {
+        "url": "https://github.com/iggut/gta6-ifruit-companion/releases/download/v1.1.1/ifruit-companion-vodka-vise.zip",
+        "sha256": "81375ab0510cae544380bd2395ad4eebe46dbb302e8aecbf3bc0fff123076c6a",
+        "size": 7024629
+      },
+      "builds": {
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "plugins/ifruit-companion.asi",
+          "to": "{exe}/plugins/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "## Suspect Native support\n\nThe Windows VISE plugin now supports Suspect Native 3.3.1 experimentally on Proton with VISE 1.2.6 and SDL3. The checked installer recognizes the Suspect launcher’s Native engine folder. In story mode, remote wake uses the game’s dedicated phone action when gameplay allows it.\n\nOn a disposable modded profile, a loopback browser paired once by QR, woke the phone on foot, received live portrait video, used positional touch, and stowed the phone again. Android over Wi-Fi, Camera Pro, Gallery, driving, and native Windows still need Suspect-specific testing.\n\n- **Suspect Native or Vodka** — Download `ifruit-companion-vodka-vise.zip` and follow the [VISE setup guide](htt"
+      }
     }
   ]
 }
