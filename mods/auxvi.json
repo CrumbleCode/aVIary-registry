@@ -330,6 +330,33 @@
       "changelog": {
         "en": "**SoundCloud and Apple Music on the car radio, and your car keeps the station when you get out.** With automatic updates on, this version comes by itself.\n\n**New**\n\n- **SoundCloud.** Choose it under *Music from* and play something in the SoundCloud app on your PC. It plays in the car, with the cover, pause and next in the panel.\n- **Apple Music.** The same way, with the Apple Music app. Still being tested: see below.\n- **The car keeps your station.** Get out with the engine running and the music plays on, quieter as you walk away. Switch the engine off and it stops, as with the game's own stations. Get back in and it is still on your station.\n- **What it uses.** A page beside *Is it working?"
       }
+    },
+    {
+      "version": "0.11.1",
+      "released": "2027-01-01",
+      "asset": {
+        "url": "https://github.com/MenfaMAN/auxvi/releases/download/v0.11.1/auxvi-0.11.1.zip",
+        "sha256": "7a61860533609e0fd001cc6ef4253c6efcba9f88e5692c4439d14ffbf6072796",
+        "size": 2918541
+      },
+      "builds": {
+        "clancy": "untested",
+        "larp-more-better": "untested",
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "plugins/**",
+          "to": "{exe}/plugins/"
+        }
+      ],
+      "keep_on_update": [
+        "{exe}/plugins/spotify_radio.ini"
+      ],
+      "changelog": {
+        "en": "**Two fixes for larp-more-better: the Spotify tile is back beside Kerosene, and the Steam Controller moves only the panel.** With automatic updates on, this version comes by itself, unless the tile is missing for you: then AuxVI does not start and cannot update itself, so please download it once.\n\n**Fixed**\n\n- **The tile was missing with Kerosene installed.** With Kerosene in the `mods` folder, VISE gets ready a moment later than usual. AuxVI looked for it once, found nothing and never started. Now it keeps looking.\n- **Steam Controller on larp-more-better.** In the panel, the right stick also moved the game's radio menu. Now it moves only the panel.\n\n**Tried and not tried**\n\n- Both tried in"
+      }
     }
   ]
 }

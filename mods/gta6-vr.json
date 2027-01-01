@@ -311,6 +311,26 @@
       "changelog": {
         "en": "**Alpha version of a VR mod for GTA VI on the larp emulator (or its fork VODKA), for Meta Quest 3 with Virtual Desktop.**\nMod 0.9.210 · host 0.5.117 · HUD 0.2.4 · launcher 0.3.2 · game build 1.0.2.1 only.\n\n### Install\n\n**VODKA or vodka-continued, the easy way:** unzip the whole folder anywhere, connect the headset, open `GTA6-VR.exe`, choose the 3D and press Play. Delete any older `vivr` files from VODKA's own `mods` folder first. The program is not signed, so Windows may warn you the first time.\n\n**By hand** (larp, or VODKA without the launcher):\n\n1. Download `gta6-vr-v0.9.210.zip` below.\n2. Copy everything in its `mods` folder into `<larp folder>\\bin\\mods\\` (create it if needed). With VODK"
       }
+    },
+    {
+      "version": "0.9.255",
+      "released": "2027-01-01",
+      "asset": {
+        "url": "https://github.com/vilaherba-design/gta6-vr/releases/download/v0.9.255/gta6-vr-v0.9.255.zip",
+        "sha256": "d6976b504c4df00b3ff17c05939bb95a45e797c5c150f0671f5f0e237c9ec1ec",
+        "size": 8509586
+      },
+      "builds": {},
+      "install": [
+        {
+          "from": "gta6-vr-v0.9.255/mods/**",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "**Alpha version of a VR mod for GTA VI on the larp emulator (or its fork VODKA), for Meta Quest 3 with Virtual Desktop.**\nMod 0.9.255 · host 0.5.162 · HUD 0.2.4 · launcher 0.3.9 · game build 1.0.2.1 only.\n\n### Install\n\n**VODKA or vodka-continued, the easy way:** unzip the whole folder anywhere, connect the headset, open `GTA6-VR.exe`, choose the 3D and press Play. Delete any older `vivr` files from VODKA's own `mods` folder first. The program is not signed, so Windows may warn you the first time.\n\n**By hand** (larp, or VODKA without the launcher):\n\n1. Download `gta6-vr-v0.9.255.zip` below.\n2. Copy everything in its `mods` folder into `<larp folder>\\bin\\mods\\` (create it if needed). With VODK"
+      }
     }
   ]
 }
