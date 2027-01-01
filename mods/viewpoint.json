@@ -1,0 +1,48 @@
+{
+  "schema": 1,
+  "id": "viewpoint",
+  "name": "VIewpoint",
+  "author": "zWorksVI",
+  "homepage": "https://github.com/zWorksVI/VIewpoint",
+  "license": "GPL-3.0",
+  "kind": "mod",
+  "category": [],
+  "summary": {
+    "en": "First-person camera mod for GTA VI, on foot and behind the wheel, with per-weapon camera settings.",
+    "nl": "TODO: één eenvoudige zin over wat de mod doet."
+  },
+  "description": {},
+  "how_to_use": {
+    "en": "TODO: e.g. In the game, press F4.",
+    "nl": "TODO: bv. Druk in het spel op F4."
+  },
+  "images": [],
+  "claims": {
+    "files": [],
+    "hotkeys": []
+  },
+  "requires": [],
+  "conflicts": [],
+  "versions": [
+    {
+      "version": "1.1.5",
+      "released": "2026-12-31",
+      "asset": {
+        "url": "https://github.com/zWorksVI/VIewpoint/releases/download/v1.1.5/VIewpoint_v.1.1.5.zip",
+        "sha256": "66775d2111fe5a31273be6198fb42a738af95041138f146a2452be9ff9cb1a2d",
+        "size": 555614
+      },
+      "builds": {},
+      "install": [
+        {
+          "from": "Viewpoint.asi",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "New Features\r\n- Per-Vehicle Camera Settings – Customize and save camera settings individually for each vehicle model.\r\n- Automatic Update Checker – Receive an in-game notification whenever a new stable version is available.\r\n- Adaptive Near Clipping – Dynamically adjusts clipping distance to improve weapon and arm visibility.\r\n- XeSS Frame Generation Compatibility – Added experimental compatibility settings.\r\nImprovements\r\n- Smoother camera movement and aiming transitions.\r\n- Improved camera stability while walking and running.\r\n- Improved crosshair stability while aiming.\r\n- Improved drive-by camera positioning and transitions.\r\n- Improved head, hair and facial visibility handling.\r\nBug Fixes\r\n- Reduced weapon and arm clipping.\r\n- Addressed pistol animation issues when leaving ADS.\r\n- Fixed visible eyeballs after reloading.\r\n- Reduced eyebrow and eyelash clipping.\r\n- Fixed vehicle driving and shooting input conflicts.\r\n- Fixed camera shaking when shooting from vehicles.\r\n- Reduced arm clipping when aiming through the driver's window.\r\nDefault Keybind Changes\r\n- DELETE – Toggle First-Person View\r\n- END – Open Settings Menu\r\nThese changes prevent shortcut conflicts with Tequila and VODKA Continued.\r\nInstallation\r\nReplace your existing Viewpoint.asi and Viewpoint.png files.\r\n\r\nYour existing Viewpoint.ini and saved settings remain compatible.\r\nKnown Issues\r\n- Minor clipping may still occur with certain weapons and camera configurations.\r\n- XeSS Frame Generation compatibility remains experimental."
+      }
+    }
+  ]
+}
