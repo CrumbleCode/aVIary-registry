@@ -123,6 +123,35 @@
       "changelog": {
         "en": "**Use v1.0.1 instead:** this build can crash the game after opening and closing the editor a few times, and its mouse look turns in circles under larp.\n\nFirst release.\n\n**Install:** copy `IMZMapEditor.asi` and the `IMZMapEditor` folder from the zip into your `mods` folder.\n**Needs:** GTA VI 1.0.2.1 on PC through a port that loads `.asi` plugins (tested on LarpCity), and ViceHook.\n\nF1 opens the editor on keyboard, LB + R3 on a controller. See the README for all keys."
       }
+    },
+    {
+      "version": "1.1.0",
+      "released": "2027-01-01",
+      "asset": {
+        "url": "https://github.com/TheImZguy/IMZMapEditor/releases/download/v1.1.0/IMZMapEditor-v1.1.0.zip",
+        "sha256": "34c485fd51c48b2da83613ed1d615ddaf3cdb6d5f5b8daa8439ac43d9b34339e",
+        "size": 817534
+      },
+      "builds": {
+        "darner": "untested",
+        "larpcity": "untested",
+        "victory": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "IMZMapEditor.asi",
+          "to": "{mods}/"
+        },
+        {
+          "from": "IMZMapEditor/**",
+          "to": "{mods}/IMZMapEditor/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "**New in v1.1.0**\n\n- **Scripts on props:** make a prop, or a whole structure, spin, lift, swing, open like a door, launch you, explode, light up or float. 11 ready scripts with settings in the menu (Selection > Script), or write your own in Lua (`Scripts\\HOW-TO.txt`). Scripts can't reach files or the internet.\n- **People:** give a ped something to do (dance, sit, smoke, guard, walk around), a side (friend, enemy, red or blue team) and a weapon. Sides fight when you leave the editor.\n- **Add To This Map:** load a second map into the one you're editing.\n- **Build on water**, and **stick pieces together** with T (or the magnet while placing).\n- **Current Map lists:** everything you placed, by p"
+      }
     }
   ]
 }

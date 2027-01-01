@@ -113,6 +113,33 @@
       "changelog": {
         "en": "A hotfix for 1.1.0-rc.1, for game build 1.0.2.1.\r\n\r\n- Crash reports are offered only when the unwinder finds Formula GTA or one of its hook gateways on the crashing stack.\r\n  Crashes in the game, a graphics driver or another mod no longer produce a formula-gta-crash zip or a filled-in GitHub\r\n  form. The log is still written during the crashed process, then discarded at the next start. A crash that corrupted the\r\n  game earlier and surfaced later without the mod on the stack cannot be identified this way.\r\n"
       }
+    },
+    {
+      "version": "1.1.1-rc.1",
+      "released": "2027-01-01",
+      "asset": {
+        "url": "https://github.com/pancakeofwallst/formulagta/releases/download/v1.1.1-rc.1/FormulaGTA-1.1.1-rc.1.zip",
+        "sha256": "98e4120f990f3cb0ca6c6835bc7b35db843c00285002acdabe4f22b93d13b72a",
+        "size": 1654661
+      },
+      "builds": {
+        "larp-more-better": "untested",
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "mods/**",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [
+        "{mods}/race_ai/live_controls.json",
+        "{mods}/race_ai/car_grip.json"
+      ],
+      "changelog": {
+        "en": "A menu responsiveness update for 1.1.0, for game build 1.0.2.1. It was tested with\r\n[cnf-loader](https://github.com/scarlettdoppler/cnf-loader), Scarlett Doppler's mod loader for CNF 2.0, and is confirmed\r\nworking in the full game under that loader.\r\n\r\n- F12 now opens and closes the settings window reliably in CNF 2.0. While the window was hidden, F12 was still reaching the\r\n  launcher and game, which could react to the key and make the menu feel unresponsive before input recovered. The mod now\r\n  claims F12 from startup, keeps repeats and release paired with that press, and retries the foreground handoff briefly\r\n  when CNF is still returning focus from its own overlay. Arrow-key navigation"
+      }
     }
   ]
 }

@@ -85,6 +85,34 @@
         }
       ],
       "keep_on_update": []
+    },
+    {
+      "version": "0.9.9",
+      "released": "2027-01-01",
+      "asset": {
+        "url": "https://github.com/CodeChrisB/BrowserMod/releases/download/v0.9.9/RealWebBrowser-0.9.9.zip",
+        "sha256": "533ff3443a8d227308915b3c48d34353564c70d602cfbbb6d9fe13a25b23ef12",
+        "size": 9976146
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "plugins/**",
+          "to": "{exe}/plugins/"
+        },
+        {
+          "from": "scripts/**",
+          "to": "{exe}/scripts/",
+          "web": true
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "**Browse the real internet on your in-game phone.** Search, watch videos, chat and scroll through reels while you walk or drive in Leonida.\n\n## New in 0.9.9\n\n- **Typing no longer moves your character:** the game ignores your keys while you type. Esc / Start still pause\n- **Y in a car:** a tap gets you out, holding Y only puts the phone away\n- **Keyboard plays the page:** new switch in Menu > Controls for browser games (off by default)\n- **Other runners:** looks for your photos in the folders of LMB, Darner and others (not tested there yet)\n- Works with VISE 1.2\n\n**Update:** close the game, then copy \"scripts\" and \"plugins\" from the zip over the old ones.\n\n## Features\n\n- Opens real websites, "
+      }
     }
   ]
 }
