@@ -1,0 +1,57 @@
+{
+  "schema": 1,
+  "id": "cnf-loader",
+  "name": "cnf-loader",
+  "author": "scarlettdoppler",
+  "homepage": "https://github.com/scarlettdoppler/cnf-loader",
+  "license": "GPL-3.0",
+  "kind": "framework",
+  "category": [
+    "tools"
+  ],
+  "summary": {
+    "en": "Makes cnf load mods. Only for cnf: other builds load mods by themselves.",
+    "nl": "Zorgt dat cnf mods laadt. Alleen voor cnf: andere builds laden mods uit zichzelf."
+  },
+  "description": {
+    "en": "cnf has no mod loader of its own. This one loads the files in its mods folder and helps mods made for larp, VODKA, ViceHook and VISE to find their way in cnf. aVIary adds it with your first mod on cnf.",
+    "nl": "cnf heeft zelf geen mod-loader. Deze laadt de bestanden uit de mods-map en helpt mods die voor larp, VODKA, ViceHook en VISE gemaakt zijn hun weg te vinden in cnf. aVIary zet hem erbij met je eerste mod op cnf."
+  },
+  "how_to_use": {
+    "en": "Nothing to do: start cnf as usual. The file mods.log beside cnf.exe shows which mods were loaded.",
+    "nl": "Je hoeft niets te doen: start cnf zoals altijd. In het bestand mods.log naast cnf.exe zie je welke mods geladen zijn."
+  },
+  "images": [],
+  "claims": {
+    "files": [
+      "{exe}/avrt.dll"
+    ],
+    "hotkeys": []
+  },
+  "requires": [],
+  "conflicts": [],
+  "versions": [
+    {
+      "version": "0.3.6",
+      "released": "2027-01-01",
+      "asset": {
+        "url": "https://github.com/scarlettdoppler/cnf-loader/releases/download/v0.3.6/avrt.dll",
+        "sha256": "b59ef6e5ad4816c9036a1188945492a0145035f356f0e540a64e16d2a0c13bc6",
+        "size": 358912
+      },
+      "builds": {
+        "cnf": "untested"
+      },
+      "install": [
+        {
+          "from": "avrt.dll",
+          "to": "{exe}/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "Mods that add textures no longer end the game, and the mod manager adds more kinds of downloads and makes reports.\n\n### Works now\n\n- **[Leonida Outfitters](https://github.com/SirReborn/leonida-outfitters) 2.4.1**, with VISE. It has its own installer. The [readme](https://github.com/scarlettdoppler/cnf-loader#mods-with-their-own-installer) says what to choose in it.\n- **[Parq](https://github.com/bagelshootingvertigo/vise-parq) 0.4.4-alpha**, with VISE. Drop its `.zip` on the mod manager.\n- **[ViceGarageBoats](https://github.com/vicegarage/ViceGarageBoats) 0.5.0**, with VISE, starts together with ViceGarage and ViceGaragePics. Before, cnf ended with exit code 3. Buying garages and boats is not tested yet.\n- Reported by players: [Welcome to Miami](https://github.com/robin00795/gta6-welcome-to-miami), [Homestead](https://git.gtahub.st/seven/homestead) and [VarIable Weather Everywhere](https://github.com/Adstar123/VarIable-Weather-Everywhere).\n\nThe [readme](https://github.com/scarlettdoppler/cnf-loader#mods) has the full list.\n\n### Loader\n\n- **Exit code 3 with VISE mods that add textures:** VISE gives the game a mod's texture from memory, where cnf only takes files and ended the game. The loader now takes these requests.\n- ViceGarageBoats no longer switches itself off because cnf has changed functions it checks.\n\n### Mod manager\n\n- **Report:** puts the logs of cnf, the loader, VISE and the mods and a list of the installed mods into one `.zip` file and copies it, ready to paste into a chat. The Windows user name is taken out of the logs. Crash dumps are not included.\n- If cnf stopped by itself, the reason is shown.\n- **Downloads with several folders** (`mods`, `plugins`, `scripts`, `packages`) are added whole. Before, only one of the folders was.\n- **VISE packages** (`bin\\packages`) are in the list and can be switched off and removed.\n- **VISE's own `ViceHook.dll`** is installed as well. Mods made for ViceHook need it to load through VISE, and some installers look for it. If VISE was installed with 0.3.5, press Repair next to VISE.\n- Mods whose installer makes files from the game are no longer added in part. The manager says to start the installer."
+      }
+    }
+  ]
+}
