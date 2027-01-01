@@ -1,0 +1,9 @@
+# Releases that a curator looked at and left out on purpose: "<mod id> <version>". The hourly Watch
+# run does not report them again. A newer release of the same mod is reported as usual.
+
+# Experimental, and moves the player's saves to a new plugin.
+perpetuity 0.7.2-alpha
+# A separate edition for ViceHook; the listed one is for VISE.
+vault-breach 2.5.0-vicehook
+# More than 20,000 files, which aVIary does not unpack.
+vice-living 1.29

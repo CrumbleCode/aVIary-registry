@@ -156,6 +156,11 @@ def settled(lines):
     return all(re.search(r": (skipped \(|no screenshots$)", line) for line in lines)
 
 
+def wanted(line, left_out):
+    """Not about a release that a curator left out on purpose (left-out.txt)."""
+    return not any(line.startswith(f"{x}: ") for x in left_out)
+
+
 def remade(facts, created):
     """Another repository under the same name: someone may have taken the name over."""
     when = datetime.datetime.fromisoformat
@@ -186,6 +191,7 @@ def main():
     today = datetime.date.today()
     mods = load_mods()
     no_images = read_ids("no-images.txt")
+    left_out = read_ids("left-out.txt")
     sites = {s["mod"] for s in json.loads(Path("sites.json").read_text(encoding="utf-8"))}
     state = json.loads(Path(a.state).read_text()) if Path(a.state).exists() else {}
     created = {}
@@ -230,6 +236,7 @@ def main():
         for mod, lines in zip(todo, pool.map(lambda m: check(m, mods[m], no_images), todo)):
             if any(line.startswith("registry-tools ") for line in lines):
                 sys.exit("\n".join(lines))  # the tool itself does not work: say so, change nothing
+            lines = [line for line in lines if wanted(line, left_out)]
             report += [line for line in lines if not line.endswith(": no screenshots")]
             if mod in prints and settled(lines):
                 kept[mod] = {"print": prints[mod], "seen": today.isoformat()}

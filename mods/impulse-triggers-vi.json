@@ -109,6 +109,32 @@
       "changelog": {
         "en": "## ImpulseTriggersVI v0.3.0\n\nPause/map LT fix, output mix modes, full hot reload and optional motor coupling for GTA VI on larp / DelusionFix.\n\n### 中文\n- **修复**：行驶中打开地图/暂停菜单缩放地图时，LT 误触发左扳机震动（Issue #1）\n- **新增 `[output] mix_mode`**：`overlay`（默认）/ `native` / `replace` / `off`，支持热重载\n- **配置支持完整热重载**（包括 `output_hz`），并新增 INI 数值范围校验，避免错误配置产生异常震动\n- **新增可选握把/扳机耦合增益**：`trigger_to_grip_gain` / `grip_to_trigger_gain`（默认 `0.0`，仅 `overlay` 生效）\n- 保留真实车轮滑移遥测与 `body` 回退、原版握把震动捕获、GameInput 四马达输出\n- 支持 GTA VI Xbox 构建 **1.0.2.1** / larp / DelusionFix；可与 PSM、WorldSmith 同时使用\n- 安装：把 `ImpulseTriggersVI.dll` 放进 `mods\\`，按需编辑 `ImpulseTriggersVI.ini`\n\n### English\n- **Fixed** spurious LT vibration when zooming the map or p"
       }
+    },
+    {
+      "version": "0.4.1",
+      "released": "2027-01-01",
+      "asset": {
+        "url": "https://github.com/okone1995/ImpulseTriggersVI/releases/download/v0.4.1/ImpulseTriggersVI-v0.4.1.zip",
+        "sha256": "7069e485159b2e531cb20ffc4d547bd8d3f1ff2fbe3dba40957f16be138fdb20",
+        "size": 315219
+      },
+      "builds": {
+        "larpcity": "untested"
+      },
+      "install": [
+        {
+          "from": "ImpulseTriggersVI.dll",
+          "to": "{mods}/"
+        },
+        {
+          "from": "ImpulseTriggersVI.ini",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "## ImpulseTriggersVI v0.4.1 — CNF multi-mod loader (WorldSmith)\n\n### New\n\n- The CNF `xinput1_4.dll` proxy now loads **every `.dll` in `<CNF>\\mods\\`** (in name order), not only `ImpulseTriggersVI.dll`.\n- **WorldSmith** now loads alongside the trigger mod in CNF:\n  - Tested with **WorldSmith v2026.12.30** (`worldsmith.dll`, SHA-256 `7f0f7605d3a1adaa0d3816199e807f1732c7dbce55b5108fa4b968fea09dae5c`).\n  - Press **F8** in game (controller: **RB + D-pad left**) to open the WorldSmith menu.\n  - WorldSmith is not bundled with this release; download it from its official release page.\n- Works together with **Protagonist Swap Mod (PSM)** as before: PSM keeps `bin\\winmm.dll`, the trigger/WorldSmith load"
+      }
     }
   ]
 }

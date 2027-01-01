@@ -64,7 +64,8 @@
       ],
       "changelog": {
         "en": "## Villain Wear v0.2.1 (Windows)\n\n### Fixes from live testing\n- HD fursuit fit on both bodies. The fur remesh folder (`villain-wear-meshpatch-fur`) now ships in the zip and `install.bat` copies it next to the DLL.\n- Random keeps the modesty guard: Random no longer rolls a nude or partly nude look.\n- Garment Dye and card fixes.\n\n### Install\n1. Close the game.\n2. Extract the zip anywhere and run `install.bat`.\n3. Optional: run `download-assets.bat` for the card images.\n\nUpgrading from v0.2.0: run the new `install.bat`; it replaces the DLL and adds the fur folder.\n\nCheck downloads against `SHA256SUMS.txt`.\n\n\n### Linux (PengVIn) drop-in update\n`Villain-Wear-v0.2.1-PengVIn.tar.gz` replaces the Villain Wear that PengVIn builds from its own source with v0.2.1. Saved looks and settings are kept, and PengVIn updates leave it alone.\n\nNeeds PengVIn with native mod support, an x86-64-v2 CPU and glibc 2.35 or newer (Ubuntu 22.04, Fedora 36, Arch and newer).\n\n1. Close the title.\n2. `tar xzf Villain-Wear-v0.2.1-PengVIn.tar.gz && cd Villain-Wear-v0.2.1-PengVIn && ./install.sh`\n   (it uses `title.mods` from `~/.config/PengVIn/config.toml`, or `~/.local/share/PengVIn/mods`; pass a folder to pick another: `./install.sh /path/to/mods`)\n3. In the PengVIn Launcher's **Mods** tab, switch Villain Wear on if it is not on yet.\n\nManual install and uninstall steps are in `INSTALL.txt` inside the archive.\n\n\n\n### Optional NSFWear add-on\nGet it from **[NSFWear](https://github.com/Villain-GH/NSFWear)**.\n\n\n\n### Source code\nTwo source archives are attached, one per system. Check them against `SHA256SUMS-source.txt`.\n\n- **`villain-wear-0.2.1-linux-source.tar.gz`**: source of `libvillain_wear.so` in the PengVIn tarball, taken from the commit the binary was built from. Rebuilt in the original build directory, that commit gives a byte-identical `.so`.\n- **`villain-wear-0.2.1-windows-source-build-verified-snapshot.tar.gz`**: source of `villain-wear.dll`. This is a build-verified source snapshot, not an a"
-      }
+      },
+      "available": false
     },
     {
       "version": "0.2.21",
@@ -139,7 +140,8 @@
       ],
       "changelog": {
         "en": "## Villain Wear v0.2.21-beta.1\n\nHotfix release for **Windows (VODKA / LARP)** and **Linux (PengVIn)** — built reproducibly (`buildA == buildB`, `0 %ymm` on Linux x86-64-v2) from commit `b76e765a65985a0b78b0256232b2f41bbeab6097`.\n\n### Fixes in v0.2.21-beta.1\n- **Single Overlay Cursor (Windows)**:\n  - Fixed the double mouse arrow issue where both a stuck Windows cursor and the studio overlay cursor appeared together. While the studio is open on Windows, `WM_SETCURSOR` now hides the native OS arrow over the client area with `SetCursor(NULL)` without altering the `ShowCursor` counter, restores it on close, and stops the low-level mouse hook immediately on close.\n- **Slider Lag, Mask/Suit Apply L"
-      }
+      },
+      "available": false
     },
     {
       "version": "0.2.2",
@@ -176,7 +178,8 @@
       ],
       "changelog": {
         "en": "## Villain Wear v0.2.2\n\nStable release for **Windows (VODKA)** and **Linux (PengVIn)** — built reproducibly from commit `1b127e0d7e267aa8341958640bc64587ece6b5ac`.\n\n### Highlights & Fixes since v0.2.1\n- **Full Fursuits on Lucia & Jason**:\n  - Complete female fur copies (`39` `.zdd` meshes, `123` `.zsm` strand files) with exact per-LOD bone-palette matching across Fox, Cat, Wolf, and German Shepherd suits, gloves, shoes, masks, and tails — no more arm/leg/chest/tail distortion or clipping.\n  - Added lifted fur strands for Jason's Fox tail, fixed Fox-to-Cat full-set tail switching and worn chips, fixed Cat mask under-fur tinting, and restricted Rabbit masks to same-sex variants.\n  - Pressing `"
-      }
+      },
+      "available": false
     },
     {
       "version": "0.2.2-beta.3",
@@ -213,7 +216,8 @@
       ],
       "changelog": {
         "en": "## Villain Wear v0.2.2-beta.3 (beta)\n\nBeta build. Install it over 0.2.1, beta.2 or any earlier 0.2.2 build; 0.2.1 stays the stable release.\n\n### Changes since beta.2\n- Fur on Lucia: her fur suits, gloves and shoes now move with her body like the game's own female outfits. Her chest no longer pokes through the cat suit when she turns, and the fur strands follow the body.\n- Every part of the animal suits' fur strands now has a female version.\n- A bra and briefs stay on under the full animal suits, so nothing shows through gaps in the fur.\n- Model browser: if you try a character and close the menu without pressing Wear, it now asks whether to wear it or just exit. Before, the character was drop"
-      }
+      },
+      "available": false
     }
   ]
 }
