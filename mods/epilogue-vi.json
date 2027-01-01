@@ -145,6 +145,32 @@
       "changelog": {
         "en": "**Nothing changes in the game.** If you have 0.5.0, you can keep it. For what is new since 0.4.2 (your partner at home, your cars, Bayside, feeding Dolores), see [0.5.0](https://github.com/aeternitas97/epilogue-vi/releases/tag/v0.5.0).\n\n- The PengVIn part of the mod now lives in this repository, in the folder [`pengvin`](https://github.com/aeternitas97/epilogue-vi/tree/main/pengvin). PengVIn's mod catalog can link straight to it, so updates get there sooner. Thanks to gw1337x for the idea.\n- For PengVIn there is a ready-made package beside the ZIP.\n\n**Which file?**\n\n| File | For |\n| --- | --- |\n| `EpilogueVI-0.5.1.zip` | Every launcher. This is the one you want |\n| `epilogue-vi-0.5.1-pengvin"
       }
+    },
+    {
+      "version": "0.5.5",
+      "released": "2027-01-01",
+      "asset": {
+        "url": "https://github.com/aeternitas97/epilogue-vi/releases/download/v0.5.5/EpilogueVI-0.5.5.zip",
+        "sha256": "27cb2a583612c9715c0aeedc1e13496f5238fa37aa815140941aca59d57961fb",
+        "size": 1613856
+      },
+      "builds": {
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "EpilogueVI-0.5.5/scripts/epilogue_vi.luau",
+          "to": "{exe}/scripts/"
+        },
+        {
+          "from": "EpilogueVI-0.5.5/scripts/epilogue_vi_tomas.luau",
+          "to": "{exe}/scripts/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "**0.5.5 Update: Tomas Is Home**\n\n- **Tomas at Key Lento**, experimental: only at Key Lento, only with Lucia, and only after you turn on his switch, which is off by default. Expect glitchy animations until further work and patches are done.\n- **True Canon Endings**, a new option that is off by default: free play follows the way your own story ended.\n- Fixed: the pause menu could open but take no presses.\n- Fixed: Key Lento looked destroyed for a moment after loading.\n- Your saves keep the story's own homes, so they are right even without the mod."
+      }
     }
   ]
 }
