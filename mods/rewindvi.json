@@ -43,6 +43,37 @@
   "conflicts": [],
   "versions": [
     {
+      "version": "1.1.7",
+      "released": "2027-01-01",
+      "asset": {
+        "url": "https://github.com/thomasScratch/RewindVI/releases/download/v1.1.7/RewindVI-1.1.7.zip",
+        "sha256": "318bc3162ac20a03be63a61024d05825160ffb90571057573f5bb846fa998c4e",
+        "size": 737371
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "RewindVI/RewindVI.asi",
+          "to": "{mods}/"
+        },
+        {
+          "from": "RewindVI/RewindVI.luau",
+          "to": "{mods}/scripts/"
+        },
+        {
+          "from": "RewindVI/lib/**",
+          "to": "{mods}/scripts/lib/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "# RewindVI v1.1.7\n\nRewindVI **v1.1.7** unifies both native modules into a **single `RewindVI.asi` binary** (a static PE DLL using the `.asi` extension required by `ViceHook v0.28.1` and VODKA) with a **future-proof single-binary updater**, a completely rewritten non-pause **Split-Clock Time Stop** engine with full audio freeze, native **Tequila Launcher** (`engine = \"native\"`) support, full **VODKA** compatibility, a **`Rewind Enabled` toggle** (full buffer release), revamped **ViceMenu live-capture keybind subpages**, and removal of the stale `Rewind Anim` stub.\n\n**Compatibility:** GTA VI `1.0.2.1` (Xbox Series build `1794606036`, `TimeDateStamp = 0x6AF783D4`), `ViceHook v0.28.1` + `ViceLuau.asi`, Luau `0.751`."
+      }
+    },
+    {
       "version": "1.1.2",
       "released": "2026-12-25",
       "asset": {
