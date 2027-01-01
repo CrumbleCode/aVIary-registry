@@ -1450,6 +1450,74 @@
           "plugins": "{exe}/plugins/"
         }
       ]
+    },
+    {
+      "version": "1.2.6",
+      "released": "2027-01-01",
+      "asset": {
+        "url": "https://github.com/letilav0/VISE/releases/download/v1.2.6/VISE-Runner-Bundle-1.2.6-windows-x64.zip",
+        "sha256": "c375ef5c80e5476807806f024a486e712086d36af450512ffc001b3a68d5ca62",
+        "size": 20890570
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "VISE-Runner-Bundle-1.2.6-windows-x64/xinput1_4.dll",
+          "to": "{exe}/"
+        },
+        {
+          "from": "VISE-Runner-Bundle-1.2.6-windows-x64/vise_core.dll",
+          "to": "{exe}/"
+        },
+        {
+          "from": "VISE-Runner-Bundle-1.2.6-windows-x64/ViceHook.dll",
+          "to": "{exe}/"
+        },
+        {
+          "from": "VISE-Runner-Bundle-1.2.6-windows-x64/vise.ini",
+          "to": "{exe}/"
+        },
+        {
+          "from": "VISE-Runner-Bundle-1.2.6-windows-x64/vise-bundle.json",
+          "to": "{exe}/"
+        },
+        {
+          "from": "VISE-Runner-Bundle-1.2.6-windows-x64/plugins/*.asi",
+          "to": "{exe}/plugins/"
+        },
+        {
+          "from": "VISE-Runner-Bundle-1.2.6-windows-x64/profiles/**",
+          "to": "{exe}/profiles/"
+        },
+        {
+          "from": "VISE-Runner-Bundle-1.2.6-windows-x64/scripts/lib/**",
+          "to": "{exe}/scripts/lib/"
+        },
+        {
+          "from": "VISE-Runner-Bundle-1.2.6-windows-x64/plugins/locales/*.json",
+          "to": "{exe}/plugins/locales/"
+        },
+        {
+          "from": "VISE-Runner-Bundle-1.2.6-windows-x64/plugins/vise_table_merge.dll",
+          "to": "{exe}/plugins/"
+        }
+      ],
+      "keep_on_update": [
+        "{exe}/vise.ini"
+      ],
+      "changelog": {
+        "en": "# VISE v1.2.6\n\nRelease date: 2027-01-01\n\n## Highlights\n\n- **Critical v1.2.5 Overlay & Crash-Log Fixes (#732, #733, #718, #726, #731, #735, #736):**\n  - **Loading artwork freeze fixed (#732, #733):** gated D3D12 in-place UI picture submit locking to armed target queues only, eliminating cross-queue `ExecuteCommandLists` stalls during loading transitions on VODKA-RDNA, Steam, Darner, and Tequila Native.\n  - **DirectComposition swapchain rebind (#718):** rebinds cleanly when runners switch to a `CreateSwapChainForComposition` (`OutputWindow == NULL`) swapchain without leaking the retired HWND chain (`0x80070005`).\n  - **DX12 Menu CJK / non-ASCII glyphs fixed (#726, #731):** fixed the canvas tex"
+      },
+      "provides": [
+        {
+          "id": "vicehook",
+          "version": "0.38.1",
+          "plugins": "{exe}/plugins/"
+        }
+      ]
     }
   ]
 }
