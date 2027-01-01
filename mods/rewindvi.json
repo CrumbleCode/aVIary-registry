@@ -14,12 +14,12 @@
     "nl": "Zet de tijd stil of vertraag hem."
   },
   "description": {
-    "en": "Freeze the world or play in slow motion, and save up to 10 spots to jump back to. Rewinding is in the name but does not work yet: the maker is still building it.",
-    "nl": "Bevries de wereld of speel in slow motion, en bewaar tot 10 plekken om naar terug te springen. Terugspoelen zit in de naam maar werkt nog niet: de maker bouwt er nog aan."
+    "en": "Rewind what just happened, freeze the world or play in slow motion, and save up to 10 spots to jump back to.",
+    "nl": "Spoel terug wat er net gebeurde, bevries de wereld of speel in slow motion, en bewaar tot 10 plekken om naar terug te springen."
   },
   "how_to_use": {
-    "en": "Z stops time, a tap on Alt starts slow motion and the arrow keys change its speed. \\ opens the settings and Delete puts everything back to normal.",
-    "nl": "Z zet de tijd stil, een tik op Alt start slow motion en de pijltjes regelen de snelheid. \\ opent de instellingen en Delete zet alles weer normaal."
+    "en": "Hold T to rewind. Z stops time, a tap on Alt starts slow motion and the arrow keys change its speed. \\ opens the settings and Delete puts everything back to normal.",
+    "nl": "Houd T ingedrukt om terug te spoelen. Z zet de tijd stil, een tik op Alt start slow motion en de pijltjes regelen de snelheid. \\ opent de instellingen en Delete zet alles weer normaal."
   },
   "images": [
     "https://raw.githubusercontent.com/thomasScratch/RewindVI/main/assets/cover/rewind_vi_cover.png"
