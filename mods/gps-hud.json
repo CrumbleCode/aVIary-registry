@@ -159,6 +159,31 @@
       "changelog": {
         "en": "- New: floating turn signs. Wherever the game's own directions say turn, keep left / right or make a U-turn, a chevron hovers above the junction, facing you and pointing the way. Set [TurnSigns] Keep=0 to skip keep left / right, or Enabled=0 to turn them off.\n- Changed: one arrow style. The arrows always lie flat on the road; the Floating and Signs styles and the [Signs] section are gone (old settings are ignored).\n- New: Debug=1 now lists the upcoming directions in vise.log.\n- The plugin's version is shown by VISE and written to vise.log at load.\r\n"
       }
+    },
+    {
+      "version": "1.7.0",
+      "released": "2027-01-01",
+      "asset": {
+        "url": "https://github.com/garuspl/gta6-gps-hud/releases/download/v1.7.0/GpsArrows-v1.7.0.zip",
+        "sha256": "48cd0a2fefd17fe824d8dde96e634f95be7fdd8a2ed8e3d3fd52d9ae550b4778",
+        "size": 222291
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "plugins/GpsArrows.asi",
+          "to": "{exe}/plugins/"
+        }
+      ],
+      "keep_on_update": [
+        "{exe}/plugins/GpsArrows.ini"
+      ],
+      "changelog": {
+        "en": "- New: the turn sweep. At a sharp turn, a row of upright chevrons sweeps round the corner, like the arrows in the game's own races, and replaces the floating turn sign there. Off by default: switch it on in the VISE menu (GPS Heads-Up Display > Turn sweep) or with [TurnSweep] Enabled=1. Size, opacity, spacing and distance can be changed. Thanks to SavageCore for adding it, and to evaildev's DriveHUD for the idea.\n- New: GPS HUD tells you when a newer version is out. Once a day at most it asks GitHub for the latest release, then says so on screen (once per version), in the VISE menu and in vise.log. It doesn't update itself. Switch it off with Check for updates in the menu, or CheckForUpdates"
+      }
     }
   ]
 }

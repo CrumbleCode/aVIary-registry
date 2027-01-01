@@ -130,6 +130,27 @@
         }
       ],
       "keep_on_update": []
+    },
+    {
+      "version": "1.0.5",
+      "released": "2027-01-01",
+      "asset": {
+        "url": "https://github.com/tarsus-novictus/gta6-ukrainian-localization/releases/download/v1.0.5/gta6-ukrainian-localization.zip",
+        "sha256": "4ded3d32a47f46934dbc35fedf02e46a79c0ab05ef541c66f80718ee2e5d0172",
+        "size": 15360329
+      },
+      "builds": {},
+      "install": [
+        {
+          "from": "GTA6 Localization.dll",
+          "to": "{mods}/"
+        },
+        {
+          "from": "uk_UA.locdb",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": []
     }
   ]
 }
