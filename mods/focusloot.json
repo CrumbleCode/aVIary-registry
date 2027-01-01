@@ -57,6 +57,72 @@
       "changelog": {
         "en": "## FocusLoot v3.1.3\n\n### 更新内容\n- **修复之前有时无法隔墙识别物品的问题**：新增 `WallQuery`（默认 `1`），开启专注模式时每 `150 ms` 主动查询玩家周围 `20 m` 内最多 `512` 个已加载物体，补查无原生高亮提交的战利品（现金、药物、已确认保险箱/锁箱、珠宝、收藏品）。\n- **自动去重与拾取清除**：补查结果与原生高亮自动去重；每次快照刷新会自动移除已拾取或已卸载的物品。\n- **安全降级**：启动校验新增 3 处短距查询函数指纹（共 27 处）；若可选查询校验未通过，自动回退为纯原生高亮模式。\n- **开关说明**：在 `FocusLoot.ini` 中设置 `WallQuery=0` 并按 `Insert` 重载插件，即可切回纯原生高亮模式。\n- **中文默认文档**：仓库默认说明 `README.md` 已为简体中文（含 ViceHook / Kerosene 前置安装教程），英文文档位于 `README.en.md`。\n\n### Changes (English)\n- **Fixed a bug where loot sometimes couldn't be detected through walls (`WallQuery=1`)**: During Focus Mode, polls up to `512` loaded objects within `20 m` every `150 ms` to mark cash, drugs, confirmed safes/lockboxes, jewel"
       }
+    },
+    {
+      "version": "3.1.2",
+      "released": "2026-12-22",
+      "asset": {
+        "url": "https://github.com/khalil-soul/FocusLoot/releases/download/v3.1.2/FocusLoot-v3.1.2-win64.zip",
+        "sha256": "526178e1745db444e913c2bc67a6d410c1c63f5a316c87a2bba384f0144d47d0",
+        "size": 107888
+      },
+      "builds": {
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "FocusLoot.asi",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "[Download for Windows x64](https://github.com/blakceyes/FocusLoot/releases/download/v3.1.2/FocusLoot-v3.1.2-win64.zip) · [SHA-256](https://github.com/blakceyes/FocusLoot/releases/download/v3.1.2/SHA256SUMS.txt) · [English](https://github.com/blakceyes/FocusLoot/blob/v3.1.2/README.md) · [简体中文](https://github.com/blakceyes/FocusLoot/blob/v3.1.2/README.zh-CN.md)\n\n### FocusLoot 3.1.2\n\n- Set the HUD range to **5–1000 m** in Kerosene or through `RadiusMeters`. The default remains 60 m. Saved settings carry over. The game still decides which items to highlight. FocusLoot performs no world scans.\n- In crowded scenes, visible markers keep their place while other candidates take turns. Nearby items ge"
+      }
+    },
+    {
+      "version": "3.1.1",
+      "released": "2026-12-19",
+      "asset": {
+        "url": "https://github.com/khalil-soul/FocusLoot/releases/download/v3.1.1/FocusLoot-v3.1.1-win64.zip",
+        "sha256": "d3ea60c027f800d6d5d8f5c3d55a7d9d27da8477492523c7e94b3b8076ff0021",
+        "size": 103412
+      },
+      "builds": {
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "FocusLoot.asi",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "**Download:** [`FocusLoot-v3.1.1-win64.zip`](https://github.com/blakceyes/FocusLoot/releases/download/v3.1.1/FocusLoot-v3.1.1-win64.zip) · [`SHA256SUMS.txt`](https://github.com/blakceyes/FocusLoot/releases/download/v3.1.1/SHA256SUMS.txt)\n**Documentation:** [English](https://github.com/blakceyes/FocusLoot/blob/main/README.md) · [简体中文](https://github.com/blakceyes/FocusLoot/blob/main/README.zh-CN.md)\n\n<details open>\n<summary><strong>English</strong></summary>\n\n### What's Changed\n\n- **Bilingual In-Game Menu** — Added a `Language / 语言` selector in the Kerosene addon menu. Defaults to `Auto (Kerosene)`: displays Simplified Chinese when Kerosene is set to `zh-CN` and English for all other language"
+      }
+    },
+    {
+      "version": "3.1.0",
+      "released": "2026-12-18",
+      "asset": {
+        "url": "https://github.com/khalil-soul/FocusLoot/releases/download/v3.1.0/FocusLoot-v3.1.0-win64.zip",
+        "sha256": "2e13c78806c468cd615295e7e24b0ff3e7b81159291eeb6fdd1ed286e799b601",
+        "size": 80094
+      },
+      "builds": {
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "FocusLoot.asi",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "**[下载 Windows x64 插件 · Download FocusLoot-v3.1.0-win64.zip](https://github.com/blakceyes/FocusLoot/releases/download/v3.1.0/FocusLoot-v3.1.0-win64.zip)**\n\n## GTA VI 专注拾取\n\n进入单机故事模式的专注模式后，隔墙显示原版已识别的现金与密码（浅绿）、药物（紫色）、保险箱与锁箱（金色）和重要物品（天蓝）。可选四角框或菱形，也可显示距离。\n\n- 适用于 VODKA Windows x64 移植版（Xbox 1.0.2.1）。需要 [ViceHook 0.14.2](https://github.com/0x000NULL/vicehook/releases/tag/v0.14.2)。\n- 解压并将 `FocusLoot.asi` 放到 `mods` 文件夹，与 `ViceHook.dll` 同目录。升级时保留已有的 `FocusLoot.ini`。\n- 安装可选的 [Kerosene 0.13.5-alpha](https://github.com/ACDevkit/Kerosene/releases/tag/v0.13.5-alpha) 后，按 **F4 → 扩展 → FocusLoot · 专注拾取** 调整显示范围、物品类别和标记样式。按 **End** 临时切回原版。\n\n显示范围默认 60 米，可调至 5–120 米。识别范围由游戏决定。插件无法确认药物的售价，原版持续高亮的空保险箱也可能保留标记。\n\n## Eng"
+      }
     }
   ]
 }

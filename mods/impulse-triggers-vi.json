@@ -135,6 +135,32 @@
       "changelog": {
         "en": "## ImpulseTriggersVI v0.4.1 — CNF multi-mod loader (WorldSmith)\n\n### New\n\n- The CNF `xinput1_4.dll` proxy now loads **every `.dll` in `<CNF>\\mods\\`** (in name order), not only `ImpulseTriggersVI.dll`.\n- **WorldSmith** now loads alongside the trigger mod in CNF:\n  - Tested with **WorldSmith v2026.12.30** (`worldsmith.dll`, SHA-256 `7f0f7605d3a1adaa0d3816199e807f1732c7dbce55b5108fa4b968fea09dae5c`).\n  - Press **F8** in game (controller: **RB + D-pad left**) to open the WorldSmith menu.\n  - WorldSmith is not bundled with this release; download it from its official release page.\n- Works together with **Protagonist Swap Mod (PSM)** as before: PSM keeps `bin\\winmm.dll`, the trigger/WorldSmith load"
       }
+    },
+    {
+      "version": "0.4.0",
+      "released": "2027-01-01",
+      "asset": {
+        "url": "https://github.com/okone1995/ImpulseTriggersVI/releases/download/v0.4.0/ImpulseTriggersVI-v0.4.0.zip",
+        "sha256": "ba2d2df418d7770aaac1657b3d64a13df3b3798ebca846f9d772d666da1375bd",
+        "size": 313480
+      },
+      "builds": {
+        "larpcity": "untested"
+      },
+      "install": [
+        {
+          "from": "ImpulseTriggersVI.dll",
+          "to": "{mods}/"
+        },
+        {
+          "from": "ImpulseTriggersVI.ini",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "## ImpulseTriggersVI v0.4.0 — CNF support\n\n### New\n\n- **CNF support** (tested with `cnf-ee424ca0e9`):\n  - New `cnf/xinput1_4.dll` loader proxy forwards XInput to Windows' own `XInput1_4.dll`, loads `mods\\ImpulseTriggersVI.dll`, and captures CNF's `XInputSetState` grip rumble into the mod.\n  - Coexists with Protagonist Swap Mod (PSM), which uses `winmm.dll`.\n  - The game-image scanner now accepts CNF's private (`MEM_PRIVATE`) mapped game image as well as a normal `MEM_IMAGE`; it still identifies build 1.0.2.1 by a unique PE timestamp match.\n  - `XInputSetState` grip rumble is merged with scripted trigger feedback and output through GameInput, so CNF's original grip rumble is preserved.\n- **Mu"
+      }
     }
   ]
 }

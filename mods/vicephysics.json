@@ -103,6 +103,28 @@
       "changelog": {
         "en": "VicePhysics is called ViceDynamics now.\n\n- Works on new characters too, not only in Jason's or Lucia's place.\n- Moving eyes, and facial expressions (experimental).\n- Smoother tails with up to twelve bones.\n- Stay Clean: dirt and blood go away by themselves.\n- Fixed: tail, ears and hair moved the wrong way in turns and runs."
       }
+    },
+    {
+      "version": "0.15.1",
+      "released": "2027-01-01",
+      "asset": {
+        "url": "https://github.com/Everest3111/ViceDynamics/releases/download/v0.15.1/ViceDynamics-0.15.1.zip",
+        "sha256": "aaa84d5d97d11009e7ab6ebc1de3d43b8ae14af199450fe033926fc18b8e4e92",
+        "size": 260418
+      },
+      "builds": {
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "ViceDynamics.asi",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "The optional plugin for [VicePeds Continued](https://github.com/Everest3111/VicePeds-Continued): moving tails, ears, hair and eyes.\n\n## New\n\n- **New characters have their own settings:** Custom Characters' Dynamics, with tail, ears, hair, mane, eyes and face. They start at the defaults and no longer follow Jason's or Lucia's pages.\n- **A tidier menu:** everything for Jason is under Jason's Dynamics, everything for Lucia under Lucia's Dynamics. Bones is under Experimental. Your values stay.\n\n## Fixed\n\n- The tail of a new character was stiff and bent at odd angles. It now trails behind the body in one curve.\n\n## Updating\n\n1. Close the game.\n2. Copy `ViceDynamics.asi` into the `mods` folder, ov"
+      }
     }
   ]
 }

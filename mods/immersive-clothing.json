@@ -60,6 +60,98 @@
       "changelog": {
         "en": "For Leonida 1.0.2.1 and VISE. **Needs [Immersive Bodies](https://github.com/MasterRoshiHehe/Immersive-Bodies) 1.5.3-r99**: update both together. Copy the `plugins` folder into your VISE folder.\n\n**New since 0.3.28**\n- **Cloth also works on Lucia while you play Jason.** Before, it only worked on the person you play, so beside Jason her bra and other clothes kept the game's shape. She has to be in view.\n- **Bikinis**, at the smallest Top Size: narrower cups centred on the nipples, and the breasts pressed further to the middle.\n- **Bath towel**: it now hangs as one sheet from the breasts and swings when she moves.\n- A skirt slid down by the test key (number pad 3) moves with her legs.\n\nNot trie"
       }
+    },
+    {
+      "version": "0.3.28",
+      "released": "2026-12-30",
+      "asset": {
+        "url": "https://github.com/MasterRoshiHehe/Immersive-Clothing/releases/download/v0.3.28/Immersive-Clothing-0.3.28.zip",
+        "sha256": "df3455cc8c81313700eebc7c5b3c10b67bbe9a35f39b833ddcdfc71899a9c960",
+        "size": 1476934
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "plugins/ogc-cloth.asi",
+          "to": "{exe}/plugins/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "For Leonida 1.0.2.1 and VISE. **Needs [Immersive Bodies](https://github.com/MasterRoshiHehe/Immersive-Bodies) 1.5.3-r98**: update both together. Copy the `plugins` folder into your VISE folder.\n\n**New since 0.3.21**\n- **The bath towel is cloth**: it is pressed into the breasts, hangs taut over belly and hips, and a small Top Size raises the hem.\n- **Bikinis**: smaller cups at the smallest Top Size and more squeeze, a straight string between the cups and a hip line above a bikini bottom.\n- Fewer long shards on clothes after a race or a reload.\n- **A test key**: number pad 3 slides a short skirt that has physics down her legs, and again pulls it up. It only moves the cloth, the outfit is not c"
+      }
+    },
+    {
+      "version": "0.3.21",
+      "released": "2026-12-29",
+      "asset": {
+        "url": "https://github.com/MasterRoshiHehe/Immersive-Clothing/releases/download/v0.3.21/Immersive-Clothing-0.3.21.zip",
+        "sha256": "023742851a325437cb2bbae2a30c95bbbbfc21ece0951fdd4d7bab2f142a8124",
+        "size": 1413277
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "plugins/ogc-cloth.asi",
+          "to": "{exe}/plugins/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "For Leonida 1.0.2.1 and VISE. **Needs [Immersive Bodies](https://github.com/MasterRoshiHehe/Immersive-Bodies) 1.5.3-r84 or newer**, best with r90: update both together. Copy the `plugins` folder into your VISE folder.\n\n**New since 0.3.15**\n- **Cloth physics** on two pieces: the pleated mini skirt swings when she walks, runs, stops and turns, and goes up when she falls. The cropped denim jacket's fronts, hem and back swing like stiff denim.\n- You can add other clothes yourself, with a line of text in `plugins\\ogc-cloth\\physics.txt`. The README says how.\n- A jacket over a separate top fits around it instead of going through it. Its size only makes the jacket tighter or looser.\n- Faster with ja"
+      }
+    },
+    {
+      "version": "0.3.15",
+      "released": "2026-12-29",
+      "asset": {
+        "url": "https://github.com/MasterRoshiHehe/Immersive-Clothing/releases/download/v0.3.15/Immersive-Clothing-0.3.15.zip",
+        "sha256": "68d4a710edda2f9860110b5519d1fe2708f02d2adc17fe93e84981dec397edbd",
+        "size": 1324552
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "plugins/ogc-cloth.asi",
+          "to": "{exe}/plugins/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "For Leonida 1.0.2.1 and VISE. **Needs [Immersive Bodies](https://github.com/MasterRoshiHehe/Immersive-Bodies) 1.5.3-r84**: update both together. Copy the `plugins` folder into your VISE folder.\n\n**New since 0.3.12**\n- 0.3.15: the fit starts right after an outfit change instead of after more than a second.\n- 0.3.14: loose shirts hang freely below the breasts. Under short loose tops her skin shows, not the inside of the hem.\n- 0.3.13: slimmer bibs on overalls in small sizes, and small tops no longer leave single points behind.\n\nIt has run in the game without errors, but not yet together with build 84 of Immersive Bodies. Known gaps are in the README.\n\n---\nVibecoded with Claude. Unofficial and "
+      }
+    },
+    {
+      "version": "0.3.12",
+      "released": "2026-12-29",
+      "asset": {
+        "url": "https://github.com/MasterRoshiHehe/Immersive-Clothing/releases/download/v0.3.12/Immersive-Clothing-0.3.12.zip",
+        "sha256": "642cbd37d996ba8b5f9418a139641d897a2f4f987eed84da1c7f4449b4f5fab6",
+        "size": 1314867
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "plugins/ogc-cloth.asi",
+          "to": "{exe}/plugins/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "For Leonida 1.0.2.1 and VISE. **Needs [Immersive Bodies](https://github.com/MasterRoshiHehe/Immersive-Bodies) 1.5.3-r78**: update both together. Copy the `plugins` folder into your VISE folder.\n\n**New since 0.3.9**\n- 0.3.12: no more black spikes on her clothes when the camera cuts to another view.\n- 0.3.11: any top in a small size moves in with her body and follows the pressed skin.\n- 0.3.11: no more creases at the outer side of open jackets, and a fix for clothes that twitch or start over.\n- 0.3.10: much less skin through tops while she moves. Open jackets lie as wide open as the game made them.\n\n**0.3.11 and 0.3.12 are tested outside the game only so far.** Known gaps are in the README.\n\n-"
+      }
     }
   ]
 }

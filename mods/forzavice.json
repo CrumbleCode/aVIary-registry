@@ -60,9 +60,6 @@
         }
       ],
       "keep_on_update": [],
-      "changelog": {
-        "en": "# ForzaVICE v2.2.0\n\n---\n\n## English\n\nForzaVICE v2.2.0 introduces **Police Pursuit Mode** (red & blue flashing HUD with a live `×1.5` multiplier bonus), an **optional native Rust Companion app** for the **monthly Top 100 online leaderboard**, **2-tab Drivers rankings** (*Total Score* & *Best Chain*), and two new VIP drivers (**Amnesia** and **Kushamne**, forever pinned last at `12`).\n\n### Added\n- **Police Pursuit Mode (`telemetry.luau`, `scoring.luau`, `ring_canvas.luau`, `hud.luau`)**: while wanted (`GET_PLAYER_WANTED_LEVEL` / `LAW::GET_WANTED_SCORE` polled read-only at 4 Hz), the entire in-game HUD switches from Forza Yellow to a counter-flashing **Red & Blue LED siren strobe** (fixed font "
-      },
       "ini": [
         {
           "file": "{exe}/vise.ini",
@@ -70,7 +67,134 @@
           "key": "enable_overlay",
           "value": "true"
         }
-      ]
+      ],
+      "changelog": {
+        "en": "# ForzaVICE v2.2.0\n\n---\n\n## English\n\nForzaVICE v2.2.0 introduces **Police Pursuit Mode** (red & blue flashing HUD with a live `×1.5` multiplier bonus), an **optional native Rust Companion app** for the **monthly Top 100 online leaderboard**, **2-tab Drivers rankings** (*Total Score* & *Best Chain*), and two new VIP drivers (**Amnesia** and **Kushamne**, forever pinned last at `12`).\n\n### Added\n- **Police Pursuit Mode (`telemetry.luau`, `scoring.luau`, `ring_canvas.luau`, `hud.luau`)**: while wanted (`GET_PLAYER_WANTED_LEVEL` / `LAW::GET_WANTED_SCORE` polled read-only at 4 Hz), the entire in-game HUD switches from Forza Yellow to a counter-flashing **Red & Blue LED siren strobe** (fixed font "
+      }
+    },
+    {
+      "version": "2.1.2",
+      "released": "2026-12-31",
+      "asset": {
+        "url": "https://github.com/t12lve/ForzaVICE/releases/download/v2.1.2/ForzaVICE.zip",
+        "sha256": "d613c8be1fb128bd8e040bc7baa4c9f6ed14f084d3cbfd5b7b97f75f24883c87",
+        "size": 764720
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "ForzaVICE/mod/forzavice/**",
+          "to": "{exe}/packages/forzavice/"
+        }
+      ],
+      "keep_on_update": [],
+      "ini": [
+        {
+          "file": "{exe}/vise.ini",
+          "section": "vise",
+          "key": "enable_overlay",
+          "value": "true"
+        }
+      ],
+      "changelog": {
+        "en": "# ForzaVICE v2.1.2\n\n---\n\n## English\n\nForzaVICE v2.1.2 is a performance hotfix that eliminates the stutters previously triggered when skills popped up on screen. Verified smooth in-game on GTA VI `1.0.2.1` (VISE `1.2+`).\n\n### Fixed\n- **Skill-trigger stutters (`hud.luau`)**: font sizes are now strictly fixed (`14`, `15`, `23/25`, `34`, `52`) instead of multiplying by animated pop-in scales. This stops ImGui/DX12 from rebuilding the TTF font atlas and stalling the render thread every time a skill capsule, multiplier bounce, or banner appears.\n- **Multiplier badge optimization (`ring_canvas.luau`)**: pixels are pre-partitioned at boot so only the ~1,400 perimeter border pixels update during the "
+      }
+    },
+    {
+      "version": "2.1.1",
+      "released": "2026-12-30",
+      "asset": {
+        "url": "https://github.com/t12lve/ForzaVICE/releases/download/v2.1.1/ForzaVICE.zip",
+        "sha256": "15785a7ea8425b6b843d9918d0def0f91fafa942611a20f8e8a616de4faba474",
+        "size": 763619
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "ForzaVICE/mod/forzavice/**",
+          "to": "{exe}/packages/forzavice/"
+        }
+      ],
+      "keep_on_update": [],
+      "ini": [
+        {
+          "file": "{exe}/vise.ini",
+          "section": "vise",
+          "key": "enable_overlay",
+          "value": "true"
+        }
+      ],
+      "changelog": {
+        "en": "# ForzaVICE v2.1.1\n\n---\n\n## English\n\nForzaVICE v2.1.1 fixes the Horizon phone app isolation bug on GTA VI 1.0.2.1 (offline story mode, powered by VISE 1.2+) and adds a new VIP driver to the dynamic leaderboard.\n\n### Fixed\n- **Isolated Horizon phone tile**: `app_phone.luau` now registers a dedicated 3-argument VISE custom tile (`vise.gameui.phone.app_add(name, label, icon_key)`) instead of cloning stock Messages (`3729526791`). Opening Messages (or any other native phone app) never opens ForzaVICE, and opening Horizon never launches Messages behind it.\n- **Open input debounce**: added a 4-tick guard on app open so pressing `Enter` / `A` on the Horizon tile cannot accidentally toggle row 1.\n\n#"
+      }
+    },
+    {
+      "version": "2.1.0",
+      "released": "2026-12-30",
+      "asset": {
+        "url": "https://github.com/t12lve/ForzaVICE/releases/download/v2.1.0/ForzaVICE.zip",
+        "sha256": "302ede28e2c73f2fe125b0171096f8fd7e7e94c2c5d2754b5554696a06cfd382",
+        "size": 763235
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "ForzaVICE/mod/forzavice/**",
+          "to": "{exe}/packages/forzavice/"
+        }
+      ],
+      "keep_on_update": [],
+      "ini": [
+        {
+          "file": "{exe}/vise.ini",
+          "section": "vise",
+          "key": "enable_overlay",
+          "value": "true"
+        }
+      ],
+      "changelog": {
+        "en": "# ForzaVICE v2.1.0\n\n---\n\n## English\n\nForzaVICE v2.1.0 is a maintenance and content update for the Forza Horizon-style skill chain mod on GTA VI 1.0.2.1 (offline story mode, powered by VISE 1.2+).\n\n### Fixed\n- **Horizon phone app (critical)**: `phone_clone_pool.luau` now uses the real GTA VI 1.0.2.1 stock app IDs. The Horizon tile appears correctly in the 3D phone home grid.\n- **UIEVENTS event offset**: fixed from `+16` to `+8`, so opening the Horizon app and returning from it are reliable.\n\n### New skills\n- **2 wheels & ATV/quads**:\n  - *Wheelie* (rear wheel)\n  - *Stoppie* (front wheel under braking)\n  - *Backflip*\n  - *Frontflip*\n  - *360° Spin*\n- **Aircraft (planes & helicopters)**:\n  - *L"
+      }
+    },
+    {
+      "version": "2.0.0",
+      "released": "2026-12-30",
+      "asset": {
+        "url": "https://github.com/t12lve/ForzaVICE/releases/download/v2.0.0/ForzaVICE.zip",
+        "sha256": "1f224f4184eeeac42b2211ea707dd035921c76f9380c0e73c96f408b546e0d8c",
+        "size": 756257
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "ForzaVICE/mod/forzavice/**",
+          "to": "{exe}/packages/forzavice/"
+        }
+      ],
+      "keep_on_update": [],
+      "ini": [
+        {
+          "file": "{exe}/vise.ini",
+          "section": "vise",
+          "key": "enable_overlay",
+          "value": "true"
+        }
+      ],
+      "changelog": {
+        "en": "## ForzaVICE v2.0.0\n\nThe Forza Horizon skill chain for GTA VI (offline story mode, VISE 1.2+).\n\n- Forza-style HUD: floating score, skewed multiplier badge with a draining countdown, one skill capsule at a time, heartbeat Skill Song.\n- 10 skills, 6 combos, 6 earned perks (each needs total banked AND best chain).\n- **Horizon**, a native app drawn on the real 3D phone screen (690x1206 render target, no 2D overlay), with stepped settings.\n- 10 languages (fr, en, es, de, it, pt, nl, pl, tr, ru), Lumina SFX at 16% by default.\n- Spoiler-free leaderboard with real GTA VI characters plus Vakco, Octet, Sw3tch, t12lve. Chapter is read once, read-only. Zero save writes.\n\n### Download\n- `ForzaVICE-Setup-"
+      }
     }
   ]
 }

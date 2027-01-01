@@ -63,6 +63,114 @@
       "changelog": {
         "en": "For Leonida 1.0.2.1 and VISE. Based on [VICBBE 1.5.3](https://github.com/Fkuloff/VICBBE) by fxceless, who does not support this version. Contains nudity.\n\nCopy the `plugins` and `mods` folders into your VISE folder. Soft breasts and tops that press in need one more step, described in the README.\n\n**Update these together with it:** [Immersive Clothing](https://github.com/MasterRoshiHehe/Immersive-Clothing) **0.3.33**. The list of clothes still needs [Open RaceMenu Port](https://github.com/MasterRoshiHehe/Open-RaceMenu-Port) **0.23.0** or newer.\n\n**New since build 98**\n- **Bikinis**, at the smallest Top Size: narrower cups centred on the nipples, and the breasts pressed further to the middle.\n"
       }
+    },
+    {
+      "version": "1.5.3-r98",
+      "released": "2026-12-30",
+      "asset": {
+        "url": "https://github.com/MasterRoshiHehe/Immersive-Bodies/releases/download/v1.5.3-r98/Immersive-Bodies-1.5.3-r98.zip",
+        "sha256": "634a13ab2a1e25df0fc892315349409c0ff8ba497a3d18c8b5190f51df8d4d04",
+        "size": 2812521
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "plugins/vi_body.asi",
+          "to": "{exe}/plugins/"
+        },
+        {
+          "from": "mods/body_studio/**",
+          "to": "{exe}/mods/body_studio/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "For Leonida 1.0.2.1 and VISE. Based on [VICBBE 1.5.3](https://github.com/Fkuloff/VICBBE) by fxceless, who does not support this version. Contains nudity.\n\nCopy the `plugins` and `mods` folders into your VISE folder. Soft breasts and tops that press in need one more step, described in the README.\n\n**Update these together with it:** [Immersive Clothing](https://github.com/MasterRoshiHehe/Immersive-Clothing) **0.3.28**. The list of clothes still needs [Open RaceMenu Port](https://github.com/MasterRoshiHehe/Open-RaceMenu-Port) **0.23.0** or newer.\n\n**New since build 90**\n- **Lucia keeps her body while you play Jason.** Her base preset already stayed, but the top's breast sliders, sag, breast phy"
+      }
+    },
+    {
+      "version": "1.5.3-r90",
+      "released": "2026-12-29",
+      "asset": {
+        "url": "https://github.com/MasterRoshiHehe/Immersive-Bodies/releases/download/v1.5.3-r90/Immersive-Bodies-1.5.3-r90.zip",
+        "sha256": "8373ccac969a5622eb4292fa70cfe1ba7796da44879bdae68009d98e1d88b474",
+        "size": 2780578
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "plugins/vi_body.asi",
+          "to": "{exe}/plugins/"
+        },
+        {
+          "from": "mods/body_studio/**",
+          "to": "{exe}/mods/body_studio/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "For Leonida 1.0.2.1 and VISE. Based on [VICBBE 1.5.3](https://github.com/Fkuloff/VICBBE) by fxceless, who does not support this version. Contains nudity.\n\nCopy the `plugins` and `mods` folders into your VISE folder. Soft breasts and tops that press in need one more step, described in the README.\n\n**Update these together with it:** [Immersive Clothing](https://github.com/MasterRoshiHehe/Immersive-Clothing) **0.3.21** and [Open RaceMenu Port](https://github.com/MasterRoshiHehe/Open-RaceMenu-Port) **0.23.0**. With an older Open RaceMenu Port the list of clothes stays empty.\n\n**New since build 84**\n- **Trunk**: Square on a saved outfit in the wardrobe menu puts it in the trunk or takes it out. T"
+      }
+    },
+    {
+      "version": "1.5.3-r84",
+      "released": "2026-12-29",
+      "asset": {
+        "url": "https://github.com/MasterRoshiHehe/Immersive-Bodies/releases/download/v1.5.3-r84/Immersive-Bodies-1.5.3-r84.zip",
+        "sha256": "2224a09303eb72f6187df521ce73882fd9e402dcbda507e0a2339efda71665b3",
+        "size": 2785135
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "plugins/vi_body.asi",
+          "to": "{exe}/plugins/"
+        },
+        {
+          "from": "mods/body_studio/**",
+          "to": "{exe}/mods/body_studio/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "For Leonida 1.0.2.1 and VISE. Based on [VICBBE 1.5.3](https://github.com/Fkuloff/VICBBE) by fxceless, who does not support this version. Contains nudity.\n\nCopy the `plugins` and `mods` folders into your VISE folder. Soft breasts and tops that press in need one more step, described in the README. **Goes together with [Immersive Clothing](https://github.com/MasterRoshiHehe/Immersive-Clothing) 0.3.15**: update both.\n\n**New since build 78**\n- Her breasts and the top move together. Two new sliders: **Cleavage Bounce** for what a top leaves bare, **Bounce Inside Top** for what is in it. There 0 % is still, 100 % is as the top holds, 200 % is as bare.\n- Small tops lie closer and push out more at th"
+      }
+    },
+    {
+      "version": "1.5.3-r78",
+      "released": "2026-12-29",
+      "asset": {
+        "url": "https://github.com/MasterRoshiHehe/Immersive-Bodies/releases/download/v1.5.3-r78/Immersive-Bodies-1.5.3-r78.zip",
+        "sha256": "9d403b4e932e79d83eec7462e363c440ff05c735f4d156693eb8666c58a3fb79",
+        "size": 2761341
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "plugins/vi_body.asi",
+          "to": "{exe}/plugins/"
+        },
+        {
+          "from": "mods/body_studio/**",
+          "to": "{exe}/mods/body_studio/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "For Leonida 1.0.2.1 and VISE. Based on [VICBBE 1.5.3](https://github.com/Fkuloff/VICBBE) by fxceless, who does not support this version. Contains nudity.\n\nCopy the `plugins` and `mods` folders into your VISE folder. Soft breasts and tops that press in need one more step, described in the README. **Goes together with [Immersive Clothing](https://github.com/MasterRoshiHehe/Immersive-Clothing) 0.3.12**: update both.\n\n**New since build 63**\n- Soft breasts are calmer and heavier, swing wide in dances, rest on crossed arms, and move inside her clothes.\n- Much less skin through tops while she moves and runs. Jackets lie open as the game made them.\n- A top in a small size presses her breasts in, tog"
+      }
     }
   ]
 }
