@@ -86,6 +86,33 @@
       "changelog": {
         "en": "A release candidate for 1.1.0, for game build 1.0.2.1. New are Fun mode, crash reports and room for other mods. The rest\nfixes what could crash or freeze the game.\n\n- Fun mode, off unless you switch it on: drivers ahead of you ease off until you catch them, those far ahead twice as\n  much, so that you can come back from a crash. Those behind keep the pace of the difficulty. Nobody gets extra speed or\n  grip. Races driven with it are left out when the mod judges whether its drivers are quick enough on a course it\n  learned, and eased corners are left out of what it learns about a car's grip.\n- When the game crashes, the mod writes down what happened and where. At the next start it packs that "
       }
+    },
+    {
+      "version": "1.1.0-rc.2",
+      "released": "2027-01-01",
+      "asset": {
+        "url": "https://github.com/pancakeofwallst/formulagta/releases/download/v1.1.0-rc.2/FormulaGTA-1.1.0-rc.2.zip",
+        "sha256": "09d94c135c8bdd84655427b4327804403ca58ccfc5224daf0781059124c174fa",
+        "size": 1654235
+      },
+      "builds": {
+        "larp-more-better": "untested",
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "mods/**",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [
+        "{mods}/race_ai/live_controls.json",
+        "{mods}/race_ai/car_grip.json"
+      ],
+      "changelog": {
+        "en": "A hotfix for 1.1.0-rc.1, for game build 1.0.2.1.\r\n\r\n- Crash reports are offered only when the unwinder finds Formula GTA or one of its hook gateways on the crashing stack.\r\n  Crashes in the game, a graphics driver or another mod no longer produce a formula-gta-crash zip or a filled-in GitHub\r\n  form. The log is still written during the crashed process, then discarded at the next start. A crash that corrupted the\r\n  game earlier and surfaced later without the mod on the stack cannot be identified this way.\r\n"
+      }
     }
   ]
 }

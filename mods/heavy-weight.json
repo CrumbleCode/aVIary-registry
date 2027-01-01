@@ -401,6 +401,32 @@
       "changelog": {
         "en": "## Heavy Weight 1.3.4\r\n\r\n### Changes\r\n- **Arms no longer glitch while aiming**, in the scope or when looking down (#18, #19). this should fix aiming.\r\n- Arms Out and Arms Avoid Hips now tries to avoid adjustment in cinematics and other animations. \r\n\r\n## Updating\r\n\r\nClose the game, back up your saves, and copy what is in the zip's `mods` folder into your own `mods` folder.\r\n\r\nTested with Kerosene 0.15.0 under Tequila 0.8.2 and larp-more-better 0.9.1.\r\n"
       }
+    },
+    {
+      "version": "1.3.5",
+      "released": "2027-01-01",
+      "asset": {
+        "url": "https://github.com/sweetbellly/heavy-weight-kerosene/releases/download/1.3.5/HeavyWeight-1.3.5.zip",
+        "sha256": "0b277de5536c3aa8629226c8072638d7fcd59f09955ea852a7eb3074b067ac49",
+        "size": 587899
+      },
+      "builds": {
+        "larp-more-better-native": "untested",
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "mods/**",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [
+        "{mods}/Kerosene/addons/heavy-weight/garments.ini"
+      ],
+      "changelog": {
+        "en": "## Heavy Weight 1.3.5\r\n\r\n### Fixed\r\n- **Fat faces show under Tequila's Native mode too** (#20). \r\n\r\n## Updating\r\n\r\nClose the game, back up your saves, and copy what is in the zip's `mods` folder into your own `mods` folder.\r\n\r\nTested with Kerosene 0.15.0 under Tequila 1.1.0 (Classic and Native) and larp-more-better 0.9.1."
+      }
     }
   ]
 }
