@@ -183,6 +183,30 @@
       "changelog": {
         "en": "The route no longer covers the game's own panels on the map, and routes that no save needs any more are put away by themselves.\n\n**On the map**\n- The line stops under the bar at the top, and beside the icons on the left. Move the map, and it shows again.\n- During the replay, when the figure is under one of them, a dot at the edge says where it is.\n- The words of the game's buttons, at the bottom right, have no background: the line can still pass over them.\n\n**Routes without a save** (new since 0.16.0)\n- **A story whose saves are all gone,** erased or written over: its route goes to a `Retrace-set-aside` folder, next to the other routes.\n- **Put one of its saves back,** and the route comes ba"
       }
+    },
+    {
+      "version": "0.17.2",
+      "released": "2027-01-01",
+      "asset": {
+        "url": "https://github.com/JGtm/Retrace/releases/download/v0.17.2/Retrace-0.17.2.zip",
+        "sha256": "0a08bcdced900dec9a9c53232c0931054359c56602891ca9eddfe5a08b71dcdd",
+        "size": 536391
+      },
+      "builds": {},
+      "install": [
+        {
+          "from": "mods/Retrace.asi",
+          "to": "{mods}/"
+        },
+        {
+          "from": "plugins/RetraceMap.asi",
+          "to": "{exe}/plugins/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "The route no longer covers the game's own buttons at the bottom right of the map, and Retrace now works with Tequila.\n\n- **The line stops at the edge of the buttons and their words.** Move the map, and it shows again.\n- During the replay, when the figure is under them, a dot at the edge says where it is.\n- These areas were measured with the game in French and in English. In another language, the line may stop a little too early or too late.\n\n**Works with Tequila** (played with 1.1.0, native engine) **and VODKA** 0.8 or 0.9.\n\n**Tried in the game:** the line stopping at the buttons, in French, with Tequila.\n\n**Not tried in the game yet,** only in test programs: a New Game, a route put aside an"
+      }
     }
   ]
 }
