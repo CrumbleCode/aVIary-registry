@@ -14,10 +14,10 @@
     "en": "Use iFruit on Android or the web for live touch controls, GPS, calls and Camera Pro."
   },
   "description": {
-    "en": "Keep the game in third person while you tap, scroll and swipe through the live iFruit on Android or in a browser. Adjust stream quality and use supported phone apps with direct touch.\n\nOn Android, slide to unlock or open GPS straight from the dock. Search places, save favourites, set a waypoint and follow the dashboard mini-map with speed, turns and optional offline voice guidance. No real-world location permission is needed.\n\nAnswer supported story calls on the handset, switch between earpiece, speaker and PC audio, and read message previews on standby. Answer PhoneComms mod calls in game on Vodka. Control Centre adjusts brightness, colours, haptics, sounds and distance units.\n\nAim Camera Pro by touch or stabilized gyro, zoom, switch to selfie mode, take photos and record silent video. Review clips, edit and share photo copies or set a wallpaper. Share an Android app back to the in-game screen with a compatible renderer.\n\nThe project homepage has the full illustrated tour. Images show shared Android features from PengVIn gameplay and sample routes and messages from build 103. Host-specific features vary."
+    "en": "Keep the game in third person while you tap, scroll and swipe through the live iFruit on Android or in a browser. Adjust stream quality and use supported phone apps with direct touch.\n\nOn Android, slide to unlock or open GPS straight from the dock. Search places, save favourites, set a waypoint and follow the dashboard mini-map with speed, turns and optional offline voice guidance. No real-world location permission is needed.\n\nAnswer supported story calls on the handset, switch between earpiece, speaker and PC audio, and read message previews on standby. Answer PhoneComms mod calls in game on Vodka. Control Centre adjusts brightness, colours, haptics, sounds and distance units.\n\nAim Camera Pro by touch or stabilized gyro, zoom, switch to selfie mode, take photos and record silent video. Review clips, edit and share photo copies or set a wallpaper. Share an Android app back to the in-game screen with a compatible renderer.\n\nThe project homepage has the full illustrated tour. Images show shared Android features from PengVIn gameplay and sample routes and messages from build 103. Host-specific features vary.\n\nSuspect Native 3.3.1 support is experimental. Browser pairing and core phone controls were tested on Proton with VISE 1.2.6 and SDL3."
   },
   "how_to_use": {
-    "en": "Use stock Vodka with SDL3 and VISE 0.9.8+. Disable Phone2D, other phone companions and competing camera plugins. Compatible VISE apps can stay enabled. Start the game and open http://127.0.0.1:18767/ on the PC. Install or update the matching Android app (build 103 for v1.1.0), then choose Pair Android securely and scan the new code on a trusted LAN. Return focus to the game. Restart after changing plugins. For the web companion choose Pair a browser instead. Let the HUD settle before opening iFruit. Recording can pause. Native Windows is unverified."
+    "en": "Use stock Vodka with SDL3 and VISE 0.9.8+. For Suspect Native 3.3.1 on Proton, first install the Windows x64 VISE 1.2.6 XInput bundle and SDL3 in Suspect's Native engine folder and configure the Proton XInput override as described in the project setup guide. Disable Phone2D, other phone companions and competing camera plugins. Compatible VISE apps can stay enabled. Start the game and open http://127.0.0.1:18767/ on the PC. Install or update the matching Android app, then choose Pair Android securely and scan the new code on a trusted LAN. Return focus to the game. Restart after changing plugins. For the web companion choose Pair a browser instead. Let the HUD settle before opening iFruit. Recording can pause. Native Windows is unverified."
   },
   "images": [
     "https://raw.githubusercontent.com/iggut/gta6-ifruit-companion/11bb9d2ab8407531907badcea3a9bb106170d8d3/docs/images/showcase/first-dock.webp",
@@ -289,6 +289,29 @@
       "keep_on_update": [],
       "changelog": {
         "en": "Install Android build 103 alongside the updated plugin. Open the interactive GPS map from standby, save places, follow routes through vehicle changes and use the updated Camera Pro and Gallery controls. The lock screen waits for the wallpaper before revealing iFruit. The manager installs only the plugin. Optional touch helpers use the separate installer. Let the HUD settle before opening the phone on Proton. Native Windows remains unverified."
+      }
+    },
+    {
+      "version": "1.1.1",
+      "released": "2027-01-01",
+      "asset": {
+        "url": "https://github.com/iggut/gta6-ifruit-companion/releases/download/v1.1.1/ifruit-companion-vodka-vise.zip",
+        "sha256": "81375ab0510cae544380bd2395ad4eebe46dbb302e8aecbf3bc0fff123076c6a",
+        "size": 7024629
+      },
+      "builds": {
+        "vodka": "untested",
+        "suspect-native": "works"
+      },
+      "install": [
+        {
+          "from": "plugins/ifruit-companion.asi",
+          "to": "{exe}/plugins/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "Adds experimental Suspect Native 3.3.1 support on Proton with VISE 1.2.6 and SDL3. Browser QR pairing, on-foot wake, live portrait video, positional touch and stowing passed with the tested mod stack. Android over Wi-Fi and Camera Pro remain untested on Suspect. The manager installs the plugin. Use the checked installer for optional phone app helpers."
       }
     }
   ]
