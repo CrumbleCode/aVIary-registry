@@ -14,12 +14,12 @@
     "nl": "Zet de tijd stil of vertraag hem."
   },
   "description": {
-    "en": "Freeze the world or play in slow motion, and save up to 10 spots to jump back to. Rewinding is in the name but does not work yet: the maker is still building it.",
-    "nl": "Bevries de wereld of speel in slow motion, en bewaar tot 10 plekken om naar terug te springen. Terugspoelen zit in de naam maar werkt nog niet: de maker bouwt er nog aan."
+    "en": "Rewind what just happened, freeze the world or play in slow motion, and save up to 10 spots to jump back to.",
+    "nl": "Spoel terug wat er net gebeurde, bevries de wereld of speel in slow motion, en bewaar tot 10 plekken om naar terug te springen."
   },
   "how_to_use": {
-    "en": "Z stops time, a tap on Alt starts slow motion and the arrow keys change its speed. \\ opens the settings and Delete puts everything back to normal.",
-    "nl": "Z zet de tijd stil, een tik op Alt start slow motion en de pijltjes regelen de snelheid. \\ opent de instellingen en Delete zet alles weer normaal."
+    "en": "Hold T to rewind. Z stops time, a tap on Alt starts slow motion and the arrow keys change its speed. \\ opens the settings and Delete puts everything back to normal.",
+    "nl": "Houd T ingedrukt om terug te spoelen. Z zet de tijd stil, een tik op Alt start slow motion en de pijltjes regelen de snelheid. \\ opent de instellingen en Delete zet alles weer normaal."
   },
   "images": [
     "https://raw.githubusercontent.com/thomasScratch/RewindVI/main/assets/cover/rewind_vi_cover.png"
@@ -42,6 +42,37 @@
   ],
   "conflicts": [],
   "versions": [
+    {
+      "version": "1.1.7",
+      "released": "2027-01-01",
+      "asset": {
+        "url": "https://github.com/thomasScratch/RewindVI/releases/download/v1.1.7/RewindVI-1.1.7.zip",
+        "sha256": "318bc3162ac20a03be63a61024d05825160ffb90571057573f5bb846fa998c4e",
+        "size": 737371
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "RewindVI/RewindVI.asi",
+          "to": "{mods}/"
+        },
+        {
+          "from": "RewindVI/RewindVI.luau",
+          "to": "{mods}/scripts/"
+        },
+        {
+          "from": "RewindVI/lib/**",
+          "to": "{mods}/scripts/lib/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "# RewindVI v1.1.7\n\nRewindVI **v1.1.7** unifies both native modules into a **single `RewindVI.asi` binary** (a static PE DLL using the `.asi` extension required by `ViceHook v0.28.1` and VODKA) with a **future-proof single-binary updater**, a completely rewritten non-pause **Split-Clock Time Stop** engine with full audio freeze, native **Tequila Launcher** (`engine = \"native\"`) support, full **VODKA** compatibility, a **`Rewind Enabled` toggle** (full buffer release), revamped **ViceMenu live-capture keybind subpages**, and removal of the stale `Rewind Anim` stub.\n\n**Compatibility:** GTA VI `1.0.2.1` (Xbox Series build `1794606036`, `TimeDateStamp = 0x6AF783D4`), `ViceHook v0.28.1` + `ViceLuau.asi`, Luau `0.751`."
+      }
+    },
     {
       "version": "1.1.2",
       "released": "2026-12-25",
