@@ -154,6 +154,29 @@
       "changelog": {
         "en": "# Dear Diary 3.8.4\n\nThis version keeps saves complete when another mod adds data to them, and starts on runners that convert the game exe. If you use the Save Vault, please update.\n\n**Fixed**\n\n- **Saves with extra data from another mod.** The Vault could show raw ids and wrong dates for them, and put incomplete copies back into the slots. It now keeps every part of a save. Copies that are already incomplete in the Vault can't be repaired. If the slot still holds the full save, it is copied again. (#4)\n- **\"Inactive (unsupported build)\" on LMB 0.9.** Dear Diary now accepts an exe with sections added at the end, as long as the original ones are all in place. (#2) Tequila's native mode should b"
       }
+    },
+    {
+      "version": "3.8.5",
+      "released": "2026-12-31",
+      "asset": {
+        "url": "https://github.com/githmagl/dear-diary/releases/download/v3.8.5/DearDiary-3.8.5-Kerosene.zip",
+        "sha256": "91166b4b07aefd54f59a76ab654d39b3eaacdd8e6e59e9c35f89dff3cbe8013a",
+        "size": 1277481
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "mods/**",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "# Dear Diary 3.8.5\n\nThis version is for the stutter that some of you see about every two seconds on Windows.\n\n**Fixed**\n\n- **Periodic stutter.** Every two seconds Dear Diary searched the game's memory for a mission in progress, and made Windows walk through a large part of it. In free roam that search now only runs at the start, after a load or when a mission ends, and it stops after about 30 seconds of play. I test on Linux, where the stutter doesn't show up, so please tell me in #5 if it is gone for you. (#1, #5)\n\n**Changed**\n\n- Dear Diary now recognises a mission in progress by its checkpoint. In my tests this took about 0.2 seconds, and it also worked at a checkpoint where the old search"
+      }
     }
   ]
 }

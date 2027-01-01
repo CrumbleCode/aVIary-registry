@@ -194,6 +194,29 @@
       "changelog": {
         "en": "Built for players. Shaped by the community.\r\n\r\nThis update brings community-driven improvements to performance, customization, stability, and cross-platform support.\r\n\r\n## Improvements\r\n\r\n- Automated Windows and Linux release builds.\r\n- Shared runtime logic across both platforms.\r\n- Improved English achievement names and descriptions.\r\n- Improved theme rendering performance.\r\n- Improved Hub navigation, scrolling, and mouse interaction.\r\n- Independent navigation sound settings.\r\n- Optional keyboard and controller shortcuts.\r\n- Updated in-game community credits.\r\n\r\n## Fixes\r\n\r\n- Improved achievement progress preservation.\r\n- Fixed Backspace input leaking back into the game.\r\n- Improved Linux k"
       }
+    },
+    {
+      "version": "1.8.3",
+      "released": "2026-12-31",
+      "asset": {
+        "url": "https://github.com/iamdopamine/Meritline/releases/download/v1.8.3/Achievements.dll",
+        "sha256": "868cc271cbfd8d11b798c048b7494607fa59cd01b8bbbf60f7f489932f8247a2",
+        "size": 22515712
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "Achievements.dll",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "This update focuses on Windows and Linux compatibility, controller support, pause menu stability, and an improved achievement experience.\r\n\r\n## What's new\r\n\r\n### Windows\r\n- Fixed pause menu trophy rendering with Windows display scaling.\r\n- Improved trophy positioning in pillarboxed viewports.\r\n- Improved compatibility with Darner and VODKA.\r\n- Fixed keyboard navigation and Hub closing behavior.\r\n- Improved compatibility with VISE and third-party plugins.\r\n- Added native SDL3 controller support on compatible hosts.\r\n\r\n### Linux\r\n- Improved PengVIn integration.\r\n- Added Sony controller identification improvements.\r\n- Improved Guide button and analog stick navigation.\r\n- Improved Unicode font r"
+      }
     }
   ]
 }

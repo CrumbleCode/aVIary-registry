@@ -94,6 +94,35 @@
       "changelog": {
         "en": "First release of **Persistent Cars**: the cars you keep come back every time you load in, parked at your safehouse with their mods.\n\n- Keep up to 12 cars and bikes; each comes back on its own safehouse slot (or where you last left it), made yours, not stolen, tracker off.\n- Mods saved while you drive and put back when the car comes.\n- F2 menu: the CARS card and MY CARS (every kept car with its photo and where it is; Show on map, Teleport there, Bring it here).\n- Registered cars stay the game's: they can't be kept.\n\n**Install:** copy what's in the zip's `mods` folder (`PersistentCars.asi` and the `PersistentCars` folder) into your layer's `mods` folder next to `ViceHook.dll` (0.10 or newer). "
       }
+    },
+    {
+      "version": "1.2.0",
+      "released": "2026-12-31",
+      "asset": {
+        "url": "https://github.com/affifuddin-hazam/persistent-cars/releases/download/v1.2.0/PersistentCars-v1.2.0.zip",
+        "sha256": "4d12fcdafb45e4d4a6d37abc717b6df27a6794765b64f4fd52fd1c8c578d21fe",
+        "size": 84646131
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "mods/PersistentCars.asi",
+          "to": "{mods}/"
+        },
+        {
+          "from": "mods/PersistentCars/**",
+          "to": "{mods}/PersistentCars/"
+        }
+      ],
+      "keep_on_update": [
+        "{mods}/PersistentCars/PersistentCars.ini"
+      ],
+      "changelog": {
+        "en": "**Persistent Cars v1.2.0**\n\n- **See your parking spots.** Highlight Set parking slots here in the F2 menu and every spot lights up on the ground: your kept cars' spots in colour with their number, free ones white. Your parked cars get real lamps under them. The left key sets how bright, 1 to 5; it starts at 3.\n- **Park on a free spot and the car is saved.** Drive any car onto a free spot, get out, and it is a kept car. A kept car parked on another free spot moves its spot there.\n- **LOADOUT at a kept car's trunk.** Open the trunk and the game's own weapon wheel button is there, as it is at the game's personal cars. It takes the place of Stow Longarms at those cars.\n- **Kept cars keep out of "
+      }
     }
   ]
 }

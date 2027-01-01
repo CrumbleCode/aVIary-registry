@@ -725,6 +725,29 @@
       "changelog": {
         "en": "**Leonida-Map-Tracker 1.51** — édition française de Leonida Interactive Map, par Dimouch-Mod. Version dérivée non officielle de [LeonidaInteractiveMap 1.0.0](https://github.com/dimouch-design/Leonida-Map-Tracker/blob/main/docs/README-upstream.md) (MIT).\n\n> Build du jeu `1794606036` (Xbox Series 1.0.2.1) uniquement. VODKA avec **[VISE](https://github.com/letilav0/VISE) 1.2.0 (conseillé)**, ou ViceHook 0.10.0 / 0.3.3. Testé sur une seule machine. À utiliser à vos risques.\n\n## Nouveau dans la 1.51\n\n- **Avec ViceHook seul, des icônes ne disparaissent plus de la carte en pause quand on s'en approche** (mini-carte sur « Repères du jeu ») : coffres jaunes, magazines, sports, commerces… Avec VISE, r"
       }
+    },
+    {
+      "version": "1.52",
+      "released": "2026-12-31",
+      "asset": {
+        "url": "https://github.com/dimouch-design/Leonida-Map-Tracker/releases/download/v1.52/Leonida-Map-Tracker-1.52.zip",
+        "sha256": "fce80efdcac960022d56f1352ca62efac3b14ba06b689eae04c00e74e2b611f6",
+        "size": 8709248
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "Leonida-Map-Tracker-1.52/mods/**",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "**Leonida-Map-Tracker 1.52** — édition française de Leonida Interactive Map, par Dimouch-Mod. Version dérivée non officielle de [LeonidaInteractiveMap 1.0.0](https://github.com/dimouch-design/Leonida-Map-Tracker/blob/main/docs/README-upstream.md) (MIT).\n\n> Build du jeu `1794606036` (Xbox Series 1.0.2.1) uniquement. VODKA avec **[VISE](https://github.com/letilav0/VISE) 1.2.0 (conseillé)**, ou ViceHook 0.10.0 / 0.3.3. Testé sur une seule machine. À utiliser à vos risques.\n\n## Nouveau dans la 1.52\n\n- **Marqueurs dessinés par le jeu sous VODKA Native** (VISE) : le choix « Jeu » du réglage « Marqueurs en pause » y manquait. Par [BJ-Hawk](https://github.com/BJ-Hawk).\n- **En mode Jeu, le nom des ma"
+      }
     }
   ]
 }

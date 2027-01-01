@@ -348,6 +348,35 @@
       "changelog": {
         "en": "This release is a **convenient packaged build** of what is in the repo, not the only way to use NativeQuit.\n\n> [!NOTE]\n> Prefer not to trust a binary? [Clone the source](https://github.com/0xAuro/NativeQuit), run `cargo build --release --locked`, rename `NativeQuit.dll` -> `NativeQuit.asi`, and copy `NativeQuit.ini.example` beside it.\n\n## Install\n\n* Download `NativeQuit-v0.6.0.zip` from the assets below and extract `NativeQuit.asi` and `NativeQuit.ini` into the host **`plugins/`** folder (alongside other VISE modules).\n\n## Changelog\n\n### Features\r\n\r\n* add a Native Quit settings page under VISE Plugins in the Pause Menu (pending an upcoming VISE update to appear; for now, configure options in"
       }
+    },
+    {
+      "version": "0.7.1",
+      "released": "2026-12-31",
+      "asset": {
+        "url": "https://github.com/0xAuro/NativeQuit/releases/download/v0.7.1/NativeQuit-v0.7.1.zip",
+        "sha256": "a6ab79a5d7425398ecc2df13404051f0470f01348f3e9f853cf9e1b123ba009a",
+        "size": 329202
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "NativeQuit.asi",
+          "to": "{exe}/plugins/"
+        },
+        {
+          "from": "NativeQuit.ini",
+          "to": "{exe}/plugins/"
+        }
+      ],
+      "keep_on_update": [
+        "{exe}/plugins/NativeQuit.ini"
+      ],
+      "changelog": {
+        "en": "This release is a **convenient packaged build** of what is in the repo, not the only way to use NativeQuit.\n\n> [!NOTE]\n> Prefer not to trust a binary? [Clone the source](https://github.com/0xAuro/NativeQuit), run `cargo build --release --locked`, rename `NativeQuit.dll` -> `NativeQuit.asi`, and copy `NativeQuit.ini.example` beside it.\n\n## Install\n\n* Download `NativeQuit-v0.7.1.zip` from the assets below and extract `NativeQuit.asi` and `NativeQuit.ini` into the host **`plugins/`** folder (alongside other VISE modules).\n\n## Changelog\n\n### Bug Fixes\r\n\r\n* keep the same randomized exit background visible when switching to the Saving screen after choosing Save and Quit ([e80ff86](https://github.c"
+      }
     }
   ]
 }

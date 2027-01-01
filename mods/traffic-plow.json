@@ -85,6 +85,29 @@
       "changelog": {
         "en": "## Traffic Plow 0.6.2-alpha\n\n**Preview for offline free roam. In-game frame rates and the cause of post-impact stutter still need testing.** The changes reduce work in the script. No change to launch strength, player handling or scoring rules.\n\n- Frequent scores and multipliers use fewer image calls. Two script ticks longer than 120 ms within a second briefly suppress collision effects.\n- Career progress updates immediately in memory. Saves are combined after 0.45 seconds of quiet or about three seconds of continuous scoring. The menu, disabling the mod and normal unload also flush pending progress. An abrupt exit can lose the last few seconds.\n- Open settings with `Ctrl + \\`. Numpad 8/2 sel"
       }
+    },
+    {
+      "version": "0.6.1-alpha",
+      "released": "2026-12-31",
+      "asset": {
+        "url": "https://github.com/3150214587/gta6-traffic-plow/releases/download/v0.6.1-alpha/Traffic-Plow-0.6.1-alpha.zip",
+        "sha256": "ed5e6e475b08e5c22ce5c262d77cf4e4fc0a928a09a58f69bae448a1e2912315",
+        "size": 1434109
+      },
+      "builds": {
+        "victory-bogdy": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "scripts/**",
+          "to": "{exe}/scripts/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "**[Download Traffic-Plow-0.6.1-alpha.zip](https://github.com/3150214587/gta6-traffic-plow/releases/download/v0.6.1-alpha/Traffic-Plow-0.6.1-alpha.zip)** · [English guide](https://github.com/3150214587/gta6-traffic-plow/blob/v0.6.1-alpha/README.md) · [中文说明](https://github.com/3150214587/gta6-traffic-plow/blob/v0.6.1-alpha/README.zh-CN.md) · [HUD preview](https://github.com/3150214587/gta6-traffic-plow/blob/v0.6.1-alpha/docs/hud-0.6.1.mp4)\n\n## Upgrading from 0.3.1-alpha\n\nTraffic Plow now has ten strength levels, seven launch styles, a 60-second challenge and four driving modes. Use Arcade to launch traffic, Smart or Horn to ask for room, or Pass to score overtakes without pushing cars. This ve"
+      }
     }
   ]
 }

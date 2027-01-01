@@ -331,6 +331,29 @@
       "changelog": {
         "en": "New\n- New ride type: getaway driver. Someone needs a pickup. Offered only in a vehicle with two free seats.\n- Start a shift in the app at any time, on foot too. It is no longer tied to one car: change vehicles on the way to a fare without starting the shift again.\n- On a getaway ride you can even change vehicles during the escape.\n\nChanges\n- Rides with several stops are gone.\n- Rush and getaway rides come up more often. Decline one and the next offer is an ordinary ride.\n- Fares behave better again, from getting in to finding their way at the destination.\n- The app has a picture for every one of your most visited locations.\n- A fare that does not fit your BuckMe account is paid in cash.\n\nFix"
       }
+    },
+    {
+      "version": "0.8.1",
+      "released": "2026-12-31",
+      "asset": {
+        "url": "https://github.com/armaku-mods/OberDriver/releases/download/v0.8.1/OberDriver-0.8.1.zip",
+        "sha256": "c892ba77d20c00fb0e5052acdcb2ee77eb88c8536c9a4e44cd58ed198e112ad8",
+        "size": 1994219
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "scripts/**",
+          "to": "{exe}/scripts/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "Changes\n- On a rush ride your fare changes vehicles with you while there is time left.\n- Debloated the ride offers after the last update.\n- Switch to a smaller vehicle on the way to a pickup and fewer fares come along.\n- Running out of fuel with a fare aboard ends the shift, like wrecking the vehicle.\n\nFixes\n- On a getaway ride, police no longer react to your passengers once you have lost them.\n"
+      }
     }
   ]
 }

@@ -197,6 +197,26 @@
       "changelog": {
         "en": "Now called SolaceVI. Your outfits, body types and settings are copied to the new SolaceVI folder by the mod; the old folder stays as a backup."
       }
+    },
+    {
+      "version": "2.0.1",
+      "released": "2026-12-31",
+      "asset": {
+        "url": "https://github.com/relevant3131/outfit-body-manager/releases/download/v2.0.1/OutfitBodyManager-2.0.1-portable.zip",
+        "sha256": "5420783b66111f07d281c6d627b4f78a05c7a4d83191f7217d5ddce7c9d2b22d",
+        "size": 22742577
+      },
+      "builds": {},
+      "install": [
+        {
+          "from": "SolaceVI/SolaceVI.asi",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "<img src=\"https://github.com/relevant3131/outfit-body-manager/raw/v2.0.1/media/page/banner.jpg\" width=\"100%\" alt=\"SolaceVI\">\r\n\r\n**Download `SolaceVI-2.0.1-Setup.exe`** below, close the game and run it. Pick the mods folder your runner loads mods from. No ViceHook yet? Setup offers to put it in for you. In game, hold **R3** and press **D-pad Left**, or press **F3**.\r\n\r\nAlready have an older version? Press **Update Now** in the Windows app, or run the new Setup.\r\n(Portable: the `-portable.zip`, then `install.bat`. Linux and Steam Deck: the `-portable.zip`, then `bash install.sh`.)\r\n\r\n## New in 2.0.1: add-ons\r\n\r\nOther mods can have their own page inside the menu now, and the Windows app gets, u"
+      }
     }
   ]
 }

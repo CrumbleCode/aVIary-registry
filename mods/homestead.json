@@ -458,6 +458,34 @@
       "changelog": {
         "en": "## Homestead 0.5.8\n\n**Two new homes, over 8,000 new pieces to decorate with, and what you remove now stays removed.**\n\n![Kelly County Bungalow and Key Lento Cottage](https://git.gtahub.st/seven/homestead/releases/download/v0.5.8/bungalow-and-cottage.jpg)\n\n### New homes\n\n- **Kelly County Bungalow, $125,000:** two bedrooms, a garage, a drive and a lawn behind a white picket fence. Bikers lived there with their dogs. Take out the dog gate, the mess, the banner and the stains with **H**, or keep them. The beds, dressers, shower, fridge and TV work from the first day.\n- **Key Lento Cottage, $175,000:** a house on stilts by the bay, with two bedrooms, two bathrooms, a deck, a garage underneath, tw"
       }
+    },
+    {
+      "version": "0.6.0",
+      "released": "2026-12-31",
+      "asset": {
+        "url": "https://git.gtahub.st/seven/homestead/releases/download/v0.6.0/Homestead-0.6.0.zip",
+        "sha256": "1e6300633e9d32ba4680f0733db30ac2cbf83dec5f62811e91a8b807a4a47f77",
+        "size": 78545315
+      },
+      "builds": {
+        "larpcity": "untested",
+        "victory": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "homestead.dll",
+          "to": "{mods}/"
+        },
+        {
+          "from": "Homestead/**",
+          "to": "{mods}/Homestead/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "## Homestead 0.6.0\n\n**Fly smuggling jobs from your own hangar, and a download that is almost a quarter smaller.**\n\n![Four of the five hangars](https://git.gtahub.st/seven/homestead/releases/download/v0.6.0/hangars.jpg)\n\n### Before you update\n\nClose the game and back up your saves. **If you update by hand from 0.5.8 or older, do this once:**\n\n1. Open the `Homestead` folder in your launcher's `mods` folder.\n2. If you put pictures of your own in there, copy them somewhere else first.\n3. Delete the folders `pictures`, `properties` and `pets`. Leave everything else in `Homestead` where it is.\n4. Extract the new ZIP over the old files in `mods` and replace them.\n\nThe pictures are one file now. The"
+      }
     }
   ]
 }

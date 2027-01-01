@@ -334,6 +334,29 @@
       "changelog": {
         "en": "## Your cars are safe if you start without the mods\n\nUntil now, one save without the mods was enough to lose every car in your lots. This version can bring them back:\n\n1. **Every save has a list.** Each time the game saves, the mod's list of your cars and lots goes into that save. How each car looks is kept in `ViceGarage cars (automatic).txt`, next to the mod.\n2. **The mod compares.** When you load a save, it checks the list against what the game still has.\n3. **You get asked.** If something is missing, a message says so, and the Cars tab of the ViceGarage app offers to bring it back. Your cars return with their paint and parts, to their old spaces where those are free. It costs nothing.\n\nS"
       }
+    },
+    {
+      "version": "0.6.1",
+      "released": "2026-12-31",
+      "asset": {
+        "url": "https://github.com/vicegarage/vicegarage/releases/download/v0.6.1/ViceGarage-0.6.1.zip",
+        "sha256": "a5a48d24d42c1d5c5a8d7acc3ae3b18654cfd10daa1b9ce8bce599a3642b1b93",
+        "size": 973751
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "ViceGarage.asi",
+          "to": "{exe}/plugins/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "**Lost lots come back by themselves.** If the game saved once while the mod was missing or off, your lots were gone. Now you get them back when you load that save, for free. It works for lots you had got for free in any version, and for bought ones in saves made with 0.6.0 or later. The Cars tab still asks before it brings back the cars that stood in them.\n\n**Traditional Chinese.** The mod's texts follow the game's language. Thanks to matt239768 for the translation ([#6](https://github.com/vicegarage/vicegarage/issues/6)). Names of places stay in English.\n\n**Fixed:**\n- Some players could not leave the ViceGarage app, or use it at all: with a PlayStation controller, or with a mod that changes"
+      }
     }
   ]
 }

@@ -199,6 +199,29 @@
       "changelog": {
         "en": "**Your cars get a wash before their picture is taken.** The game puts some dirt on every car it makes, more or less by chance, and that brown film was in the pictures however clean your car was. It is washed off now. Only the copy in the photo booth is washed: your own car stays as it is, and rust and graffiti stay too, since they are part of the car.\n\n**A new light.** Narrow strips shine along the bodywork, as in a photo studio, so black and dark cars show their shape. The colors stay those of your car. Thanks to JGtm for the idea ([#7](https://github.com/vicegarage/ViceGaragePics/issues/7)).\n\n![The same cars before and now](https://raw.githubusercontent.com/vicegarage/ViceGaragePics/v0.4.0"
       }
+    },
+    {
+      "version": "0.4.1",
+      "released": "2026-12-31",
+      "asset": {
+        "url": "https://github.com/vicegarage/ViceGaragePics/releases/download/v0.4.1/ViceGaragePics-0.4.1.zip",
+        "sha256": "7edf24dcd9ab7f81754906a39b077920e4785319d752d4741e4c80d84d0dd25b",
+        "size": 454010
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "ViceGaragePics.asi",
+          "to": "{exe}/plugins/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "**Fixed:**\n- Some players could not leave the ViceGarage app, or use it at all: with a PlayStation controller, or with a mod that changes the keys, like JF PC Native Controls. The app now hears every button and key the game hears, and Back always gets you out.\n- A car that was impounded when you loaded a save could be without its picture in the delivery app. It shows its last one now.\n- A roof lamp, a wing or anything else held by something thin could be missing from the picture. It stays now. Pictures you already have are not taken again by themselves: use **Take all pictures again** in the ViceGarage app if one of yours is missing a part.\n- In rare cases the mod turned itself off at the st"
+      }
     }
   ]
 }

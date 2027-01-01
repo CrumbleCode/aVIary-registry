@@ -266,6 +266,29 @@
       "changelog": {
         "en": "**Body codes.** Copy a body code from Save Garage (it starts with `SGBODY1-`), then press **Use a Body Code**. It shapes who you're playing, and it's saved with your game. **Take the Body Code Off** turns every body slider off again. Save by hand before your first try.\r\n\r\n**Made for the new Kerosene.** Kerosene 0.15.5 has its own shops, item spawner and saved places, so ours step aside when you have it. What it doesn't have is on a new page, **Codes & Piercings**: outfit codes, body codes and the body piercings. That page also tells you where to find the shops in Kerosene's menu. With an older Kerosene, or without it, everything of ours is still there.\r\n\r\n**NPC hair and clothes.** With the n"
       }
+    },
+    {
+      "version": "0.9.0",
+      "released": "2027-01-01",
+      "asset": {
+        "url": "https://git.gtahub.st/VI-Nexus/Mission-Control/releases/download/v0.9.0/NexusToolkit.asi",
+        "sha256": "b28570d1c3fba8a814955e2d5f3d15d8ea9cdd0442a752752bedf6268433aa8f",
+        "size": 3264000
+      },
+      "builds": {
+        "larp-more-better": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "NexusToolkit.asi",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "**A new installer.** Rebuilt from scratch in VI Nexus's look, with everything the old one could do. It also shows which version each port has, tells you when a game is still open, updates all your ports with one button, remembers folders you add, shows what's new, and can copy a report for when you need help.\r\n\r\n**The mod isn't packed inside the installer any more.** That's the most likely reason some antivirus programs flagged it. It now downloads the mod from this page when you press Install, and checks it's the right file. No internet on that PC? Put `NexusToolkit.asi` beside the installer.\r\n\r\n**The full menu.** If you use Nexus Toolkit's own menu, free items and saved spots are always th"
+      }
     }
   ]
 }

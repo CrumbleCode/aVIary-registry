@@ -96,6 +96,26 @@
       "changelog": {
         "en": "**Full Changelog**: https://github.com/eeoonf/ViceCarSleep/compare/v0.2.0...v0.2.1"
       }
+    },
+    {
+      "version": "0.2.0",
+      "released": "2026-12-30",
+      "asset": {
+        "url": "https://github.com/eeoonf/ViceCarSleep/releases/download/v0.2.0/CarSleep-v0.2.0.zip",
+        "sha256": "96080909c1850a057293a6e41d350ce5715fc293cb9498b13f8e6060206b6248",
+        "size": 185694
+      },
+      "builds": {},
+      "install": [
+        {
+          "from": "CarSleep.asi",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "## What's Changed\n* Prompt, phone and D-Pad fixes, and clearing tiredness by @FeelFried in https://github.com/eeoonf/ViceCarSleep/pull/4\n\n## New Contributors\n* @FeelFried made their first contribution in https://github.com/eeoonf/ViceCarSleep/pull/4\n\n**Full Changelog**: https://github.com/eeoonf/ViceCarSleep/compare/v0.1.1...v0.2.0"
+      }
     }
   ]
 }

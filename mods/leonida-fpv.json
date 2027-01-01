@@ -207,6 +207,35 @@
       "changelog": {
         "en": "## The big one: your drone stays put on the ground\n\n- **No more shaking after you land.** A landed drone now stands still with the throttle at zero, even while it's armed and on rough ground. It used to rock and make small hops.\n- **No more falling through the map.** If you landed far away and well below your character, the game stopped loading the ground there and the drone dropped through it. The ground now stays loaded under your drone.\n\n## New\n\n- **Tequila and Vodka Continued are supported**, and Setup finds both. Tequila's experimental native renderer works too, tested on Tequila 0.8.1.\n- **Your OSD stays on screen while you record without it.** With `OSD in video` off, you still see yo"
       }
+    },
+    {
+      "version": "1.4.0",
+      "released": "2026-12-31",
+      "asset": {
+        "url": "https://github.com/0x-denzel/LeonidaFPV/releases/download/v1.4.0/LeonidaFPV-v1.4.0.zip",
+        "sha256": "c9e7648fc397c38d063f1889d01467121ccf71ef2e47edee3371ebf60feaac41",
+        "size": 41952203
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "Larp/mods/LeonidaFPV.dll",
+          "to": "{mods}/"
+        },
+        {
+          "from": "Larp/mods/LeonidaFPV/**",
+          "to": "{mods}/LeonidaFPV/"
+        }
+      ],
+      "keep_on_update": [
+        "{mods}/LeonidaFPV/mods/leonida_fpv.toml"
+      ],
+      "changelog": {
+        "en": "## The whole menu in 8 languages\n\nEvery row, value, hint and panel now follows `ABOUT → Language`. Before, only the tabs and the About page did. Chinese (简体中文), Japanese (日本語) and Ukrainian (Українська) join English, Spanish, Portuguese (BR), French and German.\n\n## New\n\n- **Stick modes 1 to 4 on gamepads.** Set `Stick mode` in the `RADIO` tab and it works at once on Xbox and PlayStation gamepads. It stays saved.\n- **Arm without a switch.** If nothing is bound to Arm on your radio, hold the throttle down and yaw right for about a second. Yaw left disarms, on the ground only. Your OSD shows how, and where to bind a switch instead. If you already have an Arm switch, nothing changes.\n\nWithout an"
+      }
     }
   ]
 }

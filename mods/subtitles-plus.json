@@ -134,6 +134,31 @@
       "changelog": {
         "en": "## What's new\r\n\r\n- Support for Tequila 0.8.1.\r\n- After changing the channel on a TV, the subtitles of the previous channel no longer stay on.\r\n\r\n## What's next\r\n\r\n- Tequila's native version: support is included in this release but still untested. Feedback is welcome.\r\n- More languages, starting with Spanish and Russian.\r\n- Subtitles for Snapmatic videos.\r\n\r\n## Download\r\n\r\n- `SubtitlesPlus-1.0.2.zip`: unpack it and run `Install.cmd`, or copy `SubtitlesPlus.asi` and the `SubtitlesPlus` folder into VISE's `plugins` folder.\r\n- `SubtitlesPlus-1.0.2-vise-manager.zip`: the same mod without the installer, for VISE Manager.\r\n\r\nIf you already have 1.0.0, install it the same way over the old one. Your "
       }
+    },
+    {
+      "version": "1.3.0",
+      "released": "2026-12-31",
+      "asset": {
+        "url": "https://github.com/nemojinn/subtitles-plus/releases/download/v1.3.0/SubtitlesPlus-1.3.0.zip",
+        "sha256": "60e6e90a4344265cd96791371498d077d30841b4f53ea1c8c7d4eb270218e330",
+        "size": 89032756
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "plugins/**",
+          "to": "{exe}/plugins/"
+        }
+      ],
+      "keep_on_update": [
+        "{exe}/plugins/SubtitlesPlus/SubtitlesPlus.ini"
+      ],
+      "changelog": {
+        "en": "## What's new in 1.3\r\n\r\n**New**\r\n\r\n- New installer. It finds VISE with any launcher, such as Vodka, Vodka Continued, Tequila, LMB, Darner and Suspect, and can install to several at once. The one you played last is on top, and backups and downloads stay out of the list.\r\n- Installer for Linux, for launchers that use Proton such as PengVIn.\r\n- Spanish for all of the street talk, about 418,000 lines. 1.2 had 51,000.\r\n- Portuguese (Brazil) for the radio, podcasts, TV, phone videos, police radio and street talk.\r\n- Two languages at once: when somebody on the radio or TV speaks Spanish, the Spanish is in grey and its translation underneath. The new setting Foreign languages shows both, the origina"
+      }
     }
   ]
 }

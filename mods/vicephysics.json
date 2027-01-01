@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "id": "vicephysics",
-  "name": "VicePhysics",
+  "name": "ViceDynamics",
   "author": "Everest3111",
   "homepage": "https://github.com/Everest3111/ViceDynamics",
   "license": "MIT",
@@ -10,16 +10,16 @@
     "characters"
   ],
   "summary": {
-    "en": "Tails, ears and hair of VicePeds characters move by themselves.",
-    "nl": "Staarten, oren en haar van VicePeds-personages bewegen vanzelf."
+    "en": "Tails, ears, hair and eyes of VicePeds characters move by themselves.",
+    "nl": "Staarten, oren, haar en ogen van VicePeds-personages bewegen vanzelf."
   },
   "description": {
-    "en": "Gives characters you add with VicePeds a tail, ears and hair that swing as you move, and a clear first-person view. Made for furry avatars; other models can need preparation first. Has no character models in it.",
-    "nl": "Geeft personages die je met VicePeds toevoegt een staart, oren en haar die meebewegen, en een vrij zicht in first person. Gemaakt voor furry-avatars; andere modellen hebben soms eerst voorbereiding nodig. Er zitten geen personagemodellen in."
+    "en": "Called VicePhysics before. Gives characters you add with VicePeds a tail, ears and hair that swing as you move, and a clear first-person view. Made for furry avatars; other models can need preparation first. Has no character models in it.",
+    "nl": "Heette eerst VicePhysics. Geeft personages die je met VicePeds toevoegt een staart, oren en haar die meebewegen, en een vrij zicht in first person. Gemaakt voor furry-avatars; andere modellen hebben soms eerst voorbereiding nodig. Er zitten geen personagemodellen in."
   },
   "how_to_use": {
-    "en": "Put your character in the game with VicePeds first, then just move. With Kerosene the settings are under Addons, VicePhysics.",
-    "nl": "Zet eerst je personage in het spel met VicePeds en beweeg gewoon. Met Kerosene staan de instellingen bij Addons, VicePhysics."
+    "en": "Put your character in the game with VicePeds first, then just move. With Kerosene the settings are under Addons, ViceDynamics.",
+    "nl": "Zet eerst je personage in het spel met VicePeds en beweeg gewoon. Met Kerosene staan de instellingen bij Addons, ViceDynamics."
   },
   "images": [
     "https://raw.githubusercontent.com/Everest3111/ViceDynamics/main/docs/preview.gif"
@@ -80,6 +80,28 @@
       "keep_on_update": [],
       "changelog": {
         "en": "The first release: moving tails, ears, manes and hair, the hidden head in first person, first person with the phone, hands that reach the mouth when eating and drinking, and the tail hidden in cars, planes and helicopters. Every setting shows its default in the menu.\r\n\r\n**Install:** close the game, unzip, and put `VicePhysics.asi` into the `mods` folder next to `ViceHook.dll`. [More](https://github.com/Everest3111/VicePhysics#install)\r\n\r\nA character needs the right joints before anything on it moves: see [Will it work with my character?](https://github.com/Everest3111/VicePhysics#will-it-work-with-my-character)\r\n\r\n**Known limits**\r\n- Phone calls switch to first person too. 0.13.3-rc1 changes"
+      }
+    },
+    {
+      "version": "0.15.0",
+      "released": "2026-12-31",
+      "asset": {
+        "url": "https://github.com/Everest3111/ViceDynamics/releases/download/v0.15.0/ViceDynamics-0.15.0.zip",
+        "sha256": "c301d3c502579ea88abc12d84cf2def447ee82155808434e247f9189c30ee558",
+        "size": 256818
+      },
+      "builds": {
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "ViceDynamics.asi",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "VicePhysics is called ViceDynamics now.\n\n- Works on new characters too, not only in Jason's or Lucia's place.\n- Moving eyes, and facial expressions (experimental).\n- Smoother tails with up to twelve bones.\n- Stay Clean: dirt and blood go away by themselves.\n- Fixed: tail, ears and hair moved the wrong way in turns and runs."
       }
     }
   ]

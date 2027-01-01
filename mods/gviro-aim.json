@@ -151,6 +151,26 @@
       "changelog": {
         "en": "## gVIro Aim (`GyroAim`) v0.5.0\r\n\r\nSeparate gyro sensitivity for sniper rifles, and an option to invert left and right.\r\n\r\n### What's New\r\n- **Sniper sensitivity:** new **Sniper Horizontal** and **Sniper Vertical** rows in the overlay (`F4` or RB + D-pad down) set the gyro speed while you aim a sniper rifle with L2 / LT. All other guns, and walking around with a sniper rifle, keep your normal sensitivity. In `GyroAim.ini` these are `sniper_sensitivity_x` and `sniper_sensitivity_y`. Suggested by [jucaTHOR](https://github.com/SixEyedVixen/gVIro-Aim/issues/6).\r\n- **Invert Horizontal:** reverses left and right gyro aiming, next to the existing **Invert Vertical**. In `GyroAim.ini` this is `inver"
       }
+    },
+    {
+      "version": "0.5.5",
+      "released": "2026-12-31",
+      "asset": {
+        "url": "https://github.com/SixEyedVixen/gVIro-Aim/releases/download/v0.5.5/GyroAim-v0.5.5-win64.zip",
+        "sha256": "8953b87ca0322cf9f27815b2eea72a4b3e519736c7d7feb11f63a353f6831a82",
+        "size": 421654
+      },
+      "builds": {},
+      "install": [
+        {
+          "from": "GyroAim.dll",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "## gVIro Aim (`GyroAim`) v0.5.5\r\n\r\nSniper sensitivity for more weapons and the binoculars, steadier gyro on some third-party controllers, and a big update for PengVIn (Linux).\r\n\r\n### What's New\r\n- **More sniper rifles:** sniper sensitivity now also covers the special variants of the five sniper rifles (such as the Hunter's Laird 350 and FIB SM-69), four more sniper rifles from the game's files, and the **binoculars**. Weapon list by [jucaTHOR](https://github.com/SixEyedVixen/gVIro-Aim/pull/10).\r\n- **PengVIn settings and hotkeys:** every GyroAim setting is now in PengVIn's own menu (**Pause → Settings → PengVIn → Mods → GyroAim**), and the overlay, gyro on/off and tilt steering recentre have "
+      }
     }
   ]
 }
