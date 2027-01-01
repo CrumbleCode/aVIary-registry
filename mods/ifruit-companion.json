@@ -11,19 +11,27 @@
     "camera"
   ],
   "summary": {
-    "en": "Use the live iFruit from Android or a browser while playing in third person."
+    "en": "Use iFruit on Android or the web for live touch controls, GPS, calls and Camera Pro."
   },
   "description": {
-    "en": "Stream the native iFruit to Android or a browser while playing in third person. Single VISE plugin for stock Vodka with built-in QR pairing, touch, gyro aiming and camera controls."
+    "en": "Keep the game in third person while you tap, scroll and swipe through the live iFruit on Android or in a browser. Adjust stream quality and use supported phone apps with direct touch.\n\nOn Android, slide to unlock or open GPS straight from the dock. Search places, save favourites, set a waypoint and follow the dashboard mini-map with speed, turns and optional offline voice guidance. No real-world location permission is needed.\n\nAnswer supported story calls on the handset, switch between earpiece, speaker and PC audio, and read message previews on standby. Answer PhoneComms mod calls in game on Vodka. Control Centre adjusts brightness, colours, haptics, sounds and distance units.\n\nAim Camera Pro by touch or stabilized gyro, zoom, switch to selfie mode, take photos and record silent video. Review clips, edit and share photo copies or set a wallpaper. Share an Android app back to the in-game screen with a compatible renderer.\n\nThe project homepage has the full illustrated tour. Images show shared Android features from PengVIn gameplay and sample routes and messages from build 103. Host-specific features vary."
   },
   "how_to_use": {
-    "en": "Use stock Vodka with SDL3 and VISE. Disable Phone2D, other phone companions and competing camera plugins. Compatible VISE apps can stay enabled. Start the game and open http://127.0.0.1:18767/ on the PC. Install or update the Android app, then choose Pair Android securely and scan the new code on a trusted LAN. Return focus to the game. Restart after changing plugins."
+    "en": "Use stock Vodka with SDL3 and VISE 0.9.8+. Disable Phone2D, other phone companions and competing camera plugins. Compatible VISE apps can stay enabled. Start the game and open http://127.0.0.1:18767/ on the PC. Install or update the matching Android app (build 103 for v1.1.0), then choose Pair Android securely and scan the new code on a trusted LAN. Return focus to the game. Restart after changing plugins. For the web companion choose Pair a browser instead. Let the HUD settle before opening iFruit. Recording can pause. Native Windows is unverified."
   },
   "images": [
-    "https://raw.githubusercontent.com/iggut/gta6-ifruit-companion/main/docs/images/android-setup.png",
-    "https://raw.githubusercontent.com/iggut/gta6-ifruit-companion/main/docs/images/android-home.png",
-    "https://raw.githubusercontent.com/iggut/gta6-ifruit-companion/main/docs/images/android-controls.png",
-    "https://raw.githubusercontent.com/iggut/gta6-ifruit-companion/main/docs/images/vodka-standalone.png"
+    "https://raw.githubusercontent.com/iggut/gta6-ifruit-companion/11bb9d2ab8407531907badcea3a9bb106170d8d3/docs/images/showcase/first-dock.webp",
+    "https://raw.githubusercontent.com/iggut/gta6-ifruit-companion/11bb9d2ab8407531907badcea3a9bb106170d8d3/docs/images/showcase/finalhome.webp",
+    "https://raw.githubusercontent.com/iggut/gta6-ifruit-companion/11bb9d2ab8407531907badcea3a9bb106170d8d3/docs/images/showcase/panel.webp",
+    "https://raw.githubusercontent.com/iggut/gta6-ifruit-companion/11bb9d2ab8407531907badcea3a9bb106170d8d3/docs/images/showcase/android-standby-route.webp",
+    "https://raw.githubusercontent.com/iggut/gta6-ifruit-companion/11bb9d2ab8407531907badcea3a9bb106170d8d3/docs/images/showcase/android-gps-route.webp",
+    "https://raw.githubusercontent.com/iggut/gta6-ifruit-companion/11bb9d2ab8407531907badcea3a9bb106170d8d3/docs/images/showcase/android-gps-overview.webp",
+    "https://raw.githubusercontent.com/iggut/gta6-ifruit-companion/11bb9d2ab8407531907badcea3a9bb106170d8d3/docs/images/showcase/finalcam.webp",
+    "https://raw.githubusercontent.com/iggut/gta6-ifruit-companion/11bb9d2ab8407531907badcea3a9bb106170d8d3/docs/images/showcase/finalvideo.webp",
+    "https://raw.githubusercontent.com/iggut/gta6-ifruit-companion/11bb9d2ab8407531907badcea3a9bb106170d8d3/docs/images/showcase/finaledit.webp",
+    "https://raw.githubusercontent.com/iggut/gta6-ifruit-companion/11bb9d2ab8407531907badcea3a9bb106170d8d3/docs/images/showcase/android-text.webp",
+    "https://raw.githubusercontent.com/iggut/gta6-ifruit-companion/11bb9d2ab8407531907badcea3a9bb106170d8d3/docs/images/showcase/android-connected.webp",
+    "https://raw.githubusercontent.com/iggut/gta6-ifruit-companion/11bb9d2ab8407531907badcea3a9bb106170d8d3/docs/images/showcase/android-catalog-message.webp"
   ],
   "claims": {
     "files": [
