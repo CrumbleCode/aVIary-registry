@@ -201,6 +201,40 @@
       "changelog": {
         "en": "## What's New\n- **Top-Left Notifications**: Notifications now render in a sleek top-left overlay card so they no longer overlap the minimap HUD or Kerosene notifications (falls back to `showNotification` if 2D overlay drawing is unavailable).\n- **Clean Startup Notice & GitHub Update Checker**: Startup toast now shows a clean `leaveret's QoL loaded` message and appends `Update available (vX.Y.Z)` when a newer GitHub Release exists. Controlled via `general.check_for_updates` in `LeaveretsQoL.json` (zero network calls or `winhttp.dll` load when disabled).\n- **Commented, Auto-Backfilling Configs**: All config files now include concise `//` comments explaining each option, and existing user confi"
       }
+    },
+    {
+      "version": "2.9.0",
+      "released": "2027-01-01",
+      "asset": {
+        "url": "https://github.com/leaveret/leaverets-qol/releases/download/v2.9.0/LeaveretsQoL-v2.9.0.zip",
+        "sha256": "fefa6e2e099fc4737153661488cfbf7ad1caea3d96cfa2dc992a99e0422bd0b2",
+        "size": 399343
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "LeaveretsQoL.asi",
+          "to": "{exe}/plugins/"
+        },
+        {
+          "from": "LeaveretsQoL/**",
+          "to": "{exe}/plugins/LeaveretsQoL/"
+        }
+      ],
+      "keep_on_update": [
+        "{exe}/plugins/LeaveretsQoL/LeaveretsQoL.json",
+        "{exe}/plugins/LeaveretsQoL/background_eco/config.json",
+        "{exe}/plugins/LeaveretsQoL/custom_markers/config.json",
+        "{exe}/plugins/LeaveretsQoL/permanent_hud_elements/config.json",
+        "{exe}/plugins/LeaveretsQoL/responsive_minimap/config.json",
+        "{exe}/plugins/LeaveretsQoL/unlimited_map_zoom/config.json"
+      ],
+      "changelog": {
+        "en": "## What's New in v2.9.0\n\n- **HUD Reveal Toggle (`hud_reveal_toggle`):** Turns the HUD Reveal key (`Z`) into a clean on/off toggle instead of auto-fading after a few seconds.\n  - Tap `Z` once to keep the HUD visible indefinitely; tap `Z` again to hide it cleanly via the game's native dismiss path.\n  - Hold `Z` (expanded map), cutscenes, and Pause Menu auto-hide continue to work natively.\n  - Keeps the reveal clock ticking live every in-game minute while toggled on (even with `permanent_hud_elements` disabled).\n  - Pure zero-hook data write to `CHudRevealController::revealDurationMs` with exact byte-signature verification, `VirtualQuery` + SEH guards, and automatic restoration on hot-reload di"
+      }
     }
   ]
 }

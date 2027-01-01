@@ -258,6 +258,43 @@
       "changelog": {
         "en": "**Garage Lens 0.6.1 beta** fixes missing Scooter Bros previews on Tequila Native and other Windows builds that add sections to the game image. All 413 portraits are included.\n\n[Windows setup](https://github.com/GreyTheImp/Garage-Lens/releases/download/v0.6.1/Garage-Lens-Setup.exe) · [Manual ZIP](https://github.com/GreyTheImp/Garage-Lens/releases/download/v0.6.1/Garage-Lens-0.6.1-manual.zip) · [SHA-256 checksums](https://github.com/GreyTheImp/Garage-Lens/releases/download/v0.6.1/SHA256SUMS.txt)\n\n### Which folder should I use?\n\n- **Tequila Classic** uses the main folder beside `tequila.exe`.\n- **Tequila Native** can use that same VISE installation. If the latest `vise.log` starts in `native`, "
       }
+    },
+    {
+      "version": "0.6.2",
+      "released": "2027-01-01",
+      "asset": {
+        "url": "https://github.com/GreyTheImp/Garage-Lens/releases/download/v0.6.2/Garage-Lens-0.6.2-manual.zip",
+        "sha256": "8fbdb605db6f65c36f0d23a50c675ea4a9e65536f8123bb285ac67ba5911f4df",
+        "size": 92632791
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "plugins/**",
+          "to": "{exe}/plugins/"
+        },
+        {
+          "from": "scripts/**",
+          "to": "{exe}/scripts/"
+        }
+      ],
+      "keep_on_update": [
+        "{exe}/plugins/GarageLens/GarageLens.ini"
+      ],
+      "ini": [
+        {
+          "file": "{exe}/vise.ini",
+          "section": "vise",
+          "key": "enable_overlay",
+          "value": "true"
+        }
+      ],
+      "changelog": {
+        "en": "**Garage Lens 0.6.2 beta** adds automatic detection of **CNF 2.0** on Windows and updates the tested VISE bundle to **1.2.6**. The default preview stays beside the phone. All 413 Studio portraits are included.\r\n\r\n[Windows setup](https://github.com/GreyTheImp/Garage-Lens/releases/download/v0.6.2/Garage-Lens-Setup.exe) · [Manual ZIP](https://github.com/GreyTheImp/Garage-Lens/releases/download/v0.6.2/Garage-Lens-0.6.2-manual.zip) · [SHA-256 checksums](https://github.com/GreyTheImp/Garage-Lens/releases/download/v0.6.2/SHA256SUMS.txt)\r\n\r\n### Install or update on CNF 2.0\r\n\r\n1. Close the game and the mod manager. Run setup and select `bin/cnf.exe` or drop the CNF folder onto setup.\r\n2. If you alrea"
+      }
     }
   ]
 }

@@ -239,6 +239,29 @@
       "changelog": {
         "en": "## VIStancer v1.4.1 — Brake Disc & Caliper Scaling, Rolling Tire Collider Fix, Aftermarket Rim Fix & Smooth Presets\n\n### Added\n- **Brake Customisation Toggle (`ON` / `OFF`) + Independent Brake Disc & Caliper Scaling:**\n  - Available in **Advanced Mode → `WHEELS`** (independent Front & Rear axles, respecting `Sync Front & Rear`) and **Basic Mode → `QUICK TUNE`** (synced all-wheel sliders).\n  - Independently scale **Brake Disc Size (`50%–220%`)** and **Brake Caliper Size (`50%–220%`)** in real time via GTA VI's native `brakedisc_*` and `caliper_*` draw attachments (`FindAttachmentsByHash` + `CWheel+0x12A4`, now **18/18 verified RVAs**).\n  - Persisted per-car, per-model, and in Custom Slots (`p"
       }
+    },
+    {
+      "version": "1.5.0",
+      "released": "2027-01-01",
+      "asset": {
+        "url": "https://github.com/Bepsiii/VIStancer/releases/download/v1.5.0/VIStancer-v1.5.0-windows-x64.zip",
+        "sha256": "55155f09bdbdd7ae4c6a4f04312451d89442a616b1e803c240f1a9314e8f5cfb",
+        "size": 277625
+      },
+      "builds": {},
+      "install": [
+        {
+          "from": "plugins/**",
+          "to": "{exe}/plugins/"
+        }
+      ],
+      "keep_on_update": [
+        "{exe}/plugins/VIStancer.ini",
+        "{exe}/plugins/VIStancer/presets.ini"
+      ],
+      "changelog": {
+        "en": "## What's New in VIStancer v1.5.0\n\n### Real Adjustable Steering Angle (`Max Steering Angle`)\n- Adjust each vehicle's real handling front-wheel steering lock (`-20°` to `+35°`, clamped `12°–75°` total) in **STANCE → Camber & Steering Lock** (Advanced) or **QUICK TUNE → Stance & Steering** (Basic).\n- Directly updates `DriveHandlingData` `fSteeringLock` (`+0x08`) and its cached inverse (`+0x0C`) with runtime structural guards and per-model stock caching — automatically restores stock on vehicle exit, vehicle switch, reset to stock, or plugin unload.\n- Includes live `Steer Lock` readout in **INFO**, `+18°` built into the **Drift Spec** preset, and full `presets.ini` persistence (`steering_lock_d"
+      }
     }
   ]
 }

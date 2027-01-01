@@ -231,6 +231,34 @@
       "changelog": {
         "en": "**Back up your story saves first.** Curbside spends your game money and sells cars for good.\n\n### New in 1.5.1\n- When you write an ad, the row **Buyer: Normal** now reads **Buyer comes: Normal speed**. It was never clear that it means how fast somebody shows up at that price. Nothing else changed.\n\nEverything below came with 1.5.\n\n### New: upgrades are worth something\nParts from the mod shop now raise what your car brings, whether you sell it or trade it in.\n\n- **Engine, transmission, nitrous, turbo, supercharger, air intake, suspension and drivetrain** add half of their shop price at a dealer, and 65% with a private buyer.\n- **Bodywork** adds 25% at a dealer and 35% with a private buyer.\n- "
       }
+    },
+    {
+      "version": "1.5.2",
+      "released": "2027-01-01",
+      "asset": {
+        "url": "https://github.com/HoodRaticus/Curbside/releases/download/v1.5.2/Curbside-1.5.2.zip",
+        "sha256": "9a2cbec7870a97eadb82a4588e62842991e88f0bcda158b4a808952dbf916602",
+        "size": 554509
+      },
+      "builds": {
+        "larp-more-better": "untested",
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "plugins/**",
+          "to": "{exe}/plugins/"
+        },
+        {
+          "from": "scripts/**",
+          "to": "{exe}/scripts/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "**Back up your story saves first.** Curbside spends your game money and sells cars for good.\n\n### New in 1.5.2\n- **Buyer comes** in the ad now counts your **Buyers come** setting too (Settings > General). With Faster, the row still said \"Normal speed\". The waiting time itself was always right.\n\n### New in 1.5.1\n- **Buyer: Normal** in the ad became **Buyer comes: Normal speed**, so it is clear that it means how fast somebody shows up at that price.\n\nEverything below came with 1.5.\n\n### New: upgrades are worth something\nParts from the mod shop now raise what your car brings, whether you sell it or trade it in.\n\n- **Engine, transmission, nitrous, turbo, supercharger, air intake, suspension and "
+      }
     }
   ]
 }
