@@ -260,6 +260,28 @@
       "changelog": {
         "en": "Driving directions, Camera Pro and VISE Apps support. Install the bundled Android update. The manager installs only the plugin. The optional Apps, Palmshift and TRAP touch helpers require the separate checked installer."
       }
+    },
+    {
+      "version": "1.1.0",
+      "released": "2027-01-01",
+      "asset": {
+        "url": "https://github.com/iggut/gta6-ifruit-companion/releases/download/v1.1.0/ifruit-companion-vodka-vise.zip",
+        "sha256": "252ff84848a8f0848e51324fd3ce3c1dcbb84cd36901c3576d8bc0b6e6a49dd0",
+        "size": 7022013
+      },
+      "builds": {
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "plugins/ifruit-companion.asi",
+          "to": "{exe}/plugins/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "Install Android build 103 alongside the updated plugin. Open the interactive GPS map from standby, save places, follow routes through vehicle changes and use the updated Camera Pro and Gallery controls. The lock screen waits for the wallpaper before revealing iFruit. The manager installs only the plugin. Optional touch helpers use the separate installer. Let the HUD settle before opening the phone on Proton. Native Windows remains unverified."
+      }
     }
   ]
 }
