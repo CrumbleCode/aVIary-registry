@@ -1,0 +1,70 @@
+{
+  "schema": 1,
+  "id": "leonida-yachts",
+  "name": "Leonida Yachts",
+  "author": "Paradox101",
+  "homepage": "https://github.com/Paradox101/leonida-yachts",
+  "kind": "mod",
+  "category": [
+    "gameplay",
+    "vehicles"
+  ],
+  "summary": {
+    "en": "Buy a yacht to live on, and sail it yourself or let a captain do it.",
+    "nl": "Koop een jacht om op te wonen, en vaar zelf of laat een kapitein varen."
+  },
+  "description": {
+    "en": "Three yachts with beds, TV, music, cooking, a wardrobe, an interior editor and a mod shop. The captain sails to your waypoint, plans around land and low bridges, and brings the yacht to you on shore. Made and tested on Tequila with game version 1.0.2.1. Do not use it together with Yacht Life. Works with Leonida Fuel.",
+    "nl": "Drie jachten met bedden, tv, muziek, een keuken, een kledingkast, een inrichtingsmodus en een modshop. De kapitein vaart naar je markering, plant om land en lage bruggen heen, en brengt het jacht naar je toe als je aan wal staat. Gemaakt en getest op Tequila met spelversie 1.0.2.1. Gebruik het niet samen met Yacht Life. Werkt samen met Leonida Fuel."
+  },
+  "how_to_use": {
+    "en": "Back up your saves first. Take out your phone, open Leonida Yachts and buy a yacht. Aboard, each bed, TV and helm shows its button when you stand next to it. You refuel and find the mod shop at the boat pumps of the marinas.",
+    "nl": "Maak eerst een kopie van je saves. Pak je telefoon, open Leonida Yachts en koop een jacht. Aan boord toont elk bed, elke tv en het roer de knop als je ernaast staat. Tanken en de modshop vind je bij de bootpompen in de jachthavens."
+  },
+  "images": [
+    "https://raw.githubusercontent.com/Paradox101/leonida-yachts/main/images/cover.jpg",
+    "https://raw.githubusercontent.com/Paradox101/leonida-yachts/main/images/features.jpg",
+    "https://raw.githubusercontent.com/Paradox101/leonida-yachts/main/images/phone-app.png",
+    "https://raw.githubusercontent.com/Paradox101/leonida-yachts/main/images/skyline.jpg",
+    "https://raw.githubusercontent.com/Paradox101/leonida-yachts/main/images/deck-night.jpg"
+  ],
+  "claims": {
+    "files": [],
+    "hotkeys": []
+  },
+  "requires": [
+    {
+      "id": "vise"
+    }
+  ],
+  "conflicts": [],
+  "versions": [
+    {
+      "version": "1.0.0",
+      "released": "2027-01-01",
+      "asset": {
+        "url": "https://github.com/Paradox101/leonida-yachts/releases/download/v1.0.0/leonida-yachts-1.0.0.zip",
+        "sha256": "2c9a0499967c8bbe056654d4a8c94ffce476770ca743f1b134799362e820ff59",
+        "size": 23657879
+      },
+      "builds": {
+        "tequila": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "leonida-yachts-1.0.0/scripts/**",
+          "to": "{exe}/scripts/"
+        },
+        {
+          "from": "leonida-yachts-1.0.0/plugins/*.asi",
+          "to": "{exe}/plugins/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "![Leonida Yachts](https://raw.githubusercontent.com/Paradox101/leonida-yachts/main/images/cover.jpg)\n\n**Buy a yacht and live on it.** Sail it yourself or let a captain do it, and sleep, cook, watch TV and change clothes aboard.\n\n![Overview of all features](https://raw.githubusercontent.com/Paradox101/leonida-yachts/main/images/features.jpg)\n\n**What is in it**\n- **Three yachts:** the Dibnah, the CB69 and the Yakuruna. Photos and prices are in the phone app\n- **A captain** who plans the route, moors, refuels on the way and brings the yacht to you\n- **Life aboard:** seats, beds, TV, music, cooking, the wardrobe and your partner\n- **Interior editor** and **mod shop**, with your own colors and the name on the stern\n- **Fuel, thrusters, mood lights, swim and dive spots**\n- **Start screen** to choose where you begin. Off by default: turn it on under *Yacht* in the phone app\n- **Your language.** The mod follows the language of the game, 13 in all\n\n**Install**\n1. Back up your save and **close the game**. You need GTA VI story mode 1.0.2.1 and VISE Luau.\n2. Download `leonida-yachts-1.0.0.zip` below and unpack it.\n3. In the unpacked folder, run `powershell -ExecutionPolicy Bypass -File install.ps1 -Game \"C:\\Path\\To\\Game\"`.\n4. Start story mode and open **Leonida Yachts** on your phone.\n\nComing from Yacht Life: Extended? Install over it: you keep your yacht.\n\n**Good to know**\n- Tested on one PC, on Tequila Native, mostly with the Dibnah. The fittings of the CB69 and the Yakuruna are new\n- On the CB69 you sleep on a day bed on the upper deck, without the game's own bed scene\n- The wardrobe has only been tested together with Immersive Camping\n- Only English has been seen in the game. The translations have not been checked by native speakers, corrections are welcome\n- Uses [Leonida Fuel](https://github.com/Paradox101/leonida-fuel) for refueling when you have it\n\nControls, known limits and help are in the [README](https://github.com/Paradox101/leonida-yachts#readme), credits in [CREDITS.md](https://github.com/Paradox101/leonida-yachts/blob/main/CREDITS.md).\n\n**SHA-256** of `leonida-yachts-1.0.0.zip`:\n```\n2c9a0499967c8bbe056654d4a8c94ffce476770ca743f1b134799362e820ff59\n```\nCheck it in PowerShell with `Get-FileHash leonida-yachts-1.0.0.zip`."
+      }
+    }
+  ]
+}

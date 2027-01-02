@@ -4,7 +4,10 @@
 # Experimental, and moves the player's saves to a new plugin.
 perpetuity 0.7.2-alpha
 perpetuity 0.7.3-alpha
+perpetuity 0.7.4-alpha
+perpetuity 0.7.5-alpha
 # A separate edition for ViceHook; the listed one is for VISE.
 vault-breach 2.5.0-vicehook
 # More than 20,000 files, which aVIary does not unpack.
 vice-living 1.29
+vice-living 1.30

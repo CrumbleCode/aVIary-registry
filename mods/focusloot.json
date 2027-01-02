@@ -123,6 +123,28 @@
       "changelog": {
         "en": "**[下载 Windows x64 插件 · Download FocusLoot-v3.1.0-win64.zip](https://github.com/blakceyes/FocusLoot/releases/download/v3.1.0/FocusLoot-v3.1.0-win64.zip)**\n\n## GTA VI 专注拾取\n\n进入单机故事模式的专注模式后，隔墙显示原版已识别的现金与密码（浅绿）、药物（紫色）、保险箱与锁箱（金色）和重要物品（天蓝）。可选四角框或菱形，也可显示距离。\n\n- 适用于 VODKA Windows x64 移植版（Xbox 1.0.2.1）。需要 [ViceHook 0.14.2](https://github.com/0x000NULL/vicehook/releases/tag/v0.14.2)。\n- 解压并将 `FocusLoot.asi` 放到 `mods` 文件夹，与 `ViceHook.dll` 同目录。升级时保留已有的 `FocusLoot.ini`。\n- 安装可选的 [Kerosene 0.13.5-alpha](https://github.com/ACDevkit/Kerosene/releases/tag/v0.13.5-alpha) 后，按 **F4 → 扩展 → FocusLoot · 专注拾取** 调整显示范围、物品类别和标记样式。按 **End** 临时切回原版。\n\n显示范围默认 60 米，可调至 5–120 米。识别范围由游戏决定。插件无法确认药物的售价，原版持续高亮的空保险箱也可能保留标记。\n\n## Eng"
       }
+    },
+    {
+      "version": "3.2.0",
+      "released": "2027-01-02",
+      "asset": {
+        "url": "https://github.com/khalil-soul/FocusLoot/releases/download/v3.2.0/FocusLoot-v3.2.0-win64.zip",
+        "sha256": "9ba5dce72852ac4650315a223ce6a00c4a1771188d687033b4e08a7bdd10e2f0",
+        "size": 214402
+      },
+      "builds": {
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "FocusLoot.asi",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "## FocusLoot v3.2.0\n\n### 中文\n\n现在可以在 **暂停 → VISE Plugins → FocusLoot** 调整 12 项设置，包括轮廓强度、标记范围、形状和物品类别。暂停期间退出再打开页面，修改仍会保留。恢复游戏后，插件会应用修改，并将改动过的设置写入 `ViceHook.dll` 旁的 `FocusLoot.ini`。\n\n**安装时请按加载器选择一种方式。**\n\n- **常规 ViceHook 或 Kerosene** — 将压缩包根目录的 `FocusLoot.asi` 放入 `mods`，保留原来的 INI 和 Kerosene 配置。Kerosene 用户继续按 **F4** 打开菜单。\n- **VISE 暂停菜单** — 使用 VISE 1.2.6 或更新版本自带的 ViceHook 兼容层，无需加载 Kerosene。把根目录的 `FocusLoot.asi` 和 `optional/FocusLoot.VISE.asi` 两个文件直接放入同一个 `plugins` 目录，确保 `mods` 中没有重复的主插件。设置 `Language=2` 可使用中文菜单。\n\n菜单读取或清理失败时会限制自动重试次数，保留成功读取的修改。语言、`WallQuery` 和 `HudLayers` 仍在启动时读取。详见[中文安装指南](https://github.com/khalil-soul/FocusLoot/blob/v3.2.0/README.md)。\n\n### English\n\nOpen **Pause → VISE Plugins → Fo"
+      }
     }
   ]
 }

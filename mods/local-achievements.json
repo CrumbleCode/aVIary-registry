@@ -288,6 +288,29 @@
       "changelog": {
         "en": "## Local-Interactive 6.0.0\n\n**Icon and window themes, Better GPS, an album, teleport and over 2,300 new places.**\n\nLocal-Interactive started as an achievements mod. It has grown since then, and today it is mostly a checklist and map for a 100% playthrough. If your port already has its own achievements, you can turn ours off in the settings.\n\n- **Eight looks for the icons and the windows**: Cyberpunk, Pixel art, Brutalism, Sunset, Comic, Stamp, Glass and Minimal. The usual one stays until you pick another. Make the icons smaller or larger (70% to 150%) and more or less see-through, and choose how many show on the minimap: 5, 10, 20 or all that fit.\n- **Better GPS.** Arrows on the road, turn s"
       }
+    },
+    {
+      "version": "7.0.0",
+      "released": "2027-01-01",
+      "asset": {
+        "url": "https://github.com/Kindeeer/Local-Interactive/releases/download/v7.0.0/local-interactive-7.0.0.zip",
+        "sha256": "b5f7274608984a01ebdc3f498f36d09558c1a67c9674f5d53b717cb88d404135",
+        "size": 63799629
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "mods/**",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "## Local-Interactive 7.0.0\n\n![Over 10,800 places, and what is new in 7.0.0](https://raw.githubusercontent.com/Kindeeer/Local-Interactive/v7.0.0/assets/gallery-32-new-in-7.png)\n\n🎆 **Happy New Year!** Thank you for playing and for all your feedback.\n\n**⚠️ Please update from 6.0.0. It had two serious bugs that could make the mod, or the game, hard to use. Both are fixed here:**\n\n- **The pad moved the menu and the game at the same time** on the native ports. Now the game gets nothing from the pad while the mod's list, menu or map filter is open. ([#13](https://github.com/Kindeeer/Local-Interactive/issues/13))\n- **No icons on the game's map, and a GPS that did nothing**, where another mod had cha"
+      }
     }
   ]
 }

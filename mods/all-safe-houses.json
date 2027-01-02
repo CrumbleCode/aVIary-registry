@@ -120,6 +120,35 @@
       "changelog": {
         "en": "All Safe Houses keeps all five story safehouses usable at runtime and leaves your save alone.\n\nThis is a modified version of Home Sweet Home by sjackp. The original mod restores Jason's house after Chapter 1. This release adds the other four safehouses and keeps that restoration.\n\nWhat changed\n\n- Fixed the loading scene being skipped. Safehouse ownership and Key Lento restoration now wait for gameplay.\n- Added the other four story safehouses.\n- One ASI now handles all five safehouses and Jason's house.\n- The extra houses are applied when a save loads. They are not written into the save file.\n- Reduced hitches from the background house checks.\n\nInstall\n\n1. Close the game.\n2. Open the mods fol"
       }
+    },
+    {
+      "version": "0.2.3",
+      "released": "2027-01-01",
+      "asset": {
+        "url": "https://github.com/Ho-Lee-Shit/AllSafeHouses/releases/download/0.2.3/AllSafeHouses.zip",
+        "sha256": "1ef10b763465d7fcf5117e315789ac2966026ab4af147e3fb98a0406288ce0ad",
+        "size": 328362
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "AllSafeHouses.asi",
+          "to": "{mods}/"
+        },
+        {
+          "from": "AllSafeHouses.early.ini",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [
+        "{mods}/AllSafeHouses.early.ini"
+      ],
+      "changelog": {
+        "en": "# All Safe Houses 0.2.3\n\nThis release fixes issue #1 and adds a repair tool for saves that keep the extra safehouse icons.\n\n## What changed\n\n- Fixed the Bayside Apartment entrance doors staying locked.\n- Fixed the Starlet Motel staying boarded up and its entrance and reception doors staying locked.\n- Fixed the Y Hotel suite doors and lift access to Room 701.\n- Added the standalone Save Fixer for saves that keep extra safehouse icons after the mod is removed.\n\n## Save behavior\n\nThe extra houses are applied when a save loads. Saving while the mod is active can still leave the extra safehouse icons on that save after you remove the mod.\n\nIf that happens, close the game and repair the save with "
+      }
     }
   ]
 }

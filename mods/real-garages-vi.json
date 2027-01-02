@@ -511,6 +511,53 @@
       "changelog": {
         "en": "## 0.34.0: Paint It Your Way | 随心涂装\n\nRafi's whole menu has been reworked, so you can finally find things. Parts are sorted into clear sections, and they say what they are instead of \"Tint 11\". And his new Livery Studio has about 5 million combinations to flip through, right on your vehicle.\n\n> **Coming soon:** the inside of your car. Rafi's interior pages and his stickers are next to get the same overhaul.\n\n### Highlights\n- **A menu you can read.** Browsing at Rafi's is so much easier now:\n  - **Wheels & Tires in sections:** Rims, Tires, Size & Stance and Brakes. Rims are split up the way the game's shops do it, tires by brand and style.\n  - **Real names, not numbers.** Tints, interiors, tri"
       }
+    },
+    {
+      "version": "0.35.0",
+      "released": "2027-01-01",
+      "asset": {
+        "url": "https://github.com/korpsicle/real-garages-vi/releases/download/v0.35.0/real-garages-vi-0.35.0.zip",
+        "sha256": "6378a4ebdf75237f42a96f174094fde81a6843411567674da6807ee567d478f8",
+        "size": 3887701
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "plugins/*.asi",
+          "to": "{exe}/plugins/"
+        },
+        {
+          "from": "plugins/real-garages-vi.ini",
+          "to": "{exe}/plugins/"
+        },
+        {
+          "from": "plugins/rgvi-phone/rgvi-phone-host.exe",
+          "to": "{exe}/plugins/rgvi-phone/",
+          "program": true
+        },
+        {
+          "from": "scripts/*.luau",
+          "to": "{exe}/scripts/"
+        },
+        {
+          "from": "scripts/lib/**",
+          "to": "{exe}/scripts/lib/"
+        },
+        {
+          "from": "scripts/real_garages_phone/**",
+          "to": "{exe}/scripts/real_garages_phone/",
+          "web": true
+        }
+      ],
+      "keep_on_update": [
+        "{exe}/plugins/real-garages-vi.ini"
+      ],
+      "changelog": {
+        "en": "## 0.35.0: Bring Your Own Car\n\nGot a car the game never came with? Marv will put it on the books. Vehicles from other mods can now be registered, parked, delivered and kept like any other.\n\n> **Coming soon:** the inside of your car. Rafi's interior pages and his stickers are next to get the same overhaul as the rest of his menu.\n\n### Highlights\n- **Custom vehicles.** Sit in a vehicle from another mod at one of your lots and register it with Marv for $500. It gets its space, its deliveries and its page in the app, and it comes back with all its parts after a load.\n- **For vehicle makers:** one small file gives your vehicle its name, category, picture and fee in the app. [How it works](https:/"
+      }
     }
   ]
 }
