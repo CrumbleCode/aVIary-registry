@@ -19,7 +19,12 @@
     "en": "Press F9 (or RB + D-pad down) and set up your wheel under Controls.",
     "nl": "Druk op F9 (of RB + D-pad omlaag) en stel je stuur in onder Controls."
   },
-  "images": [],
+  "images": [
+    "https://raw.githubusercontent.com/fbxx0/Protocol-Burnout/main/interface.png",
+    "https://raw.githubusercontent.com/fbxx0/DriVIng-Realistic-Vehicle-Control/main/radar.png",
+    "https://raw.githubusercontent.com/fbxx0/DriVIng-Realistic-Vehicle-Control/main/parking-sensors.png",
+    "https://raw.githubusercontent.com/fbxx0/DriVIng-Realistic-Vehicle-Control/main/blind-spot.png"
+  ],
   "claims": {
     "files": [],
     "hotkeys": [
