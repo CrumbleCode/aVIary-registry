@@ -149,6 +149,29 @@
       "changelog": {
         "en": "## v0.2\r\n\r\n### Added\r\n- **Gas Station Gas Can Refilling (`[GasStations]`)**: Walk up to active gas pumps across the map while holding a Gas Can (`WEAPON_PETROLCAN`) to refill it directly on-site, featuring live liter/percentage tracking and optional per-liter cash billing (`PumpPricePerLiter`, default `$1.13/L`, rounded up with a `$1` minimum, or `0.00` for free).\r\n- **Dedicated Gas Pump Detection Ranges (`PumpDotVisibleRadiusM` & `PumpInteractRadiusM`)**: Added separate configurable visibility and interaction distances for refilling the Gas Can at gas pumps without affecting vehicle fuel cap distances.\r\n- **In-Game Gas Can Refill Point Management**: Added **Add Gas Can Refill Point Here** a"
       }
+    },
+    {
+      "version": "0.2.1",
+      "released": "2027-01-02",
+      "asset": {
+        "url": "https://github.com/marksam95/VI-Gas-Can-Refuel/releases/download/0.2.1/VI_GasCanRefuel_v0.2.1.zip",
+        "sha256": "974f4d1add7748c38191b60e2172a636750c790b47658ec710b11991942b4ee0",
+        "size": 95378
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "GasCanRefuel.asi",
+          "to": "{exe}/plugins/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "## v0.2.1\r\n\r\n### Fixed\r\n- **Reduced Gas Can Equip Micro-Freeze**: Added bounded inventory tree traversal (`scan_inventory_node`) and cached action hash lookups to remove the brief hitch when re-equipping or updating the Gas Can after refueling.\r\n- **Vehicle & Pump Mutual Exclusion**: Prevented vehicle refueling and gas pump refueling prompts from overlapping when parked directly beside a pump.\r\n- **Pause Menu Interruption**: Opening the pause menu while pouring now cleanly stops refueling, restores player controls, and saves the transferred fuel.\r\n- **Gas Pump Billing Accuracy**: Enforced strict ceiling rounding (`std::ceil`), fail-closed wallet checks, and capped refilled liters to the amou"
+      }
     }
   ]
 }

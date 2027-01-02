@@ -817,6 +817,29 @@
       "changelog": {
         "en": "**Leonida-Map-Tracker 1.55** — édition française de Leonida Interactive Map, par Dimouch-Mod. Version dérivée non officielle de [LeonidaInteractiveMap 1.0.0](https://github.com/dimouch-design/Leonida-Map-Tracker/blob/main/docs/README-upstream.md) (MIT).\n\n> Build du jeu `1794606036` (Xbox Series 1.0.2.1) uniquement. VODKA avec **[VISE](https://github.com/letilav0/VISE) 1.2.0 (conseillé)**, ou ViceHook 0.10.0 / 0.3.3. Testé sur une seule machine. À utiliser à vos risques.\n\n## Nouveau dans la 1.55\n\n![Quatre pages du nouveau menu : Accueil, Progrès, Stats et Succès](https://raw.githubusercontent.com/dimouch-design/Leonida-Map-Tracker/v1.55/docs/images/menu-fr.webp)\n\n- **Un nouveau menu, centré s"
       }
+    },
+    {
+      "version": "1.56",
+      "released": "2027-01-02",
+      "asset": {
+        "url": "https://github.com/dimouch-design/Leonida-Map-Tracker/releases/download/v1.56/Leonida-Map-Tracker-1.56.zip",
+        "sha256": "808863bc604864ecae70cf16e8a70d7638a41645290694363b49ca4efbe356fe",
+        "size": 9031892
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "Leonida-Map-Tracker-1.56/mods/**",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "**Leonida-Map-Tracker 1.56** — édition française de Leonida Interactive Map, par Dimouch-Mod. Version dérivée non officielle de [LeonidaInteractiveMap 1.0.0](https://github.com/dimouch-design/Leonida-Map-Tracker/blob/main/docs/README-upstream.md) (MIT).\n\n> Build du jeu `1794606036` (Xbox Series 1.0.2.1) uniquement. VODKA avec **[VISE](https://github.com/letilav0/VISE) 1.2.0 (conseillé)**, ou ViceHook 0.10.0 / 0.3.3. Testé sur une seule machine. À utiliser à vos risques.\n\n## Nouveau dans la 1.56\n\n![Quatre pages du menu : Succès, Accueil, Progrès et Stats](https://raw.githubusercontent.com/dimouch-design/Leonida-Map-Tracker/v1.56/docs/images/menu-fr.webp)\n\n- **Les 54 succès du jeu, dans la pag"
+      }
     }
   ]
 }
