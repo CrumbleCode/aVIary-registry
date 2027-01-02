@@ -14,8 +14,8 @@
     "nl": "Start TrueKeys in cnf, dat het zelf niet laadt."
   },
   "description": {
-    "en": "Only for cnf. Your keys and the bindings editor of TrueKeys stay as they are. With VISE, its own keyboard and mouse plugin goes off so the two do not get in each other's way.",
-    "nl": "Alleen voor cnf. Je toetsen en het instelvenster van TrueKeys blijven zoals ze zijn. Met VISE gaat de eigen toetsenbord- en muisplugin daarvan uit, zodat de twee elkaar niet in de weg zitten."
+    "en": "Only for cnf. Your keys and the bindings editor of TrueKeys stay as they are. VISE switches its own keyboard and mouse plugin off in cnf by itself (1.2.6 and newer).",
+    "nl": "Alleen voor cnf. Je toetsen en het instelvenster van TrueKeys blijven zoals ze zijn. VISE zet zijn eigen toetsenbord- en muisplugin in cnf vanzelf uit (vanaf 1.2.6)."
   },
   "how_to_use": {
     "en": "In the TrueKeys installer, pick the folder with game_scarlett_master.exe, not the cnf folder. Then start cnf as usual.",
@@ -54,14 +54,6 @@
         }
       ],
       "keep_on_update": [],
-      "ini": [
-        {
-          "file": "{exe}/plugins/vise-mnk.ini",
-          "section": "vise-mnk",
-          "key": "enabled",
-          "value": "0"
-        }
-      ],
       "changelog": {
         "en": "- The starter is now a mod for [cnf-loader](https://github.com/scarlettdoppler/cnf-loader), `truekeys-cnf.dll` in `bin\\mods`. It no longer takes the place of `avrt.dll`, so it can be used together with other mods.\n- Releases are built by GitHub Actions.\n\ntruekeys itself is not included and has to be installed in the game folder.\n\nIf the original cnf-truekeys is installed, replace its `avrt.dll` with the one of cnf-loader."
       }
