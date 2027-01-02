@@ -218,6 +218,32 @@
       "changelog": {
         "en": "**This update is about what happens between the sounds you already know.** Cars start, lift off and shift with more detail, and the 2019 Charger and BMW M4 sounds are now built in.\r\n\r\n[**Redline Manager 1.0.9**](https://github.com/ywsav/redline-suite/releases/download/v1.1.3/Redline-Manager-1.0.9.exe) · [**Full install, 1.15 GB**](https://github.com/ywsav/redline-suite/releases/download/v1.1.3/Redline-1.1.3-FULL.zip) · [**Update from complete 1.1.2 only, 218 MB**](https://github.com/ywsav/redline-suite/releases/download/v1.1.3/Redline-1.1.3-UPDATE-from-1.1.2.zip) · [**Discord**](https://discord.gg/Pkmt8JjHfd)\r\n\r\n## What changed\r\n\r\n- **Fuller lift-offs and shifts** on 23 vehicle profiles.\r\n- "
       }
+    },
+    {
+      "version": "1.1.4",
+      "released": "2027-01-02",
+      "asset": {
+        "url": "https://github.com/ywsav/redline-suite/releases/download/v1.1.4/Redline-1.1.4-FULL.zip",
+        "sha256": "fa629742f56444a3b1b5c6ff6e884fa81f09c5ffccdd7a6ce016871bbb14b8b9",
+        "size": 1147469373
+      },
+      "builds": {},
+      "install": [
+        {
+          "from": "plugins/**",
+          "to": "{exe}/plugins/"
+        },
+        {
+          "from": "scripts/**",
+          "to": "{exe}/scripts/"
+        }
+      ],
+      "keep_on_update": [
+        "{exe}/plugins/Spool.ini"
+      ],
+      "changelog": {
+        "en": "A small patch with fixes and tweaks.\r\n\r\n[**Redline Manager 1.0.10**](https://github.com/ywsav/redline-suite/releases/download/v1.1.4/Redline-Manager-1.0.10.exe) · [**Full install, 1.15 GB**](https://github.com/ywsav/redline-suite/releases/download/v1.1.4/Redline-1.1.4-FULL.zip) · [**Update from complete 1.1.3 only, 2.5 MB**](https://github.com/ywsav/redline-suite/releases/download/v1.1.4/Redline-1.1.4-UPDATE-from-1.1.3.zip) · [**Discord**](https://discord.gg/Pkmt8JjHfd)\r\n\r\n## What changed\r\n\r\n- Pipes glow briefly after a flame. Hard driving alone no longer lights them. Smoke still follows heat.\r\n- **Pipe warm-up** in Flames and heat: Normal, Gradual (75%) or Slow (50%). Cooling is the same, s"
+      }
     }
   ]
 }

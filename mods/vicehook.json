@@ -957,6 +957,51 @@
       "changelog": {
         "en": "For the Xbox Series build v1.0.2.1 (PE timestamp 1794606036).\n\n**Install / upgrade:** download `ViceHook-0.40.1-windows-x64.zip`, unzip it and double-click **install.bat** (close the game first). If it asks for a menu, Enter picks Kerosene. On Linux or a Mac, run `sh install.sh` in the unzipped folder. By hand: copy bin/ViceHook.dll, bin/ViceLua.asi, bin/ViceLuau.asi, bin/ViceJS.asi, bin/ViceModSdk.asi and, if you want it, bin/ViceMenu.asi into your layer's mods folder.\n\nThis is 0.40.0 with these changes: ViceHook now finds the game on the new CNF (2.0), but we haven't played on it yet. The installers look for `cnf.exe`. **Keys in use** in ViceMenu also names F10 and F11, which CNF uses itse"
       }
+    },
+    {
+      "version": "0.40.2",
+      "released": "2027-01-02",
+      "asset": {
+        "url": "https://github.com/0x000NULL/vicehook/releases/download/v0.40.2/ViceHook-0.40.2-windows-x64.zip",
+        "sha256": "dfc569dc2cbf86f2903fda4af129e0208075418dc400587d86f4aa287c3ab408",
+        "size": 26159354
+      },
+      "builds": {
+        "darner": "untested",
+        "larpcity": "untested",
+        "victory": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "bin/ViceHook.dll",
+          "to": "{mods}/"
+        },
+        {
+          "from": "bin/ViceMenu.asi",
+          "to": "{mods}/"
+        },
+        {
+          "from": "bin/ViceLua.asi",
+          "to": "{mods}/"
+        },
+        {
+          "from": "bin/ViceLuau.asi",
+          "to": "{mods}/"
+        },
+        {
+          "from": "bin/ViceJS.asi",
+          "to": "{mods}/"
+        },
+        {
+          "from": "bin/ViceModSdk.asi",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "For the Xbox Series build v1.0.2.1 (PE timestamp 1794606036).\n\n**Install / upgrade:** download `ViceHook-0.40.2-windows-x64.zip`, unzip it and double-click **install.bat** (close the game first). If it asks for a menu, Enter picks Kerosene. On Linux or a Mac, run `sh install.sh` in the unzipped folder. By hand: copy bin/ViceHook.dll, bin/ViceLua.asi, bin/ViceLuau.asi, bin/ViceJS.asi, bin/ViceModSdk.asi and, if you want it, bin/ViceMenu.asi into your layer's mods folder.\n\nThis is 0.40.1 with five changes: a crash fix for reloads, a change for CNF 2.0 that we haven't seen work there yet, one more way to read a text label in Luau scripts, more Turkish text, and mod loader 0.2.11.\n\n**A plugin th"
+      }
     }
   ]
 }
