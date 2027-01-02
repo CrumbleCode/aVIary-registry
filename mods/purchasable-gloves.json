@@ -1,0 +1,65 @@
+{
+  "schema": 1,
+  "id": "purchasable-gloves",
+  "name": "Purchasable & Wearable Gloves",
+  "author": "Clairikus",
+  "homepage": "https://github.com/Clairikus/Purchasable-And-Wearable-Gloves-Mod",
+  "license": "None given",
+  "kind": "mod",
+  "category": [
+    "characters"
+  ],
+  "summary": {
+    "en": "Buy 74 types of gloves in the clothing stores and wear them.",
+    "nl": "Koop 74 soorten handschoenen in de kledingwinkels en draag ze."
+  },
+  "description": {
+    "en": "They use the game's own store menu and wardrobe, and are saved with your outfits. Each kind of store sells other gloves.",
+    "nl": "Ze zitten in het eigen winkelmenu en de kledingkast van het spel, en worden bewaard met je outfits. Elk soort winkel verkoopt andere handschoenen."
+  },
+  "how_to_use": {
+    "en": "Go to the counter of a clothing store and choose Buy Gloves. In your wardrobe they are under Accessories, Gloves.",
+    "nl": "Ga naar de toonbank van een kledingwinkel en kies Buy Gloves. In je kledingkast vind je ze bij Accessories, Gloves."
+  },
+  "images": [
+    "https://raw.githubusercontent.com/Clairikus/Purchasable-And-Wearable-Gloves-Mod/main/docs/images/banner.jpg",
+    "https://raw.githubusercontent.com/Clairikus/Purchasable-And-Wearable-Gloves-Mod/main/docs/images/close-up.jpg",
+    "https://raw.githubusercontent.com/Clairikus/Purchasable-And-Wearable-Gloves-Mod/main/docs/images/store.jpg",
+    "https://raw.githubusercontent.com/Clairikus/Purchasable-And-Wearable-Gloves-Mod/main/docs/images/wardrobe.jpg"
+  ],
+  "claims": {
+    "files": [],
+    "hotkeys": []
+  },
+  "requires": [
+    {
+      "id": "vise",
+      "min": "0.9.10"
+    }
+  ],
+  "conflicts": [],
+  "versions": [
+    {
+      "version": "1.0",
+      "released": "2026-12-24",
+      "asset": {
+        "url": "https://github.com/Clairikus/Purchasable-And-Wearable-Gloves-Mod/releases/download/v1.0/PurchasableWearableGloves-v1.0.zip",
+        "sha256": "ae986a291ca983d38778189c796dcd1a1563a793a800a99efa02e90d3cfd9341",
+        "size": 47318
+      },
+      "builds": {
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "scripts/purchasable_gloves.luau",
+          "to": "{exe}/scripts/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "Jason and Lucia can finally buy gloves. Go to the counter in a clothing store, pick a pair, and it goes in your wardrobe with the rest of your clothes.\n\n**You need VISE 0.9.10 or newer.** [Update VISE](https://github.com/letilav0/VISE/releases/latest) before you install this.\n\n## What's in it\n\n- 74 types of gloves: 45 for Jason, 34 for Lucia, and 5 of them fit both\n- Different kinds of stores sell different gloves\n- Uses the game's own store menu and wardrobe, on keyboard and controller\n- Gloves save with your outfits and your story\n- No limit on how many you can own\n\n## Install\n\n1. Back up your saves and update VISE.\n2. Download `PurchasableWearableGloves-v1.0.zip` below and unzip it.\n3. Copy the `scripts` folder into your runner's folder. For VODKA that's `%LOCALAPPDATA%\\VODKA`.\n4. Start the game and head to a clothing store.\n\nThis is for GTA VI build 1.0.2.1. The [main page](https://github.com/Clairikus/Purchasable-And-Wearable-Gloves-Mod) has the store list and known issues."
+      }
+    }
+  ]
+}

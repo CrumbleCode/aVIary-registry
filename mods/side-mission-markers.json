@@ -1,0 +1,62 @@
+{
+  "schema": 1,
+  "id": "side-mission-markers",
+  "name": "Side Mission Markers",
+  "author": "Peron4TheWin",
+  "homepage": "https://github.com/Peron4TheWin/SideMissionMarkers",
+  "license": "MIT",
+  "kind": "mod",
+  "category": [
+    "gameplay"
+  ],
+  "summary": {
+    "en": "Puts 57 places where side missions start on the map.",
+    "nl": "Zet 57 plekken waar zijmissies beginnen op de kaart."
+  },
+  "description": {
+    "en": "Covers 15 missions, each with a card on the pause map that says what it is about.",
+    "nl": "Voor 15 missies, elk met een kaartje op de pauzekaart dat vertelt waar het over gaat."
+  },
+  "how_to_use": {
+    "en": "The markers appear by themselves. Ctrl+Alt+7 shows or hides them, Ctrl+Alt+8 opens the settings.",
+    "nl": "De markeringen verschijnen vanzelf. Met Ctrl+Alt+7 toon of verberg je ze, met Ctrl+Alt+8 open je de instellingen."
+  },
+  "images": [
+    "https://raw.githubusercontent.com/Peron4TheWin/SideMissionMarkers/main/cover.png"
+  ],
+  "claims": {
+    "files": [],
+    "hotkeys": []
+  },
+  "requires": [
+    {
+      "id": "vicehook",
+      "min": "0.28.1"
+    }
+  ],
+  "conflicts": [],
+  "versions": [
+    {
+      "version": "1.0.0",
+      "released": "2026-12-21",
+      "asset": {
+        "url": "https://github.com/Peron4TheWin/SideMissionMarkers/releases/download/v1.0.0/SideMissionMarkers.zip",
+        "sha256": "dcabb037ad8b3190ad8f5d4234360cd9fccfa4e553a9ced22ba5004449376330",
+        "size": 97476
+      },
+      "builds": {
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "SideMissionMarkers.asi",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "Initial release.\n\n- 57 side-mission trigger spots across 15 missions\n- Pink ? markers with mission names (Ctrl+Alt+7 toggles them)\n- Native description card when hovering a marker on the pause map (English / Spanish)\n- In-game config panel (Ctrl+Alt+8): per mission Show = Closest / All / None / 1..N (specific trigger)\n- Standalone ViceHook 0.28.1 plugin for GTA VI 1.0.2.1 (PE 1794606036)\n\nInstall: copy SideMissionMarkers.asi into the mods folder next to ViceHook.dll."
+      }
+    }
+  ]
+}

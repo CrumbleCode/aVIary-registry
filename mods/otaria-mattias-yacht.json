@@ -1,0 +1,60 @@
+{
+  "schema": 1,
+  "id": "otaria-mattias-yacht",
+  "name": "Otaria: Mattia's Yacht",
+  "author": "sjackp",
+  "homepage": "https://github.com/sjackp/otaria-mattias-yacht",
+  "license": "The author's own terms",
+  "kind": "mod",
+  "category": [
+    "gameplay"
+  ],
+  "summary": {
+    "en": "Brings Mattia's yacht back as a home off Vice City.",
+    "nl": "Brengt het jacht van Mattia terug als huis, voor de kust van Vice City."
+  },
+  "description": {
+    "en": "Walk through all its rooms, sleep in the bed and change clothes. For saves in Chapter 2 or later. You cannot sail it. Made and tested on VODKA with game version 1.0.2.1. The source is not public.",
+    "nl": "Loop door alle kamers, slaap in het bed en kleed je om. Voor saves vanaf hoofdstuk 2. Varen kan niet. Gemaakt en getest op VODKA met spelversie 1.0.2.1. De broncode is niet openbaar."
+  },
+  "how_to_use": {
+    "en": "Take a boat to the Otaria icon on the map. Use the prompts at the bed and in the closet. Ctrl+Shift+Y switches the mod off or on.",
+    "nl": "Vaar naar het icoon Otaria op de kaart. Gebruik de knoppen bij het bed en in de kleedkamer. Met Ctrl+Shift+Y zet je de mod uit of aan."
+  },
+  "images": [
+    "https://raw.githubusercontent.com/sjackp/otaria-mattias-yacht/main/images/cover.jpg",
+    "https://raw.githubusercontent.com/sjackp/otaria-mattias-yacht/main/images/lounge.jpg",
+    "https://raw.githubusercontent.com/sjackp/otaria-mattias-yacht/main/images/bed.jpg",
+    "https://raw.githubusercontent.com/sjackp/otaria-mattias-yacht/main/images/wardrobe.jpg"
+  ],
+  "claims": {
+    "files": [],
+    "hotkeys": []
+  },
+  "requires": [],
+  "conflicts": [],
+  "versions": [
+    {
+      "version": "0.1.1",
+      "released": "2026-12-27",
+      "asset": {
+        "url": "https://github.com/sjackp/otaria-mattias-yacht/releases/download/v0.1.1/Otaria-Mattias-Yacht-v0.1.1.zip",
+        "sha256": "fc9a6c5f6f9cd58b6650fd6f4f11e9a1913b0320a80a9866879e7b4d69e91b63",
+        "size": 163414
+      },
+      "builds": {
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "OtariaMattiasYacht.dll",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "- Fixed the mod not starting on larp-more-better 0.9.\n\n**To update:** Close the game and replace `OtariaMattiasYacht.dll`."
+      }
+    }
+  ]
+}

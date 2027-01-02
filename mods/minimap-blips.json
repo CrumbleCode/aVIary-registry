@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "id": "minimap-blips",
+  "name": "Minimap Blips",
+  "author": "lethaltoast",
+  "homepage": "https://github.com/lethaltoast/MinimapBlips",
+  "license": "None given",
+  "kind": "mod",
+  "category": [
+    "gameplay"
+  ],
+  "summary": {
+    "en": "Shows police, enemies, armed people and pedestrians as dots on the minimap.",
+    "nl": "Toont politie, vijanden, gewapende mensen en voorbijgangers als stippen op de minimap."
+  },
+  "description": {
+    "en": "You choose which groups you see, and their color and size. Nothing is drawn in the world itself.",
+    "nl": "Je kiest welke groepen je ziet, en hun kleur en grootte. In de wereld zelf verschijnt niets."
+  },
+  "how_to_use": {
+    "en": "Settings are in the pause menu, under VISE Plugins, Minimap Blips. F6 shows or hides armed civilians.",
+    "nl": "De instellingen staan in het pauzemenu, bij VISE Plugins, Minimap Blips. Met F6 toon of verberg je gewapende burgers."
+  },
+  "images": [
+    "https://raw.githubusercontent.com/lethaltoast/MinimapBlips/main/branding/minimap-blips-icon.png"
+  ],
+  "claims": {
+    "files": [],
+    "hotkeys": [
+      "F6"
+    ]
+  },
+  "requires": [
+    {
+      "id": "vise",
+      "min": "1.2.0"
+    }
+  ],
+  "conflicts": [],
+  "versions": [
+    {
+      "version": "1.6.0",
+      "released": "2026-12-30",
+      "asset": {
+        "url": "https://github.com/lethaltoast/MinimapBlips/releases/download/v1.6.0/MinimapBlips-v1.6.0-PortWatch.zip",
+        "sha256": "760afad6aa3c636719d20e69671c488e4c7884d69c90f70d174836386251fa28",
+        "size": 263206
+      },
+      "builds": {
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "payload/plugins/minimap-blips.asi",
+          "to": "{exe}/plugins/"
+        },
+        {
+          "from": "payload/scripts/minimap_blips.luau",
+          "to": "{exe}/scripts/"
+        },
+        {
+          "from": "payload/scripts/minimap_blips_icons/icon.png",
+          "to": "{exe}/scripts/minimap_blips_icons/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "Requires VISE v1.2.0+ (ABI 1.11).\n\n### What's New\n- 100% Zero-3D native radar & Pause Map dots (Cop Exact 0xA0ED772A default) — zero floating 3D markers in the game world\n- 5 live categories including Normal Pedestrians alongside Police (flashing), Hostiles, Armed Civilians, and Story NPCs\n- Standalone minimap-blips.asi providing native Pause -> VISE PLUGINS -> Minimap Blips customization (custom color presets, Compact dot sizes, mode selector, chevron toggle)\n- Multi-runner installer & uninstaller supporting Vodka, larp-more-better (LMB), VIctory-Bogdy, and PengVIn"
+      }
+    }
+  ]
+}
