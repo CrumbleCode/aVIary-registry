@@ -105,6 +105,29 @@
       "changelog": {
         "en": "[**Download Vice Rewind 5.3.2 for Windows x64**](https://github.com/jon2281/Vice-Rewind/releases/download/v5.3.2/Vice-Rewind-5.3.2-Windows-x64.zip) · [Setup guide](https://github.com/jon2281/Vice-Rewind-Source/tree/v5.3.2) · [SHA-256](https://github.com/jon2281/Vice-Rewind/releases/download/v5.3.2/Vice-Rewind-5.3.2-SHA256SUMS.txt)\n\n**Fixed a cause of repeated boats, planes and helicopters.** Rewind could prepare extra copies of the current vehicle for a trail effect, even before you pressed rewind. It now skips aircraft, watercraft and unknown types. Thank you to **GTA6forever736** for reporting this.\n\n- Limited how often a missing road vehicle copy can be requested. The basic effect is used when the trail renderer is unavailable.\n- Added the protected-scene hint to native PlayStation input. Hold L1 + R1 on PS4 or PS5, LB + RB on Xbox, or the backtick key on a keyboard.\n- Manual rewind still covers up to 15 seconds. The experimental automatic low-health mode stays in private testing.\n\n![Boat, Dodo and Buzzard checks in Tequila Native](https://raw.githubusercontent.com/jon2281/Vice-Rewind/v5.3.2/docs/vehicle-fix.svg)\n\n### Install or update\n\n1. Close the game and launcher. Back up your profile. Use **ViceHook 0.31.0+** and offline Story Mode.\n2. Move any old Rewind or Tenet-VI plug-in outside the active folders. Copy **Rewind.asi** and **ViceReport.exe** from the ZIP’s **plugins** folder into the active launcher’s **plugins** folder. Already using Vice Air R5.5.1? Keep its identical reporter.\n3. In free roam, drive for 25 seconds. Hold **L1 + R1** on PlayStation, **LB + RB** on Xbox or **backtick (&#96;)** on a keyboard. Let go to resume.\n\n[Vice Air R5.5.1](https://github.com/jon2281/Vice-Air-Radio/releases/tag/r5.5.1) adds the pause menu, music recovery and Nina’s reactions. Rewind also works alone. The ZIP includes a picture guide in **First drive.html**. These Windows tools are unsigned.\n\n### Report an issue\n\nOpen **`plugins\\ViceReport.exe`** while the game is running. If Vice Air R5.5.1 is installed, **Pause → Report an issue** opens the same form.\n\n1. Describe the problem. Include your launcher, mod version and what you expected. You can add the last 60 seconds of mod events and one screenshot.\n2. Select **Review report**. Check for private info, then choose **Copy ZIP**.\n3. Open a Discord DM with **jfox64**, paste with **Ctrl+V** and press **Send**. If needed, send a friend request first.\n\n**No GitHub account needed.** Copying the ZIP keeps it on your PC until you send it. [Picture guide and privacy details](https://github.com/jon2281/Vice-Rewind-Source/blob/main/docs/reporting.md).\n\n### Testing and limits\n\n**How we checked it.** In Tequila 1.1.0 Native, one boat, a Mammoth Dodo and a Buzzard stayed single through separate checks. The player confirmed each visually and the log showed the effect being skipped. The release build passed 25 tests including 574 trail checks and 48 renderer checks. The reporter passed 251 offline checks. The in-game checks used a test build. The renderer fallback was tested offline.\n\nOther traffic can still stop, move or disappear. A rewind may leave dialogue, completed deaths, relationships, criminal history and scripted events unchanged. Keep saving normally.\n\nBased on [Tenet-VI by Wilnox23](https://github.com/Wilnox23/Tenet-VI). [Credits](https://github.com/jon2281/Vice-Rewind/blob/v5.3.2/CREDITS.md) · [Roadmap](https://github.com/jon2281/Vice-Rewind/blob/main/NEXT.md)"
       }
+    },
+    {
+      "version": "5.3.1",
+      "released": "2027-01-01",
+      "asset": {
+        "url": "https://github.com/jon2281/Vice-Rewind/releases/download/v5.3.1/Vice-Rewind-5.3.1-Windows-x64.zip",
+        "sha256": "54a8f9de1b4cd97e111158f6fdaee5d30acf89e5709d7c29dff477ff5ee3d824",
+        "size": 1054401
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "plugins/Rewind.asi",
+          "to": "{exe}/plugins/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "**PS4 controller fix.** Version 5.3 skipped both standard DualShock 4 revisions. Vice Rewind now reads **L1 + R1** directly, keeps controller inputs separate and waits for you to release both buttons after reconnecting. Thanks to OkinawaGaijin for reporting it.\n\n### Update in one file\n\n1. Close the game and launcher. Back up your saves. Move your previous Rewind or Tenet-VI plug-in outside active mod folders.\n2. Download **[Vice-Rewind-5.3.1-Windows-x64.zip](https://github.com/jon2281/Vice-Rewind/releases/download/v5.3.1/Vice-Rewind-5.3.1-Windows-x64.zip)**. Extract it, then copy only `plugins/Rewind.asi` to your launcher’s `plugins` folder. Keep your settings. Use ViceHook 0.31.0 or newer.\n"
+      }
     }
   ]
 }
