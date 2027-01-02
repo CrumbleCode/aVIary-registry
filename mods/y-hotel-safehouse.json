@@ -1,0 +1,60 @@
+{
+  "schema": 1,
+  "id": "y-hotel-safehouse",
+  "name": "Y Hotel Safehouse",
+  "author": "sjackp",
+  "homepage": "https://github.com/sjackp/y-hotel-safehouse",
+  "license": "The author's own terms",
+  "kind": "mod",
+  "category": [
+    "gameplay"
+  ],
+  "summary": {
+    "en": "Keep the suite at the Y Hotel after Chapter 4.",
+    "nl": "Hou de suite in het Y Hotel ook na hoofdstuk 4."
+  },
+  "description": {
+    "en": "The suite belongs to Jason and Lucia again, the lift goes to the 7th floor and the balcony is open. For saves past Chapter 4. Made and tested on VODKA with game version 1.0.2.1. The source is not public.",
+    "nl": "De suite is weer van Jason en Lucia, de lift gaat naar de 7e verdieping en het balkon is open. Voor saves na hoofdstuk 4. Gemaakt en getest op VODKA met spelversie 1.0.2.1. De broncode is niet openbaar."
+  },
+  "how_to_use": {
+    "en": "Take the lift in the hotel lobby to the 7th floor. Ctrl+Shift+F8 near the suite changes how it looks, Ctrl+Shift+F12 switches the mod off or on.",
+    "nl": "Neem de lift in de lobby van het hotel naar de 7e verdieping. Met Ctrl+Shift+F8 bij de suite wijzig je de inrichting, met Ctrl+Shift+F12 zet je de mod uit of aan."
+  },
+  "images": [
+    "https://raw.githubusercontent.com/sjackp/y-hotel-safehouse/main/images/cover.jpg",
+    "https://raw.githubusercontent.com/sjackp/y-hotel-safehouse/main/images/living-room.jpg",
+    "https://raw.githubusercontent.com/sjackp/y-hotel-safehouse/main/images/bedroom.jpg",
+    "https://raw.githubusercontent.com/sjackp/y-hotel-safehouse/main/images/lobby.jpg"
+  ],
+  "claims": {
+    "files": [],
+    "hotkeys": []
+  },
+  "requires": [],
+  "conflicts": [],
+  "versions": [
+    {
+      "version": "0.1.1",
+      "released": "2026-12-27",
+      "asset": {
+        "url": "https://github.com/sjackp/y-hotel-safehouse/releases/download/v0.1.1/Y-Hotel-Safehouse-v0.1.1.zip",
+        "sha256": "3c06386d329b4355bed6701a9be3037027021a79154329907c4acf8f7f09ae57",
+        "size": 130992
+      },
+      "builds": {
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "YHotelSafehouse.dll",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "- Fixed the mod not starting on larp-more-better 0.9.\n\n**To update:** Close the game and replace `YHotelSafehouse.dll`."
+      }
+    }
+  ]
+}

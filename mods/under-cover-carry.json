@@ -1,0 +1,66 @@
+{
+  "schema": 1,
+  "id": "under-cover-carry",
+  "name": "Under Cover Carry",
+  "author": "devilflippy",
+  "homepage": "https://github.com/devilflippy/Under-Cover-Carry",
+  "license": "GPL-3.0",
+  "kind": "mod",
+  "category": [
+    "gameplay"
+  ],
+  "summary": {
+    "en": "Hide a long gun under your jacket, coat or hoodie.",
+    "nl": "Verberg een lang wapen onder je jas of hoodie."
+  },
+  "description": {
+    "en": "A gun only goes under clothes it fits under. One gun at a time by default. Do not put a stolen Kozlov Hind in a car trunk: it can disappear.",
+    "nl": "Een wapen past alleen onder kleding die groot genoeg is. Standaard één wapen tegelijk. Leg geen gestolen Kozlov Hind in een kofferbak: die kan verdwijnen."
+  },
+  "how_to_use": {
+    "en": "Open the weapon wheel on a long gun: an eye shows whether it fits. The manual in the download lists all keys.",
+    "nl": "Open het wapenwiel bij een lang wapen: een oog toont of het past. In de handleiding bij de download staan alle toetsen."
+  },
+  "images": [
+    "https://raw.githubusercontent.com/devilflippy/Under-Cover-Carry/main/images/under-cover-carry.png"
+  ],
+  "claims": {
+    "files": [],
+    "hotkeys": []
+  },
+  "requires": [
+    {
+      "id": "vicehook",
+      "min": "0.10.0"
+    }
+  ],
+  "conflicts": [],
+  "versions": [
+    {
+      "version": "1.2.0",
+      "released": "2027-01-01",
+      "asset": {
+        "url": "https://github.com/devilflippy/Under-Cover-Carry/releases/download/v1.2.0/Under-Cover-Carry-1.2.0.zip",
+        "sha256": "59d10066ccc92cc6de066919172180fc92e356dd61363235922d3a5f83aa1d7a",
+        "size": 1800570
+      },
+      "builds": {
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "mods/UnderCoverCarry.asi",
+          "to": "{mods}/"
+        },
+        {
+          "from": "mods/UnderCoverCarry/**",
+          "to": "{mods}/UnderCoverCarry/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "> [!WARNING]\n> During testing, a **stolen Kozlov Hind** disappeared after it was placed in a vehicle trunk. Avoid storing a stolen Hind in the trunk. The purchased version was not tested in the trunk.\n\n**Size limit**\n- A gun can now be hidden only if it fits under what you wear. Its length, its height, its parts and the cut of the garment all count.\n- You can change the margins, turn on a more forgiving mode, go back to the list of short guns (`GunLimit = list`) or allow any long gun (`GunLimit = none`).\n\n**In the wheel**\n- Crossed-out eye: hidden. Green eye: can be hidden. Red eye: a part makes it too big. Red cross: no part would help. The reason is shown for the highlighted gun.\n- With Quick Mount Wheel 1.1.0, each part has its own eye.\n\n**Fixed**\n- The mod no longer stops working until the next restart after you load a save, or after the game loads one again when you change its language.\n\n**Performance**\n- The mod no longer holds the game at 60 FPS while the wheel is open.\n\n**Settings**\n- All settings now have English names, sorted by topic, each with an explanation.\n- New in-game page in the [Kerosene](https://github.com/ACDevkit/Kerosene) menu, under **Addons**. Kerosene is optional.\n- Menus and guides in 13 languages.\n\n**Updating**\n- Take back any hidden gun, save, and close the game. Back up `UnderCoverCarry.ini`.\n- On first launch the mod rewrites your settings file with the new names. The old file stays beside it as `UnderCoverCarry.before-1.2.0.ini`.\n- **The size limit is turned on**, unless you had added a weapon category to the short list: you then keep your list. If you had turned off the short gun list, any long gun stays allowed.\n- 6Mods + VISE: use the ZIP ending in `-6Mods.zip`. If you also use Kerosene, add the ZIP ending in `-6Mods-Kerosene.zip` to see the in-game page.\n- Manual installation: use `Under-Cover-Carry-1.2.0.zip`. It needs nothing else."
+      }
+    }
+  ]
+}

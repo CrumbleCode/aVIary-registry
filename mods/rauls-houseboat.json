@@ -1,0 +1,60 @@
+{
+  "schema": 1,
+  "id": "rauls-houseboat",
+  "name": "Raul's Houseboat",
+  "author": "sjackp",
+  "homepage": "https://github.com/sjackp/rauls-houseboat",
+  "license": "The author's own terms",
+  "kind": "mod",
+  "category": [
+    "gameplay"
+  ],
+  "summary": {
+    "en": "Brings Raul's houseboat back as a home, with a bed and a wardrobe.",
+    "nl": "Brengt de woonboot van Raul terug als huis, met een bed en een kledingkast."
+  },
+  "description": {
+    "en": "It lies at its Chapter 3 dock, tidy, with the gun closet open. For saves in Chapter 4 or later. You cannot sail it. Made and tested on VODKA with game version 1.0.2.1. The source is not public.",
+    "nl": "De boot ligt netjes opgeruimd aan de steiger van hoofdstuk 3, met de wapenkast open. Voor saves vanaf hoofdstuk 4. Varen kan niet. Gemaakt en getest op VODKA met spelversie 1.0.2.1. De broncode is niet openbaar."
+  },
+  "how_to_use": {
+    "en": "Follow the Raul's Houseboat icon on the map. Use the prompts at the bed and the wardrobe. Ctrl+Shift+H switches the mod off or on.",
+    "nl": "Volg het icoon Raul's Houseboat op de kaart. Gebruik de knoppen bij het bed en de kledingkast. Met Ctrl+Shift+H zet je de mod uit of aan."
+  },
+  "images": [
+    "https://raw.githubusercontent.com/sjackp/rauls-houseboat/main/images/cover.jpg",
+    "https://raw.githubusercontent.com/sjackp/rauls-houseboat/main/images/living-room.jpg",
+    "https://raw.githubusercontent.com/sjackp/rauls-houseboat/main/images/bedroom.jpg",
+    "https://raw.githubusercontent.com/sjackp/rauls-houseboat/main/images/gun-closet.jpg"
+  ],
+  "claims": {
+    "files": [],
+    "hotkeys": []
+  },
+  "requires": [],
+  "conflicts": [],
+  "versions": [
+    {
+      "version": "0.1.1",
+      "released": "2026-12-27",
+      "asset": {
+        "url": "https://github.com/sjackp/rauls-houseboat/releases/download/v0.1.1/Rauls-Houseboat-v0.1.1.zip",
+        "sha256": "693966504616866c7bcfa10b15eca86587cdc0ed0cbc5397ac61c0f61ddd8219",
+        "size": 170789
+      },
+      "builds": {
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "RaulsHouseboat.dll",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "- Fixed the mod not starting on larp-more-better 0.9.\n\n**To update:** Close the game and replace `RaulsHouseboat.dll`."
+      }
+    }
+  ]
+}
