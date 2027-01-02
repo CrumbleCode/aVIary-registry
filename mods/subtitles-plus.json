@@ -159,6 +159,31 @@
       "changelog": {
         "en": "## What's new in 1.3\r\n\r\n**New**\r\n\r\n- New installer. It finds VISE with any launcher, such as Vodka, Vodka Continued, Tequila, LMB, Darner and Suspect, and can install to several at once. The one you played last is on top, and backups and downloads stay out of the list.\r\n- Installer for Linux, for launchers that use Proton such as PengVIn.\r\n- Spanish for all of the street talk, about 418,000 lines. 1.2 had 51,000.\r\n- Portuguese (Brazil) for the radio, podcasts, TV, phone videos, police radio and street talk.\r\n- Two languages at once: when somebody on the radio or TV speaks Spanish, the Spanish is in grey and its translation underneath. The new setting Foreign languages shows both, the origina"
       }
+    },
+    {
+      "version": "1.4.0",
+      "released": "2027-01-02",
+      "asset": {
+        "url": "https://github.com/nemojinn/subtitles-plus/releases/download/v1.4.0/SubtitlesPlus-1.4.0.zip",
+        "sha256": "5518835c018695d318ce41bd78623ab1cf87c3f27666995580d028e27b2d34f2",
+        "size": 99709805
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "plugins/**",
+          "to": "{exe}/plugins/"
+        }
+      ],
+      "keep_on_update": [
+        "{exe}/plugins/SubtitlesPlus/SubtitlesPlus.ini"
+      ],
+      "changelog": {
+        "en": "## What's new in 1.4\r\n\r\n**New**\r\n\r\n- Italian for the radio, podcasts, TV, phone videos and police radio.\r\n- French for all of the street talk, about 418,000 lines.\r\n- Settings page in the pause menu, under VISE Plugins. Needs VISE 1.2 or later. The page in VISE's own menu stays.\r\n- The menu is in the language of the subtitles, and has presets: Calm, Normal and Everything.\r\n- The name of a song comes up on a small card once the DJ is done talking. Position, size, background and time can be changed.\r\n- Support for your own `.lrc` lyrics files, in `SubtitlesPlus\\lyrics`. No lyrics are included.\r\n- Subtitles for the announcements on buses, trains and at the hospital, with a switch.\r\n- Separate s"
+      }
     }
   ]
 }
