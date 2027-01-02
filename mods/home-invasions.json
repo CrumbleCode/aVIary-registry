@@ -14,8 +14,8 @@
     "nl": "Breek in bij de huizen van VI Interiors: sluip langs de bewoners, neem mee wat je vindt en wees weg voor de politie er is."
   },
   "description": {
-    "en": "Works on the homes of VI Interiors; add 147 More Homes for most of them. Run at a locked door to break it open, which everybody hears, or open it quietly with the snap gun; the richest homes only give way to the snap gun. Jewels, cash or drugs lie on the furniture, picked up with the game's own button and carried in the game's own bag. Every home is different: in one they are terrified and hide, in the next they run, shout at you or fight back, and only in some homes somebody calls the police. A call can be stopped, and the alarm box by the door can be switched off in time. With VI Interiors 0.7.1-win.13 or newer there are also homes where nobody is in, and with 0.7.1-win.15 or newer squats with drugs and people who come at you. Some homes have a dog, a silent alarm, a strongbox or a safe: force it, or get the key or the code from whoever lives there.",
-    "nl": "Werkt op de huizen van VI Interiors; de meeste zitten in de toevoeging 147 More Homes. Ren tegen een deur op slot om ze open te breken, wat iedereen hoort, of open ze stil met de snap gun; de rijkste huizen gaan alleen met de snap gun open. Juwelen, cash of drugs liggen op de meubels; je raapt ze op met de knop van het spel zelf en draagt ze in de tas van het spel. Elk huis is anders: in het ene zijn ze doodsbang en verstoppen ze zich, in het andere vluchten ze, schreeuwen ze tegen je of vechten ze terug, en maar in sommige huizen belt iemand de politie. Een telefoontje kan je stoppen, en het alarmkastje bij de deur kan je op tijd uitschakelen. Met VI Interiors 0.7.1-win.13 of nieuwer zijn er ook huizen waar niemand thuis is, en met 0.7.1-win.15 of nieuwer kraakpanden met drugs en agressieve bewoners. Sommige huizen hebben een hond, een stil alarm, een brandkastje of een kluis: forceer die, of krijg de sleutel of de code van wie er woont."
+    "en": "Works on the homes of VI Interiors; add 161 More Homes for most of them. Run at a locked door to break it open, which everybody hears, or open it quietly with the snap gun; the richest homes only give way to the snap gun. Jewels, cash or drugs lie on the furniture, picked up with the game's own button and carried in the game's own bag. Every home is different: in one they are terrified and hide, in the next they run, shout at you or fight back, and only in some homes somebody calls the police. A call can be stopped, and the alarm box by the door can be switched off in time. With VI Interiors 0.7.1-win.13 or newer there are also homes where nobody is in, and with 0.7.1-win.15 or newer squats with drugs and people who come at you. Some homes have a dog, a silent alarm, a strongbox or a safe: force it, or get the key or the code from whoever lives there. With VI Interiors 0.7.1-win.20 or newer there are fifteen mansions, worth about $8,000 to $15,000 each: take somebody hostage to open the safes, and mind the armed guards, the cameras and the silent alarm.",
+    "nl": "Werkt op de huizen van VI Interiors; de meeste zitten in de toevoeging 161 More Homes. Ren tegen een deur op slot om ze open te breken, wat iedereen hoort, of open ze stil met de snap gun; de rijkste huizen gaan alleen met de snap gun open. Juwelen, cash of drugs liggen op de meubels; je raapt ze op met de knop van het spel zelf en draagt ze in de tas van het spel. Elk huis is anders: in het ene zijn ze doodsbang en verstoppen ze zich, in het andere vluchten ze, schreeuwen ze tegen je of vechten ze terug, en maar in sommige huizen belt iemand de politie. Een telefoontje kan je stoppen, en het alarmkastje bij de deur kan je op tijd uitschakelen. Met VI Interiors 0.7.1-win.13 of nieuwer zijn er ook huizen waar niemand thuis is, en met 0.7.1-win.15 of nieuwer kraakpanden met drugs en agressieve bewoners. Sommige huizen hebben een hond, een stil alarm, een brandkastje of een kluis: forceer die, of krijg de sleutel of de code van wie er woont. Met VI Interiors 0.7.1-win.20 of nieuwer zijn er vijftien mansions, elk zo'n $8.000 tot $15.000 waard: gijzel een bewoner om de kluizen te openen, en let op de gewapende bewakers, de camera's en het stille alarm."
   },
   "how_to_use": {
     "en": "Walk to the door of a home and stand still for a moment: you notice who is in and if there is an alarm. The settings are in HomeInvasions.ini.",
@@ -48,6 +48,44 @@
   ],
   "conflicts": [],
   "versions": [
+    {
+      "version": "0.7.0",
+      "released": "2027-01-02",
+      "asset": {
+        "url": "https://github.com/CrumbleCode/home-invasions/releases/download/v0.7.0/HomeInvasions-0.7.0.zip",
+        "sha256": "207c2b74746e927dbd57e2137a150ff4ef5b46f821341dc1292ef8e438d53253",
+        "size": 427406
+      },
+      "builds": {
+        "darner": "works",
+        "suspect-native": "works"
+      },
+      "install": [
+        {
+          "from": "mods/HomeInvasions.asi",
+          "to": "{mods}/"
+        },
+        {
+          "from": "mods/HomeInvasions.ini",
+          "to": "{mods}/"
+        },
+        {
+          "from": "mods/HomeInvasions/**",
+          "to": "{mods}/HomeInvasions/"
+        }
+      ],
+      "keep_on_update": [
+        "{mods}/HomeInvasions.ini"
+      ],
+      "reviewed": {
+        "by": "CrumbleCode",
+        "on": "2026-12-30"
+      },
+      "changelog": {
+        "en": "Fifteen mansions, worth about $8,000 to $15,000 each, with everything in tall safes. Hold somebody who lives there at gunpoint and they take you to the safe and open it. Armed guards, cameras, a silent alarm and quicker police make it a risk. Mansions need VI Interiors 0.7.1-win.20 or newer with 161 More Homes. Also: Lucia can open every safe now, and people with a gun shoot when you ignore them.",
+        "nl": "Vijftien mansions, elk zo'n $8.000 tot $15.000 waard, met alles in manshoge kluizen. Hou een bewoner onder schot en die brengt je naar de kluis en opent hem. Gewapende bewakers, camera's, een stil alarm en snellere politie maken het een risico. Mansions vragen VI Interiors 0.7.1-win.20 of nieuwer met 161 More Homes. Ook: Lucia kan nu elke kluis openen, en wie een wapen heeft schiet als je hem negeert."
+      }
+    },
     {
       "version": "0.6.0",
       "released": "2026-12-30",
