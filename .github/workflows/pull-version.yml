@@ -19,7 +19,7 @@ permissions:
   actions: write
 
 env:
-  TOOLS_REV: 5447513f4d9213e1c3539033614aab212ea57fa8
+  TOOLS_REV: f3d6b7dacc0e626f6d853689d0063fc7573a7746
 
 jobs:
   pull:
