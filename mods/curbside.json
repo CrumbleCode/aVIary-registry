@@ -259,6 +259,34 @@
       "changelog": {
         "en": "**Back up your story saves first.** Curbside spends your game money and sells cars for good.\n\n### New in 1.5.2\n- **Buyer comes** in the ad now counts your **Buyers come** setting too (Settings > General). With Faster, the row still said \"Normal speed\". The waiting time itself was always right.\n\n### New in 1.5.1\n- **Buyer: Normal** in the ad became **Buyer comes: Normal speed**, so it is clear that it means how fast somebody shows up at that price.\n\nEverything below came with 1.5.\n\n### New: upgrades are worth something\nParts from the mod shop now raise what your car brings, whether you sell it or trade it in.\n\n- **Engine, transmission, nitrous, turbo, supercharger, air intake, suspension and "
       }
+    },
+    {
+      "version": "1.5.3",
+      "released": "2027-01-02",
+      "asset": {
+        "url": "https://github.com/HoodRaticus/Curbside/releases/download/v1.5.3/Curbside-1.5.3.zip",
+        "sha256": "7bd1ca76d857977a74a839f9848a6ed9790a95c58f42f49fb636f8c4e16f27d4",
+        "size": 555741
+      },
+      "builds": {
+        "larp-more-better": "untested",
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "plugins/**",
+          "to": "{exe}/plugins/"
+        },
+        {
+          "from": "scripts/**",
+          "to": "{exe}/scripts/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "**Back up your story saves first.** Curbside spends your game money and sells cars for good.\n\n### New in 1.5.3\n- **A hint about stolen cars.** The first time you drive one that Curbside can sell, a notice tells you to register it at Pay 'n' Spray, and then you can sell it in the app. It shows once per save, and not during missions.\n\n### New in 1.5.2\n- **Buyer comes** in the ad now counts your **Buyers come** setting too (Settings > General). With Faster, the row still said \"Normal speed\". The waiting time itself was always right.\n\n### New in 1.5.1\n- **Buyer: Normal** in the ad became **Buyer comes: Normal speed**, so it is clear that it means how fast somebody shows up at that price.\n\nEveryt"
+      }
     }
   ]
 }
