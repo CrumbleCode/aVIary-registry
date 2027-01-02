@@ -46,6 +46,42 @@
   ],
   "versions": [
     {
+      "version": "0.7.1-win.21",
+      "released": "2027-01-02",
+      "asset": {
+        "url": "https://github.com/CrumbleCode/vi-interiors-win/releases/download/v0.7.1-win.21/vi-interiors-windows-0.7.1.zip",
+        "sha256": "837a41fc58d79a96265cbcd3003a5140012cce5f55e29fb448f1cd09bfa04f8b",
+        "size": 7847764
+      },
+      "builds": {
+        "cnf": "works",
+        "darner": "works",
+        "larp-more-better": "works",
+        "suspect-native": "works",
+        "victory-bogdy": "works",
+        "vodka": "works"
+      },
+      "install": [
+        {
+          "from": "addon-packs.asi",
+          "to": "{mods}/"
+        },
+        {
+          "from": "addon-packs/recipes/**",
+          "to": "{mods}/addon-packs/recipes/"
+        }
+      ],
+      "keep_on_update": [],
+      "reviewed": {
+        "by": "CrumbleCode",
+        "on": "2027-01-02"
+      },
+      "changelog": {
+        "en": "Works on Vodka Continued 1.1.5 native, where the game did not start before, and on cnf 2.0 with ViceHook. With VISE on cnf the interiors stay off: the message in the game says what to do. Builds on a drive G: or T: find the interiors now, and another mod that changes the same part of the game no longer switches this one off.",
+        "nl": "Werkt op Vodka Continued 1.1.5 native, waar het spel eerst niet startte, en op cnf 2.0 met ViceHook. Met VISE op cnf blijven de interieurs uit: de melding in het spel zegt wat je kunt doen. Builds op een schijf G: of T: vinden de interieurs nu, en een andere mod die hetzelfde deel van het spel aanpast zet deze niet meer uit."
+      }
+    },
+    {
       "version": "0.7.1-win.20",
       "released": "2026-12-31",
       "asset": {
