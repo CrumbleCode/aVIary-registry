@@ -74,6 +74,72 @@
       "changelog": {
         "en": "The mod manager updates itself, its report opens in Windows, and more mods work.\n\n### Works now\n\n- **[truekeys](https://github.com/FiveNine/truekeys) 0.7.1**. Its release has an `avrt.dll` for cnf, which has the same name as the loader. Drop it on the mod manager, it works as a mod as well. [cnf-truekeys](https://github.com/scarlettdoppler/cnf-truekeys) 1.1.0 works with this version too.\n- **[cnf-weather](https://github.com/scarlettdoppler/cnf-weather)**, a fork of Dynamic Weather & Seasons for cnf: weather, seasons, snow and tire tracks.\n- **[cnf-interiors](https://github.com/scarlettdoppler/cnf-interiors)**, a fork of VI Interiors for cnf: buildings you can enter. Not fully tested. The loader loads it before ViceHook does, which is too late for it.\n- Reported by players: [ExtendedShops](https://github.com/iMex6K/ExtendedShops) 1.3.5, [Leonida Exchange](https://github.com/Geovannisz/leonida-exchange) 1.4.4 and [Superhuman](https://github.com/pbweb-studio/superhuman-mod) 1.0.0, all with VISE. Drop the `.zip` on the mod manager, for Leonida Exchange the `-manual.zip`. Also [JF PC Native Controls](https://git.gtahub.st/jfmmm/jf-pc-native-controls) 1.7.0-rc.3.\n- Also reported: [Barber Unlocked](https://github.com/berkeflz-real/barber-unlocked), [BikeOutfitTrunk](https://github.com/Tainkan/BikeTrunkOutfits), [Extended Trunk Outfits](https://github.com/Vausito/extended-trunk-outfits), FairRaces, [Hair Control](https://github.com/Vausito/hair-control), [Mirror Styles](https://github.com/Vausito/mirror-styles), [Persistent Makeup](https://github.com/Vausito/persistent-makeup), [vicerpf mod loader](https://github.com/0x000NULL/vicerpf-modloader) and [x3GPS](https://github.com/Alexr03/x3GPS).\n\n### Mod manager\n\n- **Updates itself:** when it opens, it looks for a new release on GitHub, downloads it, checks it and starts again. \"Check for updates\" at the top right does it by hand. This version still has to be downloaded by hand.\n- **Updates the loader** by itself if an older one is installed and cnf is closed.\n- **truekeys in the loader's place:** if truekeys' `avrt.dll` is next to `cnf.exe`, Replace installs the loader and keeps truekeys as a mod.\n- **Renamed to `cnf.exe`, it no longer takes itself for cnf.** Before, it installed everything next to itself, and Start cnf opened it again.\n- **\"Loaded\" is only shown if the loader is installed.** Before, it stayed from the last start when another `avrt.dll` had taken its place.\n- **The report's `.zip` opens in Windows.** Before, Windows showed it as empty, only programs like 7-Zip showed what is in it.\n- **A folder that belongs to a VISE plugin** is added with it. Before, it was left out, and [Leonida Exchange](https://github.com/Geovannisz/leonida-exchange) had to be copied by hand.\n- **Mods made for ViceHook** go to `bin\\plugins` if VISE is installed, where VISE loads them. Before, they were put in `bin\\mods` and did not load. Drop such a mod again to move it.\n\n### All known to be supported mods; many more also work\n\n**Drop the download**\n\n- [cnf-weather](https://github.com/scarlettdoppler/cnf-weather/releases) 0.9.6-cnf.1\n- FairRaces 0.4.1 \\*\n- [Homestead](https://git.gtahub.st/seven/homestead/releases) 0.6.1 \\*\n- [JF PC Native Controls](https://git.gtahub.st/jfmmm/jf-pc-native-controls/releases) 1.7.0-rc.2, 1.7.0-rc.3 \\*\n- [Kerosene](https://github.com/ACDevkit/Kerosene/releases) 0.15.6-alpha\n- [VarIable Weather Everywhere](https://github.com/Adstar123/VarIable-Weather-Everywhere) 0.2.4 \\*\n- [ViceHook](https://github.com/0x000NULL/vicehook) with ViceMenu 0.39.0\n- [vicerpf mod loader](https://github.com/0x000NULL/vicerpf-modloader/releases) 0.2.11 \\*\n- [WorldSmith Trainer](https://git.gtahub.st/WorldSmith/WorldSmithTrainerVI) 2026.12.30\n- [x3GPS](https://github.com/Alexr03/x3GPS/releases) 0.3.3 \\*\n\n**Install VISE, then drop the download**\n\n- [VISE](https://github.com/letilav0/VISE) 1.2.6\n- [Barber Unlocked](https://github.com/berkeflz-real/barber-unlocked/releases) 1.0.0 \\*\n- [BikeOutfitTrunk](https://github.com/Tainkan/BikeTrunkOutfits) 0.2 \\*\n- [Extended Trunk Outfits](https://github.com/Vausito/extended-trunk-outfits/releases) 1.1.2 \\*\n- [ExtendedShops](https://github.com/iMex6K/ExtendedShops) 1.3.5 \\*\n- [Hair Control](https://github.com/Vausito/hair-control/releases) 1.0.0 \\*\n- [Leonida Exchange](https://github.com/Geovannisz/leonida-exchange/releases) 1.4.4 \\*\n- [Mirror Styles](https://github.com/Vausito/mirror-styles/releases) 1.0.3 \\*\n- [Parq](https://github.com/bagelshootingvertigo/vise-parq) 0.4.4-alpha\n- [Persistent Makeup](https://github.com/Vausito/persistent-makeup/releases) 1.0.0 \\*\n- [Superhuman](https://github.com/pbweb-studio/superhuman-mod) 1.0.0 \\*\n- [VIronMan](https://github.com/ApolloVulpez/VIronMan) 0.3.2\n\n**Use the mod's own installer**\n\n- [Leonida Outfitters](https://github.com/SirReborn/leonida-outfitters) 2.4.1\n- [Real Car Logos](https://github.com/robin00795/gta6-real-car-logos) 2.3\n- [truekeys](https://github.com/FiveNine/truekeys) 0.7.1\n- [Welcome to Miami](https://github.com/robin00795/gta6-welcome-to-miami) 1.3 \\*\n\n**Not fully tested**\n\n- [cnf-interiors](https://github.com/scarlettdoppler/cnf-interiors/releases) 0.7.1-cnf.2\n- [ViceGarage](https://github.com/vicegarage/vicegarage) 0.6.1\n- [ViceGarageBoats](https://github.com/vicegarage/ViceGarageBoats) 0.5.0\n- [ViceGaragePics](https://github.com/vicegarage/ViceGaragePics) 0.4.1\n- gta6_wheel 0.3.0\n\n\\* Reported by players. The [readme](https://github.com/scarlettdoppler/cnf-loader#supported-mods) says what to do for each."
       }
+    },
+    {
+      "version": "0.3.5",
+      "released": "2027-01-01",
+      "asset": {
+        "url": "https://github.com/scarlettdoppler/cnf-loader/releases/download/v0.3.5/avrt.dll",
+        "sha256": "280fd0cffc93995d80139f0895ea34dcf67c835308a77417c90e1accf70ce9f1",
+        "size": 340480
+      },
+      "builds": {
+        "cnf": "untested"
+      },
+      "install": [
+        {
+          "from": "avrt.dll",
+          "to": "{exe}/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "\nThe mod manager installs [VISE](https://github.com/letilav0/VISE).\n\n- **Install button for VISE:** downloads the latest version from VISE's releases on GitHub, checks it against the release's SHA-256 list and puts it next to `cnf.exe`. In the game, Insert opens its menu. The button is there as long as VISE is not installed.\n- **Mods made for VISE:** dropped before VISE is installed, they are added as soon as it is.\n- VISE Manager and VISE for other launchers are recognized, and the manager says how to get the right one. VISE for Kelvaroq was added before but did not start.\n- VISE files put into `bin\\mods` by hand are switched off when VISE is installed, so it is not loaded twice.\n\nThe loade"
+      }
+    },
+    {
+      "version": "0.3.4",
+      "released": "2027-01-01",
+      "asset": {
+        "url": "https://github.com/scarlettdoppler/cnf-loader/releases/download/v0.3.4/avrt.dll",
+        "sha256": "819352045414d2b88b02b8ca5de5964c5d09160ba24bee761ccbba5f1aa28ce4",
+        "size": 340480
+      },
+      "builds": {
+        "cnf": "untested"
+      },
+      "install": [
+        {
+          "from": "avrt.dll",
+          "to": "{exe}/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "\nThe official versions of more mods work in cnf. These are all changes since 0.3.2, including those of the pre-release 0.3.3.\n\n### Works now\n\n- **[VISE](https://github.com/letilav0/VISE) 1.2.6:** phone apps, HUD and the other functions it turned off in cnf. Saving no longer closes the game with mods that keep data in saves.\n- **[JF PC Native Controls](https://git.gtahub.st/jfmmm/jf-pc-native-controls) 1.7.0-rc.2:** the official version, with mouse and keyboard. On the start screen press Space. Enter can be added in its F2 menu, under Menu select. Use this version, 1.6.0 can crash at the start.\n- **[WorldSmith Trainer](https://git.gtahub.st/WorldSmith/WorldSmithTrainerVI) 2026.12.30:** its me"
+      }
+    },
+    {
+      "version": "0.3.2",
+      "released": "2027-01-01",
+      "asset": {
+        "url": "https://github.com/scarlettdoppler/cnf-loader/releases/download/v0.3.2/avrt.dll",
+        "sha256": "f7b034f810d92d9a759d0032f28c9f4dd9e49f6b323afc0d457e4966b1f4956c",
+        "size": 320000
+      },
+      "builds": {
+        "cnf": "untested"
+      },
+      "install": [
+        {
+          "from": "avrt.dll",
+          "to": "{exe}/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "\nMods with cnf support of their own work with the loader, for example [CFinley's test build of JF PC Native Controls](https://git.gtahub.st/CFinley/jf-pc-native-controls/releases/tag/v1.6.0-merged.2). The official 1.6.0 does not work in cnf. In 0.3.1 the loader told them of the game before they had found it themselves, and they left out a part of what cnf needs: cnf closed when a controller was connected.\n\nIncludes the changes of 0.3.1, which was a pre-release: mods that replace textures or models work, such as [Real Car Logos](https://github.com/robin00795/gta6-real-car-logos). With 0.3.0 the game could crash while loading with it. [Welcome to Miami](https://github.com/robin00795/gta6-welco"
+      }
     }
   ]
 }

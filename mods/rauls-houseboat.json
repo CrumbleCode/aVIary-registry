@@ -55,6 +55,28 @@
       "changelog": {
         "en": "- Fixed the mod not starting on larp-more-better 0.9.\n\n**To update:** Close the game and replace `RaulsHouseboat.dll`."
       }
+    },
+    {
+      "version": "0.1.0",
+      "released": "2026-12-26",
+      "asset": {
+        "url": "https://github.com/sjackp/rauls-houseboat/releases/download/v0.1.0/Rauls-Houseboat-v0.1.0.zip",
+        "sha256": "e82fd1c29f49d812981af4f47a5100ef314a7062c9142f5b05f6616325ef7bb5",
+        "size": 170714
+      },
+      "builds": {
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "RaulsHouseboat.dll",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "First release.\n\n- Restores Raul's houseboat at its Chapter 3 dock, with the furniture in one piece, from Chapter 4 on.\n- Opens the gun closet, with the guns and ammo inside.\n- Sleep in the bed and wake up rested, with the game's stamina buff.\n- Use your phone in bed.\n- Change clothes at the game's own wardrobe.\n- Shows the houseboat on the map with a safehouse icon.\n\n**To install:** Close the game and copy `RaulsHouseboat.dll` into your launcher's mods folder.\n\n**Tested on:** Vodka.\n"
+      }
     }
   ]
 }

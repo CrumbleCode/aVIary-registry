@@ -55,6 +55,28 @@
       "changelog": {
         "en": "- Fixed the mod not starting on larp-more-better 0.9.\n\n**To update:** Close the game and replace `OtariaMattiasYacht.dll`."
       }
+    },
+    {
+      "version": "0.1.0",
+      "released": "2026-12-26",
+      "asset": {
+        "url": "https://github.com/sjackp/otaria-mattias-yacht/releases/download/v0.1.0/Otaria-Mattias-Yacht-v0.1.0.zip",
+        "sha256": "824e8ab4c82b2352c06f0da6d7949375e98b4aaf676cabe118073e70c93439c0",
+        "size": 163334
+      },
+      "builds": {
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "OtariaMattiasYacht.dll",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "First release.\n\n- Brings Mattia's yacht back to the water off Vice City, from Chapter 2 on.\n- Sleep in the bed and wake up rested, with the game's stamina buff.\n- Use your phone in bed.\n- Change clothes at the game's own wardrobe.\n- Shows the yacht on the map with a safehouse icon.\n\n**To install:** Close the game and copy `OtariaMattiasYacht.dll` into your launcher's mods folder.\n\n**Tested on:** Vodka.\n"
+      }
     }
   ]
 }

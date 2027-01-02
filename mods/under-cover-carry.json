@@ -61,6 +61,58 @@
       "changelog": {
         "en": "> [!WARNING]\n> During testing, a **stolen Kozlov Hind** disappeared after it was placed in a vehicle trunk. Avoid storing a stolen Hind in the trunk. The purchased version was not tested in the trunk.\n\n**Size limit**\n- A gun can now be hidden only if it fits under what you wear. Its length, its height, its parts and the cut of the garment all count.\n- You can change the margins, turn on a more forgiving mode, go back to the list of short guns (`GunLimit = list`) or allow any long gun (`GunLimit = none`).\n\n**In the wheel**\n- Crossed-out eye: hidden. Green eye: can be hidden. Red eye: a part makes it too big. Red cross: no part would help. The reason is shown for the highlighted gun.\n- With Quick Mount Wheel 1.1.0, each part has its own eye.\n\n**Fixed**\n- The mod no longer stops working until the next restart after you load a save, or after the game loads one again when you change its language.\n\n**Performance**\n- The mod no longer holds the game at 60 FPS while the wheel is open.\n\n**Settings**\n- All settings now have English names, sorted by topic, each with an explanation.\n- New in-game page in the [Kerosene](https://github.com/ACDevkit/Kerosene) menu, under **Addons**. Kerosene is optional.\n- Menus and guides in 13 languages.\n\n**Updating**\n- Take back any hidden gun, save, and close the game. Back up `UnderCoverCarry.ini`.\n- On first launch the mod rewrites your settings file with the new names. The old file stays beside it as `UnderCoverCarry.before-1.2.0.ini`.\n- **The size limit is turned on**, unless you had added a weapon category to the short list: you then keep your list. If you had turned off the short gun list, any long gun stays allowed.\n- 6Mods + VISE: use the ZIP ending in `-6Mods.zip`. If you also use Kerosene, add the ZIP ending in `-6Mods-Kerosene.zip` to see the in-game page.\n- Manual installation: use `Under-Cover-Carry-1.2.0.zip`. It needs nothing else."
       }
+    },
+    {
+      "version": "1.1.0",
+      "released": "2026-12-30",
+      "asset": {
+        "url": "https://github.com/devilflippy/Under-Cover-Carry/releases/download/v1.1.0/Under-Cover-Carry-1.1.0.zip",
+        "sha256": "68a6fc0639d357dc709fd1666457e13e3b4fd58e840688197741cee49bf0a188",
+        "size": 1608373
+      },
+      "builds": {
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "mods/UnderCoverCarry.asi",
+          "to": "{mods}/"
+        },
+        {
+          "from": "mods/UnderCoverCarry/**",
+          "to": "{mods}/UnderCoverCarry/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "> [!WARNING]\n> During testing, a **stolen Kozlov Hind** disappeared after it was placed in a vehicle trunk. Avoid storing a stolen Hind in the trunk. The purchased version was not tested in the trunk.\n\n### What changed\n\n- **Compact weapons by default on new installations.** The short list includes SMGs, short shotguns and the Kozlov Hind. The longer Guardia Brothers VF5 is excluded by default. Pistols and revolvers stay under the game's control.\n- **Nine optional categories.** With `ArmesCourtes = 1`, set any switch in `[Weapons.Categories]` to `1` to add that category. For example, `FusilsAssaut = 1` adds the Duke 556. Switching it back to `0` keeps the Hind eligible. Modded sawn-off shotgu"
+      }
+    },
+    {
+      "version": "1.0.2",
+      "released": "2026-12-30",
+      "asset": {
+        "url": "https://github.com/devilflippy/Under-Cover-Carry/releases/download/v1.0.2/Under-Cover-Carry-1.0.2.zip",
+        "sha256": "9b622086950ce08e32045c940f2dd91db7e9eaa154a9dd4c6ceafc9995ccdc4a",
+        "size": 1519808
+      },
+      "builds": {
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "mods/UnderCoverCarry.asi",
+          "to": "{mods}/"
+        },
+        {
+          "from": "mods/UnderCoverCarry/**",
+          "to": "{mods}/UnderCoverCarry/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "**GTA VI · Story Mode · PC**  \n[6Mods + VISE](https://github.com/devilflippy/Under-Cover-Carry/releases/download/v1.0.2/Under-Cover-Carry-1.0.2-6Mods.zip) · [Manual ZIP / Installation manuelle](https://github.com/devilflippy/Under-Cover-Carry/releases/download/v1.0.2/Under-Cover-Carry-1.0.2.zip)\n\n## English\n\n- Added direct **PS5 DualSense** support. Fixed interrupted L1 input when Windows sends multiple USB reports together. Xbox and keyboard controls remain available.\n- Improved game detection with standalone ViceHook and the VISE bridge.\n- Moved settings and translations into `UnderCoverCarry/`. On first launch the mod keeps your existing personal INI, imports a legacy INI if still present"
+      }
     }
   ]
 }

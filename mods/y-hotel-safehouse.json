@@ -55,6 +55,28 @@
       "changelog": {
         "en": "- Fixed the mod not starting on larp-more-better 0.9.\n\n**To update:** Close the game and replace `YHotelSafehouse.dll`."
       }
+    },
+    {
+      "version": "0.1.0",
+      "released": "2026-12-26",
+      "asset": {
+        "url": "https://github.com/sjackp/y-hotel-safehouse/releases/download/v0.1.0/Y-Hotel-Safehouse-v0.1.0.zip",
+        "sha256": "b7364fad64dbe442c31ffa1bef1c4a44f69ad07ac4ade596deeed9476b492143",
+        "size": 130914
+      },
+      "builds": {
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "YHotelSafehouse.dll",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "First release.\n\n- Gives you the Y Hotel suite back after Chapter 4.\n- Opens the 7th floor in the lift, and the doors to the balcony.\n- Two looks: lived in, or a plain hotel room.\n\n**To install:** Close the game and copy `YHotelSafehouse.dll` into your launcher's mods folder.\n\n**Tested on:** Vodka.\n"
+      }
     }
   ]
 }

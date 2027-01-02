@@ -71,6 +71,134 @@
       "changelog": {
         "en": "**A small fix for controllers.**\n\n## Fixed\n- On some runners, such as Darner and Larp More Better, PS4 and PS5 controllers could do nothing in the app, and buttons could open other phone apps behind it. The controls now work there too.\n\nIf the controls already work for you, nothing else changes.\n\n**Update:** close the game, copy `plugins` and `scripts` into your VISE folder and replace the files. Your account is kept. Needs VISE 0.9.0 or newer.\n\nSHA-256: `b193894d3e39bf0907b84feb93fe29021accca5054e400ba7545448ed52a2ef1`\n\n*Unofficial fan-made parody.*"
       }
+    },
+    {
+      "version": "1.0",
+      "released": "2026-12-29",
+      "asset": {
+        "url": "https://github.com/NeuralAgent001/RIP-Advisor/releases/download/v1.0/RIP-Advisor-1.0.zip",
+        "sha256": "138fd562edb847c31e2a3e6d8ce1872db37a9e98f01af7d295e93e1e3ec840c1",
+        "size": 40749375
+      },
+      "builds": {
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "plugins/rip-advisor.asi",
+          "to": "{exe}/plugins/"
+        },
+        {
+          "from": "plugins/rip-advisor.ini",
+          "to": "{exe}/plugins/"
+        },
+        {
+          "from": "scripts/**",
+          "to": "{exe}/scripts/"
+        }
+      ],
+      "keep_on_update": [
+        "{exe}/plugins/rip-advisor.ini"
+      ],
+      "changelog": {
+        "en": "**You can finally tell the next tourist what you think.**\r\n\r\n## New\r\n- **GeoGhostr, the mini-game:** too lazy to go outside? Five photos taken by other players, find each one on the map. The closer you are, the more points you get, up to 5,000. The best scores of the week are ranked, and good answers earn XP.\r\n- **Signs in the world:** near the places you have found or shared, a small sign now counts the tourists who came.\r\n- **Leave a message:** pick a phrase and a word, one message per place. The next visitors read it on the back of the sign and in the app.\r\n\r\n## Good to know about the signs\r\n- No collision: you walk and drive right through them.\r\n- Never during the game's missions, they c"
+      }
+    },
+    {
+      "version": "0.9.9",
+      "released": "2026-12-29",
+      "asset": {
+        "url": "https://github.com/NeuralAgent001/RIP-Advisor/releases/download/v0.9.9/RIP-Advisor-0.9.9.zip",
+        "sha256": "4cb73a4919b52c5a7ee762ca645c8933c867793c10c1326c73df50f5cbf575fb",
+        "size": 39029620
+      },
+      "builds": {
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "plugins/rip-advisor.asi",
+          "to": "{exe}/plugins/"
+        },
+        {
+          "from": "plugins/rip-advisor.ini",
+          "to": "{exe}/plugins/"
+        },
+        {
+          "from": "scripts/**",
+          "to": "{exe}/scripts/"
+        }
+      ],
+      "keep_on_update": [
+        "{exe}/plugins/rip-advisor.ini"
+      ],
+      "changelog": {
+        "en": "**Your controller is old. Your mouse is older. Both are now welcome.**\r\n\r\n- **Treasure hunt:** \"Hot or cold?\" now tells you if you are getting warmer or colder, and your phone tells you when a new photo arrives.\r\n- **Keyboard & Mouse support:** click, scroll, aim your photos.\r\n- **Better Xbox 360 controller support.** With several controllers plugged in, the app follows the one you use.\r\n- **Fixed:** a possible controller conflict with other phone mods.\r\n\r\n**Update:** close the game, copy `plugins` and `scripts` into your VISE folder and replace the files. Your account is kept. Needs VISE 0.9.0 or newer.\r\n\r\nSHA-256: `4cb73a4919b52c5a7ee762ca645c8933c867793c10c1326c73df50f5cbf575fb`\r\n\r\n*Unoff"
+      }
+    },
+    {
+      "version": "0.9.8",
+      "released": "2026-12-27",
+      "asset": {
+        "url": "https://github.com/NeuralAgent001/RIP-Advisor/releases/download/v0.9.8/RIP-Advisor-0.9.8.zip",
+        "sha256": "30b1723be2098cf064130e3689b5f3569d7ba97b882b358cc89e6ac22b433def",
+        "size": 39032158
+      },
+      "builds": {
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "plugins/rip-advisor.asi",
+          "to": "{exe}/plugins/"
+        },
+        {
+          "from": "plugins/rip-advisor.ini",
+          "to": "{exe}/plugins/"
+        },
+        {
+          "from": "scripts/**",
+          "to": "{exe}/scripts/"
+        }
+      ],
+      "keep_on_update": [
+        "{exe}/plugins/rip-advisor.ini"
+      ],
+      "changelog": {
+        "en": "**One photo. No name. No location. Good luck.**\r\n\r\n## What's new\r\n\r\n- **The weekly treasure hunt.** One mystery photo a week, the same for everyone. Find where it was taken, go there and win 50 XP. The first three to find it are shown to everyone, and the answer appears on the map the week after.\r\n- **Hot or cold?** Stuck? Ask your phone if you are getting closer, up to 25 times a day.\r\n- **Crown of the week.** Everyone starts from zero on Monday. The best tourist of the week wears a golden crown for 7 days, seen by every player, and wins $5,000 in cash in the game.\r\n- **10 new selfie poses**, 16 in total.\r\n- **10 filters** for your profile picture, with a preview of each one.\r\n- **Changed:*"
+      }
+    },
+    {
+      "version": "0.9.7",
+      "released": "2026-12-25",
+      "asset": {
+        "url": "https://github.com/NeuralAgent001/RIP-Advisor/releases/download/v0.9.7/RIP-Advisor-0.9.7.zip",
+        "sha256": "c99d41c001aa71cd1be838777a42eb37e9c9871fa5aed0598ae654cb23bf2c0e",
+        "size": 38995290
+      },
+      "builds": {
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "plugins/rip-advisor.asi",
+          "to": "{exe}/plugins/"
+        },
+        {
+          "from": "plugins/rip-advisor.ini",
+          "to": "{exe}/plugins/"
+        },
+        {
+          "from": "scripts/**",
+          "to": "{exe}/scripts/"
+        }
+      ],
+      "keep_on_update": [
+        "{exe}/plugins/rip-advisor.ini"
+      ],
+      "changelog": {
+        "en": "**The map, the gossip and your face.** The biggest update so far.\r\n\r\nhttps://github.com/user-attachments/assets/edacb665-b55a-443e-93bd-2fbe73881368\r\n\r\n## What's new\r\n\r\n- **A map in your phone.** Every shared place on a full map. Zoom, filter by category, pick a pin, set the GPS. The Map tab replaces Categories, which are now filters on the map.\r\n- **Activity.** Profile > Activity shows who found or rated your places, and what just happened everywhere. A pink dot tells you when there is something new.\r\n- **Profile pictures.** Take a selfie with 6 poses, or shoot anything else. It shows on your reviews, in the activity and on the leaderboard.\r\n- **Sharper photos**, four times more detailed.\r\n"
+      }
     }
   ]
 }
