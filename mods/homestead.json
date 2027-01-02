@@ -514,6 +514,34 @@
       "changelog": {
         "en": "## Homestead 0.6.1\n\n**Fly your own LAZER without the police after you, keep your goods in a stash that fills up, and add 36 free New Year pieces.**\n\n![The P-996 LAZER over Vice City, with no stars](https://git.gtahub.st/seven/homestead/releases/download/v0.6.1/lazer.jpg)\n\n### Before you update\n\nClose the game and back up your saves. With [Homestead Installer](https://git.gtahub.st/seven/homestead-installer/releases/latest), just open it. **If you update by hand from 0.5.8 or older, do this once:** delete the folders `pictures`, `properties` and `pets` inside `mods/Homestead`, nothing else, then extract the new ZIP. Copy pictures of your own somewhere else first.\n\nOn Linux, replace the `homes"
       }
+    },
+    {
+      "version": "0.6.2",
+      "released": "2027-01-02",
+      "asset": {
+        "url": "https://git.gtahub.st/seven/homestead/releases/download/v0.6.2/Homestead-0.6.2.zip",
+        "sha256": "d184f286d1880555fa8295b605ec9f62c3a41549dd5cf22849f292cc6d1c4365",
+        "size": 79208325
+      },
+      "builds": {
+        "larpcity": "untested",
+        "victory": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "homestead.dll",
+          "to": "{mods}/"
+        },
+        {
+          "from": "Homestead/**",
+          "to": "{mods}/Homestead/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "## Homestead 0.6.2\n\n**Save up for any home with a higher BuckMe limit, choose the language Homestead is in, and hold your ground when the police raid your grow room.**\n\n### Before you update\n\nClose the game and back up your saves. With [Homestead Installer](https://git.gtahub.st/seven/homestead-installer/releases/latest), just open it. **If you update by hand from 0.5.8 or older, do this once:** delete the folders `pictures`, `properties` and `pets` inside `mods/Homestead`, nothing else, then extract the new ZIP. Copy pictures of your own somewhere else first.\n\nOn Linux, replace the `homestead` folder in `mods` with the one from the PengVIn ZIP. On CNF, Darner and Coroq, read the note in the"
+      }
     }
   ]
 }

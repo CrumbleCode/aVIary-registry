@@ -376,6 +376,44 @@
       "changelog": {
         "en": "## ViceWaves v0.8.6 — Clima em Missão, F6 Rápido & CNF 2.0 (experimental)\r\n\r\n### Novidades e Correções\r\n- **Mudar o clima durante a missão:** apertar **`F6`** em missão agora pergunta **\"O clima da missão vai mudar. Tem certeza?\"**. Aperte `F6` de novo para confirmar e escolher; sem resposta, nada muda. Antes o `F6` era ignorado sem explicação.\r\n- **`F6` responde rápido:** se o céu do jogo estava no meio de uma mudança, sua escolha podia esperar até 60 segundos. Agora espera no máximo 4.\r\n- **Clima Vivo corrigido:** o aviso \"CHUVA CHEGANDO\" não fica mais preso ao voltar para o automático, o mod não agenda mais chuva ou sol por cima da sua escolha, o nevoeiro denso também se dissipa sozinho e"
       }
+    },
+    {
+      "version": "0.8.7",
+      "released": "2027-01-02",
+      "asset": {
+        "url": "https://github.com/felizardoneto23-dev/ViceWaves-GTA6/releases/download/v0.8.7/ViceWaves-v0.8.7-windows-x64.zip",
+        "sha256": "ca8fe488142a2de79c973ff7acd4f6b819423b576de60c7a792874f7c819cf55",
+        "size": 13179465
+      },
+      "builds": {
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "ViceWaves-v0.8.7-windows-x64/dist/plugins/vicewaves_audio.asi",
+          "to": "{exe}/plugins/"
+        },
+        {
+          "from": "ViceWaves-v0.8.7-windows-x64/luau/vicewaves.luau",
+          "to": "{exe}/scripts/"
+        },
+        {
+          "from": "ViceWaves-v0.8.7-windows-x64/luau/vicewaves_club_dancers.luau",
+          "to": "{exe}/scripts/"
+        },
+        {
+          "from": "ViceWaves-v0.8.7-windows-x64/luau/lib/vicewaves_bridge.luau",
+          "to": "{exe}/scripts/lib/"
+        },
+        {
+          "from": "ViceWaves-v0.8.7-windows-x64/stations/**",
+          "to": "{exe}/scripts/vicewaves_stations/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "# ViceWaves v0.8.7\n\nAtualização visual das capas das rádios, adição das 3 novas estações para acompanhar o novo Pack Completo `v0.8.7` e correção no atualizador automático.\n\n## O que mudou\n- **16 capas de estações atualizadas** com visual mais limpo, nítido e legível no carrossel de rádios e no painel F3 (`01_CDR_2000`–`04_Afterhours`, `06_Baile_da_Rua`–`11_Chuva_e_Madrugada`, `13_Anime`, `15_Forro`–`19_Rock_FM`).\n- **3 novas estações adicionadas** (capa + `station.ini`):\n  - `20_Velvet_VIP`\n  - `21_Hip_Hop_FM`\n  - `22_Neon_84`\n- **Pack Completo `v0.8.7`** atualizado com todas as 22 estações, `_smart` (23 pastas), **1.300 faixas**, **153 vinhetas** e capas novas (`5,89 GB`).\n\n## Correções de"
+      }
     }
   ]
 }
