@@ -402,6 +402,32 @@
       "changelog": {
         "en": "## What's new in 3.2.5\n\n- **Real Miami Signs v2.3.6 and Real Brands VI v1.16.2.** The other mods are unchanged.\n- **Real names from very far away:** the game has a third, even simpler version of each block for long distances, and it still showed the old names. 7-Eleven (the tall sign in Key Largo is one of them), Taco Bell, Raising Cane's, Popeyes, Checkers, Pollo Tropical, Domino's, Staples, Starbucks, Amazon, FPL, Nathan's and six Exxon stations now show the real ones there too. Some other places still keep the game's sign at that distance.\n- **Exxon stations:** from a distance the roofs were yellow and some had a Shell logo. They are white and red now, the same as up close.\n- **Citibank a"
       }
+    },
+    {
+      "version": "3.2.6",
+      "released": "2027-01-02",
+      "asset": {
+        "url": "https://github.com/ZBGC/Real-Florida-Overhaul/releases/download/v3.2.6/Real-Florida-Overhaul-v3.2.6.zip",
+        "sha256": "b2f393ac1dfa2b589c8066fac9c80471bcd6229227ed1e239abf0030ca2c56a7",
+        "size": 1668699875
+      },
+      "builds": {},
+      "install": [
+        {
+          "from": "bin/mods/**",
+          "to": "{exe}/mods/"
+        },
+        {
+          "from": "bin/scripts/**",
+          "to": "{exe}/scripts/"
+        }
+      ],
+      "keep_on_update": [
+        "{exe}/scripts/lib/real_apps_vi_config.luau"
+      ],
+      "changelog": {
+        "en": "## What's new in 3.2.6\n\n- **Real Miami Signs v2.3.7 and Real Brands VI v1.16.3.** The other mods are unchanged.\n- **Gas stations:** the Mobil letters in Homestead no longer light up as ARROW at night. The price signs at Shell and Gulf now say Shell and Gulf, up close and from a distance.\n- **Signs from a distance:** the Ford dealers and many other signs switched back to the game's name as soon as you stepped back, because a smaller copy of the picture was still the old one. About 90 of those copies are replaced. Taco Bell on the interstate shows its real logo from afar too.\n- **Shops:** the 7-Eleven in Edgewater is a 7-Eleven on the canopy and the street sign as well, the Levi's store no lon"
+      }
     }
   ]
 }

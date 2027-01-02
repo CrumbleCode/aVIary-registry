@@ -314,6 +314,33 @@
       "no_mods_env": "TEQUILA_NO_MODS"
     },
     {
+      "id": "tequila-native",
+      "name": "Tequila Native",
+      "family": "larp",
+      "exe": [
+        "tequila.exe"
+      ],
+      "mods_dirs": [
+        "{exe}/mods"
+      ],
+      "processes": [
+        "tequila.exe",
+        "tequila-native.exe"
+      ],
+      "play": {
+        "kind": "file",
+        "path": "{exe}/tequila-launcher.exe"
+      },
+      "detect": {
+        "files_near_exe": [
+          "tequila-launcher.exe",
+          "native/tequila_native.dll"
+        ],
+        "repo": "recompdev/tequila"
+      },
+      "no_mods_env": "LARP_NO_MODS"
+    },
+    {
       "id": "yotikz",
       "name": "Yotikz",
       "family": "larp",

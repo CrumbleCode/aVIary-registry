@@ -242,6 +242,35 @@
       "changelog": {
         "en": "**Works with Vodka Continued's Native renderer, and Loadouts bring back the whole look.**\n\n- **Clothes work again on Native.** On Vodka Continued 1.1.4 with the Native renderer, changing clothes did nothing and the log said \"needs game build 1.0.2.1\". Fixed.\n- **The controller and the mouse stay with the screen on Native too:** Xbox and PlayStation controllers no longer move your character or the camera while Deep Pockets is open.\n- **One tap is one step.** With a PlayStation controller and a recent ViceHook, a quick press of R1 or the d-pad could skip a tab or an item.\n- **Loadouts remember the whole look**, also pieces another mod (such as Kerosene) put on you. Before, those pieces were le"
       }
+    },
+    {
+      "version": "1.7.2",
+      "released": "2027-01-02",
+      "asset": {
+        "url": "https://github.com/tv7/DeepPockets/releases/download/v1.7.2/DeepPockets-1.7.2.zip",
+        "sha256": "b699c14a987b09de375b612884dbc548848441d99790b01d1e02036d5f75e46c",
+        "size": 1765118
+      },
+      "builds": {
+        "larpcity": "untested"
+      },
+      "install": [
+        {
+          "from": "DeepPockets-1.7.2/mods/DeepPockets.asi",
+          "to": "{mods}/"
+        },
+        {
+          "from": "DeepPockets-1.7.2/mods/DeepPockets/DeepPocketsPictures.exe",
+          "to": "{mods}/DeepPockets/",
+          "program": true
+        }
+      ],
+      "keep_on_update": [
+        "{mods}/DeepPockets.ini"
+      ],
+      "changelog": {
+        "en": "**Works on CNF 2.0, and Loadouts show everything that's in them.**\n\n- **CNF 2.0 (`cnf.exe`) works.** Controllers and the mouse stay with the screen while it's open, and the pictures are made without any setting up.\n- **Loadouts show every piece**, also clothes another mod (such as Kerosene) put on you. They were saved and put on before, but most of them weren't drawn. You don't have to save those Loadouts again.\n- **See what you're wearing.** The Loadouts tab lists your clothes at the left, under your guns. In Clothes, pieces from another mod have the green check too, and you can take them off or wear your own instead.\n- **\"off: the game's code is not the one it was made for\"** (#1, VODKA 0."
+      }
     }
   ]
 }

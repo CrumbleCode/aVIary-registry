@@ -10,12 +10,12 @@
     "gameplay"
   ],
   "summary": {
-    "en": "Buy 511 businesses and collect the rent on your bank account. In Spanish.",
-    "nl": "Koop 511 zaken en krijg de huur op je bankrekening. In het Spaans."
+    "en": "Buy 511 businesses and collect the rent on your bank account.",
+    "nl": "Koop 511 zaken en krijg de huur op je bankrekening."
   },
   "description": {
-    "en": "An app on your phone shows prices, payback time and what each business earned. You get half the price back when you sell. Made for VIctory Suspect; the texts are in Spanish only.",
-    "nl": "Een app op je telefoon toont prijzen, terugverdientijd en wat elke zaak opbracht. Bij verkoop krijg je de helft van de prijs terug. Gemaakt voor VIctory Suspect; de teksten zijn alleen in het Spaans."
+    "en": "An app on your phone shows prices, payback time and what each business earned. You get half the price back when you sell. The app has more than one language: hold LT/L2 and press RS/R3 in it to change.",
+    "nl": "Een app op je telefoon toont prijzen, terugverdientijd en wat elke zaak opbracht. Bij verkoop krijg je de helft van de prijs terug. De app kent meerdere talen: houd LT/L2 ingedrukt en druk op RS/R3 om te wisselen."
   },
   "how_to_use": {
     "en": "Open the app on the in-game phone. En venta lists businesses for sale, Mías shows yours.",
@@ -105,6 +105,30 @@
       "keep_on_update": [],
       "changelog": {
         "en": "New version by the author, see the release page."
+      },
+      "available": false
+    },
+    {
+      "version": "0.7.3",
+      "released": "2027-01-02",
+      "asset": {
+        "url": "https://github.com/Viztay/Leonida-Properties/releases/download/0.7.3/Leonida-Properties-0.7.3-VISE1.3.0.zip",
+        "sha256": "334c7ecd01138bbf27ffe1cd795c997d0fe406dd7d74305dde5b7b9953bd960e",
+        "size": 964918
+      },
+      "builds": {
+        "victory-suspect": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "scripts/**",
+          "to": "{exe}/scripts/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "Buying with a controller is clearer: the chosen shop stays chosen, the first nearby offer opens the ways to pay, and the mod says why a purchase was cancelled. The controller needs VISE 1.3.0."
       }
     }
   ]

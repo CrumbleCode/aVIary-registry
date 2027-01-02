@@ -1,9 +1,9 @@
 {
   "schema": 1,
   "id": "protocol-burnout",
-  "name": "Protocol: Burnout",
+  "name": "DriVIng",
   "author": "fbxx0",
-  "homepage": "https://github.com/fbxx0/Protocol-Burnout",
+  "homepage": "https://github.com/fbxx0/driving-realistic-vehicle-control",
   "license": "GPL-3.0",
   "kind": "mod",
   "category": [
@@ -11,15 +11,20 @@
     "camera"
   ],
   "summary": {
-    "en": "Steering wheels with force feedback, manual gears, head tracking and adjustable mirrors.",
-    "nl": "Racesturen met force feedback, handmatig schakelen, head tracking en verstelbare spiegels."
+    "en": "Steering wheels with force feedback, manual gears, parking sensors, radar and head tracking. Was Protocol: Burnout.",
+    "nl": "Racesturen met force feedback, handmatig schakelen, parkeersensoren, radar en head tracking. Heette eerst Protocol: Burnout."
   },
   "description": {},
   "how_to_use": {
     "en": "Press F9 (or RB + D-pad down) and set up your wheel under Controls.",
     "nl": "Druk op F9 (of RB + D-pad omlaag) en stel je stuur in onder Controls."
   },
-  "images": [],
+  "images": [
+    "https://raw.githubusercontent.com/fbxx0/Protocol-Burnout/main/interface.png",
+    "https://raw.githubusercontent.com/fbxx0/DriVIng-Realistic-Vehicle-Control/main/radar.png",
+    "https://raw.githubusercontent.com/fbxx0/DriVIng-Realistic-Vehicle-Control/main/parking-sensors.png",
+    "https://raw.githubusercontent.com/fbxx0/DriVIng-Realistic-Vehicle-Control/main/blind-spot.png"
+  ],
   "claims": {
     "files": [],
     "hotkeys": [
@@ -33,7 +38,7 @@
       "version": "0.8",
       "released": "2026-12-29",
       "asset": {
-        "url": "https://github.com/fbxx0/Protocol-Burnout/releases/download/0.8/Protocol-Burnout-0.8.zip",
+        "url": "https://github.com/fbxx0/driving-realistic-vehicle-control/releases/download/0.8/Protocol-Burnout-0.8.zip",
         "sha256": "78ea5c66fc6f19c016f08b786d23eaeb5273d0bec3fc634ac515ccc41b72ab6c",
         "size": 1034407
       },
@@ -49,14 +54,14 @@
       ],
       "keep_on_update": [],
       "changelog": {
-        "en": "## What's new\r\n\r\n- Redesigned interface and customizable digital HUD.\r\n- Integrated mirror adjustment with automatic per-vehicle saving.\r\n- Added Eco, Comfort, Standard, Sport and Drift driving profiles.\r\n- Added adjustable throttle response and Custom profile support.\r\n- Improved manual clutch engagement and vehicle coasting.\r\n- Added configurable menu keyboard shortcut.\r\n- Improved controller input handling and fixed indicator issues after closing the menu.\r\n\r\n## Installation\r\n\r\nDownload **Protocol-Burnout-0.8.zip**, close the game and launcher, then copy **ProtocolBurnout.dll** into your launcher's **mods** folder. Keep your existing INI files and vehicle profiles. Disable separate Camera Tools and Better Car Mirrors DLLs; their features are integrated.\r\n\r\nOpen the menu with **F9** or **RB/R1 + D-pad Down**. Configure devices in **Controls**. Manual installation only; no installer, companion app or VISE dependency. Targets game build **1.0.2.1 / Windows x64**; other launchers and hardware require compatible interfaces.\r\n\r\n## Preview\r\n\r\n![Interface](https://github.com/fbxx0/Protocol-Burnout/releases/download/0.8/Preview.png)\r\n\r\n![Digital HUD](https://github.com/fbxx0/Protocol-Burnout/releases/download/0.8/Preview-HUD.png)\r\n\r\n*Previews use the actual UI renderer; they are not in-game screenshots.*\r\n\r\n## Credits\r\n\r\nThis modification would not have been possible without **Wheel Bridge by maruyamajin** and **GTA6-Wheel by kipavy**.\r\n\r\n[Support FBX](https://buymeacoffee.com/fbxx)\r\n"
+        "en": "## What's new\r\n\r\n- Redesigned interface and customizable digital HUD.\r\n- Integrated mirror adjustment with automatic per-vehicle saving.\r\n- Added Eco, Comfort, Standard, Sport and Drift driving profiles.\r\n- Added adjustable throttle response and Custom profile support.\r\n- Improved manual clutch engagement and vehicle coasting.\r\n- Added configurable menu keyboard shortcut.\r\n- Improved controller input handling and fixed indicator issues after closing the menu.\r\n\r\n## Installation\r\n\r\nDownload **Protocol-Burnout-0.8.zip**, close the game and launcher, then copy **ProtocolBurnout.dll** into your launcher's **mods** folder. Keep your existing INI files and vehicle profiles. Disable separate Camera Tools and Better Car Mirrors DLLs; their features are integrated.\r\n\r\nOpen the menu with **F9** or **RB/R1 + D-pad Down**. Configure devices in **Controls**. Manual installation only; no installer, companion app or VISE dependency. Targets game build **1.0.2.1 / Windows x64**; other launchers and hardware require compatible interfaces.\r\n\r\n## Preview\r\n\r\n![Interface](https://github.com/fbxx0/driving-realistic-vehicle-control/releases/download/0.8/Preview.png)\r\n\r\n![Digital HUD](https://github.com/fbxx0/Protocol-Burnout/releases/download/0.8/Preview-HUD.png)\r\n\r\n*Previews use the actual UI renderer; they are not in-game screenshots.*\r\n\r\n## Credits\r\n\r\nThis modification would not have been possible without **Wheel Bridge by maruyamajin** and **GTA6-Wheel by kipavy**.\r\n\r\n[Support FBX](https://buymeacoffee.com/fbxx)\r\n"
       }
     },
     {
       "version": "0.8.2",
       "released": "2026-12-30",
       "asset": {
-        "url": "https://github.com/fbxx0/Protocol-Burnout/releases/download/0.8.2/Protocol-Burnout-0.8.2.zip",
+        "url": "https://github.com/fbxx0/driving-realistic-vehicle-control/releases/download/0.8.2/Protocol-Burnout-0.8.2.zip",
         "sha256": "8569417732250974b7150167b48377ef2485a7702545f4c235e30f7df05a26de",
         "size": 1035895
       },
@@ -79,7 +84,7 @@
       "version": "0.9",
       "released": "2026-12-30",
       "asset": {
-        "url": "https://github.com/fbxx0/Protocol-Burnout/releases/download/0.9/Protocol-Burnout-0.9.zip",
+        "url": "https://github.com/fbxx0/driving-realistic-vehicle-control/releases/download/0.9/Protocol-Burnout-0.9.zip",
         "sha256": "c7cf9abffc76bddf194878dc7ef09599b8fc1c1ea73760550d077a62a7033e2a",
         "size": 1202885
       },
@@ -102,7 +107,7 @@
       "version": "0.8.1",
       "released": "2026-12-29",
       "asset": {
-        "url": "https://github.com/fbxx0/Protocol-Burnout/releases/download/0.8.1/Protocol-Burnout-0.8.1.zip",
+        "url": "https://github.com/fbxx0/driving-realistic-vehicle-control/releases/download/0.8.1/Protocol-Burnout-0.8.1.zip",
         "sha256": "7a876cf83a67490c13f01d8b9ca22998c624d49be3e8805dc405efa1ddf53fd9",
         "size": 1033717
       },
@@ -119,6 +124,29 @@
       "keep_on_update": [],
       "changelog": {
         "en": "## Changes\r\n\r\n- Camera turns right while adjusting the right mirror and restores the normal view afterward.\r\n- Menu background transparency is fixed at 10%; transparency adjustment affects only the HUD.\r\n- Status notifications are enabled by default and show gearbox modes rather than PRND changes.\r\n\r\n## Installation\r\n\r\nClose the game and launcher, then copy **ProtocolBurnout.dll** from **Protocol-Burnout-0.8.1.zip** into your launcher's **mods** folder. Keep existing INI files and vehicle profiles. Existing preferences are preserved; the new status default applies to fresh configurations.\r\n\r\nMenu: **F9** or **RB/R1 + D-pad Down**. Manual installation; no VISE dependency. Corresponding source"
+      }
+    },
+    {
+      "version": "1.0",
+      "released": "2027-01-02",
+      "asset": {
+        "url": "https://github.com/fbxx0/driving-realistic-vehicle-control/releases/download/1.0/DriVIng-1.0-public.zip",
+        "sha256": "8d7946f1abfce7349d55026f5b0d033ebadcb77451f1eb1e33ab1721d09353c6",
+        "size": 1381131
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "DriVIng-1.0-public/ProtocolBurnout.dll",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "Protocol: Burnout is now DriVIng. Reworked force feedback, new gearbox behaviour, side mirrors that tilt down in reverse, and aircraft controls. New driving assists: radar, parking sensors and blind-spot monitoring."
       }
     }
   ]

@@ -1,0 +1,71 @@
+{
+  "schema": 1,
+  "id": "real-brands-vi",
+  "name": "Real Brands VI",
+  "author": "ZBGC",
+  "homepage": "https://github.com/ZBGC/Real-Brands-VI",
+  "license": "MIT",
+  "kind": "mod",
+  "category": [
+    "vehicles",
+    "characters"
+  ],
+  "summary": {
+    "en": "Real names and logos for cars, guns and clothes: more than 1,100 names, real car badges, ammo boxes and team jerseys.",
+    "nl": "Echte namen en logo's voor auto's, wapens en kleren: ruim 1.100 namen, echte automerken, munitiedozen en sportshirts."
+  },
+  "description": {
+    "en": "Part of Real Florida Overhaul, which has it built in: choose one of the two. The names go through VISE, so no game file changes. The optional Miami radio from the download is not installed.",
+    "nl": "Hoort bij Real Florida Overhaul, waar het al in zit: kies een van de twee. De namen lopen via VISE, dus er verandert geen spelbestand. De optionele Miami-radio uit de download wordt niet geïnstalleerd."
+  },
+  "how_to_use": {
+    "en": "Works by itself once VISE is on.",
+    "nl": "Werkt vanzelf zodra VISE aan staat."
+  },
+  "images": [
+    "https://raw.githubusercontent.com/ZBGC/Real-Brands-VI/main/docs/banner.jpg",
+    "https://raw.githubusercontent.com/ZBGC/Real-Brands-VI/main/docs/preview_v170_names.png",
+    "https://raw.githubusercontent.com/ZBGC/Real-Brands-VI/main/docs/streetwear_v160_preview.png",
+    "https://raw.githubusercontent.com/ZBGC/Real-Brands-VI/main/docs/badges_preview.png",
+    "https://raw.githubusercontent.com/ZBGC/Real-Brands-VI/main/docs/jerseys_ammo_preview.png"
+  ],
+  "claims": {
+    "files": [],
+    "hotkeys": []
+  },
+  "requires": [
+    {
+      "id": "vise",
+      "min": "1.2.2"
+    }
+  ],
+  "conflicts": [
+    "real-florida-overhaul"
+  ],
+  "versions": [
+    {
+      "version": "1.16.3",
+      "released": "2027-01-02",
+      "asset": {
+        "url": "https://github.com/ZBGC/Real-Brands-VI/releases/download/v1.16.3/Real-Brands-VI-v1.16.3.zip",
+        "sha256": "04eb81cd82bb41c21011679166068bce2fc1562595e499a2b3b10aee5684550e",
+        "size": 475237832
+      },
+      "builds": {
+        "cnf": "untested"
+      },
+      "install": [
+        {
+          "from": "bin/mods/**",
+          "to": "{exe}/mods/"
+        },
+        {
+          "from": "bin/scripts/**",
+          "to": "{exe}/scripts/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {}
+    }
+  ]
+}

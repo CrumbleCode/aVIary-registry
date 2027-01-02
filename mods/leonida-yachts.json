@@ -93,6 +93,33 @@
       "changelog": {
         "en": "![Leonida Yachts](https://raw.githubusercontent.com/Paradox101/leonida-yachts/main/images/cover.jpg)\n\n**Throw a party on your yacht.** Up to 30 guests dance and sit on every deck, also while you sail.\n\n**New**\n- **Parties:** phone > Leonida Yachts > *Aboard* > *Throw a party*. Choose *Luxury party* (gowns and suits), *Swimwear party* or *Wild & Free* (club outfits and party lights), and switch whenever you like\n- **CB69 washroom:** walk in, freshen up at the basin, or use the mirror for the game's own hair, beard and make-up menu\n- **CB69 fire table:** light it and put it out\n- **CB69 repairs herself.** She can take damage while she only lies there, and the cause is not known yet. Until it i"
       }
+    },
+    {
+      "version": "1.1.1",
+      "released": "2027-01-02",
+      "asset": {
+        "url": "https://github.com/Paradox101/leonida-yachts/releases/download/v1.1.1/leonida-yachts-1.1.1.zip",
+        "sha256": "47e233883b3c88145d63cb79bdd047cc6fc9707fe47ba6cf59ed384124bf17ca",
+        "size": 25516373
+      },
+      "builds": {
+        "tequila": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "leonida-yachts-1.1.1/scripts/**",
+          "to": "{exe}/scripts/"
+        },
+        {
+          "from": "leonida-yachts-1.1.1/plugins/*.asi",
+          "to": "{exe}/plugins/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "![Leonida Yachts](https://raw.githubusercontent.com/Paradox101/leonida-yachts/main/images/cover.jpg)\n\nSmall hotfix for 1.1.0.\n\n**Fixed**\n- **CB69 mirror:** it only opened when Immersive Camping was installed too. It now works without that mod\n\nEverything new in the big update, such as the parties, is in the [1.1.0 notes](https://github.com/Paradox101/leonida-yachts/releases/tag/v1.1.0).\n\n**Install or update**\n1. Back up your save and **close the game**. You need GTA VI story mode 1.0.2.1 and [VISE Luau](https://github.com/letilav0/VISE/releases).\n2. Download `leonida-yachts-1.1.1.zip` below and unpack it.\n3. Find your **VISE folder**: the folder with `vise.log` in it. On Tequila Native that "
+      }
     }
   ]
 }

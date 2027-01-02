@@ -1,0 +1,57 @@
+{
+  "schema": 1,
+  "id": "lively-npcs",
+  "name": "Lively NPCs",
+  "author": "mirrox1337",
+  "homepage": "https://github.com/mirrox1337/lively-npcs",
+  "license": "MIT",
+  "kind": "mod",
+  "category": [
+    "gameplay"
+  ],
+  "summary": {
+    "en": "Busier streets that follow the clock, the weather and your wanted level, with drivers and people who differ.",
+    "nl": "Drukkere straten die meegaan met de tijd, het weer en je wanted level, met bestuurders en mensen die van elkaar verschillen."
+  },
+  "description": {
+    "en": "Choose how many people and cars there are, from half to double. Nights and rain empty the streets, rush hour fills them. Drivers can be calm or hot-headed, people may look at you or put their hands up at gunpoint, and you set how well those who fight you shoot. When the game gets slow, the extra people and cars fade away.",
+    "nl": "Kies hoeveel mensen en auto's er zijn, van half tot dubbel zoveel. 's Nachts en bij regen wordt het stiller, in de spits drukker. Bestuurders zijn kalm of juist opvliegend, mensen kijken naar je of steken onder schot hun handen op, en je stelt in hoe goed je tegenstanders schieten. Wordt het spel traag, dan verdwijnen de extra mensen en auto's."
+  },
+  "how_to_use": {
+    "en": "Works by itself. The settings are in the VISE menu, under Extensions & Custom Menus, Lively NPCs.",
+    "nl": "Werkt vanzelf. De instellingen staan in het VISE-menu, onder Extensions & Custom Menus, Lively NPCs."
+  },
+  "images": [],
+  "claims": {
+    "files": [],
+    "hotkeys": []
+  },
+  "requires": [
+    {
+      "id": "vise"
+    }
+  ],
+  "conflicts": [],
+  "versions": [
+    {
+      "version": "1.6.0",
+      "released": "2026-12-27",
+      "asset": {
+        "url": "https://github.com/mirrox1337/lively-npcs/releases/download/vise-v1.6.0/lively-npcs-vise-1.6.0.zip",
+        "sha256": "1076c1ae4022ee8c3539b4566c6741e9c7168a243017e1f734f52f3c2e6592d3",
+        "size": 15645
+      },
+      "builds": {
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "scripts/lively_npcs.luau",
+          "to": "{exe}/scripts/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {}
+    }
+  ]
+}

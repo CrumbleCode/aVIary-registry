@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "id": "airlift",
+  "name": "Airlift",
+  "author": "Paradox101",
+  "homepage": "https://github.com/Paradox101/airlift",
+  "license": "GPL-3.0",
+  "kind": "mod",
+  "category": [
+    "gameplay",
+    "vehicles"
+  ],
+  "summary": {
+    "en": "A phone app that delivers your own helicopters and planes to the nearest helipad or airfield.",
+    "nl": "Een telefoonapp die je eigen helikopters en vliegtuigen aflevert op het dichtstbijzijnde helipad of vliegveld."
+  },
+  "description": {
+    "en": "You need at least one mod to buy aircraft with: Homestead, Real Garages VI (the Sunshine app) or SKYPORT. Pick an aircraft in the app and it is ready after about 20 seconds. One delivery per in-game day is free. You can also repair an aircraft, retrieve a wreck or send it back to the hangar.\n\nHomestead works right away. For Real Garages VI and SKYPORT, Airlift sees your aircraft only after you run \"Link Airlift.cmd\" from its download in your VISE folder, and again after each update of those mods.",
+    "nl": "Je hebt minstens één mod nodig om vliegtuigen mee te kopen: Homestead, Real Garages VI (de Sunshine-app) of SKYPORT. Kies een toestel in de app en het staat na zo'n 20 seconden klaar. Eén levering per dag in het spel is gratis. Je kunt een toestel ook laten repareren, een wrak ophalen of het terugsturen naar de hangar.\n\nHomestead werkt meteen. Bij Real Garages VI en SKYPORT ziet Airlift je toestellen pas als je \"Link Airlift.cmd\" uit de download in je VISE-map uitvoert, en opnieuw na elke update van die mods."
+  },
+  "how_to_use": {
+    "en": "Take out your phone, open Airlift, pick an aircraft and request it.",
+    "nl": "Pak je telefoon, open Airlift, kies een toestel en vraag het aan."
+  },
+  "images": [
+    "https://raw.githubusercontent.com/Paradox101/airlift/main/images/0-cover.jpg",
+    "https://raw.githubusercontent.com/Paradox101/airlift/main/images/1-rooftop.jpg",
+    "https://raw.githubusercontent.com/Paradox101/airlift/main/images/3-aircraft.jpg",
+    "https://raw.githubusercontent.com/Paradox101/airlift/main/images/4-choose-helipad.jpg",
+    "https://raw.githubusercontent.com/Paradox101/airlift/main/images/7-plane.jpg"
+  ],
+  "claims": {
+    "files": [],
+    "hotkeys": []
+  },
+  "requires": [
+    {
+      "id": "vise"
+    },
+    {
+      "id": "phone-kit",
+      "min": "0.3.0"
+    }
+  ],
+  "conflicts": [],
+  "versions": [
+    {
+      "version": "1.2.5",
+      "released": "2027-01-02",
+      "asset": {
+        "url": "https://github.com/Paradox101/airlift/releases/download/v1.2.5/airlift-1.2.5.zip",
+        "sha256": "ead5bfd28c1de8ebd119906e9846ab5595c57d1c9579825b404df574f52e78cc",
+        "size": 483316
+      },
+      "builds": {
+        "tequila-native": "works"
+      },
+      "install": [
+        {
+          "from": "airlift-1.2.5/native/scripts/**",
+          "to": "{exe}/scripts/"
+        },
+        {
+          "from": "airlift-1.2.5/native/plugins/airlift.asi",
+          "to": "{exe}/plugins/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {}
+    }
+  ]
+}
