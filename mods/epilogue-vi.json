@@ -175,6 +175,36 @@
       "changelog": {
         "en": "**0.5.5 Update: Tomas Is Home**\n\n- **Tomas at Key Lento**, experimental: only at Key Lento, only with Lucia, and only after you turn on his switch, which is off by default. Expect glitchy animations until further work and patches are done.\n- **True Canon Endings**, a new option that is off by default: free play follows the way your own story ended.\n- Fixed: the pause menu could open but take no presses.\n- Fixed: Key Lento looked destroyed for a moment after loading.\n- Your saves keep the story's own homes, so they are right even without the mod."
       }
+    },
+    {
+      "version": "0.5.5+hotfix1",
+      "released": "2027-01-01",
+      "asset": {
+        "url": "https://github.com/aeternitas97/epilogue-vi/releases/download/v0.5.5+hotfix1/EpilogueVI-0.5.5+hotfix1.zip",
+        "sha256": "cc8d882ee37306655e2494beb1f3083eaf608b30b5e2680516bdc6a4eb41d339",
+        "size": 2146290
+      },
+      "builds": {
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "EpilogueVI-0.5.5+hotfix1/scripts/epilogue_vi.luau",
+          "to": "{exe}/scripts/"
+        },
+        {
+          "from": "EpilogueVI-0.5.5+hotfix1/scripts/epilogue_vi_tomas.luau",
+          "to": "{exe}/scripts/"
+        },
+        {
+          "from": "EpilogueVI-0.5.5+hotfix1/optional/epilogue_vi_home.asi",
+          "to": "{exe}/plugins/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "Fixes only. Windows: bed, wardrobe and fridge work at the home you pick. The mod's questions no longer repeat without end when their list can't open, and each home has a row in the mod's menu. Key Lento: the bedroom is finished at once, and the second Dolores under the porch stairs is gone. A part of the mod that runs into an error now switches itself off with one message. Both scripts and the library belong together: update all of them."
+      }
     }
   ]
 }

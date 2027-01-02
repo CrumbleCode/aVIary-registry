@@ -1518,6 +1518,74 @@
           "plugins": "{exe}/plugins/"
         }
       ]
+    },
+    {
+      "version": "1.3.0",
+      "released": "2027-01-01",
+      "asset": {
+        "url": "https://github.com/letilav0/VISE/releases/download/v1.3.0/VISE-Runner-Bundle-1.3.0-windows-x64.zip",
+        "sha256": "49ea7d9f6d7b7adf117540a9e1c7b546777c50f61d78fe4215be695ae043d5cf",
+        "size": 21854260
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "VISE-Runner-Bundle-1.3.0-windows-x64/xinput1_4.dll",
+          "to": "{exe}/"
+        },
+        {
+          "from": "VISE-Runner-Bundle-1.3.0-windows-x64/vise_core.dll",
+          "to": "{exe}/"
+        },
+        {
+          "from": "VISE-Runner-Bundle-1.3.0-windows-x64/ViceHook.dll",
+          "to": "{exe}/"
+        },
+        {
+          "from": "VISE-Runner-Bundle-1.3.0-windows-x64/vise.ini",
+          "to": "{exe}/"
+        },
+        {
+          "from": "VISE-Runner-Bundle-1.3.0-windows-x64/vise-bundle.json",
+          "to": "{exe}/"
+        },
+        {
+          "from": "VISE-Runner-Bundle-1.3.0-windows-x64/plugins/*.asi",
+          "to": "{exe}/plugins/"
+        },
+        {
+          "from": "VISE-Runner-Bundle-1.3.0-windows-x64/profiles/**",
+          "to": "{exe}/profiles/"
+        },
+        {
+          "from": "VISE-Runner-Bundle-1.3.0-windows-x64/scripts/lib/**",
+          "to": "{exe}/scripts/lib/"
+        },
+        {
+          "from": "VISE-Runner-Bundle-1.3.0-windows-x64/plugins/locales/*.json",
+          "to": "{exe}/plugins/locales/"
+        },
+        {
+          "from": "VISE-Runner-Bundle-1.3.0-windows-x64/plugins/vise_table_merge.dll",
+          "to": "{exe}/plugins/"
+        }
+      ],
+      "keep_on_update": [
+        "{exe}/vise.ini"
+      ],
+      "changelog": {
+        "en": "# VISE v1.3.0\n\nRelease date: 2027-01-02\n\n## Highlights\n\n- **CNF 2.0, WingVIn & Cooperative Detour Compatibility (#782, #756, #698, #704):**\n  - **CNF 2.0 (`cnf.exe`) full support (#782):** accepts CNF 2.0's `phone.lock` detour and writes the deleted-blob marker on `cnf.exe` so phone, HUD, and story saves work without crashing on save, and VISE Manager auto-detects CNF 2.0 (`bin\\cnf.exe`) and launches cleanly via its root `launch.cmd`.\n  - **WingVIn & cooperative detour chaining (#756, #698):** chains `InlineHook` cleanly over existing `FF 25` / `mov rax; jmp rax` / `E9+NOP` detours, accepts chained pose FK prologues in `AnimPoseBridge::locate`, and auto-detects portable WingVIn installs in V"
+      },
+      "provides": [
+        {
+          "id": "vicehook",
+          "version": "0.38.1",
+          "plugins": "{exe}/plugins/"
+        }
+      ]
     }
   ]
 }

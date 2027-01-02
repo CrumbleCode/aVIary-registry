@@ -226,6 +226,33 @@
       "changelog": {
         "en": "# nModMenu v1.3.4\n\n**nModMenu** is the unofficial single-player mod menu for **Grand Theft Auto VI** on the **Xbox Series / GDK PC build 1.0.2.1**.\n\n## Works with Tequila Native\n\n- With nModMenu installed, **Tequila Native** refused to start. It now starts normally and the menu works there.\n- While the menu is open, the keyboard, the mouse and the controller buttons only control the menu.\n\n## Freecam holds your character\n\nUnder **Darner** and **Tequila Native**, your character moved along while you were flying the freecam. It now stays where it is, with keyboard, mouse and controller.\n\n## First Person under Darner and Tequila Native\n\n**Player > First Person** showed **Not Available** under *"
       }
+    },
+    {
+      "version": "1.3.5",
+      "released": "2027-01-01",
+      "asset": {
+        "url": "https://github.com/33noah3/nModMenu/releases/download/v1.3.5/nModMenu-v1.3.5.zip",
+        "sha256": "0b70ff066aec6825c746b624d5d39cb32cf5d05dbc48bbac0e6815252052a9aa",
+        "size": 8606649
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "mods/nModMenu.dll",
+          "to": "{mods}/"
+        },
+        {
+          "from": "mods/nModMenu/**",
+          "to": "{mods}/nModMenu/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "# nModMenu v1.3.5\n\n**nModMenu** is the unofficial single-player mod menu for **Grand Theft Auto VI** on the **Xbox Series / GDK PC build 1.0.2.1**.\n\n## Works with CNF 2.0\n\nThe menu opened under **CNF 2.0** but did not react to any input. It now works there.\n\n- **Freecam** keeps your character in place.\n- The **Missions** tab also backs up your CNF saves before it replays a mission.\n\n**What you need:** CNF does not load mods by itself. Put `avrt.dll` from [cnf-loader](https://github.com/scarlettdoppler/cnf-loader/releases/latest) next to `cnf.exe` and use `bin/mods` as your `mods` folder. Tested with cnf-loader v0.3.6.\n\nNothing changes for other runtimes.\n\n## Updating from an older version\n\n1"
+      }
     }
   ]
 }

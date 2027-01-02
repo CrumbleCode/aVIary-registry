@@ -171,6 +171,26 @@
       "changelog": {
         "en": "## gVIro Aim (`GyroAim`) v0.5.5\r\n\r\nSniper sensitivity for more weapons and the binoculars, steadier gyro on some third-party controllers, and a big update for PengVIn (Linux).\r\n\r\n### What's New\r\n- **More sniper rifles:** sniper sensitivity now also covers the special variants of the five sniper rifles (such as the Hunter's Laird 350 and FIB SM-69), four more sniper rifles from the game's files, and the **binoculars**. Weapon list by [jucaTHOR](https://github.com/SixEyedVixen/gVIro-Aim/pull/10).\r\n- **PengVIn settings and hotkeys:** every GyroAim setting is now in PengVIn's own menu (**Pause → Settings → PengVIn → Mods → GyroAim**), and the overlay, gyro on/off and tilt steering recentre have "
       }
+    },
+    {
+      "version": "0.6.0",
+      "released": "2027-01-02",
+      "asset": {
+        "url": "https://github.com/SixEyedVixen/gVIro-Aim/releases/download/v0.6.0/GyroAim-v0.6.0-win64.zip",
+        "sha256": "d299e962cef5cc5894ea103d9ab64d2d287fbf7d96163731ce1af801b6bde972",
+        "size": 549090
+      },
+      "builds": {},
+      "install": [
+        {
+          "from": "GyroAim.dll",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "## gVIro Aim (`GyroAim`) v0.6.0\r\n\r\nA new VISE plugin with gyro for every kind of vehicle, a reorganized menu, and a fix for the game not being found on some PCs.\r\n\r\n### What's New\r\n- **VISE plugin:** a separate download for Windows runners with [VISE](https://github.com/letilav0/VISE). It steers through the game itself, so a DualSense or DualShock 4 needs no XInput wrapper, and its settings are in **Pause → VISE Plugins → gVIro Aim**. By [Nanquitas](https://github.com/SixEyedVixen/gVIro-Aim/pull/11).\r\n- **Gyro for every vehicle (VISE):** cars and trucks, quads, motorcycles, bicycles, boats, jet skis, planes and helicopters each have their own switch and tuning. All start off. By [Nanquitas]("
+      }
     }
   ]
 }

@@ -198,6 +198,34 @@
       "changelog": {
         "en": "<p align=\"center\">\n  <img src=\"https://raw.githubusercontent.com/emretascii/gta6-tr-yama/main/.github/assets/surum-1.0.4.png\" width=\"100%\" alt=\"GTA VI Türkçe Yama v1.0.4, WingVIn desteği\">\n</p>\n\n<p align=\"center\">\n  <b>WingVIn için ayrı paket geldi. Yama artık Visual C++ paketi istemiyor.</b><br>\n  Çeviriler v1.0.3 ile aynı.\n</p>\n\n### 📦 Hangi dosyayı indirmelisiniz?\n\nDosyalar sayfanın altındaki **Assets** bölümünde.\n\n| Portunuz | Dosya |\n| :--- | :--- |\n| LarpCity, VODKA, Tequila, LMB, Suspect ve [diğer portlar](https://github.com/emretascii/gta6-tr-yama#portunuzu-seçin) | `GTA6-TR-Yama.zip` |\n| **WingVIn** (Windows) | `GTA6-TR-Yama-WingVIn-Windows.zip` |\n| **PengVIn** (Linux) | `GTA6-TR-Yam"
       }
+    },
+    {
+      "version": "1.0.5",
+      "released": "2027-01-01",
+      "asset": {
+        "url": "https://github.com/emretascii/gta6-tr-yama/releases/download/v1.0.5/GTA6-TR-Yama.zip",
+        "sha256": "027cd9704c16d90a80243e480df6ece2a97d8f0cab4938468690478a5072b05f",
+        "size": 12586171
+      },
+      "builds": {
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "winmm.dll",
+          "to": "{mods}/"
+        },
+        {
+          "from": "tr_yama/**",
+          "to": "{mods}/tr_yama/"
+        }
+      ],
+      "keep_on_update": [
+        "{mods}/tr_yama/tr_yama.ini"
+      ],
+      "changelog": {
+        "en": "<p align=\"center\">\n  <img src=\"https://raw.githubusercontent.com/emretascii/gta6-tr-yama/main/.github/assets/surum-1.0.5.png\" width=\"100%\" alt=\"GTA VI Türkçe Yama v1.0.5, cnf desteği\">\n</p>\n\n<p align=\"center\">\n  <b>Yama artık cnf'de de çalışıyor. Spor salonundaki iki hatalı çeviri düzeltildi.</b><br>\n  Diğer çeviriler v1.0.4 ile aynı.\n</p>\n\n### 📦 Hangi dosyayı indirmelisiniz?\n\nDosyalar sayfanın altındaki **Assets** bölümünde.\n\n| Portunuz | Dosya |\n| :--- | :--- |\n| cnf, LarpCity, VODKA, Tequila, LMB, Suspect ve [diğer portlar](https://github.com/emretascii/gta6-tr-yama#portunuzu-seçin) | `GTA6-TR-Yama.zip` |\n| **WingVIn** (Windows) | `GTA6-TR-Yama-WingVIn-Windows.zip` |\n| **PengVIn** (Linux)"
+      }
     }
   ]
 }

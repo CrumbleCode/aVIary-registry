@@ -633,6 +633,49 @@
       "changelog": {
         "en": "**A small update with fixes: Mod Shop Anywhere opens on Tequila 1.0 and no longer drops your FPS, the weather you pick stays, and training locks no longer wear out your health and stamina.** Four contributors have work in it.\n\n## 🛠️ Fixed\n\n### 🔧 Mod Shop Anywhere\n- **It opens on Tequila 1.0**, and on other launchers where it said \"doesn't work here\". By [vulcan-raven](https://github.com/vulcan-raven) ([#646](https://github.com/ACDevkit/Kerosene/pull/646)), reported by [jonaaa20](https://github.com/jonaaa20) ([#638](https://github.com/ACDevkit/Kerosene/issues/638))\n- **No more \"Kerosene was just reloaded\" at every try**, in all five Anywhere menus. It came from a second copy of Kerosene in th"
       }
+    },
+    {
+      "version": "0.15.7-alpha",
+      "released": "2027-01-01",
+      "asset": {
+        "url": "https://github.com/ACDevkit/Kerosene/releases/download/v0.15.7-alpha/Kerosene-0.15.7-alpha-larp.zip",
+        "sha256": "06f321651fe081ff83741c4c107b2fac58199aac8d78eb38fd21d919c7a18ac0",
+        "size": 13484180
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "mods/Kerosene.asi",
+          "to": "{mods}/"
+        },
+        {
+          "from": "mods/Kerosene/*.txt",
+          "to": "{mods}/Kerosene/"
+        },
+        {
+          "from": "mods/Kerosene/banner.png",
+          "to": "{mods}/Kerosene/"
+        },
+        {
+          "from": "mods/Kerosene/locales/**",
+          "to": "{mods}/Kerosene/locales/"
+        },
+        {
+          "from": "mods/Kerosene/themes/**",
+          "to": "{mods}/Kerosene/themes/"
+        },
+        {
+          "from": "mods/Kerosene/xmas/**",
+          "to": "{mods}/Kerosene/xmas/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "**Extra protection for your mods folder, EngineHook and CNF 2.0 support, and fixes for Noclip, Auto Drive, Body Shape and Full Upgrade.** Six contributors have work in it.\n\n## ✨ Highlights\n\n### 🛡️ Block Known Bad Files\n*Settings > Advanced, on by default*\n\n- **Extra protection for your mods folder**: files known to be bad are kept out, at the start and while you play. The Workshop checks its downloads the same way\n- **Nothing is deleted.** Blocked Files shows what was moved and why\n- **Nothing about you or your files is sent.** Kerosene gets a signed list from kerosene.gg every 3 hours, also with the Workshop off, and compares it on your PC. You can switch it off\n- It isn't a virus scanner: "
+      }
     }
   ]
 }

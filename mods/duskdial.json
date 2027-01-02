@@ -147,6 +147,35 @@
       "changelog": {
         "en": "### Added\n- **Show speedometer** switch, first row of the General tab: turns the dial off in the game without removing the plugin. The panel still opens (Page Up) with the preview, so it can be turned back on. Saved as `enabled=` in `DuskDial.ini`; on by default.\n\r\n\n---\nDownload **DuskDial-Setup-v0.3.0.exe** to install (double-click). DuskDial-v*.zip is the plugin package used by the in-game updater and for manual install.\nSHA-256 of DuskDial.asi: `9a4661dd78476545fe975ca4ad0b71e3085f7ae56ecee41c82e1fb68f5d91933`\nSHA-256 of the installer: `3b53cc845d921bdda729989f33338b615f047d75bcc00f3c3d7499e067870e97`\nBuilt on win22 / 20261213.394.1; cmake version 3.31.6; set(CMAKE_CXX_COMPILER_VERSION \"1"
       }
+    },
+    {
+      "version": "0.3.1",
+      "released": "2027-01-01",
+      "asset": {
+        "url": "https://github.com/edinhograno/DuskDial/releases/download/v0.3.1/DuskDial-v0.3.1.zip",
+        "sha256": "4f9da5af538a72207dde7cf9dd0a8d0e6462cd36bda31280bdc8ceeec86bbc00",
+        "size": 272433
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "DuskDial.asi",
+          "to": "{mods}/"
+        },
+        {
+          "from": "DuskDial.ini",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [
+        "{mods}/DuskDial.ini"
+      ],
+      "changelog": {
+        "en": "### Changed\n- After an in-game update the panel now offers only **Close** and asks you to restart the game. The **Reload now** button is gone: reloading every plugin while the game runs can crash it when another mod is still running.\n\r\n\n---\nDownload **DuskDial-Setup-v0.3.1.exe** to install (double-click). DuskDial-v*.zip is the plugin package used by the in-game updater and for manual install.\nSHA-256 of DuskDial.asi: `e448340a1075b0e4b99e6f5e1acf6a26abf24864babb7fd3deb896cb56925bb9`\nSHA-256 of the installer: `e44bf5e91690f030a1a4614cfe310a13ae68f5929722097d0b605547eed45a18`\nBuilt on win22 / 20261213.394.1; cmake version 3.31.6; set(CMAKE_CXX_COMPILER_VERSION \"19.44.35230.0\")\r\n"
+      }
     }
   ]
 }

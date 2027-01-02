@@ -133,6 +133,29 @@
       "changelog": {
         "en": "A small update to 2.2.0: SprintJumpMantle now works on Tequila.\r\n\r\n## What's new since 2.2.0\r\n\r\n- **Works on Tequila.** Tested in game on Tequila 1.1.0 Classic. The Native versions of Tequila and VODKA are not tested yet.\r\n- `SprintJumpMantle.ini` is found when VISE runs plugins from its `.vise-hot` folder. Before, changes to it had no effect there.\r\n- `vise.log` now says when the mod is active, and why if it cannot start.\r\n- Existing 2.x settings are kept.\r\n\r\n## Requirements and installation\r\n\r\nSingle-player GTA VI, Xbox Series build 1.0.2.1 under VODKA or Tequila, Windows x64, and VISE (tested with 1.2.1 and 1.2.2). ViceHook is not required. Close the game, remove duplicate SprintJumpMantl"
       }
+    },
+    {
+      "version": "2.2.2",
+      "released": "2027-01-01",
+      "asset": {
+        "url": "https://github.com/timmyty/pegassi-towers-free-movement/releases/download/v2.2.2/SprintJumpMantle-2.2.2.zip",
+        "sha256": "df7588e94b4383a8688e470b3fe60735aba4d37239c6da3f75174299f9293360",
+        "size": 190450
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "plugins/SprintJumpMantle.asi",
+          "to": "{exe}/plugins/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "You can now jump and climb inside the clubs.\r\n\r\n## What's new since 2.2.1\r\n\r\n- **Jump and climb inside clubs**, standing still or moving. Tables, pool tables, counters and railings can be climbed too. It is the game's own jump and climb.\r\n- **Only want to dance?** With the mod on, the buttons in a club work as they do outdoors, so you grab people instead of dancing. Turn off the mod using **Ctrl+F9**. A note on screen reminds you, with your own key, each time you enter a club.\r\n- Story missions are left alone: they keep their own pace.\r\n- Existing 2.x settings are kept.\r\n\r\n## Requirements and installation\r\n\r\nSingle-player GTA VI, Xbox Series build 1.0.2.1 under VODKA or Tequila, Windows x64,"
+      }
     }
   ]
 }

@@ -1,0 +1,69 @@
+{
+  "schema": 1,
+  "id": "viewpoint",
+  "name": "VIewpoint",
+  "author": "zWorksVI",
+  "homepage": "https://github.com/zWorksVI/VIewpoint",
+  "license": "GPL-3.0",
+  "kind": "mod",
+  "category": [
+    "camera"
+  ],
+  "summary": {
+    "en": "First person on foot and behind the wheel, with camera settings per weapon and per vehicle.",
+    "nl": "Eerste persoon te voet en achter het stuur, met camera-instellingen per wapen en per voertuig."
+  },
+  "description": {
+    "en": "An own first-person camera with a menu in nine languages. Once per start it asks GitHub whether there is a newer version; turn that off in the menu under General, Update check.",
+    "nl": "Een eigen camera in de eerste persoon, met een menu in negen talen. Bij elke start vraagt de mod GitHub of er een nieuwere versie is; dat zet je uit in het menu bij General, Update check."
+  },
+  "how_to_use": {
+    "en": "Delete switches first person on or off, End opens the menu. Controller: press the right stick with D-pad left, or D-pad up for the menu. Do not use F7, the game's own first-person view: it can crash the game.",
+    "nl": "Met Delete zet je de eerste persoon aan of uit, End opent het menu. Controller: druk de rechterstick in met D-pad links, of D-pad omhoog voor het menu. Gebruik F7 niet, de eigen eerste persoon van het spel: daardoor kan het spel crashen."
+  },
+  "images": [
+    "https://raw.githubusercontent.com/zWorksVI/VIewpoint/main/VIewpoint_v.1.1.5_GitHub/Viewpoint.png"
+  ],
+  "claims": {
+    "files": [],
+    "hotkeys": [
+      "Delete",
+      "End"
+    ]
+  },
+  "requires": [
+    {
+      "id": "vicehook",
+      "min": "0.33.0"
+    }
+  ],
+  "conflicts": [],
+  "versions": [
+    {
+      "version": "1.1.5",
+      "released": "2026-12-31",
+      "asset": {
+        "url": "https://github.com/zWorksVI/VIewpoint/releases/download/v1.1.5/VIewpoint_v.1.1.5.zip",
+        "sha256": "66775d2111fe5a31273be6198fb42a738af95041138f146a2452be9ff9cb1a2d",
+        "size": 555614
+      },
+      "builds": {
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "Viewpoint.asi",
+          "to": "{mods}/"
+        },
+        {
+          "from": "Viewpoint.png",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "New Features\n- Per-Vehicle Camera Settings – Customize and save camera settings individually for each vehicle model.\n- Automatic Update Checker – Receive an in-game notification whenever a new stable version is available.\n- Adaptive Near Clipping – Dynamically adjusts clipping distance to improve weapon and arm visibility.\n- XeSS Frame Generation Compatibility – Added experimental compatibility settings.\nImprovements\n- Smoother camera movement and aiming transitions.\n- Improved camera stability while walking and running.\n- Improved crosshair stability while aiming.\n- Improved drive-by camera positioning and transitions.\n- Improved head, hair and facial visibility handling.\nBug Fixes\n- Reduced weapon and arm clipping.\n- Addressed pistol animation issues when leaving ADS.\n- Fixed visible eyeballs after reloading.\n- Reduced eyebrow and eyelash clipping.\n- Fixed vehicle driving and shooting input conflicts.\n- Fixed camera shaking when shooting from vehicles.\n- Reduced arm clipping when aiming through the driver's window.\nDefault Keybind Changes\n- DELETE – Toggle First-Person View\n- END – Open Settings Menu\nThese changes prevent shortcut conflicts with Tequila and VODKA Continued.\nInstallation\nReplace your existing Viewpoint.asi and Viewpoint.png files.\n\nYour existing Viewpoint.ini and saved settings remain compatible.\nKnown Issues\n- Minor clipping may still occur with certain weapons and camera configurations.\n- XeSS Frame Generation compatibility remains experimental."
+      }
+    }
+  ]
+}

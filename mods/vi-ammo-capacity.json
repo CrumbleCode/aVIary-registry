@@ -32,7 +32,8 @@
   },
   "requires": [
     {
-      "id": "vise"
+      "id": "vise",
+      "min": "1.2.6"
     }
   ],
   "conflicts": [],
@@ -151,6 +152,64 @@
       ],
       "changelog": {
         "en": "## Installation\r\n\r\nRequires GTA VI Story Mode 1.0.2.1 and [VISE](https://github.com/letilav0/VISE) ([Download](https://github.com/letilav0/VISE/releases/latest)) (Windows x64). Built against VISE SDK 1.0.1.\r\n\r\n1. Make sure VISE is installed, then close the game.\r\n2. Download the versioned ZIP under **Assets** (not the source code archive).\r\n3. Extract `vi-ammo-capacity.asi` into your runner's `plugins/` directory. The plugin creates the default `vi-ammo-capacity.ini` on its first launch if it is missing; the ZIP also includes a sample INI.\r\n4. Edit the INI file to set your preferred ammunition limits, then restart the game.\r\n\r\nWhen updating, replace only the ASI to preserve your customized I"
+      }
+    },
+    {
+      "version": "1.0.4",
+      "released": "2027-01-01",
+      "asset": {
+        "url": "https://github.com/Nereziel/vi-ammo-capacity/releases/download/v1.0.4/vi-ammo-capacity-v1.0.4-windows-x64.zip",
+        "sha256": "de3cbce9eca6785e0a59d05d2d5b93762877edd73e7e102e773dc3142f579eda",
+        "size": 142496
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "vi-ammo-capacity.asi",
+          "to": "{exe}/plugins/"
+        },
+        {
+          "from": "vi-ammo-capacity.ini",
+          "to": "{exe}/plugins/"
+        }
+      ],
+      "keep_on_update": [
+        "{exe}/plugins/vi-ammo-capacity.ini"
+      ],
+      "changelog": {
+        "en": "## Installation\n\nRequires GTA VI Story Mode 1.0.2.1 and [VISE](https://github.com/letilav0/VISE) ([Download](https://github.com/letilav0/VISE/releases/latest)) (Windows x64). Built against VISE SDK 1.2.0.\n\n1. Make sure VISE is installed, then close the game.\n2. Download the versioned ZIP under **Assets** (not the source code archive).\n3. Extract `vi-ammo-capacity.asi` and `vi-ammo-capacity.ini` into your runner's `plugins/` directory. The INI is optional and is generated automatically if missing.\n4. Edit the INI file to set your preferred ammunition limits, then restart the game.\n\nWhen updating, replace only the ASI to preserve your customized INI.\nRestart the game after changing the configu"
+      }
+    },
+    {
+      "version": "1.1.0",
+      "released": "2027-01-02",
+      "asset": {
+        "url": "https://github.com/Nereziel/vi-ammo-capacity/releases/download/v1.1.0/vi-ammo-capacity-v1.1.0-windows-x64.zip",
+        "sha256": "b9aec0a246407bf5d398774bc54e37a0c44a39f3f95f5d2b432e7874bb8d4863",
+        "size": 167608
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "plugins/vi-ammo-capacity.asi",
+          "to": "{exe}/plugins/"
+        },
+        {
+          "from": "plugins/vi-ammo-capacity.ini",
+          "to": "{exe}/plugins/"
+        }
+      ],
+      "keep_on_update": [
+        "{exe}/plugins/vi-ammo-capacity.ini"
+      ],
+      "changelog": {
+        "en": "## Installation\n\nRequires GTA VI Story Mode 1.0.2.1 and [VISE](https://github.com/letilav0/VISE) **1.2.6 or newer** ([Download](https://github.com/letilav0/VISE/releases/latest)) (Windows x64). Built against VISE SDK 1.2.6.\n\n1. Make sure VISE 1.2.6+ is installed, then close the game.\n2. Download the versioned ZIP under **Assets** (not the source code archive).\n3. Extract the `plugins/` folder from the ZIP into your runner directory (contains `plugins/vi-ammo-capacity.asi` and `plugins/vi-ammo-capacity.ini`). The INI is optional and is generated automatically if missing.\n4. Configure limits in-game via **Pause → VISE Plugins → VI Ammo Capacity** (changes apply immediately and save to `vi-ammo-capacity.ini`), or edit the INI file directly.\n\nWhen updating, replace only the ASI to preserve your customized INI.\n\n## Compatibility\n\nConfigured limits are automatically re-applied if another mod resets or rebuilds the item container table (such as Leonida Outfitters).\n\nAvoid using multiple ammunition capacity mods simultaneously.\n\n\n## What's Changed\n* Add native in-game ammo capacity settings (v1.1.0) by @Nereziel in https://github.com/Nereziel/vi-ammo-capacity/pull/4\n\n## New Contributors\n* @Nereziel made their first contribution in https://github.com/Nereziel/vi-ammo-capacity/pull/4\n\n**Full Changelog**: https://github.com/Nereziel/vi-ammo-capacity/compare/v1.0.4...v1.1.0"
       }
     }
   ]

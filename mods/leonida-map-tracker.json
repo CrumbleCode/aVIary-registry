@@ -794,6 +794,29 @@
       "changelog": {
         "en": "**Leonida-Map-Tracker 1.54** — édition française de Leonida Interactive Map, par Dimouch-Mod. Version dérivée non officielle de [LeonidaInteractiveMap 1.0.0](https://github.com/dimouch-design/Leonida-Map-Tracker/blob/main/docs/README-upstream.md) (MIT).\n\n> Build du jeu `1794606036` (Xbox Series 1.0.2.1) uniquement. VODKA avec **[VISE](https://github.com/letilav0/VISE) 1.2.0 (conseillé)**, ou ViceHook 0.10.0 / 0.3.3. Testé sur une seule machine. À utiliser à vos risques.\n\n## Nouveau dans la 1.54\n\n- **Les commerces fermés se voient sur la carte** : un petit sens interdit sur le marqueur, et « Fermé actuellement » sur la fiche. Après un braquage, la fiche donne aussi une heure de réouverture es"
       }
+    },
+    {
+      "version": "1.55",
+      "released": "2027-01-01",
+      "asset": {
+        "url": "https://github.com/dimouch-design/Leonida-Map-Tracker/releases/download/v1.55/Leonida-Map-Tracker-1.55.zip",
+        "sha256": "506dd56b0cbdcaaf87450c30a02a6f0585649629093398750a918f82975a2f47",
+        "size": 8974199
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "Leonida-Map-Tracker-1.55/mods/**",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "**Leonida-Map-Tracker 1.55** — édition française de Leonida Interactive Map, par Dimouch-Mod. Version dérivée non officielle de [LeonidaInteractiveMap 1.0.0](https://github.com/dimouch-design/Leonida-Map-Tracker/blob/main/docs/README-upstream.md) (MIT).\n\n> Build du jeu `1794606036` (Xbox Series 1.0.2.1) uniquement. VODKA avec **[VISE](https://github.com/letilav0/VISE) 1.2.0 (conseillé)**, ou ViceHook 0.10.0 / 0.3.3. Testé sur une seule machine. À utiliser à vos risques.\n\n## Nouveau dans la 1.55\n\n![Quatre pages du nouveau menu : Accueil, Progrès, Stats et Succès](https://raw.githubusercontent.com/dimouch-design/Leonida-Map-Tracker/v1.55/docs/images/menu-fr.webp)\n\n- **Un nouveau menu, centré s"
+      }
     }
   ]
 }

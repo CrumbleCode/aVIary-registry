@@ -115,6 +115,32 @@
       "changelog": {
         "en": "FramedVI 2.0.1 for GTA VI (Xbox build 1.0.2.1) played through VODKA with VISE: your camera photos on the phone's home screen and lock screen, and a lock screen with the game's time, the weather and the phone's reminders. FramedVI was called Phone Wallpaper before 2.0.0; from 2.0.1 its files have the new name too.\n\n**Please note:** FramedVI has been tested with one set of mods, and with a controller simulated through XInput (not yet with a physical one). It may not work with other mods, other versions of VODKA or VISE, or other keyboards and controllers. If something goes wrong, remove it ([Removing it](https://github.com/jazzuui/FramedVI#removing-it)).\n\n**Installing:** close the game, copy t"
       }
+    },
+    {
+      "version": "2.1.1",
+      "released": "2027-01-01",
+      "asset": {
+        "url": "https://github.com/jazzuui/FramedVI/releases/download/v2.1.1/FramedVI-2.1.1.zip",
+        "sha256": "0753243bc52358c9f4cfffc2791b4c35f7b3ff19d328b465f9a2da67ff569272",
+        "size": 507567
+      },
+      "builds": {
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "FramedVI-2.1.1/plugins/FramedVI.asi",
+          "to": "{exe}/plugins/"
+        },
+        {
+          "from": "FramedVI-2.1.1/scripts/**",
+          "to": "{exe}/scripts/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "FramedVI 2.1.1 for GTA VI (Xbox build 1.0.2.1) played through VODKA or Vodka Continued with VISE: your camera photos and your own pictures on the phone's home screen and lock screen, and a lock screen with the game's time, the weather and the phone's reminders.\n\n**If you also use [RefinedVI](https://github.com/jazzuui/RefinedVI), update.** With 2.1.0, pressing **P** on a photo opened the wallpaper window and the pause menu together, and neither could be closed again.\n\n**Please note:** FramedVI has been tested with one set of mods, and with a controller simulated through XInput (not yet with a physical one). It may not work with other mods, other versions of VODKA or VISE, or other keyboards "
+      }
     }
   ]
 }

@@ -14,8 +14,8 @@
     "nl": "Herstelt een save die vastzit op een dubbele missie Fully Catered."
   },
   "description": {
-    "en": "For when the mission is in your list twice and the story won't go on in chapter 4. On a healthy save it does nothing. Back up your saves first. It works with ViceHook, not with VISE.",
-    "nl": "Voor als de missie twee keer in je lijst staat en het verhaal in hoofdstuk 4 niet verdergaat. Bij een gezonde save doet de mod niets. Maak eerst een kopie van je saves. Werkt met ViceHook, niet met VISE."
+    "en": "For when the mission is in your list twice and the story won't go on in chapter 4. On a healthy save it does nothing. Back up your saves first. It works with ViceHook, or with VISE 1.2.6 and newer.",
+    "nl": "Voor als de missie twee keer in je lijst staat en het verhaal in hoofdstuk 4 niet verdergaat. Bij een gezonde save doet de mod niets. Maak eerst een kopie van je saves. Werkt met ViceHook, of met VISE 1.2.6 en nieuwer."
   },
   "how_to_use": {
     "en": "Load the broken save and stay in free roam, away from the catering trucks. Wait for FIXED, up to a minute, and save to a new slot.",
@@ -32,9 +32,7 @@
       "min": "0.10.0"
     }
   ],
-  "conflicts": [
-    "vise"
-  ],
+  "conflicts": [],
   "versions": [
     {
       "version": "3.0.0",

@@ -272,6 +272,28 @@
       "changelog": {
         "en": "Vice Patch 1.4.0 brings Exit game and the Mods page onto the game's own screens, adds Save and quit, and follows the language set in the game.\n\n## What is new\n\n- Exit game asks on the game's own alert screen: **Save and quit**, **Cancel**, or **Quit without saving** (held). Save and quit closes the game only after the save is confirmed on disk.\n- The Mods page is now a native screen of the game. It works with and without a script extender.\n\n## What is fixed\n\n- The mod follows the language set in the game. Before, it guessed from the words on the menu, so Traditional Chinese was taken for Japanese (#88).\n- Mods and Exit game open even while the game greys out a row of the pause menu, such as "
       }
+    },
+    {
+      "version": "1.4.1",
+      "released": "2027-01-01",
+      "asset": {
+        "url": "https://github.com/HexAbyss/vice-patch/releases/download/v1.4.1/VicePatch.zip",
+        "sha256": "c1f2449a9738c8530260e70f3feb9cb29dfbc1a6f732c6fcd9ff8db19eb1a200",
+        "size": 536184
+      },
+      "builds": {
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "VicePatch.dll",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "Vice Patch 1.4.1 fixes two places where the game could be left waiting for you: Save and quit, and the profile screen at the start.\n\n## What is fixed\n\n- **Save and quit** no longer goes back to the exit screen after the game has saved. It happened on launchers that keep saves in a folder of their own, when an older save was left in the usual folders. Vice Patch now watches only the launcher's folder (#94).\n- On native launchers with TrueKeys, the keyboard now gets past the profile screen. The mod presses Enter there instead of Shift (#94).\n\n## Install\n\nVice Patch offers this version when the game starts. If the update page does not show up, or does not answer your controller, install by hand"
+      }
     }
   ]
 }
