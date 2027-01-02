@@ -193,6 +193,29 @@
       "changelog": {
         "en": "## English\r\n\r\n**See your own cars in Car Slots.** If you’ve saved two versions of the same model, you can now tell them apart by their paint, wheels and other saved upgrades.\r\n\r\nOpen **Settings** with **X** on an Xbox controller or **O** on the keyboard, then enable **Saved vehicle previews**. Catalogue images remain the default.\r\n\r\n- Select a car in your collection or Favorites. Car Slots photographs a temporary copy off-screen and shows the result in the usual preview panel. This works with existing saves.\r\n- The first photo of each car can take several seconds. The catalogue preview stays visible while the photo is being prepared and serves as a fallback if the photo is unavailable.\r\n- Ph"
       }
+    },
+    {
+      "version": "1.3.0",
+      "released": "2027-01-02",
+      "asset": {
+        "url": "https://github.com/Megavigore33/CarSlots/releases/download/v1.3.0/Car-Slots-1.3.0.zip",
+        "sha256": "615ef9806394a068e63c7674216d23cbf6bc45e6e6d9dbdb3e0b3d9939eb5e16",
+        "size": 524554
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "GarageLibre.asi",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "## English\r\n\r\n**Car Slots now fits on the in-game phone.** In the new immersive view, the selected vehicle’s preview sits above ten slots. You can see which car is out, check how many loot bags are in each trunk and request a vehicle from your collection or Favorites.\r\n\r\n**To try it**, open Car Slots from the red car icon. Press **X** on an Xbox controller or **O** on the keyboard, then enable **Settings → Immersive app**. The view changes immediately and Car Slots remembers your choice.\r\n\r\n- Keep the catalogue images or enable **Saved vehicle previews** to see your own paint, wheels and upgrades.\r\n- Move cars between pages, put them away and confirm registration payments on the phone. The c"
+      }
     }
   ]
 }
