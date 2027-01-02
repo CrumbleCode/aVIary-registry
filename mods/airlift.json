@@ -1,0 +1,52 @@
+{
+  "schema": 1,
+  "id": "airlift",
+  "name": "airlift",
+  "author": "Paradox101",
+  "homepage": "https://github.com/Paradox101/airlift",
+  "license": "GPL-3.0",
+  "kind": "mod",
+  "category": [],
+  "summary": {
+    "en": "Get your own helicopters and planes delivered in GTA VI story mode. Needs Real Garages VI, Homestead or SKYPORT. VISE Luau mod.",
+    "nl": "TODO: één eenvoudige zin over wat de mod doet."
+  },
+  "description": {},
+  "how_to_use": {
+    "en": "TODO: e.g. In the game, press F4.",
+    "nl": "TODO: bv. Druk in het spel op F4."
+  },
+  "images": [],
+  "claims": {
+    "files": [],
+    "hotkeys": []
+  },
+  "requires": [],
+  "conflicts": [],
+  "versions": [
+    {
+      "version": "1.2.4",
+      "released": "2027-01-02",
+      "asset": {
+        "url": "https://github.com/Paradox101/airlift/releases/download/v1.2.4/airlift-1.2.4.zip",
+        "sha256": "08e008a0750ab7c1cd3e750531ed3562630522aa80b973e35995e1666750be71",
+        "size": 480105
+      },
+      "builds": {},
+      "install": [
+        {
+          "from": "airlift-1.2.4/native/plugins/airlift.asi",
+          "to": "{mods}/"
+        },
+        {
+          "from": "airlift-1.2.4/phone-kit/native/plugins/phone-kit.asi",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "Fixes **Homestead aircraft not showing up**. They should now be found on every launcher that runs Homestead and VISE: VODKA, Vodka Continued, larp-more-better, Aura, VIctory, Darner, Coroq and others.\n\n- Airlift now follows the folder that Homestead itself uses, or the one your launcher gives it.\n- `vise.log` tells where the Homestead lists were found.\n\nTested outside the game only, with copies of the folder layouts. Let me know if your Homestead aircraft still don't show up, and add the lines with `[Airlift]` from `vise.log`.\n\n**Install or update**\n1. Back up your save and **close the game**.\n2. Download `airlift-1.2.4.zip` below and unpack it.\n3. Find your **VISE folder**: the folder with `vise.log` in it. On Tequila Native that is the `native` folder inside your game folder. On other launchers it is usually the folder of the program that starts the game.\n4. Open the `native` folder in the zip and copy everything in it into your VISE folder. Merge the folders and replace files if Windows asks.\n5. No `scripts\\phone_kit_runtime.luau` in your VISE folder? Then also copy everything in `phone-kit\\native` from the zip into your VISE folder. Already there? Skip this step.\n6. Only with Real Garages VI or SKYPORT: double-click `Link Airlift.cmd` in your VISE folder, and again after every update of those mods.\n7. Start story mode and open Airlift on your phone.\n\nUpdating? Your credits and Premium stay. More help is in the [README](https://github.com/Paradox101/airlift#install).\n\n> [!IMPORTANT]\n> Airlift needs one or more of these mods: [Real Garages VI](https://github.com/korpsicle/real-garages-vi/releases), [Homestead](https://git.gtahub.st/seven/homestead/releases) or [SKYPORT](https://github.com/XTBK/skyport-planes-and-hangars). You also need VISE Luau. phone-kit is included.\n\nSHA-256 of `airlift-1.2.4.zip`:\n`08e008a0750ab7c1cd3e750531ed3562630522aa80b973e35995e1666750be71`"
+      }
+    }
+  ]
+}
