@@ -1,0 +1,62 @@
+{
+  "schema": 1,
+  "id": "cnf-truekeys",
+  "name": "TrueKeys for cnf",
+  "author": "scarlettdoppler",
+  "homepage": "https://github.com/scarlettdoppler/cnf-truekeys",
+  "license": "GPL-3.0",
+  "kind": "mod",
+  "category": [
+    "tools"
+  ],
+  "summary": {
+    "en": "Starts TrueKeys in cnf, which does not load it by itself.",
+    "nl": "Start TrueKeys in cnf, dat het zelf niet laadt."
+  },
+  "description": {
+    "en": "Only for cnf. Your keys and the bindings editor of TrueKeys stay as they are. VISE switches its own keyboard and mouse plugin off in cnf by itself (1.2.6 and newer).",
+    "nl": "Alleen voor cnf. Je toetsen en het instelvenster van TrueKeys blijven zoals ze zijn. VISE zet zijn eigen toetsenbord- en muisplugin in cnf vanzelf uit (vanaf 1.2.6)."
+  },
+  "how_to_use": {
+    "en": "In the TrueKeys installer, pick the folder with game_scarlett_master.exe, not the cnf folder. Then start cnf as usual.",
+    "nl": "Kies in de installer van TrueKeys de map met game_scarlett_master.exe, niet de map van cnf. Start daarna cnf zoals altijd."
+  },
+  "images": [],
+  "claims": {
+    "files": [],
+    "hotkeys": []
+  },
+  "requires": [
+    {
+      "id": "truekeys"
+    },
+    {
+      "id": "cnf-loader"
+    }
+  ],
+  "conflicts": [],
+  "versions": [
+    {
+      "version": "1.1.0",
+      "released": "2027-01-01",
+      "asset": {
+        "url": "https://github.com/scarlettdoppler/cnf-truekeys/releases/download/v1.1.0/truekeys-cnf.dll",
+        "sha256": "ae2c247254eb456c790e49b15e7ab4a65d4fdaf4e485c2ba8be3f149ead9ac87",
+        "size": 13824
+      },
+      "builds": {
+        "cnf": "untested"
+      },
+      "install": [
+        {
+          "from": "truekeys-cnf.dll",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "- The starter is now a mod for [cnf-loader](https://github.com/scarlettdoppler/cnf-loader), `truekeys-cnf.dll` in `bin\\mods`. It no longer takes the place of `avrt.dll`, so it can be used together with other mods.\n- Releases are built by GitHub Actions.\n\ntruekeys itself is not included and has to be installed in the game folder.\n\nIf the original cnf-truekeys is installed, replace its `avrt.dll` with the one of cnf-loader."
+      }
+    }
+  ]
+}

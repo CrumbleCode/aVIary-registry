@@ -29,7 +29,7 @@ concurrency:
 env:
   # A dry run also works on a branch whose scripts are not on main yet.
   MAIN: ${{ inputs.dry_run && github.sha || 'origin/main' }}
-  TOOLS_REV: 298476fe3861f8a41b2625f4d7ed27fc829e3ef4
+  TOOLS_REV: 5447513f4d9213e1c3539033614aab212ea57fa8
 
 jobs:
   watch:
