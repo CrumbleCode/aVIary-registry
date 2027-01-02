@@ -253,6 +253,30 @@
       "changelog": {
         "en": "**Fixed**\r\n\r\n- **A crash** when the game unloads a file the intestines were using, for example while you shoot a lot of people. Thanks to ThetaSygma and jfmmm on GitHub, who found it\r\n- Two heads for a moment when a head comes off\r\n- A dead body on a pickup no longer loses limbs while you drive\r\n- People who lost a leg keep writhing for 90 seconds at most, then they lie still\r\n\r\n**New: Tequila native**\r\n\r\n- On **Tequila 1.0.0 and later** bodies dent and open too, with the intestines inside. Start the game twice: the first time you get limbs and flesh, from the second start on everything\r\n\r\n**Menu**\r\n\r\n- If you use my other mod, **Enhanced Airliners**, Delete opens one menu for both\r\n- \"Opens"
       }
+    },
+    {
+      "version": "1.5.3",
+      "released": "2027-01-02",
+      "asset": {
+        "url": "https://github.com/ChuangHoward902/gta6-enhanced-gore/releases/download/v1.5.3/EnhancedGore-1.5.3.zip",
+        "sha256": "21cf6352f55b030b4ab02f9d84e8066a8c6520946cc04e59890b85459b5fba46",
+        "size": 13234092
+      },
+      "builds": {
+        "larp-more-better": "untested",
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "mods/EnhancedGore.asi",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "**Fixed**\r\n\r\n- Clothes, hats and glasses no longer hang in the air above you after you land from a fall. 1.5.1 fixed this only while you were falling\r\n\r\nTested on one PC with an RX 9070 XT. The native versions are not tested on NVIDIA cards.\r\n\r\n**Installation with ViceHook:** close the game, put `EnhancedGore.asi` into the `mods` folder where `ViceHook.dll` is, start the game and press Delete. **With VISE:** into the `plugins` folder beside `vise_core.dll`.\r\n\r\n**Updating?** Replace `EnhancedGore.asi`. Your settings stay. Coming from 1.0, 1.1 or 1.2, install the original Kerosene over the changed one first.\r\n\r\nLimitations, how it works and 中文說明: see the [README](https://github.com/ChuangHowar"
+      }
     }
   ]
 }

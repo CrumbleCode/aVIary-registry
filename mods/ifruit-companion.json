@@ -300,8 +300,8 @@
         "size": 7024629
       },
       "builds": {
-        "vodka": "untested",
-        "suspect-native": "works"
+        "suspect-native": "works",
+        "vodka": "untested"
       },
       "install": [
         {
@@ -312,6 +312,29 @@
       "keep_on_update": [],
       "changelog": {
         "en": "Adds experimental Suspect Native 3.3.1 support on Proton with VISE 1.2.6 and SDL3. Browser QR pairing, on-foot wake, live portrait video, positional touch and stowing passed with the tested mod stack. Android over Wi-Fi and Camera Pro remain untested on Suspect. The manager installs the plugin. Use the checked installer for optional phone app helpers."
+      }
+    },
+    {
+      "version": "1.2.0",
+      "released": "2027-01-02",
+      "asset": {
+        "url": "https://github.com/iggut/gta6-ifruit-companion/releases/download/v1.2.0/ifruit-companion-vodka-vise.zip",
+        "sha256": "21f798a12f3e69951e66568211b15e9fa437daf4ef7dc6bfe4e3226f9a147ead",
+        "size": 7343803
+      },
+      "builds": {
+        "suspect-native": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "plugins/ifruit-companion.asi",
+          "to": "{exe}/plugins/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "## Android build 105\n\n- Open GPS beside the unlocked iFruit on a foldable, tablet, or phone in landscape. Drag the divider to resize the map, or swap sides.\n- Collapse the driving cockpit to keep essential information visible, then expand it for full detail. Zoom and layer controls stay within reach on wide layouts, and the live GPS pill leaves more room for the phone.\n- Use on-device QR scanning for pairing. The saved PC can be rediscovered on the LAN when its address changes. The desktop relay also supports Android USB transport and Wi-Fi fallback.\n- Adds Android Live Updates on supported OS versions, richer haptics, and opt-in on-device voice commands for supported driving actions.\n\n## De"
       }
     }
   ]
