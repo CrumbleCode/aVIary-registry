@@ -61,6 +61,7 @@
         "size": 41556609
       },
       "builds": {
+        "cnf": "works",
         "darner": "works",
         "larp-more-better": "works",
         "suspect-native": "works",
