@@ -217,6 +217,26 @@
       "changelog": {
         "en": "<img src=\"https://github.com/relevant3131/outfit-body-manager/raw/v2.0.1/media/page/banner.jpg\" width=\"100%\" alt=\"SolaceVI\">\r\n\r\n**Download `SolaceVI-2.0.1-Setup.exe`** below, close the game and run it. Pick the mods folder your runner loads mods from. No ViceHook yet? Setup offers to put it in for you. In game, hold **R3** and press **D-pad Left**, or press **F3**.\r\n\r\nAlready have an older version? Press **Update Now** in the Windows app, or run the new Setup.\r\n(Portable: the `-portable.zip`, then `install.bat`. Linux and Steam Deck: the `-portable.zip`, then `bash install.sh`.)\r\n\r\n## New in 2.0.1: add-ons\r\n\r\nOther mods can have their own page inside the menu now, and the Windows app gets, u"
       }
+    },
+    {
+      "version": "2.0.2",
+      "released": "2027-01-02",
+      "asset": {
+        "url": "https://github.com/relevant3131/outfit-body-manager/releases/download/v2.0.2/OutfitBodyManager-2.0.2-portable.zip",
+        "sha256": "717e4aaed25c6e7295a71ed5323b3e016140c3cca909736e50ad5fc1ab4c4f67",
+        "size": 22761831
+      },
+      "builds": {},
+      "install": [
+        {
+          "from": "SolaceVI/SolaceVI.asi",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "<img src=\"https://github.com/relevant3131/outfit-body-manager/raw/v2.0.2/media/page/banner.jpg\" width=\"100%\" alt=\"SolaceVI\">\r\n\r\n**Download `SolaceVI-2.0.2-Setup.exe`** below, close the game and run it. Pick the mods folder your runner loads mods from. No ViceHook yet? Setup offers to put it in for you. In game, hold **R3** and press **D-pad Left**, or press **F3**.\r\n\r\nAlready have an older version? Press **Update Now** in the Windows app, or run the new Setup.\r\n(Portable: the `-portable.zip`, then `install.bat`. Linux and Steam Deck: the `-portable.zip`, then `bash install.sh`.)\r\n\r\n## New in 2.0.2: fixes\r\n\r\nSaved looks put on exactly what you saved, your friend keeps your pace when you hold "
+      }
     }
   ]
 }
