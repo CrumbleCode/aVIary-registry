@@ -10,22 +10,23 @@
     "vehicles"
   ],
   "summary": {
-    "en": "Buy and sell cars and motorcycles in story mode, on your phone or at the game's own dealerships.",
-    "nl": "Koop en verkoop auto's en motoren in de verhaalmodus, op je telefoon of bij de autodealers in het spel."
+    "en": "Buy, sell and trade in cars and motorcycles in story mode, on your phone or at the game's own dealerships.",
+    "nl": "Koop, verkoop en ruil auto's en motoren in de verhaalmodus, op je telefoon of bij de autodealers in het spel."
   },
   "description": {
-    "en": "158 new cars, 18 motorcycles, a used car list that changes every night, and 11 dealerships on the map. Sell your own cars and motorcycles, or stolen ones you registered, and meet private buyers. In English, German, French, Spanish and Portuguese. It spends your game money and sells cars for good, so back up your story saves first. Made and tested with VISE 1.2.2.",
-    "nl": "158 nieuwe auto's, 18 motoren, een lijst met tweedehands auto's die elke nacht verandert en 11 autodealers op de kaart. Verkoop je eigen auto's en motoren, of gestolen exemplaren die je hebt laten registreren, en ontmoet kopers. In het Engels, Duits, Frans, Spaans en Portugees. De mod geeft je geld in het spel uit en verkoopt auto's voorgoed, dus maak eerst een kopie van je saves. Gemaakt en getest met VISE 1.2.2."
+    "en": "158 new cars, 18 motorcycles, and 11 dealerships on the map. The used car list changes every night, and some used cars are special editions with upgrades or a custom body. Trade in your old ride, or sell it to a dealer or a private buyer. Upgrades from the mod shop raise what it brings. You can sell stolen cars you registered too. In English, German, French, Spanish and Portuguese. It spends your game money and sells cars for good, so back up your story saves first.",
+    "nl": "158 nieuwe auto's, 18 motoren en 11 autodealers op de kaart. De lijst met tweedehands auto's verandert elke nacht, en sommige zijn speciale uitvoeringen met upgrades of een aangepaste carrosserie. Ruil je oude wagen in, of verkoop hem aan een dealer of een particulier. Upgrades uit de modshop verhogen de opbrengst. Ook gestolen auto's die je hebt laten registreren kun je verkopen. In het Engels, Duits, Frans, Spaans en Portugees. De mod geeft je geld in het spel uit en verkoopt auto's voorgoed, dus maak eerst een kopie van je saves."
   },
   "how_to_use": {
     "en": "Take out your phone and open Curbside, or press Numpad + (Num Lock on). At a dealership, stand next to a car that is for sale and hold Y to buy it. You can change the keys in the app, under Settings, Key bindings.",
     "nl": "Pak je telefoon en open Curbside, of druk op Numpad + (Num Lock aan). Ga bij een dealer naast een auto staan die te koop is en hou Y ingedrukt om hem te kopen. De toetsen wijzig je in de app, bij Settings, Key bindings."
   },
   "images": [
+    "https://raw.githubusercontent.com/HoodRaticus/Curbside/main/images/banner.jpg",
     "https://raw.githubusercontent.com/HoodRaticus/Curbside/main/images/new-cars.jpg",
-    "https://raw.githubusercontent.com/HoodRaticus/Curbside/main/images/dealership.jpg",
+    "https://raw.githubusercontent.com/HoodRaticus/Curbside/main/images/trade-in.jpg",
     "https://raw.githubusercontent.com/HoodRaticus/Curbside/main/images/meeting.jpg",
-    "https://raw.githubusercontent.com/HoodRaticus/Curbside/main/images/settings.jpg"
+    "https://raw.githubusercontent.com/HoodRaticus/Curbside/main/images/phone.jpg"
   ],
   "claims": {
     "files": [],
@@ -243,7 +244,8 @@
       "builds": {
         "larp-more-better": "untested",
         "larpcity": "untested",
-        "vodka": "untested"
+        "vodka": "untested",
+        "larp-more-better-native": "works"
       },
       "install": [
         {

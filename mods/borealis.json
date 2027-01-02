@@ -2,8 +2,8 @@
   "schema": 1,
   "id": "borealis",
   "name": "Borealis",
-  "author": "aFasfq",
-  "homepage": "https://github.com/aFasfq/Borealis",
+  "author": "CJIsCooking",
+  "homepage": "https://github.com/CJIsCooking/Borealis",
   "license": "None given",
   "kind": "mod",
   "category": [
@@ -42,7 +42,7 @@
       "version": "1.2.0-alpha.3",
       "released": "2026-12-28",
       "asset": {
-        "url": "https://github.com/aFasfq/Borealis/releases/download/v1.2.0-alpha.3/Borealis-1.2.0-alpha.3.zip",
+        "url": "https://github.com/CJIsCooking/Borealis/releases/download/v1.2.0-alpha.3/Borealis-1.2.0-alpha.3.zip",
         "sha256": "ce698b588594b263a7b09aa93610dbb9449c498c48d5498e2000963d5dd28b40",
         "size": 12945
       },
@@ -60,14 +60,14 @@
         "{mods}/scripts/Borealis/store.json"
       ],
       "changelog": {
-        "en": "## Pick one download\n\n- **[main.lua](https://github.com/aFasfq/Borealis/releases/download/v1.2.0-alpha.3/main.lua)** — standalone. Put it in mods/scripts/Borealis. No modules or manifest required.\n- **[Borealis-1.2.0-alpha.3.zip](https://github.com/aFasfq/Borealis/releases/download/v1.2.0-alpha.3/Borealis-1.2.0-alpha.3.zip)** — extract into mods for the full folder, manifest and guide.\n\nKeep store.json when updating. The separate source-code archives are for developers.\n\n## Open Sky Studio\n\nPress **Delete** with ViceMenu closed, or choose **Open sky studio** from the Lua mods menu.\n\n- Choose between 12 swatches, drag RGB sliders, preview edits, undo and save three looks.\n- Preview day, twilight or night lighting independently of the saved mode. Steady mode now tints the night sky as well as the stars and airglow.\n- Try the new reflection controls and the 60-second wet-road preview. The actual reflection depends on the game, weather, surface and camera.\n- Sky status logs delayed field readback to help diagnose changes that are hard to see.\n\nTested offline on ViceHook 0.28.1 and 0.36.0. Live rendering and reflection appearance still need testing. [Report a problem](https://github.com/aFasfq/Borealis/issues)."
+        "en": "## Pick one download\n\n- **[main.lua](https://github.com/CJIsCooking/Borealis/releases/download/v1.2.0-alpha.3/main.lua)** — standalone. Put it in mods/scripts/Borealis. No modules or manifest required.\n- **[Borealis-1.2.0-alpha.3.zip](https://github.com/aFasfq/Borealis/releases/download/v1.2.0-alpha.3/Borealis-1.2.0-alpha.3.zip)** — extract into mods for the full folder, manifest and guide.\n\nKeep store.json when updating. The separate source-code archives are for developers.\n\n## Open Sky Studio\n\nPress **Delete** with ViceMenu closed, or choose **Open sky studio** from the Lua mods menu.\n\n- Choose between 12 swatches, drag RGB sliders, preview edits, undo and save three looks.\n- Preview day, twilight or night lighting independently of the saved mode. Steady mode now tints the night sky as well as the stars and airglow.\n- Try the new reflection controls and the 60-second wet-road preview. The actual reflection depends on the game, weather, surface and camera.\n- Sky status logs delayed field readback to help diagnose changes that are hard to see.\n\nTested offline on ViceHook 0.28.1 and 0.36.0. Live rendering and reflection appearance still need testing. [Report a problem](https://github.com/aFasfq/Borealis/issues)."
       }
     },
     {
       "version": "1.2.0-alpha.6",
       "released": "2026-12-28",
       "asset": {
-        "url": "https://github.com/aFasfq/Borealis/releases/download/v1.2.0-alpha.6/Borealis-1.2.0-alpha.6.zip",
+        "url": "https://github.com/CJIsCooking/Borealis/releases/download/v1.2.0-alpha.6/Borealis-1.2.0-alpha.6.zip",
         "sha256": "b66bc43b8d7031a62da60548930097c86058645d060e99f2468f334335db4994",
         "size": 18652
       },
@@ -92,7 +92,7 @@
       "version": "1.2.0-alpha.2",
       "released": "2026-12-28",
       "asset": {
-        "url": "https://github.com/aFasfq/Borealis/releases/download/v1.2.0-alpha.2/Borealis-1.2.0-alpha.2.zip",
+        "url": "https://github.com/CJIsCooking/Borealis/releases/download/v1.2.0-alpha.2/Borealis-1.2.0-alpha.2.zip",
         "sha256": "757a0ba0915adec5a2740cda0a9446753fa9d38808a3857a61f876173b23804e",
         "size": 8607
       },
@@ -117,7 +117,7 @@
       "version": "1.2.0-alpha.1",
       "released": "2026-12-28",
       "asset": {
-        "url": "https://github.com/aFasfq/Borealis/releases/download/v1.2.0-alpha.1/Borealis-1.2.0-alpha.1.zip",
+        "url": "https://github.com/CJIsCooking/Borealis/releases/download/v1.2.0-alpha.1/Borealis-1.2.0-alpha.1.zip",
         "sha256": "c7c46f44b1a330d72d49b8e22becc738766886c9eea03f2df9e2e5fc3fd8a72f",
         "size": 6341
       },
@@ -142,7 +142,7 @@
       "version": "1.2.0-alpha.5",
       "released": "2026-12-28",
       "asset": {
-        "url": "https://github.com/aFasfq/Borealis/releases/download/v1.2.0-alpha.5/Borealis-1.2.0-alpha.5.zip",
+        "url": "https://github.com/CJIsCooking/Borealis/releases/download/v1.2.0-alpha.5/Borealis-1.2.0-alpha.5.zip",
         "sha256": "4d0e4d758fdd9d513b9295d72ecd8605d983a46c7f01d89a1c958c966643f44e",
         "size": 17231
       },

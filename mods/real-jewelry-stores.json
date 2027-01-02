@@ -1,0 +1,68 @@
+{
+  "schema": 1,
+  "id": "real-jewelry-stores",
+  "name": "Real Jewelry Stores",
+  "author": "jnsdias",
+  "homepage": "https://github.com/jnsdias/real-jewelry-stores",
+  "license": "MIT",
+  "kind": "mod",
+  "category": [
+    "gameplay",
+    "characters"
+  ],
+  "summary": {
+    "en": "Jewelry stores and pawn shops that really sell: see it on Jason or Lucia, then buy it.",
+    "nl": "Juweliers en pandjeshuizen die echt verkopen: bekijk het op Jason of Lucia en koop het."
+  },
+  "description": {
+    "en": "All 34 stores on the map sell what lies in their display cases: necklaces, watches, bracelets, rings, earrings and piercings. What you buy goes into the wardrobe at home and stays in your save. Robberies stay as they are. Before you remove the mod, have both take off the rings of pedestrians and save: the game does not know those rings without it.",
+    "nl": "Alle 34 winkels op de kaart verkopen wat er in hun vitrines ligt: kettingen, horloges, armbanden, ringen, oorbellen en piercings. Wat je koopt ligt thuis in de kledingkast en blijft in je save. Overvallen blijven zoals ze zijn. Verwijder je de mod, laat dan eerst allebei de ringen van voorbijgangers afdoen en sla op: zonder de mod kent het spel die ringen niet."
+  },
+  "how_to_use": {
+    "en": "Look at a display case and press Y, or the key on the screen. In a jewelry store you can also talk to the clerk: hold LT, then press Y. Options are in the VISE menu, under Extensions.",
+    "nl": "Kijk naar een vitrine en druk op Y, of op de toets op het scherm. Bij een juwelier kun je ook de verkoper aanspreken: hou LT ingedrukt en druk op Y. De opties staan in het menu van VISE, bij Extensions."
+  },
+  "images": [
+    "https://raw.githubusercontent.com/jnsdias/real-jewelry-stores/main/docs/cover.png",
+    "https://raw.githubusercontent.com/jnsdias/real-jewelry-stores/main/docs/clerk.jpg",
+    "https://raw.githubusercontent.com/jnsdias/real-jewelry-stores/main/docs/watches.jpg",
+    "https://raw.githubusercontent.com/jnsdias/real-jewelry-stores/main/docs/necklaces.jpg",
+    "https://raw.githubusercontent.com/jnsdias/real-jewelry-stores/main/docs/rings.jpg"
+  ],
+  "claims": {
+    "files": [],
+    "hotkeys": []
+  },
+  "requires": [
+    {
+      "id": "vise",
+      "min": "1.2.2"
+    }
+  ],
+  "conflicts": [],
+  "versions": [
+    {
+      "version": "1.0.0",
+      "released": "2027-01-01",
+      "asset": {
+        "url": "https://github.com/jnsdias/real-jewelry-stores/releases/download/v1.0.0/RealJewelryStores-VISE-1.0.0.zip",
+        "sha256": "67d899531dd383ffa7f928df8aede9edd08a5cc137d43543fe30fa106251eb0e",
+        "size": 62794
+      },
+      "builds": {
+        "vodka": "untested",
+        "tequila": "untested"
+      },
+      "install": [
+        {
+          "from": "scripts/real_jewelry_stores.luau",
+          "to": "{exe}/scripts/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "Jewelry stores and pawn shops that really sell. Look at a display case or talk to the clerk, see the jewels on Jason or Lucia, and pay for the ones you like.\n\n- All 34 stores on the map: 21 jewelry stores and 13 pawn shops. Each display case sells the kinds of jewelry that lie in it.\n- 202 pieces of the game's own, nearly all at the game's prices, and 26 unique ones if you turn them on.\n- 160 rings of the people in the street, for the right or the left hand.\n- What you buy goes into the wardrobe at home and stays in your save. You pay from your wallet or with BuckMe.\n- Robberies stay as they are: nothing is offered while you are armed, rob the store or are wanted.\n\n**Save your game before you try it.** The rings of pedestrians are on by default. If you have problems with the game or a save, turn them off in the VISE menu under **Extensions > Real Jewelry Stores**. Before you remove the mod, have Jason and Lucia take these rings off and save.\n\n### Download\nFor GTA VI 1.0.2.1.\n\n| File | For | Install |\n|---|---|---|\n| `RealJewelryStores-VISE-1.0.0.zip` | [VISE](https://github.com/letilav0/VISE) | Extract into the folder that holds VISE's `scripts` folder |\n\nTested in the game with VISE 1.2.2 on Tequila (Native). If something looks wrong, please open an issue with your `vise.log`."
+      }
+    }
+  ]
+}

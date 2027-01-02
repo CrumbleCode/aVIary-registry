@@ -241,6 +241,48 @@
       "changelog": {
         "en": "## OStimGTA v5.8.0.2 — Antivirus False-Positive Fix (DirectInput8 Wheel), Verified Redress, Smooth Stage Transitions & Incremental Installer\n\n> ♥ **Support development (Tribute):** [International (EN)](https://web.tribute.tg/d/XCl) · [Карты РФ (RU)](https://web.tribute.tg/d/XCn)\n\n### What's New (EN)\n- **Windows Defender / Antivirus False-Positive Fix — DirectInput8 Wheel Fallback (`hook_stub.h`):**\n  - Replaced the global `SetWindowsHookExW(WH_MOUSE_LL)` mouse-wheel fallback hook and its background message-loop thread (introduced after `v5.0.0.1` for compatibility with input mods like `vi-emotes-pose`) with a process-local, hot-reload-safe DirectInput8 (`dinput8.dll`) non-exclusive mouse pol"
       }
+    },
+    {
+      "version": "6.1.0",
+      "released": "2027-01-02",
+      "asset": {
+        "url": "https://github.com/charleskleinman/OStimGTA/releases/download/v6.1.0/OStimGTA_v6.1.0.zip",
+        "sha256": "a790ff3d05d03fc0072c82eef833bacfdf4f487b8acde4bd67975a353576cfe2",
+        "size": 36337420
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "OStimGTA.asi",
+          "to": "{mods}/"
+        },
+        {
+          "from": "OStimGTA_Installer.exe",
+          "to": "{mods}/",
+          "program": true
+        },
+        {
+          "from": "_installer/**",
+          "to": "{mods}/_installer/",
+          "program": true
+        }
+      ],
+      "keep_on_update": [],
+      "launch": [
+        {
+          "from": "OStimGTA_Installer.exe",
+          "label": {
+            "en": "Open OStimGTA Installer",
+            "nl": "OStimGTA Installer openen"
+          }
+        }
+      ],
+      "changelog": {
+        "en": "## OStimGTA v6.1.0 — D3D12 Procedural OBlush, Favorites & Curated Groups, 128 Phone Contacts, Per-Actor Genitals, Furniture Offsets, UI Wrap & PengVIn Fix\n\n> ♥ **Support development (Tribute):** [International (EN)](https://web.tribute.tg/d/XCl) · [Карты РФ (RU)](https://web.tribute.tg/d/XCn)\n\n### What's New (EN)\n- **D3D12 Procedural OBlush, Extended Physiology Timers & OSweat Cleanup:**\n  - Implemented true **D3D12 procedural cheek & nose-bridge OBlush** directly in the Pre-DoF Linear HDR skin pass (replacing the missing GTA VI head-overlay native) with skull-pivot cheek alignment, warm oxyhemoglobin tint, and clean eye/brow/lip keepout (`blushStrength` default `0.5`).\n  - Extended **OInfla"
+      }
     }
   ]
 }

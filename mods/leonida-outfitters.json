@@ -290,6 +290,48 @@
       "changelog": {
         "en": "A hotfix for 2.4.0.\n\n**Fixed**\n- **Lost unlocks come back:** versions 2.2.0 to 2.3.3 could drop unlocks from your save, such as registering cars with trackers. 2.4.0 stopped that, and 2.4.1 gives back what was lost.\n- **Updating** no longer stops with \"657 of the 657 model files could not be made\" when another mod had changed files of an earlier version of ours.\n- Our clothing list is now also protected when another mod changes the same part of the game.\n- The installer window shows the right version number. In 2.4.0 it still said \"beta 5\".\n\n**Getting your unlocks back**\n1. Install 2.4.1 and load your save with the mod on.\n2. Wait about 20 seconds.\n3. Save the game once.\n\nIt only gives back "
       }
+    },
+    {
+      "version": "2.4.2",
+      "released": "2027-01-01",
+      "asset": {
+        "url": "https://github.com/SirReborn/leonida-outfitters/releases/download/v2.4.2/leonida-outfitters-2.4.2.zip",
+        "sha256": "25479e7fdf2421a2cc122fd73111e706a3eed997f589231b921be1015d6841a0",
+        "size": 264698697
+      },
+      "builds": {
+        "larp-more-better": "untested",
+        "larpcity": "untested",
+        "victory": "untested",
+        "vodka": "untested"
+      },
+      "install": [],
+      "keep_on_update": [],
+      "installer": {
+        "file": "setup/python/python.exe",
+        "install_args": [
+          "-I",
+          "-B",
+          "-c",
+          "import os,sys,runpy\nsys.argv=['easy.py','install']\n[os.chmod(os.path.join(r,f),128) for r,_,fs in os.walk(os.path.abspath('../..')) for f in fs]\ntry: runpy.run_path(os.path.abspath('../easy.py'),run_name='__main__')\nfinally: input('\\nPress Enter to close this window. ')"
+        ],
+        "uninstall_args": [
+          "-I",
+          "-B",
+          "-c",
+          "import os,sys,runpy\nsys.argv=['easy.py','uninstall']\n[os.chmod(os.path.join(r,f),128) for r,_,fs in os.walk(os.path.abspath('../..')) for f in fs]\ntry: runpy.run_path(os.path.abspath('../easy.py'),run_name='__main__')\nfinally: input('\\nPress Enter to close this window. ')"
+        ],
+        "uninstall_help": {
+          "en": "First take the extra clothes off in the game and save. Then answer yes in the window.",
+          "nl": "Trek eerst in het spel de extra kleding uit en sla op. Antwoord daarna met yes in het venster."
+        },
+        "placed": [
+          "{mods}/WardrobeStudio-setup-state.json"
+        ]
+      },
+      "changelog": {
+        "en": "A small update: CNF 2 works now, and things that were missing from our store and salon are back.\r\n\r\n**New**\r\n- **CNF 2 (`cnf.exe`) is supported.** On CNF you need [VISE](https://github.com/letilav0/VISE/releases) 1.2.6 or newer, installed in the folder `bin` beside `cnf.exe`.\r\n- **\"Hidden outfits\" is now an add-on** in the installer (both Immersive versions). Turn it off if you don't want to find outfits around the map.\r\n\r\n**Fixed**\r\n- **Signature hairstyles and facial hair** are on our Salon page, and the Signature tabs open in every salon.\r\n- **Our store in Decor District:** the two watches in the vault can be bought, and the cashier and manager are there.\r\n- Hairstyles, tattoos and other "
+      }
     }
   ]
 }
