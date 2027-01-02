@@ -203,6 +203,34 @@
       "changelog": {
         "en": "The ultimate RP mod. Too many features to count.\r\n\r\nOne zip for VODKA and LarpMoreBetter. This one has harder police, hurricanes that flood the streets, a real computer to run your empire from, getting properly drunk, and new places to live.\r\n\r\n🚓 Harder police\r\n\r\nDrive like you mean it. Speeding (15 mph over), driving the wrong way or running a red light gives you a star, if a cop sees it.\r\nLong chases get worse. Keep running in their sight and you go up to 3 stars. Hiding takes longer too.\r\nCops keep up. Police cars don't fall far behind in a chase any more.\r\nThey only know what they saw. Your face and clothes are known once a cop has really seen you.\r\nGetting busted costs you: a fine, a sh"
       }
+    },
+    {
+      "version": "2.0.0",
+      "released": "2027-01-02",
+      "asset": {
+        "url": "https://github.com/boink821-ux/VCnetwork/releases/download/v2.0.0/VC.Network.2.0.0.zip",
+        "sha256": "db848ec46fb7ed588b1c6cc57d8ba61f4a587e41c882c94e88a2b52e7d7e11cc",
+        "size": 154212511
+      },
+      "builds": {
+        "larp-more-better": "untested",
+        "larp-more-better-native": "untested",
+        "larpcity": "untested",
+        "victory-bogdy": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "VC Network/mods/**",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [
+        "{mods}/pandamart.ini"
+      ],
+      "changelog": {
+        "en": "**The ultimate RP mod. Too many features to count.**\r\n\r\n**One zip for VODKA and LarpMoreBetter.** This one gives you a name on the street: ranks, Brian's biggest jobs, a new Silk Alley and people who work for you.\r\n\r\n## 🚔 Read this first: the police moved out\r\nTraffic stars, Highway Patrol, speed traps, longer chases, busted fines and the speedometer are not in VC Network any more. They are getting a mod of their own, **Leonida Law**. Without it you get the game's normal police.\r\n\r\n## 👑 Ranks and respect\r\n- Eight ranks, from **Prospect** to **Kingpin**, with a respect bar at the top left.\r\n- Higher ranks get better prices, bigger deals and fewer robberies.\r\n- See what each rank brings in Und"
+      }
     }
   ]
 }

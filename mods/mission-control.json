@@ -312,6 +312,29 @@
       "changelog": {
         "en": "**Now called Nexus Toolkit Standalone.** This is the full version, with its own menu, the shops and everything else. There's also a smaller Nexus Toolkit for Kerosene's Workshop, without the parts Kerosene has itself. You only need one of the two. Your settings and copies of saves stay where they are.\r\n\r\n**Skip Checkpoint can't be spammed any more.** Pressing it again and again used to line up more skips and could break the mission. Now one skip runs at a time. Extra presses do nothing, and a message tells you a skip is underway. Skip Cutscene waits for it too.\r\n\r\n**Antivirus warnings.** Some antivirus programs may still flag these files. We believe these are false alarms: the files aren't s"
       }
+    },
+    {
+      "version": "0.10.0",
+      "released": "2027-01-02",
+      "asset": {
+        "url": "https://git.gtahub.st/VI-Nexus/Mission-Control/releases/download/v0.10.0/NexusToolkit.asi",
+        "sha256": "77ca65d013a0a7d2cc41da2526274b7937c4d7b17e930e61f8fb59febb8d759d",
+        "size": 3312640
+      },
+      "builds": {
+        "larp-more-better": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "NexusToolkit.asi",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "**New: a hurricane.** In World. The game's own tropical storm rolls in, the sea comes up over the streets and the wind pushes cars and people along. It goes calm in the middle, then comes back from the other side. About 4 minutes, with three strengths.\r\n\r\n**New: Wave Survival.** In Side Jobs. Gangs come for you, wave after wave, and it never ends. You're paid for every wave you get through, and your best is kept.\r\n\r\n**New: Mission Roulette and Best Times.** In Replay a Mission. The roulette picks one of your finished missions. Best Times keeps your fastest whole run of each mission. Skip Checkpoint and Fast Cutscene Skip don't count.\r\n\r\n**New: Undo a Skip.** In the installer. It lists the co"
+      }
     }
   ]
 }

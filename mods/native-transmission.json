@@ -411,6 +411,35 @@
       "changelog": {
         "en": "This release is a **convenient packaged build** of what is in the repo, not the only way to use NativeTransmission.\n\n> [!NOTE]\n> Prefer not to trust a binary? [Clone the source](https://github.com/0xAuro/NativeTransmission), run `cmake -B build -A x64` and `cmake --build build --config Release`, and copy `build\\Release\\NativeTransmission.asi` and `NativeTransmission.ini.example` (renamed to `NativeTransmission.ini`) into `plugins/`.\n\n## Install\n\n* Download `NativeTransmission-v0.9.1.zip` from the assets below and extract `NativeTransmission.asi` and `NativeTransmission.ini` into the host **`plugins/`** folder (alongside other VISE modules).\n\n## Changelog\n\n### Bug Fixes\r\n\r\n* add opt-in Fast M"
       }
+    },
+    {
+      "version": "0.10.0",
+      "released": "2027-01-02",
+      "asset": {
+        "url": "https://github.com/0xAuro/NativeTransmission/releases/download/v0.10.0/NativeTransmission-v0.10.0.zip",
+        "sha256": "4503813ac833c1b593275db2b4978a639429b8e39269c6d920781fcfaf05ee21",
+        "size": 709583
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "NativeTransmission.asi",
+          "to": "{exe}/plugins/"
+        },
+        {
+          "from": "NativeTransmission.ini",
+          "to": "{exe}/plugins/"
+        }
+      ],
+      "keep_on_update": [
+        "{exe}/plugins/NativeTransmission.ini"
+      ],
+      "changelog": {
+        "en": "This release is a packaged build of what is in the repo, or you can build it from source.\r\n\r\n> [!NOTE]\r\n> Prefer not to trust a binary? [Clone the source](https://github.com/0xAuro/NativeTransmission), run `cmake -B build -A x64` and `cmake --build build --config Release`, and copy `build\\Release\\NativeTransmission.asi` and `NativeTransmission.ini.example` (renamed to `NativeTransmission.ini`) into `plugins/`.\r\n\r\n> [!IMPORTANT]\r\n> If you want per-vehicle real-world counterpart tunes, install [DriveLab](https://codefloe.com/eswrg1243124srg/DriveLab) as a standalone mod. DriveLab maintains and updates those tunes directly. NativeTransmission and DriveLab detect each other at startup and work s"
+      }
     }
   ]
 }
