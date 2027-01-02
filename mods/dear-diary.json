@@ -177,6 +177,29 @@
       "changelog": {
         "en": "# Dear Diary 3.8.5\n\nThis version is for the stutter that some of you see about every two seconds on Windows.\n\n**Fixed**\n\n- **Periodic stutter.** Every two seconds Dear Diary searched the game's memory for a mission in progress, and made Windows walk through a large part of it. In free roam that search now only runs at the start, after a load or when a mission ends, and it stops after about 30 seconds of play. I test on Linux, where the stutter doesn't show up, so please tell me in #5 if it is gone for you. (#1, #5)\n\n**Changed**\n\n- Dear Diary now recognises a mission in progress by its checkpoint. In my tests this took about 0.2 seconds, and it also worked at a checkpoint where the old search"
       }
+    },
+    {
+      "version": "3.8.6",
+      "released": "2027-01-02",
+      "asset": {
+        "url": "https://github.com/githmagl/dear-diary/releases/download/v3.8.6/DearDiary-3.8.6-Kerosene.zip",
+        "sha256": "add1a743baf8e1fec604c3cf495088acdc986cd0cb50829bc987c3a29df57fad",
+        "size": 1287676
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "mods/**",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "# Dear Diary 3.8.6\n\nThis version makes *Save Game* and the QuickSave key really save.\n\n**Fixed**\n\n- **Save Game and `F2` did not save.** With the Save Vault on, outside a mission, both asked the game for a save that was never written. What you got was the next autosave. They now start the game's own save, and *Game saved* appears only once the game has written it. If the game refuses or fails, Dear Diary says so. (#4, #5)\n- **Saves without a picture.** A dark or close-up scene could be taken for the blurred pause menu, and the save got no picture.\n- **A save slot made anew is copied again.** If a slot's folder was recreated and its versions restarted from 1, the Vault ignored it.\n\n**Changed*"
+      }
     }
   ]
 }

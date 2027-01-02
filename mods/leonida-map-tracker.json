@@ -840,6 +840,29 @@
       "changelog": {
         "en": "**Leonida-Map-Tracker 1.56** — édition française de Leonida Interactive Map, par Dimouch-Mod. Version dérivée non officielle de [LeonidaInteractiveMap 1.0.0](https://github.com/dimouch-design/Leonida-Map-Tracker/blob/main/docs/README-upstream.md) (MIT).\n\n> Build du jeu `1794606036` (Xbox Series 1.0.2.1) uniquement. VODKA avec **[VISE](https://github.com/letilav0/VISE) 1.2.0 (conseillé)**, ou ViceHook 0.10.0 / 0.3.3. Testé sur une seule machine. À utiliser à vos risques.\n\n## Nouveau dans la 1.56\n\n![Quatre pages du menu : Succès, Accueil, Progrès et Stats](https://raw.githubusercontent.com/dimouch-design/Leonida-Map-Tracker/v1.56/docs/images/menu-fr.webp)\n\n- **Les 54 succès du jeu, dans la pag"
       }
+    },
+    {
+      "version": "1.57",
+      "released": "2027-01-02",
+      "asset": {
+        "url": "https://github.com/dimouch-design/Leonida-Map-Tracker/releases/download/v1.57/Leonida-Map-Tracker-1.57.zip",
+        "sha256": "617c033fc3a91fe079b5ca752f06c7e0e2ea36f9edc14b8257995037e57e20dd",
+        "size": 9033304
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "Leonida-Map-Tracker-1.57/mods/**",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "**Leonida-Map-Tracker 1.57** — édition française de Leonida Interactive Map, par Dimouch-Mod. Version dérivée non officielle de [LeonidaInteractiveMap 1.0.0](https://github.com/dimouch-design/Leonida-Map-Tracker/blob/main/docs/README-upstream.md) (MIT).\n\n> Build du jeu `1794606036` (Xbox Series 1.0.2.1) uniquement. VODKA avec **[VISE](https://github.com/letilav0/VISE) 1.3.0 (conseillé)**, ou ViceHook 0.10.0 / 0.3.3. Testé sur une seule machine. À utiliser à vos risques.\n\n## Nouveau dans la 1.57\n\n- **Les trésors des épaves se cochent un par un** quand vous les ramassez. Avant, ceux de Kenton ne disparaissaient de la carte qu'une fois les 30 trouvés. Une épave est cochée avec son dernier tréso"
+      }
     }
   ]
 }
