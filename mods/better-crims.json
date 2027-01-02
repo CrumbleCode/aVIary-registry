@@ -175,6 +175,29 @@
       "changelog": {
         "en": "The full release after 1.10.0. Your partner can now switch off the security of a store, take out guards, open doors and empty the tills.\n\n**Every feature is off when you install the mod, so you have to set it up yourself.** Open the pause menu, choose Better Crims and turn on what you want. [Which switches you need](https://github.com/OHHIM/Better-Crims#set-it-up)\n\nNew since 1.10.0:\n\n- The Crims page: press R2 in your partner's menu for all orders of this mod.\n- Disable security: your partner switches off the alarm and takes the tape of the cameras.\n- Choose what to disable: pick the alarm, the tape or the guards.\n- Take out the guards: your partner takes about half of them, warns them, and "
       }
+    },
+    {
+      "version": "1.13.1",
+      "released": "2027-01-02",
+      "asset": {
+        "url": "https://github.com/OHHIM/Better-Crims/releases/download/v1.13.1/better_crims.asi",
+        "sha256": "3737bd5542caf37f8d4d5e611b8aba30e17c3abffaff2476a2b1812a311895ac",
+        "size": 1943040
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "better_crims.asi",
+          "to": "{exe}/plugins/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "A hotfix for CNF 2.0 (`cnf.exe`). On other launchers nothing changes, so you can stay on 1.13.0 there.\n\nFixed:\n\n- Together after a load switched itself off on CNF 2.0. That launcher replaces one of the game's functions with its own, and the mod took it for another version of the game.\n\nThe rest of the mod uses none of the functions that CNF 2.0 replaces. This build passed the checks but hasn't been tried in the game on CNF 2.0 yet. If something doesn't work there, turn on Debugging on the Debug tab, do it again and send your `crims.log`. It is next to `better_crims.asi`.\n\nFor CNF 2.0:\n\n- You need VISE 1.3.0, the first one with support for it.\n- Put `better_crims.asi` in `bin\\plugins`.\n- Leav"
+      }
     }
   ]
 }

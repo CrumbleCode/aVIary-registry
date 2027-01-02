@@ -212,6 +212,31 @@
       "changelog": {
         "en": "## ⚠️ Important Installation Notes\r\n\r\n**Disable Ray Reconstruction** for the best strobe lighting experience. Ray Reconstruction can cause ghosting and abnormal emergency lighting behavior. DLSS and Frame Generation can remain enabled.\r\n\r\n**Remove standalone Make Way** before installing VIbrant. Traffic yielding is already integrated.\r\n\r\n## 🚨 What's New\r\n\r\n### VODKA Continued — Native Renderer Support\r\n\r\n- Fixed an issue preventing VIbrant from initializing with the new native renderer.\r\n- Restored controller HUD functionality, custom lighting patterns and custom sirens on supported native renderer configurations.\r\n- Retained compatibility with the legacy renderer.\r\n- Improved startup compat"
       }
+    },
+    {
+      "version": "0.15.11",
+      "released": "2027-01-02",
+      "asset": {
+        "url": "https://github.com/properrrr/VIbrant/releases/download/v0.15.11/VIbrant-v0.15.11.zip",
+        "sha256": "928923510c68649358b86ec5fe1425be4026da7564bb7c5c63c6b674b3c5a7fb",
+        "size": 1567614
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "plugins/**",
+          "to": "{exe}/plugins/"
+        }
+      ],
+      "keep_on_update": [
+        "{exe}/plugins/VIbrant.ini"
+      ],
+      "changelog": {
+        "en": "## VIbrant v0.15.11 — Spotlight & Wig-Wags\r\n\r\n⚠️ **Ray Reconstruction** — Disabling Ray Reconstruction is recommended to prevent strobe ghosting and abnormal lighting.\r\n\r\n⚠️ **Make Way** — Remove the standalone Make Way mod before installing. VIbrant already includes this functionality.\r\n\r\n### What's New\r\n\r\n- Added functional police spotlights on equipped vehicles.\r\n- Added automatic alternating headlight wig-wags when emergency lighting is activated.\r\n- Added four selectable headlight flash styles — Single, Double, Rapid and Simultaneous.\r\n- Added automatic low-beam management for nighttime operation on supported vehicles.\r\n- Added SPOTLIGHT and FLASH indicators to the VIbrant controller.\r\n"
+      }
     }
   ]
 }

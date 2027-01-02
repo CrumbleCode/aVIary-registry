@@ -99,6 +99,29 @@
       "changelog": {
         "en": "The dots now show which cops see you, and there's an optional settings file.\n\n- **Red:** this cop sees you. **Flashing red and blue:** you're wanted, but this cop doesn't see you. **Blue:** you're not wanted and this cop doesn't see you.\n- **Settings:** put `VI-CopBlips.ini` beside the mod to choose when dots show, flashing, colours and range. Changes work while you play. `sight = 0` brings back the old always-flashing dots. With [Native Settings](https://gitlab.com/rdtg/native-settings) you can also change them from the game's Settings menu (see the README).\n- **Dots that stayed behind on the map with VISE** are now removed.\n- **The DLL no longer starts when VISE is running.** Having both c"
       }
+    },
+    {
+      "version": "1.4.0",
+      "released": "2027-01-02",
+      "asset": {
+        "url": "https://github.com/IkBrian/VI-CopBlips/releases/download/v1.4.0/VI-CopBlips.asi",
+        "sha256": "7c3fc454a8886ac76e2ab6b4be314773e0be83ba0b9dc0d0b217bf306d7e8e4c",
+        "size": 208896
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "VI-CopBlips.asi",
+          "to": "{exe}/plugins/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "A new option keeps the minimap on screen during a police search, and the VISE version now also starts on native runners.\n\n- **Keep the minimap while the police look for you:** if your minimap is set to dynamic, it normally goes away during a search, and the cop dots go with it. With `minimap = 1` in `VI-CopBlips.ini` it stays until the search is over. It's off by default. There's also a row for it in [Native Settings](https://gitlab.com/rdtg/native-settings) (see the README).\n- **`show = 1` now starts earlier:** dots also show when the police are already looking for you but you don't have a star yet.\n- **VISE: \"only game build 1.0.2.1 is supported\" on native runners** (#10), such as Tequila'"
+      }
     }
   ]
 }

@@ -147,6 +147,29 @@
       "changelog": {
         "en": "## English\r\n\r\nOpening Car Slots from the phone is now more reliable. If the game misses your selection, Car Slots also checks for **A** or **Enter** while its icon is highlighted.\r\n\r\n- The opening prompt no longer flashes when you reopen the phone on another icon.\r\n- **Car Slots** now appears below the app grid when ViceHook supports drawing on the phone screen. Otherwise, the usual prompt appears on the left.\r\n\r\n**Updating from 1.0.1?** Close the game and replace only `mods/GarageLibre.asi` with the file from `Car-Slots-1.0.2.zip`. Keep `mods/GarageLibre/` to preserve your vehicles, settings and saved loot bags.\r\n\r\n---\r\n\r\n## Français\r\n\r\nL’ouverture de Car Slots depuis le téléphone est plus "
       }
+    },
+    {
+      "version": "1.1.0",
+      "released": "2027-01-02",
+      "asset": {
+        "url": "https://github.com/Megavigore33/CarSlots/releases/download/v1.1.0/Car-Slots-1.1.0.zip",
+        "sha256": "e2ed4239f7a6ad7e94d370176db066e5445e55c7a03b05d2b698e150ffc07998",
+        "size": 412820
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "GarageLibre.asi",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "## English\r\n\r\n**Car Slots now holds 200 vehicles across 20 pages.** Press **Y** on an Xbox controller or **F** on the keyboard to switch between your full collection and up to **50 favorites**.\r\n\r\n### What’s new since 1.0.5\r\n\r\n- **Favorites.** Select **Add to favorites** to mark a car with a ★ in the main list. Request it, recall it or manage it directly from Favorites. **Remove from favorites** keeps the car in your collection.\r\n- **Move and swap.** Choose **Move**, change pages with **← / →** and confirm with **A** or **Enter**. Pick an empty slot to move the car or an occupied one to swap them. Both lists keep their own order. Your upgrades, saved loot and parking records stay with each v"
+      }
     }
   ]
 }
