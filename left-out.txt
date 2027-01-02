@@ -11,3 +11,4 @@ vault-breach 2.5.0-vicehook
 # More than 20,000 files, which aVIary does not unpack.
 vice-living 1.29
 vice-living 1.30
+vice-living 1.31

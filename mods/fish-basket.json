@@ -511,6 +511,85 @@
       "changelog": {
         "en": "- Equipment: take the fishing rod or the harpoon from Jason's phone, wherever you are.\r\n- Settings in the app: other keys for the keyboard, kept when you update. 13 help pages.\r\n- PlayStation or Xbox prompts: the mod follows your runner (Larp More Better, VODKA) within a second, or choose in the app.\r\n- Chinese: Simplified by @MYAOAYM (#7), Traditional and the official names by @jermaineho (#6). Thank you!\r\n- Harpoon with or without the rope: always, never or ask.\r\n- Weights like on the game's catch screen, new pictures in the app.\r\n- Fixed: in the mission Recalibration the fish in Cal's cooler was taken for a second catch.\r\n- Real time in the app is now T instead of M on the keyboard.\r\n\r\nNe"
       }
+    },
+    {
+      "version": "2.0.0",
+      "released": "2027-01-02",
+      "asset": {
+        "url": "https://github.com/Patasnijak/fish-basket/releases/download/v2.0.0/FishBasket-2.0.0.zip",
+        "sha256": "f150bb28e79f715d5a6ba021b6c364fdbd08f12a47b6039806c36fad264cabe8",
+        "size": 26936006
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "FishBasket/Patasnijak_FishBasket.luau",
+          "to": "{exe}/scripts/"
+        },
+        {
+          "from": "FishBasket/Patasnijak_FishBasket_parts.luau",
+          "to": "{exe}/scripts/lib/"
+        },
+        {
+          "from": "FishBasket/Patasnijak_FishBasket_text.luau",
+          "to": "{exe}/scripts/lib/"
+        },
+        {
+          "from": "FishBasket/Patasnijak_FishBasket_grill.luau",
+          "to": "{exe}/scripts/lib/"
+        },
+        {
+          "from": "FishBasket/Patasnijak_FishBasket_glow.png",
+          "to": "{exe}/scripts/"
+        },
+        {
+          "from": "FishBasket/Patasnijak_FishBasket_button.png",
+          "to": "{exe}/scripts/"
+        },
+        {
+          "from": "FishBasket/Patasnijak_FishBasket_cross.png",
+          "to": "{exe}/scripts/"
+        },
+        {
+          "from": "FishBasket/Patasnijak_FishBasket_circle.png",
+          "to": "{exe}/scripts/"
+        },
+        {
+          "from": "FishBasket/Patasnijak_FishBasket/**",
+          "to": "{exe}/scripts/Patasnijak_FishBasket/"
+        },
+        {
+          "from": "FishBasket/plugins/Patasnijak_FishScale.asi",
+          "to": "{exe}/plugins/"
+        },
+        {
+          "from": "FishBasket/Patasnijak_FishBasket_book.luau",
+          "to": "{exe}/scripts/lib/"
+        },
+        {
+          "from": "FishBasket/Patasnijak_FishBasket_orders.luau",
+          "to": "{exe}/scripts/lib/"
+        },
+        {
+          "from": "FishBasket/Patasnijak_FishBasket_cjk.luau",
+          "to": "{exe}/scripts/lib/"
+        },
+        {
+          "from": "FishBasket/Patasnijak_FishBasket_zh.luau",
+          "to": "{exe}/scripts/lib/"
+        },
+        {
+          "from": "FishBasket/Patasnijak_FishBasket_zht.luau",
+          "to": "{exe}/scripts/lib/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "- Cook it yourself: Jason stands at the grill with a spatula and turns three fillets. Green is perfect, and the better you do, the more health your fish bring.\r\n- Fish burger: he eats it bite by bite, at the grill, from the basket and while he walks.\r\n- Call a fish buyer: he comes to you with his stand, pays 40 % less, and can be called again 10 minutes after a deal.\r\n- Stamp card: ten orders for one customer, then a big order that pays 50 % more.\r\n- Basket, a new page in the app: basket, eating, grill here, the buyer, and your own places on a map.\r\n- Settings: map markers, order notes, the pocket watch and controller shortcuts can be changed or switched off (ideas by midgta and MiracleNomad"
+      }
     }
   ]
 }
