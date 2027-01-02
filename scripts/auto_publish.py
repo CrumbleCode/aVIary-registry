@@ -31,7 +31,7 @@ from registry import dump, entry_at, git, github_repo, gtahub_repo, read_ids, wr
 # Everything else in a version (launch, installer, extras) is for curators.
 PLAIN = {
     "version", "released", "asset", "builds", "install", "keep_on_update", "changelog", "available",
-    "provides", "ini",
+    "provides", "ini", "self_updates",
 }
 
 
@@ -41,7 +41,7 @@ def rules(v):
 
 
 def placement(v):
-    return [rules(v), v.get("keep_on_update"), v.get("provides"), v.get("ini")]
+    return [rules(v), v.get("keep_on_update"), v.get("provides"), v.get("ini"), v.get("self_updates")]
 
 
 def without_available(v):
