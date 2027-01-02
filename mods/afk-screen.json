@@ -67,6 +67,34 @@
       "changelog": {
         "en": "A neon idle screen for GTA VI: your session, the whole story of Jason & Lucia, and your milestones.\n\nSame as 1.0.1, with the right version number inside. The mod has moved to this repository.\n\nYou need GTA VI 1.0.2.1 on larp-more-better, and VISE 1.2 or newer.\n\nInstall: close the game, copy the folders scripts and plugins from the zip into LarpMoreBetter/bin, start the game."
       }
+    },
+    {
+      "version": "1.0.3",
+      "released": "2027-01-02",
+      "asset": {
+        "url": "https://github.com/davehornik/gtaVI-mods/releases/download/afk-screen-v1.0.3/AFK-Screen-1.0.3.zip",
+        "sha256": "4fee030fbb204654c437ba8d68957902384dc0c2b428807be407be1f0b79fcc4",
+        "size": 272132
+      },
+      "builds": {
+        "larp-more-better": "untested",
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "plugins/AFKScreenMenu.asi",
+          "to": "{exe}/plugins/"
+        },
+        {
+          "from": "scripts/**",
+          "to": "{exe}/scripts/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "Less to draw:\n\n- The neon glow is now drawn with far fewer pictures: about 15 a frame instead of up to 140. It should help if your FPS dropped while the screen was up.\n- New: **Potato Mode**, in the menu with the other settings. It turns the glow off, so there is as little to draw as possible.\n- Fixed: on 1440p and above the pink glow of the neon sign was above the words instead of behind them.\n\nYou need GTA VI 1.0.2.1 and VISE 1.2 or newer. I tested this version on larp-more-better with VISE 1.3.0, so if you use another launcher, please tell me how it goes.\n\nUpdate: close the game, copy the folders scripts and plugins from the zip into LarpMoreBetter/bin, start the game. Your settings stay."
+      }
     }
   ]
 }

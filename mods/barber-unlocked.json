@@ -57,6 +57,28 @@
       "changelog": {
         "en": "First release.\r\n\r\n- Every barber sells every style: signature styles, hair colors and Lucia's make-up included.\r\n- Every nail salon sells all the nail styles that nail salons have.\r\n- Jason can be clean-shaven: in the barber's beard menu, on the **Standard** tab, *Smart Stubble* becomes **Shaves**.\r\n\r\n**Install:** close the game and copy `plugins/barber_unlocked.asi` from the zip into VISE's `plugins` folder.\r\n\r\n**Needs:** GTA VI 1.0.2.1 (Xbox Series build) and VISE. Tested with VISE 0.9.8 on VIctory Bogdy 3.1.0. Do not use it together with ExtendedShops.\r\n\r\nBuilt on ExtendedShops 1.1.2 by…"
       }
+    },
+    {
+      "version": "1.0.1",
+      "released": "2027-01-02",
+      "asset": {
+        "url": "https://github.com/berkeflz-real/barber-unlocked/releases/download/v1.0.1/Barber-Unlocked-1.0.1.zip",
+        "sha256": "3c80bbf48bbe021c0243cf48bcbbe4bd43d79bf197e1bd730240f3d905194962",
+        "size": 60696
+      },
+      "builds": {
+        "victory-bogdy": "untested"
+      },
+      "install": [
+        {
+          "from": "plugins/barber_unlocked.asi",
+          "to": "{exe}/plugins/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "Fixed a freeze of 0.1 - 0.3 s every 5 seconds on Vodka Continued's native renderer, where the plugin also did nothing. Thanks to cerroverb and KandoOo777 for the reports and the fix.\r\n\r\n- The plugin now recognises the game when the launcher maps it with extra sections.\r\n- If the game is not found, the memory is searched 3 times at most.\r\n\r\nNot tested on Vodka Continued itself, only against a simulation: please report if anything is off. If 1.0.0 already works for you, there is no need to update.\r\n\r\nInstall: close the game and copy `plugins/barber_unlocked.asi` into VISE's `plugins` folder."
+      }
     }
   ]
 }

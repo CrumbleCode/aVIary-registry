@@ -195,6 +195,30 @@
       "changelog": {
         "en": "## Jacket restoration during police searches\r\n\r\nPutting your jacket back on could make the police stop recognizing your outfit. With the optional VISE plugin, AJR now waits until the clothing alert clears, then puts your jacket back on automatically. Wanted stars alone won’t delay it.\r\n\r\n**VISE is optional.** The standalone DLL restores your jacket as usual when you remove body armor.\r\n\r\n### Installation\r\n\r\nClose the game and choose **one** download.\r\n\r\n- **Standalone** — Replace the AJR DLL in your loader’s `mods` folder with `AutoJacketRestore.dll`.\r\n- **With VISE installed** — Extract `AutoJacketRestore-VISE.zip` into your loader’s folder, merging `mods` and `plugins`. The ZIP already inc"
       }
+    },
+    {
+      "version": "1.2.3",
+      "released": "2027-01-02",
+      "asset": {
+        "url": "https://github.com/kAly-59/auto-jacket-restore/releases/download/v1.2.3/AutoJacketRestore.dll",
+        "sha256": "de6c67524a981291ce41144c3559da50de5dbbb28f1e55b7e524c892111b2c9d",
+        "size": 48640
+      },
+      "builds": {
+        "larp-more-better-native": "untested",
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "AutoJacketRestore.dll",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "## Accessory pickup fix\r\n\r\n- Fixed an issue where picking up accessories from the ground could cause the jacket to reappear while wearing body armor. *(Thanks to **nmbwc999** for reporting this bug!)*\r\n- Improved handling of repeated accessory pickups and replacements.\r\n\r\n### Installation\r\n\r\nClose the game and choose **one** download.\r\n\r\n- **Standalone** — Replace the AJR DLL in your loader’s `mods` folder with `AutoJacketRestore.dll`.\r\n- **With VISE installed** — Extract `AutoJacketRestore-VISE.zip` into your loader’s folder, merging `mods` and `plugins`. The ZIP already includes the DLL.\r\n\r\n**VISE remains optional.**"
+      }
     }
   ]
 }

@@ -231,6 +231,33 @@
       "changelog": {
         "en": "### Install\n1. Download **`CoilFSD-v2.4.0.zip`** below.\n2. Extract it directly into your VISE **`bin`** folder (`plugins/fsd-radar.asi`, `scripts/fsd.luau`, `scripts/lib/fsd_ui.luau`, `scripts/lib/fsd_boat.luau`, `scripts/lib/fsd_air.luau`).\n\n### Optional: Glass Car Screen Dashboard App\nIf you use **[Glass Car Screen](https://github.com/VantageXV/glass-car-screen)**, the optional `coil-fsd` folder is already included inside `CoilFSD-v2.4.0.zip` (at `car-screen/apps/coil-fsd/`) and also available standalone as **`CoilFSD-GlassCarScreen-v2.4.0.zip`**. If you don't use Glass Car Screen, skip it — everything works identically without it.\n\n### What's New in v2.4.0\n- **Manual units (`Auto` / `km/h"
       }
+    },
+    {
+      "version": "2.4.1",
+      "released": "2027-01-02",
+      "asset": {
+        "url": "https://github.com/sephirods/coil-fsd/releases/download/v2.4.1/CoilFSD-v2.4.1.zip",
+        "sha256": "4b4e072cf6043df71cf82efd6401f310f5491778b391a9ded445175083f9df97",
+        "size": 411698
+      },
+      "builds": {
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "plugins/fsd-radar.asi",
+          "to": "{exe}/plugins/"
+        },
+        {
+          "from": "scripts/**",
+          "to": "{exe}/scripts/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "### Install\n1. Download **`CoilFSD-v2.4.1.zip`** below.\n2. Extract it directly into your VISE **`bin`** folder (`plugins/fsd-radar.asi`, `scripts/fsd.luau`, `scripts/lib/fsd_ui.luau`, `scripts/lib/fsd_boat.luau`, `scripts/lib/fsd_air.luau`).\n\n### Optional: Glass Car Screen Dashboard App\nIf you use **[Glass Car Screen](https://github.com/VantageXV/glass-car-screen)**, the optional `coil-fsd` folder is already included inside `CoilFSD-v2.4.1.zip` (at `car-screen/apps/coil-fsd/`) and also available standalone as **`CoilFSD-GlassCarScreen-v2.4.1.zip`**. If you don't use Glass Car Screen, skip it — everything works identically without it.\n\n### What's New in v2.4.1\n- **Fixed tiny `F1` menu & HUD o"
+      }
     }
   ]
 }
