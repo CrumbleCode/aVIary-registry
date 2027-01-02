@@ -229,6 +229,30 @@
       "changelog": {
         "en": "**Fixed**\r\n\r\n- **LarpMoreBetter 0.9.1**: the game did not start when the mod was in the `mods` folder together with VISE\r\n- Clothes, hats and glasses no longer float beside you in free fall\r\n\r\n**New: an updater**\r\n\r\n- `EnhancedGore-update.cmd` is in the download. Put it beside `EnhancedGore.asi`, and later double-click it with the game closed: it gets the newest version from GitHub, checks it and replaces the plugin. The old file and your settings stay. It is optional\r\n- To get this version you still have to download it by hand\r\n\r\n**No longer supported**\r\n\r\n- **ReVIctory** and **vodka-rdna**: I do not test there any more\r\n\r\nTested on one PC with an RX 9070 XT. The native versions are not tes"
       }
+    },
+    {
+      "version": "1.5.2",
+      "released": "2027-01-02",
+      "asset": {
+        "url": "https://github.com/ChuangHoward902/gta6-enhanced-gore/releases/download/v1.5.2/EnhancedGore-1.5.2.zip",
+        "sha256": "f2af6ac0174b1122d93d5b547d63c6c23687ca44229d27750a0d12b7c2068718",
+        "size": 13233549
+      },
+      "builds": {
+        "larp-more-better": "untested",
+        "larpcity": "untested",
+        "vodka": "untested"
+      },
+      "install": [
+        {
+          "from": "mods/EnhancedGore.asi",
+          "to": "{mods}/"
+        }
+      ],
+      "keep_on_update": [],
+      "changelog": {
+        "en": "**Fixed**\r\n\r\n- **A crash** when the game unloads a file the intestines were using, for example while you shoot a lot of people. Thanks to ThetaSygma and jfmmm on GitHub, who found it\r\n- Two heads for a moment when a head comes off\r\n- A dead body on a pickup no longer loses limbs while you drive\r\n- People who lost a leg keep writhing for 90 seconds at most, then they lie still\r\n\r\n**New: Tequila native**\r\n\r\n- On **Tequila 1.0.0 and later** bodies dent and open too, with the intestines inside. Start the game twice: the first time you get limbs and flesh, from the second start on everything\r\n\r\n**Menu**\r\n\r\n- If you use my other mod, **Enhanced Airliners**, Delete opens one menu for both\r\n- \"Opens"
+      }
     }
   ]
 }
